@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import { ChapterCommentary } from '../types/commentary';
 import { ThemeMode } from '../types/bible';
+import { PAGE_PATHS, navigate } from '../lib/router';
 
 interface CommentaryPanelProps {
   isOpen: boolean;
@@ -372,7 +373,17 @@ const Disclaimer: React.FC<{ isZh: boolean }> = ({ isZh }) => (
     <span>
       {isZh
         ? '本站解经由 AI 辅助撰写，仅供学习参考，请以圣经本身为准，也欢迎与你所在教会的牧者交流。'
-        : 'Commentary on this site is AI-assisted and meant as a study aid. Let Scripture itself be the final word, and talk with your local church leaders.'}
+        : 'Commentary on this site is AI-assisted and meant as a study aid. Let Scripture itself be the final word, and talk with your local church leaders.'}{' '}
+      <a
+        href={PAGE_PATHS.about}
+        onClick={(e) => {
+          e.preventDefault();
+          navigate(PAGE_PATHS.about);
+        }}
+        className="underline underline-offset-2 hover:opacity-100"
+      >
+        {isZh ? '了解我们如何撰写与审核' : 'How we write and review'}
+      </a>
     </span>
   </p>
 );

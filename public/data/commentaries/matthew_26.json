@@ -1,0 +1,239 @@
+{
+  "bookId": "matthew",
+  "chapter": 26,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 26 章：最后的晚餐、客西马尼与被捕受审",
+    "en": "Matthew 26: The Last Supper, Gethsemane, and the Arrest and Trial"
+  },
+  "subtitle": {
+    "zh": "从受膏到出卖，从擘饼到祷告，耶稣一步步走向十字架。",
+    "en": "From anointing to betrayal, from the bread to prayer, Jesus moves step by step toward the cross."
+  },
+  "readingTime": "10 min",
+  "funOverview": {
+    "zh": "逾越节前两天，祭司长和长老商议要用诡计捉拿耶稣。在伯大尼，一个女人把珍贵的香膏浇在耶稣头上，门徒觉得浪费，耶稣却说她是为他的安葬作了预备。犹大去见祭司长，以三十块银子出卖耶稣。逾越节的晚上，耶稣与十二门徒一同吃饭，预告其中一人要出卖他，并设立了饼和杯的礼仪：「这是我的身体」「这是我立约的血，为多人流出来，使罪得赦」。他预言门徒都要跌倒，彼得要三次不认他。在客西马尼，耶稣忧愁得几乎要死，祷告说：「不要照我的意思，只要照你的意思。」犹大带着人来，以亲嘴为记号，耶稣被捕，门徒四散逃走。在大祭司该亚法那里，耶稣被控亵渎，被判当死；彼得在院子里三次不认主，鸡叫后痛哭。",
+    "en": "Two days before Passover, the chief priests and elders plot to arrest Jesus by stealth. At Bethany a woman pours expensive perfume on his head; the disciples call it waste, but Jesus says she has prepared his body for burial. Judas goes to the chief priests and agrees to betray Jesus for thirty pieces of silver. On Passover evening Jesus eats with the Twelve, predicts that one will betray him, and gives the bread and the cup: \"This is My body,\" \"This is My blood of the covenant, which is poured out for many for the forgiveness of sins.\" He foretells that all will fall away and that Peter will deny him three times. In Gethsemane Jesus is sorrowful to the point of death and prays, \"Yet not as I will, but as You will.\" Judas arrives with a crowd and identifies Jesus with a kiss; Jesus is arrested and the disciples flee. Before Caiaphas he is accused of blasphemy and condemned, while Peter denies him three times in the courtyard and weeps bitterly when the rooster crows."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣为什么为这个女人的举动辩护？",
+        "en": "Why does Jesus defend the woman's act?"
+      },
+      "answer": {
+        "zh": "门徒见女人将贵重的香膏浇在耶稣头上，就说为什么这样浪费，可以卖了周济穷人（26:8-9）。耶稣说，她是在他身上做了一件美事（26:10），因为穷人常和你们同在，只是你们不常有我（26:11），她浇香膏在我身上，是为我安葬作的预备（26:12）。这并不是贬低对穷人的关怀，而是指出这一刻的特殊性：耶稣即将受死。他还说，这福音传遍天下，也要述说她所做的，作个纪念（26:13）。",
+        "en": "When the woman pours costly perfume on Jesus' head, the disciples call it waste and say it could have been sold for the poor (26:8-9). Jesus says she has done a beautiful deed to him (26:10), for the poor will always be with them but not he (26:11), and in pouring the perfume she has prepared his body for burial (26:12). He is not belittling care for the poor but noting the uniqueness of the moment: he is about to die. He adds that wherever the gospel is preached, what she has done will be told in memory of her (26:13)."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「这是我的身体，这是我的血」是什么意思？",
+        "en": "What does \"This is My body… This is My blood\" mean?"
+      },
+      "answer": {
+        "zh": "晚餐中，耶稣拿起饼，祝福、擘开，递给门徒说：「你们拿着吃，这是我的身体」（26:26）；又拿起杯来，说这是「我立约的血，为多人流出来，使罪得赦」（26:28）。这些话如何理解，是基督教传统中很重要的分歧点：天主教讲「变质」，路德宗讲「同在」，改革宗强调属灵的同在，一些传统视为纪念。这些不同的看法，经文本身没有逐一决定。但共同的是：耶稣把自己的死解释为为多人流出的、立约的血。",
+        "en": "At the meal Jesus takes bread, blesses and breaks it and says, \"Take and eat; this is My body\" (26:26); then takes the cup and calls it \"My blood of the covenant, which is poured out for many for the forgiveness of sins\" (26:28). How to understand these words is a major point of difference among Christian traditions: transubstantiation in Catholicism, real presence in Lutheranism, spiritual presence in Reformed thought, and memorial in some others. The text itself does not settle all of these. What is common is that Jesus interprets his death as covenant blood poured out for many."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣在客西马尼为什么那样忧愁？",
+        "en": "Why is Jesus so distressed in Gethsemane?"
+      },
+      "answer": {
+        "zh": "耶稣带着彼得和西庇太的两个儿子，开始忧愁、极其难过，说「我心里甚是忧伤，几乎要死」（26:37-38）。他俯伏在地祷告：「我父啊，倘若可行，求你叫这杯离开我；然而，不要照我的意思，只要照你的意思」（26:39）。这里的「杯」与前面的「我立约的血」相呼应，指他将要承受的苦难。这段经文清楚地显示了耶稣的人性，也显示了他对父的顺服。门徒却睡着了，耶稣说「心灵固然愿意，肉体却软弱了」（26:41）。",
+        "en": "Jesus takes Peter and the two sons of Zebedee and begins to be sorrowful and deeply distressed, saying, \"My soul is consumed with sorrow to the point of death\" (26:37-38). He falls facedown and prays, \"My Father, if it is possible, let this cup pass from Me. Yet not as I will, but as You will\" (26:39). The \"cup\" echoes the covenant blood earlier, referring to the suffering he will bear. The passage clearly shows both Jesus' humanity and his obedience to the Father. The disciples fall asleep, and he says, \"the spirit is willing, but the body is weak\" (26:41)."
+      },
+      "relatedVerses": [
+        36,
+        37,
+        38,
+        39,
+        41,
+        42
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「凡动刀的必死在刀下」是不是禁止一切武力？",
+        "en": "Does \"all who draw the sword will die by the sword\" forbid all force?"
+      },
+      "answer": {
+        "zh": "有一位同伴拔刀砍了大祭司仆人的耳朵，耶稣说，把刀收入鞘，因为凡动刀的，必死在刀下（26:51-52）。他又说，他可以求父立刻差遣十二营以上的天使，但这样圣经怎么能应验呢（26:53-54）？耶稣在这里的重点是：他自愿走十字架的路，不借武力来保护自己。至于这句话是否是对一切暴力或战争的完整教导，基督徒有不同的看法，不宜仅凭这一节就下定论。",
+        "en": "One of Jesus' companions draws a sword and cuts off the high priest's servant's ear, and Jesus says to put it back, for all who draw the sword will die by the sword (26:51-52). He adds that he could call on the Father for more than twelve legions of angels, but then how would the Scriptures be fulfilled? (26:53-54) His point here is that he is going to the cross voluntarily and will not protect himself by force. Whether this is a full teaching on all violence or war is debated among Christians, so conclusions should not rest on this verse alone."
+      },
+      "relatedVerses": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "大祭司为什么说耶稣「亵渎」？",
+        "en": "Why does the high priest charge Jesus with blasphemy?"
+      },
+      "answer": {
+        "zh": "大祭司以活神的名叫耶稣起誓说，你是不是基督、神的儿子（26:63）。耶稣回答：「你说的是。但我告诉你们，从今以后，你们要看见人子坐在那权能者的右边，驾着天上的云降临」（26:64）。这句话引用了诗篇 110:1 和但以理书 7:13，耶稣将自己与神右边的人子联系在一起。大祭司撕裂衣服，说他亵渎了（26:65），众人说他该死（26:66）。这也是整个审讯的核心：耶稣是谁。",
+        "en": "The high priest charges Jesus under oath by the living God to say whether he is the Christ, the Son of God (26:63). Jesus answers, \"You have said it yourself. But I say to all of you, from now on you will see the Son of Man sitting at the right hand of Power and coming on the clouds of heaven\" (26:64). This draws on Psalm 110:1 and Daniel 7:13, linking himself with the Son of Man at God's right hand. The high priest tears his clothes and says he has blasphemed (26:65), and they say he deserves death (26:66). This is the heart of the trial: who Jesus is."
+      },
+      "relatedVerses": [
+        63,
+        64,
+        65,
+        66
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        28
+      ],
+      "title": {
+        "zh": "为多人流出，使罪得赦",
+        "en": "Poured out for many for the forgiveness of sins"
+      },
+      "note": {
+        "zh": "耶稣用立约之血解释自己的死，将旧约的献祭与自己的受难联系起来。",
+        "en": "Jesus interprets his death through covenant blood, linking Old Testament sacrifice with his own suffering."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        39
+      ],
+      "title": {
+        "zh": "不要照我的意思，只要照你的意思",
+        "en": "Yet not as I will, but as You will"
+      },
+      "note": {
+        "zh": "在最深的忧愁中，耶稣仍选择顺服父。这是整个受难故事的中心。",
+        "en": "In deepest distress Jesus still chooses obedience to the Father, the center of the whole passion narrative."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        41
+      ],
+      "title": {
+        "zh": "心灵固然愿意，肉体却软弱",
+        "en": "The spirit is willing, but the body is weak"
+      },
+      "note": {
+        "zh": "门徒的睡着和之后的逃走与彼得的不认主，显示了人的软弱，也显出恩典的必要。",
+        "en": "The disciples' sleeping, their flight and Peter's denial show human weakness and the need for grace."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        75
+      ],
+      "title": {
+        "zh": "彼得出去痛哭",
+        "en": "Peter wept bitterly"
+      },
+      "note": {
+        "zh": "彼得想起耶稣的话，痛哭起来。这里没有说明结局，但为后面的复活故事留下了悬念。",
+        "en": "Peter remembers Jesus' words and weeps. The passage gives no resolution, leaving suspense for the resurrection story that follows."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 15,
+      "word": "三十块银子",
+      "note": {
+        "zh": "与撒迦利亚书 11:12-13 中的「三十块银子」相呼应，马太在 27 章会进一步提到。",
+        "en": "This echoes the thirty pieces of silver in Zechariah 11:12-13, which Matthew takes up further in chapter 27."
+      }
+    },
+    {
+      "verse": 36,
+      "word": "客西马尼",
+      "note": {
+        "zh": "位于橄榄山脚下，名字意为「榨油的地方」。",
+        "en": "Located at the foot of the Mount of Olives; the name means \"oil press.\""
+      }
+    },
+    {
+      "verse": 53,
+      "word": "十二营天使",
+      "note": {
+        "zh": "「营」是罗马军队的编制，一营编制约数千人，这里是形容数量极多。",
+        "en": "A legion was a Roman military unit of several thousand, used here to express an enormous number."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "彼得说「我必不会」，门徒也这样说，却都做不到。认识自己的软弱，才能更依靠耶稣。今天可以像耶稣在客西马尼那样，向父坦诚地祷告。",
+    "en": "Peter said, \"I never will,\" and all the disciples said the same, yet none could keep it. Knowing our weakness helps us depend more on Jesus. Today we can pray honestly to the Father as Jesus did in Gethsemane."
+  }
+}

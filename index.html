@@ -4,7 +4,18 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23a34832'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>圣经微光·沉浸解经 | Bible Insights</title>
+    <!--seo-->
+    <title>圣经微光 · 中英双语读经与解经 | Bible Insights</title>
+    <meta name="description" content="免费的中英双语圣经阅读网站：和合本、当代译本与 BSB 对照，逐章解经、读者常见问题和生活应用，帮助每个人读懂圣经。" />
+    <!--/seo-->
+    <meta name="theme-color" content="#f7f3ec" />
+    <script>
+      // 在页面绘制前套用保存的主题，避免夜间模式先闪一下白底
+      try {
+        var t = JSON.parse(localStorage.getItem('bible-insights:theme'));
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-boot-theme', t);
+      } catch (e) {}
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">

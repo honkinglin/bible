@@ -15,6 +15,7 @@ import {
   PRESETS,
   getBook,
   listCommentaryFiles,
+  listStrayCommentaryFiles,
   loadBooks,
   readJson,
   resolveTargets,
@@ -38,6 +39,13 @@ const files = listCommentaryFiles().filter((f) => !only || only.has(`${f.bookId}
 
 let errorCount = 0;
 let warningCount = 0;
+
+if (!only) {
+  for (const name of listStrayCommentaryFiles()) {
+    console.log(`✗ ${name}：文件名应为 <书卷id>_<章>.json（书卷 id 见 public/data/books.json），网站不会读取这个文件`);
+    errorCount++;
+  }
+}
 const statusCount = { draft: 0, reviewed: 0 };
 
 for (const f of files) {

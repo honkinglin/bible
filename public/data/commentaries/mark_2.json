@@ -1,0 +1,201 @@
+{
+  "bookId": "mark",
+  "chapter": 2,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马可福音 第 2 章：赦罪的权柄与安息日的主",
+    "en": "Mark 2: Authority to Forgive and Lord of the Sabbath"
+  },
+  "subtitle": {
+    "zh": "耶稣赦免瘫子的罪，与罪人同席，并宣告自己是安息日的主。",
+    "en": "Jesus forgives a paralytic, eats with sinners, and declares himself Lord of the Sabbath."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "耶稣回到迦百农，屋子里挤满了人。四个人抬着瘫子，因为进不去，就拆了房顶，把瘫子缒下去。耶稣见他们的信心，对瘫子说：「小子，你的罪赦了。」在场的文士心里想，这是亵渎，唯有神能赦罪。耶稣就让瘫子站起来，带着褥子回家，使人知道人子有赦罪的权柄。接着，耶稣呼召税吏利未，并在他家与许多税吏和罪人同席，他说：「康健的人用不着医生，有病的人才用得着。」有人问为什么他的门徒不禁食，耶稣用新郎、新布和新酒的比喻回答。最后，门徒在安息日掐麦穗，耶稣引用大卫的事，说：「安息日是为人设立的，人不是为安息日设立的……人子也是安息日的主。」",
+    "en": "Jesus returns to Capernaum and a house fills with people. Four men carry a paralytic and, unable to get in, open the roof and lower him down. Seeing their faith, Jesus says to the paralytic, \"Son, your sins are forgiven.\" The scribes think this is blasphemy, since only God can forgive sins. Jesus then tells the man to get up, take his mat and go home, so they may know that the Son of Man has authority on earth to forgive sins. Jesus calls the tax collector Levi and eats at his house with many tax collectors and sinners, saying, \"It is not the healthy who need a doctor, but the sick.\" Asked why his disciples do not fast, he answers with images of the bridegroom, new cloth and new wine. Finally, when his disciples pick grain on the Sabbath, he cites David and says, \"The Sabbath was made for man, not man for the Sabbath… the Son of Man is Lord even of the Sabbath.\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么耶稣先赦罪，再医治瘫子？",
+        "en": "Why does Jesus forgive sins before healing the paralytic?"
+      },
+      "answer": {
+        "zh": "耶稣看见他们的信心，先说：「小子，你的罪赦了」（2:5）。文士心里想，这是亵渎，除了神以外谁能赦罪呢（2:6-7）？耶稣知道他们的心思，就问：对瘫子说「你的罪赦了」容易，还是说「起来，拿你的褥子行走」容易（2:8-9）？然后，为了叫人知道人子在地上有赦罪的权柄，他就叫瘫子起来回家（2:10-11）。可见赦罪的宣告，是耶稣所行的神迹所要证明的重点，这也显示他的权柄来自神。",
+        "en": "Seeing their faith, Jesus first says, \"Son, your sins are forgiven\" (2:5). The scribes think it blasphemy, since only God can forgive sins (2:6-7). Knowing their thoughts, Jesus asks which is easier: to say \"Your sins are forgiven\" or \"Get up, pick up your mat, and walk\" (2:8-9). Then, so they may know that the Son of Man has authority on earth to forgive sins, he tells the man to get up and go home (2:10-11). The healing serves to demonstrate the declaration of forgiveness, showing that his authority comes from God."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣为什么与税吏和罪人同席？",
+        "en": "Why does Jesus eat with tax collectors and sinners?"
+      },
+      "answer": {
+        "zh": "耶稣呼召税吏利未，利未就起来跟从他（2:14）。在利未家里，耶稣和许多税吏及罪人一起吃饭（2:15）。在当时，同桌吃饭意味着接纳与亲近，所以文士和法利赛人很不满（2:16）。耶稣回答说：「康健的人用不着医生，有病的人才用得着。我来本不是召义人，乃是召罪人」（2:17）。这不是说有人真的是「义人」，而是表明他的使命是向需要恩典的人伸出手。",
+        "en": "Jesus calls the tax collector Levi, who gets up and follows him (2:14). At Levi's house Jesus eats with many tax collectors and sinners (2:15). In that culture, sharing a table meant acceptance and closeness, so the scribes and Pharisees object (2:16). Jesus answers, \"It is not the healthy who need a doctor, but the sick. I have not come to call the righteous, but sinners\" (2:17). He does not say anyone is truly \"righteous\" on their own, but that his mission is to reach out to those who need grace."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "新布与新酒的比喻是什么意思？",
+        "en": "What do the new cloth and new wine mean?"
+      },
+      "answer": {
+        "zh": "有人问为什么耶稣的门徒不禁食（2:18）。耶稣先以新郎的比喻回答：新郎与他们同在的时候，客人不能禁食；将来新郎被取走，那时才禁食（2:19-20）。接着他说，没有人把新布补在旧衣服上，也没有人把新酒装在旧皮袋里（2:21-22）。这些比喻的意思是，耶稣所带来的是新的事物，不能被简单地塞进旧有的框架。至于「新郎被取走」，通常被理解为预示耶稣的受死。",
+        "en": "Asked why Jesus' disciples do not fast (2:18), Jesus first answers with the image of the bridegroom: while the bridegroom is with them the guests cannot fast, but the time will come when he is taken away, and then they will fast (2:19-20). He then says no one sews unshrunk cloth on an old garment or pours new wine into old wineskins (2:21-22). These images mean that what Jesus brings is new and cannot simply be fitted into old frameworks. \"The bridegroom is taken away\" is generally understood as foreshadowing Jesus' death."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "字词解释",
+        "en": "Word Study"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣提到大卫吃陈设饼，是在为违反律法辩护吗？",
+        "en": "Is Jesus' reference to David eating the bread of the Presence a defense of breaking the law?"
+      },
+      "answer": {
+        "zh": "门徒在安息日掐麦穗，法利赛人说这不可以（2:23-24）。耶稣引用大卫和随从饥饿时进入神的殿、吃了只有祭司才可以吃的陈设饼的事（2:25-26）。「亚比亚他作大祭司的时候」这一细节，在撒母耳记上 21:1-6 中提到的是亚希米勒，因此解经家对此有不同的解释，有人认为是指时期或亚比亚他家族。耶稣的重点是：人的需要有时比礼仪的规条更重要。他又说：「安息日是为人设立的，人不是为安息日设立的」，并宣告人子是安息日的主（2:27-28）。",
+        "en": "When the disciples pick grain on the Sabbath, the Pharisees say it is unlawful (2:23-24). Jesus cites David and his companions, hungry, entering God's house and eating the consecrated bread lawful only for priests (2:25-26). The detail \"during the high priesthood of Abiathar\" differs from 1 Samuel 21:1-6, which names Ahimelech, so interpreters explain it variously, for example as referring to a period or to Abiathar's family. Jesus' point is that human need can outweigh ritual regulation. He adds, \"The Sabbath was made for man, not man for the Sabbath,\" and declares the Son of Man Lord even of the Sabbath (2:27-28)."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "看见他们的信心",
+        "en": "Seeing their faith"
+      },
+      "note": {
+        "zh": "四个朋友不畏阻碍，把瘫子带到耶稣面前。他们的信心通过行动表现出来。",
+        "en": "Four friends overcome obstacles to bring the paralytic to Jesus. Their faith shows itself in action."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "我来是召罪人",
+        "en": "I have come to call sinners"
+      },
+      "note": {
+        "zh": "耶稣以医生作比喻，说明福音是给承认自己有需要的人的。",
+        "en": "Jesus uses the image of a doctor to show that the gospel is for those who recognize their need."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        27,
+        28
+      ],
+      "title": {
+        "zh": "人子是安息日的主",
+        "en": "Lord even of the Sabbath"
+      },
+      "note": {
+        "zh": "安息日是神给人的恩赐，而耶稣宣告自己拥有对它的最终权柄。",
+        "en": "The Sabbath is God's gift to people, and Jesus claims final authority over it."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "拆了房顶",
+      "note": {
+        "zh": "当时的巴勒斯坦房屋多为平顶，有外梯可上屋顶，屋顶由树枝和泥土铺成，可以拆开。",
+        "en": "Houses in Palestine often had flat roofs reached by an outside stair, made of branches and clay, which could be opened up."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "利未",
+      "note": {
+        "zh": "利未就是马太福音 9:9 中的马太，一般认为是同一个人。",
+        "en": "Levi is generally identified with Matthew in Matthew 9:9."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "皮袋",
+      "note": {
+        "zh": "古代用动物的皮做成装酒的袋子，新酒发酵会膨胀，旧皮袋已失去弹性，容易破裂。",
+        "en": "Ancient wineskins were made of animal hide; new wine ferments and expands, and old skins, having lost elasticity, would burst."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "那四个朋友没有因为人群挡路就放弃。想一想，有谁是你可以带到耶稣面前的？你愿意为他付出怎样的努力？",
+    "en": "The four friends did not give up because the crowd blocked the way. Is there someone you could bring to Jesus, and what effort would you be willing to make for them?"
+  }
+}

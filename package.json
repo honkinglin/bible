@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "node scripts/check_licenses.mjs",
-    "build": "tsc && vite build",
+    "prebuild": "node scripts/check_licenses.mjs && node scripts/validate_commentary.ts --quiet",
+    "build": "tsc && vite build && node scripts/prerender.ts",
     "preview": "vite preview",
+    "og-image": "node scripts/og/render.ts",
     "data": "python3 scripts/process_bible.py",
     "commentary:generate": "node scripts/generate_commentary.ts",
     "commentary:validate": "node scripts/validate_commentary.ts",
@@ -36,5 +37,8 @@
     "typescript": "~5.6.3",
     "vite": "^6.0.7",
     "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }

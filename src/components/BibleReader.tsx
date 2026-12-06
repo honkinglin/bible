@@ -10,6 +10,8 @@ import {
 } from 'lucide-react';
 import { BookMeta, ChapterData, ViewMode, FontSize, ThemeMode, TranslationMeta, verseText } from '../types/bible';
 import { ChapterCommentary } from '../types/commentary';
+import { TranslationCredits } from './TranslationCredits';
+import { navigate, PAGE_PATHS } from '../lib/router';
 
 interface BibleReaderProps {
   book: BookMeta;
@@ -301,7 +303,19 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
         </button>
       </div>
 
-      <TranslationCredits translations={shownTranslations} isZh={isZh} />
+      <footer className="mt-10 pt-4 border-t border-stone-200/50 text-[11px] leading-relaxed opacity-60 space-y-3">
+        <TranslationCredits translations={shownTranslations} isZh={isZh} />
+        <a
+          href={PAGE_PATHS.about}
+          onClick={(e) => {
+            e.preventDefault();
+            navigate(PAGE_PATHS.about);
+          }}
+          className="inline-block underline hover:opacity-100"
+        >
+          {isZh ? '关于本站 · 我们如何撰写解经' : 'About this site · How our notes are written'}
+        </a>
+      </footer>
     </div>
   );
 };
@@ -332,31 +346,3 @@ const MissingVerse: React.FC<{ isZh: boolean; merged?: boolean }> = ({ isZh, mer
   </span>
 );
 
-/** 本页所用译本的出处与授权（CC BY-SA 等授权要求必须显示） */
-const TranslationCredits: React.FC<{ translations: TranslationMeta[]; isZh: boolean }> = ({ translations, isZh }) => (
-  <footer className="mt-10 pt-4 border-t border-stone-200/50 space-y-3 text-[11px] leading-relaxed opacity-60">
-    {translations.map((t) => (
-      <div key={t.id}>
-        <div className="font-medium">
-          {isZh ? t.nameZh : t.nameEn}（{t.short}）·{' '}
-          {t.licenseUrl ? (
-            <a href={t.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline hover:opacity-100">
-              {t.license}
-            </a>
-          ) : (
-            t.license === 'Public Domain' ? (isZh ? '公有领域' : 'Public Domain') : t.license
-          )}
-          {t.sourceUrl && (
-            <>
-              {' · '}
-              <a href={t.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:opacity-100">
-                {isZh ? '来源' : 'Source'}
-              </a>
-            </>
-          )}
-        </div>
-        {t.notice?.map((line, i) => <div key={i}>{line}</div>)}
-      </div>
-    ))}
-  </footer>
-);

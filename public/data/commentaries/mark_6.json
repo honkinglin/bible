@@ -1,0 +1,195 @@
+{
+  "bookId": "mark",
+  "chapter": 6,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马可福音 第 6 章：被拒绝的先知与喂饱五千人",
+    "en": "Mark 6: A Rejected Prophet and the Feeding of the Five Thousand"
+  },
+  "subtitle": {
+    "zh": "拿撒勒人不信，差遣十二门徒，施洗约翰殉道，耶稣喂饱五千人并海上行走。",
+    "en": "Unbelief in Nazareth, the Twelve sent out, John the Baptist's death, the feeding of the five thousand, and Jesus walking on the sea."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "耶稣回到家乡，在会堂里教导，乡亲们惊讶，却因为认识他是木匠、是马利亚的儿子而绊倒。耶稣说：「先知在自己的家乡……没有不被人尊敬的。」他就在那里不得行什么异能，并且诧异他们的不信。随后耶稣差遣十二门徒两个两个地出去，授权柄制伏污鬼。希律听见耶稣的名声，以为是他所杀的约翰复活了；经文接着回述约翰因指责希律娶了兄弟的妻子，被囚禁，最后在希律生日宴会上被斩首。使徒回来汇报后，耶稣带他们到旷野休息，但众人跟了来。耶稣怜悯他们，如同羊没有牧人，就教导他们，又用五个饼两条鱼喂饱五千男人，剩下的装满了十二个篮子。夜里，门徒在海上摇橹艰难，耶稣在海面上走向他们，说：「放心，是我，不要怕！」他们心里还是十分惊奇，因为他们还不明白那些饼的事，心里愚顽。",
+    "en": "Jesus returns to his hometown and teaches in the synagogue. The people are astonished, but they take offense because they know him as the carpenter, the son of Mary. Jesus says, \"A prophet is not without honor except in his hometown,\" and he can do no miracles there except heal a few sick, and he marvels at their unbelief. He then sends the Twelve out two by two with authority over unclean spirits. Herod hears of Jesus and thinks John, whom he beheaded, has risen; the text recounts how John, imprisoned for rebuking Herod over Herodias, is beheaded at Herod's birthday banquet. After the apostles return, Jesus takes them to a solitary place to rest, but the crowds run ahead. He has compassion on them as sheep without a shepherd and teaches them, then feeds five thousand men with five loaves and two fish, with twelve baskets left over. That night the disciples strain at the oars, and Jesus comes to them walking on the sea: \"Take courage! It is I. Do not be afraid.\" They are utterly astounded, for they had not understood about the loaves; their hearts were hardened."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「他在那里不得行什么异能」是说耶稣的能力有限吗？",
+        "en": "Does \"He could not perform any miracles there\" mean Jesus' power was limited?"
+      },
+      "answer": {
+        "zh": "经文说耶稣「不得行什么异能，不过按手在几个病人身上医治他们」（6:5），接着说他诧异他们的不信（6:6）。这里的重点不是耶稣的能力不足，而是不信的态度使这里没有出现像别处那样的神迹。乡亲们因为熟悉他，说「这不是那木匠吗」（6:3），就被绊倒了。许多解经者认为，耶稣的神迹往往与人的信心相连，而不是强迫人相信。",
+        "en": "The text says Jesus \"could not perform any miracles there, except to lay His hands on a few of the sick and heal them\" (6:5), and then that he was amazed at their unbelief (6:6). The point is not a lack of power but that unbelief meant the miracles seen elsewhere did not occur here. His neighbors, familiar with him, said \"Isn't this the carpenter?\" (6:3) and took offense. Many interpreters see Jesus' miracles as often connected with faith rather than compelling belief."
+      },
+      "relatedVerses": [
+        3,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣的「弟兄姐妹」是谁？",
+        "en": "Who are Jesus' \"brothers and sisters\"?"
+      },
+      "answer": {
+        "zh": "乡亲们说：「他不是马利亚的儿子，雅各、约西、犹大、西门的哥哥吗？他的妹妹们不也是在我们这里吗？」（6:3）基督教内部对这些「弟兄」有不同的理解：许多新教徒认为他们是马利亚后来所生的亲弟妹；东正教传统中有人认为是约瑟前妻的孩子；天主教传统则常解释为近亲。经文本身没有进一步说明，所以这是一个各传统理解不同的问题。",
+        "en": "The villagers say, \"Isn't this the carpenter, the son of Mary and the brother of James, Joses, Judas, and Simon? Aren't His sisters here with us?\" (6:3). Christian traditions understand these \"brothers\" differently: many Protestants take them to be Mary's later children; some Orthodox traditions see them as Joseph's children from an earlier marriage; Catholic tradition often reads them as close relatives. The text itself does not explain further, so this is a question on which traditions differ."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么马可在这里插入施洗约翰的死？",
+        "en": "Why does Mark insert the death of John the Baptist here?"
+      },
+      "answer": {
+        "zh": "门徒被差出去传悔改的道（6:12），希律听到耶稣的名声（6:14），马可就回述约翰的结局（6:17-29）。约翰因为说「你娶你兄弟的妻子是不可的」（6:18）被囚禁，希律敬畏他，也乐意听他的话（6:20），却因为在宴会上的誓言和客人的缘故，下令把他斩首（6:26-27）。这段记载提醒读者，传讲神的话语有代价，也预示耶稣自己将要面对的结局：一位软弱而害怕人的掌权者，处死了义人。",
+        "en": "As the disciples go out preaching repentance (6:12) and Herod hears of Jesus' fame (6:14), Mark flashes back to John's end (6:17-29). John was imprisoned for saying, \"It is not lawful for you to have your brother's wife\" (6:18). Herod feared John and listened to him gladly (6:20), yet because of his oaths and his guests he ordered the beheading (6:26-27). The account reminds readers that speaking God's word can be costly and foreshadows Jesus' own fate: a weak ruler who fears people puts a righteous man to death."
+      },
+      "relatedVerses": [
+        12,
+        14,
+        18,
+        20,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "喂饱五千人这个神迹想说明什么？",
+        "en": "What does the feeding of the five thousand show?"
+      },
+      "answer": {
+        "zh": "耶稣看见众人如同羊没有牧人，就怜悯他们，教导他们（6:34）。当门徒说要打发众人去买吃的，耶稣却说：「你们给他们吃吧」（6:37）。他拿着五个饼两条鱼，望着天祝福，擘开，递给门徒摆在众人面前（6:41），众人都吃饱了，剩下的装满了十二个篮子（6:42-43）。许多人认为这个故事暗示了旧约中神在旷野供应以色列人，也预示了耶稣是真牧者。门徒后来仍然不明白（6:52），说明他们还没有看见这个神迹所指向的是谁。",
+        "en": "Jesus sees the crowd as sheep without a shepherd, has compassion, and teaches them (6:34). When the disciples want to send the people to buy food, Jesus says, \"You give them something to eat\" (6:37). He takes five loaves and two fish, looks up to heaven, blesses and breaks them, and gives them to the disciples to set before the people (6:41); all eat and are satisfied, with twelve baskets left (6:42-43). Many see an echo of God's provision for Israel in the wilderness and a sign that Jesus is the true shepherd. The disciples still do not understand (6:52), showing they have not yet seen whom the sign points to."
+      },
+      "relatedVerses": [
+        34,
+        37,
+        41,
+        42,
+        43,
+        52
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        34
+      ],
+      "title": {
+        "zh": "好像羊没有牧人",
+        "en": "Like sheep without a shepherd"
+      },
+      "note": {
+        "zh": "耶稣没有因为被打扰了休息而生气，他的反应是怜悯，并且先教导他们。",
+        "en": "Jesus is not annoyed at the interrupted rest; his response is compassion, and he first teaches them."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        37
+      ],
+      "title": {
+        "zh": "你们给他们吃吧",
+        "en": "You give them something to eat"
+      },
+      "note": {
+        "zh": "耶稣把需要交给门徒，也叫他们把手中有限的东西拿出来。",
+        "en": "Jesus hands the need to the disciples and asks them to bring what little they have."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        50
+      ],
+      "title": {
+        "zh": "放心，是我，不要怕",
+        "en": "Take courage! It is I"
+      },
+      "note": {
+        "zh": "在逆风的夜里，耶稣的话是以自己的临在安慰门徒。",
+        "en": "In a night of contrary wind, Jesus comforts his disciples with his own presence."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "绊倒",
+      "note": {
+        "zh": "「绊倒」（BSB 作 took offense）指因为不能接受而跌倒，也出现在耶稣关于不信的其他教导中。",
+        "en": "\"Took offense\" (literally \"stumbled\") means being tripped up by something unacceptable."
+      }
+    },
+    {
+      "verse": 48,
+      "word": "夜里四更",
+      "note": {
+        "zh": "「四更」大约是凌晨三点到六点，也就是门徒整夜摇橹之后。",
+        "en": "The \"fourth watch\" is roughly 3 to 6 a.m., after the disciples had rowed through the night."
+      }
+    },
+    {
+      "verse": 52,
+      "word": "心里愚顽",
+      "note": {
+        "zh": "「愚顽」指心里刚硬、不能领悟，马可在门徒身上多次用到这类词。",
+        "en": "\"Hardened\" describes a heart that fails to perceive; Mark applies such language to the disciples more than once."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你手里或许只有「五个饼两条鱼」。今天把你有的那一点，交给耶稣，不必等到自己觉得够用。",
+    "en": "You may have only \"five loaves and two fish.\" Today, give what little you have to Jesus without waiting until it feels like enough."
+  }
+}

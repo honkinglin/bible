@@ -1,0 +1,37 @@
+<!doctype html>
+<!-- 分享卡片（1200×630）。改完运行 npm run og-image 重新生成 public/og.png -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Noto+Serif+SC:wght@400;700&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: radial-gradient(ellipse at 78% 18%, #fff6e0 0%, #f7f3ec 45%, #efe6d8 100%);
+    font-family: "Noto Serif SC", serif; color: #382f24;
+    display: flex; flex-direction: column; justify-content: center; padding: 0 96px; box-sizing: border-box;
+    position: relative;
+  }
+  .glow { position: absolute; right: 120px; top: 90px; width: 180px; height: 180px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,214,140,.85) 0%, rgba(255,214,140,0) 70%); }
+  .mark { position: absolute; right: 168px; top: 138px; width: 84px; height: 84px; }
+  .brand { display: flex; align-items: baseline; gap: 24px; }
+  h1 { font-size: 104px; font-weight: 700; margin: 0; letter-spacing: 6px; }
+  .en { font-family: "Cinzel", serif; font-size: 40px; color: #a34832; letter-spacing: 3px; }
+  .tag { font-size: 34px; margin: 22px 0 56px; color: #5b4c3b; }
+  .verse { border-left: 6px solid #a34832; padding-left: 28px; font-size: 30px; line-height: 1.6; color: #4a3d2f; }
+  .verse small { display: block; font-size: 22px; opacity: .7; margin-top: 6px; font-style: italic; font-family: Georgia, serif; }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="#a34832" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+  </svg>
+  <div class="brand"><h1>圣经微光</h1><span class="en">Bible Insights</span></div>
+  <div class="tag">中英双语读经 · 逐章解经 · 读者常见问题</div>
+  <div class="verse">你的话是我脚前的灯，是我路上的光。（诗篇 119:105）
+    <small>Your word is a lamp to my feet and a light to my path. — Psalm 119:105</small>
+  </div>
+</body>
+</html>

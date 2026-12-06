@@ -152,11 +152,23 @@ export function readCommentary(bookId: string, chapter: number): CommentaryFile 
 
 export function listCommentaryFiles(): { bookId: string; chapter: number; path: string }[] {
   if (!existsSync(COMMENTARY_DIR)) return [];
+  const order = new Map(loadBooks().map((b) => [b.id, b.order]));
   return readdirSync(COMMENTARY_DIR)
     .map((name) => name.match(/^([a-z0-9]+)_(\d+)\.json$/))
-    .filter((m): m is RegExpMatchArray => !!m)
+    .filter((m): m is RegExpMatchArray => !!m && order.has(m[1]))
     .map((m) => ({ bookId: m[1], chapter: Number(m[2]), path: `${COMMENTARY_DIR}/${m[0]}` }))
-    .sort((a, b) => getBook(a.bookId).order - getBook(b.bookId).order || a.chapter - b.chapter);
+    .sort((a, b) => order.get(a.bookId)! - order.get(b.bookId)! || a.chapter - b.chapter);
+}
+
+/** 解经目录里命名不规范、或书卷 id 不存在的文件（网站读不到它们，多半是写错了） */
+export function listStrayCommentaryFiles(): string[] {
+  if (!existsSync(COMMENTARY_DIR)) return [];
+  const ids = new Set(loadBooks().map((b) => b.id));
+  return readdirSync(COMMENTARY_DIR).filter((name) => {
+    if (name === 'index.json' || name.startsWith('.')) return false;
+    const m = name.match(/^([a-z0-9]+)_(\d+)\.json$/);
+    return !m || !ids.has(m[1]);
+  });
 }
 
 /** 解经原则全文（去掉开头写给维护者的 > 引用说明，那部分不需要发给 AI） */

@@ -1,0 +1,192 @@
+{
+  "bookId": "matthew",
+  "chapter": 20,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 20 章：葡萄园的工人与服事的大者",
+    "en": "Matthew 20: The Vineyard Workers and the Greatness of Serving"
+  },
+  "subtitle": {
+    "zh": "神的恩典不按劳取酬；在天国里，为大的要作仆人。",
+    "en": "God's grace is not wages for work; in the kingdom, the great must be servants."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "耶稣讲了一个葡萄园主雇工的比喻：他一早、第三、第六、第九、第十一时辰分别雇人，到了傍晚，每个人都得了一个银币。早上来的人抱怨，园主说：我并没有亏负你，我愿意给后来的和给你一样，难道因为我善良，你就红眼吗？耶稣再次预告自己的受难与复活。西庇太的两个儿子的母亲来求，让她的儿子在天国里坐在耶稣左右，耶稣问他们能不能喝他要喝的杯，并对门徒说：谁愿为首，就必作你们的仆人；人子来也不是要受人服事，乃是要服事人，并且要舍命作多人的赎价。最后，耶稣在耶利哥医治了两个瞎子。",
+    "en": "Jesus tells a parable about a vineyard owner who hires workers early in the morning and again at the third, sixth, ninth and eleventh hours; in the evening everyone receives a denarius. The early workers grumble, and the owner replies that he has not wronged them, and asks whether they are envious because he is generous. Jesus again predicts his suffering and resurrection. The mother of Zebedee's sons asks that her sons sit at his right and left in the kingdom; Jesus asks whether they can drink the cup he will drink, and tells the disciples that whoever wants to be great must be a servant, for the Son of Man came not to be served but to serve and to give his life as a ransom for many. Finally, at Jericho, Jesus heals two blind men."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "葡萄园工人的比喻在说什么？",
+        "en": "What is the parable of the vineyard workers saying?"
+      },
+      "answer": {
+        "zh": "这个比喻紧接着耶稣说「在前的将要在后，在后的将要在前」（马太福音 19:30），并以同样的话作结（20:16）。园主一早与工人讲定一个银币（20:2），后来的人只工作了一小时，却得到同样的工钱（20:9），早来的人就抱怨（20:11-12）。园主回答：我没有亏负你，我愿意给后来的和给你一样（20:13-14）。比喻的重点在于神恩典的慷慨，天国不是按照人的功劳来衡量，也提醒我们不要因别人蒙恩而嫉妒。",
+        "en": "This parable follows Jesus' saying that the first will be last and the last first (Matthew 19:30), and ends with the same words (20:16). The owner agrees with the first workers on a denarius (20:2); those hired last worked only an hour yet receive the same pay (20:9), and the early workers grumble (20:11-12). The owner answers that he has done no wrong and wishes to give the last the same as the first (20:13-14). The point is the generosity of God's grace: the kingdom is not measured by merit, and we should not be envious when others receive mercy."
+      },
+      "relatedVerses": [
+        2,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「你们能喝我所要喝的杯吗？」是什么意思？",
+        "en": "What does \"Can you drink the cup I am going to drink?\" mean?"
+      },
+      "answer": {
+        "zh": "西庇太儿子的母亲求耶稣让儿子坐在他的左右（20:21）。耶稣说：你们不知道所求的，你们能喝我将要喝的杯吗？（20:22）在圣经中，「杯」常用来比喻命运或所要经历的苦难。这里的杯与耶稣即将受的苦有关，紧接在他预告被钉十字架（20:19）之后。两兄弟说「我们能」，耶稣说他们会喝他的杯，但左右的座位不是他所能赐的，是为那预备好的人预备的（20:23）。",
+        "en": "The mother of Zebedee's sons asks for her sons to sit at Jesus' right and left (20:21). Jesus says they do not know what they ask and asks whether they can drink the cup he is going to drink (20:22). In Scripture a \"cup\" often symbolizes one's portion or suffering. Here it relates to the suffering he is about to undergo, right after his prediction of crucifixion (20:19). They say \"We can,\" and Jesus says they will drink his cup, but the seats at his right and left are not his to grant; they belong to those for whom the Father has prepared them (20:23)."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "字词解释",
+        "en": "Word Study"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「作多人的赎价」是什么意思？",
+        "en": "What does \"a ransom for many\" mean?"
+      },
+      "answer": {
+        "zh": "耶稣说，人子来不是要受人服事，而是要服事人，并且要舍命，作多人的赎价（20:28）。「赎价」原指为释放奴隶或俘虏所付的代价。这是福音书中较少明确说明耶稣之死意义的经文之一，一般理解为：耶稣的死是替代性的，为了使人得释放。基督徒对赎罪的具体理论有不同的看法，但都认同耶稣的死是出于服事的爱。",
+        "en": "Jesus says the Son of Man came not to be served but to serve and to give his life as a ransom for many (20:28). \"Ransom\" originally meant the price paid to free a slave or captive. This is one of the few passages in the Gospels that explicitly explains the meaning of his death, generally understood as a death on behalf of others to set them free. Christians hold different theories of the atonement, but all agree his death flows from serving love."
+      },
+      "relatedVerses": [
+        28
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么这里有两个瞎子，而别的福音书只有一个？",
+        "en": "Why two blind men here when other Gospels mention one?"
+      },
+      "answer": {
+        "zh": "马太记载在耶利哥有两个瞎子（20:30），而马可福音 10:46 只提到巴底买一人。常见的解释是，马可只提到比较知名的那一位，而马太提到了两人，两种记载并不矛盾，因为「有一个」并不排除还有另一个。无论如何，两个人都喊着「大卫的子孙」求怜悯（20:30-31），耶稣动了慈心，使他们得了看见（20:34）。",
+        "en": "Matthew records two blind men at Jericho (20:30), while Mark 10:46 mentions only Bartimaeus. A common explanation is that Mark names the better-known one while Matthew mentions both; mentioning one does not exclude another. Either way, both cry out to the Son of David for mercy (20:30-31), and Jesus, moved with compassion, restores their sight (20:34)."
+      },
+      "relatedVerses": [
+        29,
+        30,
+        31,
+        34
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "因我作好人，你就红眼吗？",
+        "en": "Are you envious because I am generous?"
+      },
+      "note": {
+        "zh": "园主的问话直指人心。我们常以公平的名义，其实是在比较。神的恩典不是我们的竞争对象。",
+        "en": "The owner's question goes to the heart. We often appeal to fairness when we are really comparing. God's grace is not something we compete for."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "谁愿为大，就当作仆人",
+        "en": "Whoever wants to be great must serve"
+      },
+      "note": {
+        "zh": "耶稣把世上的权力模式倒转过来，并以自己为榜样：他来是为了服事，并为人舍命。",
+        "en": "Jesus inverts worldly patterns of power and points to himself as the example: he came to serve and to give his life."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        32,
+        33,
+        34
+      ],
+      "title": {
+        "zh": "你们要我为你们做什么？",
+        "en": "What do you want Me to do for you?"
+      },
+      "note": {
+        "zh": "同样的问话，耶稣问了西庇太的儿子（20:21），也问了瞎子。前者求座位，后者求看见，两种请求形成了对比。",
+        "en": "Jesus asks a similar question of Zebedee's sons (20:21) and of the blind men. One group asks for seats, the other for sight, a telling contrast."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "一个银币",
+      "note": {
+        "zh": "「银币」是当时一天的普通工资。",
+        "en": "A denarius was the standard daily wage at the time."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "第三时",
+      "note": {
+        "zh": "按犹太人的算法，第三时约为上午九点，第六时为中午，第九时为下午三点，第十一时约为下午五点。",
+        "en": "By Jewish reckoning, the third hour is about 9 a.m., the sixth noon, the ninth 3 p.m., and the eleventh about 5 p.m."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "下次看到别人得到了意外的恩典，试着为他高兴，而不是计较。也想一想：我今天可以在哪里去服事别人，而不是被服事？",
+    "en": "Next time you see someone receive unexpected grace, try rejoicing rather than comparing. And ask where you can serve today rather than be served."
+  }
+}

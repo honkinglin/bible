@@ -1,0 +1,190 @@
+{
+  "bookId": "matthew",
+  "chapter": 19,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 19 章：婚姻、孩子与富有的少年人",
+    "en": "Matthew 19: Marriage, Children, and the Rich Young Man"
+  },
+  "subtitle": {
+    "zh": "耶稣回到创造的起初论婚姻，欢迎孩子，并向富有的少年人提出跟从的呼召。",
+    "en": "Jesus returns to creation to teach on marriage, welcomes children, and calls a rich young man to follow him."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "耶稣离开加利利来到约旦河外的犹太地区，法利赛人来试探他：人可以因任何缘故休妻吗？耶稣引用创世记，说神起初造人为男为女，二人成为一体，所以神配合的人不可分开。他还说，摩西允许休妻是因为人心硬，除了淫乱的缘故，休妻另娶就是犯奸淫。接着，有人带孩子来求耶稣为他们按手祝福，耶稣说天国正是属于这样的人。一位富有的少年人来问怎样才能得永生，耶稣请他变卖所有、周济穷人、来跟从他，他却忧愁地走了。耶稣于是说，富人进神的国比骆驼穿过针的眼还难，但在神凡事都能。彼得问门徒撇下一切的人会得什么，耶稣应许了赏赐，并说：在前的将要在后，在后的将要在前。",
+    "en": "Jesus leaves Galilee for Judea beyond the Jordan, and some Pharisees test him: may a man divorce his wife for any reason? Jesus cites Genesis: from the beginning God made them male and female and the two become one flesh, so what God has joined let no one separate. He adds that Moses permitted divorce because of hardness of heart, and that whoever divorces except for sexual immorality and marries another commits adultery. Children are then brought for him to bless, and he says the kingdom belongs to such as these. A rich young man asks how to obtain eternal life; Jesus tells him to sell his possessions, give to the poor and follow him, and the man goes away sorrowful. Jesus says it is harder for a rich man to enter the kingdom than for a camel to go through a needle's eye, but with God all things are possible. When Peter asks what the disciples will receive, Jesus promises reward and says the first will be last and the last first."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣怎样回答离婚的问题？",
+        "en": "How does Jesus answer the question about divorce?"
+      },
+      "answer": {
+        "zh": "法利赛人问：人可以因任何缘故休妻吗？（19:3）耶稣没有先谈律法的条文，而是回到创造：神起初造人为男为女，二人成为一体，所以神所配合的，人不可分开（19:4-6）。当对方提到摩西的休书时，耶稣说，那是因为你们的心硬，起初并不是这样（19:7-8）。他又说，除了淫乱的缘故，休妻另娶的就是犯奸淫（19:9）。这段经文中「淫乱的缘故」的含义，以及再婚问题，在教会历史中不同传统有不同理解，我们应当谨慎，并以牧养的态度对待受过伤害的人。",
+        "en": "The Pharisees ask whether a man may divorce his wife for any reason (19:3). Jesus does not begin with the legal text but returns to creation: God made them male and female, the two become one flesh, and what God has joined, let no one separate (19:4-6). When they cite Moses' certificate of divorce, he says it was because of hardness of heart and was not so from the beginning (19:7-8). He adds that whoever divorces except for sexual immorality and marries another commits adultery (19:9). The meaning of the exception and the question of remarriage have been understood differently across church traditions, so we should be careful and treat those who have been wounded pastorally."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「有些人是为天国的缘故自己阉割的」是什么意思？",
+        "en": "What does it mean that some \"live like eunuchs for the sake of the kingdom\"?"
+      },
+      "answer": {
+        "zh": "门徒听了耶稣的话，说这样不如不娶（19:10）。耶稣回答说，不是人人都能领受这话，只有赐给谁，谁才能领受（19:11）。他列出三种太监：生来如此的，被人阉的，以及为天国的缘故自己守独身的（19:12）。多数解经家认为最后一种是一种比喻，指为天国的事奉而选择不结婚，而不是字面上的身体伤害。耶稣把独身与婚姻都当作可以事奉神的恩赐。",
+        "en": "The disciples respond that it is better not to marry (19:10). Jesus says not everyone can accept this word, only those to whom it is given (19:11). He lists three kinds of eunuchs: those born so, those made so by others, and those who live as eunuchs for the sake of the kingdom (19:12). Most interpreters take the last as figurative: choosing not to marry for the sake of serving the kingdom, not literal bodily harm. Jesus treats both singleness and marriage as gifts through which God may be served."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣为什么对少年人说「为什么称我是良善的」？",
+        "en": "Why does Jesus say to the young man, \"Why do you ask Me about what is good?\""
+      },
+      "answer": {
+        "zh": "少年人问：我该做什么善事，才能得永生？（19:16）耶稣回答说：为什么问我什么是善？只有一位是善的（19:17）。这并不是否认自己是良善的，而是引导对方想一想「善」的标准在于神。耶稣先请他遵守诫命，他说都遵守了（19:20）。耶稣的最后一个要求是变卖所有，来跟从（19:21）。这直接指向了他心里最放不下的事。他听了就忧愁地走了，因为他的产业很多（19:22）。",
+        "en": "The young man asks what good thing he must do to have eternal life (19:16). Jesus replies, \"Why do you ask Me about what is good? There is only One who is good\" (19:17). This is not a denial of his own goodness but leads the man to consider that the standard of goodness is God. Jesus first points him to the commandments, and he says he has kept them (19:20). Jesus' final demand, to sell his possessions and follow him (19:21), touches what the man cannot let go. He goes away sorrowful, because he had great wealth (19:22)."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「骆驼穿过针眼」是指耶路撒冷的一个小门吗？",
+        "en": "Is \"a camel through the eye of a needle\" about a small gate in Jerusalem?"
+      },
+      "answer": {
+        "zh": "耶稣说，骆驼穿过针的眼，比财主进神的国还容易（19:24）。流传的说法认为「针眼」是耶路撒冷的一个小门，但这个说法缺乏可靠的早期证据，多数学者认为这就是一种夸张的修辞，形容人几乎不可能。门徒的反应「这样谁能得救呢？」（19:25）也说明他们理解为极其困难。耶稣的回答是：在人是不能的，在神凡事都能（19:26）。",
+        "en": "Jesus says it is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God (19:24). A popular explanation holds that \"the needle's eye\" was a small gate in Jerusalem, but there is no reliable early evidence for it, and most scholars take it as hyperbole for something virtually impossible. The disciples' reaction, \"Who then can be saved?\" (19:25), shows they understood it as extremely hard. Jesus answers, \"With man this is impossible, but with God all things are possible\" (19:26)."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "字词解释",
+        "en": "Word Study"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "神所配合的，人不可分开",
+        "en": "What God has joined"
+      },
+      "note": {
+        "zh": "耶稣将婚姻的根基放在创造里，而不是人的方便上，强调婚姻是神所设立的合一关系。",
+        "en": "Jesus grounds marriage in creation, not human convenience, stressing that it is a union established by God."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "让小孩子到我这里来",
+        "en": "Let the little children come"
+      },
+      "note": {
+        "zh": "门徒责备带孩子来的人，耶稣却欢迎他们，并说天国是属于这样的人的。",
+        "en": "The disciples rebuke those bringing the children, but Jesus welcomes them and says the kingdom belongs to such as these."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        26
+      ],
+      "title": {
+        "zh": "在神凡事都能",
+        "en": "With God all things are possible"
+      },
+      "note": {
+        "zh": "得救不是靠人的努力，而是神的恩典。这是对少年人故事的回应，也是对每个人的安慰。",
+        "en": "Salvation is not by human effort but by God's grace. This answers the young man's story and comforts everyone."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "约旦河外",
+      "note": {
+        "zh": "指约旦河东岸的地区，耶稣向耶路撒冷前行的路上。",
+        "en": "The region east of the Jordan, on Jesus' way toward Jerusalem."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "万物更新",
+      "note": {
+        "zh": "「万物更新」指末世神更新一切的时候，具体的所指，解经家看法不一。",
+        "en": "\"The renewal of all things\" refers to the end-time when God makes everything new; interpreters differ on the details."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "少年人带着忧愁离开，因为他放不下财产。每个人心里也许都有一样不愿交给耶稣的东西。愿我们诚实面对，并求神使「不可能」成为可能。",
+    "en": "The young man left sorrowful because he could not let go of his wealth. Each of us may have something we are unwilling to hand to Jesus. May we face it honestly and ask God to make the impossible possible."
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "bookId": "matthew",
+  "chapter": 23,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 23 章：祸哉，假冒为善的人",
+    "en": "Matthew 23: Woe to You, Hypocrites"
+  },
+  "subtitle": {
+    "zh": "耶稣对文士和法利赛人的严厉责备，以及为耶路撒冷发出的哀叹。",
+    "en": "Jesus' severe rebuke of the scribes and Pharisees, and his lament over Jerusalem."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "耶稣对群众和门徒说话，先承认文士和法利赛人坐在摩西的位上，所以他们照着律法所教导的可以遵行，但不要效法他们的行为，因为他们说而不做。他们把沉重的担子加在人身上，自己却不肯用一个指头动一下，做事都是为了叫人看见。耶稣教导门徒不要追求称呼和地位，因为大的要作仆人。接着，他连续宣告几个「祸哉」，指出他们关闭天国的门、轻重不分、只洗杯盘的外面、像粉饰的坟墓，又修造先知的坟墓却继承了杀害先知者的罪。最后，耶稣为耶路撒冷哀叹：他多次想聚集她的儿女，如母鸡聚集小鸡在翅膀底下，只是她不愿意。",
+    "en": "Jesus speaks to the crowds and his disciples, first acknowledging that the scribes and Pharisees sit in Moses' seat, so what they teach from the law may be practiced, but their conduct should not be imitated because they do not practice what they preach. They tie heavy loads on people but will not lift a finger, and do everything to be seen. Jesus tells his disciples not to seek titles and status, for the greatest must be a servant. He then pronounces a series of woes: they shut the kingdom in people's faces, neglect justice, mercy and faithfulness, clean only the outside of cups, are like whitewashed tombs, and build tombs for the prophets while sharing in the spirit of those who killed them. He ends by lamenting over Jerusalem: how often he has longed to gather her children as a hen gathers her chicks, but she was unwilling."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣是在反对犹太人或法利赛派本身吗？",
+        "en": "Is Jesus opposing Jews or Pharisaism as such?"
+      },
+      "answer": {
+        "zh": "不是。耶稣开头就说，文士和法利赛人坐在摩西的位上，所以他们对你们所说的，你们都要谨守遵行（23:2-3）。他批评的是言行不一、爱慕虚荣和忽略公义、怜悯、信实的人（23:3-7）。他自己是犹太人，这样的严厉责备也类似旧约先知对自己民族领袖的警告。因此，这段经文不应被用来攻击犹太人这个群体，而应作为对一切宗教领袖和每一位信徒的自我省察。",
+        "en": "No. Jesus begins by saying the scribes and Pharisees sit in Moses' seat, so what they tell you to do you should practice (23:2-3). His criticism is of hypocrisy, vanity and neglect of justice, mercy and faithfulness (23:3-7). Jesus was himself Jewish, and such sharp rebukes resemble the Old Testament prophets' warnings to their own leaders. This chapter must therefore not be used to attack Jewish people as a group; it is a call to self-examination for religious leaders and every believer."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「不要称呼人为拉比、父、师」是不是不能用这些称呼？",
+        "en": "Does \"call no one Rabbi, father, or instructor\" forbid those titles?"
+      },
+      "answer": {
+        "zh": "耶稣说不要被称为拉比，因为你们只有一位师傅，你们都是弟兄（23:8）；不要称呼地上的人为父，因为只有一位父，就是在天上的（23:9）；也不要被称为师尊，因为只有一位师尊，就是基督（23:10）。上下文的重点是反对追求头衔和地位，以致遮盖了对神和基督的依靠（23:6-7, 11-12）。有些人据此主张完全不用这些称呼，更多的解经家认为重点在于态度：不要把人的称呼放在神之上。",
+        "en": "Jesus says not to be called Rabbi, for you have one Teacher and are all brothers (23:8); not to call anyone on earth father, for you have one Father in heaven (23:9); and not to be called instructors, for you have one Instructor, the Christ (23:10). The context opposes seeking titles and status that obscure dependence on God and Christ (23:6-7, 11-12). Some take it as forbidding the titles altogether; many interpreters stress the attitude: do not set human titles above God."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「滤出蠓虫，吞下骆驼」是什么意思？",
+        "en": "What does \"straining out a gnat but swallowing a camel\" mean?"
+      },
+      "answer": {
+        "zh": "耶稣指责他们缴纳薄荷、茴香、孜然的十一奉献，却忽略了律法中更重要的公义、怜悯和信实（本章中「祸哉」之一）。他说「你们这些瞎眼的领路人，蠓虫就滤出来，骆驼倒吞下去」。这是一种夸张的比喻：在小事上斤斤计较，在大事上却完全忽略。耶稣并没有否定十一奉献，他说这些也不可不行，但更重要的是公义、怜悯、信实。",
+        "en": "Jesus rebukes them for tithing mint, dill and cumin while neglecting the weightier matters of the law, justice, mercy and faithfulness. He says, \"You strain out a gnat but swallow a camel.\" This is hyperbole: being scrupulous about small things while ignoring great ones. Jesus does not reject tithing; he says the former should not be neglected, but justice, mercy and faithfulness matter more."
+      },
+      "relatedVerses": [
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "字词解释",
+        "en": "Word Study"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「粉饰的坟墓」是什么意思？",
+        "en": "What are \"whitewashed tombs\"?"
+      },
+      "answer": {
+        "zh": "耶稣把他们比作粉饰的坟墓：外面好看，里面却满了死人的骨头和一切的污秽（23:26）。在犹太人的习俗中，坟墓会被刷白，使人不致不小心碰到而在礼仪上不洁净。这个比喻的意思是，外表看似正义，里面却是虚假和不法（23:27）。这与前面「洗杯盘的外面」的比喻相呼应：真正的洁净，从里面开始（23:24-25）。",
+        "en": "Jesus compares them to whitewashed tombs: beautiful outside, but inside full of dead men's bones and every impurity (23:26). Jewish custom whitewashed tombs so people would not touch them accidentally and become ritually unclean. The image means outward righteousness covering inward hypocrisy and wickedness (23:27). It echoes the earlier image of cleaning the outside of cups and dishes: true cleanness begins inside (23:24-25)."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "为大的，要作仆人",
+        "en": "The greatest shall be a servant"
+      },
+      "note": {
+        "zh": "耶稣把整章对虚荣的批评总结为一个原则：自高的必降为卑，自卑的必升为高。",
+        "en": "Jesus summarizes the chapter's critique of vanity in a principle: whoever exalts himself will be humbled, and whoever humbles himself will be exalted."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        22
+      ],
+      "title": {
+        "zh": "公义、怜悯、信实",
+        "en": "Justice, mercy, faithfulness"
+      },
+      "note": {
+        "zh": "这三样是律法中「更重」的事。信仰的外在实践不应取代这些核心。",
+        "en": "These are the \"weightier\" matters of the law. Outward religious practice must not replace them."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        36,
+        37,
+        38
+      ],
+      "title": {
+        "zh": "如母鸡聚集小鸡",
+        "en": "As a hen gathers her chicks"
+      },
+      "note": {
+        "zh": "严厉的「祸哉」之后，是耶稣为耶路撒冷发出的哀叹，表明他的责备背后是深切的爱与渴望。",
+        "en": "After the stern woes comes Jesus' lament over Jerusalem, showing deep love and longing behind his rebuke."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "经文匣",
+      "note": {
+        "zh": "犹太人将律法经文装在小匣中，系在额上和手臂上；耶稣批评的是为了让人看见而把它们加宽加大。",
+        "en": "Jews bound small boxes containing Scripture passages to forehead and arm; Jesus criticizes broadening them to be seen by others."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "亚伯……撒迦利亚",
+      "note": {
+        "zh": "「从义人亚伯到撒迦利亚」涵盖了希伯来圣经从创世记到历代志的殉道者。撒迦利亚的身份，解经家有不同看法。",
+        "en": "\"From Abel to Zechariah\" spans the martyrs of the Hebrew Bible from Genesis to Chronicles. Interpreters differ on which Zechariah is meant."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "这一章最适合作自我省察：我是否在某些事上很认真，却忽略了更重要的公义、怜悯和信实？",
+    "en": "This chapter is best used for self-examination: am I earnest about some things while neglecting the weightier matters of justice, mercy and faithfulness?"
+  }
+}

@@ -1,0 +1,42 @@
+# 每次推送和 PR 都检查一遍：类型检查 → 译本版权检查 → 解经校验 → 生产构建。
+# 任何一步失败，GitHub 上会显示红叉，方便在合并/部署前发现问题。
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 类型检查（网站 + 脚本）
+        run: npm run typecheck
+
+      - name: 解经校验（完整输出，含提示）
+        run: npm run commentary:validate
+
+      - name: 生产构建（含译本版权检查）
+        run: npm run build
+
+      - name: 检查解经索引是否已提交
+        run: |
+          if ! git diff --quiet -- public/data/commentaries/index.json; then
+            echo "::warning::public/data/commentaries/index.json 与解经文件不一致，请在本地运行 npm run commentary:validate 后提交"
+          fi

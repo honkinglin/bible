@@ -77,3 +77,12 @@
   background-color: rgba(120, 72, 30, 0.35);
   border-color: rgba(180, 120, 60, 0.35);
 }
+
+/* 页面绘制前就按保存的主题上色（见 index.html 里的小脚本），React 挂载后由 .theme-* 接管 */
+html[data-boot-theme='dark'] body {
+  background-color: #171614;
+  color: #e4dfd7;
+}
+html[data-boot-theme='light'] body {
+  background-color: #ffffff;
+}

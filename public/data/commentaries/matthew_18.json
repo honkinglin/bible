@@ -1,0 +1,207 @@
+{
+  "bookId": "matthew",
+  "chapter": 18,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 18 章：天国里谁最大",
+    "en": "Matthew 18: Who Is Greatest in the Kingdom"
+  },
+  "subtitle": {
+    "zh": "耶稣论谦卑、寻找迷失的羊、劝戒弟兄，以及无限的饶恕。",
+    "en": "Jesus teaches humility, seeking the lost sheep, correcting a brother, and limitless forgiveness."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "门徒问：天国里谁是最大的？耶稣叫一个小孩子站在他们中间，说除非回转变成小孩子的样式，否则不能进天国。他严厉警告不可绊倒这些小子，又用迷失的羊的比喻说明天父不愿意一个小子灭亡。接着他讲到弟兄犯罪时的处理步骤：先私下劝，再带一两个人，再告诉教会。彼得问要饶恕弟兄几次，耶稣说不是七次，而是七十个七次，并讲了一个不肯饶恕的仆人的比喻：欠一万他连得的仆人蒙主人赦免，却不肯饶恕只欠他一百个银币的同伴。",
+    "en": "The disciples ask who is greatest in the kingdom of heaven. Jesus places a child among them and says that unless they change and become like children they will never enter. He sternly warns against causing little ones to stumble and tells the parable of the lost sheep to show that the Father is not willing that any of them perish. He then outlines how to deal with a brother who sins: privately first, then with one or two others, then the church. When Peter asks how often to forgive, Jesus answers not seven times but seventy-seven, and tells the parable of the unforgiving servant, who, forgiven an enormous debt, refuses to forgive a fellow servant a small one."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「变成小孩子的样式」是什么意思？",
+        "en": "What does it mean to \"become like little children\"?"
+      },
+      "answer": {
+        "zh": "门徒问谁最大，耶稣却叫一个小孩子站在他们当中（18:2），说除非回转变成小孩子的样式，断不能进天国（18:3）。经文给出了解释：谦卑像这小孩子的，就是天国里最大的（18:4）。在当时的社会，孩子没有地位和权力，所以这里的重点不是孩子的「天真」，而是不靠地位、不靠成就，只能倚靠和接受的姿态。",
+        "en": "The disciples ask who is greatest, and Jesus places a child among them (18:2), saying that unless they change and become like little children they will never enter the kingdom (18:3). The text explains: whoever humbles himself like this child is greatest (18:4). In that society a child had no status or power, so the point is not innocence but a posture without status or achievement, one of dependence and receiving."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「剁手、挖眼」要按字面执行吗？",
+        "en": "Should \"cut off your hand, gouge out your eye\" be taken literally?"
+      },
+      "answer": {
+        "zh": "耶稣说，若是你的手或脚叫你跌倒，就砍下来丢掉；你的眼叫你跌倒，就挖出来丢掉（18:8-9）。多数解经家认为这是夸张的修辞，用来强调对罪必须采取彻底、不留情面的态度，而不是要人伤害身体。耶稣要说的是：进入生命的价值，远远超过任何我们不愿放弃的东西。",
+        "en": "Jesus says that if your hand or foot causes you to stumble, cut it off and throw it away, and if your eye does, gouge it out (18:8-9). Most interpreters take this as hyperbole stressing a radical, uncompromising attitude toward sin, not a call to harm the body. The point is that entering life is worth more than anything we are unwilling to give up."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「他们的使者在天上常见我天父的面」是说每个人都有守护天使吗？",
+        "en": "Does \"their angels in heaven always see My Father's face\" mean everyone has a guardian angel?"
+      },
+      "answer": {
+        "zh": "耶稣说，不可轻看这些小子中的一个，因为他们的使者在天上常见天父的面（18:10）。这节经文常被用来支持「守护天使」的说法，也有人认为只是表达神对这些小子的特别关切。经文没有进一步说明天使的具体职分，所以我们可以确定的是：神极其看重这些「小子」，不可轻看。",
+        "en": "Jesus says not to look down on any of these little ones, for their angels in heaven always see the face of his Father (18:10). This is often cited in support of guardian angels, while others see it as simply expressing God's special concern for them. The text does not detail the angels' role, so what we can be sure of is that God highly values these little ones and they must not be despised."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "弟兄犯罪时，教会应当怎样处理？",
+        "en": "How should a brother's sin be handled?"
+      },
+      "answer": {
+        "zh": "耶稣给了循序渐进的步骤：先私下与他单独谈，他若听，就得回了弟兄（18:14）。不听，带一两个人同去，作见证（18:15）。再不听，告诉教会；若连教会也不听，就看他像外邦人和税吏（18:16）。目的是挽回，而不是公开羞辱。需要留意的是，耶稣对外邦人和税吏的态度是继续去接触、呼召他们，所以这最后一步如何理解，解经家也有不同看法。",
+        "en": "Jesus gives a step-by-step process: first go to him privately, and if he listens you have won your brother (18:14). If not, take one or two others as witnesses (18:15). If he still refuses, tell it to the church; if he refuses even the church, treat him as a pagan or tax collector (18:16). The aim is restoration, not public shaming. Note that Jesus himself kept reaching out to pagans and tax collectors, so interpreters differ on how to understand that last step."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "生活应用",
+        "en": "Application"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「两三个人奉我的名聚会」是专指祷告聚会吗？",
+        "en": "Does \"where two or three gather in My name\" refer specifically to prayer meetings?"
+      },
+      "answer": {
+        "zh": "这句话常被用于祷告聚会，但在上下文中，它紧接着教会处理弟兄犯罪、「捆绑」与「释放」（18:17-19），所以最直接的背景是：在教会中以耶稣的名作出裁决与同心祈求的时候，耶稣同在。这并不排除它也可以安慰小聚会中的信徒。",
+        "en": "This saying is often applied to prayer meetings, but in context it follows the instruction on a sinning brother and binding and loosing (18:17-19). Its most direct setting is thus Jesus' presence when the community acts and prays together in his name. This does not exclude its comfort for believers in small gatherings."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "不愿一个小子灭亡",
+        "en": "Not willing that any perish"
+      },
+      "note": {
+        "zh": "牧人撇下九十九只去找一只，显出神对每个迷失者的珍视。这也是教会如何对待软弱和失落者的标准。",
+        "en": "A shepherd leaves ninety-nine to seek one, showing God's care for each lost person. It is also the standard for how the church treats the weak and lost."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        20,
+        21
+      ],
+      "title": {
+        "zh": "七十个七次",
+        "en": "Seventy-seven times"
+      },
+      "note": {
+        "zh": "彼得以为七次已经很宽容，耶稣的回答是无限。饶恕不是计算次数，而是一种生活态度。",
+        "en": "Peter thought seven times generous; Jesus' answer is limitless. Forgiveness is not counting but a way of life."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        32,
+        33,
+        34
+      ],
+      "title": {
+        "zh": "你得了赦免，就当饶恕",
+        "en": "Forgiven, so forgive"
+      },
+      "note": {
+        "zh": "主人说：我怎样怜悯你，你不应当怜悯你的同伴吗？比喻的重点是：领受了神极大的赦免的人，不应当对别人吝于饶恕。",
+        "en": "The master asks whether he should not have had mercy as he was shown mercy. Those who have received God's great forgiveness should not withhold it from others."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 6,
+      "word": "大磨石",
+      "note": {
+        "zh": "原文指需要驴来拉动的大磨盘，沉入深海意味着无法挽回的结局。",
+        "en": "The word refers to a large millstone turned by a donkey; being drowned in the depths of the sea implies an irreversible end."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "一万他连得",
+      "note": {
+        "zh": "「一万他连得」是一个极其庞大的数目，在比喻中表示根本还不起的债；与此相对，一百个银币是相对很小的数目。",
+        "en": "Ten thousand talents is an enormous sum, signifying a debt that could never be repaid; a hundred denarii is comparatively small."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想，有没有谁是你一直不愿饶恕的？不妨先回想自己所蒙的恩典，再决定怎样回应他。",
+    "en": "Is there someone you have refused to forgive? Start by recalling the grace you have received, and then decide how to respond."
+  }
+}

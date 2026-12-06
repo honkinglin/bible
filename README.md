@@ -25,6 +25,11 @@
    - 自动记住上次读到的位置和所有阅读偏好。
    - 手机端：设置面板集中管理译本/视图/字号/主题，解经以底部弹层展示。
 
+4. **关于本站（`/about`）**
+   - 说明网站的初衷、AI 如何参与、审核流程（附实时解经进度）、信仰立场（使徒信经/尼西亚信经核心要点）、对争议问题的态度、译本授权和反馈渠道。
+   - 入口：设置菜单底部、每章经文页脚、解经面板底部的说明。
+   - **文字都在 `src/content/about.ts`**，改措辞只需改这一个文件；反馈地址 `FEEDBACK_URL` 目前指向 GitHub Issues。
+
 ---
 
 ## 🚀 启动与预览
@@ -65,12 +70,33 @@ python3 scripts/process_bible.py --include-licensed  # 额外加入新译本 / N
 
 ---
 
+## ✅ 自动检查
+
+`npm run build` 在构建前会自动做两项检查，任何一项失败都会中止构建，Vercel 也就不会部署：
+
+1. **译本版权检查**：不允许包含有版权的译本。
+2. **解经校验**：解经文件的 JSON 格式、文件名、节号、经文引用。只有错误会中止构建，提示（`!`）不会。
+
+每次推送到 GitHub 或提交 PR 时，GitHub Actions（`.github/workflows/ci.yml`）还会跑一遍类型检查、解经校验和构建。在仓库的 Actions 页面可以看到结果。
+
 ## 🌐 部署
 
 这是一个纯静态站点，`npm run build` 的产物在 `dist/`。
 
-- **Vercel**：直接导入仓库即可，`vercel.json` 已配置单页应用路由回退和缓存头。
-- **Cloudflare Pages**：构建命令 `npm run build`，输出目录 `dist`；`public/_headers` 已配置缓存头，Pages 会自动把未知路径回退到 `index.html`。
+- **Vercel**：直接导入仓库即可。`vercel.json` 已固定构建命令（`npm run build`，含上面的检查）、干净网址（`cleanUrls`）、节号链接重写、单页应用路由回退和缓存头；Node 版本由 `package.json` 的 `engines` 指定为 24。
+- **Cloudflare Pages**：构建命令 `npm run build`，输出目录 `dist`；`public/_headers` 已配置缓存头。（节号链接如 `/john/3/16` 在 Cloudflare 上会先载入通用页面再跳到该节，分享卡片显示网站默认信息。）
+
+### 预渲染与 SEO
+
+网站是单页应用，但百度、微信、社交平台的分享卡片基本不运行 JavaScript。所以 `npm run build` 最后会运行 `scripts/prerender.ts`：
+
+- 为 **1189 章、首页、关于页** 各生成一份静态 HTML（如 `dist/john/3.html`），带有标题、简介、canonical、Open Graph / Twitter 分享卡片标签，正文里直接写有经文（和合本 + BSB）和已有的解经（一分钟导读、读者问答、生活应用）。React 启动后会替换成完整的阅读界面。
+- 生成 `sitemap.xml` 和 `robots.txt`；找不到的网址使用 `404.html`（照常载入应用，但不让搜索引擎收录）。
+- 完整网址前缀按顺序取环境变量 `SITE_URL`，或 Vercel 自动提供的生产域名 `VERCEL_PROJECT_PRODUCTION_URL`。**绑定自己的域名后，建议在 Vercel 的 Environment Variables 里设置 `SITE_URL=https://你的域名`**。本地构建没有这个变量时，只省略需要完整网址的标签和 sitemap。
+- 新增或修改解经后，下次部署时页面的标题和简介会自动更新。
+- 分享卡片图片是 `public/og.png`，由 `scripts/og/card.html` 生成；改了卡片后运行 `npm run og-image`（需要本机装有 Google Chrome）。
+
+部署后可以把 `https://你的域名/sitemap.xml` 提交到 [Google Search Console](https://search.google.com/search-console) 和 [百度搜索资源平台](https://ziyuan.baidu.com/)，让搜索引擎更快收录。
 
 ---
 
@@ -234,6 +260,7 @@ bible/
 │           └── ...
 ├── src/
 │   ├── components/                     # 前端交互组件 (阅读器、解经面板、书卷章节弹窗等)
+│   ├── content/about.ts                # 「关于本站」页面的文字（信仰立场、审核流程等）
 │   ├── lib/                            # 路由 (router.ts)、本地存储 (storage.ts) 等工具
 │   ├── services/                       # 圣经数据与解经异步加载服务
 │   ├── types/                          # TypeScript 规范
@@ -247,6 +274,8 @@ bible/
 └── scripts/
     ├── process_bible.py                # 圣经经文预处理脚本（译本登记表在这里）
     ├── check_licenses.mjs              # 构建前的译本版权检查
+    ├── prerender.ts                    # 构建后预渲染每章 HTML、sitemap、robots.txt
+    ├── og/                             # 分享卡片 card.html 与生成脚本
     ├── generate_commentary.ts          # 用 Claude 批量生成解经草稿
     ├── validate_commentary.ts          # 校验解经 + 进度汇总
     ├── prompt_commentary.ts            # 生成给任意 AI 用的提示词

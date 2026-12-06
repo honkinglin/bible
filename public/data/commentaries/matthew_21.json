@@ -1,0 +1,219 @@
+{
+  "bookId": "matthew",
+  "chapter": 21,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 21 章：骑驴进城与洁净圣殿",
+    "en": "Matthew 21: The Triumphal Entry and the Cleansing of the Temple"
+  },
+  "subtitle": {
+    "zh": "耶稣以谦卑的王进入耶路撒冷，洁净圣殿，并以比喻回应宗教领袖的质问。",
+    "en": "Jesus enters Jerusalem as a humble king, cleanses the temple, and answers the religious leaders' challenge with parables."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "耶稣靠近耶路撒冷，吩咐两个门徒牵来一匹驴和驴驹，骑着进城。群众铺衣服、砍树枝，喊着「和散那归于大卫的子孙」。耶稣进了圣殿，赶出买卖的人，推倒兑换银钱之人的桌子，说：「我的殿必称为祷告的殿，你们倒使它成为贼窝了。」第二天，他咒诅一棵只有叶子没有果子的无花果树，树就枯干了，并借此教导门徒关于信心与祷告。祭司长和长老质问他凭什么权柄做这些事，耶稣反问约翰的洗礼是从天上来的，还是从人来的，他们答不上来。接着耶稣讲了两个儿子的比喻和凶恶园户的比喻。宗教领袖知道他是指着他们说的，想要捉拿他，却又怕百姓。",
+    "en": "As Jesus nears Jerusalem he sends two disciples to bring a donkey and her colt, and he rides into the city while crowds spread cloaks and branches and shout, \"Hosanna to the Son of David!\" He enters the temple, drives out those buying and selling, overturns the money changers' tables and says, \"My house will be called a house of prayer, but you are making it a den of robbers.\" The next day he curses a fig tree with only leaves, and it withers; he uses this to teach about faith and prayer. The chief priests and elders challenge his authority, and he asks whether John's baptism was from heaven or from men; they cannot answer. He then tells the parable of the two sons and the parable of the wicked tenants. The religious leaders realize he is speaking about them and want to arrest him, but fear the crowds."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣为什么骑驴进城？",
+        "en": "Why does Jesus ride a donkey into Jerusalem?"
+      },
+      "answer": {
+        "zh": "马太明确说，这是要应验先知的话：「你的王来到你这里，是谦和的，骑着驴，就是骑着驴驹」（21:4-5），这引自撒迦利亚书 9:9。在古代，王者骑马象征战争，骑驴则象征和平与谦卑。群众喊着「和散那」和「奉主名来的是应当称颂的」（21:9），反映了他们对大卫王位的期待。但耶稣所展现的，是一位谦卑的王，而不是人们期待中的政治军事领袖。",
+        "en": "Matthew states that this fulfills the prophet's word: \"See, your King comes to you, gentle and riding on a donkey, on a colt, the foal of a donkey\" (21:4-5), citing Zechariah 9:9. In the ancient world a warhorse symbolized war, while a donkey signified peace and humility. The crowd's shouts of \"Hosanna\" and \"Blessed is He who comes in the name of the Lord\" (21:9) reflect their hopes for David's throne. Yet what Jesus shows is a humble king, not the political or military leader many expected."
+      },
+      "relatedVerses": [
+        2,
+        4,
+        5,
+        7,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣洁净圣殿是在发怒吗？他针对的是什么？",
+        "en": "Was Jesus simply angry in the temple, and what was he targeting?"
+      },
+      "answer": {
+        "zh": "耶稣赶出殿里做买卖的人，推倒兑换银钱之人的桌子和卖鸽子之人的凳子（21:12）。他引用以赛亚书 56:7 和耶利米书 7:11，说殿应当是祷告的殿，却被变成了「贼窝」（21:13）。他批评的是圣殿被用来牟利、失去了敬拜的本意。这件事之后，瞎子和瘸子来到他面前，他就医治他们（21:14），圣殿重新成为神的怜悯彰显的地方。",
+        "en": "Jesus drives out those buying and selling in the temple and overturns the money changers' tables and the seats of the dove sellers (21:12). He cites Isaiah 56:7 and Jeremiah 7:11, saying the house should be a house of prayer but has become \"a den of robbers\" (21:13). His criticism is that the temple was being used for profit and had lost its purpose of worship. Afterward the blind and lame come to him and he heals them (21:14), so the temple again becomes a place where God's mercy is shown."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣为什么咒诅无花果树？",
+        "en": "Why does Jesus curse the fig tree?"
+      },
+      "answer": {
+        "zh": "耶稣饿了，看见路旁一棵无花果树，却只有叶子没有果子，他就说「从此以后，你永不结果子」，树立刻枯干了（21:18-19）。这件事一般被理解为一个象征性的行动：有叶无果，象征外表繁茂却没有结出果子的状态，与前后文里对圣殿和宗教领袖的批评相呼应。耶稣借此回答门徒的惊讶，教导信心与祷告（21:21-22）。「移山」是比喻性的说法，并不是应许信徒可以得到所求的一切，需要结合整本圣经对祷告的教导来理解。",
+        "en": "Jesus is hungry, sees a fig tree by the road with only leaves, says it will never bear fruit again, and it withers at once (21:18-19). This is commonly understood as a symbolic act: leaves without fruit picture outward show without fruitfulness, resonating with the surrounding critique of the temple and its leaders. Jesus uses the disciples' amazement to teach about faith and prayer (21:21-22). \"Moving a mountain\" is figurative language and is not a promise that believers will get whatever they want; it must be read in light of the Bible's wider teaching on prayer."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣为什么不直接回答「你凭什么权柄」？",
+        "en": "Why doesn't Jesus directly answer \"By what authority?\""
+      },
+      "answer": {
+        "zh": "祭司长和长老质问他凭什么权柄做这些事（21:23）。耶稣反问：约翰的洗礼是从天上来的，还是从人来的？（21:25）他们在心里盘算，若说从天上来，耶稣会问为什么不信他；若说从人来，又怕百姓，因为众人都以约翰为先知（21:25-26）。最后他们说「我们不知道」（21:27）。这并不是在回避，而是暴露他们的问题不是缺少证据，而是不愿诚实面对。",
+        "en": "The chief priests and elders ask by what authority he acts (21:23). Jesus counters: was John's baptism from heaven or from men? (21:25) They calculate: if from heaven, he will ask why they did not believe; if from men, they fear the people, who regard John as a prophet (21:25-26). In the end they say, \"We do not know\" (21:27). This is not evasion; it exposes that their problem is not lack of evidence but unwillingness to face the truth honestly."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「神的国要从你们夺去，给那结果子的百姓」是说神抛弃了犹太人吗？",
+        "en": "Does \"the kingdom of God will be taken from you and given to a people who produce its fruit\" mean God rejected the Jewish people?"
+      },
+      "answer": {
+        "zh": "在凶恶园户的比喻里，园户杀了主人的儿子（21:37-39），耶稣随后说，神的国要从「你们」夺去，赐给结果子的百姓（21:43）。从上下文看，这里的「你们」是在对祭司长和法利赛人说话（21:45），指的是当时的宗教领袖，而不是整个犹太民族。耶稣、门徒以及早期教会的许多人本身都是犹太人。因此，更稳妥的理解是：这是对不肯结果子的领袖的警告，并将国度交给结出果子的人。",
+        "en": "In the parable of the wicked tenants, the tenants kill the owner's son (21:37-39), and Jesus then says the kingdom will be taken from \"you\" and given to a people who produce its fruit (21:43). In context, \"you\" addresses the chief priests and Pharisees (21:45), the religious leaders of the day, not the whole Jewish people. Jesus, the disciples and many in the early church were themselves Jews. The safer reading is that this is a warning to leaders who bear no fruit, with the kingdom given to those who do."
+      },
+      "relatedVerses": [
+        37,
+        38,
+        39,
+        43,
+        45
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "谦和的王",
+        "en": "A gentle king"
+      },
+      "note": {
+        "zh": "耶稣进入耶路撒冷的方式，是对「王」的重新定义：不靠武力，而是靠谦卑与服事。",
+        "en": "The manner of Jesus' entry redefines kingship: not by force, but by humility and service."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13
+      ],
+      "title": {
+        "zh": "祷告的殿",
+        "en": "A house of prayer"
+      },
+      "note": {
+        "zh": "耶稣洁净圣殿，是要恢复神的殿本来的目的：向神祷告和敬拜。",
+        "en": "Jesus cleanses the temple to restore its purpose: prayer and worship before God."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        42
+      ],
+      "title": {
+        "zh": "匠人所弃的石头",
+        "en": "The stone the builders rejected"
+      },
+      "note": {
+        "zh": "引自诗篇 118:22-23。被拒绝的儿子最终成为房角石，这预示了耶稣的受难与复活。",
+        "en": "Quoting Psalm 118:22-23: the rejected son becomes the cornerstone, foreshadowing Jesus' suffering and resurrection."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 9,
+      "word": "和散那",
+      "note": {
+        "zh": "原是希伯来文，意思是「求你拯救」，后来成为欢呼赞美的用语。",
+        "en": "A Hebrew expression originally meaning \"Save, we pray,\" which became a shout of praise."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "兑换银钱的人",
+      "note": {
+        "zh": "他们为朝圣者兑换可用于圣殿的钱币，鸽子则是穷人献祭用的。",
+        "en": "They exchanged coins for pilgrims into currency usable in the temple; doves were the offering of the poor."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "税吏和娼妓",
+      "note": {
+        "zh": "这两类人在当时被视为罪人，耶稣借此强调悔改比表面的顺服更重要。",
+        "en": "These groups were regarded as sinners; Jesus uses them to stress that repentance matters more than outward compliance."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "两个儿子的比喻提醒我们：重要的不是嘴上怎么说，而是最后有没有去做。今天有什么是你「答应了」却还没有行动的？",
+    "en": "The parable of the two sons reminds us that what matters is not what we say but whether we finally do it. Is there something you have said yes to but not yet acted on?"
+  }
+}

@@ -18,6 +18,7 @@ import { BibleReader } from './components/BibleReader';
 import { CommentaryPanel } from './components/CommentaryPanel';
 import { BookSelectorModal } from './components/BookSelectorModal';
 import { ChapterSelectorModal } from './components/ChapterSelectorModal';
+import { AboutPage } from './components/AboutPage';
 import { Loader2 } from 'lucide-react';
 
 interface ReadingPosition {
@@ -73,6 +74,13 @@ export default function App() {
   // 当前位置完全由 URL 决定
   const currentBook = books.find((b) => b.id === route.bookId) ?? null;
   const currentChapter = route.chapter ?? 1;
+  const isAbout = route.page === 'about';
+
+  // 在「关于」页时，顶栏和选择器显示上次读到的位置，「返回阅读」也回到那里
+  const lastPosition = isAbout ? readStored<ReadingPosition | null>('lastPosition', null, isReadingPosition) : null;
+  const lastBook = lastPosition ? books.find((b) => b.id === lastPosition.bookId) ?? null : null;
+  const displayBook = isAbout ? lastBook : currentBook;
+  const displayChapter = isAbout && lastBook && lastPosition ? Math.min(lastPosition.chapter, lastBook.totalChapters) : currentChapter;
 
   // 1. 载入书卷目录和译本列表
   useEffect(() => {
@@ -100,7 +108,7 @@ export default function App() {
 
   // 2. URL 无效或缺省时，跳到上次读到的位置（没有则创世记 1 章）
   useEffect(() => {
-    if (!books.length) return;
+    if (!books.length || isAbout) return;
     const book = books.find((b) => b.id === route.bookId);
     if (!book) {
       const last = readStored<ReadingPosition | null>('lastPosition', null, isReadingPosition);
@@ -114,7 +122,7 @@ export default function App() {
     if (!route.chapter || route.chapter > book.totalChapters) {
       navigate(buildPath(book.id, Math.min(route.chapter ?? 1, book.totalChapters)), { replace: true });
     }
-  }, [books, route.bookId, route.chapter]);
+  }, [books, isAbout, route.bookId, route.chapter]);
 
   // 3. 载入书卷经文
   useEffect(() => {
@@ -202,8 +210,8 @@ export default function App() {
   return (
     <div className={`min-h-screen flex flex-col font-sans transition-colors duration-200 ${themeClass}`}>
       <Header
-        currentBook={currentBook}
-        currentChapter={currentChapter}
+        currentBook={displayBook}
+        currentChapter={displayChapter}
         translations={translations}
         viewMode={viewMode}
         onViewModeChange={setViewMode}
@@ -219,14 +227,24 @@ export default function App() {
         onUiLangChange={setUiLang}
         onOpenBookSelector={() => setIsBookModalOpen(true)}
         onOpenChapterSelector={() => setIsChapterModalOpen(true)}
-        showCommentary={showCommentary}
+        showCommentary={!isAbout && showCommentary}
         onToggleCommentary={() => toggleCommentary()}
-        hasCommentary={!!commentary}
+        hasCommentary={!isAbout && !!commentary}
+        isAbout={isAbout}
       />
 
       <div className="flex-1 flex flex-col lg:flex-row max-w-[1600px] w-full mx-auto relative">
         <main className="flex-1 min-w-0">
-          {loadError ? (
+          {isAbout ? (
+            <AboutPage
+              books={books}
+              translations={translations}
+              uiLang={uiLang}
+              theme={theme}
+              backLabel={displayBook ? (isZh ? `${displayBook.nameZh} ${displayChapter}` : `${displayBook.nameEn} ${displayChapter}`) : null}
+              onBack={() => navigate(displayBook ? buildPath(displayBook.id, displayChapter) : '/')}
+            />
+          ) : loadError ? (
             <div className="text-center py-20 opacity-70 px-6">
               {isZh ? '经文载入失败，请检查网络后刷新页面。' : 'Failed to load scripture. Please check your connection and refresh.'}
             </div>
@@ -260,6 +278,7 @@ export default function App() {
           )}
         </main>
 
+        {!isAbout && (
         <CommentaryPanel
           isOpen={showCommentary}
           onClose={() => toggleCommentary(false)}
@@ -272,13 +291,14 @@ export default function App() {
           onJumpToVerse={handleJumpToVerse}
           onGoToSampleChapter={(bookId, ch) => goTo(bookId, ch)}
         />
+        )}
       </div>
 
       <BookSelectorModal
         isOpen={isBookModalOpen}
         onClose={() => setIsBookModalOpen(false)}
         books={books}
-        currentBookId={currentBook?.id || ''}
+        currentBookId={displayBook?.id || ''}
         onSelectBook={(b) => goTo(b.id, 1)}
         uiLang={uiLang}
         theme={theme}
@@ -287,9 +307,9 @@ export default function App() {
       <ChapterSelectorModal
         isOpen={isChapterModalOpen}
         onClose={() => setIsChapterModalOpen(false)}
-        book={currentBook}
-        currentChapter={currentChapter}
-        onSelectChapter={(ch) => currentBook && goTo(currentBook.id, ch)}
+        book={displayBook}
+        currentChapter={displayChapter}
+        onSelectChapter={(ch) => displayBook && goTo(displayBook.id, ch)}
         uiLang={uiLang}
         theme={theme}
       />

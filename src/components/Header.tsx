@@ -11,8 +11,10 @@ import {
   Type,
   List,
   SlidersHorizontal,
+  Info,
 } from 'lucide-react';
 import { BookMeta, ViewMode, ThemeMode, FontSize, TranslationMeta, UiLang } from '../types/bible';
+import { PAGE_PATHS, navigate } from '../lib/router';
 
 interface HeaderProps {
   currentBook: BookMeta | null;
@@ -35,6 +37,8 @@ interface HeaderProps {
   showCommentary: boolean;
   onToggleCommentary: () => void;
   hasCommentary: boolean;
+  /** 当前在「关于」页：隐藏解经开关 */
+  isAbout?: boolean;
 }
 
 const FONT_SIZES: FontSize[] = ['sm', 'base', 'lg', 'xl'];
@@ -192,6 +196,7 @@ export const Header: React.FC<HeaderProps> = (props) => {
           <SettingsMenu {...props} iconBtn={iconBtn} themeIcon={themeIcon} />
 
           {/* 解经面板开关 */}
+          {!props.isAbout && (
           <button
             onClick={onToggleCommentary}
             className={`relative flex items-center gap-1.5 px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-lg text-xs font-medium transition-all shadow-sm ${
@@ -209,6 +214,7 @@ export const Header: React.FC<HeaderProps> = (props) => {
               <span className="w-2 h-2 rounded-full bg-emerald-400 absolute -top-0.5 -right-0.5 animate-pulse" />
             )}
           </button>
+          )}
         </div>
       </div>
     </header>
@@ -361,6 +367,21 @@ const SettingsMenu: React.FC<SettingsMenuProps> = ({
               </button>
             </div>
           </div>
+
+          <a
+            href={PAGE_PATHS.about}
+            onClick={(e) => {
+              e.preventDefault();
+              setOpen(false);
+              navigate(PAGE_PATHS.about);
+            }}
+            className={`flex items-center gap-2 -mx-1 px-2 py-2 rounded-lg text-sm transition-colors border-t pt-3 ${
+              isDark ? 'border-neutral-700 hover:bg-neutral-800' : 'border-stone-200 hover:bg-stone-100'
+            }`}
+          >
+            <Info className="w-4 h-4 text-sacred-600" />
+            {isZh ? '关于本站 · 信仰立场' : 'About · What we believe'}
+          </a>
         </div>
       )}
     </div>

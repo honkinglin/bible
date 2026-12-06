@@ -1,0 +1,196 @@
+{
+  "bookId": "mark",
+  "chapter": 4,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马可福音 第 4 章：撒种的比喻与平静风浪",
+    "en": "Mark 4: The Parable of the Sower and Calming the Storm"
+  },
+  "subtitle": {
+    "zh": "耶稣用比喻讲论神的国，又用一句话平静风浪。",
+    "en": "Jesus teaches about the kingdom in parables and then calms the storm with a word."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "耶稣在海边教导众人，坐在船上讲了撒种的比喻：撒在路旁、石头地、荆棘里的种子都没有结果，落在好土里的却结出三十倍、六十倍、一百倍。他向门徒解释，撒种的人撒的是道，不同的土地代表人对道的不同回应。他还讲了灯放在灯台上的比喻、自己生长的种子，以及芥菜种的比喻，说明神的国从极小的开始，却会长成大树。傍晚，耶稣对门徒说：「我们渡到那边去吧。」湖上忽然起了暴风，船几乎灌满了水，耶稣却在船尾枕着枕头睡觉。门徒叫醒他：「夫子，我们丧命，你不顾吗？」耶稣斥责风和海：「住了吧！静了吧！」风就止住，大大地平静了。门徒就非常惧怕，彼此说：「这到底是谁，连风和海也听从他了？」",
+    "en": "Jesus teaches by the sea, sitting in a boat, and tells the parable of the sower: seed on the path, rocky ground and thorns yields nothing, but seed on good soil produces thirty, sixty and a hundredfold. He explains to his disciples that the sower sows the word and the soils represent different responses to it. He also tells of the lamp on its stand, the seed that grows by itself, and the mustard seed, showing that the kingdom starts very small yet grows large. That evening he says to his disciples, \"Let us cross to the other side.\" A violent windstorm swamps the boat while Jesus sleeps on a cushion in the stern. They wake him: \"Teacher, don't You care that we are perishing?\" He rebukes the wind and sea, \"Silence! Be still!\" and there is a great calm. The disciples are overcome with fear and ask one another, \"Who is this, that even the wind and the sea obey Him?\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "撒种的比喻的四种土壤各代表什么？",
+        "en": "What do the four soils in the parable of the sower represent?"
+      },
+      "answer": {
+        "zh": "耶稣亲自解释了这个比喻：撒种的人撒的是道（4:14）。路旁的是听了道，撒但随即把它夺去的人（4:15）；石头地的是欢喜领受，却因为没有根，遇到患难或逼迫就跌倒的人（4:16-17）；荆棘里的是被世上的思虑、钱财的迷惑和别样的私欲挤住了道的人（4:18-19）；好土是听道、领受，并结出三十倍、六十倍、一百倍果实的人（4:20）。这个比喻的重点是在鼓励人认真听道，并省察自己的心。",
+        "en": "Jesus himself explains: the sower sows the word (4:14). The path represents those who hear and Satan immediately takes the word away (4:15); rocky ground those who receive it with joy but, having no root, fall away under trouble or persecution (4:16-17); thorns those in whom the worries of life, deceitfulness of wealth and other desires choke the word (4:18-19); good soil those who hear, receive, and produce thirty, sixty or a hundredfold (4:20). The parable's point is to encourage careful hearing of the word and examination of our own hearts."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣用比喻是为了让人不明白吗？",
+        "en": "Does Jesus use parables so that people will not understand?"
+      },
+      "answer": {
+        "zh": "耶稣对门徒说，神国的奥秘只给了你们，至于外人，凡事都用比喻，叫他们看是看，却不晓得；听是听，却不明白（4:11-12），这引用的是以赛亚书 6:9-10。这句话是福音书中较难理解的一段，解经家有不同的看法：有人认为这表达了比喻既揭示又遮蔽的作用，有人认为这是对硬心的人的一种审判。同时，耶稣在后面又说，他用比喻是依着他们能听的话来讲（4:33），他私下还向门徒解释一切（4:34）。",
+        "en": "Jesus tells his disciples that the mystery of the kingdom has been given to them, but to those outside everything is in parables, so that they may be ever seeing but never perceiving, ever hearing but never understanding (4:11-12), quoting Isaiah 6:9-10. This is one of the harder sayings in the Gospels and interpreters differ: some see parables as both revealing and concealing, others as a judgment on hardened hearts. Yet Jesus also says he spoke the word to them as they were able to understand (4:33), and privately explained everything to his disciples (4:34)."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "芥菜种的比喻想说明什么？",
+        "en": "What does the mustard seed parable teach?"
+      },
+      "answer": {
+        "zh": "耶稣说神的国好像一粒芥菜种，是地上所有种子中最小的，但种下去后，却长成各样菜蔬中最大的，枝子很大，天上的飞鸟可以宿在它的荫下（4:30-32）。这里的「最小」是当时人们日常对种子的说法。比喻的意思是，神的国从看似微不足道的起点开始，最终却会有出人意料的成长。在这之前，耶稣讲的「自己生长的种子」（4:26-29）也表达了类似的信息：神的国的生长，有神自己的作为。",
+        "en": "Jesus says the kingdom of God is like a mustard seed, the smallest of all seeds sown on the earth, which after planting grows to be the largest of garden plants with great branches so that birds can nest in its shade (4:30-32). \"Smallest\" reflects everyday speech about seeds at the time. The meaning is that the kingdom begins from an apparently insignificant start but grows unexpectedly large. The earlier parable of the seed growing by itself (4:26-29) conveys a similar message: the growth of the kingdom involves God's own working."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28,
+        30,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "字词解释",
+        "en": "Word Study"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣为什么在风浪中睡觉？",
+        "en": "Why is Jesus asleep in the storm?"
+      },
+      "answer": {
+        "zh": "傍晚，耶稣对门徒说：「我们渡到那边去吧」（4:35）。湖上忽然起了暴风，船浪打入船内，几乎满了（4:37），耶稣却在船尾枕着枕头睡觉（4:38）。他的睡觉显出他的疲倦，也体现了他对父的信靠。门徒叫醒他：「夫子，我们丧命，你不顾吗？」（4:38）耶稣起来斥责风，对海说：「住了吧！静了吧！」（4:39）然后问他们：「为什么胆怯？你们还没有信心吗？」（4:40）门徒的回应是更大的敬畏：「这到底是谁？」（4:41）",
+        "en": "In the evening Jesus says, \"Let us cross to the other side\" (4:35). A violent storm arises and waves break into the boat so that it is nearly swamped (4:37), yet Jesus sleeps on a cushion in the stern (4:38). His sleep shows his weariness and his trust in the Father. The disciples wake him: \"Teacher, don't You care that we are perishing?\" (4:38) He rebukes the wind and says to the sea, \"Silence! Be still!\" (4:39), then asks, \"Why are you so afraid? Do you still have no faith?\" (4:40) The disciples respond with deeper awe: \"Who is this?\" (4:41)"
+      },
+      "relatedVerses": [
+        35,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        9
+      ],
+      "title": {
+        "zh": "有耳可听的，就应当听",
+        "en": "He who has ears to hear, let him hear"
+      },
+      "note": {
+        "zh": "整个比喻从「你们听啊」开始，以「有耳可听的，就应当听」作结，强调的是如何听。",
+        "en": "The parable begins with \"Listen!\" and ends with \"let him hear,\" emphasizing how we hear."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        39
+      ],
+      "title": {
+        "zh": "住了吧！静了吧！",
+        "en": "Silence! Be still!"
+      },
+      "note": {
+        "zh": "耶稣的一句话就使风浪平息，旧约中只有神才能做的事，现在是耶稣做到了。",
+        "en": "With a word Jesus calms the storm, doing what in the Old Testament only God does."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        41
+      ],
+      "title": {
+        "zh": "这到底是谁？",
+        "en": "Who is this?"
+      },
+      "note": {
+        "zh": "这个问题贯穿整本马可福音，也留给每一位读者来回答。",
+        "en": "This question runs through the whole Gospel of Mark and is left for each reader to answer."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 11,
+      "word": "奥秘",
+      "note": {
+        "zh": "「奥秘」指从前隐藏、如今向人启示的神的计划。",
+        "en": "\"Mystery\" refers to God's plan, once hidden and now revealed."
+      }
+    },
+    {
+      "verse": 38,
+      "word": "枕头",
+      "note": {
+        "zh": "船尾通常有一个供舵手或乘客倚靠的垫子。",
+        "en": "The stern typically had a cushion for the helmsman or passengers to lean on."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天读这一章时，不妨问自己：我的心现在更像哪一种土壤？有没有哪一样思虑或欲望，正在挤住神的话？",
+    "en": "As you read this chapter, ask yourself which soil your heart is most like right now. Is any worry or desire choking God's word?"
+  }
+}
