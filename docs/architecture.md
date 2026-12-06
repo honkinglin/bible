@@ -17,7 +17,7 @@ bible/
 │   ├── App.tsx                     # routing, data loading, reading preferences
 │   ├── components/                 # reader, notes panel, header, pickers, About page
 │   ├── content/about.ts            # About page text (edit wording here)
-│   ├── lib/                        # router, localStorage helpers, feedback links, search, share images
+│   ├── lib/                        # router, localStorage helpers, feedback links, search, share images, analytics
 │   ├── services/bibleService.ts    # fetches and caches data files
 │   └── types/                      # shared TypeScript types
 ├── scripts/                        # data, commentary and build tooling (see below)

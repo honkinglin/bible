@@ -24,6 +24,8 @@ Import the GitHub repository in Vercel. [`vercel.json`](../vercel.json) already 
 
 The Node.js version comes from `engines` in `package.json`. Every push to `main` deploys automatically.
 
+**Analytics.** The site counts page views with Vercel Web Analytics (cookieless; see `src/lib/analytics.ts`). Turn it on once in the Vercel project under **Analytics → Enable**. Verse links are counted as their chapter. Local development sends nothing, and on other hosts the script simply fails to load.
+
 ## Cloudflare Pages
 
 Build command `npm run build`, output directory `dist`. Cache headers are in [`public/_headers`](../public/_headers). Verse links work, but load the generic page first, so their share preview shows the site's default card.

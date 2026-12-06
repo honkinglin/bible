@@ -118,6 +118,24 @@ export const ABOUT_SECTIONS: AboutSection[] = [
     kind: 'translations',
   },
   {
+    id: 'privacy',
+    title: { zh: '隐私', en: 'Privacy' },
+    bullets: [
+      {
+        zh: '不需要注册或登录。阅读设置和读到的位置只保存在你自己的浏览器里。',
+        en: 'No sign-up or login. Your reading settings and last position are stored only in your own browser.',
+      },
+      {
+        zh: '搜索在你的浏览器里完成，输入的内容不会发送给任何人。',
+        en: 'Search runs in your browser. What you type is not sent anywhere.',
+      },
+      {
+        zh: '我们用 Vercel Web Analytics 统计每一页的访问次数，帮助我们决定先为哪些章节写解经。它不使用 cookie，也不识别你是谁。',
+        en: 'We count page views with Vercel Web Analytics to decide which chapters need notes first. It uses no cookies and does not identify you.',
+      },
+    ],
+  },
+  {
     id: 'feedback',
     title: { zh: '发现错误？', en: 'Found a mistake?' },
     paragraphs: [
