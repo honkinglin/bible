@@ -17,7 +17,7 @@ bible/
 │   ├── App.tsx                     # routing, data loading, reading preferences
 │   ├── components/                 # reader, notes panel, header, pickers, About page
 │   ├── content/about.ts            # About page text (edit wording here)
-│   ├── lib/                        # router, localStorage helpers, feedback links
+│   ├── lib/                        # router, localStorage helpers, feedback links, search
 │   ├── services/bibleService.ts    # fetches and caches data files
 │   └── types/                      # shared TypeScript types
 ├── scripts/                        # data, commentary and build tooling (see below)
@@ -37,6 +37,14 @@ A small router in `src/lib/router.ts` (no dependency) maps URLs to state:
 | anything else | redirects to the last chapter read, or Genesis 1 |
 
 Reading preferences (view mode, translations, theme, font size, interface language, last position) are kept in `localStorage` under the `bible-insights:` prefix.
+
+## Search
+
+Search runs entirely in the browser with [Pagefind](https://pagefind.app). At the end of `npm run build`, Pagefind indexes the prerendered chapter pages (only elements marked `data-pagefind-body`) and writes `dist/pagefind/`. Each verse is a `<p id="verse-N">` and each notes section has an id (`notes`, `q1`…, `takeaway`), so every match points to a verse or a notes section.
+
+The index is about 16 MB in total but split into small pieces: a search downloads only the pieces it needs (roughly 100–300 KB for the first one, less after that). `src/lib/search.ts` loads it on first use and ranks exact-phrase matches first; `src/components/SearchDialog.tsx` is the UI.
+
+The dev server has no index until you run `npm run build && npm run search:dev` (the copy in `public/pagefind/` is git-ignored).
 
 ## Data formats
 
@@ -99,6 +107,7 @@ Each verse has one key per translation ID. Words in `[brackets]` (mostly in CUV)
 | `npm run commentary:generate` | `generate_commentary.ts` | Generate notes with the Claude API |
 | `npm run commentary:validate` | `validate_commentary.ts` | Validate all notes, show coverage |
 | `npm run og-image` | `og/render.ts` | Render the share image |
-| (runs in `build`) | `check_licenses.mjs`, `prerender.ts` | License guard; static pages, sitemap |
+| `npm run search:dev` | (Pagefind) | Copy the search index into `public/` for `npm run dev`; run after `npm run build` |
+| (runs in `build`) | `check_licenses.mjs`, `prerender.ts`, Pagefind | License guard; static pages, sitemap; search index |
 
 The `.ts` scripts run directly on Node.js 24+ (native type stripping), with no build step. `npm run typecheck` checks both the site and the scripts.

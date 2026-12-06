@@ -8,6 +8,7 @@ Bible Insights is a static site. `npm run build` writes everything to `dist/`.
 2. **Commentary validation** (`scripts/validate_commentary.ts`): stops on any error in the notes. See [writing commentary](commentary.md#checks).
 3. **Type check and Vite build.**
 4. **Prerender** (`scripts/prerender.ts`): see below.
+5. **Search index** (Pagefind): indexes the prerendered chapter pages into `dist/pagefind/`. See [architecture](architecture.md#search).
 
 If any step fails, nothing is deployed. GitHub Actions ([`.github/workflows/ci.yml`](../.github/workflows/ci.yml)) runs the same checks on every push and pull request.
 

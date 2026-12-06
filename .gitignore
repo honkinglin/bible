@@ -16,3 +16,6 @@ scripts/.batches/
 
 # AI 生成解经时的临时文件
 .commentary-tmp/
+
+# 搜索索引：构建时生成（本地测试用 npm run search:dev 生成到这里）
+public/pagefind/

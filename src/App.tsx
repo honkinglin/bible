@@ -18,6 +18,7 @@ import { BibleReader } from './components/BibleReader';
 import { CommentaryPanel } from './components/CommentaryPanel';
 import { BookSelectorModal } from './components/BookSelectorModal';
 import { ChapterSelectorModal } from './components/ChapterSelectorModal';
+import { SearchDialog, type SearchTarget } from './components/SearchDialog';
 import { AboutPage } from './components/AboutPage';
 import { Loader2 } from 'lucide-react';
 
@@ -70,6 +71,20 @@ export default function App() {
   const [selectedVerse, setSelectedVerse] = useState<number | null>(route.verse);
   const [isBookModalOpen, setIsBookModalOpen] = useState(false);
   const [isChapterModalOpen, setIsChapterModalOpen] = useState(false);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
+
+  // 快捷键：/ 或 Ctrl/⌘+K 打开搜索（正在输入文字时不拦截 /）
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const typing = e.target instanceof HTMLElement && (e.target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName));
+      if ((e.key === 'k' && (e.metaKey || e.ctrlKey)) || (e.key === '/' && !typing && !e.metaKey && !e.ctrlKey)) {
+        e.preventDefault();
+        setIsSearchOpen(true);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
 
   // 当前位置完全由 URL 决定
   const currentBook = route.page === 'reader' ? books.find((b) => b.id === route.bookId) ?? null : null;
@@ -182,6 +197,14 @@ export default function App() {
     navigate(buildPath(currentBook.id, currentChapter, verseNum), { replace: true });
   };
 
+  const handleSearchSelect = ({ bookId, chapter, verse, openNotes }: SearchTarget) => {
+    const sameChapter = currentBook?.id === bookId && currentChapter === chapter;
+    navigate(buildPath(bookId, chapter, verse));
+    if (openNotes) toggleCommentary(true);
+    // 换章时由下面的滚动逻辑处理；同一章内要自己滚到那一节
+    if (sameChapter && verse) setTimeout(() => document.getElementById(`verse-${verse}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 0);
+  };
+
   const handleJumpToVerse = (verseNum: number) => {
     handleSelectVerse(verseNum);
     if (!isDesktop) toggleCommentary(false);
@@ -231,6 +254,7 @@ export default function App() {
         onToggleCommentary={() => toggleCommentary()}
         hasCommentary={!isAbout && !!commentary}
         isAbout={isAbout}
+        onOpenSearch={() => setIsSearchOpen(true)}
       />
 
       <div className="flex-1 flex flex-col lg:flex-row max-w-[1600px] w-full mx-auto relative">
@@ -293,6 +317,14 @@ export default function App() {
         />
         )}
       </div>
+
+      <SearchDialog
+        isOpen={isSearchOpen}
+        onClose={() => setIsSearchOpen(false)}
+        onSelect={handleSearchSelect}
+        uiLang={uiLang}
+        theme={theme}
+      />
 
       <BookSelectorModal
         isOpen={isBookModalOpen}

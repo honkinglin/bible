@@ -11,7 +11,7 @@
  *   2. Vercel 构建时自动提供的 VERCEL_PROJECT_PRODUCTION_URL
  *   都没有时（例如本地构建）只省略这些需要完整网址的标签，其余照常生成。
  */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { type BookMeta, type CommentaryFile, type Verse, loadBookVerses, loadBooks, readCommentary } from './lib/commentary.ts';
 
@@ -24,6 +24,8 @@ const rawOrigin = process.env.SITE_URL || process.env.VERCEL_PROJECT_PRODUCTION_
 const ORIGIN = rawOrigin ? (rawOrigin.startsWith('http') ? rawOrigin : `https://${rawOrigin}`).replace(/\/+$/, '') : '';
 
 const template = readFileSync(join(DIST, 'index.html'), 'utf-8');
+// 本地开发时 public/pagefind 里可能有旧的搜索索引被复制进来；删掉，构建最后由 pagefind 重新生成
+rmSync(join(DIST, 'pagefind'), { recursive: true, force: true });
 if (!template.includes('<!--seo-->') || !template.includes('<div id="root"></div>')) {
   console.error(
     '✗ dist/index.html 里找不到 <!--seo--> 标记或空的 <div id="root"></div>。\n' +
@@ -111,10 +113,11 @@ const STATIC_STYLE = `<style>
       html[data-boot-theme='dark'] .pre a,html[data-boot-theme='dark'] .pre sup{color:#e39a85}
     </style>`;
 
-function render(meta: PageMeta, body: string): string {
+/** attrs：给内容容器加的属性，例如章节页的 Pagefind 搜索标记 */
+function render(meta: PageMeta, body: string, attrs = ''): string {
   return template
     .replace(/<!--seo-->[\s\S]*?<!--\/seo-->/, headTags(meta))
-    .replace('<div id="root"></div>', `<div id="root">${body ? `<div class="pre">${body}</div>` : ''}</div>`);
+    .replace('<div id="root"></div>', `<div id="root">${body ? `<div class="pre"${attrs}>${body}</div>` : ''}</div>`);
 }
 
 function write(file: string, html: string) {
@@ -126,7 +129,7 @@ function write(file: string, html: string) {
 const chapterPath = (b: BookMeta, ch: number) => `/${b.id}/${ch}`;
 const CREDITS = '经文：新标点和合本（公有领域）；Berean Standard Bible（公有领域）。';
 const navLinks = (extra = '') =>
-  `<nav>${extra}<a href="/">全部书卷</a><a href="/about">关于本站</a></nav>`;
+  `<nav data-pagefind-ignore>${extra}<a href="/">全部书卷</a><a href="/about">关于本站</a></nav>`;
 
 // ---------- 章节页 ----------
 
@@ -150,31 +153,32 @@ books.forEach((book, bi) => {
     const description = clip(`${book.nameZh}第${ch}章（${book.nameEn} ${ch}）：${summary}`, 120);
 
     const parts: string[] = [];
-    parts.push(`<h1>${esc(heading)}</h1>`);
-    parts.push(`<p class="sub">${esc(book.categoryZh)} · ${esc(book.categoryEn)}</p>`);
+    // 搜索（Pagefind）只索引章节页：data-pagefind-meta 记录标题和书卷/章，data-pagefind-ignore 排除节号、导航等
+    parts.push(`<h1 data-pagefind-meta="title">${esc(heading)}</h1>`);
+    parts.push(`<p class="sub" data-pagefind-ignore>${esc(book.categoryZh)} · ${esc(book.categoryEn)}</p>`);
 
     if (c) {
       commentaryPages++;
-      parts.push(`<h2>${esc(c.title.zh)} <span class="en">${esc(c.title.en)}</span></h2>`);
+      parts.push(`<h2 id="notes">${esc(c.title.zh)} <span class="en">${esc(c.title.en)}</span></h2>`);
       parts.push(`<p>${esc(c.funOverview.zh)}</p>`, `<p class="en">${esc(c.funOverview.en)}</p>`);
       if (c.qaList.length) {
-        parts.push(`<h2>读者常问 · Questions</h2>`);
+        parts.push(`<h2 data-pagefind-ignore>读者常问 · Questions</h2>`);
         for (const qa of c.qaList) {
           parts.push(
-            `<h3>${esc(qa.question.zh)}</h3>`,
+            `<h3 id="${esc(qa.id)}">${esc(qa.question.zh)}</h3>`,
             `<p>${esc(qa.answer.zh)}</p>`,
             `<p class="en"><strong>${esc(qa.question.en)}</strong> ${esc(qa.answer.en)}</p>`,
           );
         }
       }
-      parts.push(`<h2>生活应用 · Takeaway</h2>`, `<p>${esc(c.lifeTakeaway.zh)}</p>`, `<p class="en">${esc(c.lifeTakeaway.en)}</p>`);
-      parts.push(`<h2>经文 · Scripture</h2>`);
+      parts.push(`<h2 id="takeaway">生活应用 · Takeaway</h2>`, `<p>${esc(c.lifeTakeaway.zh)}</p>`, `<p class="en">${esc(c.lifeTakeaway.en)}</p>`);
+      parts.push(`<h2 id="scripture" data-pagefind-ignore>经文 · Scripture</h2>`);
     }
 
     for (const v of verses) {
       const zh = esc(plain(text(v, 'zh_cuv')));
       const en = esc(plain(text(v, 'en_bsb')));
-      parts.push(`<p class="v" id="verse-${v.verse}"><sup>${v.verse}</sup>${zh}<br /><span class="en" lang="en">${en}</span></p>`);
+      parts.push(`<p class="v" id="verse-${v.verse}"><sup data-pagefind-ignore>${v.verse}</sup>${zh}<br /><span class="en" lang="en">${en}</span></p>`);
     }
 
     const prev = ch > 1 ? { b: book, ch: ch - 1 } : bi > 0 ? { b: books[bi - 1], ch: books[bi - 1].totalChapters } : null;
@@ -185,9 +189,12 @@ books.forEach((book, bi) => {
           (next ? `<a href="${chapterPath(next.b, next.ch)}">${esc(next.b.nameZh)} ${next.ch} →</a>` : ''),
       ),
     );
-    parts.push(`<footer>${CREDITS}</footer>`);
+    parts.push(`<footer data-pagefind-ignore>${CREDITS}</footer>`);
 
-    write(`${book.id}/${ch}.html`, render({ path, title, description, type: 'article' }, parts.join('\n')));
+    write(
+      `${book.id}/${ch}.html`,
+      render({ path, title, description, type: 'article' }, parts.join('\n'), ` data-pagefind-body data-pagefind-meta="ref:${book.id}/${ch}"`),
+    );
   }
 });
 

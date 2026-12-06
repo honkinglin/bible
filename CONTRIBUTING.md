@@ -31,6 +31,7 @@ npm ci
 npm run dev          # http://localhost:5173
 npm run typecheck    # site + scripts
 npm run build        # runs every check the deployment runs
+npm run search:dev   # after a build: makes search work in npm run dev
 ```
 
 - Keep pull requests focused, and describe what you changed and how you checked it.

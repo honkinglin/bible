@@ -12,6 +12,7 @@ import {
   List,
   SlidersHorizontal,
   Info,
+  Search,
 } from 'lucide-react';
 import { BookMeta, ViewMode, ThemeMode, FontSize, TranslationMeta, UiLang } from '../types/bible';
 import { PAGE_PATHS, navigate } from '../lib/router';
@@ -41,6 +42,7 @@ interface HeaderProps {
   hasCommentary: boolean;
   /** 当前在「关于」页：隐藏解经开关 */
   isAbout?: boolean;
+  onOpenSearch: () => void;
 }
 
 const FONT_SIZES: FontSize[] = ['sm', 'base', 'lg', 'xl'];
@@ -192,6 +194,16 @@ export const Header: React.FC<HeaderProps> = (props) => {
           >
             <Languages className="w-3.5 h-3.5 text-sacred-600" />
             <span>{isZh ? '中/EN' : 'EN/中'}</span>
+          </button>
+
+          {/* 搜索（所有屏幕都显示） */}
+          <button
+            onClick={props.onOpenSearch}
+            className={iconBtn}
+            title={isZh ? '搜索经文和解经（/ 或 Ctrl+K）' : 'Search Scripture and notes (/ or Ctrl+K)'}
+            aria-label={isZh ? '搜索' : 'Search'}
+          >
+            <Search className="w-4 h-4" />
           </button>
 
           {/* 阅读设置：译本、视图、字号、主题、界面语言 */}
