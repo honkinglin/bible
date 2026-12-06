@@ -37,7 +37,7 @@ if (!template.includes('<!--seo-->') || !template.includes('<div id="root"></div
 const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-/** 去掉 BSB 里表示「原文没有、翻译补充」的方括号 */
+/** 去掉表示「原文没有、翻译补充」的方括号（和合本里很多，BSB 偶尔有） */
 const plain = (s: string) => s.replace(/[[\]]/g, '');
 
 /** 某节在某译本里的文字（没有则为空字符串） */
@@ -146,7 +146,7 @@ books.forEach((book, bi) => {
     const title = c
       ? `${book.nameZh}第${ch}章：${topicOf(c.title.zh, book, ch)} · ${book.nameEn} ${ch} | ${SITE_NAME}`
       : `${book.nameZh}第${ch}章 中英对照 · ${book.nameEn} ${ch} | ${SITE_NAME}`;
-    const summary = c ? c.funOverview.zh : verses.map((v) => text(v, 'zh_cuv')).join('');
+    const summary = c ? c.funOverview.zh : verses.map((v) => plain(text(v, 'zh_cuv'))).join('');
     const description = clip(`${book.nameZh}第${ch}章（${book.nameEn} ${ch}）：${summary}`, 120);
 
     const parts: string[] = [];
@@ -172,7 +172,7 @@ books.forEach((book, bi) => {
     }
 
     for (const v of verses) {
-      const zh = esc(text(v, 'zh_cuv'));
+      const zh = esc(plain(text(v, 'zh_cuv')));
       const en = esc(plain(text(v, 'en_bsb')));
       parts.push(`<p class="v" id="verse-${v.verse}"><sup>${v.verse}</sup>${zh}<br /><span class="en" lang="en">${en}</span></p>`);
     }

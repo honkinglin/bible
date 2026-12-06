@@ -1,0 +1,104 @@
+# Architecture
+
+Vite + React 18 + TypeScript + Tailwind CSS. There is no backend: all content is static JSON under `public/data/`, loaded on demand.
+
+## Project layout
+
+```
+bible/
+├── public/
+│   ├── data/
+│   │   ├── books.json              # the 66 books: names, categories, chapter counts
+│   │   ├── translations.json       # translations included, with license metadata
+│   │   ├── bible/<bookId>.json     # Scripture text, one file per book
+│   │   └── commentaries/           # study notes, one file per chapter, plus index.json
+│   └── og.png                      # share preview image
+├── src/
+│   ├── App.tsx                     # routing, data loading, reading preferences
+│   ├── components/                 # reader, notes panel, header, pickers, About page
+│   ├── content/about.ts            # About page text (edit wording here)
+│   ├── lib/                        # router, localStorage helpers, feedback links
+│   ├── services/bibleService.ts    # fetches and caches data files
+│   └── types/                      # shared TypeScript types
+├── scripts/                        # data, commentary and build tooling (see below)
+├── docs/                           # documentation and the commentary guidelines
+└── .github/                        # CI workflow, Copilot instructions and prompts
+```
+
+## Routing
+
+A small router in `src/lib/router.ts` (no dependency) maps URLs to state:
+
+| URL | Page |
+| --- | --- |
+| `/john/3` | John chapter 3 |
+| `/john/3/16` | John 3, with verse 16 selected and scrolled into view |
+| `/about` | About page |
+| anything else | redirects to the last chapter read, or Genesis 1 |
+
+Reading preferences (view mode, translations, theme, font size, interface language, last position) are kept in `localStorage` under the `bible-insights:` prefix.
+
+## Data formats
+
+### Scripture: `public/data/bible/<bookId>.json`
+
+```json
+{
+  "book": { "id": "john", "nameZh": "约翰福音", "nameEn": "John", "testament": "NT", "totalChapters": 21, "…": "…" },
+  "chapters": [
+    {
+      "chapter": 1,
+      "verses": [
+        { "verse": 1, "zh_cuv": "太初有道…", "zh_ccb": "太初，道已经存在…", "en_bsb": "In the beginning was the Word…" }
+      ]
+    }
+  ]
+}
+```
+
+Each verse has one key per translation ID. Words in `[brackets]` (mostly in CUV) were supplied by the translators and are not in the original; the reader shows them dimmed.
+
+### Commentary files
+
+`public/data/commentaries/<bookId>_<chapter>.json`. Every text field is `{ "zh": "…", "en": "…" }`.
+
+```json
+{
+  "bookId": "john",
+  "chapter": 3,
+  "generatedBy": { "model": "GitHub Copilot", "date": "2026-12-05", "guidelines": "cf0b8ea125" },
+  "title": { "zh": "…", "en": "…" },
+  "subtitle": { "zh": "…", "en": "…" },
+  "readingTime": "4 min",
+  "funOverview": { "zh": "…", "en": "…" },
+  "qaList": [
+    { "id": "q1", "tag": {}, "question": {}, "answer": {}, "relatedVerses": [3, 5] }
+  ],
+  "keyHighlights": [
+    { "id": "h1", "verses": [16], "badge": {}, "title": {}, "note": {} }
+  ],
+  "verseNotes": [
+    { "verse": 5, "word": "重生", "note": {} }
+  ],
+  "lifeTakeaway": { "zh": "…", "en": "…" }
+}
+```
+
+- The schema (zod) and validation rules are in `scripts/lib/commentary.ts`; the matching frontend type is `src/types/commentary.ts`. Change both together.
+- `generatedBy.guidelines` is a hash of the guidelines document used, for traceability.
+- `index.json` lists the chapters that have notes (`["genesis_1", "john_3", …]`). Scripts regenerate it; don't edit it by hand.
+
+## Scripts
+
+| Command | Script | Purpose |
+| --- | --- | --- |
+| `npm run data` | `process_bible.py` | Build `public/data` from `raw_data/` |
+| `npm run commentary:todo` | `todo_commentary.ts` | List chapters without notes |
+| `npm run commentary:prompt` | `prompt_commentary.ts` | Print the full prompt for one chapter |
+| `npm run commentary:import` | `import_commentary.ts` | Validate and save an AI reply |
+| `npm run commentary:generate` | `generate_commentary.ts` | Generate notes with the Claude API |
+| `npm run commentary:validate` | `validate_commentary.ts` | Validate all notes, show coverage |
+| `npm run og-image` | `og/render.ts` | Render the share image |
+| (runs in `build`) | `check_licenses.mjs`, `prerender.ts` | License guard; static pages, sitemap |
+
+The `.ts` scripts run directly on Node.js 24+ (native type stripping), with no build step. `npm run typecheck` checks both the site and the scripts.

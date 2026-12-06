@@ -15,6 +15,8 @@ import {
 } from 'lucide-react';
 import { BookMeta, ViewMode, ThemeMode, FontSize, TranslationMeta, UiLang } from '../types/bible';
 import { PAGE_PATHS, navigate } from '../lib/router';
+import { SOURCE_URL } from '../content/about';
+import { GithubIcon } from './GithubIcon';
 
 interface HeaderProps {
   currentBook: BookMeta | null;
@@ -215,6 +217,18 @@ export const Header: React.FC<HeaderProps> = (props) => {
             )}
           </button>
           )}
+
+          {/* 源代码（平板及以上；手机端在设置菜单里） */}
+          <a
+            href={SOURCE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`hidden sm:flex ${iconBtn}`}
+            title={isZh ? '在 GitHub 上查看源代码' : 'View source on GitHub'}
+            aria-label="GitHub"
+          >
+            <GithubIcon className="w-4 h-4" />
+          </a>
         </div>
       </div>
     </header>
@@ -368,20 +382,29 @@ const SettingsMenu: React.FC<SettingsMenuProps> = ({
             </div>
           </div>
 
-          <a
-            href={PAGE_PATHS.about}
-            onClick={(e) => {
-              e.preventDefault();
-              setOpen(false);
-              navigate(PAGE_PATHS.about);
-            }}
-            className={`flex items-center gap-2 -mx-1 px-2 py-2 rounded-lg text-sm transition-colors border-t pt-3 ${
-              isDark ? 'border-neutral-700 hover:bg-neutral-800' : 'border-stone-200 hover:bg-stone-100'
-            }`}
-          >
-            <Info className="w-4 h-4 text-sacred-600" />
-            {isZh ? '关于本站 · 信仰立场' : 'About · What we believe'}
-          </a>
+          <div className={`-mx-1 pt-2 border-t ${isDark ? 'border-neutral-700' : 'border-stone-200'}`}>
+            <a
+              href={PAGE_PATHS.about}
+              onClick={(e) => {
+                e.preventDefault();
+                setOpen(false);
+                navigate(PAGE_PATHS.about);
+              }}
+              className={`flex items-center gap-2 px-2 py-2 rounded-lg text-sm transition-colors ${isDark ? 'hover:bg-neutral-800' : 'hover:bg-stone-100'}`}
+            >
+              <Info className="w-4 h-4 text-sacred-600" />
+              {isZh ? '关于本站 · 信仰立场' : 'About · What we believe'}
+            </a>
+            <a
+              href={SOURCE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`flex items-center gap-2 px-2 py-2 rounded-lg text-sm transition-colors ${isDark ? 'hover:bg-neutral-800' : 'hover:bg-stone-100'}`}
+            >
+              <GithubIcon className="w-4 h-4" />
+              {isZh ? '源代码 · GitHub' : 'Source code · GitHub'}
+            </a>
+          </div>
         </div>
       )}
     </div>
