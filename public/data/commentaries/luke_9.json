@@ -1,0 +1,242 @@
+{
+  "bookId": "luke",
+  "chapter": 9,
+  "generatedBy": {
+    "model": "Gemini 4 Hydrogen",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "路加福音 第 9 章：十架之路、变像与定意往耶路撒冷",
+    "en": "Luke 9: Feeding Five Thousand, Transfiguration, and Jerusalem"
+  },
+  "subtitle": {
+    "zh": "从五饼二鱼到彼得认信、登山变像，耶稣预言受难并定意往耶路撒冷去。",
+    "en": "From feeding five thousand and Peter's confession to the transfiguration, Jesus foretells the cross and sets out for Jerusalem."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "第 9 章是路加福音全书的关键分水岭。耶稣先差遣十二使徒出去传道医病，接着用五个饼、两条鱼喂饱约五千人。当彼得认出他是「神所立的基督」时，耶稣立刻首次预言自己必须受苦、被杀并在第三日复活，呼召门徒「天天背起他的十字架」。八天后他在山上祷告时面貌改变放光，摩西和以利亚显现与他谈论即将在耶路撒冷成就的事。下山后，他医治被鬼附的独生子，纠正门徒争论谁为大和狭隘排外的心态，并在 9:51 定意向耶路撒冷前行，提醒跟随者付代价的决心。",
+    "en": "Luke 9 marks the great turning point of the Gospel. Jesus sends out the Twelve, then feeds roughly five thousand people with five loaves and two fish. When Peter confesses him as \"the Christ of God,\" Jesus immediately predicts his suffering, death, and resurrection, calling followers to take up their cross daily. Eight days later, he is transfigured on a mountain while Moses and Elijah speak of his coming departure in Jerusalem. Descending, he heals a demonized boy, corrects the disciples' pride and exclusivity, and at 9:51 resolutely sets out for Jerusalem, spelling out the cost of discipleship."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "门徒明明只有五个饼、两条鱼，耶稣为什么还要说「你们给他们吃吧」？",
+        "en": "Why did Jesus tell the disciples \"You give them something to eat\" when they only had five loaves and two fish?"
+      },
+      "answer": {
+        "zh": "傍晚野地里约有五千名男子（若算上妇孺人数更多），门徒务实地建议叫众人散开自谋晚饭（9:12, 14）。耶稣却说「你们给他们吃吧」（9:13），不是在刁难他们，而是邀请刚完成传道实习的使徒们，亲手把手中微薄的资源交出来，在不可能的处境里经历神的供应。耶稣望着天祝福、擘开后，仍是「递给门徒，摆在众人面前」（9:16）。门徒不是旁观者，而是被神使用、把恩典传给饥饿人群的器皿。",
+        "en": "Facing roughly five thousand men (plus women and children) in a desolate place at dusk, the disciples reasonably suggested sending them away to buy food (9:12, 14). Jesus' reply—\"You give them something to eat\" (9:13)—was not meant to mock their helplessness, but to invite the newly returned apostles to place their meager resources in his hands. After blessing and breaking the food, Jesus still hands it to the disciples to distribute (9:16), teaching them that God multiplies what we willingly offer."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "彼得认出耶稣是「神所立的基督」，为什么耶稣却严令保密，还立刻谈受死？",
+        "en": "Once Peter confesses Jesus as \"the Christ of God,\" why does Jesus silence them and immediately predict his death?"
+      },
+      "answer": {
+        "zh": "彼得说对了头衔（9:20），但当时犹太大众心目中的「基督」（受膏君王）是一位带领以色列推翻罗马统治的军事强人。如果不加以修正就四处宣扬，只会引发群众狂热的政治误会。因此耶稣切切嘱咐不可告诉人（9:21），紧接着第一次清楚揭示弥赛亚真正的道路：人子不是去加冕登基，而是必须被宗教领袖弃绝、被杀、第三日复活（9:22）。随后他又把这十字架的模式延伸到每个门徒身上：先舍己，才得着真生命（9:23-25）。",
+        "en": "Peter named the right title (9:20), yet most people expected the Christ to be a conquering political ruler who would overthrow Rome. Spreading the title without redefining it would fuel dangerous misunderstandings. So Jesus strictly tells them not to broadcast it (9:21) and immediately unveils the Messiah's real path: rejection, death, and resurrection on the third day (9:22). He then extends that cross-shaped pattern to all followers: losing one's life for his sake is how one truly saves it (9:23-25)."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "登山变像时，摩西和以利亚为什么要谈论耶稣「去世的事」，天父又为何说「你们要听他」？",
+        "en": "At the transfiguration, why do Moses and Elijah discuss Jesus' \"departure,\" and why does the Father say \"Listen to Him\"?"
+      },
+      "answer": {
+        "zh": "摩西代表律法，以利亚代表先知，两人在荣光中显现，见证整本旧约都指向耶稣。第 31 节和合本译作「去世的事」，原文是 exodos（出埃及/离开），暗示耶稣在耶路撒冷的受死、复活与升天，将成就一场比当年出埃及更伟大的拯救。彼得看见荣光就想「搭三座棚」把他们同等留住（9:33），但云彩中的声音随即纠正：不再是摩西、以利亚和耶稣并列，而是「这是我的儿子，我所拣选的，你们要听他」（9:35，呼应申命记 18:15）。",
+        "en": "Moses represents the Law and Elijah the Prophets, standing with Jesus to show that all of Israel's Scriptures converge on him. The word translated \"departure\" in verse 31 is literally exodos (\"exodus\"), signaling that Jesus' death, resurrection, and ascension in Jerusalem will accomplish a greater liberation than Israel's exodus from Egypt. When Peter tries to build three shelters as if keeping Moses, Elijah, and Jesus on equal footing (9:33), the Father's voice settles it—echoing Deuteronomy 18:15: \"This is My Son, whom I have chosen. Listen to Him!\" (9:35)."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        31,
+        33,
+        35
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「任凭死人埋葬他们的死人」「手扶着犁向后看的不配进神的国」，是不是太不近人情？",
+        "en": "Aren't Jesus' sayings \"Let the dead bury their own dead\" and \"no one who looks back is fit\" overly harsh?"
+      },
+      "answer": {
+        "zh": "这两句话需要放在 9:51「定意向耶路撒冷去」的紧迫背景下来听。第二个人说「容我先回去埋葬我的父亲」（9:59），当时若父亲刚过世，儿子通常已在治丧而不会在路上随行；不少学者认为这话更可能指「等我尽完养老送终的本分、父亲百年之后再来跟从」。耶稣并非反对孝敬父母（他自己就看顾母亲，也教导当孝敬父母），而是用夸张的对比句提醒：天国的呼召不能被「等以后条件成熟再说」无限拖延。第三个人想回去辞别家里人（9:61），耶稣提醒耕田若一直回头看，犁沟必然歪斜——跟随主需要专一而不拖泥带水的心志。",
+        "en": "These sharp sayings belong to the urgent turning point of 9:51 as Jesus sets out for Jerusalem. In verse 59, a son whose father had just died would normally already be home mourning, so many scholars note the request likely meant waiting until his father eventually passed away years later. Jesus is not dismissing care for parents, but warning against putting off God's call indefinitely until life feels convenient. Likewise, looking back while plowing ruins the furrow (9:62): following the kingdom calls for wholehearted focus."
+      },
+      "relatedVerses": [
+        51,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        20,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "认信基督，然后背起十字架",
+        "en": "Confessing Christ and Taking Up the Cross"
+      },
+      "note": {
+        "zh": "彼得刚认出耶稣是基督，耶稣就把「荣冠」换成了「十字架」。只有路加特别加上「天天」两个字（9:23）：背十字架不只是危机时的壮举，更是每天放下自我中心、跟随主的日常操练。",
+        "en": "Right after Peter's confession, Jesus replaces triumphal expectations with the cross. Unique to Luke is the word \"daily\" (9:23): discipleship means daily self-denial in ordinary life."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        30,
+        31,
+        35
+      ],
+      "title": {
+        "zh": "荣光中的变像与天父的嘱咐",
+        "en": "Glory on the Mountain and the Father's Command"
+      },
+      "note": {
+        "zh": "在十字架的阴影临近之前，天父让三位门徒短暂瞥见耶稣原本的荣耀，并亲口吩咐「你们要听他」。声音过后「只见耶稣一人在那里」（9:36）——他就是神启示的终极焦点。",
+        "en": "Before the shadow of the cross deepens, three disciples glimpse Jesus' true glory and hear the Father say, \"Listen to Him!\" Afterward, \"only Jesus was present\" (9:36)—the center of all Scripture."
+      },
+      "badge": {
+        "zh": "核心启示",
+        "en": "Key Revelation"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        46,
+        48
+      ],
+      "title": {
+        "zh": "谁为大？接待小孩子的人",
+        "en": "Who Is Greatest? Welcoming a Little Child"
+      },
+      "note": {
+        "zh": "耶稣刚预言受死，门徒却在争论谁更伟大。耶稣拉过一个在当时毫无社会地位的小孩子站在旁边，翻转门徒的攀比：真正的大，在于谦卑接待看似微不足道的人。",
+        "en": "While Jesus speaks of his death, the disciples argue over status. Placing a socially powerless child beside him, Jesus reverses their values: true greatness welcomes the least."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        51,
+        55,
+        56
+      ],
+      "title": {
+        "zh": "定意向耶路撒冷去：救命而非灭命",
+        "en": "Set Toward Jerusalem to Save, Not Destroy"
+      },
+      "note": {
+        "zh": "撒马利亚村庄拒绝接待时，雅各和约翰想学以利亚求天降火烧灭他们（列王纪下 1:10）。耶稣却责备门徒的报复心，坚定走向耶路撒冷的十字架：人子来不是要灭人，而是要救人。",
+        "en": "When a Samaritan village rejects them, James and John want to call down fire like Elijah (2 Kings 1:10). Jesus rebukes their vengeful zeal and walks toward Jerusalem—coming to save lives, not destroy them."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "把脚上的尘土跺下去",
+      "note": {
+        "zh": "犹太人离开外邦地踏回本地时常会拍掉鞋上的尘土。门徒若在一座拒绝福音的城门口这样做，表示已尽到传讲责任，对方需自行承担拒绝的后果。",
+        "en": "A symbolic gesture showing the messengers had fulfilled their duty and were leaving responsibility for rejecting the gospel with that town."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "十二篮子",
+      "note": {
+        "zh": "门徒原本以为五个饼完全不够，最后收拾的零碎竟装满十二篮——恰好像以色列十二支派，每位使徒手里都多了一满篮，显出神供应的丰盛。",
+        "en": "Twelve baskets of leftovers—echoing Israel's twelve tribes and one basket for each apostle—underscoring God's abundant provision."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "十字架",
+      "note": {
+        "zh": "在罗马帝国统治下，十字架是公开处决重犯的残酷刑具，背起十字架走过街道意味着向旧我彻底告别。耶稣借此比喻每天放下私欲、忠心跟随。",
+        "en": "Under Rome, carrying one's cross was a condemned prisoner's walk to execution. Jesus uses it to picture daily surrender of self-interest to follow him."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "去世的事",
+      "note": {
+        "zh": "希腊文为 exodos，字面即「出埃及」或「离开」，既指耶稣将在耶路撒冷受死、复活并升天，也暗示他要带出新约的救赎。",
+        "en": "The Greek word is exodos (\"departure\" or \"exodus\"), pointing to Jesus' death, resurrection, and ascension as the new, greater deliverance."
+      }
+    },
+    {
+      "verse": 51,
+      "word": "定意",
+      "note": {
+        "zh": "原文直译为「定睛面向」或「刚毅地立定心志」，标志着路加福音从第 9 章 51 节起正式进入耶稣走向耶路撒冷的长途旅程（一直延续到第 19 章）。",
+        "en": "Literally \"set his face,\" marking the start of Luke's long Travel Narrative (9:51–19:27) as Jesus resolutely journeys toward the cross."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "这一章里，门徒闹了不少笑话：想搭三座棚、赶鬼赶不出来、争论谁最大、还想求火烧死不接待他们的人。但耶稣并没有嫌弃这群笨拙的同伴，反而一步步带他们学什么叫真正的跟随。今天我们同样常把精力耗在比较和急躁上，愿我们也听见那句「天天背起十字架」——在日常小事里放下争竞，专心向前走。",
+    "en": "The disciples stumble repeatedly in Luke 9—wanting three shelters on the mountain, failing to heal, arguing over greatness, and wanting fire on unfriendly villagers. Yet Jesus patiently keeps teaching them what following him really means. In our own impatience and status-seeking, his call to take up the cross daily invites us to lay down pride and keep walking forward with him."
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "bookId": "luke",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Gemini 4 Hydrogen",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "路加福音 第 10 章：差遣七十人、好撒马利亚人与马大马利亚",
+    "en": "Luke 10: The Seventy, the Good Samaritan, and Mary & Martha"
+  },
+  "subtitle": {
+    "zh": "耶稣差遣七十人传神国，借好撒马利亚人讲邻舍，并在马大家谈上好福分。",
+    "en": "Jesus sends seventy messengers, tells the Good Samaritan parable, and affirms Mary's quiet devotion in Martha's home."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "踏上往耶路撒冷的路途后，耶稣扩大宣教队伍，差遣七十人（部分古卷作七十二人）两个两个地走在前头，传讲「神的国临近了」。他们欢喜回来报告连鬼也服从时，耶稣提醒真正值得欢喜的是名字记在天上。随后面对律法师「谁是我的邻舍」的试探，耶稣讲出著名的好撒马利亚人比喻，打破族群与宗教的界线，把「谁是邻舍」转成「去作别人的邻舍」。最后在马大和马利亚姐妹家中，耶稣温柔安抚忙乱的马大，肯定坐在他脚前听道的马利亚选择了那上好的福分。",
+    "en": "Continuing toward Jerusalem, Jesus expands his mission by sending seventy (some manuscripts: seventy-two) disciples two by two ahead of him to announce God's kingdom. When they return thrilled that demons obey them, Jesus redirects their joy to having their names written in heaven. Next, answering a lawyer's test—\"Who is my neighbor?\"—Jesus tells the Parable of the Good Samaritan, turning a boundary-drawing question into a call to show mercy across ethnic divides. The chapter closes at Martha and Mary's home, where Jesus gently affirms Mary's attentive listening as \"the good portion.\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣为什么差遣「七十个人」两个两个地出去，还不准带口袋和鞋、在路上也不要问安？",
+        "en": "Why did Jesus send seventy-two disciples two by two without bags, sandals, or roadside greetings?"
+      },
+      "answer": {
+        "zh": "「七十」（部分古卷作「七十二」）让人联想到摩西在民数记 11:16 挑选的七十位长老，也常被视为象征地上万邦的数目——再次呼应路加对普世救恩的视野。两个两个同行既能彼此照应，也符合两人作见证的律法原则。不带钱囊和备用鞋，是为了让他们学习倚靠神和接待之人的供应（10:4, 7）；而古代中东路上寒暄问安往往耗时很长，「不要问人的安」并不是没礼貌，而是强调使命刻不容缓（10:4, 9）。",
+        "en": "The number seventy (seventy-two in some manuscripts) recalls Moses' seventy elders in Numbers 11:16 and traditional counts of the world's nations—fitting Luke's universal vision. Going in pairs provided mutual support and credible witness. Traveling without purse, bag, or extra sandals taught reliance on God and local hospitality (10:4, 7). And since traditional Middle Eastern roadside greetings were lengthy rituals, skipping them underscored the urgency of the message (10:4, 9)."
+      },
+      "relatedVerses": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Context"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "门徒赶鬼成功回来很开心，耶稣为什么说「不要因鬼服了你们就欢喜」？",
+        "en": "Why does Jesus tell the returning disciples not to rejoice that demons submit to them?"
+      },
+      "answer": {
+        "zh": "耶稣并非否定他们服事的果效——第 18 节他也欢喜地回应「我曾看见撒但从天上坠落，像闪电一样」。但他敏锐地看出，人很容易把属灵能力或工作成绩当成骄傲的资本，一旦哪天经历低谷或能力看似减弱，喜乐就会跟着崩塌。因此他把门徒的视线从「我能做什么」转到「我是谁」：真正稳固不变的喜乐，在于你们的名字已经因恩典记录在天上（10:20）。紧接着第 21 节耶稣自己就在圣灵里欢乐，感谢天父把奥秘向「婴孩」般的谦卑人显明。",
+        "en": "Jesus is not belittling their ministry—in verse 18 he celebrates Satan's defeat like lightning. Yet he knows how quickly human hearts tie joy to visible success and spiritual power, which can breed pride or collapse when ministry feels dry. So he anchors their joy in grace rather than achievement: \"rejoice that your names are written in heaven\" (10:20). Right after, Jesus himself rejoices in the Spirit, thanking the Father for revealing these truths to humble, childlike hearts (10:21)."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "在「好撒马利亚人」比喻里，祭司和利未人为什么绕道走，耶稣又为何选撒马利亚人作主角？",
+        "en": "In the Good Samaritan parable, why did the priest and Levite pass by, and why make a Samaritan the hero?"
+      },
+      "answer": {
+        "zh": "从耶路撒冷下耶利哥是一条荒凉陡峭的下坡山路，常有盗匪出没（10:30）。那人「被打个半死」，看似已像死尸；按旧约洁净条例，祭司和利未人若碰触死尸就会在礼仪上不洁净，影响圣殿当值，再加上害怕强盗仍在附近埋伏，于是他们选择「从那边过去了」（10:31-32）。偏偏最后停下来救人的，是当时被犹太人视为信仰混杂、彼此敌对的撒马利亚人（10:33）。律法师原本想问「谁有资格算我的邻舍」（10:29），耶稣却把问题倒过来：怜悯受伤者的人，才是他的邻舍（10:36-37）。",
+        "en": "The steep, rocky descent from Jerusalem to Jericho was notorious for bandits (10:30). Leaving a victim \"half dead\" meant a priest or Levite risked ritual defilement if the man were dead—disqualifying them from temple duties—not to mention ambush danger, so they crossed to the other side (10:31-32). Shockingly, the rescuer is a Samaritan, a group Jews despised as religious and ethnic rivals (10:33). The lawyer wanted to narrow down who counted as his neighbor (10:29), but Jesus flips the question: go and be a neighbor through mercy (10:36-37)."
+      },
+      "relatedVerses": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        36,
+        37
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Context"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣说马利亚选了「上好的福分」，是不是表示像马大那样热心接待和做事不重要？",
+        "en": "When Jesus says Mary chose \"the good portion,\" does that mean Martha's practical serving doesn't matter?"
+      },
+      "answer": {
+        "zh": "绝对不是。就在前几节的好撒马利亚人比喻里，耶稣才刚吩咐人「你去照样行吧」（10:37），可见实际行动极其重要。耶稣呼唤「马大！马大！」（10:41）时语气充满亲切，他批评的不是「伺候」，而是「为许多的事思虑烦扰」（10:40-41）——马大忙到心里焦躁，甚至抱怨妹子和主自己。马利亚坐在耶稣脚前（10:39，这是古代学生向拉比学习的标准姿势），抓住了主就在眼前的宝贵时刻。服事本身很好，但不能取代与主同在的安静聆听。",
+        "en": "Not at all. Just verses earlier, Jesus ended the Good Samaritan parable with \"Go and do likewise\" (10:37), showing active service matters deeply. When Jesus gently says, \"Martha, Martha\" (10:41), he does not rebuke her hospitality; he addresses her \"worried and upset\" distraction that boiled over into resentment (10:40-41). Mary, sitting at Jesus' feet—the classic posture of a disciple learning from a rabbi (10:39)—prioritized listening to him while he was right there. Service is good, yet it must never crowd out communion with the Lord."
+      },
+      "relatedVerses": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misconception"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "求庄稼的主打发工人",
+        "en": "Praying to the Lord of the Harvest"
+      },
+      "note": {
+        "zh": "面对广大的需要，耶稣给门徒的第一个行动不是制定宏大计划，而是先向「庄稼的主」祷告，接着就像羊羔进入狼群一样带着平安信息走出去。",
+        "en": "Facing huge needs, Jesus' first instruction is prayer to the Lord of the harvest—followed by stepping out like lambs among wolves with a message of peace."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        20
+      ],
+      "title": {
+        "zh": "因名字记录在天上欢喜",
+        "en": "Rejoicing That Your Names Are Written in Heaven"
+      },
+      "note": {
+        "zh": "无论服事顺利还是受挫，基督徒最深的喜乐不建立在自己的表现上，而建立在神白白的拣选与接纳上。",
+        "en": "Whether ministry thrives or struggles, a believer's deepest joy rests not on personal performance, but on belonging to God's family by grace."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        33,
+        36,
+        37
+      ],
+      "title": {
+        "zh": "好撒马利亚人：动慈心去作邻舍",
+        "en": "The Good Samaritan: Mercy Without Borders"
+      },
+      "note": {
+        "zh": "律法师准确背出了申命记 6:5 和利未记 19:18 的总纲（10:27），却想划定「谁才算邻舍」。耶稣用撒马利亚人的行动表明，真正的爱不问对方是谁，只问他此刻需要什么。",
+        "en": "The lawyer recited Deuteronomy 6:5 and Leviticus 19:18 correctly (10:27), yet tried to limit who counted as a neighbor. Jesus shows that true love crosses boundaries to meet real need."
+      },
+      "badge": {
+        "zh": "核心比喻",
+        "en": "Key Parable"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        41,
+        42
+      ],
+      "title": {
+        "zh": "不可少的只有一件",
+        "en": "Only One Thing Is Necessary"
+      },
+      "note": {
+        "zh": "路加巧妙地把「好撒马利亚人」和「马利亚听道」紧挨在一起：前者提醒我们不要只顾宗教礼仪而忽略行善，后者提醒我们不要忙于做事而忘了坐下来听主的话。",
+        "en": "Luke places the Good Samaritan and Mary of Bethany side by side: the first warns against religious busyness that neglects mercy; the second warns against frantic service that neglects listening to Jesus."
+      },
+      "badge": {
+        "zh": "生命应用",
+        "en": "Life Application"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "七十个人",
+      "note": {
+        "zh": "早期抄本中有的写作「七十」，有的写作「七十二」（BSB 译作 seventy-two），但两者在旧约中都象征神百姓的长老与普世列邦。",
+        "en": "Ancient manuscripts vary between seventy and seventy-two; both numbers evoke Moses' elders (Numbers 11:16) and the nations of the earth."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "披麻蒙灰",
+      "note": {
+        "zh": "古代近东人表达极度悲伤或悔改的举动：穿上粗糙的山羊毛麻布，把灰烬撒在头上，表示对罪的痛悔。",
+        "en": "An ancient Near Eastern expression of deep grief or repentance: wearing coarse sackcloth and sitting in ashes."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "律法师",
+      "note": {
+        "zh": "指专门研究和教导摩西律法的犹太学者（也称文士），熟悉经文辩论，常通过提问试探拉比的水平。",
+        "en": "An expert in interpreting and teaching the Law of Moses, skilled in legal and theological debate."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "耶利哥",
+      "note": {
+        "zh": "从海拔约七百多米的耶路撒冷一路向下到海平面以下的耶利哥，约二十七公里的荒凉峡谷路，自古以强盗出没闻名。",
+        "en": "About seventeen miles of steep, desolate descent from Jerusalem into the Jordan Valley, notorious for highway robbers."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "油和酒",
+      "note": {
+        "zh": "古代常见的急救用品：酒含酒精可用于清洗消毒伤口，橄榄油则能舒缓疼痛并保护创面。",
+        "en": "Common ancient first-aid supplies: wine served as an antiseptic to clean wounds, while olive oil soothed and protected them."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "路加把「好撒马利亚人」和「马大与马利亚」放在同一章，仿佛给了我们两只脚来走路：一只脚是向外看见身边受伤、被忽略的人，肯停下脚步动慈心去帮一把；另一只脚是向内回到耶稣脚前，不被焦虑和琐事淹没，安静听他的话。愿我们这一周既有撒马利亚人的行动力，也有马利亚的安静心。",
+    "en": "Putting the Good Samaritan right beside Mary and Martha gives us a balanced rhythm for life: outward compassion that stops to help the hurting neighbor in front of us, and inward quietness at Jesus' feet so busyness never turns into anxiety. May we carry both Mary's stillness and the Samaritan's mercy into this week."
+  }
+}

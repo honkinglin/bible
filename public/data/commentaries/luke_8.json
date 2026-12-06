@@ -1,0 +1,263 @@
+{
+  "bookId": "luke",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Gemini 4 Hydrogen",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "路加福音 第 8 章：撒种的比喻与四重权柄",
+    "en": "Luke 8: Parable of the Sower and Jesus' Sovereign Power"
+  },
+  "subtitle": {
+    "zh": "耶稣借撒种比喻论听道，并在风浪、污鬼、血漏与死亡面前显出权柄。",
+    "en": "Jesus teaches on hearing God's word through the sower, then shows authority over storm, demons, illness, and death."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "本章先展现一个常被忽略的画面：除十二门徒外，还有抹大拉的马利亚、希律家宰的妻子约亚拿、苏撒拿等得医治的妇女用财物供给耶稣一行。接着耶稣讲出撒种的比喻，提醒人「应当小心怎样听」，并指出听道而遵行的人才是他真正的亲属。随后路加连续记下四个惊心动魄的神迹，层层显明耶稣的权柄：他一句话平静湖上暴风，赶出格拉森人身上名叫「群」的污鬼，停下脚步医治患病十二年的血漏妇人，又使管会堂睚鲁十二岁的女儿从死里复活。",
+    "en": "Luke 8 begins with a striking detail: alongside the Twelve, healed women—including Mary Magdalene, Joanna, and Susanna—support Jesus' traveling ministry out of their own means. Jesus then tells the Parable of the Sower, urging listeners to pay attention to how they hear, and identifies his true family as those who hear and obey God's word. Next come four dramatic displays of authority: calming a raging storm on the lake, freeing a man possessed by \"Legion,\" healing a woman after twelve years of bleeding, and raising Jairus' twelve-year-old daughter from death."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "路加特别提到几位妇女用财物供给耶稣和门徒，这在当时有多不寻常？",
+        "en": "Why is Luke's mention of women financially supporting Jesus' ministry so notable?"
+      },
+      "answer": {
+        "zh": "在第一世纪犹太社会中，拉比收门徒几乎只收男性，很少让女性一路随行受教。路加却特意记下抹大拉的马利亚、赫罗德（希律）家宰苦撒的妻子约亚拿、苏撒拿等好些妇女（8:2-3）。她们曾被耶稣医治释放，如今既作门徒随行听道，又用自己的财物实际托住整个宣教团队的日常开销。路加用这段朴实的记载表明：神国里没有二等公民，女性从一开始就是福音使命中不可或缺的同伴。",
+        "en": "In first-century Judea, rabbis rarely traveled with female disciples. Luke deliberately names Mary Magdalene, Joanna (wife of Herod's household manager Chuza), Susanna, and many other women (8:2-3). Having been healed by Jesus, they travel as learners and fund the group's daily needs out of their own resources. Luke highlights that from the very beginning, women were essential partners in the mission of God's kingdom."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Context"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣为什么说用比喻是「叫他们看也看不见，听也听不明」？难道他不想让人懂吗？",
+        "en": "Why does Jesus say parables are spoken so others \"may not see\" or \"may not understand\"?"
+      },
+      "answer": {
+        "zh": "耶稣在 8:10 引用了以赛亚书 6:9，并不是说他存心把真诚寻求的人拒之门外——第 8 节他刚大声呼吁「有耳可听的，就应当听」，第 16 节也强调点灯不是为了藏起来，而是要照亮人。比喻就像一面筛子：只来看热闹、心里刚硬拒绝悔改的人，听完只觉得是个农夫故事就走了；而像门徒那样谦卑留下来发问「这比喻是什么意思」（8:9）的人，神就把神国的奥秘向他们敞开。关键在于「怎样听」（8:18）。",
+        "en": "Quoting Isaiah 6:9 in verse 10 does not mean Jesus wants to block sincere seekers—just earlier he cried out, \"He who has ears to hear, let him hear\" (8:8), and in verse 16 he says lamps are lit to be seen. Parables act as a filter: casual or hardened listeners hear a farming story and walk away unchanged, while humble listeners like the disciples stay and ask what it means (8:9), receiving deeper insight. Everything turns on \"how you listen\" (8:18)."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        15,
+        16,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "格拉森被鬼附的人得医治时，为什么一群猪会冲下山崖淹死？当地人又为何请耶稣离开？",
+        "en": "Why did the herd of pigs drown when the man was freed, and why did the Gerasenes ask Jesus to leave?"
+      },
+      "answer": {
+        "zh": "耶稣渡湖到了外邦人居住的格拉森地区（猪群在犹太区很少见，这正是当地以外邦人为主的细节）。污鬼求耶稣不要立刻把它们赶入「无底坑」，并求准进入猪群，结果猪群失控投湖（8:31-33）。经文没有说明为什么耶稣准许这个请求，但这一幕至少让所有人亲眼看见：原本折磨一个人到赤身住坟茔的邪恶势力确实被彻底驱逐了，并且一个人的生命远比一群财产更宝贵。可惜当地居民看见经济损失与超自然能力，因「害怕得很」而请耶稣离开（8:37）；反倒是刚得救的那人，受差遣留在家乡传扬神的作为（8:39）。",
+        "en": "Jesus crosses into Gentile territory on the eastern shore (indicated by the large herd of pigs). The demons beg not to be sent to the Abyss and ask to enter the pigs, which rush into the lake (8:31-33). Luke doesn't explain every reason Jesus granted their request, yet the dramatic outcome made the man's deliverance undeniable—and showed that one human life restored to sanity matters infinitely more than property. Sadly, overwhelmed by fear and loss, the townspeople asked Jesus to leave (8:37), while the healed man became a witness at home (8:39)."
+      },
+      "relatedVerses": [
+        26,
+        30,
+        31,
+        32,
+        33,
+        35,
+        37,
+        39
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "血漏妇人已经悄悄得医治了，耶稣为什么还要当众问「摸我的是谁」？",
+        "en": "Once the bleeding woman was healed, why did Jesus stop and ask, \"Who touched Me?\""
+      },
+      "answer": {
+        "zh": "按利未记 15:25 的律法，长期患血漏的妇人处于礼仪不洁的状态，她不敢公开挤到耶稣面前，怕被人指责或连累他人，只想悄悄摸一下衣裳边就走（8:43-44）。耶稣停下来问「摸我的是谁」，绝不是为了责怪她，而是要给她更完整的恢复：第一，帮她澄清不是靠「摸衣服的法术」，而是「你的信救了你」（8:48）；第二，让她当众说出实情（8:47），让全城的人都知道她已经洁净，可以体面地回到正常生活里。",
+        "en": "Under Leviticus 15:25, twelve years of bleeding kept this woman ceremonially unclean and socially isolated, which explains why she approached secretly from behind (8:43-44). Jesus asks \"Who touched Me?\" not to embarrass her, but to complete her restoration. First, he clarifies that it was not magic in his cloak, but \"your faith has healed you\" (8:48). Second, calling her forward (8:47) lets the whole crowd hear she is healed, restoring her dignity and place in the community."
+      },
+      "relatedVerses": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "睚鲁的女儿明明已经断气了，耶稣为什么说「她不是死了，是睡着了」？",
+        "en": "Why did Jesus say Jairus' daughter was \"not dead but asleep\" when everyone knew she had died?"
+      },
+      "answer": {
+        "zh": "从第 49 节报信人的话、第 53 节众人的嗤笑，以及第 55 节「她的灵魂便回来」可知，女孩当时确实已经死了。耶稣说她「是睡着了」，并不是误判病情，而是从神的能力来看死亡：在众人眼中死亡是绝望的终点，但在掌管生命的主面前，叫死人复活就像把睡着的人叫醒一样容易（8:54）。「睡了」后来也成了新约信徒形容死亡的盼望用语，因为死亡不再拥有最后的发言权。",
+        "en": "Verses 49, 53, and 55 (\"her spirit returned\") leave no doubt that the girl had truly died. Jesus calls it \"sleep\" not as a medical mistake, but from God's perspective: what looks final and hopeless to mourners is, to the Lord of life, as reversible as waking a sleeping child (8:54). In the New Testament, \"falling asleep\" becomes a hopeful image for death because death no longer has the last word."
+      },
+      "relatedVerses": [
+        49,
+        50,
+        52,
+        53,
+        54,
+        55
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        15,
+        18
+      ],
+      "title": {
+        "zh": "小心怎样听：诚实善良、忍耐结实的心",
+        "en": "Pay Attention to How You Listen"
+      },
+      "note": {
+        "zh": "同一粒神的道落在四种土里，差别不在种子，而在土壤。路旁的冷漠、磐石上的浅根、荆棘里的分心，都会让道无法结果；唯有持守在诚实善良的心里、忍耐坚持，才能结实百倍。",
+        "en": "The same seed falls on four soils; the difference lies in the heart's receptivity. Neglect, shallow roots, and worldly distractions choke the word, while a noble, persevering heart bears lasting fruit."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        24,
+        25
+      ],
+      "title": {
+        "zh": "连风和水也听从他",
+        "en": "Even the Winds and Water Obey Him"
+      },
+      "note": {
+        "zh": "门徒在暴风中惊呼「我们丧命啦」，耶稣一开口，狂风大浪立刻平静（呼应诗篇 107:29）。他在船上看似睡着了，其实始终掌管着受造界的一切。",
+        "en": "In a life-threatening gale, Jesus rebukes the wind and raging water into calm (echoing Psalm 107:29). Even when he seemed asleep, the Creator was right there in the boat."
+      },
+      "badge": {
+        "zh": "核心神迹",
+        "en": "Key Miracle"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        38,
+        39
+      ],
+      "title": {
+        "zh": "回家传说神为你做了何等大的事",
+        "en": "Go Home and Tell What God Has Done"
+      },
+      "note": {
+        "zh": "得释放的格拉森人想跟着耶稣走，耶稣却打发他回自己城里作见证。不是每个人都需要离开家乡，在原本认识我们的亲友邻舍中间活出改变，就是真实的使命。",
+        "en": "The freed man begged to sail away with Jesus, yet Jesus sent him back to his own town. Sometimes our clearest calling is testifying to God's mercy right among the people who knew our past."
+      },
+      "badge": {
+        "zh": "生命应用",
+        "en": "Life Application"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        48,
+        50
+      ],
+      "title": {
+        "zh": "「不要怕，只要信！」",
+        "en": "\"Do Not Be Afraid; Just Believe\""
+      },
+      "note": {
+        "zh": "绝望的血漏妇人与刚接到女儿死讯的睚鲁，都在绝境中被耶稣的话托住。信不是靠自己硬撑出乐观，而是在走投无路时仍紧紧抓住耶稣。",
+        "en": "Both the trembling woman and grieving Jairus are steadied by Jesus' words. Faith here is not forced optimism, but clinging to Jesus when every human option has run out."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "抹大拉的马利亚",
+      "note": {
+        "zh": "来自加利利海西岸抹大拉城的马利亚，曾被七个鬼附身而得耶稣释放。她后来也是见证耶稣受难与复活的重要门徒。",
+        "en": "Mary from Magdala on the Sea of Galilee, whom Jesus freed from seven demons; she later becomes a key witness to his crucifixion and resurrection."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "荆棘",
+      "note": {
+        "zh": "耶稣亲自解释荆棘指「今生的思虑、钱财、宴乐」。它们未必都是坏事，但若任由它们占满心田，就会挤干灵里生长的空间。",
+        "en": "Jesus defines the thorns as \"worries, riches, and pleasures of this life\"—everyday concerns that quietly crowd out spiritual growth if left unchecked."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "群",
+      "note": {
+        "zh": "原文来自拉丁词 legio，指罗马军团的编制（满编可达数千名士兵），用来形容附在这人身上的邪灵数量极多、势力庞大。",
+        "en": "From the Latin legio, a Roman military legion of up to several thousand soldiers—expressing the overwhelming number and force of the demons."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "无底坑",
+      "note": {
+        "zh": "犹太传统与新约（如启示录 20:1-3）中指幽暗、囚禁邪灵等候最终审判的深渊之地。",
+        "en": "The Abyss, understood in Jewish and New Testament thought (compare Revelation 20:1-3) as the prison of evil spirits awaiting final judgment."
+      }
+    },
+    {
+      "verse": 43,
+      "word": "血漏",
+      "note": {
+        "zh": "长期不止的妇科出血。除了身体虚弱与倾家荡产的痛苦，按律法（利未记 15:25）她还长期处于不洁状态，无法正常参与敬拜与社交。",
+        "en": "Chronic hemorrhage that drained both her health and savings, while also keeping her ceremonially unclean under Leviticus 15:25."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "撒种的比喻里最贴近我们日常的，往往不是路旁的硬心，而是「荆棘」——今生的焦虑、忙碌、对钱财和享受的追逐，不知不觉把神的话挤到角落。今天读完这一章，我们可以问问自己：最近心田里长了哪些「荆棘」？在风浪或无助中，我是否愿意听他一句「不要怕，只要信」，把主权交回给他？",
+    "en": "Of all the soils in Jesus' parable, the thorny ground feels closest to everyday life: worries, busyness, and chasing comfort quietly crowd out God's word. Today we might ask what thorns have been taking over our attention—and in whatever storm we face, listen again to Jesus' gentle call: \"Do not be afraid; just believe.\""
+  }
+}

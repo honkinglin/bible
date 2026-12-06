@@ -1,0 +1,250 @@
+{
+  "bookId": "luke",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Gemini 4 Hydrogen",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "路加福音 第 7 章：百夫长的信心与多得恩免的爱",
+    "en": "Luke 7: The Centurion's Faith and Forgiven Much"
+  },
+  "subtitle": {
+    "zh": "耶稣赞叹百夫长的信心，复活拿因寡妇独子，并在西门家中赦免罪人女子。",
+    "en": "Jesus marvels at a centurion's faith, raises a widow's son at Nain, and forgives a weeping woman at Simon's table."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "本章连结起四幅动人的画面，显明耶稣的怜悯如何跨越身份与绝望。在迦百农，一位爱护犹太百姓的罗马百夫长深知权柄之道，相信耶稣只需说一句话就能医好他宝贵的仆人；在拿因城门，耶稣怜悯失去独生子的寡妇，叫少年人从死里坐起。面对在监牢中派人来询问的施洗约翰，耶稣以瞎子看见、死人复活的事迹印证弥赛亚的来临。最后在法利赛人西门的宴席上，一位哭泣的女子用香膏抹他的脚，耶稣借两个欠债人的比喻说出：多得恩免的人，爱也多。",
+    "en": "Luke 7 weaves four moving encounters that reveal Jesus' compassion crossing social and spiritual barriers. In Capernaum, a Roman centurion trusts that Jesus can heal his valued servant with a single word, astounding Jesus. At the gate of Nain, moved with pity for a widow, Jesus raises her only son back to life. When imprisoned John the Baptist sends messengers to ask if he is the Coming One, Jesus points to his healing deeds. Finally, at Simon the Pharisee's dinner, a weeping woman anoints Jesus' feet, prompting the parable of two debtors: whoever is forgiven much loves much."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "罗马百夫长是外邦军官，为什么犹太长老会替他求情，耶稣又为何惊叹他的信心？",
+        "en": "Why did Jewish elders speak up for a Roman centurion, and why did Jesus marvel at his faith?"
+      },
+      "answer": {
+        "zh": "当时罗马驻军通常不受犹太百姓欢迎，但这位百夫长却「爱我们的百姓，给我们建造会堂」（7:5），因此连地方长老也主动为他说好话。更难得的是他本人的谦卑：长老说他「配得」（7:4），他自己却托朋友传话「我不敢当……只要你说一句话，我的仆人就必好了」（7:6-7）。他从军队的上下级命令体会到，疾病在耶稣的话语面前也像士兵一样必须听令。一个外邦军官竟比许多熟悉圣经的以色列人更清楚耶稣的权柄，这令耶稣由衷赞叹（7:9）。",
+        "en": "Roman officers were rarely popular in Judea, yet this centurion loved the Jewish people and built their synagogue (7:5), earning the elders' support. Even more striking is his humility: the elders call him \"worthy\" (7:4), while he insists, \"I am not worthy... just say the word, and my servant will be healed\" (7:6-7). From military command he grasped that sickness must obey Jesus' word just as soldiers obey orders. Seeing a Gentile officer recognize his authority so clearly amazed Jesus (7:9)."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Context"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "施洗约翰之前已为耶稣施洗并见证天开，为什么在监里还会问「那将要来的是你吗」？",
+        "en": "Why did John the Baptist ask from prison if Jesus was \"the One who was to come\"?"
+      },
+      "answer": {
+        "zh": "约翰在路加福音 3:16-17 曾宣告弥赛亚手里拿着簸箕、要用火施行审判；然而他自己却被希律关在监牢里（3:20），外头听到的尽是耶稣在加利利医病传道的消息，却迟迟不见推翻恶政或立刻审判的迹象。这与他原本期待的弥赛亚时间表不太一样，难免生出困惑（7:19）。耶稣没有责备他的疑惑，而是当场行出医治，并引用以赛亚书 35:5-6 与 61:1 的景象回复他：神国的工作正在展开，最后温柔地勉励「凡不因我跌倒的，就有福了」（7:22-23）。",
+        "en": "In Luke 3:16-17, John expected the Messiah to arrive with winnowing fork and fire, bringing swift judgment. Sitting in Herod's prison (3:20) while hearing reports of Jesus' quiet healing ministry in Galilee, John wondered why judgment seemed delayed (7:19). Rather than scolding John's honest doubt, Jesus heals people on the spot and echoes Isaiah 35:5-6 and 61:1 as proof that God's promised renewal is underway, gently adding, \"Blessed is the one who does not fall away on account of Me\" (7:22-23)."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣刚说「没有一个大过约翰的」，为什么紧接着又说「神国里最小的比他还大」？",
+        "en": "Why does Jesus call John unequaled among prophets, yet say the least in God's kingdom is greater than he?"
+      },
+      "answer": {
+        "zh": "耶稣肯定约翰是旧约先知行列的高峰：正如玛拉基书 3:1 所预言，只有约翰亲手为弥赛亚预备道路并指认出他（7:26-28）。但这里比较的不是个人品格的高低，而是「所处救恩时代」的分别。约翰站在旧约时代的门槛上，远远望见并指向新纪元，却在耶稣受死复活之前就殉道了；而神国里哪怕最普通的一位信徒，都亲身生活在基督已经完成救赎、圣灵已经赐下的时代里，享有约翰当年只能盼望的福分（7:28）。",
+        "en": "Jesus honors John as the climax of the old-covenant prophets—the one foretold in Malachi 3:1 to prepare the Messiah's way (7:26-28). Yet the contrast in verse 28 is about eras of salvation history rather than personal moral rank. John stood on the threshold, pointing forward to the coming kingdom before the cross and resurrection; even the humblest believer living after Christ's finished work experiences the fullness of the kingdom that John could only announce from afar."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣说「她许多的罪都赦免了，因为她的爱多」，难道她是靠爱换取赦免吗？",
+        "en": "When Jesus says \"her many sins have been forgiven, for she has loved much,\" did her love earn forgiveness?"
+      },
+      "answer": {
+        "zh": "如果只看第 47 节前半句，很容易产生「爱换取赦免」的误解，但前面第 41-43 节的比喻和第 50 节已经把顺序说得很清楚。比喻中两个欠债人都是「无力偿还」，债主先「开恩免了」债，然后欠得多的那个人才因此更爱债主（7:42）。可见女子的爱不是赦免的条件，而是她已经领受恩典、确信自己得赦免后自然流露的结果。第 50 节耶稣最后总结得最明白：「你的信救了你；平平安安回去吧！」",
+        "en": "Read alone, verse 47 could sound as if love earned forgiveness, but the parable in verses 41-43 and the closing blessing in verse 50 settle the order. Both debtors were \"unable to repay,\" and the moneylender forgave them first; the one forgiven more then loved more in response (7:42). Her weeping and perfume are the grateful fruit of grace received, not the price paid for it. Verse 50 makes it unmistakable: \"Your faith has saved you; go in peace.\""
+      },
+      "relatedVerses": [
+        37,
+        38,
+        41,
+        42,
+        43,
+        47,
+        48,
+        50
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misconception"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        7,
+        9
+      ],
+      "title": {
+        "zh": "只要你说一句话：超越边界的大信心",
+        "en": "Just Say the Word: Faith Across Boundaries"
+      },
+      "note": {
+        "zh": "四福音中极少记载耶稣「希奇」别人的事，这位外邦百夫长却是例外。他不凭身份邀功，只单纯信靠耶稣话语的权柄，预表了外邦人因信进入神国。",
+        "en": "The Gospels rarely say Jesus marveled at someone, making this Roman officer remarkable. Claiming no merit of his own, he trusts the bare word of Jesus' authority."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "主看见那寡妇，就怜悯她",
+        "en": "The Lord Saw Her and Had Compassion"
+      },
+      "note": {
+        "zh": "在古代社会，寡妇失去独生子意味着既丧亲又失去经济依靠。没有人求耶稣，他却主动停下送殡队伍、按着杠叫少年人复活，把儿子交回母亲（呼应列王纪上 17:23）。",
+        "en": "In that society, a widow losing her only son meant grief and destitution. Unasked, Jesus stops the funeral procession, raises the young man, and gives him back to his mother (echoing 1 Kings 17:23)."
+      },
+      "badge": {
+        "zh": "核心画面",
+        "en": "Key Scene"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22,
+        23
+      ],
+      "title": {
+        "zh": "把疑惑带到耶稣面前的答案",
+        "en": "Bringing Honest Doubt to Jesus"
+      },
+      "note": {
+        "zh": "当信仰与期待落空而产生动摇时，约翰没有自己闷着，而是派人直接问耶稣。耶稣用真实的医治作为凭据，也提醒我们在不明白全貌时仍不因他跌倒。",
+        "en": "When reality didn't match his expectations, John sent his questions straight to Jesus. Jesus answers with tangible deeds of mercy and encourages steady trust."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        47,
+        50
+      ],
+      "title": {
+        "zh": "蒙恩越多，爱得越深",
+        "en": "Forgiven Much, Loving Much"
+      },
+      "note": {
+        "zh": "西门把耶稣当普通客人，连基本的洗脚水都没准备；曾被视为「罪人」的女子却献上眼泪与最珍贵的香膏。真正改变人心的不是挑剔的律法，而是白白的赦免。",
+        "en": "Simon skipped basic hospitality, while the woman society labeled a sinner poured out tears and costly perfume. Only freely given forgiveness awakens that kind of love."
+      },
+      "badge": {
+        "zh": "生命应用",
+        "en": "Life Application"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "百夫长",
+      "note": {
+        "zh": "罗马军队中的基层军官，通常统领约八十至一百名士兵，既有实权，也熟悉军令与权柄体系。",
+        "en": "A Roman army officer commanding roughly eighty to a hundred soldiers, deeply familiar with chains of command and authority."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "按着杠",
+      "note": {
+        "zh": "古代犹太人多用敞开的木架或担架抬着包裹好的遗体出城安葬，触摸杠或遗体按律法会让人礼仪上不洁，但耶稣毫不犹豫地伸手。",
+        "en": "An open wooden bier used to carry a wrapped body for burial. Touching it normally brought ritual uncleanness, yet Jesus reaches out without hesitation."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "吹笛",
+      "note": {
+        "zh": "耶稣用孩子在街市玩「婚宴」和「葬礼」的游戏来比喻那世代的人：既嫌约翰太苦修，又嫌耶稣太亲近人群，怎么都不满意。",
+        "en": "Jesus pictures children playing wedding and funeral games in the marketplace: critics rejected John for fasting and Jesus for feasting—nothing pleased them."
+      }
+    },
+    {
+      "verse": 37,
+      "word": "玉瓶",
+      "note": {
+        "zh": "用雪花石膏制成的长颈小瓶，用来密封保存昂贵的香膏，往往是女子极其珍贵的随身财产。",
+        "en": "A sealed alabaster jar used to preserve costly perfume, often a woman's most prized possession."
+      }
+    },
+    {
+      "verse": 41,
+      "word": "银子",
+      "note": {
+        "zh": "BSB 译作 denarii（得拿利），一得拿利约等于当时普通工人一天的工资。五十和五百的差距，相当于不到两个月与一年半以上的工钱。",
+        "en": "The denarius was roughly a day's wage for a laborer—making fifty versus five hundred denarii the difference between under two months' and nearly two years' pay."
+      }
+    },
+    {
+      "verse": 44,
+      "word": "水洗脚",
+      "note": {
+        "zh": "当时人穿凉鞋走在尘土路上，热情的主人照例会为宾客提供洗脚水、亲面问安并抹油，西门却省去了这些礼节。",
+        "en": "Because guests wore sandals on dusty roads, courteous hosts offered water for feet, a greeting kiss, and oil—courtesies Simon neglected."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "第 7 章里有两个对照很值得我们放在心上：一是约翰在低谷中诚实把疑问带到耶稣面前，二是西门和女人在同一张桌子上的不同反应。当我们软弱、怀疑时，不必假装坚强，只管把问题带给主；而在面对别人的过失时，若记得自己也是那「无力偿还却蒙开恩免债」的人，心就会柔软许多。",
+    "en": "Luke 7 leaves us with two quiet invitations: bring your honest doubts to Jesus just as John did, and remember how much debt we ourselves have been forgiven. When we stop comparing ourselves with others like Simon and recognize the grace we have received, gratitude and gentleness naturally follow."
+  }
+}
