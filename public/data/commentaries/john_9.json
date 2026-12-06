@@ -1,0 +1,246 @@
+{
+  "bookId": "john",
+  "chapter": 9,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约翰福音 第 9 章：生来瞎眼的人",
+    "en": "John 9: The Man Born Blind"
+  },
+  "subtitle": {
+    "zh": "一个从来没有见过光的人被医治，他的见证越来越清楚，那些「看得见」的人却越来越看不见。",
+    "en": "A man who had never seen light receives sight, and his testimony grows clearer, while those who claim to see grow blinder."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "耶稣经过时，看见一个生来瞎眼的人。门徒问：是谁犯了罪，使他生来如此？耶稣回答，不是他也不是他父母，而是要在他身上显出神的作为来。耶稣用唾沫和泥抹在他眼睛上，叫他到西罗亚池去洗，他就看见了。邻舍不敢相信，法利赛人则因这天是安息日而争论，不断盘问这个人，甚至叫来他的父母。父母怕被赶出会堂，不敢多说。这个人的回答却越来越清楚：他先说耶稣是个先知，又说他必是从神来的，最后被赶出会堂时，耶稣找到他，他说：「主啊，我信！」就拜耶稣。耶稣说：我来是要叫不能看见的可以看见，能看见的反瞎了眼。",
+    "en": "As Jesus passes by he sees a man blind from birth. The disciples ask whose sin caused it; Jesus answers that neither this man nor his parents sinned, but that God's works might be displayed in him. Jesus makes mud with saliva, puts it on the man's eyes and sends him to wash in the Pool of Siloam, and he comes back seeing. The neighbors cannot believe it, and the Pharisees argue because it is the Sabbath, questioning the man repeatedly and even summoning his parents, who fear being put out of the synagogue and say little. The man's replies grow ever clearer: first Jesus is a prophet, then he must be from God, and finally, after being expelled, Jesus finds him and he says, \"Lord, I believe,\" and worships. Jesus says he came so that the blind may see and those who see may become blind."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「是谁犯了罪」？苦难是不是一定因为某个人的罪？",
+        "en": "\"Who sinned?\" Is suffering always caused by someone's sin?"
+      },
+      "answer": {
+        "zh": "门徒的问题反映了当时常见的想法：灾病是对罪的报应。耶稣的回答是：「也不是这人犯了罪，也不是他父母犯了罪」（9:3），这与他在路加福音 13:1-5 对待加利利人遭难的态度一致，他不接受简单的因果推理，约伯记也是在整卷书里挑战同样的看法。「是要在他身上显出神的作为来」这句话容易被误解，似乎神特意让这个人瞎眼好显明自己。许多解经家提醒，这句话也可以理解为：苦难并不是故事的结局，神的作为可以在其中显明。耶稣的回应不是为苦难提供理由，而是走向这个人并医治他。",
+        "en": "The disciples' question reflects a common idea of the time: sickness is punishment for sin. Jesus answers, \"Neither this man nor his parents sinned\" (9:3), consistent with his response to the Galileans' deaths in Luke 13:1-5; he rejects simple cause-and-effect reasoning, as the whole book of Job also challenges. \"That the works of God might be displayed in him\" is easily misread as God deliberately making the man blind. Many interpreters point out it can also mean that suffering is not the end of the story, and God's work can be displayed within it. Jesus does not supply a reason for the suffering; he goes to the man and heals him."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣为什么用唾沫和泥？为什么要他去西罗亚池洗？",
+        "en": "Why did Jesus use saliva and mud, and why send him to wash in Siloam?"
+      },
+      "answer": {
+        "zh": "耶稣医治的方式有很多种，这里的做法特别：唾沫和泥抹在眼睛上（9:6），然后叫他去洗。约翰没有解释泥的意义，所以我们不必过度推测。有人看到创造的暗示，人是用泥土造的（创世记 2:7），耶稣在这里「重新造」了一双眼睛。约翰却特别指出一个细节：「西罗亚翻出来就是『奉差遣』」（9:7）。这个人需要自己动身，走去洗，他的顺服是医治的一部分。耶稣不是在远处一句话解决，而是邀请他参与，这个人没有抗拒，「去一洗，回头就看见了」。",
+        "en": "Jesus healed in many ways, but this one is distinctive: saliva and mud on the eyes (9:6), then a command to go and wash. John does not explain the mud, so we need not over-speculate. Some see a hint of creation, since people were formed from the earth (Genesis 2:7) and Jesus here \"remakes\" eyes. John does single out one detail: \"Siloam\" means \"sent\" (9:7). The man must set out himself and walk to wash, and his obedience is part of the healing. Jesus does not settle it with a word from afar but invites participation; the man does not resist, and \"went and washed and came home seeing.\""
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这个被医治的人，对耶稣的认识是怎样一步步加深的？",
+        "en": "How does the healed man's understanding of Jesus deepen step by step?"
+      },
+      "answer": {
+        "zh": "这一章最动人的部分，是这个人的见证逐步清晰。起初他只能说「有一个人，名叫耶稣」（9:11）；被法利赛人盘问时，他说「是个先知」（9:17）；再被追问，他说出了那句质朴而有力的话：「有一件事我知道，从前我是眼瞎的，如今能看见了」（9:25）；后来他推理出「这人若不是从神来的，什么也不能做」（9:33）。被赶出会堂后，耶稣找到他，问他信不信神的儿子，他回答：「主啊，我信！」就拜耶稣（9:38）。他的眼睛先被打开，然后是心。他是用自己所经历的，一步步走向信心。",
+        "en": "The most moving part of the chapter is the man's gradually clearing testimony. At first all he can say is \"the man they call Jesus\" (9:11); questioned by the Pharisees he says, \"He is a prophet\" (9:17); pressed further he utters the plain, strong line: \"One thing I do know: I was blind but now I see!\" (9:25); then he reasons, \"If this man were not from God, He could do nothing\" (9:33). After he is cast out, Jesus finds him and asks whether he believes in the Son of Man; he answers, \"Lord, I believe,\" and worships (9:38). His eyes are opened first, then his heart; he walks step by step to faith from what he has experienced."
+      },
+      "relatedVerses": [
+        11,
+        17,
+        25,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Life"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "他的父母为什么不敢多说？「赶出会堂」是什么意思？",
+        "en": "Why were his parents reluctant to say more, and what does \"put out of the synagogue\" mean?"
+      },
+      "answer": {
+        "zh": "父母承认他是他们的儿子，生来瞎眼，但「至于他如今怎么能看见，我们却不知道」（9:21），约翰解释，他们是怕犹太人，因为「若有认耶稣是基督的，要把他赶出会堂」（9:22）。在当时，会堂不仅是宗教聚会的地方，也是社区生活与身份的中心，被赶出会堂，意味着被孤立。学者对「赶出会堂」的具体制度有不同看法：有人认为这反映的是约翰福音写成时的处境，也就是教会与会堂发生分裂之时；无论如何，对这对父母来说，这是真实的社会代价。他们的沉默，也让我们看到跟随耶稣可能付出什么。",
+        "en": "The parents confirm he is their son and was born blind, but \"how he can see now, or who opened his eyes, we don't know\" (9:21). John explains they feared the Jews, who had agreed that anyone confessing Jesus as Christ would be put out of the synagogue (9:22). The synagogue was not only a place of worship but the center of community life and identity, so expulsion meant isolation. Scholars debate the exact institution; some think it reflects the situation when John was written, when the church and synagogue were parting. Either way, it was a real social cost for these parents, and their silence shows what following Jesus could cost."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        34
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「能看见的，反瞎了眼」是什么意思？",
+        "en": "What does \"those who see will become blind\" mean?"
+      },
+      "answer": {
+        "zh": "耶稣在这里说出了整章的主题：「我为审判到这世上来，叫不能看见的，可以看见；能看见的，反瞎了眼」（9:39）。这里的「看见」与「瞎眼」是属灵上的比喻。那个生来瞎眼的人承认自己看不见，求耶稣，结果既看见了身体上的光，也看见了耶稣是谁。法利赛人则坚持说「难道我们也瞎了眼吗？」（9:40），他们自以为看得清楚，拒绝承认自己需要光。耶稣的回答是：「你们若瞎了眼，就没有罪了；但如今你们说『我们能看见』，所以你们的罪还在」（9:41）。承认自己的需要，是得到光的起点。",
+        "en": "Jesus states the chapter's theme: \"For judgment I have come into this world, so that the blind will see and those who see will become blind\" (9:39). \"Seeing\" and \"blindness\" are spiritual images. The man born blind admits he cannot see and turns to Jesus, so he gains both physical sight and sight of who Jesus is. The Pharisees insist, \"Are we blind too?\" (9:40), sure they see clearly and refusing to admit they need light. Jesus replies, \"If you were blind, you would have no sin; but now that you say, 'We see,' your guilt remains\" (9:41). Admitting our need is the beginning of receiving light."
+      },
+      "relatedVerses": [
+        39,
+        40,
+        41
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        25
+      ],
+      "title": {
+        "zh": "有一件事我知道",
+        "en": "One thing I do know"
+      },
+      "note": {
+        "zh": "面对一群学问渊博的人的连环追问，这个人没有神学理论，只有一个无法被推翻的事实：从前我瞎眼，如今我看见了。这是最朴素也最有力的见证。",
+        "en": "Facing relentless questions from learned men, the man has no theological theory, only an unshakable fact: I was blind and now I see. It is the simplest and strongest kind of testimony."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "title": {
+        "zh": "耶稣找到他",
+        "en": "Jesus found him"
+      },
+      "note": {
+        "zh": "这个人因为说了实话被赶出去，耶稣听见，就「遇见他」。那些宗教领袖把他拒之门外，耶稣却亲自去找他，并让他看见自己是谁。",
+        "en": "Cast out for telling the truth, the man is found by Jesus. The religious leaders shut him out, but Jesus goes looking for him and shows him who he is."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        39,
+        41
+      ],
+      "title": {
+        "zh": "最深的瞎眼",
+        "en": "The deepest blindness"
+      },
+      "note": {
+        "zh": "最危险的瞎眼，不是看不见，而是以为自己能看见。耶稣这句话，也是对每个读经人的提醒：我们是否愿意被光照亮？",
+        "en": "The most dangerous blindness is not being unable to see but thinking we see. Jesus' word is a reminder to every reader of Scripture: are we willing to be lit up by the light?"
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "拉比",
+      "note": {
+        "zh": "意思是「我的老师」，是对教师的尊称。门徒这样称呼耶稣，说明他们把他当作老师来请教。",
+        "en": "Meaning \"my teacher,\" a respectful title. The disciples use it as they bring him a question."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "世上的光",
+      "note": {
+        "zh": "耶稣在约翰福音 8:12 已经这样宣告，这里通过医治一个瞎子，把话变成了看得见的事实。",
+        "en": "Jesus declared this in John 8:12, and here, by healing a blind man, the words become visible fact."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "西罗亚池",
+      "note": {
+        "zh": "耶路撒冷城南的水池，由隧道从基训泉引水而来，是城内重要的水源。约翰解释它的名字意思是「奉差遣」。",
+        "en": "A pool in the south of Jerusalem fed by a tunnel from the Gihon Spring, an important water source. John explains its name means \"sent.\""
+      }
+    },
+    {
+      "verse": 22,
+      "word": "赶出会堂",
+      "note": {
+        "zh": "即被逐出犹太社群，不能参加聚会，往往也影响生计和人际关系。",
+        "en": "Expulsion from the Jewish community: no attending gatherings, often with effects on livelihood and relationships."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "摩西的门徒",
+      "note": {
+        "zh": "法利赛人以此自居，表示他们依靠律法，也借此与耶稣的门徒区分开来。",
+        "en": "The Pharisees' self-description, showing reliance on the Law and distinguishing themselves from Jesus' disciples."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果有人问你为什么信，你不需要有完整的答案。这个人没有，他只说了「从前我是眼瞎的，如今能看见了」。这个星期，不妨想一想：有哪一件事，是在遇见耶稣之后真的不同了？用一两句话，把它说给一个人听。",
+    "en": "If someone asks why you believe, you do not need a complete answer. This man did not have one; he just said, \"I was blind but now I see.\" This week, think of one thing that has truly been different since meeting Jesus, and tell it to someone in a sentence or two."
+  }
+}
