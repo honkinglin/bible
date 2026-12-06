@@ -29,6 +29,7 @@ The Scripture text comes word for word from established translations. The notes 
 - **Study notes for each chapter**: overview, reader Q&A, highlights, word notes and takeaways, with verse links that jump to the text.
 - **Made for reading**: paper, light and dark themes, four font sizes, a Chinese or English interface, and a bottom-sheet layout on phones.
 - **Share verses as images**: pick a few verses, a style and a size, and get an image with the reference and a QR code back to the passage. Made for WeChat and other apps where links aren't clickable.
+- **Works offline**: install it to your home screen like an app. Chapters you read are saved automatically, or save the whole Bible (about 5 MB) in one tap.
 - **A link for every chapter and verse** (`/john/3`, `/john/3/16`), easy to bookmark and share. The site remembers where you stopped.
 - **Fast and findable**: a fully static site, with every chapter prerendered as HTML for search engines and share previews.
 - **Feedback built in**: every note has a "Report" link that opens a prefilled GitHub issue.

@@ -18,6 +18,7 @@ import { BookMeta, ViewMode, ThemeMode, FontSize, TranslationMeta, UiLang } from
 import { PAGE_PATHS, navigate } from '../lib/router';
 import { SOURCE_URL } from '../content/about';
 import { GithubIcon } from './GithubIcon';
+import { OfflineSettings } from './OfflineSettings';
 
 interface HeaderProps {
   currentBook: BookMeta | null;
@@ -314,7 +315,7 @@ const SettingsMenu: React.FC<SettingsMenuProps> = ({
 
       {open && (
         <div
-          className={`absolute right-0 mt-2 w-72 max-w-[calc(100vw-1.5rem)] p-4 rounded-2xl border shadow-xl space-y-4 z-40 ${
+          className={`absolute right-0 mt-2 w-72 max-w-[calc(100vw-1.5rem)] max-h-[calc(100dvh-5rem)] overflow-y-auto p-4 rounded-2xl border shadow-xl space-y-4 z-40 ${
             isDark ? 'bg-neutral-900 border-neutral-700 text-stone-200' : 'bg-[#fdfbf8] border-stone-200 text-stone-800'
           }`}
         >
@@ -393,6 +394,8 @@ const SettingsMenu: React.FC<SettingsMenuProps> = ({
               </button>
             </div>
           </div>
+
+          <OfflineSettings isZh={isZh} isDark={isDark} label={label} />
 
           <div className={`-mx-1 pt-2 border-t ${isDark ? 'border-neutral-700' : 'border-stone-200'}`}>
             <a

@@ -40,6 +40,7 @@ export const ABOUT_SECTIONS: AboutSection[] = [
       { zh: '中英对照的全本圣经，可以切换中文译本和英文译本。', en: 'The whole Bible side by side in Chinese and English, with a choice of translations.' },
       { zh: '逐章解经：一分钟导读、读者常问的问题、重点经文和字词注释、生活应用。', en: 'Chapter-by-chapter notes: a one-minute overview, common questions, key verses, word notes, and everyday application.' },
       { zh: '每一章、每一节都有自己的链接，方便收藏和分享。', en: 'A link for every chapter and verse, easy to bookmark and share.' },
+      { zh: '可以添加到手机桌面，没网也能读：读过的章节会自动保存，也可以在「阅读设置」里下载全本。', en: 'Add it to your home screen and read offline: chapters you open are saved, or download the whole Bible in Reading settings.' },
     ],
   },
   {
@@ -122,8 +123,8 @@ export const ABOUT_SECTIONS: AboutSection[] = [
     title: { zh: '隐私', en: 'Privacy' },
     bullets: [
       {
-        zh: '不需要注册或登录。阅读设置和读到的位置只保存在你自己的浏览器里。',
-        en: 'No sign-up or login. Your reading settings and last position are stored only in your own browser.',
+        zh: '不需要注册或登录。阅读设置、读到的位置和离线保存的经文只保存在你自己的设备上。',
+        en: 'No sign-up or login. Your reading settings, last position and offline copies are stored only on your own device.',
       },
       {
         zh: '搜索在你的浏览器里完成，输入的内容不会发送给任何人。',

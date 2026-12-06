@@ -17,7 +17,7 @@ bible/
 │   ├── App.tsx                     # routing, data loading, reading preferences
 │   ├── components/                 # reader, notes panel, header, pickers, About page
 │   ├── content/about.ts            # About page text (edit wording here)
-│   ├── lib/                        # router, localStorage helpers, feedback links, search, share images, analytics
+│   ├── lib/                        # router, localStorage helpers, feedback links, search, share images, analytics, PWA
 │   ├── services/bibleService.ts    # fetches and caches data files
 │   └── types/                      # shared TypeScript types
 ├── scripts/                        # data, commentary and build tooling (see below)
@@ -49,6 +49,14 @@ The dev server has no index until you run `npm run build && npm run search:dev` 
 ## Share images
 
 `src/lib/shareImage.ts` draws the image on a canvas in the browser (text wrapping, auto font size, QR code via `qrcode-generator`). `src/components/ShareDialog.tsx` is the UI and is loaded only when someone opens it. Unpaired quotation marks are removed from the excerpt, and CC BY-SA translations are credited on the image.
+
+## Offline and install (PWA)
+
+- `public/manifest.webmanifest` and `public/icons/` make the site installable. Icons are rendered from `scripts/icons/icon.html` with `npm run icons`.
+- `public/sw.js` is the service worker, registered only in production builds (`src/lib/pwa.ts`). Pages go to the network first and fall back to the cached home page, which is the app shell and renders any chapter from cached data. `/assets/` files are cached once (their names are hashed); notes are network-first so updates show up; Scripture files are served from cache and refreshed in the background.
+- When a new deploy changes the home page, old scripts and styles are removed from the cache.
+- **Save the whole Bible** in Reading settings (`src/components/OfflineSettings.tsx`) downloads all 66 books and the current notes into the same cache.
+- Bump `VERSION` in `sw.js` when you change caching rules; old caches are deleted when the new worker activates. Local `npm run dev` doesn't register the worker.
 
 ## Data formats
 
@@ -111,6 +119,7 @@ Each verse has one key per translation ID. Words in `[brackets]` (mostly in CUV)
 | `npm run commentary:generate` | `generate_commentary.ts` | Generate notes with the Claude API |
 | `npm run commentary:validate` | `validate_commentary.ts` | Validate all notes, show coverage |
 | `npm run og-image` | `og/render.ts` | Render the share image |
+| `npm run icons` | `icons/render.ts` | Render the app icons |
 | `npm run search:dev` | (Pagefind) | Copy the search index into `public/` for `npm run dev`; run after `npm run build` |
 | (runs in `build`) | `check_licenses.mjs`, `prerender.ts`, Pagefind | License guard; static pages, sitemap; search index |
 

@@ -1,0 +1,30 @@
+<!doctype html>
+<!-- 应用图标。?size=512&pad=0.2&radius=0.22：pad 是图案四周留白占比，radius 是圆角占比（0 = 方形，iOS 和可遮罩图标用 0）。改完运行 npm run icons -->
+<html>
+<head>
+<meta charset="UTF-8" />
+<style>
+  html, body { margin: 0; overflow: hidden; background: transparent; }
+  .bg { position: absolute; inset: 0; background: radial-gradient(circle at 70% 22%, #c0583e 0%, #a34832 45%, #843725 100%); }
+  .glow { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(255,214,140,.55) 0%, rgba(255,214,140,0) 70%); }
+  svg { position: absolute; }
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="glow"></div>
+<svg viewBox="0 0 24 24" fill="none" stroke="#fbf3e6" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+</svg>
+<script>
+  const q = new URLSearchParams(location.search);
+  const size = Number(q.get('size') || 512), pad = Number(q.get('pad') || 0.2), radius = Number(q.get('radius') || 0);
+  for (const el of [document.documentElement, document.body]) Object.assign(el.style, { width: size + 'px', height: size + 'px' });
+  document.querySelector('.bg').style.borderRadius = radius * size + 'px';
+  const inner = size * (1 - pad * 2);
+  Object.assign(document.querySelector('svg').style, { left: size * pad + 'px', top: size * pad + 'px', width: inner + 'px', height: inner + 'px' });
+  const g = size * 0.7;
+  Object.assign(document.querySelector('.glow').style, { width: g + 'px', height: g + 'px', left: size * 0.5 - g / 2 + 'px', top: size * 0.08 + 'px' });
+</script>
+</body>
+</html>

@@ -11,6 +11,7 @@
     "search:dev": "pagefind --site dist --output-path public/pagefind",
     "preview": "vite preview",
     "og-image": "node scripts/og/render.ts",
+    "icons": "node scripts/icons/render.ts",
     "data": "python3 scripts/process_bible.py",
     "commentary:generate": "node scripts/generate_commentary.ts",
     "commentary:validate": "node scripts/validate_commentary.ts",
