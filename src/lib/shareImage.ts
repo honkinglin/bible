@@ -54,7 +54,7 @@ const PALETTES: Record<CardStyle, Palette> = {
   crimson: { bg: ['#7a3424', '#4a1d13'], glow: 'rgba(255,200,140,0.22)', text: '#fbf3e6', muted: 'rgba(251,243,230,0.68)', accent: '#f2c879' },
 };
 
-const ZH_FONT = '"Noto Serif SC", "Songti SC", "STSong", "SimSun", serif';
+const ZH_FONT = '"Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif';
 const EN_FONT = 'Georgia, "Times New Roman", serif';
 const W = 1080;
 const PAD = 96;

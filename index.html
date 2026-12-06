@@ -16,9 +16,15 @@
         if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-boot-theme', t);
       } catch (e) {}
     </script>
+    <!--
+      思源宋体来自 Google Fonts，在国内经常连不上。普通的 <link rel="stylesheet"> 会让浏览器等它加载完才显示页面，
+      连不上时可能白屏十几秒。所以先用 media="print"（不阻塞显示）下载，加载完再生效；
+      在此之前、或者一直加载不到时，页面用系统宋体显示（tailwind.config.js 里的 font-serif 后备字体）。
+    -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
   </head>
   <body class="bg-[#fcfaf7] text-stone-800 antialiased selection:bg-amber-200">
     <div id="root"></div>

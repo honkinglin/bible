@@ -25,7 +25,8 @@ export default {
         }
       },
       fontFamily: {
-        serif: ['"Noto Serif SC"', '"Songti SC"', 'Georgia', 'serif'],
+        // 思源宋体可能加载不到（见 index.html），后面依次是本机装的同款字体、苹果和 Windows 的宋体
+        serif: ['"Noto Serif SC"', '"Noto Serif CJK SC"', '"Source Han Serif SC"', '"Songti SC"', '"STSong"', 'Georgia', '"SimSun"', 'serif'],
         sans: ['"PingFang SC"', '"Inter"', 'system-ui', 'sans-serif'],
       }
     },
