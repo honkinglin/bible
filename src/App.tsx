@@ -1,4 +1,5 @@
 import { useState, useEffect, useLayoutEffect, useRef, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import {
   BookMeta,
   BookDetailData,
@@ -12,6 +13,7 @@ import { ChapterCommentary } from './types/commentary';
 import { fetchBooksList, fetchBookData, fetchCommentary, fetchTranslations } from './services/bibleService';
 import { useRoute, navigate, buildPath } from './lib/router';
 import { usePersistentState, readStored, writeStored, oneOf, isString, isBoolean } from './lib/storage';
+import { beforeSendMiddleware } from './lib/analytics';
 import { useMediaQuery } from './lib/useMediaQuery';
 import { Header } from './components/Header';
 import { BibleReader } from './components/BibleReader';
@@ -345,6 +347,9 @@ export default function App() {
         uiLang={uiLang}
         theme={theme}
       />
+
+      {/* Vercel Web Analytics */}
+      <Analytics mode="auto" beforeSend={beforeSendMiddleware} />
     </div>
   );
 }
