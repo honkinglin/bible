@@ -1,0 +1,233 @@
+{
+  "bookId": "john",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约翰福音 第 3 章：重生与神爱世人",
+    "en": "John 3: New Birth and God's Love for the World"
+  },
+  "subtitle": {
+    "zh": "一位法利赛人夜里来访，耶稣对他说出了圣经中最著名的一节：「神爱世人，甚至将他的独生子赐给他们。」",
+    "en": "A Pharisee visits Jesus by night and hears the best-known verse in the Bible: \"For God so loved the world.\""
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "尼哥德慕是法利赛人，也是犹太人的官，他趁夜里来见耶稣，承认耶稣是从神那里来的老师。耶稣却直接说：人若不重生，就不能见神的国。尼哥德慕听不明白，耶稣便用风作比喻，说明圣灵的工作如何隐秘而真实，又提到摩西在旷野举蛇，人子也要被举起来，叫一切信他的得永生。紧接着是约翰福音 3:16：神爱世人，甚至将独生子赐给他们。耶稣来不是要定世人的罪，而是要拯救；光已经来到世间，只是人往往爱黑暗。后半章，施洗约翰的门徒因为耶稣也在施洗而不安，约翰的回答是：「他必兴旺，我必衰微。」",
+    "en": "Nicodemus, a Pharisee and a member of the Jewish ruling council, comes to Jesus by night and acknowledges him as a teacher from God. Jesus tells him bluntly that no one can see the kingdom of God without being born again. Nicodemus is puzzled, and Jesus uses the wind to show how the Spirit works, hidden yet real, and recalls how Moses lifted up the serpent in the wilderness so the Son of Man must be lifted up, that all who believe may have eternal life. Then comes John 3:16: God so loved the world that he gave his only Son. Jesus came not to condemn the world but to save it; light has come into the world, yet people often love darkness. In the second half, John the Baptist's disciples are uneasy that Jesus is also baptizing, and John answers, \"He must increase, but I must decrease.\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「从水和灵生的」是什么意思？「重生」又是什么？",
+        "en": "What does \"born of water and the Spirit\" mean, and what is new birth?"
+      },
+      "answer": {
+        "zh": "「重生」的原文 anōthen 有双关意思：既是「再一次」，也是「从上头」。尼哥德慕只想到第一种，所以问人如何能再进母腹（3:4）；耶稣的意思是第二种：这是从神来的新生命。「从水和灵生的」（3:5）有几种常见的解释：一是指洗礼与圣灵，二是呼应以西结书 36:25-27，神应许用清水洒人，使他们洁净，又将新的灵放在他们里面，三是「水」指肉身的出生。基督徒内部有不同看法，但共同点是：重生是神的作为，人无法靠自己的努力做到，就像没有人能自己决定出生一样。",
+        "en": "The Greek anōthen is a pun: it can mean \"again\" or \"from above.\" Nicodemus hears only the first and asks how one can re-enter the womb (3:4); Jesus means the second: new life that comes from God. \"Born of water and the Spirit\" (3:5) has several common readings: baptism and the Spirit; an echo of Ezekiel 36:25-27, where God promises to sprinkle clean water and put a new spirit within his people; or \"water\" as physical birth. Christians differ, but all agree that new birth is God's doing and no one can accomplish it by effort, just as no one chooses to be born."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣为什么提到摩西举蛇？",
+        "en": "Why does Jesus mention Moses lifting up the serpent?"
+      },
+      "answer": {
+        "zh": "这件事记在民数记 21:4-9：以色列人在旷野抱怨，被火蛇咬死很多人，神吩咐摩西做一条铜蛇挂在杆子上，凡被咬而望向铜蛇的，就得活命。耶稣把这件事和自己联系起来：「人子也必照样被举起来，叫一切信他的都得永生」（3:14-15）。「举起来」在约翰福音里有双重含义，既指被钉在十字架上，也指被高举得荣耀（8:28、12:32）。在旷野，人只要信神的话，抬头去看，就得救。同样，被罪所伤的人，只要信靠被举起的耶稣，就得生命。",
+        "en": "The story is in Numbers 21:4-9: Israel grumbled in the wilderness, fiery serpents bit and killed many, and God told Moses to make a bronze serpent on a pole so that anyone bitten who looked at it would live. Jesus connects it to himself: \"so the Son of Man must be lifted up, that everyone who believes in Him may have eternal life\" (3:14-15). \"Lifted up\" in John carries a double sense: crucifixion and exaltation (8:28; 12:32). In the wilderness, people were saved by trusting God's word and looking up. Likewise, those wounded by sin receive life by trusting Jesus lifted up."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "约翰福音 3:16 里的「世人」「独生子」「永生」各是什么意思？",
+        "en": "What do \"world,\" \"one and only Son\" and \"eternal life\" mean in John 3:16?"
+      },
+      "answer": {
+        "zh": "「世人」原文 kosmos，在约翰福音中常指整个人类世界，甚至是背离神的世界，神爱的对象不是好人，而是这个有缺陷的世界。「独生子」原文 monogenēs，意思是「独一无二的」，强调耶稣与父神之间独特的关系，也有「唯一的儿子」的意思。「赐给」表示神是主动付上代价，这也是十字架的暗示。「永生」不单指时间长，而是一种与神相交的生命，约翰福音 17:3 说：认识独一的真神，并认识耶稣基督，这就是永生。这一节的核心是：爱，先于人的回应。",
+        "en": "\"World\" is kosmos, which in John often means the whole human world, even one turned from God; God's love is directed not at good people but at this flawed world. \"One and only Son\" is monogenēs, meaning \"unique, one of a kind,\" stressing Jesus' singular relationship with the Father. \"Gave\" shows God taking the initiative at cost, a hint of the cross. \"Eternal life\" is not just long life but a life of communion with God; John 17:3 says that this is eternal life: that they know the only true God and Jesus Christ. The verse's heart is that love comes before any human response."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣说他不是来定罪，又说「不信的人，罪已经定了」，这怎么理解？",
+        "en": "Jesus says he did not come to condemn, yet \"whoever does not believe is condemned already.\" How do these fit?"
+      },
+      "answer": {
+        "zh": "第 17 节说神差儿子来，目的是拯救，不是定罪。第 18 节并不矛盾，因为它描述的是不信的后果：人本来就在罪中，而不信就是拒绝神提供的出路。第 19-21 节用光与黑暗来解释：光已经来到世间，但人因为自己的行为是恶的，不爱光，倒爱黑暗，就是怕自己的事被显明。「定罪」在于人对光的态度，而不是光要去定人。同样，「行真理的必来就光」（3:21），表示一个人是否亲近耶稣，往往显露他的内心。这些话并不是为了吓人，而是为了说明一个选择的严肃性。",
+        "en": "Verse 17 says God sent the Son to save, not to condemn. Verse 18 does not contradict this; it describes the result of unbelief: people are already in sin, and unbelief rejects the way God provides. Verses 19-21 explain with light and darkness: light has come into the world, but people loved darkness because their deeds were evil, fearing exposure. Condemnation lies in how people respond to the light, not in the light coming to condemn. Likewise \"whoever lives by the truth comes into the light\" (3:21), showing that whether someone draws near to Jesus often reveals the heart. These words are not meant to frighten but to show the seriousness of the choice."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "施洗约翰说「他必兴旺，我必衰微」，他是在失落吗？",
+        "en": "John the Baptist says \"He must increase, but I must decrease.\" Is he disappointed?"
+      },
+      "answer": {
+        "zh": "完全相反。约翰的门徒为他抱不平：以前跟你的人，现在都往耶稣那里去了（3:26）。约翰的回答里没有嫉妒，他说：「若不是从天上赐的，人就不能得什么」（3:27）。他又用婚礼作比喻：新郎的朋友站着，听见新郎的声音就甚喜乐（3:29）。「新郎的朋友」是帮着筹备婚礼的人，他的任务就是把新娘带到新郎面前。约翰明白自己的角色，所以他说「我这喜乐满足了」。第 30 节「他必兴旺，我必衰微」，是所有事奉者的一个很好的榜样。",
+        "en": "Quite the opposite. John's disciples complain on his behalf that everyone is now going to Jesus (3:26). His answer holds no jealousy: \"A man can receive nothing unless it has been given him from heaven\" (3:27). He then uses a wedding picture: the friend of the bridegroom stands and hears him, and rejoices greatly at the bridegroom's voice (3:29). That friend helped prepare the wedding and brought the bride to the groom. John understands his role, so he says, \"this joy of mine is complete.\" \"He must increase, but I must decrease\" (3:30) is a model for everyone who serves."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Life"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "人若不重生",
+        "en": "Unless one is born again"
+      },
+      "note": {
+        "zh": "对尼哥德慕这样有学问、有地位、守律法的人，耶稣也只有一句话：需要新生命。重生不是改善，而是从神而来的新的开始。",
+        "en": "To a learned, respected and law-keeping man like Nicodemus, Jesus has just one word: you need new life. New birth is not improvement but a new beginning from God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "神爱世人",
+        "en": "God so loved the world"
+      },
+      "note": {
+        "zh": "这一节被称为「小福音」，因为它几乎把整个福音概括了：神的爱、他的赐予、人的信，以及永生。",
+        "en": "This verse is often called \"the gospel in miniature,\" summing it up: God's love, his gift, human faith and eternal life."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        30
+      ],
+      "title": {
+        "zh": "他必兴旺，我必衰微",
+        "en": "He must increase, I must decrease"
+      },
+      "note": {
+        "zh": "约翰的这句话，成了很多事奉者的座右铭。在一个人人都想被看见的时代，他选择站在新郎的朋友的位置上，指向别人。",
+        "en": "John's line has become a motto for many who serve. In a time when everyone wants to be seen, he chooses the place of the bridegroom's friend, pointing to another."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "尼哥德慕",
+      "note": {
+        "zh": "法利赛人，也是犹太公会的成员。后来在约翰福音 7:50-51 为耶稣说话，在 19:39 与约瑟一起安葬耶稣。",
+        "en": "A Pharisee and member of the Sanhedrin. He later speaks up for Jesus in John 7:50-51 and helps bury him in 19:39."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "夜里",
+      "note": {
+        "zh": "尼哥德慕夜里来，可能是怕被同僚看见，也可能是夜晚适合安静地谈话。约翰福音里「夜」也常有象征意义。",
+        "en": "He may have come by night to avoid being seen by colleagues, or simply for quiet. In John, night often carries symbolic meaning too."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "风",
+      "note": {
+        "zh": "希腊文 pneuma 同时有「风」「气息」和「灵」的意思。耶稣借此说明圣灵的工作如风，看不见，却真实。",
+        "en": "The Greek pneuma means \"wind,\" \"breath\" and \"Spirit.\" Jesus uses it to show the Spirit's work is like wind, unseen yet real."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "哀嫩",
+      "note": {
+        "zh": "靠近撒冷的一个地方，据说那里水多，适合施洗。具体位置现在尚无定论。",
+        "en": "A place near Salim where there was plenty of water for baptizing. Its exact site is not settled."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "新郎的朋友",
+      "note": {
+        "zh": "犹太婚礼上协助新郎的伴郎，负责安排事宜，并在婚礼上守护新郎和新娘。",
+        "en": "The groomsman at a Jewish wedding who helped the bridegroom with arrangements and stood by the couple."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "尼哥德慕是在夜里偷偷来问问题的人。如果你也是带着疑问来读圣经的，这没有什么不好。耶稣没有赶走他，而是认真回答了他。这个星期，不妨把一个你不敢问人的问题，写下来，带到神面前，诚实地问。",
+    "en": "Nicodemus is someone who came with his questions by night. If you come to Scripture with doubts, there is nothing wrong with that; Jesus did not send him away but answered him seriously. This week, write down a question you have been afraid to ask anyone, bring it to God and ask honestly."
+  }
+}

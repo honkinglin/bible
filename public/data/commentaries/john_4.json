@@ -1,0 +1,245 @@
+{
+  "bookId": "john",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约翰福音 第 4 章：井边的撒马利亚妇人与大臣的儿子",
+    "en": "John 4: The Samaritan Woman at the Well and the Official's Son"
+  },
+  "subtitle": {
+    "zh": "耶稣越过种族、性别与过往，在雅各井边向一个被人回避的女人说出：他就是基督。",
+    "en": "Crossing lines of ethnicity, gender and past, Jesus tells a woman at Jacob's well that he is the Christ."
+  },
+  "readingTime": "10 min",
+  "funOverview": {
+    "zh": "耶稣从犹太回加利利，特意取道撒马利亚。中午，他在雅各井旁遇见一位来打水的撒马利亚妇人，向她要水喝，她很惊讶，因为犹太人和撒马利亚人不来往。耶稣向她提到「活水」，又说出她的婚姻过往，谈到应当在哪里敬拜，最后明确告诉她：「这和你说话的就是他」，指的是弥赛亚。妇人丢下水罐跑回城里见证，许多撒马利亚人相信，耶稣在那里住了两天，人们说「这真是救世主」。后半章，耶稣回到加利利的迦拿，一位大臣的儿子在迦百农病危，耶稣只说一句「回去吧，你的儿子活了」，那人就信了，他的儿子在同一时刻好了。这是约翰福音的第二个神迹。",
+    "en": "Jesus leaves Judea for Galilee and deliberately goes through Samaria. At noon, at Jacob's well, he meets a Samaritan woman drawing water and asks her for a drink; she is surprised, since Jews and Samaritans do not associate. He speaks of \"living water,\" tells her about her marriages, talks about where to worship, and finally tells her plainly that he is the Messiah. She leaves her jar and runs to tell the town, many Samaritans believe, Jesus stays two days, and they say, \"this man really is the Savior of the world.\" In the second half, back in Cana of Galilee, a royal official whose son lies dying at Capernaum begs for help; Jesus says only, \"Go, your son will live,\" the man believes, and the boy recovers at that very hour. This is John's second sign."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么犹太人和撒马利亚人不来往？耶稣为什么要「必须经过撒马利亚」？",
+        "en": "Why did Jews and Samaritans avoid each other, and why did Jesus \"have to\" go through Samaria?"
+      },
+      "answer": {
+        "zh": "撒马利亚人是以色列北国被亚述征服后，当地人与外来移民混居的后代，他们只接受摩西五经，在基利心山敬拜，而犹太人则认为应当在耶路撒冷敬拜（4:20）。几百年的敌意积累下来，使两个群体几乎不往来（4:9）。许多犹太人旅行时宁愿绕道过约旦河，也不走撒马利亚。约翰却说耶稣「必须」经过（4:4），这不是地理上的必要，而是神的安排：有一个人在那口井边等着他。耶稣的行动打破了当时的种族与宗教界限，也预示福音将传到撒马利亚（使徒行传 1:8、8:4-8）。",
+        "en": "Samaritans descended from the northern kingdom's remnant who mixed with settlers after the Assyrian conquest; they accepted only the books of Moses and worshiped on Mount Gerizim, while Jews insisted worship belonged in Jerusalem (4:20). Centuries of hostility meant the two groups barely dealt with each other (4:9), and many Jews traveling north would cross the Jordan rather than go through Samaria. Yet John says Jesus \"had to\" go through it (4:4), not for geography but by divine appointment: someone was waiting at that well. His action breaks ethnic and religious barriers and foreshadows the gospel reaching Samaria (Acts 1:8; 8:4-8)."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        9,
+        20,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「活水」是什么意思？她为什么一开始听不懂？",
+        "en": "What is \"living water,\" and why did she not understand at first?"
+      },
+      "answer": {
+        "zh": "在希伯来文里，「活水」指流动的泉水，与死水池相对，这个词也用来比喻神所赐的生命（耶利米书 2:13）。妇人只想到字面意思：没有打水的器具，井又深，你从哪里得活水呢（4:11）？耶稣则说，他所赐的水要成为人里面的泉源，「直涌到永生」（4:14）。约翰福音 7:37-39 后来解释，这是指圣灵。这位妇人每天中午来打水，也许是为了避开其他人，耶稣却以一杯水开始，一步一步地引导她，从日常的口渴，说到心灵深处的渴望。",
+        "en": "In Hebrew thought \"living water\" meant flowing spring water, as opposed to a stagnant cistern, and the phrase pictures the life God gives (Jeremiah 2:13). She hears only the literal: you have no bucket and the well is deep, so where do you get living water (4:11)? Jesus says the water he gives will become a spring within a person, \"welling up to eternal life\" (4:14). John 7:37-39 later explains this as the Spirit. She came at midday, perhaps to avoid others, and Jesus begins with a drink of water and leads her step by step from everyday thirst to the thirst of the heart."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣说她「有五个丈夫」，是在责备她吗？",
+        "en": "When Jesus says she has had five husbands, is he rebuking her?"
+      },
+      "answer": {
+        "zh": "耶稣的话比较平实：「你说没有丈夫是不错的」（4:17），并没有出现训斥的语气。经文也没有说明她的五段婚姻是怎样结束的，可能有丧偶，也可能有被休或其他原因，我们不应该随意猜测。耶稣的目的，是让她看见他对她了解得很深，却没有因此拒绝她。她的反应是「我看出你是先知」（4:19），然后回去对众人说：「有一个人将我素来所行的一切事都给我说出来了」（4:29）。被看透而没有被抛弃，反而成了她见证的起点。",
+        "en": "Jesus' words are plain: \"You are right to say you have no husband\" (4:17), with no scolding tone. The text does not say how her five marriages ended, whether through death, divorce or otherwise, so we should not guess. His purpose is to show her that he knows her deeply and does not reject her. She responds, \"I see that You are a prophet\" (4:19), and goes to tell the town, \"Come, see a man who told me everything I ever did\" (4:29). Being known yet not cast out becomes the beginning of her testimony."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「用心灵和诚实拜他」是什么意思？",
+        "en": "What does \"worship in spirit and truth\" mean?"
+      },
+      "answer": {
+        "zh": "妇人问的是敬拜的地点：在基利心山还是耶路撒冷（4:20）。耶稣的回答让问题转向：时候将到，如今就是了，真正的敬拜者要「用心灵和诚实」拜父（4:23）。「神是个灵」（4:24），所以他不被任何一个地点局限。「心灵」可以理解为由圣灵所带来的、发自内心的敬拜，「诚实」则是按真理，也就是在耶稣里所启示的神。这并不是否定聚会和仪式，而是说，真正的敬拜不取决于地点或形式，而取决于是否真心、是否按照神所启示的去亲近他。",
+        "en": "The woman asks about place: Mount Gerizim or Jerusalem (4:20). Jesus redirects: the hour is coming and now is when true worshipers will worship the Father \"in spirit and truth\" (4:23). \"God is spirit\" (4:24), so he is not confined to any place. \"In spirit\" can be understood as heartfelt worship brought about by the Holy Spirit, and \"in truth\" as according to the truth revealed in Jesus. This does not abolish gatherings or liturgy; it says true worship depends not on place or form but on a sincere heart and drawing near to God as he has revealed himself."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "耶稣为什么对那位大臣说「若不看见神迹奇事，你们总是不信」？",
+        "en": "Why does Jesus say to the official, \"Unless you see signs and wonders, you will never believe\"?"
+      },
+      "answer": {
+        "zh": "这句话是复数的「你们」，似乎针对当时一般人的态度：先要看到神迹才肯信。加利利人欢迎耶稣，是因为看见他在耶路撒冷所行的事（4:45），这与撒马利亚人因听见他的话而信，形成对比（4:41）。这位大臣没有为自己辩护，只是继续恳求：「求你趁着我的孩子还没有死就下去。」耶稣没有跟他同去，只说「回去吧，你的儿子活了」，那人就信了，就上路了（4:50）。他是在看到结果之前就信了这句话。后来仆人告诉他儿子退烧的时间，正是耶稣说话的时候，于是他全家都信了（4:53）。",
+        "en": "The \"you\" is plural and seems to address the general attitude of wanting signs before believing. The Galileans welcomed Jesus because they had seen what he did in Jerusalem (4:45), in contrast to the Samaritans who believed because of his word (4:41). The official does not defend himself but keeps pleading: \"Sir, come down before my child dies.\" Jesus does not go with him but says, \"Go, your son will live,\" and the man believed and set out (4:50). He trusted the word before he saw any result. His servants later tell him the fever left at the very hour Jesus spoke, and his whole household believes (4:53)."
+      },
+      "relatedVerses": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "永远不渴的水",
+        "en": "A spring that never runs dry"
+      },
+      "note": {
+        "zh": "人心的渴，不是一杯水能解的。耶稣所赐的，不是一次性的满足，而是在人里面成为泉源，不断涌出的生命。",
+        "en": "The thirst of the heart is not quenched by one cup of water. What Jesus gives is not a single fill but a spring within, a life that keeps welling up."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        23,
+        24
+      ],
+      "title": {
+        "zh": "用心灵和诚实拜父",
+        "en": "Worship in spirit and truth"
+      },
+      "note": {
+        "zh": "父寻找真正的敬拜者，这句话说明敬拜的主动方首先是神。耶稣把敬拜从一个地点，转到一个人的内心。",
+        "en": "The Father is seeking true worshipers, which shows that God takes the first step in worship. Jesus moves worship from a place to a person's heart."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        28,
+        29,
+        42
+      ],
+      "title": {
+        "zh": "丢下水罐的见证人",
+        "en": "The witness who left her jar"
+      },
+      "note": {
+        "zh": "妇人丢下水罐，跑回城里。她只说了一句话：「你们来看」。后来那些人亲自听了耶稣，说「现在我们信，不是因为你的话，是我们亲自听见了」。好的见证，是把人带到耶稣面前，然后让他自己去说。",
+        "en": "The woman leaves her jar and runs to the town with a simple invitation: \"Come, see.\" Later the townspeople say, \"we no longer believe just because of what you said; we have heard for ourselves.\" Good witness brings people to Jesus and lets him speak for himself."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "叙加",
+      "note": {
+        "zh": "撒马利亚的一座城，位置靠近示剑，也靠近雅各留给约瑟的那块地（创世记 33:19、48:22）。",
+        "en": "A town in Samaria near Shechem and the plot Jacob gave to Joseph (Genesis 33:19; 48:22)."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "雅各井",
+      "note": {
+        "zh": "这口井相传由雅各挖成，在旧约中没有明确记载。至今这口井仍保留着，深度很深。",
+        "en": "The well tradition attributes to Jacob, though the Old Testament does not mention it. It survives to this day and is very deep."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "撒马利亚人",
+      "note": {
+        "zh": "他们承认摩西五经，在基利心山敬拜，与犹太人长期不和。",
+        "en": "They accepted the books of Moses, worshiped on Mount Gerizim, and were long at odds with the Jews."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "弥赛亚",
+      "note": {
+        "zh": "希伯来语，意思是「受膏者」，希腊文译作「基督」。撒马利亚人也盼望一位将要来的教导者。",
+        "en": "Hebrew for \"anointed one,\" rendered \"Christ\" in Greek. Samaritans too expected a coming teacher."
+      }
+    },
+    {
+      "verse": 46,
+      "word": "大臣",
+      "note": {
+        "zh": "原文是「王的人」，可能是希律·安提帕宫廷里的官员。他的儿子在迦百农，离迦拿约有一天的路程。",
+        "en": "Literally \"a royal man,\" probably an official in Herod Antipas' court. His son was in Capernaum, about a day's journey from Cana."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "也许我们都有一个「中午才去打水」的地方，一块不想让人看见的过去。耶稣主动坐在那口井边，等着我们。这个星期，试着不再躲，把一件你以为说不出口的事，带到他面前，看他怎样回应。",
+    "en": "We may all have a \"noon trip to the well,\" a part of our past we would rather no one saw. Jesus sits at that well and waits. This week, try not hiding: bring one thing you think unspeakable to him and see how he responds."
+  }
+}

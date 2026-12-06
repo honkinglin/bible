@@ -1,0 +1,254 @@
+{
+  "bookId": "john",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约翰福音 第 6 章：五饼二鱼与生命的粮",
+    "en": "John 6: The Five Loaves and the Bread of Life"
+  },
+  "subtitle": {
+    "zh": "喂饱五千人之后，耶稣说：「我就是生命的粮」，许多人因此离开，彼得却说：「你有永生之道。」",
+    "en": "After feeding five thousand, Jesus says, \"I am the bread of life.\" Many turn away, but Peter says, \"You have the words of eternal life.\""
+  },
+  "readingTime": "11 min",
+  "funOverview": {
+    "zh": "逾越节近了，耶稣渡过加利利海，大批人跟随他。他问腓力从哪里买饼给这些人吃，腓力说二百个银币也不够，安得烈指出有一个孩童带着五个大麦饼、两条鱼。耶稣让众人坐下，祝谢后分给他们，吃饱后还收拾起十二个篮子。众人想强逼他作王，他退到山上。晚上门徒在海上遇到狂风，耶稣在水面上走向他们，说：「是我，不要怕。」第二天，人群追到迦百农，耶稣对他们说：不要为必坏的食物劳力，我就是生命的粮。他谈到天父的拉引、吃他的肉、喝他的血，话越说越难，许多门徒因此退去。耶稣问十二门徒：「你们也要去吗？」彼得回答：「主啊，你有永生之道，我们还归从谁呢？」",
+    "en": "Passover is near. Jesus crosses the Sea of Galilee with a great crowd following. He asks Philip where to buy bread for them; Philip says two hundred denarii would not be enough, and Andrew points out a boy with five barley loaves and two fish. Jesus has the people sit, gives thanks, distributes the food, and afterward twelve baskets of scraps are gathered. The crowd wants to make him king by force, and he withdraws to the mountain. That night the disciples are caught in a storm on the lake, and Jesus comes to them walking on the water, saying, \"It is I; do not be afraid.\" Next day the crowd follows him to Capernaum, and Jesus tells them not to labor for food that spoils, and declares, \"I am the bread of life.\" He speaks of the Father drawing people and of eating his flesh and drinking his blood; the teaching grows harder and many disciples turn back. Jesus asks the Twelve, \"Do you want to leave too?\" and Peter replies, \"Lord, to whom would we go? You have the words of eternal life.\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "五饼二鱼想说明什么？为什么说是一个「神迹」？",
+        "en": "What does the feeding of the five thousand mean, and why is it called a \"sign\"?"
+      },
+      "answer": {
+        "zh": "这是四卷福音书都记载的神迹，约翰特别点出几个细节：时间是逾越节前（6:4），耶稣问腓力是要试验他（6:6），饼是大麦饼，这是穷人吃的粮食，饼和鱼是一个孩童带来的（6:9）。众人吃饱后还剩下十二篮，没有一点浪费（6:12-13）。这让人想起旧约里神在旷野赐吗哪，也想起以利沙用二十个大麦饼喂百人（列王纪下 4:42-44）。约翰把它称为神迹，是因为它指向一个更深的事实：耶稣自己就是人真正需要的粮，随后的讲论就是对这个记号的解释。众人看见神迹，想强逼他作王（6:15），可是他们没有看见神迹所指的。",
+        "en": "All four Gospels record this miracle, and John highlights details: it is near Passover (6:4), Jesus asks Philip to test him (6:6), the loaves are barley, poor people's bread, and a boy supplies them (6:9). Twelve baskets are left, with nothing wasted (6:12-13). It recalls God giving manna in the wilderness and Elisha feeding a hundred with twenty barley loaves (2 Kings 4:42-44). John calls it a sign because it points to something deeper: Jesus himself is the bread people truly need, and the discourse that follows interprets it. The crowd sees the sign and wants to make him king by force (6:15), but misses what it points to."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣在水面上走，说「是我，不要怕」，有什么特别含义？",
+        "en": "What is the significance of Jesus walking on the water and saying \"It is I; do not be afraid\"?"
+      },
+      "answer": {
+        "zh": "约翰写得很简洁：天黑了，狂风大作，门徒摇橹约行了十里多路，看见耶稣在海面上走，就害怕（6:17-19）。耶稣说：「是我，不要怕。」这句话原文是 egō eimi，直译为「我是」，在约翰福音里，这个词常用来表达耶稣的身份（例如 8:58），也让人想起旧约里神自己的启示（出埃及记 3:14、以赛亚书 43:1-3）。在这个场景里，它首先是一句安慰，但也含有更深的暗示：那位掌管风浪的，就是他。接着，船立时到了他们要去的地方（6:21）。",
+        "en": "John tells it briefly: it grows dark, a strong wind blows, the disciples have rowed about three or four miles, and they see Jesus walking on the water and are terrified (6:17-19). He says, \"It is I; do not be afraid,\" literally egō eimi, \"I am.\" In John the phrase often expresses Jesus' identity (for example 8:58) and echoes God's self-revelation in the Old Testament (Exodus 3:14; Isaiah 43:1-3). Here it is first a word of comfort, with a deeper hint that the One who rules wind and waves is him. Then the boat immediately reaches the shore they were heading for (6:21)."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「吃人子的肉、喝人子的血」是什么意思？和圣餐有关吗？",
+        "en": "What does \"eat the flesh of the Son of Man and drink his blood\" mean, and does it relate to the Lord's Supper?"
+      },
+      "answer": {
+        "zh": "这是约翰福音最令人惊讶的话之一，犹太人也问：「这个人怎能把他的肉给我们吃呢？」（6:52）耶稣没有解释成比喻，反而更直接地重复。对这段话，基督徒有几种理解：一是主要指向信靠耶稣的死，以他为生命的来源，因为耶稣说「信的人有永生」（6:47），「吃」就是「信」的形象；二是认为这段话预示了圣餐，约翰福音虽然没有记载最后晚餐的设立，但「肉」和「血」的话与圣餐关系紧密；三是两者兼有。无论如何，这段话的中心是：生命来自与耶稣的联合，「常在我里面，我也常在他里面」（6:56）。",
+        "en": "This is one of the most startling sayings in John, and the Jews ask, \"How can this man give us His flesh to eat?\" (6:52). Jesus does not soften it into a metaphor but repeats it more directly. Christians understand it in several ways: as chiefly about trusting in Jesus' death and receiving him as the source of life, since he says \"whoever believes has eternal life\" (6:47) and eating pictures believing; as pointing ahead to the Lord's Supper, since John does not narrate its institution but the language of flesh and blood is closely tied to it; or as both. In every case its center is that life comes through union with Jesus: \"remains in Me, and I in him\" (6:56)."
+      },
+      "relatedVerses": [
+        47,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「若不是蒙我父的恩赐，没有人能到我这里来」，是说有人天生不能得救吗？",
+        "en": "\"No one can come to me unless the Father has enabled them.\" Does that mean some people cannot be saved?"
+      },
+      "answer": {
+        "zh": "这是基督教历史上长期的争论。第 37 节：「凡父所赐给我的人必到我这里来」，第 44 节：「若不是差我来的父吸引人，就没有能到我这里来的」。改革宗传统认为，这些话说明救恩从头到尾都是神的主权所赐，神拣选的人必然来到基督那里；阿民念传统则认为，神的吸引向所有人，而人可以回应，也可以拒绝，因为同一段里也强调「凡信他的」（6:40）。这两种理解都承认：没有神的作为，人不会来；也都承认「到我这里来的，我总不丢弃他」（6:37）。无论哪种观点，这段话最直接的功用是安慰：来到耶稣面前的人，没有被拒绝。",
+        "en": "This has been a long-running debate in Christian history. Verse 37 says, \"All that the Father gives Me will come to Me,\" and verse 44, \"No one can come to Me unless the Father who sent Me draws him.\" The Reformed tradition holds that salvation is from first to last God's sovereign gift, so those he has chosen will surely come; the Arminian tradition holds that God draws all, and people may respond or refuse, noting that the same passage stresses \"everyone who looks to the Son and believes in Him\" (6:40). Both agree that no one comes apart from God's action, and both hold that \"whoever comes to Me I will never drive away\" (6:37). Whatever view one takes, the passage's most immediate use is comfort: no one who comes to Jesus is turned away."
+      },
+      "relatedVerses": [
+        37,
+        39,
+        40,
+        44,
+        45,
+        65
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么许多门徒听了这些话就离开？彼得的回答说明了什么？",
+        "en": "Why did many disciples leave after these words, and what does Peter's answer show?"
+      },
+      "answer": {
+        "zh": "门徒中有好些人说：「这话甚难，谁能听呢？」（6:60）耶稣没有降低要求，反而说：「叫人活着的乃是灵，肉体是无益的。我对你们所说的话就是灵，就是生命」（6:63）。结果「多有退去的，不再和他同行」（6:66）。耶稣转向十二门徒问：「你们也要去吗？」这是一个非常诚实的问题。彼得的回答不是因为他全明白了，而是因为他知道没有别的去处：「主啊，你有永生之道，我们还归从谁呢？我们已经信了，又知道你是神的圣者。」（6:68-69）信心在这里不是不再有疑问，而是在疑问中，仍然不离开那位有生命的话的人。",
+        "en": "Many disciples say, \"This is a hard teaching. Who can accept it?\" (6:60). Jesus does not lower the demand but says, \"The Spirit gives life; the flesh profits nothing. The words I have spoken to you are spirit and life\" (6:63). As a result, \"many of His disciples turned back and no longer walked with Him\" (6:66). He turns to the Twelve and asks, \"You do not want to leave too, do you?\", an utterly honest question. Peter's answer comes not from having understood everything but from knowing there is nowhere else: \"Lord, to whom would we go? You have the words of eternal life. We believe and know that You are the Holy One of God\" (6:68-69). Faith here is not having no questions but staying with the One who has the words of life amid them."
+      },
+      "relatedVerses": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Life"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        29
+      ],
+      "title": {
+        "zh": "信，就是做神的工",
+        "en": "Believing is the work of God"
+      },
+      "note": {
+        "zh": "众人问「我们当行什么才算做神的工」，耶稣的回答出人意料：「信神所差来的，这就是做神的工。」神要的不是一堆成就，而是一颗信靠的心。",
+        "en": "The crowd asks, \"What must we do to do the works of God?\" and Jesus' answer is surprising: \"Believe in the One He has sent.\" God asks not for a list of achievements but a trusting heart."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        35
+      ],
+      "title": {
+        "zh": "我就是生命的粮",
+        "en": "I am the bread of life"
+      },
+      "note": {
+        "zh": "这是约翰福音七个「我是」宣告中的第一个。人需要面包才能活，耶稣的意思是：他就是人要活下去所需要的。到他这里来的，必定不饿，信他的，永远不渴。",
+        "en": "The first of seven \"I am\" declarations in John. People need bread to live; Jesus means he is what people need in order to live. Whoever comes to him will never hunger; whoever believes in him will never thirst."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        68,
+        69
+      ],
+      "title": {
+        "zh": "主啊，我们还归从谁呢",
+        "en": "Lord, to whom shall we go?"
+      },
+      "note": {
+        "zh": "这是福音书里最诚实的信仰告白之一。彼得没有说他全部明白了，只说他无处可去。有时候，留下来的理由，就是他是唯一有永生之道的人。",
+        "en": "One of the most honest confessions in the Gospels. Peter does not claim to understand everything, only that there is nowhere else to go. Sometimes the reason to stay is that he alone has the words of eternal life."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "提比哩亚海",
+      "note": {
+        "zh": "加利利海的另一个名字，因湖西岸的提比哩亚城而得名。约翰福音在这里和 21:1 用了这个称呼。",
+        "en": "Another name for the Sea of Galilee, from the city of Tiberias on its western shore. John uses it here and in 21:1."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "二十两银子",
+      "note": {
+        "zh": "原文是二百个第纳里，一个第纳里大约是一个工人一天的工资，所以这笔钱相当于工人大半年的收入。",
+        "en": "The Greek is two hundred denarii, each roughly a day's wage, so about most of a year's earnings for a laborer."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "大麦饼",
+      "note": {
+        "zh": "大麦是穷人吃的粮食，比小麦便宜。一个孩童的午餐，被耶稣用来喂饱五千人。",
+        "en": "Barley was the food of the poor, cheaper than wheat. A boy's lunch becomes the means of feeding five thousand."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "吗哪",
+      "note": {
+        "zh": "以色列人在旷野四十年间，神每天早晨从天上赐下的食物（出埃及记 16 章）。众人拿它要求耶稣再行一个神迹。",
+        "en": "The food God gave Israel each morning during forty years in the wilderness (Exodus 16). The crowd uses it to ask Jesus for another sign."
+      }
+    },
+    {
+      "verse": 69,
+      "word": "神的圣者",
+      "note": {
+        "zh": "「圣者」指被分别出来归于神的人。彼得在这里用它称耶稣，是对他身份的一个重要承认。",
+        "en": "\"Holy One\" means one set apart for God. Peter uses it of Jesus, an important recognition of who he is."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "我们也会遇到「这话甚难」的时刻，在祷告得不到答案、在教导让我们不舒服的时候。这个星期，如果有一个让你想离开的地方，试着像彼得那样问一句：主啊，我还能归从谁呢？也许你不需要立刻有答案，只需要在这个问题里留下来。",
+    "en": "We too meet \"this is a hard teaching\" moments, when prayers go unanswered or teaching makes us uneasy. This week, if there is something that makes you want to walk away, ask as Peter did: Lord, to whom shall I go? You may not need an answer at once, only to remain inside the question."
+  }
+}
