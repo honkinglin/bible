@@ -1,0 +1,210 @@
+{
+  "bookId": "matthew",
+  "chapter": 7,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 7 章：根基立在磐石上",
+    "en": "Matthew 7: Building on the Rock"
+  },
+  "subtitle": {
+    "zh": "山上宝训的结尾：不论断、恒切求、走窄门，最后要把话听了去行。",
+    "en": "The Sermon on the Mount closes: do not judge, keep asking, take the narrow way, and put these words into practice."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章是山上宝训（马太福音 5–7 章）的结尾。耶稣先谈人与人的关系：不要论断人，要先看见自己眼中的梁木；又说要恒切祈求，因为天父比世上的父亲更乐意给人好东西；并把待人之道概括为「你们愿意人怎样待你们，你们也要怎样待人」。接着他警告：门有宽有窄，路有两条，要提防假先知，凭果子认出他们；单口称「主啊，主啊」并不够，要遵行天父的旨意。最后他用两个建房子的人作比喻，把整篇宝训的要求落实为一句话：听了就要去行。众人对他的教训感到惊奇，因为他教导人是带着权柄的。",
+    "en": "This chapter closes the Sermon on the Mount (Matthew 5 to 7). Jesus first speaks about relationships: do not judge, and notice the beam in your own eye first. He urges persistent asking, because our heavenly Father gives good things even more readily than earthly fathers, and he sums up how to treat others in the Golden Rule. Then come warnings: there are two gates and two ways, so beware of false prophets and recognize them by their fruit; calling Jesus \"Lord, Lord\" is not enough without doing the Father's will. He ends with two builders, which turns the whole sermon into one demand: hear these words and act on them. The crowds are astonished because he teaches with authority."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「不要论断人」是说我们不能分辨是非吗？",
+        "en": "Does \"do not judge\" mean we cannot tell right from wrong?"
+      },
+      "answer": {
+        "zh": "耶稣说「不要论断人，免得你们被论断」（7:1），但同一段里他也说不要把圣物给狗（7:6），要提防假先知（7:15），凭果子认出他们（7:16）。这些都需要分辨。所以他禁止的不是分辨，而是自以为义、挑剔别人又放过自己的那种审判态度：看到弟兄眼中的刺，却看不见自己眼中的梁木（7:3-5）。耶稣的办法是先处理自己，然后才能「看得清楚」去帮助弟兄。真正的分辨是带着谦卑与怜悯的。",
+        "en": "Jesus says, \"Do not judge, or you will be judged\" (7:1), yet in the same passage he speaks of not giving what is holy to dogs (7:6) and of recognizing false prophets by their fruit (7:15-16). Both require discernment. So what he forbids is not discernment but the self-righteous, fault-finding posture that excuses oneself: noticing the speck in a brother's eye while missing the beam in one's own (7:3-5). His remedy is to deal with ourselves first, and then we \"will see clearly\" to help. Genuine discernment comes with humility and mercy."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        16
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misconception"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「求，就给你们」是说只要祷告，神就会给我们想要的一切吗？",
+        "en": "Does \"ask and it will be given\" mean God gives us whatever we ask for?"
+      },
+      "answer": {
+        "zh": "耶稣用父亲的比方来说明：孩子求饼，父亲不会给石头（7:9-10）；世上不完美的父亲尚且知道给儿女好东西，天父岂不更要给求他的人「好东西」吗（7:11）。重点在天父的善良与乐意，而不是任何要求都有求必应。「好东西」由天父按他的智慧来判断。圣经在别处也提到，祷告要合乎神的旨意（约翰一书 5:14）。这应许是邀请我们恒切地、放心地向天父开口。",
+        "en": "Jesus uses a picture of fathers: no father gives a stone when a child asks for bread (7:9-10), and if imperfect parents know how to give good gifts, how much more will the Father in heaven give good things to those who ask (7:11). The emphasis is on the Father's goodness and willingness, not on a guarantee that every request is granted. What counts as \"good\" is judged by the Father's wisdom, and elsewhere Scripture says we are to ask according to his will (1 John 5:14). The promise is an invitation to keep asking with confidence."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「窄门」和「只有少数人找到」是什么意思？",
+        "en": "What do the narrow gate and \"only a few find it\" mean?"
+      },
+      "answer": {
+        "zh": "耶稣把人面前的路比作两个门：宽门大路通向灭亡，进去的人多；窄门小路通向生命，找到的人少（7:13-14）。这是在呼吁听众认真选择，而不是随大流。这段话该怎样理解，有不同的看法：有人强调它是一个严肃的劝勉，要人把决定看得重；有人提醒不要把它当作对得救人数的精确预测。无论如何，上下文说明这条路是以顺服耶稣的话为特征的（7:21-27）。",
+        "en": "Jesus pictures two gates: a wide gate and broad road leading to destruction, entered by many, and a small gate and narrow road leading to life, found by few (7:13-14). He is urging hearers to choose deliberately rather than drift with the crowd. Readers take the passage somewhat differently: some stress that it is a sober call to treat the decision seriously, while others caution against reading it as a precise forecast of how many will be saved. In context, the narrow way is marked by obedience to Jesus' words (7:21-27)."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么有人奉耶稣的名行神迹，耶稣却说「我从来不认识你们」？",
+        "en": "Why does Jesus say \"I never knew you\" to people who prophesied and performed miracles in his name?"
+      },
+      "answer": {
+        "zh": "这是本章最让人不安的经文之一（7:21-23）。那些人说：我们不是奉你的名传道、赶鬼、行许多异能吗？耶稣却回答：「我从来不认识你们，你们这些作恶的人，离开我去吧！」意思是，外在的事奉成绩和嘴上的称呼，并不能代替与耶稣真正的关系，以及对天父旨意的顺服。这段话不是要我们怀疑自己是否得救，而是提醒我们：信仰不只是在口头，也不只是在事工，而是要落在生活的顺服里。",
+        "en": "This is one of the most unsettling passages in the chapter (7:21-23). The people say, Did we not prophesy, drive out demons and do many miracles in your name? Jesus answers, \"I never knew you; depart from Me, you workers of lawlessness!\" The point is that outward ministry results and the right title for Jesus cannot replace a real relationship with him and obedience to the Father's will. The passage is not meant to make sincere believers doubt their standing, but to warn that faith is not only words or activity; it shows itself in obedient living."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "黄金法则",
+        "en": "The Golden Rule"
+      },
+      "note": {
+        "zh": "耶稣说，你们愿意人怎样待你们，就要怎样待人，这是律法和先知的总纲。很多传统里也有类似的话，但耶稣在这里是用积极的方式表达：不只是不害人，而是主动行善。",
+        "en": "Jesus says to do to others what you would have them do to you, and calls this the essence of the Law and the Prophets. Similar sayings appear in other traditions, but Jesus' wording is positive: not merely avoiding harm but actively doing good."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "凭着果子认出他们",
+        "en": "By their fruit you will know them"
+      },
+      "note": {
+        "zh": "辨别真假先知，不是看外表或口才，而是看他们的生命与教导所结出的果子。好树结好果子，这是一个朴素但实用的标准。",
+        "en": "False prophets are recognized not by appearance or eloquence but by the fruit of their lives and teaching. Good trees bear good fruit, a plain but practical test."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "磐石与沙土",
+        "en": "Rock and sand"
+      },
+      "note": {
+        "zh": "两座房子外表可能相似，差别在根基。风雨来时才显出分别。耶稣说，听了他的话而去行的人，就像把房子建在磐石上。",
+        "en": "The two houses may look alike; the difference is the foundation, and it shows only when the storm comes. Jesus says those who hear his words and act on them are like the builder on rock."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "梁木",
+      "note": {
+        "zh": "「梁木」指房屋的横梁，与「刺」（小木屑）形成夸张的对比，用幽默的画面提醒人别忽略自己的大问题。",
+        "en": "The \"beam\" is a roof timber, set against a tiny speck of sawdust: a humorous exaggeration reminding us not to overlook our own large faults."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "狗",
+      "note": {
+        "zh": "犹太人眼中，狗和猪都是不洁的动物。这句话的具体所指，解经家有不同理解，大意是不要把宝贵的东西交给根本不珍视的人。",
+        "en": "Dogs and pigs were unclean animals to Jews. Interpreters differ on the exact reference, but the general idea is not to hand precious things to those who clearly will not value them."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "假先知",
+      "note": {
+        "zh": "假先知装作羊，其实是狼。耶稣提醒门徒，危险有时来自外表敬虔的人。",
+        "en": "False prophets look like sheep but are wolves. Jesus warns his disciples that danger can come from people who look devout."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "权柄",
+      "note": {
+        "zh": "文士教导时常引用前人的说法，耶稣却直接说「只是我告诉你们」，所以众人惊奇。",
+        "en": "Scribes usually taught by citing earlier authorities, whereas Jesus said directly, \"But I tell you,\" which is why the crowds were amazed."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "要听懂耶稣的话不难，难的是去行。今天不妨挑一句宝训里的话，比如先省察自己再看别人，在一件具体的小事上试着实行。根基不是一夜建成的，是一块石头一块石头垒起来的。",
+    "en": "Understanding Jesus' words is not the hard part; doing them is. Today we might pick one line from the sermon, such as examining ourselves before we look at others, and try it in one small, concrete situation. A foundation is not laid in a night but stone by stone."
+  }
+}

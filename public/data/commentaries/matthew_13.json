@@ -1,0 +1,218 @@
+{
+  "bookId": "matthew",
+  "chapter": 13,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 13 章：天国的比喻",
+    "en": "Matthew 13: Parables of the Kingdom"
+  },
+  "subtitle": {
+    "zh": "撒种的、麦子与稻子、芥菜种、珍珠，耶稣用日常的画面讲天国的奥秘。",
+    "en": "A sower, wheat and weeds, a mustard seed and a pearl: Jesus uses everyday pictures to speak of the kingdom's mystery."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "在第 12 章冲突升级之后，第 13 章记录耶稣改用比喻向群众讲道。这是马太福音五大讲论中的第三篇。耶稣坐在船上，讲了撒种的比喻，门徒问他为什么用比喻，他说天国的奥秘给了门徒，却没有给那些心里刚硬的人。接着他讲了麦子与稗子、芥菜种、面酵，又向门徒私下解释了撒种和稗子的比喻，再讲了藏在地里的宝贝、重价的珠子和撒在海里的网。本章结尾，耶稣回到家乡拿撒勒，乡亲们却因为太熟悉他而绊倒，他便没有在那里行许多神迹。",
+    "en": "After the escalating conflict of chapter 12, Jesus now turns to teaching the crowds in parables, in the third of Matthew's five great discourses. From a boat he tells the parable of the sower. When the disciples ask why he speaks in parables, he says the mysteries of the kingdom have been given to them but not to those whose hearts are hardened. He goes on with the wheat and weeds, the mustard seed and the leaven, privately explains the sower and the weeds to his disciples, then tells of the hidden treasure, the pearl and the net. The chapter closes in his hometown, where people stumble over him because they know him too well, and he does not do many miracles there."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣为什么用比喻讲道？是为了让人听不懂吗？",
+        "en": "Why did Jesus speak in parables? Was it to keep people from understanding?"
+      },
+      "answer": {
+        "zh": "门徒也有这个疑问（13:10）。耶稣回答，天国的奥秘「赐给你们」，「不赐给他们」（13:11），并引用以赛亚书 6:9-10，说这些人「看也看不见，听也听不懂」（13:13-15）。这句话读来很沉重，解经家有不同的理解：有人强调比喻既是启示也是审判，对心里敞开的人是启发，对心里刚硬的人则成了遮盖；也有人强调以赛亚的话说明人本身的心已经刚硬了。无论如何，耶稣说的重点是：听的人要用心去领会（13:9）。比喻本身用的是日常事物，也让人容易记住。",
+        "en": "The disciples ask the same thing (13:10). Jesus says the mysteries of the kingdom have been given to them but not to others (13:11), and quotes Isaiah 6:9-10 about people who see without seeing and hear without understanding (13:13-15). It is a weighty saying and interpreters take it differently: some stress that parables both reveal and conceal, enlightening the open-hearted and veiling the hard-hearted; others stress that Isaiah's words describe hearts already hardened. In any case, Jesus' emphasis is that hearers must listen carefully (13:9). The parables also use everyday images that are easy to remember."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "撒种的比喻中，四种土壤各代表什么？",
+        "en": "In the parable of the sower, what do the four soils represent?"
+      },
+      "answer": {
+        "zh": "耶稣自己解释了这个比喻（13:18-23）：路旁的，是听了道不明白，被恶者夺走；石头地的，是欢喜领受，却因为没有根，遇到患难就跌倒；荆棘里的，是被世上的思虑和钱财的迷惑所挤住；好土是听道又明白，并且结出果子，有一百倍、六十倍、三十倍的。这个比喻不是要我们给别人贴标签，而是邀请每个人省察自己：我是怎样听神的话的？还要注意，撒种的人是慷慨的，种子撒在各种地方。",
+        "en": "Jesus explains this parable himself (13:18-23). The path is the one who hears but does not understand, and the evil one snatches the word away. The rocky ground is the one who receives it with joy but has no root and falls away under trouble. The thorns are the worries of life and the deceitfulness of wealth, which choke the word. The good soil hears, understands and bears fruit, a hundredfold, sixtyfold or thirtyfold. The parable is not for labeling others but for examining ourselves: how do I listen to God's word? Note too that the sower is generous, scattering seed everywhere."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        19,
+        20,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Application"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么不把稗子拔掉？",
+        "en": "Why not pull up the weeds?"
+      },
+      "answer": {
+        "zh": "仇敌趁人睡觉时把稗子撒在麦子中间，仆人想去拔，主人却说不可，因为恐怕连麦子也一起拔出来，要等到收割时才分开（13:28-30）。耶稣解释：田是世界，好种是天国之子，稗子是恶者之子，收割的时候是世界的末了（13:37-43）。这提醒我们，在今世，神的子民与不信的人混居在一起，我们不应抢在神之前做最后的审判。至于教会内的纪律问题，圣经在别处另有教导，这个比喻主要说的是世界和末世的审判。",
+        "en": "An enemy sows weeds among the wheat while people sleep. The servants want to pull them up, but the owner says no, lest they uproot the wheat too; both will grow until the harvest (13:28-30). Jesus explains that the field is the world, the good seed the sons of the kingdom, the weeds the sons of the evil one, and the harvest the end of the age (13:37-43). It reminds us that for now God's people live mixed with others, and we should not rush ahead of God in final judgment. Questions of church discipline are addressed elsewhere in Scripture; this parable speaks mainly of the world and the final judgment."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        28,
+        29,
+        30,
+        38,
+        39,
+        40
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "芥菜种和面酵的比喻想说什么？",
+        "en": "What are the mustard seed and the leaven saying?"
+      },
+      "answer": {
+        "zh": "芥菜种是最小的种子，却长成大树，飞鸟来宿在枝上（13:31-32）；面酵放进三斗面里，直到全部发起来（13:33）。两个比喻都在说：天国的开始虽然微小、不起眼，却有不可阻挡的生长力量。耶稣在当时只有少数几个门徒，似乎微不足道，但天国终将扩展。至于面酵，圣经里有时也用来象征不好的影响，但在这里解经家大多认为它表示天国的渗透与扩展，不过也有人持不同看法。",
+        "en": "The mustard seed is the smallest of seeds yet grows into a tree where birds nest (13:31-32); leaven worked into three measures of flour spreads until all is leavened (13:33). Both parables say that the kingdom's beginnings may be small and unimpressive, yet it has irresistible power to grow. Jesus had only a few disciples at the time, apparently insignificant, but the kingdom will expand. Leaven sometimes symbolizes bad influence elsewhere in Scripture, but here most interpreters take it as the kingdom's pervasive spread, though some read it differently."
+      },
+      "relatedVerses": [
+        31,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "撒种的比喻",
+        "en": "The parable of the sower"
+      },
+      "note": {
+        "zh": "这是耶稣的第一个主要比喻，也是理解其他比喻的钥匙。关键不在撒种的人或种子，而在土壤，也就是听道的人心里怎样回应。",
+        "en": "This is Jesus' first major parable and a key to understanding the others. The emphasis is less on the sower or the seed than on the soil: how hearers' hearts respond."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        44,
+        45,
+        46
+      ],
+      "title": {
+        "zh": "宝贝与珍珠",
+        "en": "Treasure and pearl"
+      },
+      "note": {
+        "zh": "两个比喻都讲到有人发现无价之宝，就欢欢喜喜变卖一切去换取。天国的价值超过一切，但这里强调的是喜乐，而非勉强。",
+        "en": "Both parables tell of someone finding something priceless and joyfully selling everything to gain it. The kingdom is worth more than everything, and the emphasis is on joy rather than reluctance."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        57,
+        58
+      ],
+      "title": {
+        "zh": "家乡人的绊倒",
+        "en": "Stumbling at home"
+      },
+      "note": {
+        "zh": "拿撒勒人认识耶稣的家人、他的职业，却因此难以相信。熟悉有时会成为信心的障碍。",
+        "en": "The people of Nazareth knew Jesus' family and trade, and that made it hard for them to believe. Familiarity can become an obstacle to faith."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "比喻",
+      "note": {
+        "zh": "「比喻」是用日常生活的故事或画面说明属灵的真理。耶稣常用它，使人在思考中领会。",
+        "en": "A parable uses a story or image from daily life to illustrate spiritual truth. Jesus often used them to draw people into thought."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "稗子",
+      "note": {
+        "zh": "「稗子」一般认为是毒麦，一种在长成之前外形与麦子很相似的杂草，所以很难提早分辨。",
+        "en": "The \"weeds\" are generally thought to be darnel, a weed that looks very much like wheat before it matures, making early identification difficult."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "三斗面",
+      "note": {
+        "zh": "「三斗」是一个很大的量，足够做出可供上百人吃的饼，显出酵的作用相当广大。",
+        "en": "\"Three measures\" is a large amount of flour, enough to feed a great many, showing that the leaven's effect is far-reaching."
+      }
+    },
+    {
+      "verse": 55,
+      "word": "木匠的儿子",
+      "note": {
+        "zh": "「木匠」一词也可以指做各类建筑或木工的手艺人。乡亲们用耶稣的出身来质疑他的权柄。",
+        "en": "The word translated \"carpenter\" can refer to a craftsman who works in wood or building. The townspeople use his background to question his authority."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "我们每个人的心田，也许时而像路旁，时而像荆棘。比起责怪自己，更有帮助的做法是为土壤做一点预备：每天留一小段安静的时间读经，把心里的杂草慢慢拔一拔。种子是神撒的，我们只需要愿意让它生根。",
+    "en": "Our own hearts may be path-like at times and thorny at others. Rather than blaming ourselves, it may help to prepare the soil a little: set aside a short quiet time each day for reading Scripture and slowly pull a few weeds. The seed is God's to sow; we only need to be willing to let it take root."
+  }
+}

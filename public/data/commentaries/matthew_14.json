@@ -1,0 +1,227 @@
+{
+  "bookId": "matthew",
+  "chapter": 14,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 14 章：五饼二鱼与水上行走",
+    "en": "Matthew 14: Five Loaves, Two Fish and a Walk on the Water"
+  },
+  "subtitle": {
+    "zh": "在约翰被杀的悲伤之后，耶稣喂饱五千人，又在风浪中走向门徒。",
+    "en": "After John's death, Jesus feeds five thousand and comes to his disciples across the stormy sea."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "本章从一个悲剧开始。分封的王希律听说耶稣的事，以为是被他杀的施洗约翰复活了，马太随即补叙约翰为何被杀：他指责希律娶了弟弟的妻子，在希律的生日宴上，希罗底的女儿跳舞取悦了王，王因着誓言和客人的缘故下令斩了约翰。耶稣听见后，退到偏僻的地方，群众却跟了来，他动了怜悯，用五饼二鱼喂饱了五千男丁。随后他让门徒先上船，自己上山祷告。夜里，他走在海面上来到被风浪困住的门徒那里，彼得也试着走向他，但因害怕而下沉。门徒终于敬拜他，说：「你真是神的儿子了。」",
+    "en": "The chapter begins with tragedy. Herod the tetrarch hears about Jesus and fears that John the Baptist, whom he killed, has risen. Matthew then recounts why John died: he had told Herod it was not lawful to have his brother's wife, and at Herod's birthday banquet, Herodias's daughter pleased the king, who, because of his oath and his guests, ordered John beheaded. Hearing of it, Jesus withdraws to a solitary place, but the crowds follow, and moved with compassion he feeds five thousand men with five loaves and two fish. He then sends the disciples ahead by boat and goes up the mountain to pray. In the night he walks on the sea toward the disciples, and Peter tries to join him but begins to sink out of fear. At last the disciples worship him, saying, \"Truly You are the Son of God!\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "施洗约翰为什么会被杀？这件事让我们看到什么？",
+        "en": "Why was John the Baptist killed, and what does it show us?"
+      },
+      "answer": {
+        "zh": "约翰公开指出希律娶自己弟兄腓力的妻子希罗底是不合法的（14:3-4）。希律想杀他，却怕百姓，因为百姓以约翰为先知（14:5）。后来在生日宴上，他因为酒席间的誓言和面子，竟下令杀了约翰（14:9-10）。这个故事没有说约翰是在什么时候得到任何拯救，它如实写出了一个义人被不义地杀害。约翰为真理付出了生命。马太没有给出轻易的答案，只是紧接着写耶稣的退避和怜悯，让读者看到：神并没有离开受苦的人。",
+        "en": "John had publicly said that Herod's taking Herodias, the wife of his brother Philip, was unlawful (14:3-4). Herod wanted to kill him but feared the people, who regarded John as a prophet (14:5). Later, at the birthday banquet, bound by his oath and concern for his guests, Herod orders John beheaded (14:9-10). The story offers no rescue; it plainly records a righteous man unjustly killed for the truth. Matthew gives no easy answer and goes straight on to Jesus' withdrawal and compassion, letting readers see that God has not abandoned those who suffer."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "五饼二鱼是怎么回事？",
+        "en": "What is happening with the five loaves and two fish?"
+      },
+      "answer": {
+        "zh": "门徒看到天晚了，建议让群众自己去买食物，耶稣却说：「你们给他们吃吧」（14:16）。门徒手上只有五个饼、两条鱼（14:17）。耶稣拿起来，望天祝福，擘开，递给门徒，门徒再分给众人，人人都吃饱，剩下的碎渣装满十二个篮子（14:19-20）。这是四福音书都记载的少数神迹之一。它显明耶稣有怜悯，也有权柄；他让门徒参与其中，把那一点点所有的交给他，就足够了。数字「十二」与十二支派、十二使徒的联系，经文没有明说，这是后人的联想。",
+        "en": "Seeing evening come, the disciples suggest sending the crowds away to buy food, but Jesus says, \"You give them something to eat\" (14:16). They have only five loaves and two fish (14:17). Jesus takes them, looks up to heaven, blesses, breaks and gives them to the disciples, who give them to the people; all eat and are satisfied, and twelve baskets of pieces remain (14:19-20). This is one of the few miracles recorded in all four Gospels. It shows his compassion and power, and that he involves the disciples: what little they have, given to him, is enough. Any link between the twelve baskets and the twelve tribes or apostles is a later association the text does not state."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "彼得为什么会下沉？耶稣为什么说他「小信」？",
+        "en": "Why did Peter sink, and why does Jesus call him \"of little faith\"?"
+      },
+      "answer": {
+        "zh": "彼得说：「主，如果是你，请叫我从水面上走到你那里去」，耶稣说：「来！」（14:28-29）。彼得起初真的走在水上，但当他「见风甚大，就害怕」（14:30），开始下沉，大声喊：「主啊，救我！」耶稣立刻伸手拉住他，说：「你这小信的人哪，为什么疑惑呢？」（14:31）这里没有嘲笑彼得。「小信」指的是信心不够大，而不是没有信心。他的下沉，是因为眼睛转向了风浪；但他的呼求，也让他立刻被拉住。",
+        "en": "Peter says, \"Lord, if it is You, command me to come to You on the water,\" and Jesus says, \"Come\" (14:28-29). Peter does walk on the water at first, but seeing the wind he becomes afraid, begins to sink and cries, \"Lord, save me!\" (14:30). Jesus at once reaches out and takes hold of him: \"You of little faith, why did you doubt?\" (14:31). Jesus does not mock him. \"Little faith\" means faith that is small, not absent. Peter sank when his eyes turned to the wind, but his cry brought immediate rescue."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Application"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣为什么要让门徒自己先上船，而自己在山上祷告？",
+        "en": "Why did Jesus send the disciples ahead and go up the mountain to pray?"
+      },
+      "answer": {
+        "zh": "喂饱群众之后，耶稣立刻催门徒上船先渡到对岸，自己打发群众，然后独自上山祷告（14:22-23）。这与他听见约翰死讯后想要退到僻静处是一致的（14:13）。他在忙碌和哀伤中仍然需要独处，与父神交通。这也说明他的权柄与祷告并不冲突，而是相连的。当风浪困住门徒时，他并没有忘记他们，却在「夜里四更天」才来（14:25）。经文没有解释他为什么要在那时才来，我们只能说，他在适当的时候来了。",
+        "en": "After feeding the crowd, Jesus immediately makes the disciples get into the boat to go ahead, dismisses the crowds, and goes up the mountain alone to pray (14:22-23). This fits his withdrawal on hearing of John's death (14:13). Even amid busyness and grief he needs solitude and communion with the Father, and his authority and prayer are not in tension but go together. He has not forgotten the disciples caught in the storm; he comes to them in the fourth watch of the night (14:25). The text does not say why he came at that moment; we can say only that he came."
+      },
+      "relatedVerses": [
+        13,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Application"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        14,
+        16
+      ],
+      "title": {
+        "zh": "怜悯与「你们给他们吃」",
+        "en": "Compassion and \"You give them something to eat\""
+      },
+      "note": {
+        "zh": "耶稣刚经历丧痛，仍然为群众动了怜悯。他没有叫门徒打发人走，而是让门徒把手里的一点点交给他。",
+        "en": "Though he had just received news of a death, Jesus still has compassion on the crowd. Rather than sending them away, he asks the disciples to bring him the little they have."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        27
+      ],
+      "title": {
+        "zh": "壮胆吧！是我，不要怕",
+        "en": "Take courage! It is I"
+      },
+      "note": {
+        "zh": "「是我」在原文可译为「我是」，与旧约中神的自我启示有呼应（如出埃及记 3:14）。风浪中，耶稣说话的是安慰，也是身份的宣告。",
+        "en": "\"It is I\" can also be rendered \"I am,\" which echoes God's self-revelation in the Old Testament (for example Exodus 3:14). In the storm, Jesus' words are both comfort and a declaration of who he is."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        30,
+        31
+      ],
+      "title": {
+        "zh": "主啊，救我",
+        "en": "Lord, save me"
+      },
+      "note": {
+        "zh": "彼得在下沉时的呼求只有一句，却立刻得到回应。耶稣没有等他重新振作，而是立刻伸手拉住他。",
+        "en": "Peter's cry while sinking is only a few words, yet is answered immediately. Jesus does not wait for him to recover; he reaches out at once."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        33
+      ],
+      "title": {
+        "zh": "你真是神的儿子了",
+        "en": "Truly You are the Son of God"
+      },
+      "note": {
+        "zh": "船上的人在风浪平息之后敬拜耶稣。这是门徒首次在马太福音中这样明确地宣告耶稣的身份，比第 8 章的「这是怎样的人」更进了一步。",
+        "en": "Those in the boat worship Jesus after the wind dies down. This is the disciples' clearest confession in Matthew so far, a step beyond \"What kind of man is this?\" in chapter 8."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "分封的王希律",
+      "note": {
+        "zh": "指希律安提帕，大希律的儿子，管辖加利利和比利亚。「分封的王」意思是四分之一领地的统治者。",
+        "en": "This is Herod Antipas, a son of Herod the Great, who ruled Galilee and Perea. \"Tetrarch\" means ruler of a fourth part of a territory."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "五千个男人",
+      "note": {
+        "zh": "「五千」只计算男人，不包括妇女和孩子，所以实际人数可能更多。",
+        "en": "The five thousand counts men only, not women and children, so the actual number may have been larger."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "四更天",
+      "note": {
+        "zh": "犹太人把夜晚分为若干更，「四更」大约是凌晨三点到六点之间。",
+        "en": "The night was divided into watches. The fourth watch is roughly between three and six in the morning."
+      }
+    },
+    {
+      "verse": 36,
+      "word": "衣裳繸子",
+      "note": {
+        "zh": "「繸子」是犹太男子外衣边上的穗子。人们相信只要摸到耶稣的衣裳就能得医治。",
+        "en": "The \"fringe\" refers to the tassels on a Jewish man's cloak. People believed that touching Jesus' garment would bring healing."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "彼得的故事提醒我们，下沉的时候，我们依然可以呼求。当我们发现自己被风浪吓倒，不必先责怪自己，只要先喊一声「主啊，救我」。他的手，比我们的担心更近。",
+    "en": "Peter's story reminds us that we can still cry out while sinking. When the waves have frightened us, we need not first scold ourselves; we can simply say, \"Lord, save me.\" His hand is nearer than our fear."
+  }
+}

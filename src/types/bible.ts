@@ -24,6 +24,12 @@ export interface TranslationMeta {
   nameEn: string;
   license: string;
   licensed: boolean;
+  licenseUrl?: string;
+  sourceUrl?: string;
+  /** 必须原样显示的版权声明（如 CC BY-SA 译本） */
+  notice?: string[];
+  /** 意译本常把相邻几节合成一段，缺的节其实在前一节里 */
+  mergesVerses?: boolean;
 }
 
 /** 每节经文：verse 为节号，其余键为各译本 id 对应的经文 */

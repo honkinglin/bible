@@ -94,9 +94,24 @@ BIBLE_BOOKS_META = [
 # 译本登记表。licensed=True 的译本有版权，默认不生成，也会被 npm run build 拦截。
 TRANSLATIONS = [
     {"id": "zh_cuv", "lang": "zh", "short": "和合本", "nameZh": "新标点和合本", "nameEn": "Chinese Union Version",
-     "license": "Public Domain", "licensed": False, "source": ("vpl", "raw_data/zh_cuv_vpl.txt")},
+     "license": "Public Domain", "licensed": False, "source": ("vpl", "raw_data/zh_cuv_vpl.txt"),
+     "sourceUrl": "https://ebible.org/find/details.php?id=cmn-cu89s"},
+    # 当代译本开放资源：CC BY-SA 4.0。原样转载，必须保留下面这段版权声明（含 Biblica® 商标），见 raw_data/zh_ccb_about.htm
+    {"id": "zh_ccb", "lang": "zh", "short": "当代译本", "nameZh": "圣经当代译本开放资源", "nameEn": "Open Chinese Contemporary Bible",
+     "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "licensed": False,
+     "source": ("vpl", "raw_data/zh_ccb_vpl.txt"), "mergesVerses": True,
+     "sourceUrl": "https://open.bible",
+     "notice": [
+         "Biblica® 圣经当代译本™开放资源",
+         "版权所有©1979, 2005, 2007, 2011, 2022 Biblica, Inc.",
+         "Biblica® Open Chinese Contemporary Bible™ (Simplified Script)",
+         "Copyright © 1979, 2005, 2007, 2011, 2022 by Biblica, Inc.",
+         "“Biblica”是国际圣经协会在美国专利和商标局注册的商标。获得授权使用。",
+         "“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.",
+     ]},
     {"id": "en_bsb", "lang": "en", "short": "BSB", "nameZh": "伯里安标准译本", "nameEn": "Berean Standard Bible",
-     "license": "Public Domain", "licensed": False, "source": ("json", "raw_data/en_bsb.json")},
+     "license": "Public Domain", "licensed": False, "source": ("json", "raw_data/en_bsb.json"),
+     "sourceUrl": "https://berean.bible"},
     {"id": "zh_cnvs", "lang": "zh", "short": "新译本", "nameZh": "圣经新译本", "nameEn": "Chinese New Version",
      "license": "© Worldwide Bible Society", "licensed": True, "source": ("json", "raw_data/zh_cnvs.json")},
     {"id": "en_niv", "lang": "en", "short": "NIV", "nameZh": "新国际版", "nameEn": "New International Version",

@@ -6,7 +6,28 @@
     "nameZh": "新标点和合本",
     "nameEn": "Chinese Union Version",
     "license": "Public Domain",
-    "licensed": false
+    "licensed": false,
+    "sourceUrl": "https://ebible.org/find/details.php?id=cmn-cu89s"
+  },
+  {
+    "id": "zh_ccb",
+    "lang": "zh",
+    "short": "当代译本",
+    "nameZh": "圣经当代译本开放资源",
+    "nameEn": "Open Chinese Contemporary Bible",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "licensed": false,
+    "mergesVerses": true,
+    "sourceUrl": "https://open.bible",
+    "notice": [
+      "Biblica® 圣经当代译本™开放资源",
+      "版权所有©1979, 2005, 2007, 2011, 2022 Biblica, Inc.",
+      "Biblica® Open Chinese Contemporary Bible™ (Simplified Script)",
+      "Copyright © 1979, 2005, 2007, 2011, 2022 by Biblica, Inc.",
+      "“Biblica”是国际圣经协会在美国专利和商标局注册的商标。获得授权使用。",
+      "“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission."
+    ]
   },
   {
     "id": "en_bsb",
@@ -15,6 +36,7 @@
     "nameZh": "伯里安标准译本",
     "nameEn": "Berean Standard Bible",
     "license": "Public Domain",
-    "licensed": false
+    "licensed": false,
+    "sourceUrl": "https://berean.bible"
   }
 ]

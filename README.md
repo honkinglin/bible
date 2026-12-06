@@ -5,7 +5,7 @@
 ## 🌟 核心特色
 
 1. **公有领域双语译本**
-   - **中文**：**新标点和合本 (CUV)**，来自 [eBible.org](https://ebible.org/find/details.php?id=cmn-cu89s)，标注为 Public Domain。
+   - **中文**：**新标点和合本 (CUV)**，来自 [eBible.org](https://ebible.org/find/details.php?id=cmn-cu89s)，标注为 Public Domain；以及现代译本 **圣经当代译本开放资源**（Biblica Open Contemporary Bible），[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授权，可在设置里切换。
    - **英文**：**BSB (Berean Standard Bible)**，2023 年起进入公有领域。
    - **视图自由**：支持**中英双语对照**、**纯中文**、**纯英文**三种视图。
    - 有版权的译本（圣经新译本 CNVS、NIV）只能本地自用，详见下文「译本与版权」。
@@ -54,6 +54,14 @@ python3 scripts/process_bible.py --include-licensed  # 额外加入新译本 / N
 - 译本登记在脚本里的 `TRANSLATIONS` 表中，`licensed: true` 表示有版权。
 - `npm run build` 之前会自动运行 `scripts/check_licenses.mjs`：如果 `public/data` 里有版权译本，构建会被拦下，防止误部署。
 - `raw_data/zh_cnvs.json`、`raw_data/en_niv.json` 已加入 `.gitignore`，不会被提交。
+
+| 译本 | 授权 | 要求 |
+| --- | --- | --- |
+| 新标点和合本 `zh_cuv` | Public Domain | 无 |
+| 圣经当代译本开放资源 `zh_ccb` | CC BY-SA 4.0 © Biblica, Inc. | 原样显示版权声明（已在每章底部显示，文字在 `process_bible.py` 的 `notice` 字段）；含当代译本经文的数据文件 `public/data/bible/*.json` 也按 CC BY-SA 4.0 共享。不要修改经文文字，也不要去掉 Biblica® 商标 |
+| BSB `en_bsb` | Public Domain | 无 |
+
+> 当代译本是意译本，常把相邻几节合成一段翻译（共 143 处），页面会提示「本节内容见上一节」。
 
 ---
 

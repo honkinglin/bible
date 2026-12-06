@@ -99,8 +99,13 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
     }
   };
 
-  const zhShort = translations.find((t) => t.id === zhVersion)?.short ?? '';
-  const enShort = translations.find((t) => t.id === enVersion)?.short ?? '';
+  const zhMeta = translations.find((t) => t.id === zhVersion);
+  const enMeta = translations.find((t) => t.id === enVersion);
+  const zhShort = zhMeta?.short ?? '';
+  const enShort = enMeta?.short ?? '';
+  const shownTranslations = [viewMode !== 'en' ? zhMeta : undefined, viewMode !== 'zh' ? enMeta : undefined].filter(
+    (t): t is TranslationMeta => !!t,
+  );
 
   const handleCopy = (verseNum: number, zhText: string, enText: string) => {
     const ref = `${chapterData.chapter}:${verseNum}`;
@@ -198,7 +203,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
                         ? meta?.isHighlight ? 'font-medium text-stone-50' : 'text-stone-200'
                         : meta?.isHighlight ? 'font-medium text-stone-900' : 'text-stone-800'
                     }`}>
-                      {zhText ? renderSuppliedWords(zhText) : <MissingVerse isZh={isZh} />}
+                      {zhText ? renderSuppliedWords(zhText) : <MissingVerse isZh={isZh} merged={zhMeta?.mergesVerses} />}
                     </p>
                   )}
 
@@ -209,7 +214,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
                         ? isDark ? 'italic text-stone-400' : 'italic text-stone-600'
                         : isDark ? 'text-stone-200' : 'text-stone-800'
                     }`}>
-                      {enText || <MissingVerse isZh={isZh} />}
+                      {enText || <MissingVerse isZh={isZh} merged={enMeta?.mergesVerses} />}
                     </p>
                   )}
 
@@ -295,6 +300,8 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
           <ChevronRight className="w-4 h-4" />
         </button>
       </div>
+
+      <TranslationCredits translations={shownTranslations} isZh={isZh} />
     </div>
   );
 };
@@ -313,8 +320,43 @@ function renderSuppliedWords(text: string): React.ReactNode {
   );
 }
 
-const MissingVerse: React.FC<{ isZh: boolean }> = ({ isZh }) => (
+const MissingVerse: React.FC<{ isZh: boolean; merged?: boolean }> = ({ isZh, merged }) => (
   <span className="text-xs italic opacity-50">
-    {isZh ? '（此译本在本节无对应经文，多因古抄本差异）' : '(Not included in this translation, usually due to manuscript differences)'}
+    {merged
+      ? isZh
+        ? '（此译本把本节与前一节合并翻译，内容见上一节）'
+        : '(This translation combines this verse with the previous one; see above.)'
+      : isZh
+        ? '（此译本在本节无对应经文，多因古抄本差异）'
+        : '(Not included in this translation, usually due to manuscript differences)'}
   </span>
+);
+
+/** 本页所用译本的出处与授权（CC BY-SA 等授权要求必须显示） */
+const TranslationCredits: React.FC<{ translations: TranslationMeta[]; isZh: boolean }> = ({ translations, isZh }) => (
+  <footer className="mt-10 pt-4 border-t border-stone-200/50 space-y-3 text-[11px] leading-relaxed opacity-60">
+    {translations.map((t) => (
+      <div key={t.id}>
+        <div className="font-medium">
+          {isZh ? t.nameZh : t.nameEn}（{t.short}）·{' '}
+          {t.licenseUrl ? (
+            <a href={t.licenseUrl} target="_blank" rel="noopener noreferrer license" className="underline hover:opacity-100">
+              {t.license}
+            </a>
+          ) : (
+            t.license === 'Public Domain' ? (isZh ? '公有领域' : 'Public Domain') : t.license
+          )}
+          {t.sourceUrl && (
+            <>
+              {' · '}
+              <a href={t.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:opacity-100">
+                {isZh ? '来源' : 'Source'}
+              </a>
+            </>
+          )}
+        </div>
+        {t.notice?.map((line, i) => <div key={i}>{line}</div>)}
+      </div>
+    ))}
+  </footer>
 );

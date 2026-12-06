@@ -1,0 +1,224 @@
+{
+  "bookId": "matthew",
+  "chapter": 16,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 16 章：你是基督，也要背起十字架",
+    "en": "Matthew 16: You Are the Christ, and the Cross"
+  },
+  "subtitle": {
+    "zh": "彼得认出耶稣是基督，耶稣随即启示他必须受苦，并呼召门徒背起十字架。",
+    "en": "Peter confesses Jesus as the Christ; Jesus then reveals that he must suffer and calls his disciples to take up their crosses."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "法利赛人和撒都该人来试探耶稣，要他显个天上来的神迹，耶稣说除了约拿的神迹，没有神迹给这世代。随后他警告门徒要提防法利赛人和撒都该人的酵，门徒起初误以为是在说饼，耶稣提醒他们想想两次喂饱群众的事，他们才明白指的是教训。到了凯撒利亚腓立比，耶稣问门徒人们说他是谁，又问他们自己怎么说，彼得回答：「你是基督，是永生神的儿子。」耶稣称赞他，并说了「磐石」与「天国的钥匙」的话。但当耶稣预告自己将受苦被杀，彼得劝阻，却被严厉责备。耶稣随后教导门徒：要跟从他，就必须舍己、背起十字架。",
+    "en": "The Pharisees and Sadducees test Jesus by demanding a sign from heaven; he says no sign will be given except the sign of Jonah. He then warns the disciples about the leaven of the Pharisees and Sadducees; they wrongly think he means bread until he reminds them of the two feedings, and they understand he meant their teaching. At Caesarea Philippi Jesus asks who people say he is, then who the disciples say he is, and Peter answers, \"You are the Christ, the Son of the living God.\" Jesus blesses him and speaks of the rock and the keys of the kingdom. But when Jesus predicts his suffering and death, Peter tries to stop him and is sharply rebuked. Jesus then teaches that following him means denying oneself and taking up the cross."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「约拿的神迹」指什么？",
+        "en": "What is \"the sign of Jonah\"?"
+      },
+      "answer": {
+        "zh": "法利赛人和撒都该人要求耶稣显一个天上来的神迹，耶稣回答说，除了约拿的神迹，再没有神迹给这邪恶淫乱的世代（16:4）。本章没有进一步解释这个神迹，但马太福音 12:39-40 中，耶稣明确说，约拿在大鱼腹中三日三夜，人子也要这样在地里头三日三夜。所以一般理解为指向耶稣的死与复活。耶稣还指出，他们能看天色，却不能分辨「时候的神迹」（16:3），意思是他们对眼前正在发生的事视而不见。",
+        "en": "The Pharisees and Sadducees demand a sign from heaven, and Jesus says none will be given to this wicked and adulterous generation except the sign of Jonah (16:4). This chapter does not elaborate, but in Matthew 12:39-40 Jesus says that as Jonah was three days and nights in the belly of the great fish, so the Son of Man will be in the heart of the earth. It is therefore commonly understood as pointing to his death and resurrection. Jesus also says they can read the sky but not the signs of the times (16:3), meaning they are blind to what is happening before them."
+      },
+      "relatedVerses": [
+        1,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「法利赛人和撒都该人的酵」是什么意思？",
+        "en": "What does \"the leaven of the Pharisees and Sadducees\" mean?"
+      },
+      "answer": {
+        "zh": "门徒忘了带饼，就以为耶稣是在说饼的事（16:5-7）。耶稣责备他们小信，并提醒他们想想五饼二鱼和七饼的事（16:9-10），说他不是在说饼（16:11）。经文最后明确说，他们才明白他是叫他们提防这些人的「教训」（16:12）。酵在圣经中常用来比喻渗透、扩散的影响，这里指的是这些人的错误教导。",
+        "en": "The disciples have forgotten bread and assume Jesus is talking about bread (16:5-7). He rebukes their little faith and asks them to recall the five loaves and the seven loaves (16:9-10), saying he was not speaking about bread (16:11). The text states that they finally understood he meant the teaching of the Pharisees and Sadducees (16:12). Leaven is often used in Scripture as an image of something that spreads through the whole; here it refers to their wrong teaching."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "字词解释",
+        "en": "Word Study"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「你是彼得，我要把我的教会建造在这磐石上」是什么意思？",
+        "en": "What does \"you are Peter, and on this rock I will build My church\" mean?"
+      },
+      "answer": {
+        "zh": "这节经文在教会历史上有不同的解读，各宗派看法不同，我们应当公平地介绍。「彼得」与「磐石」在原文是相近的词（16:18）。常见的解释有三种：一，磐石是指彼得本人，天主教会据此强调彼得的特殊地位；二，磐石是指彼得所作的信仰告白，即「你是基督，是永生神的儿子」（16:16），这是许多新教解经家的看法；三，磐石指彼得作为使徒所代表的使徒群体。无论哪种解释，耶稣都应许教会不会被「阴间的门」胜过。",
+        "en": "This verse has been read in different ways across church history, and traditions differ, so it should be presented fairly. \"Peter\" and \"rock\" are closely related words in the original (16:18). Three common readings: first, the rock is Peter himself, which the Catholic Church cites for Peter's special role; second, the rock is Peter's confession, \"You are the Christ, the Son of the living God\" (16:16), a view held by many Protestant interpreters; third, the rock is Peter as representative of the apostles. On any reading, Jesus promises that the gates of Hades will not prevail against the church."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「天国的钥匙」和「捆绑、释放」是什么意思？",
+        "en": "What are \"the keys of the kingdom\" and \"binding and loosing\"?"
+      },
+      "answer": {
+        "zh": "耶稣说要把天国的钥匙给彼得，并说凡他在地上所捆绑的，在天上也要捆绑；所释放的，在天上也要释放（16:19）。「捆绑」与「释放」在当时的犹太语境中，常与对律法的解释、允许或禁止有关。钥匙象征管理的权柄。具体含义，各传统理解不同。马太福音 18:18 把类似的话也对门徒们说，所以也有人认为这权柄不只给彼得一人。",
+        "en": "Jesus says he will give Peter the keys of the kingdom of heaven, and that what he binds on earth will be bound in heaven and what he looses on earth will be loosed in heaven (16:19). In the Jewish setting, \"binding\" and \"loosing\" were often associated with interpreting the law, permitting or forbidding. Keys symbolize authority to administer. Traditions differ on the specifics. Matthew 18:18 addresses similar words to the disciples as a group, so some think the authority is not Peter's alone."
+      },
+      "relatedVerses": [
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么耶稣对彼得说「撒但，退我后边去」？",
+        "en": "Why does Jesus say to Peter, \"Get behind Me, Satan\"?"
+      },
+      "answer": {
+        "zh": "耶稣刚刚称赞彼得，不久后却严厉责备他。起因是耶稣开始说明自己必须上耶路撒冷受许多苦、被杀，第三日复活（16:21），彼得却拉着他说：「主啊，万不可如此！」（16:22）耶稣说他是自己的绊脚石，因为他「不体贴神的意思，只体贴人的意思」（16:23）。这说明，认对了耶稣是谁，并不等于已经明白他要走的路：基督的道路包含十字架。",
+        "en": "Jesus has just praised Peter and soon sharply rebukes him. The cause is that Jesus begins to explain that he must go to Jerusalem, suffer many things, be killed and be raised on the third day (16:21), and Peter takes him aside to say, \"Far be it from You, Lord!\" (16:22). Jesus calls him a stumbling block because he has in mind not the things of God but the things of men (16:23). Recognizing who Jesus is does not mean already understanding his path; the way of the Christ includes the cross."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        15,
+        16
+      ],
+      "title": {
+        "zh": "你们说我是谁？",
+        "en": "But who do you say I am?"
+      },
+      "note": {
+        "zh": "耶稣先问别人怎么说，再问门徒自己怎么说。信仰最终要求每个人亲自回答。彼得的回答「你是基督，是永生神的儿子」是全书的重要转折。",
+        "en": "Jesus first asks what others say, then what the disciples themselves say. Faith ultimately calls for a personal answer. Peter's confession, \"You are the Christ, the Son of the living God,\" is a major turning point in the Gospel."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        24,
+        25
+      ],
+      "title": {
+        "zh": "舍己、背十字架、跟从",
+        "en": "Deny yourself, take up your cross, follow"
+      },
+      "note": {
+        "zh": "耶稣把自己要走的路也定为门徒的路。「谁要救自己的生命，必丧掉生命；谁为我丧掉生命，必得着生命」，这是对得失观的彻底翻转。",
+        "en": "Jesus makes his own path the path of his disciples. \"Whoever wants to save his life will lose it, but whoever loses his life for My sake will find it\" completely reverses ordinary thinking about gain and loss."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        26
+      ],
+      "title": {
+        "zh": "赚得全世界，赔上生命",
+        "en": "Gaining the world, forfeiting the soul"
+      },
+      "note": {
+        "zh": "耶稣用一个反问提醒人：生命本身的价值超过一切所得。这也是对每个时代追求成功与财富的人的提醒。",
+        "en": "Jesus uses a question to remind us that life itself is worth more than anything gained. It speaks to every age that chases success and wealth."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 13,
+      "word": "凯撒利亚腓立比",
+      "note": {
+        "zh": "位于加利利以北，靠近黑门山，是一个外邦色彩浓厚的城市，由希律腓力扩建并以凯撒之名命名。",
+        "en": "Located north of Galilee near Mount Hermon, this was a largely Gentile city expanded by Herod Philip and named in honor of Caesar."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "阴间的门",
+      "note": {
+        "zh": "原文是「哈德斯的门」，常被理解为死亡与邪恶的势力。",
+        "en": "In the original, \"the gates of Hades,\" commonly understood as the power of death and evil."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "不要告诉人",
+      "note": {
+        "zh": "耶稣禁止门徒公开他是基督，可能是因为人们对「基督」有政治上的误解，需要先明白十字架的道路。",
+        "en": "Jesus forbids the disciples to publicize that he is the Christ, possibly because of popular political expectations; the way of the cross had to be understood first."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "人子降临在他国里",
+      "note": {
+        "zh": "这节经文的所指，解经家看法不一，有人认为指变像（紧接着的下一章），有人指复活、五旬节或耶路撒冷的毁灭，也有人指末日的再来。",
+        "en": "Interpreters differ on what this refers to: some see the Transfiguration (the next chapter), others the resurrection, Pentecost or the destruction of Jerusalem, and others the final coming."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "彼得认对了耶稣，却仍需要学习他的道路。我们也常常想要一个「没有十字架的基督」。今天不妨问自己：我愿意为跟从耶稣放下什么？",
+    "en": "Peter recognized Jesus correctly yet still had to learn his path. We too often want a Christ without a cross. Today we might ask: what am I willing to lay down in order to follow Jesus?"
+  }
+}
