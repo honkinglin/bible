@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+.vercel/
+.wrangler/
+
+# 有版权的译本原始数据：仅限本地使用，不要提交到仓库
+raw_data/zh_cnvs.json
+raw_data/en_niv.json
+
+# 批处理任务的本地状态
+scripts/.batches/
+
+# AI 生成解经时的临时文件
+.commentary-tmp/

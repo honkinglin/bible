@@ -1,0 +1,20 @@
+[
+  {
+    "id": "zh_cuv",
+    "lang": "zh",
+    "short": "和合本",
+    "nameZh": "新标点和合本",
+    "nameEn": "Chinese Union Version",
+    "license": "Public Domain",
+    "licensed": false
+  },
+  {
+    "id": "en_bsb",
+    "lang": "en",
+    "short": "BSB",
+    "nameZh": "伯里安标准译本",
+    "nameEn": "Berean Standard Bible",
+    "license": "Public Domain",
+    "licensed": false
+  }
+]

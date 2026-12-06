@@ -1,0 +1,298 @@
+import { useState, useEffect, useLayoutEffect, useRef, useCallback } from 'react';
+import {
+  BookMeta,
+  BookDetailData,
+  TranslationMeta,
+  ViewMode,
+  ThemeMode,
+  FontSize,
+  UiLang,
+} from './types/bible';
+import { ChapterCommentary } from './types/commentary';
+import { fetchBooksList, fetchBookData, fetchCommentary, fetchTranslations } from './services/bibleService';
+import { useRoute, navigate, buildPath } from './lib/router';
+import { usePersistentState, readStored, writeStored, oneOf, isString, isBoolean } from './lib/storage';
+import { useMediaQuery } from './lib/useMediaQuery';
+import { Header } from './components/Header';
+import { BibleReader } from './components/BibleReader';
+import { CommentaryPanel } from './components/CommentaryPanel';
+import { BookSelectorModal } from './components/BookSelectorModal';
+import { ChapterSelectorModal } from './components/ChapterSelectorModal';
+import { Loader2 } from 'lucide-react';
+
+interface ReadingPosition {
+  bookId: string;
+  chapter: number;
+}
+
+const isReadingPosition = (v: unknown): v is ReadingPosition =>
+  typeof v === 'object' &&
+  v !== null &&
+  typeof (v as ReadingPosition).bookId === 'string' &&
+  typeof (v as ReadingPosition).chapter === 'number';
+
+const DESKTOP_QUERY = '(min-width: 1024px)';
+
+export default function App() {
+  const route = useRoute();
+  const isDesktop = useMediaQuery(DESKTOP_QUERY);
+
+  const [books, setBooks] = useState<BookMeta[]>([]);
+  const [translations, setTranslations] = useState<TranslationMeta[]>([]);
+  const [bookDetail, setBookDetail] = useState<BookDetailData | null>(null);
+  const [commentary, setCommentary] = useState<ChapterCommentary | null>(null);
+  const [loadError, setLoadError] = useState(false);
+
+  // 阅读偏好：保存在 localStorage，下次打开自动恢复
+  const [viewMode, setViewMode] = usePersistentState<ViewMode>('viewMode', 'bilingual', oneOf('bilingual', 'zh', 'en'));
+  const [zhVersion, setZhVersion] = usePersistentState<string>('zhVersion', 'zh_cuv', isString);
+  const [enVersion, setEnVersion] = usePersistentState<string>('enVersion', 'en_bsb', isString);
+  const [theme, setTheme] = usePersistentState<ThemeMode>('theme', 'parchment', oneOf('light', 'parchment', 'dark'));
+  const [fontSize, setFontSize] = usePersistentState<FontSize>('fontSize', 'base', oneOf('sm', 'base', 'lg', 'xl'));
+  const [uiLang, setUiLang] = usePersistentState<UiLang>('uiLang', 'zh', oneOf('zh', 'en'));
+
+  // 解经面板：桌面端记住开关状态；手机端是底部弹层，默认收起
+  const [showCommentary, setShowCommentary] = useState<boolean>(
+    () => window.matchMedia(DESKTOP_QUERY).matches && readStored('showCommentary', true, isBoolean),
+  );
+  const toggleCommentary = useCallback(
+    (next?: boolean) => {
+      setShowCommentary((prev) => {
+        const value = next ?? !prev;
+        if (isDesktop) writeStored('showCommentary', value);
+        return value;
+      });
+    },
+    [isDesktop],
+  );
+
+  const [selectedVerse, setSelectedVerse] = useState<number | null>(route.verse);
+  const [isBookModalOpen, setIsBookModalOpen] = useState(false);
+  const [isChapterModalOpen, setIsChapterModalOpen] = useState(false);
+
+  // 当前位置完全由 URL 决定
+  const currentBook = books.find((b) => b.id === route.bookId) ?? null;
+  const currentChapter = route.chapter ?? 1;
+
+  // 1. 载入书卷目录和译本列表
+  useEffect(() => {
+    Promise.all([fetchBooksList(), fetchTranslations()])
+      .then(([bookList, translationList]) => {
+        setBooks(bookList);
+        setTranslations(translationList);
+      })
+      .catch((err) => {
+        console.error('Failed to load manifests', err);
+        setLoadError(true);
+      });
+  }, []);
+
+  // 保存的译本已不存在时（例如去掉了有版权的译本），回落到第一个可用译本
+  useEffect(() => {
+    if (!translations.length) return;
+    const ensure = (lang: 'zh' | 'en', current: string, set: (v: string) => void) => {
+      const available = translations.filter((t) => t.lang === lang);
+      if (available.length && !available.some((t) => t.id === current)) set(available[0].id);
+    };
+    ensure('zh', zhVersion, setZhVersion);
+    ensure('en', enVersion, setEnVersion);
+  }, [translations, zhVersion, enVersion, setZhVersion, setEnVersion]);
+
+  // 2. URL 无效或缺省时，跳到上次读到的位置（没有则创世记 1 章）
+  useEffect(() => {
+    if (!books.length) return;
+    const book = books.find((b) => b.id === route.bookId);
+    if (!book) {
+      const last = readStored<ReadingPosition | null>('lastPosition', null, isReadingPosition);
+      const lastBook = last && books.find((b) => b.id === last.bookId);
+      const target = lastBook
+        ? buildPath(lastBook.id, Math.min(last.chapter, lastBook.totalChapters))
+        : buildPath(books[0].id, 1);
+      navigate(target, { replace: true });
+      return;
+    }
+    if (!route.chapter || route.chapter > book.totalChapters) {
+      navigate(buildPath(book.id, Math.min(route.chapter ?? 1, book.totalChapters)), { replace: true });
+    }
+  }, [books, route.bookId, route.chapter]);
+
+  // 3. 载入书卷经文
+  useEffect(() => {
+    if (!currentBook) return;
+    let cancelled = false;
+    fetchBookData(currentBook.id)
+      .then((data) => !cancelled && setBookDetail(data))
+      .catch((err) => {
+        console.error(`Failed to load ${currentBook.id}`, err);
+        if (!cancelled) setLoadError(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [currentBook]);
+
+  // 4. 载入本章解经，并记录阅读进度
+  useEffect(() => {
+    if (!currentBook) return;
+    let cancelled = false;
+    setCommentary(null);
+    fetchCommentary(currentBook.id, currentChapter).then((comm) => !cancelled && setCommentary(comm));
+    writeStored('lastPosition', { bookId: currentBook.id, chapter: currentChapter });
+    document.title = `${currentBook.nameZh} ${currentChapter} · ${currentBook.nameEn} ${currentChapter} | 圣经微光`;
+    return () => {
+      cancelled = true;
+    };
+  }, [currentBook, currentChapter]);
+
+  // URL 里的节号变化（前进/后退、打开分享链接）时同步选中状态
+  useEffect(() => {
+    setSelectedVerse(route.verse);
+  }, [route.verse, route.bookId, route.chapter]);
+
+  const loading = !currentBook || !bookDetail || bookDetail.book.id !== currentBook.id;
+  const currentChapterData = loading ? null : bookDetail!.chapters.find((c) => c.chapter === currentChapter) ?? null;
+
+  // 换章后：有节号就滚动到该节，否则回到顶部
+  const lastScrolledKey = useRef<string | null>(null);
+  useLayoutEffect(() => {
+    if (!currentChapterData || !currentBook) return;
+    const key = `${currentBook.id}/${currentChapter}`;
+    if (lastScrolledKey.current === key) return;
+    lastScrolledKey.current = key;
+    const el = route.verse ? document.getElementById(`verse-${route.verse}`) : null;
+    if (el) el.scrollIntoView({ block: 'center' });
+    else window.scrollTo({ top: 0 });
+  }, [currentChapterData, currentBook, currentChapter, route.verse]);
+
+  const goTo = (bookId: string, chapter: number, verse?: number | null) => {
+    navigate(buildPath(bookId, chapter, verse));
+  };
+
+  const handleSelectVerse = (verseNum: number) => {
+    if (!currentBook) return;
+    setSelectedVerse(verseNum);
+    navigate(buildPath(currentBook.id, currentChapter, verseNum), { replace: true });
+  };
+
+  const handleJumpToVerse = (verseNum: number) => {
+    handleSelectVerse(verseNum);
+    if (!isDesktop) toggleCommentary(false);
+    document.getElementById(`verse-${verseNum}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+
+  const prevTarget: ReadingPosition | null = !currentBook
+    ? null
+    : currentChapter > 1
+      ? { bookId: currentBook.id, chapter: currentChapter - 1 }
+      : currentBook.order > 1
+        ? { bookId: books[currentBook.order - 2].id, chapter: books[currentBook.order - 2].totalChapters }
+        : null;
+
+  const nextTarget: ReadingPosition | null = !currentBook
+    ? null
+    : currentChapter < currentBook.totalChapters
+      ? { bookId: currentBook.id, chapter: currentChapter + 1 }
+      : currentBook.order < books.length
+        ? { bookId: books[currentBook.order].id, chapter: 1 }
+        : null;
+
+  const themeClass = theme === 'dark' ? 'theme-dark' : theme === 'parchment' ? 'theme-parchment' : 'theme-light';
+  const isZh = uiLang === 'zh';
+
+  return (
+    <div className={`min-h-screen flex flex-col font-sans transition-colors duration-200 ${themeClass}`}>
+      <Header
+        currentBook={currentBook}
+        currentChapter={currentChapter}
+        translations={translations}
+        viewMode={viewMode}
+        onViewModeChange={setViewMode}
+        zhVersion={zhVersion}
+        onZhVersionChange={setZhVersion}
+        enVersion={enVersion}
+        onEnVersionChange={setEnVersion}
+        theme={theme}
+        onThemeChange={setTheme}
+        fontSize={fontSize}
+        onFontSizeChange={setFontSize}
+        uiLang={uiLang}
+        onUiLangChange={setUiLang}
+        onOpenBookSelector={() => setIsBookModalOpen(true)}
+        onOpenChapterSelector={() => setIsChapterModalOpen(true)}
+        showCommentary={showCommentary}
+        onToggleCommentary={() => toggleCommentary()}
+        hasCommentary={!!commentary}
+      />
+
+      <div className="flex-1 flex flex-col lg:flex-row max-w-[1600px] w-full mx-auto relative">
+        <main className="flex-1 min-w-0">
+          {loadError ? (
+            <div className="text-center py-20 opacity-70 px-6">
+              {isZh ? '经文载入失败，请检查网络后刷新页面。' : 'Failed to load scripture. Please check your connection and refresh.'}
+            </div>
+          ) : loading ? (
+            <div className="flex flex-col items-center justify-center min-h-[60vh] gap-3 opacity-60">
+              <Loader2 className="w-8 h-8 animate-spin text-sacred-600" />
+              <p className="font-serif text-sm">{isZh ? '正在载入经文...' : 'Loading scriptures...'}</p>
+            </div>
+          ) : currentBook && currentChapterData ? (
+            <BibleReader
+              book={currentBook}
+              chapterData={currentChapterData}
+              commentary={commentary}
+              translations={translations}
+              viewMode={viewMode}
+              zhVersion={zhVersion}
+              enVersion={enVersion}
+              fontSize={fontSize}
+              theme={theme}
+              uiLang={uiLang}
+              onPrevChapter={() => prevTarget && goTo(prevTarget.bookId, prevTarget.chapter)}
+              onNextChapter={() => nextTarget && goTo(nextTarget.bookId, nextTarget.chapter)}
+              hasPrev={!!prevTarget}
+              hasNext={!!nextTarget}
+              selectedVerse={selectedVerse}
+              onSelectVerse={handleSelectVerse}
+              onOpenCommentaryForVerse={() => toggleCommentary(true)}
+            />
+          ) : (
+            <div className="text-center py-20 opacity-60">{isZh ? '暂无数据' : 'No data available'}</div>
+          )}
+        </main>
+
+        <CommentaryPanel
+          isOpen={showCommentary}
+          onClose={() => toggleCommentary(false)}
+          commentary={commentary}
+          bookNameZh={currentBook?.nameZh || ''}
+          bookNameEn={currentBook?.nameEn || ''}
+          chapter={currentChapter}
+          uiLang={uiLang}
+          theme={theme}
+          onJumpToVerse={handleJumpToVerse}
+          onGoToSampleChapter={(bookId, ch) => goTo(bookId, ch)}
+        />
+      </div>
+
+      <BookSelectorModal
+        isOpen={isBookModalOpen}
+        onClose={() => setIsBookModalOpen(false)}
+        books={books}
+        currentBookId={currentBook?.id || ''}
+        onSelectBook={(b) => goTo(b.id, 1)}
+        uiLang={uiLang}
+        theme={theme}
+      />
+
+      <ChapterSelectorModal
+        isOpen={isChapterModalOpen}
+        onClose={() => setIsChapterModalOpen(false)}
+        book={currentBook}
+        currentChapter={currentChapter}
+        onSelectChapter={(ch) => currentBook && goTo(currentBook.id, ch)}
+        uiLang={uiLang}
+        theme={theme}
+      />
+    </div>
+  );
+}

@@ -1,0 +1,368 @@
+import React, { useEffect, useRef, useState } from 'react';
+import {
+  BookOpen,
+  ChevronDown,
+  Languages,
+  Columns2,
+  Sun,
+  Moon,
+  ScrollText,
+  Sparkles,
+  Type,
+  List,
+  SlidersHorizontal,
+} from 'lucide-react';
+import { BookMeta, ViewMode, ThemeMode, FontSize, TranslationMeta, UiLang } from '../types/bible';
+
+interface HeaderProps {
+  currentBook: BookMeta | null;
+  currentChapter: number;
+  translations: TranslationMeta[];
+  viewMode: ViewMode;
+  onViewModeChange: (mode: ViewMode) => void;
+  zhVersion: string;
+  onZhVersionChange: (id: string) => void;
+  enVersion: string;
+  onEnVersionChange: (id: string) => void;
+  theme: ThemeMode;
+  onThemeChange: (theme: ThemeMode) => void;
+  fontSize: FontSize;
+  onFontSizeChange: (size: FontSize) => void;
+  uiLang: UiLang;
+  onUiLangChange: (lang: UiLang) => void;
+  onOpenBookSelector: () => void;
+  onOpenChapterSelector: () => void;
+  showCommentary: boolean;
+  onToggleCommentary: () => void;
+  hasCommentary: boolean;
+}
+
+const FONT_SIZES: FontSize[] = ['sm', 'base', 'lg', 'xl'];
+const THEMES: ThemeMode[] = ['parchment', 'light', 'dark'];
+
+export const Header: React.FC<HeaderProps> = (props) => {
+  const {
+    currentBook,
+    currentChapter,
+    translations,
+    viewMode,
+    onViewModeChange,
+    zhVersion,
+    enVersion,
+    theme,
+    onThemeChange,
+    fontSize,
+    onFontSizeChange,
+    uiLang,
+    onUiLangChange,
+    onOpenBookSelector,
+    onOpenChapterSelector,
+    showCommentary,
+    onToggleCommentary,
+    hasCommentary,
+  } = props;
+  const isZh = uiLang === 'zh';
+  const isDark = theme === 'dark';
+
+  const zhShort = translations.find((t) => t.id === zhVersion)?.short ?? '';
+  const enShort = translations.find((t) => t.id === enVersion)?.short ?? '';
+  const versionBadge =
+    viewMode === 'zh' ? zhShort : viewMode === 'en' ? enShort : [zhShort, enShort].filter(Boolean).join(' · ');
+
+  const nextFontSize = () => onFontSizeChange(FONT_SIZES[(FONT_SIZES.indexOf(fontSize) + 1) % FONT_SIZES.length]);
+  const nextTheme = () => onThemeChange(THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length]);
+
+  const themeIcon = (t: ThemeMode, cls = 'w-4 h-4') => {
+    if (t === 'parchment') return <ScrollText className={`${cls} text-amber-700`} />;
+    if (t === 'dark') return <Moon className={`${cls} text-indigo-400`} />;
+    return <Sun className={`${cls} text-amber-500`} />;
+  };
+
+  const iconBtn = `p-2 rounded-lg border flex items-center justify-center transition-all ${
+    isDark ? 'bg-neutral-800/80 border-neutral-700 hover:bg-neutral-700' : 'bg-white border-stone-200 hover:bg-stone-50'
+  }`;
+
+  return (
+    <header
+      className={`sticky top-0 z-30 border-b backdrop-blur-md transition-colors ${
+        isDark
+          ? 'bg-[#1b1a18]/90 border-neutral-800 text-stone-200'
+          : theme === 'parchment'
+            ? 'bg-[#f7f3ec]/95 border-[#e5dcce] text-stone-800'
+            : 'bg-white/90 border-slate-200 text-slate-800'
+      }`}
+    >
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+        {/* 品牌与书卷/章节选择 */}
+        <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+          <div className="flex items-center gap-2 pr-2 sm:border-r border-stone-300/40 flex-shrink-0">
+            <span className="w-8 h-8 rounded-lg bg-sacred-600 flex items-center justify-center text-white shadow-sm font-serif font-bold text-base">
+              Ω
+            </span>
+            <div className="hidden sm:block">
+              <div className="font-serif font-bold text-sm tracking-wide flex items-center gap-1.5">
+                {isZh ? '圣经微光' : 'Bible Insights'}
+                {versionBadge && (
+                  <span className="text-[10px] px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 border border-amber-300 font-sans font-medium">
+                    {versionBadge}
+                  </span>
+                )}
+              </div>
+              <div className="text-[11px] opacity-60">{isZh ? '趣味解经 · 双语伴读' : 'Bilingual & Guided Study'}</div>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-1.5 min-w-0">
+            <button
+              onClick={onOpenBookSelector}
+              className={`flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg text-sm font-medium transition-all shadow-sm border min-w-0 ${
+                isDark
+                  ? 'bg-neutral-800/80 border-neutral-700 hover:bg-neutral-700'
+                  : 'bg-white/80 border-stone-200 hover:bg-white hover:border-sacred-600/30'
+              }`}
+            >
+              <BookOpen className="w-4 h-4 text-sacred-600 flex-shrink-0" />
+              <span className="font-serif font-semibold truncate">
+                {currentBook ? (isZh ? currentBook.nameZh : currentBook.nameEn) : '...'}
+              </span>
+              <ChevronDown className="w-3.5 h-3.5 opacity-50 flex-shrink-0" />
+            </button>
+
+            <button
+              onClick={onOpenChapterSelector}
+              className={`flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm font-medium transition-all shadow-sm border flex-shrink-0 ${
+                isDark
+                  ? 'bg-neutral-800/80 border-neutral-700 hover:bg-neutral-700'
+                  : 'bg-white/80 border-stone-200 hover:bg-white hover:border-sacred-600/30'
+              }`}
+            >
+              <span className="whitespace-nowrap">{isZh ? `第 ${currentChapter} 章` : `Ch. ${currentChapter}`}</span>
+              <List className="w-3.5 h-3.5 opacity-50" />
+            </button>
+          </div>
+        </div>
+
+        {/* 右侧工具 */}
+        <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
+          {/* 视图模式：双语 / 中文 / 英文（宽屏快捷切换） */}
+          <div
+            className={`hidden md:flex items-center p-0.5 rounded-lg border text-xs ${
+              isDark ? 'bg-neutral-800/60 border-neutral-700' : 'bg-stone-100 border-stone-200'
+            }`}
+          >
+            {(
+              [
+                ['bilingual', isZh ? '双语' : 'Bilingual'],
+                ['zh', '中文'],
+                ['en', 'EN'],
+              ] as [ViewMode, string][]
+            ).map(([mode, label]) => (
+              <button
+                key={mode}
+                onClick={() => onViewModeChange(mode)}
+                className={`px-2 py-1 rounded transition-colors ${
+                  viewMode === mode ? 'bg-sacred-600 text-white font-medium shadow-xs' : 'opacity-70 hover:opacity-100'
+                }`}
+              >
+                {mode === 'bilingual' && <Columns2 className="w-3.5 h-3.5 inline mr-1" />}
+                {label}
+              </button>
+            ))}
+          </div>
+
+          {/* 快捷按钮（平板及以上） */}
+          <button onClick={nextFontSize} className={`hidden sm:flex ${iconBtn}`} title={isZh ? `字号: ${fontSize}` : `Font size: ${fontSize}`}>
+            <Type className="w-4 h-4" />
+          </button>
+          <button onClick={nextTheme} className={`hidden sm:flex ${iconBtn}`} title={isZh ? `主题: ${theme}` : `Theme: ${theme}`}>
+            {themeIcon(theme)}
+          </button>
+          <button
+            onClick={() => onUiLangChange(isZh ? 'en' : 'zh')}
+            className={`hidden sm:flex px-2.5 py-1.5 rounded-lg border text-xs font-medium items-center gap-1 transition-all ${
+              isDark ? 'bg-neutral-800/80 border-neutral-700 hover:bg-neutral-700' : 'bg-white border-stone-200 hover:bg-stone-50'
+            }`}
+            title={isZh ? '切换界面语言为英文' : 'Switch UI to Chinese'}
+          >
+            <Languages className="w-3.5 h-3.5 text-sacred-600" />
+            <span>{isZh ? '中/EN' : 'EN/中'}</span>
+          </button>
+
+          {/* 阅读设置：译本、视图、字号、主题、界面语言 */}
+          <SettingsMenu {...props} iconBtn={iconBtn} themeIcon={themeIcon} />
+
+          {/* 解经面板开关 */}
+          <button
+            onClick={onToggleCommentary}
+            className={`relative flex items-center gap-1.5 px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-lg text-xs font-medium transition-all shadow-sm ${
+              showCommentary
+                ? 'bg-amber-600 hover:bg-amber-700 text-white'
+                : isDark
+                  ? 'bg-neutral-800 text-stone-300 hover:bg-neutral-700 border border-neutral-700'
+                  : 'bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-100'
+            }`}
+            title={isZh ? '深度解经' : 'Insights'}
+          >
+            <Sparkles className="w-3.5 h-3.5" />
+            <span className="hidden sm:inline">{isZh ? '深度解经' : 'Insights'}</span>
+            {hasCommentary && (
+              <span className="w-2 h-2 rounded-full bg-emerald-400 absolute -top-0.5 -right-0.5 animate-pulse" />
+            )}
+          </button>
+        </div>
+      </div>
+    </header>
+  );
+};
+
+interface SettingsMenuProps extends HeaderProps {
+  iconBtn: string;
+  themeIcon: (t: ThemeMode, cls?: string) => React.ReactNode;
+}
+
+const SettingsMenu: React.FC<SettingsMenuProps> = ({
+  translations,
+  viewMode,
+  onViewModeChange,
+  zhVersion,
+  onZhVersionChange,
+  enVersion,
+  onEnVersionChange,
+  theme,
+  onThemeChange,
+  fontSize,
+  onFontSizeChange,
+  uiLang,
+  onUiLangChange,
+  iconBtn,
+  themeIcon,
+}) => {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  const isZh = uiLang === 'zh';
+  const isDark = theme === 'dark';
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointer = (e: PointerEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
+    document.addEventListener('pointerdown', onPointer);
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('pointerdown', onPointer);
+      document.removeEventListener('keydown', onKey);
+    };
+  }, [open]);
+
+  const zhOptions = translations.filter((t) => t.lang === 'zh');
+  const enOptions = translations.filter((t) => t.lang === 'en');
+
+  const segment = (active: boolean) =>
+    `flex-1 px-2 py-1.5 rounded-md text-xs transition-colors ${
+      active ? 'bg-sacred-600 text-white font-medium shadow-xs' : 'opacity-75 hover:opacity-100'
+    }`;
+  const track = `flex p-0.5 rounded-lg border ${isDark ? 'bg-neutral-800/60 border-neutral-700' : 'bg-stone-100 border-stone-200'}`;
+  const select = `w-full text-sm py-1.5 px-2 rounded-lg border ${
+    isDark ? 'bg-neutral-800 border-neutral-700 text-stone-200' : 'bg-white border-stone-200 text-stone-700'
+  }`;
+  const label = 'text-[11px] font-semibold uppercase tracking-wider opacity-60 mb-1.5';
+
+  return (
+    <div className="relative" ref={ref}>
+      <button
+        onClick={() => setOpen((o) => !o)}
+        className={iconBtn}
+        title={isZh ? '阅读设置' : 'Reading settings'}
+        aria-expanded={open}
+      >
+        <SlidersHorizontal className="w-4 h-4" />
+      </button>
+
+      {open && (
+        <div
+          className={`absolute right-0 mt-2 w-72 max-w-[calc(100vw-1.5rem)] p-4 rounded-2xl border shadow-xl space-y-4 z-40 ${
+            isDark ? 'bg-neutral-900 border-neutral-700 text-stone-200' : 'bg-[#fdfbf8] border-stone-200 text-stone-800'
+          }`}
+        >
+          <div>
+            <div className={label}>{isZh ? '显示' : 'Display'}</div>
+            <div className={track}>
+              <button className={segment(viewMode === 'bilingual')} onClick={() => onViewModeChange('bilingual')}>
+                {isZh ? '中英对照' : 'Bilingual'}
+              </button>
+              <button className={segment(viewMode === 'zh')} onClick={() => onViewModeChange('zh')}>
+                中文
+              </button>
+              <button className={segment(viewMode === 'en')} onClick={() => onViewModeChange('en')}>
+                English
+              </button>
+            </div>
+          </div>
+
+          {zhOptions.length > 0 && (
+            <div>
+              <div className={label}>{isZh ? '中文译本' : 'Chinese version'}</div>
+              <select className={select} value={zhVersion} onChange={(e) => onZhVersionChange(e.target.value)}>
+                {zhOptions.map((t) => (
+                  <option key={t.id} value={t.id}>
+                    {t.nameZh}（{t.short}）
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
+
+          {enOptions.length > 0 && (
+            <div>
+              <div className={label}>{isZh ? '英文译本' : 'English version'}</div>
+              <select className={select} value={enVersion} onChange={(e) => onEnVersionChange(e.target.value)}>
+                {enOptions.map((t) => (
+                  <option key={t.id} value={t.id}>
+                    {t.nameEn} ({t.short})
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
+
+          <div>
+            <div className={label}>{isZh ? '字号' : 'Font size'}</div>
+            <div className={track}>
+              {FONT_SIZES.map((s, i) => (
+                <button key={s} className={segment(fontSize === s)} onClick={() => onFontSizeChange(s)}>
+                  <span style={{ fontSize: `${12 + i * 2}px` }}>A</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <div className={label}>{isZh ? '主题' : 'Theme'}</div>
+            <div className={track}>
+              {THEMES.map((t) => (
+                <button key={t} className={`${segment(theme === t)} flex items-center justify-center gap-1`} onClick={() => onThemeChange(t)}>
+                  {themeIcon(t, 'w-3.5 h-3.5')}
+                  {t === 'parchment' ? (isZh ? '羊皮纸' : 'Paper') : t === 'light' ? (isZh ? '白天' : 'Light') : isZh ? '夜间' : 'Dark'}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <div className={label}>{isZh ? '界面语言' : 'Interface'}</div>
+            <div className={track}>
+              <button className={segment(uiLang === 'zh')} onClick={() => onUiLangChange('zh')}>
+                简体中文
+              </button>
+              <button className={segment(uiLang === 'en')} onClick={() => onUiLangChange('en')}>
+                English
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};
