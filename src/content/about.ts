@@ -5,7 +5,7 @@
  */
 import type { LocalizedText } from '../types/commentary';
 
-/** 读者反馈/纠错的地址（GitHub Issues）。换成邮箱等其他渠道时改这里。 */
+/** 读者反馈/纠错的地址（GitHub Issues）。预填内容的链接由 src/lib/feedback.ts 生成；换成邮箱等其他渠道时两处一起改。 */
 export const FEEDBACK_URL = 'https://github.com/honkinglin/bible/issues';
 export const SOURCE_URL = 'https://github.com/honkinglin/bible';
 

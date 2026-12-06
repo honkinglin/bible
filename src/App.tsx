@@ -1,4 +1,4 @@
-import { useState, useEffect, useLayoutEffect, useRef, useCallback } from 'react';
+import { useState, useEffect, useLayoutEffect, useRef, useCallback, lazy, Suspense } from 'react';
 import {
   BookMeta,
   BookDetailData,
@@ -33,6 +33,9 @@ const isReadingPosition = (v: unknown): v is ReadingPosition =>
   typeof (v as ReadingPosition).chapter === 'number';
 
 const DESKTOP_QUERY = '(min-width: 1024px)';
+
+// 本地审核页面只在开发环境存在：生产构建时 import.meta.env.DEV 为 false，这段代码和审核页面都不会被打包
+const ReviewPage = import.meta.env.DEV ? lazy(() => import('./review/ReviewPage')) : null;
 
 export default function App() {
   const route = useRoute();
@@ -72,7 +75,7 @@ export default function App() {
   const [isChapterModalOpen, setIsChapterModalOpen] = useState(false);
 
   // 当前位置完全由 URL 决定
-  const currentBook = books.find((b) => b.id === route.bookId) ?? null;
+  const currentBook = route.page === 'reader' ? books.find((b) => b.id === route.bookId) ?? null : null;
   const currentChapter = route.chapter ?? 1;
   const isAbout = route.page === 'about';
 
@@ -108,7 +111,11 @@ export default function App() {
 
   // 2. URL 无效或缺省时，跳到上次读到的位置（没有则创世记 1 章）
   useEffect(() => {
-    if (!books.length || isAbout) return;
+    if (route.page === 'review' && !ReviewPage) {
+      navigate('/', { replace: true }); // 线上没有审核页面
+      return;
+    }
+    if (!books.length || route.page !== 'reader') return;
     const book = books.find((b) => b.id === route.bookId);
     if (!book) {
       const last = readStored<ReadingPosition | null>('lastPosition', null, isReadingPosition);
@@ -122,7 +129,7 @@ export default function App() {
     if (!route.chapter || route.chapter > book.totalChapters) {
       navigate(buildPath(book.id, Math.min(route.chapter ?? 1, book.totalChapters)), { replace: true });
     }
-  }, [books, isAbout, route.bookId, route.chapter]);
+  }, [books, route.page, route.bookId, route.chapter]);
 
   // 3. 载入书卷经文
   useEffect(() => {
@@ -206,6 +213,14 @@ export default function App() {
 
   const themeClass = theme === 'dark' ? 'theme-dark' : theme === 'parchment' ? 'theme-parchment' : 'theme-light';
   const isZh = uiLang === 'zh';
+
+  if (route.page === 'review' && ReviewPage) {
+    return (
+      <Suspense fallback={<Loader2 className="w-6 h-6 animate-spin m-10 text-stone-400" />}>
+        <ReviewPage books={books} bookId={route.bookId} chapter={route.chapter} />
+      </Suspense>
+    );
+  }
 
   return (
     <div className={`min-h-screen flex flex-col font-sans transition-colors duration-200 ${themeClass}`}>

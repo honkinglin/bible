@@ -182,6 +182,23 @@ npm run commentary:review -- john:3 --unreview     # 撤回为草稿
 
 网站上，草稿会显示「AI 生成草稿，尚未审核」，已审核的显示审核人和日期；章节选择器里用黄点（草稿）和绿点（已审核）标出哪些章已有解经。
 
+### 审核页面（推荐，不用碰 JSON）
+
+```bash
+npm run dev
+# 浏览器打开 http://localhost:5173/review
+```
+
+- 左边是章节列表（黄色 = 草稿，绿色 = 已审核），中间对照和合本 + BSB 经文，右边可以直接修改每一段中英文、增删问答和注释、改关联节号。
+- 右上角填一次审核人名字，浏览器会记住。改完点 **保存**（仍是草稿）或 **通过审核**（标记为已审核，记下审核人和日期，可加备注）；已审核的可以 **撤回为草稿**。
+- 保存前会跑和 `commentary:validate` 一样的校验，有错误时不会写入文件，并告诉你哪里要改。审核通过后会提示「下一章待审核」。
+- 修改直接写回 `public/data/commentaries/`，之后像平常一样提交到 GitHub 即可上线。
+- 这个页面和它的接口（`scripts/review_server.ts`）只在 `npm run dev` 时存在，并且只接受本机访问；线上网站和构建产物里都没有。
+
+### 读者反馈
+
+解经里每个问答、亮点、注释、导读和生活启发旁边都有一个小小的「有问题？」，底部还有「发现本章解经有错误？告诉我们」。点开后会打开 GitHub 的新建 Issue 页面，标题和正文已经填好章节、位置和原文，读者只要写哪里不对。你在仓库的 Issues 里逐条处理即可。链接的生成在 `src/lib/feedback.ts`，想换成邮箱或表单时改那里和 `src/content/about.ts` 的 `FEEDBACK_URL`。
+
 ---
 
 ## ✍️ 如何手动添加新章节的解经内容？
@@ -261,6 +278,7 @@ bible/
 ├── src/
 │   ├── components/                     # 前端交互组件 (阅读器、解经面板、书卷章节弹窗等)
 │   ├── content/about.ts                # 「关于本站」页面的文字（信仰立场、审核流程等）
+│   ├── review/ReviewPage.tsx           # 本地审核页面 /review（不会打包到线上）
 │   ├── lib/                            # 路由 (router.ts)、本地存储 (storage.ts) 等工具
 │   ├── services/                       # 圣经数据与解经异步加载服务
 │   ├── types/                          # TypeScript 规范
@@ -275,6 +293,7 @@ bible/
     ├── process_bible.py                # 圣经经文预处理脚本（译本登记表在这里）
     ├── check_licenses.mjs              # 构建前的译本版权检查
     ├── prerender.ts                    # 构建后预渲染每章 HTML、sitemap、robots.txt
+    ├── review_server.ts                # 本地审核页面的接口（只在 npm run dev 时启用）
     ├── og/                             # 分享卡片 card.html 与生成脚本
     ├── generate_commentary.ts          # 用 Claude 批量生成解经草稿
     ├── validate_commentary.ts          # 校验解经 + 进度汇总

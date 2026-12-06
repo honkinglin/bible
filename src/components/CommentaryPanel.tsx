@@ -14,10 +14,12 @@ import {
   Bot,
   Info,
   BookText,
+  Flag,
 } from 'lucide-react';
 import { ChapterCommentary } from '../types/commentary';
 import { ThemeMode } from '../types/bible';
 import { PAGE_PATHS, navigate } from '../lib/router';
+import { feedbackUrl } from '../lib/feedback';
 
 interface CommentaryPanelProps {
   isOpen: boolean;
@@ -52,6 +54,18 @@ export const CommentaryPanel: React.FC<CommentaryPanelProps> = ({
   };
 
   if (!isOpen) return null;
+
+  /** 每段内容旁边的「有问题？」链接：打开预填好章节、位置和原文的 GitHub Issue */
+  const report = (section: string, quote?: string) =>
+    commentary ? (
+      <ReportLink
+        isZh={isZh}
+        href={feedbackUrl(
+          { bookId: commentary.bookId, bookName: isZh ? bookNameZh : bookNameEn, chapter, status: commentary.status, section, quote },
+          uiLang,
+        )}
+      />
+    ) : null;
 
   return (
     // 手机/平板：底部弹层 + 遮罩；桌面 (lg)：右侧固定栏（外层 display: contents 不影响布局）
@@ -122,6 +136,7 @@ export const CommentaryPanel: React.FC<CommentaryPanelProps> = ({
               <p className="text-xs leading-relaxed text-stone-600 text-justify">
                 {isZh ? commentary.funOverview.zh : commentary.funOverview.en}
               </p>
+              <div className="flex justify-end mt-1.5">{report(isZh ? '一分钟导读' : 'Overview', isZh ? commentary.funOverview.zh : commentary.funOverview.en)}</div>
             </div>
 
             {/* Section 1: Q&A 自问自答 */}
@@ -169,7 +184,8 @@ export const CommentaryPanel: React.FC<CommentaryPanelProps> = ({
                       {isOpen && (
                         <div className="px-3.5 pb-3.5 pt-1 text-xs leading-relaxed text-stone-700 border-t border-amber-200/40 space-y-2">
                           <p>{isZh ? qa.answer.zh : qa.answer.en}</p>
-                          {qa.relatedVerses && qa.relatedVerses.length > 0 && (
+                          <div className="flex items-center justify-between gap-2">
+                          {qa.relatedVerses && qa.relatedVerses.length > 0 ? (
                             <div className="flex items-center gap-1.5 pt-1 text-[11px] text-amber-800">
                               <span className="opacity-70">{isZh ? '关联经文:' : 'Related:'}</span>
                               <div className="flex gap-1">
@@ -184,7 +200,12 @@ export const CommentaryPanel: React.FC<CommentaryPanelProps> = ({
                                 ))}
                               </div>
                             </div>
+                          ) : <span />}
+                          {report(
+                            `${isZh ? '读者问答' : 'Q&A'} ${qa.id}：${isZh ? qa.question.zh : qa.question.en}`,
+                            isZh ? qa.answer.zh : qa.answer.en,
                           )}
+                          </div>
                         </div>
                       )}
                     </div>
@@ -234,6 +255,9 @@ export const CommentaryPanel: React.FC<CommentaryPanelProps> = ({
                     <p className="text-xs leading-relaxed text-stone-600">
                       {isZh ? hl.note.zh : hl.note.en}
                     </p>
+                    <div className="flex justify-end mt-1">
+                      {report(`${isZh ? '核心亮点' : 'Highlight'} ${hl.id}（v${hl.verses.join(',')}）：${isZh ? hl.title.zh : hl.title.en}`, isZh ? hl.note.zh : hl.note.en)}
+                    </div>
                   </div>
                 ))}
               </div>
@@ -267,6 +291,9 @@ export const CommentaryPanel: React.FC<CommentaryPanelProps> = ({
                         {n.word && <span className="font-serif font-bold text-stone-800">{n.word}</span>}
                       </dt>
                       <dd className="text-stone-600">{isZh ? n.note.zh : n.note.en}</dd>
+                      <div className="flex justify-end mt-1">
+                        {report(`${isZh ? '字词注释' : 'Word note'} v${n.verse}${n.word ? ` ${n.word}` : ''}`, isZh ? n.note.zh : n.note.en)}
+                      </div>
                     </div>
                   ))}
                 </dl>
@@ -286,9 +313,24 @@ export const CommentaryPanel: React.FC<CommentaryPanelProps> = ({
               <p className="text-xs leading-relaxed text-stone-700 font-serif italic">
                 "{isZh ? commentary.lifeTakeaway.zh : commentary.lifeTakeaway.en}"
               </p>
+              <div className="flex justify-end mt-1.5">{report(isZh ? '生活启发' : 'Takeaway', isZh ? commentary.lifeTakeaway.zh : commentary.lifeTakeaway.en)}</div>
             </div>
 
             <Disclaimer isZh={isZh} />
+            <a
+              href={feedbackUrl(
+                { bookId: commentary.bookId, bookName: isZh ? bookNameZh : bookNameEn, chapter, status: commentary.status, section: isZh ? '本章解经（整体）' : 'Whole chapter' },
+                uiLang,
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`flex items-center justify-center gap-1.5 w-full py-2 rounded-xl border text-xs transition-colors ${
+                theme === 'dark' ? 'border-neutral-700 hover:bg-neutral-800' : 'border-stone-300/70 hover:bg-stone-100'
+              }`}
+            >
+              <Flag className="w-3.5 h-3.5 text-sacred-600" />
+              {isZh ? '发现本章解经有错误？告诉我们' : 'Found a mistake in these notes? Tell us'}
+            </a>
           </>
         ) : (
           /* Empty State: When commentary is not yet written for this chapter */
@@ -366,6 +408,19 @@ const StatusBadge: React.FC<{ commentary: ChapterCommentary; isZh: boolean; them
     </div>
   );
 };
+
+const ReportLink: React.FC<{ href: string; isZh: boolean }> = ({ href, isZh }) => (
+  <a
+    href={href}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center gap-1 text-[10px] text-stone-500 opacity-60 hover:opacity-100 hover:text-sacred-700 transition-opacity"
+    title={isZh ? '这里有错误或不妥？在 GitHub 上告诉我们' : 'Something wrong here? Tell us on GitHub'}
+  >
+    <Flag className="w-3 h-3" />
+    {isZh ? '有问题？' : 'Report'}
+  </a>
+);
 
 const Disclaimer: React.FC<{ isZh: boolean }> = ({ isZh }) => (
   <p className="flex items-start gap-1.5 text-[11px] leading-relaxed opacity-60 pt-2 border-t border-stone-200/50">

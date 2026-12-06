@@ -2,8 +2,9 @@ import React, { useEffect, useState } from 'react';
 import { ArrowLeft, BookOpenCheck, Code, ExternalLink, MessageSquareWarning } from 'lucide-react';
 import { BookMeta, ThemeMode, TranslationMeta, UiLang } from '../types/bible';
 import { CommentaryStatus } from '../types/commentary';
-import { ABOUT_INTRO, ABOUT_SECTIONS, AboutSection, FEEDBACK_URL, SOURCE_URL } from '../content/about';
+import { ABOUT_INTRO, ABOUT_SECTIONS, AboutSection, SOURCE_URL } from '../content/about';
 import { fetchCommentaryIndex } from '../services/bibleService';
+import { feedbackUrl } from '../lib/feedback';
 import { TranslationCredits } from './TranslationCredits';
 
 interface AboutPageProps {
@@ -42,7 +43,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ books, translations, uiLan
         return (
           <div className="flex flex-wrap gap-2 pt-1">
             <a
-              href={FEEDBACK_URL}
+              href={feedbackUrl(null, uiLang)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sacred-600 hover:bg-sacred-700 text-white text-sm font-medium shadow-sm transition-colors"
