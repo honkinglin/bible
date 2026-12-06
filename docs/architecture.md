@@ -34,9 +34,14 @@ A small router in `src/lib/router.ts` (no dependency) maps URLs to state:
 | `/john/3` | John chapter 3 |
 | `/john/3/16` | John 3, with verse 16 selected and scrolled into view |
 | `/about` | About page |
+| `/plan` | Reading plans |
 | anything else | redirects to the last chapter read, or Genesis 1 |
 
 Reading preferences (view mode, translations, theme, font size, interface language, last position) are kept in `localStorage` under the `bible-insights:` prefix.
+
+## Reading plans
+
+Plans are defined in `src/lib/readingPlan.ts` (name, length, which books). The chapters of the included books are spread evenly over the days, so there is no plan data to maintain. Progress (plan, start date, chapters read) is stored in `localStorage` under `readingPlan`. The plan page always continues from the first unfinished day and shows how far ahead or behind the calendar the reader is. When a chapter belongs to the active plan, a card at the end of the chapter lets the reader mark it as read and go to the next one.
 
 ## Search
 

@@ -22,6 +22,8 @@ import { BookSelectorModal } from './components/BookSelectorModal';
 import { ChapterSelectorModal } from './components/ChapterSelectorModal';
 import { SearchDialog, type SearchTarget } from './components/SearchDialog';
 import { AboutPage } from './components/AboutPage';
+import { PlanPage } from './components/PlanPage';
+import { PlanChapterCard } from './components/PlanChapterCard';
 import { Loader2 } from 'lucide-react';
 
 interface ReadingPosition {
@@ -91,9 +93,10 @@ export default function App() {
   // 当前位置完全由 URL 决定
   const currentBook = route.page === 'reader' ? books.find((b) => b.id === route.bookId) ?? null : null;
   const currentChapter = route.chapter ?? 1;
-  const isAbout = route.page === 'about';
+  // 「关于」「读经计划」这类独立页面
+  const isAbout = route.page !== 'reader';
 
-  // 在「关于」页时，顶栏和选择器显示上次读到的位置，「返回阅读」也回到那里
+  // 在独立页面时，顶栏和选择器显示上次读到的位置，「返回阅读」也回到那里
   const lastPosition = isAbout ? readStored<ReadingPosition | null>('lastPosition', null, isReadingPosition) : null;
   const lastBook = lastPosition ? books.find((b) => b.id === lastPosition.bookId) ?? null : null;
   const displayBook = isAbout ? lastBook : currentBook;
@@ -257,11 +260,20 @@ export default function App() {
         hasCommentary={!isAbout && !!commentary}
         isAbout={isAbout}
         onOpenSearch={() => setIsSearchOpen(true)}
+        books={books}
       />
 
       <div className="flex-1 flex flex-col lg:flex-row max-w-[1600px] w-full mx-auto relative">
         <main className="flex-1 min-w-0">
-          {isAbout ? (
+          {route.page === 'plan' ? (
+            <PlanPage
+              books={books}
+              uiLang={uiLang}
+              theme={theme}
+              backLabel={displayBook ? (isZh ? `${displayBook.nameZh} ${displayChapter}` : `${displayBook.nameEn} ${displayChapter}`) : null}
+              onBack={() => navigate(displayBook ? buildPath(displayBook.id, displayChapter) : '/')}
+            />
+          ) : isAbout ? (
             <AboutPage
               books={books}
               translations={translations}
@@ -298,6 +310,7 @@ export default function App() {
               selectedVerse={selectedVerse}
               onSelectVerse={handleSelectVerse}
               onOpenCommentaryForVerse={() => toggleCommentary(true)}
+              planSlot={<PlanChapterCard books={books} bookId={currentBook.id} chapter={currentChapter} uiLang={uiLang} theme={theme} />}
             />
           ) : (
             <div className="text-center py-20 opacity-60">{isZh ? '暂无数据' : 'No data available'}</div>

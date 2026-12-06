@@ -1,13 +1,13 @@
 import { useSyncExternalStore } from 'react';
 
 /**
- * 极简路由：URL 形如 /john/3 或 /john/3/16（第 16 节）；独立页面如 /about。
+ * 极简路由：URL 形如 /john/3 或 /john/3/16（第 16 节）；独立页面如 /about、/plan。
  * 不引入 react-router，够用且零依赖。
  */
-export type Page = 'reader' | 'about';
+export type Page = 'reader' | 'about' | 'plan';
 
 /** 独立页面的路径（不会和书卷 id 冲突） */
-export const PAGE_PATHS: Record<Exclude<Page, 'reader'>, string> = { about: '/about' };
+export const PAGE_PATHS: Record<Exclude<Page, 'reader'>, string> = { about: '/about', plan: '/plan' };
 
 export interface Route {
   page: Page;
@@ -26,7 +26,8 @@ function toPositiveInt(value: string | undefined): number | null {
 
 export function parseRoute(pathname: string): Route {
   const [bookId, chapter, verse] = pathname.split('/').filter(Boolean).map(decodeURIComponent);
-  if (bookId?.toLowerCase() === 'about') return { page: 'about', bookId: null, chapter: null, verse: null };
+  const page = bookId?.toLowerCase();
+  if (page === 'about' || page === 'plan') return { page, bookId: null, chapter: null, verse: null };
   return {
     page: 'reader',
     bookId: bookId ? bookId.toLowerCase() : null,

@@ -134,7 +134,7 @@ const navLinks = (extra = '') =>
 // ---------- 章节页 ----------
 
 const books = loadBooks();
-const sitemap: string[] = ['/', '/about'];
+const sitemap: string[] = ['/', '/about', '/plan'];
 let commentaryPages = 0;
 
 books.forEach((book, bi) => {
@@ -210,6 +210,20 @@ write(
         '圣经微光是一个免费的中英双语读经网站。这里说明我们的信仰立场（使徒信经、尼西亚信经）、AI 辅助解经的原则，以及如何反馈错误。',
     },
     `<h1>关于本站</h1><p>圣经微光是一个免费的中英双语读经网站。这里介绍我们的信仰立场、AI 辅助解经的原则和反馈方式。</p>${navLinks()}`,
+  ),
+);
+
+// ---------- 读经计划（计划内容在 src/lib/readingPlan.ts） ----------
+
+write(
+  'plan.html',
+  render(
+    {
+      path: '/plan',
+      title: `读经计划 · 一年读完圣经 | ${SITE_NAME}`,
+      description: '免费的读经计划：一年读完圣经、新约 90 天、四福音 30 天、诗篇与箴言 60 天。每天读一点，进度保存在你的设备上。',
+    },
+    `<h1>读经计划</h1><ul><li>一年读完圣经（365 天）</li><li>新约 90 天</li><li>四福音 30 天</li><li>诗篇与箴言 60 天</li></ul>${navLinks()}`,
   ),
 );
 

@@ -35,6 +35,8 @@ interface BibleReaderProps {
   selectedVerse: number | null;
   onSelectVerse: (verseNum: number) => void;
   onOpenCommentaryForVerse?: (verseNum: number) => void;
+  /** 章末的额外内容（读经计划卡片） */
+  planSlot?: React.ReactNode;
 }
 
 export const BibleReader: React.FC<BibleReaderProps> = ({
@@ -55,6 +57,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
   selectedVerse,
   onSelectVerse,
   onOpenCommentaryForVerse,
+  planSlot,
 }) => {
   const [copiedVerse, setCopiedVerse] = React.useState<number | null>(null);
   const [shareVerse, setShareVerse] = React.useState<number | null>(null);
@@ -282,6 +285,8 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
           );
         })}
       </div>
+
+      {planSlot}
 
       {/* Chapter Pagination Footer */}
       <div className="mt-14 pt-6 border-t border-stone-200/60 flex items-center justify-between">

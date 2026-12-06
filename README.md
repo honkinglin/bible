@@ -25,6 +25,7 @@ The Scripture text comes word for word from established translations. The notes 
 ## Features
 
 - **The whole Bible, side by side**: 和合本 (CUV) and 当代译本 (CCB) in Chinese, Berean Standard Bible in English. Read bilingual, Chinese only or English only.
+- **Reading plans**: the Bible in a year, the New Testament in 90 days, the Gospels in 30 days, or Psalms & Proverbs in 60 days. Mark chapters as read and pick up where you left off.
 - **Search everything**: names, places, words or whole phrases, in Chinese or English, across all Scripture and notes. Press `/` or `⌘K`.
 - **Study notes for each chapter**: overview, reader Q&A, highlights, word notes and takeaways, with verse links that jump to the text.
 - **Made for reading**: paper, light and dark themes, four font sizes, a Chinese or English interface, and a bottom-sheet layout on phones.

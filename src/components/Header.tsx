@@ -13,11 +13,13 @@ import {
   SlidersHorizontal,
   Info,
   Search,
+  CalendarCheck,
 } from 'lucide-react';
 import { BookMeta, ViewMode, ThemeMode, FontSize, TranslationMeta, UiLang } from '../types/bible';
 import { PAGE_PATHS, navigate } from '../lib/router';
 import { SOURCE_URL } from '../content/about';
 import { GithubIcon } from './GithubIcon';
+import { planProgress, usePlanState } from '../lib/readingPlan';
 import { OfflineSettings } from './OfflineSettings';
 
 interface HeaderProps {
@@ -43,6 +45,8 @@ interface HeaderProps {
   hasCommentary: boolean;
   /** 当前在「关于」页：隐藏解经开关 */
   isAbout?: boolean;
+  /** 用来判断读经计划今天读完没有 */
+  books: BookMeta[];
   onOpenSearch: () => void;
 }
 
@@ -70,6 +74,9 @@ export const Header: React.FC<HeaderProps> = (props) => {
     onToggleCommentary,
     hasCommentary,
   } = props;
+  // 有进行中的计划，且按日历今天该读的还没读完
+  const plan = planProgress(usePlanState(), props.books);
+  const planPending = !!plan && plan.nextDay >= 0 && plan.nextDay <= plan.today;
   const isZh = uiLang === 'zh';
   const isDark = theme === 'dark';
 
@@ -104,7 +111,8 @@ export const Header: React.FC<HeaderProps> = (props) => {
       <div className="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
         {/* 品牌与书卷/章节选择 */}
         <div className="flex items-center gap-2 sm:gap-3 min-w-0">
-          <div className="flex items-center gap-2 pr-2 sm:border-r border-stone-300/40 flex-shrink-0">
+          {/* 手机上顶栏放不下，隐藏站标，把位置留给书卷名 */}
+          <div className="hidden sm:flex items-center gap-2 pr-2 sm:border-r border-stone-300/40 flex-shrink-0">
             <span className="w-8 h-8 rounded-lg bg-sacred-600 flex items-center justify-center text-white shadow-sm font-serif font-bold text-base">
               Ω
             </span>
@@ -134,7 +142,7 @@ export const Header: React.FC<HeaderProps> = (props) => {
               <span className="font-serif font-semibold truncate">
                 {currentBook ? (isZh ? currentBook.nameZh : currentBook.nameEn) : '...'}
               </span>
-              <ChevronDown className="w-3.5 h-3.5 opacity-50 flex-shrink-0" />
+              <ChevronDown className="hidden sm:block w-3.5 h-3.5 opacity-50 flex-shrink-0" />
             </button>
 
             <button
@@ -145,8 +153,13 @@ export const Header: React.FC<HeaderProps> = (props) => {
                   : 'bg-white/80 border-stone-200 hover:bg-white hover:border-sacred-600/30'
               }`}
             >
-              <span className="whitespace-nowrap">{isZh ? `第 ${currentChapter} 章` : `Ch. ${currentChapter}`}</span>
-              <List className="w-3.5 h-3.5 opacity-50" />
+              {/* 手机上用短写法，给书卷名留位置 */}
+              <span className="whitespace-nowrap">
+                <span className="hidden sm:inline">{isZh ? '第 ' : 'Ch. '}</span>
+                {currentChapter}
+                {isZh ? ' 章' : ''}
+              </span>
+              <List className="hidden sm:block w-3.5 h-3.5 opacity-50" />
             </button>
           </div>
         </div>
@@ -196,6 +209,21 @@ export const Header: React.FC<HeaderProps> = (props) => {
             <Languages className="w-3.5 h-3.5 text-sacred-600" />
             <span>{isZh ? '中/EN' : 'EN/中'}</span>
           </button>
+
+          {/* 读经计划：今天还没读完时显示小红点 */}
+          <a
+            href={PAGE_PATHS.plan}
+            onClick={(e) => {
+              e.preventDefault();
+              navigate(PAGE_PATHS.plan);
+            }}
+            className={`relative ${iconBtn}`}
+            title={isZh ? '读经计划' : 'Reading plan'}
+            aria-label={isZh ? '读经计划' : 'Reading plan'}
+          >
+            <CalendarCheck className="w-4 h-4" />
+            {planPending && <span className="w-2 h-2 rounded-full bg-sacred-600 absolute top-1 right-1" />}
+          </a>
 
           {/* 搜索（所有屏幕都显示） */}
           <button
