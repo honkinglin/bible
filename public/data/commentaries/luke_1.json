@@ -1,0 +1,206 @@
+{
+  "bookId": "luke",
+  "chapter": 1,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "路加福音 第 1 章：施洗约翰与耶稣的预告、马利亚尊主颂",
+    "en": "Luke 1: Announcements of John and Jesus, Mary's Magnificat"
+  },
+  "subtitle": {
+    "zh": "路加说明写作目的，天使向撒迦利亚和马利亚报喜，马利亚唱出尊主颂，约翰出生，撒迦利亚预言。",
+    "en": "Luke states his purpose, Gabriel announces John to Zechariah and Jesus to Mary, Mary sings the Magnificat, John is born, and Zechariah prophesies."
+  },
+  "readingTime": "11 min",
+  "funOverview": {
+    "zh": "路加先说明他详细考察了一切，要按着次序写给提阿非罗，使他知道所学之道都是确实的。在希律王的时候，祭司撒迦利亚和妻子以利沙伯都是义人，却没有孩子。撒迦利亚进殿烧香时，天使加百列向他显现，说妻子要生一个儿子，要起名叫约翰，要预备主的道路。撒迦利亚怀疑，就哑了不能说话。六个月后，加百列被差到拿撒勒，对童女马利亚说她要怀孕生子，要起名叫耶稣，要被称为至高者的儿子，他的国没有穷尽。马利亚问：「我没有出嫁，怎么有这事呢？」天使说圣灵要临到她，「因为，出于神的话，没有一句不带能力的。」马利亚回答：「我是主的使女，情愿照你的话成就在我身上。」她去探望以利沙伯，唱出了尊主颂。约翰出生，撒迦利亚写下「他的名是约翰」，口立刻开了，被圣灵充满预言。",
+    "en": "Luke begins by saying he has carefully investigated everything and writes an orderly account for Theophilus so that he may know the certainty of what he has been taught. In the days of Herod, the priest Zechariah and his wife Elizabeth are righteous but childless. While Zechariah burns incense in the temple, the angel Gabriel appears and says Elizabeth will bear a son named John, who will prepare the way of the Lord. Zechariah doubts and is made unable to speak. In the sixth month Gabriel is sent to Nazareth to the virgin Mary, telling her she will conceive a son named Jesus, who will be called the Son of the Most High and whose kingdom will never end. Mary asks how this can be since she is a virgin, and the angel says the Holy Spirit will come upon her, for no word from God will ever fail. Mary answers, \"I am the Lord's servant. May it happen to me according to your word.\" She visits Elizabeth and sings the Magnificat. John is born, Zechariah writes \"His name is John,\" his tongue is released, and filled with the Spirit he prophesies."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "路加为什么要写这卷福音书？",
+        "en": "Why does Luke write this Gospel?"
+      },
+      "answer": {
+        "zh": "路加说已有许多人作过记述，他自己也「从起头都详细考察了」，要按着次序写给提阿非罗，叫他知道所学之道都是确实的（1:1-4）。这说明路加是以历史记载的方式写作，依据最初的目击者和传道人所传下来的见证（1:2）。他强调确据和次序，而不是只讲述宗教观念。提阿非罗可能是一位具体的读者，也可能代表所有寻求确据的人。",
+        "en": "Luke says many have undertaken accounts, and he has carefully investigated everything from the beginning to write an orderly account for Theophilus, that he may know the certainty of what he was taught (1:1-4). Luke writes as a historian, relying on the testimony passed down by the first eyewitnesses and servants of the word (1:2). He stresses certainty and order. Theophilus may be a specific reader or represent every seeker of assurance."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "撒迦利亚和马利亚都问了问题，为什么只有撒迦利亚受责备？",
+        "en": "Both Zechariah and Mary ask questions; why is only Zechariah rebuked?"
+      },
+      "answer": {
+        "zh": "撒迦利亚问：「我凭着什么可知道这事呢？」（1:18）加百列说他因不信而哑了（1:20）。马利亚问：「我没有出嫁，怎么有这事呢？」（1:34）天使却详细回答，没有责备。经文没有把两者的区别说得很明白，但从上下文看，撒迦利亚是要凭据才相信，而马利亚是在询问事情将如何成就，之后她回答：「情愿照你的话成就在我身上」（1:38）。",
+        "en": "Zechariah asks, \"How can I be sure of this?\" (1:18), and Gabriel says he will be silent because he did not believe (1:20). Mary asks, \"How can this be, since I am a virgin?\" (1:34), and the angel answers without rebuke. The text does not spell out the difference, but in context Zechariah seeks proof before believing, while Mary asks how it will happen and then responds, \"May it happen to me according to your word\" (1:38)."
+      },
+      "relatedVerses": [
+        18,
+        20,
+        34,
+        38
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「圣灵要临到你身上，至高者的能力要荫庇你」是什么意思？",
+        "en": "What does \"the Holy Spirit will come upon you, and the power of the Most High will overshadow you\" mean?"
+      },
+      "answer": {
+        "zh": "马利亚问自己是童女怎么会怀孕（1:34），天使回答圣灵要临到她，至高者的能力要「荫庇」她，所以所生的圣者要称为神的儿子（1:35）。这表明耶稣的降生是神的作为，而不是人的作为。基督教传统一般把这理解为童女怀孕，教会历来在信经中也如此承认。「荫庇」让人想起创造和神同在的画面，如创世记 1:2。",
+        "en": "Mary asks how she can conceive as a virgin (1:34), and the angel says the Holy Spirit will come upon her and the power of the Most High will overshadow her, so the holy one will be called the Son of God (1:35). Jesus' conception is God's act, not human. Christian tradition understands this as the virgin conception and affirms it in the creeds. \"Overshadow\" evokes creation and God's presence, as in Genesis 1:2."
+      },
+      "relatedVerses": [
+        34,
+        35,
+        37
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "尊主颂在讲什么？",
+        "en": "What is the Magnificat about?"
+      },
+      "answer": {
+        "zh": "马利亚的赞美（1:46-55）与撒母耳记上 2:1-10 哈拿的祷告有相似之处。她先为神对自己这卑微使女的眷顾而欢喜（1:48），然后赞美神的作为：打散狂傲的人，使有权柄的失位，叫卑微的升高，叫饥饿的得饱美食，让富足的空手回去（1:51-53）。最后她说神记念怜悯，应验了对亚伯拉罕和他后裔的应许（1:54-55）。这是一首关于神翻转世界秩序的颂歌。",
+        "en": "Mary's song (1:46-55) resembles Hannah's prayer in 1 Samuel 2:1-10. She first rejoices that God has looked on her humble state (1:48), then praises his deeds: scattering the proud, bringing down rulers, exalting the humble, filling the hungry, and sending the rich away empty (1:51-53). She ends by saying God has remembered his mercy, as promised to Abraham and his descendants (1:54-55). It is a song of God reversing the world's order."
+      },
+      "relatedVerses": [
+        46,
+        48,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        37
+      ],
+      "title": {
+        "zh": "出于神的话没有一句不带能力",
+        "en": "No Word from God Will Ever Fail"
+      },
+      "note": {
+        "zh": "这句话回应了年老的以利沙伯和童女马利亚两个看似不可能的处境。",
+        "en": "This answers two seemingly impossible situations: aged Elizabeth and the virgin Mary."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        38
+      ],
+      "title": {
+        "zh": "「我是主的使女」",
+        "en": "\"I Am the Lord's Servant\""
+      },
+      "note": {
+        "zh": "马利亚的顺服成为信心回应的榜样。",
+        "en": "Mary's submission becomes a model of faith's response."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        32,
+        33
+      ],
+      "title": {
+        "zh": "大卫宝座的应许",
+        "en": "The Promise of David's Throne"
+      },
+      "note": {
+        "zh": "天使所说的话回应撒母耳记下 7:12-16 对大卫家的应许：他的国永无穷尽。",
+        "en": "The angel's words echo the promise to David's house in 2 Samuel 7:12-16: his kingdom will never end."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "提阿非罗",
+      "note": {
+        "zh": "意思是「爱神的人」，路加也在使徒行传 1:1 提到他。",
+        "en": "The name means \"lover of God,\" and Luke also addresses him in Acts 1:1."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "蒙大恩的女子",
+      "note": {
+        "zh": "「蒙恩」强调恩典来自神的主动，而不是马利亚自己赚得的。",
+        "en": "\"Highly favored\" stresses that grace comes from God's initiative, not something Mary earned."
+      }
+    },
+    {
+      "verse": 69,
+      "word": "拯救的角",
+      "note": {
+        "zh": "「角」在旧约中象征能力与拯救（诗篇 18:2）。",
+        "en": "A \"horn\" in the Old Testament symbolizes strength and salvation (Psalm 18:2)."
+      }
+    },
+    {
+      "verse": 78,
+      "word": "清晨的日光",
+      "note": {
+        "zh": "指从高天而来的黎明，是对弥赛亚来临的比喻。",
+        "en": "The dawn from on high is an image for the coming of the Messiah."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "撒迦利亚要凭据才相信，马利亚在不明白的时候仍说「愿照你的话成就」。可以想想：在你面前似乎不可能的事上，你是在要求更多的证据，还是愿意先顺服神的话？",
+    "en": "Zechariah wanted proof; Mary, without fully understanding, said, \"May it happen according to your word.\" In the situations that seem impossible to you, are you asking for more proof, or willing to trust God's word first?"
+  }
+}

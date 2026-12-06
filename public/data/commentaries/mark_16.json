@@ -1,0 +1,186 @@
+{
+  "bookId": "mark",
+  "chapter": 16,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马可福音 第 16 章：空坟墓与「他复活了」",
+    "en": "Mark 16: The Empty Tomb and \"He Has Risen\""
+  },
+  "subtitle": {
+    "zh": "妇女在安息日后到坟墓，天使宣告耶稣已经复活；后面的经文（9-20 节）在古抄本中有争议。",
+    "en": "The women come to the tomb after the Sabbath and are told Jesus has risen; verses 9-20 are disputed in the ancient manuscripts."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "安息日过了，抹大拉的马利亚、雅各的母亲马利亚和撒罗米买了香料，清早日出的时候到坟墓去，边走边说：「谁给我们把石头从墓门滚开呢？」抬头一看，石头已经滚开了，墓中有一个少年人穿着白袍坐在右边，说：「不要惊恐！你们寻找那钉十字架的拿撒勒人耶稣，他已经复活了，不在这里。……你们可以去告诉他的门徒和彼得，说他在你们以先往加利利去，在那里你们要见他。」妇女们就出来逃跑，浑身发抖又惊奇，什么也没有对人说，因为她们害怕。许多古抄本到这里结束。后面的 9-20 节记载耶稣向抹大拉的马利亚等显现，责备十一个门徒不信，差遣他们往普天下传福音，随后被接到天上，坐在神的右边。门徒就出去到处传道。",
+    "en": "When the Sabbath is over, Mary Magdalene, Mary the mother of James, and Salome buy spices and go to the tomb very early at sunrise, asking, \"Who will roll away the stone?\" They look up and see the stone rolled back. Inside, a young man in a white robe says, \"Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. He has risen! He is not here!... Go, tell His disciples and Peter, 'He is going ahead of you into Galilee. There you will see Him.'\" The women flee, trembling and bewildered, and say nothing to anyone, for they are afraid. Many early manuscripts end here. Verses 9-20 describe Jesus appearing to Mary Magdalene and others, rebuking the Eleven for unbelief, commissioning them to preach to all creation, and being taken up to sit at God's right hand, after which the disciples go out and preach everywhere."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么马可福音的结尾有不同版本？",
+        "en": "Why does Mark have different endings?"
+      },
+      "answer": {
+        "zh": "许多最早的重要希腊抄本在 16:8 结束，没有 9-20 节，有的抄本还有较短的另一种结尾。多数现代译本会用括号或脚注标示这一点。学者们对此有不同看法：有人认为马可原来就在 16:8 结束，是有意留下余韵；有人认为原来的结尾遗失了。9-20 节在教会历史中被广泛使用，但在解读时，最好知道其抄本上的争议。",
+        "en": "Many of the earliest important Greek manuscripts end at 16:8 without verses 9-20, and some contain a different shorter ending. Most modern translations mark this with brackets or footnotes. Scholars differ: some think Mark deliberately ended at 16:8 to leave an open note, others think the original ending was lost. Verses 9-20 have been widely used in the church, but it is wise to know the manuscript question when interpreting them."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么妇女们「什么也没有对人说」？",
+        "en": "Why did the women say nothing to anyone?"
+      },
+      "answer": {
+        "zh": "16:8 说她们「又发抖又惊奇」，因为害怕，什么也没有对人说。这是一个出人意料的结尾，因为天使明明吩咐她们去告诉门徒（16:7）。许多解经家认为，马可这样写是要让读者自己回应：你会怎么做？其他福音书记载妇女们后来确实传了信息，所以这里的沉默更可能是暂时的。",
+        "en": "Mark 16:8 says they were trembling and bewildered, and in fear said nothing to anyone. It is a surprising ending, since they were told to tell the disciples (16:7). Many interpreters think Mark means readers to answer for themselves: what will you do? Other Gospels record that the women did deliver the message, so the silence here is likely temporary."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么特别提到「和彼得」？",
+        "en": "Why does the angel say \"and Peter\"?"
+      },
+      "answer": {
+        "zh": "天使说：「去告诉他的门徒和彼得」（16:7）。彼得曾在大祭司院子里三次不认耶稣（马可福音 14:66-72），其他门徒也都逃走了。这个特别的提名表明，耶稣并没有放弃这些失败的人，仍然约定在加利利再见他们，这是恢复的应许。",
+        "en": "The angel says, \"Tell His disciples and Peter\" (16:7). Peter had denied Jesus three times in the high priest's courtyard (Mark 14:66-72), and all the disciples had fled. Naming him shows that Jesus has not given up on those who failed and still promises to meet them in Galilee, a promise of restoration."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「手能拿蛇、喝毒物也不受害」应该怎么理解？",
+        "en": "How should we understand picking up snakes and drinking poison without harm?"
+      },
+      "answer": {
+        "zh": "这些话出现在 16:17-18，属于有抄本争议的结尾部分。基督徒对此有不同看法：有人认为这是对使徒时代神迹的描述（比较使徒行传 28:3-5）；有人认为这是一般性的应许；多数教会不鼓励人故意去试探。由于这段经文的抄本地位有争议，在使用时更要谨慎，并参考整本圣经的教导，而不是单独作为教义依据。",
+        "en": "These words appear in 16:17-18, within the disputed ending. Christians differ: some see them as describing signs in the apostolic age (compare Acts 28:3-5), others as a general promise, and most churches do not encourage deliberately testing them. Because the manuscript status of the passage is disputed, extra care is needed, and the teaching should be read alongside the whole Bible rather than as a stand-alone doctrinal basis."
+      },
+      "relatedVerses": [
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "「他已经复活了，不在这里」",
+        "en": "\"He Has Risen! He Is Not Here!\""
+      },
+      "note": {
+        "zh": "这是全书的高峰，也是福音的核心宣告：被钉十字架的耶稣已经复活。",
+        "en": "The climax of the book and the heart of the gospel: the crucified Jesus has risen."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "「他在你们以先往加利利去」",
+        "en": "\"He Is Going Ahead of You into Galilee\""
+      },
+      "note": {
+        "zh": "这应验了耶稣在 14:28 的话，也显示他仍在引领门徒。",
+        "en": "This fulfills Jesus' word in 14:28 and shows he is still leading his disciples."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "往普天下去传福音",
+        "en": "Go into All the World"
+      },
+      "note": {
+        "zh": "这段属于有争议的结尾，但差遣万民的主题与整本圣经的方向一致。",
+        "en": "This belongs to the disputed ending, but the theme of sending to all peoples fits the direction of the whole Bible."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "石头",
+      "note": {
+        "zh": "当时的坟墓用大石头堵住入口，妇女们担心自己搬不动。",
+        "en": "Tombs were closed with a large stone, and the women worried they could not move it."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "少年人",
+      "note": {
+        "zh": "马可没有直接称他为天使，但穿白袍的形象和他所说的话，使人通常理解为天使。",
+        "en": "Mark does not call him an angel, but the white robe and his message lead most to understand him as one."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "拿撒勒人耶稣",
+      "note": {
+        "zh": "天使用耶稣被人所知的名字，并强调他是「被钉十字架的」，复活的就是被钉的那一位。",
+        "en": "The messenger uses the name Jesus was known by and stresses \"who was crucified\": the risen one is the crucified one."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "复活的消息使人又怕又喜。可以问问自己：如果耶稣真的已经复活，并且走在我前面，我今天的生活会有什么不同？",
+    "en": "The news of the resurrection fills people with both fear and wonder. Ask yourself: if Jesus has truly risen and goes ahead of me, what would be different in my life today?"
+  }
+}
