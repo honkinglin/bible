@@ -1,0 +1,194 @@
+{
+  "bookId": "psalms",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 6 篇：夜里的眼泪",
+    "en": "Psalm 6: Tears in the Night"
+  },
+  "subtitle": {
+    "zh": "病痛、惊惶、夜夜流泪，诗人把一切摆在神面前，在黑夜里忽然听见回应。",
+    "en": "Illness, dread and nightly tears, laid before God, until suddenly he hears an answer."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "诗人的身心都撑不住了：骨头发战，心惊惶，夜夜流泪把床榻漂起。他不为自己辩护，只求神不要在怒中责备，求神可怜他，医治他，转回搭救他，因为在死地没有人记念神。到了第 8 节，语气忽然转变：「你们一切作孽的人，离开我吧！因为耶和华听了我哀哭的声音。」哭声被听见了，仇敌必羞愧退后。",
+    "en": "The psalmist is worn out in body and soul: his bones shake, his soul is dismayed, and he soaks his bed with tears every night. He does not defend himself; he asks God not to rebuke him in anger, to be gracious, heal him and turn to rescue him, since in death no one remembers God. At verse 8 the tone shifts: \"Away from me, all you who do evil, for the LORD has heard the sound of my weeping.\" The weeping was heard, and the enemies will be put to shame."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗为什么被称为「忏悔诗」？",
+        "en": "Why is this called a penitential psalm?"
+      },
+      "answer": {
+        "zh": "教会传统把诗篇 6、32、38、51、102、130、143 七篇称为「忏悔诗」。诗篇 6 篇开头求神不要在怒中责备，似乎暗示诗人觉得自己的苦难与神的管教有关。不过诗中没有明说具体的罪，许多解经家认为它更像是一篇在病痛与敌人逼迫中的哀歌。这一点读者可以保持开放：苦难不一定因为某个具体的罪，但诚实地把自己放在神面前，总是合宜的。",
+        "en": "Church tradition calls Psalms 6, 32, 38, 51, 102, 130 and 143 the penitential psalms. Psalm 6 begins by asking God not to rebuke in anger, suggesting the psalmist feels his suffering is tied to God's discipline. Yet no specific sin is named, and many interpreters see it as a lament in sickness and under enemies. We can stay open: suffering is not always due to a particular sin, but placing oneself honestly before God is always fitting."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「在死地无人记念你，在阴间有谁称谢你」是否否认死后生命？",
+        "en": "Does \"in death no one remembers you; in Sheol who can praise you?\" deny life after death?"
+      },
+      "answer": {
+        "zh": "希伯来文的「阴间」（Sheol）在旧约早期的用法中，常是一个幽暗、与神的敬拜隔绝的所在。诗人在这里不是在作教义声明，而是在向神争取：让我活着，我才能继续称颂你。随着圣经的启示展开，复活的盼望在后来更清楚（例如但以理书 12:2，哥林多前书 15 章）。所以读这样的句子，需要放回诗歌的语境，也放回整本圣经的发展里。",
+        "en": "The Hebrew Sheol, in early Old Testament usage, often denotes a shadowy place cut off from worship. The psalmist is not making a doctrinal statement but pleading: keep me alive so I can keep praising you. As revelation unfolds, the hope of resurrection becomes clearer (for example Daniel 12:2 and 1 Corinthians 15). So lines like this should be read in the setting of poetry and within the development of the whole Bible."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 8 节为什么忽然转变？",
+        "en": "Why does verse 8 turn so suddenly?"
+      },
+      "answer": {
+        "zh": "整首诗到第 7 节还在哀哭，第 8 节却突然宣告：「耶和华听了我哀哭的声音」。有些解经家猜想，这可能是诗人在祷告中经历了某种确信，或者是祭司的回应，但经文没有说明。哀歌常有这样的转折，从「求你」转为「你已经」。无论如何，这个转折提醒我们：真诚的哀求，是信心的一种表达，而不是它的反面。",
+        "en": "The psalm is still weeping through verse 7, yet verse 8 suddenly declares, \"the LORD has heard the sound of my weeping.\" Some interpreters guess it reflects a certainty received in prayer, or a priest's response, but the text does not say. Laments often turn this way, from \"please\" to \"you have.\" However it happened, the turn shows that honest pleading is an expression of faith, not its opposite."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣引用过这首诗吗？",
+        "en": "Did Jesus echo this psalm?"
+      },
+      "answer": {
+        "zh": "第 8 节「你们一切作孽的人，离开我吧」与耶稣在马太福音 7:23 所说的「你们这些作恶的人，离开我去吧」措辞相近，许多解经家认为耶稣在用这句话。另外，约翰福音 12:27 中耶稣说「我现在心里忧愁」，有人认为与第 3 节有呼应。这类联系是可能的，但并非每一处都能确定。",
+        "en": "Verse 8, \"Away from me, all you who do evil,\" is close to Jesus' words in Matthew 7:23, \"Depart from me, you who practice lawlessness,\" and many interpreters think he is echoing it. Some also see a link between John 12:27, \"Now my soul is troubled,\" and verse 3. Such connections are possible, though not each one is certain."
+      },
+      "relatedVerses": [
+        8,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "我每夜流泪",
+        "en": "Every night I flood my bed with tears"
+      },
+      "note": {
+        "zh": "圣经没有要求信徒假装坚强。诗人的眼泪被收进了诗篇。",
+        "en": "Scripture does not ask believers to feign strength. The psalmist's tears are preserved in the Psalter."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "你要到几时呢",
+        "en": "How long, LORD?"
+      },
+      "note": {
+        "zh": "「到几时」是哀歌中最常见的问句，真实而不被责备。",
+        "en": "\"How long?\" is the lament's most common question, asked honestly and not rebuked."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "耶和华听了我的恳求",
+        "en": "The LORD has heard my plea"
+      },
+      "note": {
+        "zh": "整首诗的结论：哀求被听见。",
+        "en": "The conclusion: the plea has been heard."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "调用第八",
+      "note": {
+        "zh": "原文 sheminith，意思是「第八」，可能与音乐的音阶或乐器有关，具体不详。",
+        "en": "Hebrew sheminith, \"the eighth,\" perhaps a musical term; the exact meaning is uncertain."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "骨头发战",
+      "note": {
+        "zh": "「骨头」常代表整个身体，说明病痛深入全身。",
+        "en": "\"Bones\" often stands for the whole body, showing the illness runs deep."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "慈爱",
+      "note": {
+        "zh": "hesed，立约的爱。诗人求神凭这爱而不是他的功劳救他。",
+        "en": "Hesed, covenant love; he asks to be saved by this love, not his merit."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "眼睛干瘪",
+      "note": {
+        "zh": "哭得太久，眼睛都衰弱无神了。",
+        "en": "Eyes weakened and dim from weeping too long."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你最近很累，哭不出来，也说不清，把诗篇 6 篇当作你的话读一遍。不用更正，也不用有力，只要诚实。",
+    "en": "If you are very tired lately and cannot even cry or put it into words, read Psalm 6 as your own prayer. You need not polish it or be strong, only honest."
+  }
+}

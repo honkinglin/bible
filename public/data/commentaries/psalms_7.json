@@ -1,0 +1,197 @@
+{
+  "bookId": "psalms",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 7 篇：被冤枉的人",
+    "en": "Psalm 7: The Falsely Accused"
+  },
+  "subtitle": {
+    "zh": "在被追赶、被诬告时，诗人把案子交给公义的审判者。",
+    "en": "Pursued and slandered, the psalmist hands his case to the righteous Judge."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "大卫被人追赶，像被狮子撕裂的猎物，他投靠耶和华。他发了一个郑重的誓：如果我真的做了这些事，就任凭仇敌追上我。然后他求神兴起审判，按他的公义和纯正判断他。他相信神是公义的审判者，恶人若不回头，神的弓已上弦。恶人挖坑，自己掉进去，他的毒害必落到自己头上。诗人以称谢作结。",
+    "en": "David is hunted like prey about to be torn by a lion, and he takes refuge in the LORD. He swears a solemn oath: if I have done what they say, let the enemy overtake me. Then he asks God to rise up in judgment and judge him according to his righteousness and integrity. He trusts God as righteous judge: if the wicked do not repent, God has his bow strung. The wicked dig a pit and fall into it; their violence returns on their own heads. The psalm ends in thanksgiving."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「便雅悯人古实」是谁？",
+        "en": "Who is \"Cush the Benjamite\"?"
+      },
+      "answer": {
+        "zh": "标题说这是大卫指着便雅悯人古实的话所唱的诗。古实这个人在圣经其他地方没有出现。有人猜测他是扫罗王的亲信，因为扫罗是便雅悯支派的，不过这只是推测。可以肯定的是，诗的背景是大卫被冤枉、受追赶的时期。",
+        "en": "The heading says David sang this concerning the words of Cush, a Benjamite. Cush appears nowhere else in Scripture. Some guess he was an associate of Saul, since Saul was a Benjamite, but that is only conjecture. What is clear is that the background is a time when David was slandered and pursued."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「我若行了这事」是在说自己毫无罪吗？",
+        "en": "Does \"if I have done this\" claim he is sinless?"
+      },
+      "answer": {
+        "zh": "不是。第 3-5 节是一个誓言式的陈述：针对某项具体指控，诗人说「若是我做的，就让我遭报」，这是在这一件事上的清白，而不是宣称自己全然无罪。同样第 8 节的「按我的公义」，是在这件事上请神断案。诗篇 143:2 就说「在你面前，凡活着的人没有一个是义的」，可见诗人也知道自己的限度。",
+        "en": "No. Verses 3-5 are an oath-style statement: regarding a specific charge, he says, if I did this, let me suffer for it. It is innocence in this matter, not a claim of total sinlessness. Likewise \"according to my righteousness\" in verse 8 asks God to judge this case. Psalm 143:2 says \"no one living is righteous before you,\" showing the psalmists knew their limits."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神向恶人发怒，和神的慈爱怎么调和？",
+        "en": "How do God's anger at the wicked and his mercy fit together?"
+      },
+      "answer": {
+        "zh": "第 11 节说神「天天向恶人发怒」，第 12 节紧接着说「若有人不回头」，神的刀才磨快。这个「若」很重要：审判的预备，是为了给人悔改的机会。神的怒不是任性，而是对不义的公义回应。圣经整体显明，神「不愿一人沉沦，乃愿人人都悔改」（彼得后书 3:9）。",
+        "en": "Verse 11 says God is angry with the wicked every day, and verse 12 follows, \"If a man does not repent,\" then his sword is sharpened. The \"if\" matters: the preparation of judgment gives room to repent. God's anger is not capricious but a just response to injustice. Scripture as a whole shows he does not wish that any perish, but that all reach repentance (2 Peter 3:9)."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「自己掘坑自己掉」是什么意思？",
+        "en": "What does \"falls into the pit he made\" mean?"
+      },
+      "answer": {
+        "zh": "第 14-16 节用怀孕和生产的比喻：恶人怀着毒害，生出虚假；他挖的坑，最后自己掉进去。这个主题在圣经中不止一次出现，例如箴言 26:27、传道书 10:8。它不是在说每一件恶事立刻有现世报，而是说恶的逻辑会反噬行恶的人。",
+        "en": "Verses 14-16 use a pregnancy and birth image: the wicked conceive trouble and give birth to lies; the pit he dug traps himself. The theme recurs in Proverbs 26:27 and Ecclesiastes 10:8. It does not say every evil is repaid immediately but that evil's logic turns back on the one who does it."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "我投靠你",
+        "en": "I take refuge in you"
+      },
+      "note": {
+        "zh": "被追赶的人，第一个动作是逃向神。",
+        "en": "The first move of the hunted is to run to God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "察验人的心肠肺腑",
+        "en": "He tests hearts and minds"
+      },
+      "note": {
+        "zh": "神不只看外表，也看内心。",
+        "en": "God looks not only at outward actions but at the heart."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "神是我的盾牌",
+        "en": "God is my shield"
+      },
+      "note": {
+        "zh": "神保护「心里正直的人」。",
+        "en": "God shields the upright in heart."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "流离歌",
+      "note": {
+        "zh": "原文 shiggaion，意思不确定，可能是一种情感激烈、节奏多变的诗体。",
+        "en": "Hebrew shiggaion, uncertain, perhaps a passionate, irregular-rhythm poem."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "狮子",
+      "note": {
+        "zh": "诗篇常用的比喻，形容敌人凶猛。",
+        "en": "A common Psalms image for fierce enemies."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "心肠肺腑",
+      "note": {
+        "zh": "原文是「心和肾」，古人认为这是人的思想与情感所在。",
+        "en": "Literally \"heart and kidneys,\" thought of as the seat of thoughts and feelings."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "至高者",
+      "note": {
+        "zh": "神的名号之一，强调他超越一切。",
+        "en": "A divine title stressing his supremacy."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "被误解、被冤枉的时候，我们很想自己辩白。这篇诗给了另一个选择：把案子交给一位看见内心、也公义的审判者，然后放手。",
+    "en": "When misunderstood or wronged, we want to defend ourselves. This psalm offers another path: hand the case to a Judge who sees the heart and is just, then let go."
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "bookId": "psalms",
+  "chapter": 9,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 9 篇：公义的审判者与受欺压者的高台",
+    "en": "Psalm 9: The Just Judge and a Refuge for the Oppressed"
+  },
+  "subtitle": {
+    "zh": "诗人回顾神的拯救，称神为受欺压者的高台。",
+    "en": "The psalmist recalls God's rescue and calls him a stronghold for the oppressed."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "诗人一心称谢耶和华，传扬他的奇妙作为。他回顾神怎样为他伸冤，斥责外邦，灭绝恶人。神永远坐着为王，按公义审判世界。神是受欺压者的高台，也不离弃寻求他的人。诗人求神怜恤，使他从死门被提拔起来，好在锡安的门口述说神的救恩。他确信外邦人必陷在自己所掘的坑里，困苦人的指望不会永远落空。",
+    "en": "The psalmist gives thanks to the LORD with his whole heart and tells of his wonders. He recalls how God vindicated him, rebuked the nations and destroyed the wicked. God reigns forever and judges the world in righteousness. He is a stronghold for the oppressed and does not forsake those who seek him. The psalmist asks for mercy, to be lifted from the gates of death so he may declare God's praises at Zion's gates. He is sure the nations fall into the pits they dug, and the hope of the afflicted will not perish forever."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "诗篇 9 和 10 是同一首诗吗？",
+        "en": "Are Psalms 9 and 10 one poem?"
+      },
+      "answer": {
+        "zh": "许多学者注意到这两篇可能原本相连：诗篇 9 篇的开头段落按希伯来字母顺序排列，到第 10 篇继续，只是不完整；而且诗篇 10 篇没有标题，这在第一卷里不多见。在希腊文译本中，这两篇合为一篇。不过这仍是一种观察，现在的编排是分开的，我们按现有的两篇来读。",
+        "en": "Many scholars observe that the two may have been joined: Psalm 9's lines follow Hebrew alphabetical order, continuing in Psalm 10 though incompletely; and Psalm 10 has no heading, which is unusual in the first book. The Greek translation combines them. It remains an observation, and in the current text they are two, so we read them as two."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「高台」是什么意思？",
+        "en": "What does \"stronghold\" mean?"
+      },
+      "answer": {
+        "zh": "「高台」在原文是指山上的高处、坚固的避难所，敌人难以攻到。诗人说神「在患难的时候作高台」（9:9），就是说：神是受欺压者可以逃往、安全的地方。同样的意象在诗篇 18:2、46:7 也出现。",
+        "en": "The Hebrew refers to a high, secure place, a refuge hard for enemies to reach. The psalmist says God is a stronghold \"in times of trouble\" (9:9), a safe place the oppressed can flee to. The image appears also in Psalm 18:2 and 46:7."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「从死门把我提拔起来」是说诗人死过吗？",
+        "en": "Does \"lift me from the gates of death\" mean he died?"
+      },
+      "answer": {
+        "zh": "「死门」是诗歌的比喻，形容生命垂危、几乎到了死亡的边缘。诗篇 107:18 也用「死门」形容极度的病痛。诗人是说神救了他脱离了濒死的处境，而不是真的死而复生。",
+        "en": "\"Gates of death\" is a poetic figure for being at death's edge. Psalm 107:18 uses it for severe illness. The psalmist means God saved him from a near-death situation, not that he literally died and revived."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么诗人这么关注「外邦人」？",
+        "en": "Why the focus on \"the nations\"?"
+      },
+      "answer": {
+        "zh": "诗中的敌人常被称作「外邦人」，因为在许多古代的冲突里，威胁来自周边的民族，诗人的呼求也带有国家层面的意味。同时，诗人不只关心自己，也关心「受欺压的人」「困苦人」。这提醒我们：神的公义，不仅是私人的拯救，也是对不公义的回应。",
+        "en": "The enemies are often called \"nations\" because in many ancient conflicts the threat came from surrounding peoples, so the psalm has a national dimension. At the same time the psalmist cares about \"the oppressed\" and \"the afflicted,\" not only himself. God's justice is more than private rescue; it answers injustice."
+      },
+      "relatedVerses": [
+        5,
+        15,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "一心称谢",
+        "en": "With my whole heart"
+      },
+      "note": {
+        "zh": "感恩是整首诗的起点：先数算神做过的事。",
+        "en": "Thanksgiving starts the psalm: first count what God has done."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "受欺压之人的高台",
+        "en": "A stronghold for the oppressed"
+      },
+      "note": {
+        "zh": "神是安全的去处。",
+        "en": "God is a safe place to run."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "穷乏人必不永久被忘",
+        "en": "The needy will not always be forgotten"
+      },
+      "note": {
+        "zh": "对被忽略的人的应许。",
+        "en": "A promise to those overlooked."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "调用慕拉便",
+      "note": {
+        "zh": "原文 muth-labben，含义不详，可能是一首乐调的名字。",
+        "en": "Hebrew muth-labben, meaning unknown, perhaps a tune name."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "坐着为王",
+      "note": {
+        "zh": "「坐」表示稳固的统治，与第 4 节「坐在宝座上」呼应。",
+        "en": "\"Sits\" indicates stable rule, echoing \"sit on the throne\" in verse 4."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "追讨流人血之罪",
+      "note": {
+        "zh": "神是那为被害者追讨公义的那一位，他不忘记受屈的人。",
+        "en": "God demands account for shed blood; he does not forget the wronged."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "不过是人",
+      "note": {
+        "zh": "承认人的有限，是对骄傲者的提醒。",
+        "en": "A reminder of human limits to the proud."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在新闻里看到不公义的事，让你无能为力的时候，读一下第 18 节。祷告也是一种行动：我们把被忘记的人带到神面前。",
+    "en": "When news of injustice leaves you feeling helpless, read verse 18. Prayer is also action: we bring the forgotten before God."
+  }
+}
