@@ -1,0 +1,143 @@
+{
+  "bookId": "genesis",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 8 章：神记念挪亚，洪水退去",
+    "en": "Genesis 8: God Remembers Noah and the Waters Recede"
+  },
+  "subtitle": {
+    "zh": "水势渐退，方舟停在亚拉腊山，挪亚放出乌鸦和鸽子，出方舟后筑坛献祭，神应许不再毁灭大地。",
+    "en": "The waters recede, the ark rests on Ararat, Noah sends out a raven and a dove, then offers sacrifice, and God promises never again to destroy the earth."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "神记念挪亚和方舟里的一切活物，叫风吹过地，水势渐落。方舟停在亚拉腊山上。挪亚先放出一只乌鸦，又三次放出鸽子：第一次鸽子找不到落脚的地方就回来，第二次叼着新拧下来的橄榄叶，第三次就没有回来。地上干了，神吩咐挪亚出方舟。挪亚为耶和华筑了一座坛，献上燔祭。耶和华闻到馨香之气，心里说：「我不再因人的缘故咒诅地……地还存留的时候，稼穑、寒暑、冬夏、日夜就永不停息。」",
+    "en": "God remembers Noah and all the animals with him, sends a wind over the earth, and the waters recede. The ark comes to rest on the mountains of Ararat. Noah sends out a raven, then a dove three times: the first returns, the second brings back a freshly plucked olive leaf, and the third does not return. When the earth is dry God tells Noah to come out. Noah builds an altar to the LORD and offers burnt offerings. The LORD smells the pleasing aroma and says in his heart, \"Never again will I curse the ground because of man... seedtime and harvest, cold and heat, summer and winter, day and night shall never cease.\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「神记念挪亚」是什么意思？",
+        "en": "What does \"God remembered Noah\" mean?"
+      },
+      "answer": {
+        "zh": "8:1 是全篇的转折点。「记念」在圣经中不是神忘了又想起来，而是神采取行动来施恩，如创世记 19:29 记念亚伯拉罕，30:22 记念拉结。神使风吹过地，水势就渐渐退去，这呼应创造时神的灵运行在水面上（创世记 1:2）。",
+        "en": "Genesis 8:1 is the turning point. In the Bible \"remember\" does not mean God had forgotten but that he acts in grace, as with Abraham in Genesis 19:29 and Rachel in 30:22. He sends a wind over the earth and the waters recede, echoing the Spirit hovering over the waters at creation (Genesis 1:2)."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "字词解释",
+        "en": "Word Study"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要放出乌鸦和鸽子？",
+        "en": "Why send out the raven and the dove?"
+      },
+      "answer": {
+        "zh": "挪亚用这些鸟来探测水是否退去。乌鸦飞来飞去直到水干（8:7）；鸽子第一次找不到落脚之处，第二次带回橄榄叶，说明树木已经长出，第三次不再回来，说明地已经可居住（8:8-12）。橄榄叶后来成为和平的象征，但经文本身只是说明水已退去。",
+        "en": "Noah uses the birds to test whether the waters have receded. The raven flies back and forth until the earth dries (8:7); the dove finds no resting place the first time, brings back an olive leaf the second, showing trees are growing, and does not return the third, showing the land is habitable (8:8-12). The olive leaf later became a symbol of peace, though the text itself simply reports the waters' retreat."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神说「人从小时心里怀着恶念」，却又不再咒诅地，这矛盾吗？",
+        "en": "God says man's heart is evil from youth yet promises not to curse the ground again; is this a contradiction?"
+      },
+      "answer": {
+        "zh": "8:21 神承认人心的倾向从小就是恶的，但这次他不是以此作为审判的理由，而是作为不再毁灭的理由（与创世记 6:5 对比）。这是说神的恩典不是建立在人变好之上，而是建立在神自己的应许与献祭之上，因为挪亚献祭后神闻到馨香之气（8:20-21）。",
+        "en": "In 8:21 God acknowledges that the inclination of the human heart is evil from youth, but now this is the ground not for judgment but for promising never again to destroy (compare Genesis 6:5). God's grace rests not on humans becoming better but on his own promise, given after Noah's sacrifice (8:20-21)."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "神记念挪亚",
+        "en": "God Remembered Noah"
+      },
+      "note": {
+        "zh": "审判后的转折，神主动施恩。",
+        "en": "The turn after judgment: God acts in grace."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        22
+      ],
+      "title": {
+        "zh": "四季不再停息",
+        "en": "Seasons Will Never Cease"
+      },
+      "note": {
+        "zh": "神应许大地的节律稳定，这是一般恩典的基础。",
+        "en": "God promises the stability of earth's rhythms, a basis of common grace."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "亚拉腊山",
+      "note": {
+        "zh": "经文说的是亚拉腊「山脉」或地区，不一定指某一座山峰。",
+        "en": "The text speaks of the \"mountains\" of Ararat, a region, not necessarily one peak."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "馨香之气",
+      "note": {
+        "zh": "献祭中常用的说法，表示神悦纳。",
+        "en": "A common phrase for sacrifices, meaning God's acceptance."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "挪亚出方舟后做的第一件事是敬拜。可以想想：在脱离困境之后，我是否先回到神面前，向祂献上感谢？",
+    "en": "The first thing Noah does after leaving the ark is worship. After a difficulty passes, do I first return to God with thanks?"
+  }
+}

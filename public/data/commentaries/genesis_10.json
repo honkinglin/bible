@@ -1,0 +1,142 @@
+{
+  "bookId": "genesis",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 10 章：万国的列表",
+    "en": "Genesis 10: The Table of Nations"
+  },
+  "subtitle": {
+    "zh": "挪亚三个儿子闪、含、雅弗的后代，列出洪水后各民族如何分布到各地。",
+    "en": "The descendants of Noah's sons Shem, Ham, and Japheth, tracing how nations spread across the earth after the flood."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章记载洪水以后，挪亚三个儿子的后代。雅弗的子孙分到海岛各国，含的子孙包括古实、麦西（埃及）、迦南等，其中古实生了宁录，他是世上英雄之首，在示拿地建立国度，也建造了尼尼微。闪的子孙中有以别，他的一个儿子名叫法勒，因为那时人分地居住。章末总结说：这些就是挪亚儿子的家族，洪水以后，他们的后裔在地上分为列国。",
+    "en": "This chapter lists the descendants of Noah's three sons after the flood. Japheth's descendants spread to the coastlands; Ham's include Cush, Mizraim (Egypt), and Canaan, with Cush fathering Nimrod, the first mighty one on the earth, whose kingdom began in Shinar and who built Nineveh. Shem's line includes Eber, one of whose sons was named Peleg because in his days the earth was divided. The chapter ends: these are the clans of Noah's sons, and from them the nations spread over the earth after the flood."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么圣经要列出这么多名字？",
+        "en": "Why does the Bible list so many names?"
+      },
+      "answer": {
+        "zh": "这份列表表明所有民族都有共同的起源，都是挪亚的后代（10:32），也是神所造之人。它把创世记 1-9 章的普世历史与后面以色列的历史连接起来。许多名字是民族或地区的名称（如迦南的各族，10:15-18），读者可以留意的是整体的意义，而不必记住每个名字。",
+        "en": "The list shows all peoples share a common origin as Noah's descendants (10:32), all made by God. It links the universal history of Genesis 1-9 to the later story of Israel. Many names are peoples or regions (like the Canaanite clans, 10:15-18); the point is the overall meaning, not memorizing each name."
+      },
+      "relatedVerses": [
+        1,
+        32
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "宁录是谁？",
+        "en": "Who is Nimrod?"
+      },
+      "answer": {
+        "zh": "宁录是古实的儿子，「是世上英雄之首」，是「在耶和华面前」的英勇猎户，他的国起初在示拿地的巴别等地，后来进入亚述，建造尼尼微（10:8-12）。「在耶和华面前」的意思有不同理解，有的认为有称赞之意，有的认为带有对抗的暗示。接下来的创世记 11 章也提到示拿地的巴别。",
+        "en": "Nimrod, son of Cush, \"began to be a mighty one on the earth,\" a mighty hunter before the LORD, whose kingdom began in Babylon and other cities of Shinar, then moved into Assyria where he built Nineveh (10:8-12). \"Before the LORD\" is understood variously, either as praise or with a hint of defiance. Genesis 11 also mentions Babel in Shinar."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「那时人分地居住」是什么意思？",
+        "en": "What does \"in his days the earth was divided\" mean?"
+      },
+      "answer": {
+        "zh": "10:25 说以别的儿子法勒的名字，因为「那时人分地居住」。这句话的含义有不同解释，可能指民族的分散（与创世记 11 章巴别塔事件相关），也可能指地理的分隔。经文没有进一步说明。",
+        "en": "Genesis 10:25 says Eber's son was named Peleg because in his days the earth was divided. Its meaning is debated: possibly the dispersion of peoples (connected with Babel in Genesis 11) or a geographic division. The text does not elaborate."
+      },
+      "relatedVerses": [
+        25
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        32
+      ],
+      "title": {
+        "zh": "万国同出一源",
+        "en": "All Nations from One Source"
+      },
+      "note": {
+        "zh": "列国出于挪亚的家族，说明人类是一家。",
+        "en": "The nations come from Noah's family, showing humanity as one family."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "宁录与示拿",
+        "en": "Nimrod and Shinar"
+      },
+      "note": {
+        "zh": "为下一章巴别塔埋下伏笔。",
+        "en": "Sets up the Tower of Babel in the next chapter."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "海岛",
+      "note": {
+        "zh": "指沿地中海的沿海地区和岛屿，是雅弗后裔所居之处。",
+        "en": "Refers to Mediterranean coastlands and islands where Japheth's descendants settled."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "非利士人",
+      "note": {
+        "zh": "经文说非利士人出自迦斯路希人，是含的后裔，后来成为以色列的邻居与对手。",
+        "en": "The text says the Philistines came from the Casluhites, of Ham's line, later neighbors and rivals of Israel."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "圣经从一开始就把万国都放在神的视野之中。我们看待不同民族的人，也可以以神所造之人的眼光去看。",
+    "en": "From the beginning the Bible places all nations within God's view. We can see people of every nation as those God has made."
+  }
+}

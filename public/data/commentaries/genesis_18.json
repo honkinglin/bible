@@ -1,0 +1,146 @@
+{
+  "bookId": "genesis",
+  "chapter": 18,
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 18 章：三位客人与为所多玛代求",
+    "en": "Genesis 18: Three Visitors and Abraham's Plea for Sodom"
+  },
+  "subtitle": {
+    "zh": "亚伯拉罕款待三人，听到撒拉明年必生子；耶和华要审察所多玛，亚伯拉罕为义人代求。",
+    "en": "Abraham hosts three visitors and hears Sarah will bear a son; the LORD will investigate Sodom, and Abraham intercedes for the righteous."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "天热时，亚伯拉罕在幔利橡树旁看见三个人站在对面，就跑去迎接，请他们洗脚歇息，又吩咐撒拉预备饼，自己杀牛犊款待。其中的耶和华说，明年这时候必再来，撒拉必生一个儿子。撒拉在帐棚里暗笑，耶和华问她为何笑，说：「耶和华岂有难成的事吗？」这些人起身望向所多玛，耶和华说不能瞒着亚伯拉罕，因为所多玛和蛾摩拉的罪恶甚重。亚伯拉罕近前来说：「你真要把义人和恶人一同剿灭吗？」他从五十个义人开始，一步步降到十个，耶和华都应允不灭城。",
+    "en": "In the heat of the day, Abraham sees three men by the Oaks of Mamre, runs to welcome them, and has Sarah and a servant prepare a meal. The LORD says he will return next year and Sarah will have a son. Sarah laughs inside the tent; the LORD asks why and says, 'Is anything too difficult for the LORD?' As the men look toward Sodom, the LORD says he will not hide what he is about to do, because the outcry against Sodom and Gomorrah is great. Abraham steps forward: 'Will You really sweep away the righteous with the wicked?' He bargains from fifty down to ten, and the LORD agrees each time."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这三个人是谁？",
+        "en": "Who are the three men?"
+      },
+      "answer": {
+        "zh": "经文开头说耶和华向亚伯拉罕显现（18:1），随后看见三个人。后文其中一位被称为耶和华（18:13），另两位往所多玛去（18:22，19:1 称为天使）。传统上有人认为这与神的显现有关，也有人将三位与三一神联系。经文没有直接解释，稳妥的理解是神借着使者亲自到访。",
+        "en": "The chapter opens by saying the LORD appeared to Abraham (18:1), then he sees three men. One is later called the LORD (18:13), and the other two go toward Sodom (18:22; called angels in 19:1). Some tradition links this to God's self-manifestation, and some to the Trinity. The text does not explain directly; a cautious reading is that God visits personally through messengers."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        13,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「耶和华岂有难成的事吗？」想表达什么？",
+        "en": "What does 'Is anything too difficult for the LORD?' mean here?"
+      },
+      "answer": {
+        "zh": "撒拉年纪已老，已过生育的年纪，就在心里暗笑（18:11-12）。耶和华的回应（18:14）把焦点从人的能力转到神的能力。这句话是神对一切看似不可能之事的宣告，在路加福音 1:37 中也有呼应。",
+        "en": "Sarah is old and past childbearing, and laughs to herself (18:11-12). The LORD's reply (18:14) turns attention from human ability to God's ability. It is a declaration about all seemingly impossible things and is echoed in Luke 1:37."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        14
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "亚伯拉罕与神讨价还价，是不敬吗？",
+        "en": "Is Abraham's bargaining with God disrespectful?"
+      },
+      "answer": {
+        "zh": "亚伯拉罕谦卑地说自己不过是尘土爬灰（18:27），多次请求「求主不要动怒」，同时诉诸神的公义：审判全地的主岂不行公义吗（18:25）。这是代求的榜样。神并不嫌他啰嗦，每次都应允。这也显示神的怜悯，神并非乐意毁灭。",
+        "en": "Abraham says he is but dust and ashes (18:27), repeatedly asks the Lord not to be angry, and appeals to God's justice: 'Will not the Judge of all the earth do right?' (18:25). It is a model of intercession. God does not tire of him and grants each request, showing his mercy."
+      },
+      "relatedVerses": [
+        23,
+        25,
+        27,
+        32
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "岂有难成的事",
+        "en": "Anything Too Difficult?"
+      },
+      "note": {
+        "zh": "撒拉暗笑时，神给出的回答。",
+        "en": "God's answer to Sarah's private laugh."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        25
+      ],
+      "title": {
+        "zh": "审判全地的主",
+        "en": "The Judge of All the Earth"
+      },
+      "note": {
+        "zh": "亚伯拉罕代求的根据是神的公义。",
+        "en": "Abraham's plea rests on God's justice."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 6,
+      "word": "细面三细亚",
+      "note": {
+        "zh": "「细亚」是容量单位，三细亚是相当多的面粉，显示亚伯拉罕的殷勤。",
+        "en": "A 'seah' is a dry measure; three seahs is a large amount, showing Abraham's eagerness."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "选择",
+      "note": {
+        "zh": "原文有「认识」之意，指神与亚伯拉罕有亲密的关系。",
+        "en": "The Hebrew can mean 'known,' pointing to God's close relationship with Abraham."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "亚伯拉罕热情接待客人，也诚恳为别人代求。你可以为身边需要怜悯的人，在神面前站立祷告。",
+    "en": "Abraham welcomes guests warmly and intercedes sincerely for others. You can stand before God in prayer for those who need mercy."
+  }
+}
