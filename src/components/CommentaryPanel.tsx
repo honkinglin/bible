@@ -10,7 +10,6 @@ import {
   BookMarked,
   Lightbulb,
   Compass,
-  ShieldCheck,
   Bot,
   Info,
   BookText,
@@ -61,7 +60,7 @@ export const CommentaryPanel: React.FC<CommentaryPanelProps> = ({
       <ReportLink
         isZh={isZh}
         href={feedbackUrl(
-          { bookId: commentary.bookId, bookName: isZh ? bookNameZh : bookNameEn, chapter, status: commentary.status, section, quote },
+          { bookId: commentary.bookId, bookName: isZh ? bookNameZh : bookNameEn, chapter, section, quote },
           uiLang,
         )}
       />
@@ -109,7 +108,7 @@ export const CommentaryPanel: React.FC<CommentaryPanelProps> = ({
       <div className="p-5 space-y-6">
         {commentary ? (
           <>
-            <StatusBadge commentary={commentary} isZh={isZh} theme={theme} />
+            <AiNote isZh={isZh} theme={theme} />
 
             {/* Header Card: Chapter Title & Fun Overview */}
             <div className={`p-4 rounded-2xl border transition-all ${
@@ -319,7 +318,7 @@ export const CommentaryPanel: React.FC<CommentaryPanelProps> = ({
             <Disclaimer isZh={isZh} />
             <a
               href={feedbackUrl(
-                { bookId: commentary.bookId, bookName: isZh ? bookNameZh : bookNameEn, chapter, status: commentary.status, section: isZh ? '本章解经（整体）' : 'Whole chapter' },
+                { bookId: commentary.bookId, bookName: isZh ? bookNameZh : bookNameEn, chapter, section: isZh ? '本章解经（整体）' : 'Whole chapter' },
                 uiLang,
               )}
               target="_blank"
@@ -380,34 +379,21 @@ export const CommentaryPanel: React.FC<CommentaryPanelProps> = ({
   );
 };
 
-const StatusBadge: React.FC<{ commentary: ChapterCommentary; isZh: boolean; theme: ThemeMode }> = ({ commentary, isZh, theme }) => {
-  const reviewed = commentary.status === 'reviewed';
-  const dark = theme === 'dark';
-  return (
-    <div
-      className={`flex items-start gap-2 px-3 py-2 rounded-xl border text-[11px] leading-relaxed ${
-        reviewed
-          ? dark
-            ? 'bg-emerald-900/20 border-emerald-800/50 text-emerald-300'
-            : 'bg-emerald-50 border-emerald-200 text-emerald-800'
-          : dark
-            ? 'bg-neutral-800/50 border-neutral-700 text-stone-300'
-            : 'bg-stone-100/80 border-stone-200 text-stone-600'
-      }`}
-    >
-      {reviewed ? <ShieldCheck className="w-3.5 h-3.5 mt-0.5 flex-shrink-0" /> : <Bot className="w-3.5 h-3.5 mt-0.5 flex-shrink-0" />}
-      <span>
-        {reviewed
-          ? isZh
-            ? `AI 辅助撰写，已由 ${commentary.review?.by ?? '同工'} 审核${commentary.review?.at ? `（${commentary.review.at}）` : ''}`
-            : `AI-assisted, reviewed by ${commentary.review?.by ?? 'our team'}${commentary.review?.at ? ` (${commentary.review.at})` : ''}`
-          : isZh
-            ? 'AI 生成草稿，尚未经过人工审核，请带着思考阅读'
-            : 'AI-generated draft, not yet reviewed by a person. Read thoughtfully.'}
-      </span>
-    </div>
-  );
-};
+/** 解经顶部的说明：由 AI 辅助撰写，经文本身才是标准 */
+const AiNote: React.FC<{ isZh: boolean; theme: ThemeMode }> = ({ isZh, theme }) => (
+  <div
+    className={`flex items-start gap-2 px-3 py-2 rounded-xl border text-[11px] leading-relaxed ${
+      theme === 'dark' ? 'bg-neutral-800/50 border-neutral-700 text-stone-300' : 'bg-stone-100/80 border-stone-200 text-stone-600'
+    }`}
+  >
+    <Bot className="w-3.5 h-3.5 mt-0.5 flex-shrink-0" />
+    <span>
+      {isZh
+        ? '解经由 AI 辅助撰写，帮助你理解经文；理解若有不同，请以圣经原文为准。'
+        : 'These notes are AI-assisted, to help you understand the text. Where views differ, let Scripture itself be the guide.'}
+    </span>
+  </div>
+);
 
 const ReportLink: React.FC<{ href: string; isZh: boolean }> = ({ href, isZh }) => (
   <a
@@ -437,7 +423,7 @@ const Disclaimer: React.FC<{ isZh: boolean }> = ({ isZh }) => (
         }}
         className="underline underline-offset-2 hover:opacity-100"
       >
-        {isZh ? '了解我们如何撰写与审核' : 'How we write and review'}
+        {isZh ? '了解我们如何撰写解经' : 'How we write these notes'}
       </a>
     </span>
   </p>

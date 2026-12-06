@@ -1,5 +1,5 @@
 /**
- * 校验所有解经文件，并汇报审核进度。
+ * 校验所有解经文件，并汇报覆盖进度。
  *
  *   npm run commentary:validate            # 校验全部
  *   npm run commentary:validate -- john    # 只校验约翰福音（目标写法同生成脚本）
@@ -11,7 +11,6 @@
  */
 import { parseArgs } from 'node:util';
 import {
-  type CommentaryFile,
   PRESETS,
   getBook,
   listCommentaryFiles,
@@ -46,7 +45,6 @@ if (!only) {
     errorCount++;
   }
 }
-const statusCount = { draft: 0, reviewed: 0 };
 
 for (const f of files) {
   let data: unknown;
@@ -58,8 +56,6 @@ for (const f of files) {
     continue;
   }
   const { errors, warnings } = validateCommentary(data, f);
-  const status = (data as CommentaryFile).status;
-  if (status === 'draft' || status === 'reviewed') statusCount[status]++;
   errorCount += errors.length;
   warningCount += warnings.length;
   const shown = opts.quiet ? [] : warnings;
@@ -82,7 +78,6 @@ const groupLine = (name: string, ids: string[]) => {
 };
 
 console.log(`\n校验了 ${files.length} 个文件：${errorCount} 个错误，${warningCount} 条提示。`);
-console.log(`审核状态：已审核 ${statusCount.reviewed}，草稿 ${statusCount.draft}。`);
 console.log(`全本覆盖：${listCommentaryFiles().length} / ${totalChapters} 章`);
 for (const [name, ids] of Object.entries(PRESETS)) console.log(groupLine(name, ids));
 

@@ -1,7 +1,7 @@
 /**
  * 「关于本站」页面的文字内容。想改措辞直接改这里，页面会自动更新。
  * 每段都是 { zh, en }；bullets 是列表项。
- * 特殊区块（kind）由页面组件渲染动态内容：progress = 解经进度，translations = 译本与授权。
+ * 特殊区块（kind）由页面组件渲染动态内容：progress = 解经进度，translations = 译本与授权，feedback = 反馈按钮。
  */
 import type { LocalizedText } from '../types/commentary';
 
@@ -57,20 +57,24 @@ export const ABOUT_SECTIONS: AboutSection[] = [
     ],
   },
   {
-    id: 'review',
-    title: { zh: '审核流程', en: 'How notes are checked' },
+    id: 'checks',
+    title: { zh: '我们怎样把关', en: 'What we make sure of' },
     bullets: [
       {
-        zh: '自动校验：每一章解经在发布前都会被程序检查，例如引用的经节是否真实存在、节号是否在本章范围内。',
+        zh: '经文准确：网站上的经文完全采用已出版的可靠译本，一字不改。',
+        en: 'Accurate Scripture: the Bible text comes word for word from established, published translations.',
+      },
+      {
+        zh: '自动检查：每一章解经在发布前都会被程序检查，例如引用的经节是否真实存在、节号是否在本章范围内。',
         en: 'Automatic checks: before publishing, every chapter is checked by software, for example that every cited verse actually exists.',
       },
       {
-        zh: '人工审核：由熟悉圣经的弟兄姊妹逐章阅读、修改。审核过的章节会显示「已审核」、审核人和日期。',
-        en: 'Human review: people who know the Bible well read and correct each chapter. Reviewed chapters show “Reviewed”, with the reviewer and date.',
+        zh: '解经是开放的参考：每个人对经文的理解和领受可能不同。这里的解经是帮助你自己读经、思考的起点，不是标准答案。',
+        en: 'Notes are an open resource: people understand and apply Scripture differently. These notes are a starting point for your own reading and reflection, not the final word.',
       },
       {
-        zh: '还没有审核的章节会标明「AI 生成草稿」。阅读这些内容时，请多一分思考和分辨。',
-        en: 'Chapters not yet reviewed are marked “AI-generated draft”. Please read these with extra care and discernment.',
+        zh: '持续修正：发现明显的错误或不妥当的地方，欢迎告诉我们，我们会修改。',
+        en: 'Ongoing corrections: if you find a clear mistake or something inappropriate, tell us and we will fix it.',
       },
     ],
     kind: 'progress',

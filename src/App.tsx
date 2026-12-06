@@ -1,4 +1,4 @@
-import { useState, useEffect, useLayoutEffect, useRef, useCallback, lazy, Suspense } from 'react';
+import { useState, useEffect, useLayoutEffect, useRef, useCallback } from 'react';
 import {
   BookMeta,
   BookDetailData,
@@ -33,9 +33,6 @@ const isReadingPosition = (v: unknown): v is ReadingPosition =>
   typeof (v as ReadingPosition).chapter === 'number';
 
 const DESKTOP_QUERY = '(min-width: 1024px)';
-
-// 本地审核页面只在开发环境存在：生产构建时 import.meta.env.DEV 为 false，这段代码和审核页面都不会被打包
-const ReviewPage = import.meta.env.DEV ? lazy(() => import('./review/ReviewPage')) : null;
 
 export default function App() {
   const route = useRoute();
@@ -111,10 +108,6 @@ export default function App() {
 
   // 2. URL 无效或缺省时，跳到上次读到的位置（没有则创世记 1 章）
   useEffect(() => {
-    if (route.page === 'review' && !ReviewPage) {
-      navigate('/', { replace: true }); // 线上没有审核页面
-      return;
-    }
     if (!books.length || route.page !== 'reader') return;
     const book = books.find((b) => b.id === route.bookId);
     if (!book) {
@@ -213,14 +206,6 @@ export default function App() {
 
   const themeClass = theme === 'dark' ? 'theme-dark' : theme === 'parchment' ? 'theme-parchment' : 'theme-light';
   const isZh = uiLang === 'zh';
-
-  if (route.page === 'review' && ReviewPage) {
-    return (
-      <Suspense fallback={<Loader2 className="w-6 h-6 animate-spin m-10 text-stone-400" />}>
-        <ReviewPage books={books} bookId={route.bookId} chapter={route.chapter} />
-      </Suspense>
-    );
-  }
 
   return (
     <div className={`min-h-screen flex flex-col font-sans transition-colors duration-200 ${themeClass}`}>

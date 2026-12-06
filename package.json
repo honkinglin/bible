@@ -12,7 +12,6 @@
     "data": "python3 scripts/process_bible.py",
     "commentary:generate": "node scripts/generate_commentary.ts",
     "commentary:validate": "node scripts/validate_commentary.ts",
-    "commentary:review": "node scripts/review_commentary.ts",
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.scripts.json",
     "commentary:prompt": "node scripts/prompt_commentary.ts",
     "commentary:import": "node scripts/import_commentary.ts",

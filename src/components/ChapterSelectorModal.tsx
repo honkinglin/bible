@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { X } from 'lucide-react';
 import { BookMeta, ThemeMode } from '../types/bible';
-import { CommentaryStatus } from '../types/commentary';
 import { fetchCommentaryIndex } from '../services/bibleService';
 
 interface ChapterSelectorModalProps {
@@ -23,7 +22,7 @@ export const ChapterSelectorModal: React.FC<ChapterSelectorModalProps> = ({
   uiLang,
   theme
 }) => {
-  const [index, setIndex] = useState<Record<string, CommentaryStatus>>({});
+  const [index, setIndex] = useState<Set<string>>(new Set());
   useEffect(() => {
     if (isOpen) fetchCommentaryIndex().then(setIndex);
   }, [isOpen]);
@@ -58,13 +57,12 @@ export const ChapterSelectorModal: React.FC<ChapterSelectorModalProps> = ({
         </div>
 
         <div className="px-5 pt-3 flex items-center gap-4 text-[11px] opacity-70">
-          <span className="flex items-center gap-1"><span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />{isZh ? '解经已审核' : 'Reviewed'}</span>
-          <span className="flex items-center gap-1"><span className="w-1.5 h-1.5 rounded-full bg-amber-400" />{isZh ? '解经草稿' : 'Draft'}</span>
+          <span className="flex items-center gap-1"><span className="w-1.5 h-1.5 rounded-full bg-amber-500" />{isZh ? '已有解经' : 'Has notes'}</span>
         </div>
         <div className="p-5 overflow-y-auto flex-1 grid grid-cols-5 sm:grid-cols-8 gap-2">
           {chapters.map((ch) => {
             const isSelected = ch === currentChapter;
-            const status = index[`${book.id}_${ch}`];
+            const hasNotes = index.has(`${book.id}_${ch}`);
             return (
               <button
                 key={ch}
@@ -72,7 +70,7 @@ export const ChapterSelectorModal: React.FC<ChapterSelectorModalProps> = ({
                   onSelectChapter(ch);
                   onClose();
                 }}
-                title={status ? (isZh ? (status === 'reviewed' ? '有解经（已审核）' : '有解经（草稿）') : undefined) : undefined}
+                title={hasNotes ? (isZh ? '已有解经' : 'Has notes') : undefined}
                 className={`relative aspect-square flex items-center justify-center rounded-xl font-mono text-sm font-semibold transition-all ${
                   isSelected
                     ? 'bg-sacred-600 text-white shadow-sm scale-105'
@@ -82,13 +80,7 @@ export const ChapterSelectorModal: React.FC<ChapterSelectorModalProps> = ({
                 }`}
               >
                 {ch}
-                {status && (
-                  <span
-                    className={`absolute top-1 right-1 w-1.5 h-1.5 rounded-full ${
-                      status === 'reviewed' ? 'bg-emerald-500' : 'bg-amber-400'
-                    }`}
-                  />
-                )}
+                {hasNotes && <span className="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-amber-500" />}
               </button>
             );
           })}

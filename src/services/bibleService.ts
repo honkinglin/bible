@@ -1,5 +1,5 @@
 import { BookMeta, BookDetailData, TranslationMeta } from '../types/bible';
-import { ChapterCommentary, CommentaryStatus } from '../types/commentary';
+import { ChapterCommentary } from '../types/commentary';
 
 const bookCache = new Map<string, BookDetailData>();
 let booksManifestCache: BookMeta[] | null = null;
@@ -37,13 +37,15 @@ export async function fetchBookData(bookId: string): Promise<BookDetailData> {
   return data;
 }
 
-let commentaryIndexPromise: Promise<Record<string, CommentaryStatus>> | null = null;
+let commentaryIndexPromise: Promise<Set<string>> | null = null;
 
-/** 哪些章节已有解经：{ "john_3": "draft" | "reviewed" } */
-export function fetchCommentaryIndex(): Promise<Record<string, CommentaryStatus>> {
+/** 哪些章节已有解经：index.json 是 ["genesis_1", "john_3", ...] */
+export function fetchCommentaryIndex(): Promise<Set<string>> {
   commentaryIndexPromise ??= fetch('/data/commentaries/index.json')
-    .then((res) => (res.ok ? res.json() : {}))
-    .catch(() => ({}));
+    .then((res) => (res.ok ? res.json() : []))
+    // 兼容旧格式 { "john_3": "draft" }
+    .then((data: unknown) => new Set(Array.isArray(data) ? (data as string[]) : Object.keys(data as object)))
+    .catch(() => new Set<string>());
   return commentaryIndexPromise;
 }
 

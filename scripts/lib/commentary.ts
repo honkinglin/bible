@@ -1,6 +1,6 @@
 /**
  * 解经数据的共用模块：数据结构（zod）、经文读取、引用校验。
- * 被 generate_commentary.ts / validate_commentary.ts / review_commentary.ts 共用。
+ * 被 generate / validate / import / todo / prompt 等脚本共用。
  * 前端对应的类型在 src/types/commentary.ts，改结构时两边一起改。
  */
 import { createHash } from 'node:crypto';
@@ -20,7 +20,7 @@ const Localized = z.object({
   en: z.string().describe('English'),
 });
 
-/** AI 需要输出的部分（不含 bookId / chapter / status 等元数据） */
+/** AI 需要输出的部分（不含 bookId / chapter 等元数据） */
 export const CommentaryContent = z.object({
   title: Localized,
   subtitle: Localized,
@@ -55,25 +55,15 @@ export const CommentaryContent = z.object({
 });
 export type CommentaryContent = z.infer<typeof CommentaryContent>;
 
-export const CommentaryStatus = z.enum(['draft', 'reviewed']);
-
 /** 存到 public/data/commentaries/<bookId>_<chapter>.json 的完整文件 */
 export const CommentaryFile = CommentaryContent.extend({
   bookId: z.string(),
   chapter: z.number().int().positive(),
-  status: CommentaryStatus,
   generatedBy: z
     .object({
       model: z.string(),
       date: z.string(),
       guidelines: z.string().describe('生成时解经原则文档的哈希，便于追溯'),
-    })
-    .optional(),
-  review: z
-    .object({
-      by: z.string(),
-      at: z.string(),
-      note: z.string().optional(),
     })
     .optional(),
   // 手写的早期样例可能缺这几项
@@ -350,7 +340,7 @@ export function validateCommentary(data: unknown, expected?: ChapterRef): Valida
   const strings: { path: string; text: string }[] = [];
   collectStrings(c, '', strings);
   for (const { path, text } of strings) {
-    if (/^(review|generatedBy)/.test(path)) continue;
+    if (path.startsWith('generatedBy')) continue;
     if (!text.trim()) errors.push(`${path} 为空`);
     const lang = path.endsWith('.zh') ? 'zh' : path.endsWith('.en') ? 'en' : null;
     if (!lang) continue;
@@ -362,20 +352,12 @@ export function validateCommentary(data: unknown, expected?: ChapterRef): Valida
   const overview = c.funOverview.zh.length;
   if (overview < 100 || overview > 400) warnings.push(`一分钟导读中文 ${overview} 字（建议 150–260 字）`);
 
-  if (!c.status) errors.push('缺少 status');
   return { errors, warnings };
 }
 
-/** 生成 public/data/commentaries/index.json：{ "john_3": "draft", ... }，前端用来标记哪些章有解经 */
+/** 生成 public/data/commentaries/index.json：已有解经的章节列表 ["genesis_1", "john_3", ...]，前端用来标记哪些章有解经 */
 export function writeCommentaryIndex() {
-  const index: Record<string, string> = {};
-  for (const f of listCommentaryFiles()) {
-    try {
-      index[`${f.bookId}_${f.chapter}`] = readJson<CommentaryFile>(f.path).status ?? 'draft';
-    } catch {
-      // 损坏的文件由 validate 报告
-    }
-  }
+  const index = listCommentaryFiles().map((f) => `${f.bookId}_${f.chapter}`);
   writeJson(`${COMMENTARY_DIR}/index.json`, index);
   return index;
 }

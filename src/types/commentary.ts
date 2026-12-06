@@ -25,15 +25,11 @@ export interface VerseNoteItem {
   note: LocalizedText;
 }
 
-export type CommentaryStatus = 'draft' | 'reviewed';
-
 /** 对应 scripts/lib/commentary.ts 里的 CommentaryFile，改结构时两边一起改 */
 export interface ChapterCommentary {
   bookId: string;
   chapter: number;
-  status: CommentaryStatus;
   generatedBy?: { model: string; date: string; guidelines: string };
-  review?: { by: string; at: string; note?: string };
   title: LocalizedText;
   subtitle?: LocalizedText;
   funOverview: LocalizedText;

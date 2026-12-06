@@ -1,13 +1,12 @@
 /**
- * 导入 AI 生成的解经 JSON：自动去掉多余文字/代码块标记，补上元数据，校验后保存为草稿。
+ * 导入 AI 生成的解经 JSON：自动去掉多余文字/代码块标记，补上元数据，校验后保存。
  *
  *   pbpaste | npm run -s commentary:import -- john:3 --model ChatGPT       # 从剪贴板导入（macOS）
  *   npm run -s commentary:import -- john:3 --file out.json --model Copilot  # 从文件导入
  *
  * 选项:
  *   --model <名字>        记录是哪个 AI 生成的（显示在 generatedBy.model）
- *   --force               覆盖已有的草稿
- *   --overwrite-reviewed  连已审核的也覆盖（慎用）
+ *   --force               覆盖已有的解经（修改已有章节时用）
  *
  * 校验不通过时不会保存，并会打印一段可以直接贴回给 AI 的修改要求。
  */
@@ -33,7 +32,6 @@ const { values: opts, positionals } = parseArgs({
     file: { type: 'string' },
     model: { type: 'string', default: 'unknown' },
     force: { type: 'boolean', default: false },
-    'overwrite-reviewed': { type: 'boolean', default: false },
   },
 });
 
@@ -73,9 +71,7 @@ const ref = refs[0];
 const name = `${getBook(ref.bookId).nameZh} ${ref.chapter}`;
 
 const existing = readCommentary(ref.bookId, ref.chapter);
-if (existing?.status === 'reviewed' && !opts['overwrite-reviewed']) fail(`${name} 已审核，不覆盖（确需覆盖请加 --overwrite-reviewed）`);
-if (existing && existing.status !== 'reviewed' && !opts.force && !opts['overwrite-reviewed'])
-  fail(`${name} 已有草稿，加 --force 覆盖`);
+if (existing && !opts.force) fail(`${name} 已有解经，加 --force 覆盖`);
 
 const raw = opts.file ? readFileSync(opts.file, 'utf-8') : readFileSync(0, 'utf-8');
 if (!raw.trim()) fail('没有读到任何内容（用 --file 指定文件，或通过管道输入）');
@@ -91,7 +87,6 @@ if (!parsed.success) {
 const file: CommentaryFile = {
   bookId: ref.bookId,
   chapter: ref.chapter,
-  status: 'draft',
   generatedBy: { model: opts.model, date: new Date().toLocaleDateString('sv-SE'), guidelines: guidelinesHash() },
   ...(parsed.data as z.infer<typeof Importable>),
 };
@@ -108,5 +103,5 @@ if (errors.length) {
 
 writeJson(commentaryPath(ref.bookId, ref.chapter), file);
 writeCommentaryIndex();
-console.log(`✓ 已保存 ${name} → ${commentaryPath(ref.bookId, ref.chapter)}（草稿）`);
+console.log(`✓ 已保存 ${name} → ${commentaryPath(ref.bookId, ref.chapter)}`);
 warnings.forEach((w) => console.log(`  ! ${w}`));

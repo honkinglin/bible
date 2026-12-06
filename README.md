@@ -26,7 +26,7 @@
    - 手机端：设置面板集中管理译本/视图/字号/主题，解经以底部弹层展示。
 
 4. **关于本站（`/about`）**
-   - 说明网站的初衷、AI 如何参与、审核流程（附实时解经进度）、信仰立场（使徒信经/尼西亚信经核心要点）、对争议问题的态度、译本授权和反馈渠道。
+   - 说明网站的初衷、AI 如何参与、我们怎样把关（附实时解经进度）、信仰立场（使徒信经/尼西亚信经核心要点）、对争议问题的态度、译本授权和反馈渠道。
    - 入口：设置菜单底部、每章经文页脚、解经面板底部的说明。
    - **文字都在 `src/content/about.ts`**，改措辞只需改这一个文件；反馈地址 `FEEDBACK_URL` 目前指向 GitHub Issues。
 
@@ -104,7 +104,7 @@ python3 scripts/process_bible.py --include-licensed  # 额外加入新译本 / N
 
 解经的编写规范在 [docs/commentary-guidelines.md](docs/commentary-guidelines.md)。所有生成方式用的都是这份文档，修改它就会改变以后生成的内容。
 
-不管用哪个 AI，流程都一样：**生成提示词 → 交给 AI → 导入 → 人工审核**。导入时会自动校验，不合格的内容不会保存。
+不管用哪个 AI，流程都一样：**生成提示词 → 交给 AI → 导入**。导入时会自动校验，不合格的内容不会保存。解经是开放的参考，不设人工审核流程；觉得哪里不对，让 AI 按你的意见修改即可（见下文「修改已有解经」）。
 
 ### 还剩哪些章节没写？
 
@@ -112,7 +112,6 @@ python3 scripts/process_bible.py --include-licensed  # 额外加入新译本 / N
 npm run -s commentary:todo                 # 按优先级列出所有还没有解经的章节
 npm run -s commentary:todo -- gospels      # 只看某个范围（john、pauline、nt……）
 npm run -s commentary:todo -- --next 5     # 接下来该写的 5 章
-npm run -s commentary:todo -- --drafts     # 已生成、还没审核的草稿
 ```
 
 优先级：四福音 → 诗篇、箴言 → 保罗书信 → 创世记、出埃及记 → 其余书卷（按圣经顺序）。
@@ -139,9 +138,9 @@ npm run -s commentary:prompt -- john:3 | pbcopy
 pbpaste | npm run -s commentary:import -- john:3 --model ChatGPT
 ```
 
-回复里多余的说明文字和代码块标记会被自动去掉。如果校验没通过，终端会打印一段修改要求，直接贴回给 AI，让它重新输出即可。已有草稿时要加 `--force` 才会覆盖；已审核的解经不会被覆盖。
+回复里多余的说明文字和代码块标记会被自动去掉。如果校验没通过，终端会打印一段修改要求，直接贴回给 AI，让它重新输出即可。已有解经时要加 `--force` 才会覆盖。
 
-> 建议用你能用到的最强模型，并且每次只生成一章。不同 AI 的质量差别很大，审核时要特别留意事实和经文引用。
+> 建议用你能用到的最强模型，并且每次只生成一章。不同 AI 的质量差别很大，导入时的自动校验会拦下错误的节号和经文引用。
 
 ### 方式三：Claude API 批量生成（付费，可选）
 
@@ -156,7 +155,7 @@ ant auth login                    # 在浏览器中登录 Claude Console；也�
 
 API 按用量计费，费用记在 Claude Console 账户上，和 claude.ai 的订阅是分开的。
 
-#### 2. 生成草稿
+#### 2. 生成解经
 
 ```bash
 npm run commentary:generate -- john:3              # 直接生成一章，几分钟内完成
@@ -166,38 +165,33 @@ npm run commentary:generate -- --collect           # 取回已完成的批处理
 ```
 
 - 目标写法：`john`、`john:3`、`john:1-5`，或分组 `gospels`（四福音）、`wisdom`（诗篇、箴言）、`pauline`（保罗书信）、`torah`（创世记、出埃及记）、`ot`、`nt`、`all`。
-- 已有草稿的章节默认跳过，加 `--force` 重新生成；**已审核的章节不会被覆盖**。
+- 已有解经的章节默认跳过，加 `--force` 重新生成。
 - 默认模型 `claude-opus-5-5`，effort `high`，可用 `--model`、`--effort` 调整。
 - 每章生成后会自动校验；节号或经文引用有错时会自动重试一次，仍有问题的会列出来，需要人工修正。
 
-### 校验与审核（所有方式通用）
+### 修改已有解经
 
-```bash
-npm run commentary:validate                        # 校验全部解经，并显示覆盖率和审核进度
-npm run commentary:review -- john:3 --by 林弟兄    # 人工审核后标记为「已审核」
-npm run commentary:review -- john:3 --unreview     # 撤回为草稿
+觉得某一章哪里不对，或者收到读者反馈时，在 Copilot Chat（Agent 模式）输入：
+
+```
+/revise-commentary
 ```
 
-校验会检查：数据结构、节号是否在本章、引用的「书卷 章:节」是否真实存在、id 重复、空字段、中英文放错位置、数量和长度。
+填写章节（如 `john:3`）和要改什么（可以直接贴读者反馈 Issue 的内容）。Copilot 会读取现有解经，只改相关部分，导入并校验。用网页 AI 时，把 `npm run -s commentary:prompt -- john:3` 的输出连同现有解经和修改要求一起发给它，再用 `--force` 导入。
 
-网站上，草稿会显示「AI 生成草稿，尚未审核」，已审核的显示审核人和日期；章节选择器里用黄点（草稿）和绿点（已审核）标出哪些章已有解经。
-
-### 审核页面（推荐，不用碰 JSON）
+### 校验（所有方式通用）
 
 ```bash
-npm run dev
-# 浏览器打开 http://localhost:5173/review
+npm run commentary:validate     # 校验全部解经，并显示覆盖进度
 ```
 
-- 左边是章节列表（黄色 = 草稿，绿色 = 已审核），中间对照和合本 + BSB 经文，右边可以直接修改每一段中英文、增删问答和注释、改关联节号。
-- 右上角填一次审核人名字，浏览器会记住。改完点 **保存**（仍是草稿）或 **通过审核**（标记为已审核，记下审核人和日期，可加备注）；已审核的可以 **撤回为草稿**。
-- 保存前会跑和 `commentary:validate` 一样的校验，有错误时不会写入文件，并告诉你哪里要改。审核通过后会提示「下一章待审核」。
-- 修改直接写回 `public/data/commentaries/`，之后像平常一样提交到 GitHub 即可上线。
-- 这个页面和它的接口（`scripts/review_server.ts`）只在 `npm run dev` 时存在，并且只接受本机访问；线上网站和构建产物里都没有。
+校验会检查：数据结构、节号是否在本章、引用的「书卷 章:节」是否真实存在、id 重复、空字段、中英文放错位置、数量和长度。构建时也会自动校验，有错误就不会部署。
+
+网站上，解经顶部会注明「由 AI 辅助撰写」；章节选择器里用小圆点标出哪些章已有解经。
 
 ### 读者反馈
 
-解经里每个问答、亮点、注释、导读和生活启发旁边都有一个小小的「有问题？」，底部还有「发现本章解经有错误？告诉我们」。点开后会打开 GitHub 的新建 Issue 页面，标题和正文已经填好章节、位置和原文，读者只要写哪里不对。你在仓库的 Issues 里逐条处理即可。链接的生成在 `src/lib/feedback.ts`，想换成邮箱或表单时改那里和 `src/content/about.ts` 的 `FEEDBACK_URL`。
+解经里每个问答、亮点、注释、导读和生活启发旁边都有一个小小的「有问题？」，底部还有「发现本章解经有错误？告诉我们」。点开后会打开 GitHub 的新建 Issue 页面，标题和正文已经填好章节、位置和原文，读者只要写哪里不对。你可以把 Issue 内容交给 `/revise-commentary` 修改。链接的生成在 `src/lib/feedback.ts`，想换成邮箱或表单时改那里和 `src/content/about.ts` 的 `FEEDBACK_URL`。
 
 ---
 
@@ -277,8 +271,7 @@ bible/
 │           └── ...
 ├── src/
 │   ├── components/                     # 前端交互组件 (阅读器、解经面板、书卷章节弹窗等)
-│   ├── content/about.ts                # 「关于本站」页面的文字（信仰立场、审核流程等）
-│   ├── review/ReviewPage.tsx           # 本地审核页面 /review（不会打包到线上）
+│   ├── content/about.ts                # 「关于本站」页面的文字（信仰立场、解经说明等）
 │   ├── lib/                            # 路由 (router.ts)、本地存储 (storage.ts) 等工具
 │   ├── services/                       # 圣经数据与解经异步加载服务
 │   ├── types/                          # TypeScript 规范
@@ -286,21 +279,19 @@ bible/
 │   └── index.css                       # 样式与排版
 ├── .github/
 │   ├── copilot-instructions.md         # 给 Copilot 的项目说明
-│   └── prompts/commentary.prompt.md    # Copilot 的 /commentary 提示词
+│   └── prompts/                        # Copilot 的 /commentary、/revise-commentary 提示词
 ├── docs/
 │   └── commentary-guidelines.md        # 解经编写原则（也是 AI 的系统提示词）
 └── scripts/
     ├── process_bible.py                # 圣经经文预处理脚本（译本登记表在这里）
     ├── check_licenses.mjs              # 构建前的译本版权检查
     ├── prerender.ts                    # 构建后预渲染每章 HTML、sitemap、robots.txt
-    ├── review_server.ts                # 本地审核页面的接口（只在 npm run dev 时启用）
     ├── og/                             # 分享卡片 card.html 与生成脚本
-    ├── generate_commentary.ts          # 用 Claude 批量生成解经草稿
+    ├── generate_commentary.ts          # 用 Claude 批量生成解经
     ├── validate_commentary.ts          # 校验解经 + 进度汇总
     ├── prompt_commentary.ts            # 生成给任意 AI 用的提示词
     ├── import_commentary.ts            # 导入 AI 返回的 JSON（自动校验）
-    ├── todo_commentary.ts              # 查看还缺哪些章节 / 待审核草稿
-    ├── review_commentary.ts            # 标记审核状态
+    ├── todo_commentary.ts              # 查看还缺哪些章节
     ├── lib/commentary.ts               # 解经数据结构与校验规则（共用）
     └── new_commentary.py               # 新章节解经脚手架工具
 ```

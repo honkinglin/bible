@@ -155,9 +155,8 @@ books.forEach((book, bi) => {
 
     if (c) {
       commentaryPages++;
-      const draft = c.status === 'reviewed' ? '' : '（AI 生成草稿，尚未人工审核）';
       parts.push(`<h2>${esc(c.title.zh)} <span class="en">${esc(c.title.en)}</span></h2>`);
-      parts.push(`<p>${esc(c.funOverview.zh)}${draft}</p>`, `<p class="en">${esc(c.funOverview.en)}</p>`);
+      parts.push(`<p>${esc(c.funOverview.zh)}</p>`, `<p class="en">${esc(c.funOverview.en)}</p>`);
       if (c.qaList.length) {
         parts.push(`<h2>读者常问 · Questions</h2>`);
         for (const qa of c.qaList) {
@@ -201,9 +200,9 @@ write(
       path: '/about',
       title: `关于本站 · 信仰立场与解经方式 | ${SITE_NAME}`,
       description:
-        '圣经微光是一个免费的中英双语读经网站。这里说明我们的信仰立场（使徒信经、尼西亚信经）、AI 辅助解经的原则、人工审核流程，以及如何反馈错误。',
+        '圣经微光是一个免费的中英双语读经网站。这里说明我们的信仰立场（使徒信经、尼西亚信经）、AI 辅助解经的原则，以及如何反馈错误。',
     },
-    `<h1>关于本站</h1><p>圣经微光是一个免费的中英双语读经网站。这里介绍我们的信仰立场、AI 辅助解经的原则和审核流程。</p>${navLinks()}`,
+    `<h1>关于本站</h1><p>圣经微光是一个免费的中英双语读经网站。这里介绍我们的信仰立场、AI 辅助解经的原则和反馈方式。</p>${navLinks()}`,
   ),
 );
 

@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowLeft, BookOpenCheck, Code, ExternalLink, MessageSquareWarning } from 'lucide-react';
 import { BookMeta, ThemeMode, TranslationMeta, UiLang } from '../types/bible';
-import { CommentaryStatus } from '../types/commentary';
 import { ABOUT_INTRO, ABOUT_SECTIONS, AboutSection, SOURCE_URL } from '../content/about';
 import { fetchCommentaryIndex } from '../services/bibleService';
 import { feedbackUrl } from '../lib/feedback';
@@ -116,16 +115,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({ books, translations, uiLan
 };
 
 const CommentaryProgress: React.FC<{ books: BookMeta[]; isZh: boolean; isDark: boolean }> = ({ books, isZh, isDark }) => {
-  const [index, setIndex] = useState<Record<string, CommentaryStatus> | null>(null);
+  const [index, setIndex] = useState<Set<string> | null>(null);
   useEffect(() => {
     fetchCommentaryIndex().then(setIndex);
   }, []);
   if (!index || !books.length) return null;
 
   const total = books.reduce((n, b) => n + b.totalChapters, 0);
-  const written = Object.keys(index).length;
-  const reviewed = Object.values(index).filter((s) => s === 'reviewed').length;
-  const pct = (n: number) => `${Math.max(n > 0 ? 0.5 : 0, (n / total) * 100)}%`;
+  const written = index.size;
 
   return (
     <div className={`mt-2 p-4 rounded-xl border ${isDark ? 'border-neutral-700 bg-neutral-800/40' : 'border-stone-200 bg-stone-50'}`}>
@@ -134,23 +131,14 @@ const CommentaryProgress: React.FC<{ books: BookMeta[]; isZh: boolean; isDark: b
         {isZh ? '目前进度' : 'Progress so far'}
       </div>
       <div
-        className={`h-2.5 rounded-full overflow-hidden flex ${isDark ? 'bg-neutral-700' : 'bg-stone-200'}`}
+        className={`h-2.5 rounded-full overflow-hidden ${isDark ? 'bg-neutral-700' : 'bg-stone-200'}`}
         role="img"
-        aria-label={isZh ? `已审核 ${reviewed} 章，草稿 ${written - reviewed} 章，共 ${total} 章` : `${reviewed} reviewed, ${written - reviewed} drafts, of ${total} chapters`}
+        aria-label={isZh ? `已有解经 ${written} 章，共 ${total} 章` : `${written} of ${total} chapters have notes`}
       >
-        <div className="bg-emerald-500 h-full" style={{ width: pct(reviewed) }} />
-        <div className="bg-amber-400 h-full" style={{ width: pct(written - reviewed) }} />
+        <div className="bg-amber-500 h-full" style={{ width: `${Math.max(written > 0 ? 0.5 : 0, (written / total) * 100)}%` }} />
       </div>
-      <div className="flex flex-wrap gap-x-5 gap-y-1 mt-2.5 text-xs text-stone-600">
-        <span className="flex items-center gap-1.5">
-          <span className="w-2 h-2 rounded-full bg-emerald-500" />
-          {isZh ? `已审核 ${reviewed} 章` : `${reviewed} reviewed`}
-        </span>
-        <span className="flex items-center gap-1.5">
-          <span className="w-2 h-2 rounded-full bg-amber-400" />
-          {isZh ? `AI 草稿 ${written - reviewed} 章` : `${written - reviewed} AI drafts`}
-        </span>
-        <span>{isZh ? `全本共 ${total} 章` : `${total} chapters in all`}</span>
+      <div className="mt-2.5 text-xs text-stone-600">
+        {isZh ? `已有解经 ${written} 章，全本共 ${total} 章，正在逐章补充。` : `${written} of ${total} chapters have notes so far, with more added chapter by chapter.`}
       </div>
     </div>
   );

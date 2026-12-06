@@ -4,14 +4,12 @@
  * 想换成别的反馈渠道（邮箱、表单），改这个文件和 src/content/about.ts 里的 FEEDBACK_URL 即可。
  */
 import { FEEDBACK_URL } from '../content/about';
-import type { CommentaryStatus } from '../types/commentary';
 import type { UiLang } from '../types/bible';
 
 export interface FeedbackTarget {
   bookId: string;
   bookName: string;
   chapter: number;
-  status: CommentaryStatus;
   /** 反馈的位置，例如「读者问答 q2」 */
   section: string;
   /** 被反馈的原文（会截断） */
@@ -37,7 +35,6 @@ export function feedbackUrl(target: FeedbackTarget | null, lang: UiLang): string
       [
         `**${zh ? '章节' : 'Chapter'}**：${target.bookName} ${target.chapter}（${page}）`,
         `**${zh ? '位置' : 'Section'}**：${target.section}`,
-        `**${zh ? '解经状态' : 'Status'}**：${target.status === 'reviewed' ? (zh ? '已审核' : 'Reviewed') : zh ? 'AI 草稿' : 'AI draft'}`,
         ...(target.quote ? ['', `> ${clip(target.quote)}`] : []),
         '',
         `### ${zh ? '哪里有问题？' : 'What is wrong?'}`,

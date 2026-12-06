@@ -1,10 +1,9 @@
 /**
- * 查看还有哪些章节没有解经（按优先级排列），或哪些草稿还没审核。
+ * 查看还有哪些章节没有解经（按优先级排列）。
  *
  *   npm run -s commentary:todo                    # 按优先级列出所有缺解经的章节
  *   npm run -s commentary:todo -- gospels         # 只看四福音（目标写法同其他命令：john、pauline、nt……）
  *   npm run -s commentary:todo -- --next 5        # 只输出接下来该写的 5 章，例如 "john:2 john:3 ..."
- *   npm run -s commentary:todo -- --drafts        # 列出已生成、还没审核的草稿
  *
  * 优先级：四福音 → 诗篇、箴言 → 保罗书信 → 创世记、出埃及记 → 其余书卷（按圣经顺序）。
  */
@@ -12,11 +11,9 @@ import { parseArgs } from 'node:util';
 import {
   type BookMeta,
   type ChapterRef,
-  type CommentaryFile,
   PRESETS,
   listCommentaryFiles,
   loadBooks,
-  readJson,
   resolveTargets,
 } from './lib/commentary.ts';
 
@@ -24,7 +21,6 @@ const { values: opts, positionals } = parseArgs({
   allowPositionals: true,
   options: {
     next: { type: 'string' },
-    drafts: { type: 'boolean', default: false },
   },
 });
 
@@ -45,15 +41,8 @@ try {
   process.exit(1);
 }
 
-// 现有解经的状态
-const status = new Map<string, CommentaryFile['status']>();
-for (const f of listCommentaryFiles()) {
-  try {
-    status.set(`${f.bookId}_${f.chapter}`, readJson<CommentaryFile>(f.path).status ?? 'draft');
-  } catch {
-    status.set(`${f.bookId}_${f.chapter}`, 'draft');
-  }
-}
+// 已有解经的章节
+const existing = new Set(listCommentaryFiles().map((f) => `${f.bookId}_${f.chapter}`));
 
 const books = new Map(loadBooks().map((b) => [b.id, b]));
 
@@ -79,7 +68,7 @@ function compact(bookId: string, chapters: number[]): string {
   return parts.join(' ');
 }
 
-const keep = opts.drafts ? (key: string) => status.get(key) === 'draft' : (key: string) => !status.has(key);
+const keep = (key: string) => !existing.has(key);
 
 // --next N：只输出接下来的 N 章，方便脚本或 Copilot 使用
 if (opts.next !== undefined) {
@@ -112,25 +101,21 @@ for (const g of GROUPS) {
     inScope += bookInScope;
     if (!chapters.length) continue;
     groupMissing += chapters.length;
-    const count = opts.drafts ? `${chapters.length} 章待审核` : `缺 ${chapters.length}/${bookInScope} 章`;
+    const count = `缺 ${chapters.length}/${bookInScope} 章`;
     lines.push(`  ${book.nameZh}（${count}）：${compact(id, chapters)}`);
   }
   if (!lines.length) continue;
   total += groupMissing;
-  console.log(`\n【${g.name}】${opts.drafts ? `${groupMissing} 章待审核` : `还缺 ${groupMissing} 章`}`);
+  console.log(`\n【${g.name}】还缺 ${groupMissing} 章`);
   lines.forEach((l) => console.log(l));
 }
 
-if (opts.drafts) {
-  console.log(total ? `\n共 ${total} 章草稿待审核。审核后运行: npm run commentary:review -- <章节> --by 你的名字` : '\n没有待审核的草稿。');
-} else {
-  const done = inScope - total;
-  console.log(
-    total
-      ? `\n范围内共 ${inScope} 章，已有解经 ${done} 章，还缺 ${total} 章。\n接下来该写: ${execNextHint()}`
-      : `\n范围内 ${inScope} 章全部都有解经了！`,
-  );
-}
+const done = inScope - total;
+console.log(
+  total
+    ? `\n范围内共 ${inScope} 章，已有解经 ${done} 章，还缺 ${total} 章。\n接下来该写: ${execNextHint()}`
+    : `\n范围内 ${inScope} 章全部都有解经了！`,
+);
 
 function execNextHint(): string {
   for (const g of GROUPS)

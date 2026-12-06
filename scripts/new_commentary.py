@@ -35,7 +35,6 @@ def generate_template(book_id: str, chapter: int):
     template = {
         "bookId": book_id,
         "chapter": chapter,
-        "status": "draft",
         "title": {
             "zh": f"{name_zh} 第 {chapter} 章：[请在此填写本章精彩标题]",
             "en": f"{name_en} Chapter {chapter}: [Enter Chapter Title Here]"

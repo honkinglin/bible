@@ -1,5 +1,5 @@
 /**
- * 用 Claude 批量生成解经草稿。
+ * 用 Claude 批量生成解经。
  *
  * 用法（在项目根目录运行）:
  *   npm run commentary:generate -- john:3              # 直接生成约翰福音第 3 章
@@ -10,14 +10,12 @@
  * 目标写法: john / john:3 / john:1-5 / gospels / wisdom / pauline / torah / ot / nt / all
  *
  * 选项:
- *   --force               重新生成已有的草稿（已审核的不会被覆盖）
- *   --overwrite-reviewed  连已审核的也覆盖（慎用）
+ *   --force               重新生成已有解经的章节
  *   --model <id>          默认 claude-opus-5-5
  *   --effort <level>      low | medium | high | xhigh | max，默认 high
  *   --concurrency <n>     直接生成时的并发数，默认 2
  *
  * 凭据: 先运行 `ant auth login`，或设置 ANTHROPIC_API_KEY 环境变量。
- * 生成的文件状态为 draft，经人工审核后用 `npm run commentary:review` 标记为 reviewed。
  */
 import Anthropic from '@anthropic-ai/sdk';
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod';
@@ -52,7 +50,6 @@ const { values: opts, positionals } = parseArgs({
     batch: { type: 'boolean', default: false },
     collect: { type: 'boolean', default: false },
     force: { type: 'boolean', default: false },
-    'overwrite-reviewed': { type: 'boolean', default: false },
     model: { type: 'string', default: 'claude-opus-5-5' },
     effort: { type: 'string', default: 'high' },
     concurrency: { type: 'string', default: '2' },
@@ -105,7 +102,6 @@ function buildFile(ref: ChapterRef, text: string, servedBy: string) {
   const file: CommentaryFile = {
     bookId: ref.bookId,
     chapter: ref.chapter,
-    status: 'draft',
     generatedBy: { model: servedBy, date: new Date().toLocaleDateString('sv-SE'), guidelines: GUIDELINES_HASH },
     ...content,
   };
@@ -144,16 +140,12 @@ function selectChapters(): ChapterRef[] {
   }
   const all = resolveTargets(positionals);
   const selected: ChapterRef[] = [];
-  let skippedDraft = 0;
-  let skippedReviewed = 0;
+  let skipped = 0;
   for (const ref of all) {
-    const existing = readCommentary(ref.bookId, ref.chapter);
-    if (existing?.status === 'reviewed' && !opts['overwrite-reviewed']) skippedReviewed++;
-    else if (existing && !opts.force && !opts['overwrite-reviewed']) skippedDraft++;
+    if (readCommentary(ref.bookId, ref.chapter) && !opts.force) skipped++;
     else selected.push(ref);
   }
-  if (skippedDraft) console.log(`跳过 ${skippedDraft} 章已有草稿（加 --force 重新生成）`);
-  if (skippedReviewed) console.log(`跳过 ${skippedReviewed} 章已审核的解经`);
+  if (skipped) console.log(`跳过 ${skipped} 章已有解经（加 --force 重新生成）`);
   return selected;
 }
 
@@ -279,11 +271,7 @@ async function collectBatches(client: Anthropic) {
       } else {
         try {
           const { file, validation } = buildFile(ref, textOf(r.message), r.message.model);
-          const existing = readCommentary(ref.bookId, ref.chapter);
-          outcome =
-            existing?.status === 'reviewed'
-              ? { ref, ok: false, message: '该章在等待期间已被审核，未覆盖' }
-              : saveFile(ref, file, validation.warnings, validation.errors);
+          outcome = saveFile(ref, file, validation.warnings, validation.errors);
         } catch (e) {
           outcome = { ref, ok: false, message: `输出无法解析: ${(e as Error).message}` };
         }
