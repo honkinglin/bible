@@ -1,0 +1,196 @@
+{
+  "bookId": "matthew",
+  "chapter": 2,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 2 章：外邦博士寻访王",
+    "en": "Matthew 2: Foreign Seekers and a Threatened King"
+  },
+  "subtitle": {
+    "zh": "远方的博士千里来拜，本地的王和城却心里不安。",
+    "en": "Distant Magi travel far to worship, while the king and the city at the center of the story are troubled."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章接着第 1 章的降生，讲述耶稣出生后不久的几件事。当时犹太的王是希律，通常认为他在公元前 4 年左右去世，他以多疑和残暴闻名。几位从东方来的博士看见星，来耶路撒冷寻找「犹太人之王」；希律听了很不安，却也从祭司和文士口中得知，弥赛亚要生在伯利恒。博士找到孩子，献上礼物，又被警告不要回去见希律。约瑟随即带家人逃往埃及，希律则下令杀害伯利恒的男孩。希律死后，一家人回到以色列，住在加利利的拿撒勒。马太借此一再指出，这些事都与旧约的话相呼应。",
+    "en": "This chapter follows the birth in chapter 1 and tells of events soon after Jesus was born. The king of Judea was Herod, who is generally thought to have died around 4 BC and was known for suspicion and brutality. Magi from the east saw a star and came to Jerusalem looking for the king of the Jews. Herod was alarmed, yet learned from the chief priests and scribes that the Messiah was to be born in Bethlehem. The Magi found the child, offered gifts, and were warned in a dream not to return to Herod. Joseph then took his family to Egypt, while Herod ordered the killing of the boys of Bethlehem. After Herod's death the family returned and settled in Nazareth in Galilee. Throughout, Matthew points to echoes of the Old Testament."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这些「博士」是谁？有三位吗？",
+        "en": "Who were the Magi, and were there three of them?"
+      },
+      "answer": {
+        "zh": "「博士」在希腊文是 magoi，指研究星象和解梦的学者，来自「东方」，具体地点经文没有说明，常见的推测有巴比伦或波斯一带。经文没有说他们是三位，也没有说他们是王。「三」这个数字，是后来根据三样礼物（黄金、乳香、没药）推想出来的。经文只说他们看见星，来拜「犹太人之王」（2:1-2, 11）。这些细节若没有把握，最稳妥的是只照经文所说来读。",
+        "en": "\"Magi\" translates the Greek magoi, scholars who studied the stars and dreams, who came from \"the east.\" The text does not say where; Babylon or Persia are common guesses. Matthew never says there were three of them, nor that they were kings. The number three was inferred later from the three gifts of gold, frankincense and myrrh. The text says only that they saw his star and came to worship the king of the Jews (2:1-2, 11). Where details are uncertain, the safest course is to read just what the text says."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        11
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misconception"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "那颗星是什么？",
+        "en": "What was the star?"
+      },
+      "answer": {
+        "zh": "经文只说博士「在东方看见他的星」，后来它「在他们前头行，直行到小孩子的地方，就在上头停住了」（2:2, 9）。星到底是什么，历来有几种看法：有人认为是神迹性的特别征兆；有人试图用天文现象（如行星会合、彗星）来解释。这些推测都无法确定，因为经文本身没有给出更多细节。可以肯定的是，马太强调的重点不是天文，而是这位王的诞生连远方的外邦人都被吸引了来。",
+        "en": "The text says only that the Magi saw \"his star in the east,\" and later that it \"went ahead of them until it stood over the place where the Child was\" (2:2, 9). Readers have held several views: some see a miraculous sign; others try to match it to astronomical events such as planetary conjunctions or a comet. None of these can be confirmed, because the text gives little more detail. What is clear is that Matthew's concern is not astronomy but the fact that this king's birth drew foreigners from far away."
+      },
+      "relatedVerses": [
+        2,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么祭司和文士知道基督生在哪里，自己却没有去？",
+        "en": "Why did the priests and scribes know where the Christ would be born, yet not go themselves?"
+      },
+      "answer": {
+        "zh": "祭司长和文士立刻引用了弥迦书 5:2，指出弥赛亚要生在伯利恒（2:4-6），说明他们熟悉经文。但马太没有写他们动身去看。这里有一个刺眼的对比：外邦人远道而来，宗教领袖却近在咫尺而无动于衷；希律更是心里不安，并想除灭他。经文没有说明祭司的动机，我们不必揣测。这提醒我们：熟悉圣经的知识，并不等于愿意回应圣经所指向的那一位。",
+        "en": "The chief priests and scribes at once quote Micah 5:2 to show the Messiah would be born in Bethlehem (2:4-6), so they clearly knew their Scriptures. Yet Matthew never says they went to look. The contrast is sharp: foreigners travel a great distance while religious leaders a few miles away do nothing, and Herod is disturbed and plots against the child. The text does not give the priests' motives, so we should not guess. It reminds us that knowing the Bible well is not the same as responding to the one it points to."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Application"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "希律杀害婴孩的事，为什么这么沉重？神为什么容许？",
+        "en": "Why does Herod's killing of the children weigh so heavily, and why did God allow it?"
+      },
+      "answer": {
+        "zh": "这是本章最让人难受的部分（2:16）。马太没有淡化，反而引用耶利米书 31:15，写到拉结为儿女哭泣、不肯受安慰（2:17-18）。他承认悲剧的真实，也不给出轻易的答案。经文没有解释神为什么容许，这确实是信徒会挣扎的问题。但这里能看见：弥赛亚一出生就进入了人间的苦难与暴力之中，他后来也要在王的敌意下走上十字架。神没有站在苦难之外。",
+        "en": "This is the hardest part of the chapter (2:16). Matthew does not soften it; instead he quotes Jeremiah 31:15 and pictures Rachel weeping for her children and refusing to be comforted (2:17-18). He admits the tragedy is real and offers no easy answer. The text does not explain why God allowed it, and believers do struggle with that question. What we can see is that the Messiah entered a world of human violence from his first days, and later he would go to the cross under the hostility of rulers. God does not stand outside suffering."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        11
+      ],
+      "title": {
+        "zh": "来拜他",
+        "en": "Come to worship him"
+      },
+      "note": {
+        "zh": "博士说「特来拜他」，进了房子便俯伏敬拜，献上黄金、乳香、没药。外邦人在这里先于以色列的领袖认出这位王，预示福音将向万国开放。",
+        "en": "The Magi say they have come to worship him, and when they arrive they fall down and offer gold, frankincense and myrrh. Gentiles recognize the King before Israel's leaders do, foreshadowing a gospel open to all nations."
+      },
+      "badge": {
+        "zh": "敬拜",
+        "en": "Worship"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "伯利恒的应许",
+        "en": "The promise of Bethlehem"
+      },
+      "note": {
+        "zh": "弥赛亚出生的地点，在旧约里早有预告（弥迦书 5:2）。这显示耶稣的出生不是偶然，而是在神的计划之内，同时他还被称为「牧养我以色列民」的君王。",
+        "en": "The place of the Messiah's birth had been foretold in the Old Testament (Micah 5:2). His birth is no accident but part of God's plan, and he is described as a ruler who will shepherd God's people Israel."
+      },
+      "badge": {
+        "zh": "预言",
+        "en": "Prophecy"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "从埃及召出我的儿子",
+        "en": "Out of Egypt I called my Son"
+      },
+      "note": {
+        "zh": "马太引用何西阿书 11:1。那处原本说的是以色列出埃及。马太把耶稣看作以色列历史的重演和完成：他也进入埃及，又被召出来。这是新约作者常见的读经方式。",
+        "en": "Matthew quotes Hosea 11:1, which originally spoke of Israel's exodus. He presents Jesus as retracing and fulfilling Israel's story: he too goes down to Egypt and is called out. This is a common way New Testament writers read the Old Testament."
+      },
+      "badge": {
+        "zh": "应验",
+        "en": "Fulfilled"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "希律王",
+      "note": {
+        "zh": "指大希律，由罗马人立为犹太王，通常认为他在公元前 4 年左右去世，以大兴土木，也以多疑残暴闻名。",
+        "en": "This is Herod the Great, appointed king of Judea by the Romans. He is generally thought to have died around 4 BC, and was known for his building projects as well as his suspicion and cruelty."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "乳香",
+      "note": {
+        "zh": "乳香和没药都是珍贵的树脂香料，常用于敬拜和丧葬。黄金、乳香、没药是贵重的礼物，这些礼物的象征意义，是后人的解释。",
+        "en": "Frankincense and myrrh are precious aromatic resins, used in worship and burial. All three gifts were costly; any symbolic meaning given to each is a later interpretation, not stated in the text."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "拿撒勒人",
+      "note": {
+        "zh": "马太引用的这句话在旧约里找不到完全相同的原文，解经家有几种解释，例如与「枝子」一词的联系，或指被人轻看的身份。",
+        "en": "No Old Testament text matches this exact wording. Interpreters have suggested several explanations, such as a link to the Hebrew word for \"branch\" or the idea of a despised origin."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "博士带着问题出发，愿意走很远的路，只为找到那位王。我们读经的时候，也可以带着这样的心：不是只想多知道一些，而是想真正遇见他。今天，我们不妨给自己留一点安静的时间，认真地去「寻访」。",
+    "en": "The Magi set out with a question and were willing to travel a long way just to find the King. We can read Scripture with that same heart, not only to know more but to actually meet him. Today we might set aside a quiet stretch of time and go looking for him in earnest."
+  }
+}

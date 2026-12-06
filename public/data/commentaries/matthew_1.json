@@ -1,0 +1,191 @@
+{
+  "bookId": "matthew",
+  "chapter": 1,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 1 章：家谱里的应许",
+    "en": "Matthew 1: A Promise Written in a Family Tree"
+  },
+  "subtitle": {
+    "zh": "一串陌生的名字，其实是在宣告：神等待已久的王终于来了。",
+    "en": "A list of strange names announces that God's long-awaited King has finally arrived."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "马太福音是新约的第一卷书，传统上认为作者是税吏出身的门徒马太，主要写给熟悉旧约的犹太读者。它一开头就是一份家谱，目的是回答一个问题：耶稣是谁？答案是「亚伯拉罕的后裔，大卫的子孙」，也就是旧约应许的那位王和祝福万国的那一位。家谱之后，马太讲了耶稣降生的经过：马利亚未婚而孕，约瑟在困惑中得到天使的指引，决定接纳她。本章两次点出「耶稣」这个名字的意思，一次是「要将自己的百姓从罪恶里救出来」，一次是「以马内利」，神与我们同在。",
+    "en": "Matthew opens the New Testament, and tradition ascribes it to the apostle Matthew, a former tax collector, writing mainly for readers who knew the Old Testament well. It begins not with a story but with a genealogy, because it is answering one question: who is Jesus? The answer is that he is the son of David and the son of Abraham, the promised King and the one through whom the nations are blessed. After the list, Matthew tells how Jesus was born: Mary is found with child by the Holy Spirit, and Joseph, troubled and uncertain, is guided by an angel to take her as his wife. The chapter gives two meanings of the name: Jesus, who will save his people from their sins, and Immanuel, God with us."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么新约要以一长串家谱开头？",
+        "en": "Why does the New Testament begin with a long genealogy?"
+      },
+      "answer": {
+        "zh": "在古代，家谱是证明身份的方式。马太用它宣告：耶稣是「大卫的子孙」和「亚伯拉罕的后裔」（1:1）。神曾应许亚伯拉罕，万国都要因他得福（创世记 12:3）；又应许大卫，他的国度要永远坚立（撒母耳记下 7:12-13）。家谱把这两个应许连在一起，说明耶稣的出现不是突然的，而是神在历史中一路的信实。对犹太读者来说，这是最有力的开场白。第 17 节把名单分成三个十四代，这很可能是一种方便记忆的整理方式，并不表示每一代都被列全了。",
+        "en": "In the ancient world a genealogy was how one proved identity. Matthew uses it to announce that Jesus is the son of David and the son of Abraham (1:1). God had promised Abraham that all nations would be blessed through him (Genesis 12:3), and promised David that his kingdom would be established forever (2 Samuel 7:12-13). The genealogy ties those two promises together, showing that Jesus does not appear out of nowhere but arrives at the end of God's long faithfulness. Verse 17 arranges the names in three sets of fourteen, which is most likely a memory-friendly way of organizing the list, not a claim that every generation is named."
+      },
+      "relatedVerses": [
+        1,
+        17
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "家谱里为什么出现了几位女性？她们有什么特别？",
+        "en": "Why does the genealogy include several women, and what is notable about them?"
+      },
+      "answer": {
+        "zh": "古代家谱通常只列男性，马太却特意写了他玛、喇合、路得和「乌利亚的妻子」（1:3, 5, 6）。她们的故事各有不堪或意外之处：他玛的事记在创世记 38 章；喇合曾是耶利哥的妓女（约书亚记 2 章）；路得是摩押人，不是以色列人；大卫则对乌利亚的妻子犯了大罪（撒母耳记下 11 章）。许多解经家认为，这是在暗示：弥赛亚的家族并不完美，神的恩典也越过种族与过犯。至于马太为什么选这几位，经文没有明说，这只是常见的解释。",
+        "en": "Ancient genealogies normally listed only men, yet Matthew deliberately names Tamar, Rahab, Ruth and \"Uriah's wife\" (1:3, 5, 6). Each story has something shocking or unexpected: Tamar's is told in Genesis 38; Rahab was a prostitute in Jericho (Joshua 2); Ruth was a Moabite, not an Israelite; and David sinned gravely against Uriah's wife (2 Samuel 11). Many interpreters think Matthew is hinting that the Messiah's family line was far from spotless, and that God's grace crosses ethnic lines and covers sin. Matthew does not say why he chose these women, so this remains a widely held explanation rather than something the text states."
+      },
+      "relatedVerses": [
+        3,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「童女怀孕」是什么意思？约瑟为什么想暗暗休掉马利亚？",
+        "en": "What does the virgin conception mean, and why did Joseph plan to divorce Mary quietly?"
+      },
+      "answer": {
+        "zh": "马太说，马利亚「还没有迎娶，就从圣灵怀了孕」（1:18），基督教历来把它理解为：耶稣的降生是神的作为，不是人的结果，这也呼应了他既是神又是人。当时的「许配」在法律上已有婚约的约束，解除需要休书，所以经文说约瑟想「休」她（1:19）。他是「义人」，既不愿违背律法，又不愿公开羞辱她，所以选择暗暗处理。这说明他的义里有怜悯。天使的话使他明白这不是背叛，他便顺服了（1:24）。",
+        "en": "Matthew says Mary was found with child through the Holy Spirit before she and Joseph came together (1:18). Christians have long read this as meaning Jesus' birth was God's own act rather than a human achievement, which fits the confession that he is both God and man. In that culture a betrothal was legally binding, and ending it required a formal divorce, which is why Joseph resolves to divorce her (1:19). Being a righteous man, he would neither ignore the law nor shame Mary publicly, so he chose a quiet course. His righteousness is tempered with mercy. When the angel explains, he understands that this is no betrayal and obeys (1:24)."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        24
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「应验先知的话」是指什么？以赛亚书的预言怎样应在耶稣身上？",
+        "en": "What does it mean that this \"fulfilled\" the prophet's words?"
+      },
+      "answer": {
+        "zh": "马太在 1:23 引用的是以赛亚书 7:14。那处经文原本是对犹大王亚哈斯说的，有一个当时的征兆，而马太认为它在耶稣身上得到了更完整的成就。新约作者常用「应验」表示：旧约的盼望和模式，在基督身上达到了顶点。这一点上，解经家有不同的细致解释，有人强调预言本身的双重性，有人强调主题与模式的应验，但都同意马太要读者看到：耶稣就是「以马内利」，也就是「神与我们同在」。",
+        "en": "In 1:23 Matthew quotes Isaiah 7:14. In its original setting that word was spoken to King Ahaz as a sign in his own day, and Matthew sees it reaching fuller realization in Jesus. New Testament writers often use \"fulfill\" to mean that an Old Testament hope or pattern comes to its climax in Christ. Interpreters explain the mechanics in different ways, some stressing a double fulfillment within the prophecy itself and others stressing fulfillment of a theme or pattern, yet all agree on Matthew's point: Jesus is Immanuel, \"God with us.\""
+      },
+      "relatedVerses": [
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misconception"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "耶稣基督的家谱",
+        "en": "The genealogy of Jesus Christ"
+      },
+      "note": {
+        "zh": "这一节是全书的钥匙。「基督」就是受膏者，也就是弥赛亚；「大卫的子孙」指王的身份；「亚伯拉罕的后裔」指向万国得福的应许。马太一开口，就把耶稣放在整部旧约的故事线上。",
+        "en": "This verse is the key to the whole book. \"Christ\" means the Anointed One, the Messiah; \"son of David\" speaks of kingship; \"son of Abraham\" points to the promise that all nations would be blessed. In one line Matthew places Jesus on the storyline of the entire Old Testament."
+      },
+      "badge": {
+        "zh": "核心",
+        "en": "Key"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        20,
+        21
+      ],
+      "title": {
+        "zh": "不要怕，因他要救百姓脱离罪",
+        "en": "Do not be afraid: he will save his people from their sins"
+      },
+      "note": {
+        "zh": "天使对约瑟说「不要怕」，并解释了孩子的使命：他要将自己的百姓从罪恶里救出来。耶稣降生的目的，首先不是改善环境，而是解决人最深的问题，也就是罪。",
+        "en": "The angel tells Joseph not to be afraid and explains the child's mission: he will save his people from their sins. Jesus did not come first to improve circumstances but to deal with humanity's deepest problem, sin."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        23
+      ],
+      "title": {
+        "zh": "以马内利：神与我们同在",
+        "en": "Immanuel: God with us"
+      },
+      "note": {
+        "zh": "「神与我们同在」是本书的主题之一。马太福音在结尾处，耶稣也说「我就常与你们同在，直到世界的末了」（马太福音 28:20），首尾呼应。",
+        "en": "\"God with us\" is one of the book's great themes. At its close Jesus says, \"I am with you always, to the very end of the age\" (Matthew 28:20), so the Gospel is framed by this promise at both ends."
+      },
+      "badge": {
+        "zh": "主题",
+        "en": "Theme"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "基督",
+      "note": {
+        "zh": "「基督」是希腊文 Christos 的音译，意思是「受膏者」，对应希伯来文的「弥赛亚」。它在这里是头衔，不是耶稣的姓。",
+        "en": "\"Christ\" translates the Greek Christos, meaning \"Anointed One,\" the equivalent of the Hebrew \"Messiah.\" Here it is a title, not Jesus' surname."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "乌利亚的妻子",
+      "note": {
+        "zh": "指拔示巴，马太没有直接写她的名字。大卫与她的事记在撒母耳记下 11 章。所罗门是他们后来所生的儿子。",
+        "en": "This refers to Bathsheba, whom Matthew does not name. Her story with David is told in 2 Samuel 11. Solomon was a son born to them afterward."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "耶稣",
+      "note": {
+        "zh": "「耶稣」是希腊文对希伯来名字 Yeshua（约书亚）的写法，意思与「耶和华拯救」相关，所以天使说他要拯救自己的百姓。",
+        "en": "\"Jesus\" is the Greek form of the Hebrew name Yeshua (Joshua), which is connected with \"the Lord saves,\" which is why the angel ties the name to saving his people."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "约瑟在最混乱的时候，没有急着为自己辩护，而是先怀着怜悯，再安静地听神的指引。当我们遇到想不通的事，也可以像他一样，不急着下结论，先把心安静下来。因为「神与我们同在」，我们不必独自摸索。",
+    "en": "In the most confusing moment of his life, Joseph did not rush to defend himself. He chose mercy first and then listened for God's direction. When something in our own life makes no sense, we can slow down as he did and hold off on conclusions. Because God is with us, we do not have to feel our way alone."
+  }
+}

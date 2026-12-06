@@ -1,0 +1,192 @@
+{
+  "bookId": "matthew",
+  "chapter": 3,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马太福音 第 3 章：旷野的呼声与天上的声音",
+    "en": "Matthew 3: A Voice in the Wilderness, a Voice from Heaven"
+  },
+  "subtitle": {
+    "zh": "施洗约翰呼召人悔改，耶稣受洗时，天父亲自宣告他是爱子。",
+    "en": "John calls the people to repent, and at Jesus' baptism the Father himself declares him his beloved Son."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "经过前两章，耶稣的童年一笔带过，马太直接跳到他成年、开始公开事奉的时候。施洗约翰在犹太旷野传道，呼召人「悔改」，因为「天国近了」。他穿骆驼毛衣服，吃蝗虫和野蜜，很像旧约的先知。许多人到约旦河认罪受洗，连法利赛人和撒都该人也来了，约翰却严厉地警告他们，光有血统和宗教身份是不够的。随后，耶稣从加利利来受洗，约翰一度推辞。耶稣出水时，天开了，圣灵如鸽子降下，天上有声音宣告：「这是我的爱子，我所喜悦的。」这是耶稣公开事奉的起点。",
+    "en": "After the first two chapters, which touch on Jesus' infancy, Matthew leaps ahead to the time he is grown and about to begin his public work. John the Baptist is preaching in the Judean wilderness, calling people to repent because the kingdom of heaven is near. With his camel-hair clothing and diet of locusts and wild honey, he looks very much like an Old Testament prophet. Crowds come to the Jordan to confess their sins and be baptized, including Pharisees and Sadducees, whom John sternly warns that ancestry and religious standing are not enough. Then Jesus comes from Galilee to be baptized, and John at first objects. As Jesus comes up from the water, heaven opens, the Spirit descends like a dove, and a voice declares, \"This is My beloved Son, in whom I am well pleased.\" His public ministry begins here."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「悔改」是什么意思？",
+        "en": "What does \"repent\" mean?"
+      },
+      "answer": {
+        "zh": "「悔改」在希腊文是 metanoia，字面带有「心思改变」的意思，不只是感到难过，而是转向，生活方向也随之改变。所以约翰接着说：「你们要结出果子来，与悔改的心相称」（3:8）。他要求的是行动上的改变，而不只是口头承认。「天国近了」（3:2）说明悔改的缘由：神的王权即将以新的方式临到，人需要预备自己迎接。「天国」在马太福音中常用来指神的统治，这是犹太读者常用的敬畏式说法。",
+        "en": "The Greek word is metanoia, which carries the sense of a change of mind, and not just feeling sorry: it is a turning, and life's direction changes with it. That is why John goes on to say, \"Produce fruit, then, in keeping with repentance\" (3:8). He asks for changed lives, not only words of confession. \"The kingdom of heaven is near\" (3:2) gives the reason: God's reign is about to arrive in a new way, and people need to prepare. \"Kingdom of heaven\" is Matthew's usual phrase for God's rule, using a reverent wording familiar to Jewish readers."
+      },
+      "relatedVerses": [
+        2,
+        8
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Word Meaning"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "约翰为什么对法利赛人和撒都该人那么严厉？",
+        "en": "Why was John so harsh with the Pharisees and Sadducees?"
+      },
+      "answer": {
+        "zh": "约翰称他们为「毒蛇的种类」，问是谁指示他们逃避「将来的愤怒」（3:7）。他最担心的是一种错觉：「有亚伯拉罕为我们的祖宗」（3:9），以为凭着祖先和宗教身份就足够了。约翰说，神能从石头中兴起亚伯拉罕的子孙，也就是说，血统不能代替悔改。他用「斧子放在树根上」（3:10）来表示审判已经迫近。这并不是说所有法利赛人和撒都该人都一样，他是针对那种自以为无需悔改的态度。",
+        "en": "John calls them a \"brood of vipers\" and asks who warned them to flee \"the coming wrath\" (3:7). His chief concern is the illusion in \"We have Abraham as our father\" (3:9), the belief that ancestry and religious standing were enough. John says God can raise up children for Abraham from stones, so descent cannot replace repentance. The \"axe at the root of the trees\" (3:10) shows judgment is close at hand. He is not claiming every Pharisee and Sadducee was the same; he is confronting an attitude that thinks it has no need to repent."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misconception"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣没有罪，为什么还要受悔改的洗？",
+        "en": "Why was Jesus baptized if he had no sin to repent of?"
+      },
+      "answer": {
+        "zh": "约翰自己也有这个疑问：「我当受你的洗，你反倒上我这里来吗？」（3:14）耶稣的回答是：「我们理当这样尽诸般的义」（3:15）。这句话的含义，解经家有不同的看法，常见的理解是：耶稣借此与要被拯救的百姓站在一起，并顺服父神的安排，开始他的使命。这并不是他需要悔改，而是他愿意与人同在。至于这句话更细的意思，经文没有展开，需要谨慎对待。",
+        "en": "John himself raised this very question: \"I need to be baptized by You, and do You come to me?\" (3:14). Jesus answers that it is fitting \"to fulfill all righteousness in this way\" (3:15). Interpreters understand this somewhat differently, but a common reading is that Jesus stands with the people he came to save and submits to the Father's plan as he begins his mission. It does not mean he needed to repent; it shows he was willing to be with us. The text does not spell out the phrase any further, so we should hold the details loosely."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「圣灵与火的洗」是什么意思？",
+        "en": "What is a baptism \"with the Holy Spirit and with fire\"?"
+      },
+      "answer": {
+        "zh": "约翰说自己是用水施洗，而「在我以后来的」那一位，要用「圣灵与火」施洗（3:11）。接着他描述簸麦子：麦子收进仓，糠用不灭的火烧尽（3:12）。这里的「火」，解经家有不同理解：有人认为指洁净和炼净，有人认为指审判，有人认为两层意思兼有。无论如何，约翰要表达的是：那位来者的使命，比他自己的更大，而且要把人分开。",
+        "en": "John says he baptizes with water, but the one coming after him will baptize \"with the Holy Spirit and with fire\" (3:11). He then pictures winnowing: wheat gathered into the barn, chaff burned with unquenchable fire (3:12). Interpreters differ on what the fire means: some take it as cleansing and refining, some as judgment, and some as both. In any case John's point is that the coming one has a far greater mission than his own, and that his work will sort people out."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Word Meaning"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "预备主的道",
+        "en": "Prepare the way of the Lord"
+      },
+      "note": {
+        "zh": "马太引用以赛亚书 40:3，说约翰就是旷野中呼喊的声音。他的使命不是自己成为中心，而是替另一位铺路，为那位要来的主预备人心。",
+        "en": "Matthew quotes Isaiah 40:3 to say that John is the voice crying in the wilderness. His role is not to be the center but to pave the way for another, preparing hearts for the Lord who is coming."
+      },
+      "badge": {
+        "zh": "预备",
+        "en": "Preparation"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        16,
+        17
+      ],
+      "title": {
+        "zh": "这是我的爱子",
+        "en": "This is my beloved Son"
+      },
+      "note": {
+        "zh": "圣子在水中、圣灵如鸽子降下、圣父从天上说话，三位同时出现。天父宣告耶稣的身份，并表明喜悦。这也是教会后来理解三位一体的重要经文之一。",
+        "en": "The Son stands in the water, the Spirit descends like a dove, and the Father speaks from heaven, so all three persons appear together. The Father declares Jesus' identity and his delight in him, and this passage later became one of the key texts in the church's understanding of the Trinity."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "与悔改相称的果子",
+        "en": "Fruit in keeping with repentance"
+      },
+      "note": {
+        "zh": "真正的悔改要在生活里结出果子。约翰提醒人，不要拿祖先或宗教身份当作依靠，这对每个时代的人都是提醒。",
+        "en": "Real repentance bears fruit in how we live. John warns people not to rest on their ancestors or religious identity, and that warning applies in every age."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "蝗虫",
+      "note": {
+        "zh": "蝗虫在摩西律法中属于可以吃的洁净昆虫（利未记 11:22），是旷野里常见的食物，与野蜜一起显出约翰简朴的生活。",
+        "en": "Locusts were among the insects permitted as food under the law (Leviticus 11:22), and were a common wilderness food. With wild honey they show the simplicity of John's life."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "受洗",
+      "note": {
+        "zh": "「受洗」的希腊文原意有「浸入水中」的意思。约翰的洗与悔改、认罪连在一起，表示人愿意转向神。",
+        "en": "The Greek word for baptize carries the sense of immersing in water. John's baptism was bound up with repentance and confession, signifying a person's willingness to turn to God."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "提鞋",
+      "note": {
+        "zh": "替人拿鞋是奴仆做的卑微工作。约翰用这个说法表示，他连做那位来者的奴仆都不配。",
+        "en": "Carrying a person's sandals was menial servant's work. John uses it to say he is not even worthy to be the servant of the one who is coming."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "约翰让路给耶稣，也提醒我们不要把信仰当成一种身份标签，而要看生活是否真正转向神。我们不妨问问自己，最近有没有哪一件事，是需要认真回转的？不必急着自责，带着坦诚，把它交给神。",
+    "en": "John steps aside so that Jesus can be seen, and he also warns us not to treat faith as a mere label but to ask whether our lives are truly turning toward God. We might ask ourselves whether there is something lately that needs a real turn. There is no need for harsh self-reproach; we can bring it honestly to God."
+  }
+}
