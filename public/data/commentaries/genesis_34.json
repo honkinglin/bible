@@ -1,0 +1,136 @@
+{
+  "bookId": "genesis",
+  "chapter": 34,
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 34 章：底拿事件与示剑的屠城",
+    "en": "Genesis 34: Dinah and the Massacre at Shechem"
+  },
+  "subtitle": {
+    "zh": "底拿被示剑玷污；雅各的儿子们以割礼为计，趁人疼痛时杀尽示剑城的男丁。",
+    "en": "Dinah is violated by Shechem; Jacob's sons use circumcision as a ruse and slaughter the men of the city while they are in pain."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "利亚所生的女儿底拿出去看那地的女子，希未人哈抹的儿子示剑看见她，就抓住她与她同寝，玷辱了她。示剑的心恋慕底拿，对父亲说要娶她。雅各听见时，他的儿子们在田野里，回来后又忿怒又愁烦。哈抹来提亲，要两家通婚，一同居住。雅各的儿子们用诡诈回答，说除非他们都受割礼，才可以答应。哈抹与示剑说服城里的男子受割礼。第三天，众人正在疼痛，西缅和利未拿刀进城，杀了所有男丁，包括哈抹和示剑，带走底拿。其他儿子洗劫了城。雅各责备他们给他招来祸患，他们回答：「他岂可待我们的妹子如同妓女吗？」",
+    "en": "Dinah, Leah's daughter, goes out to visit the women of the land, and Shechem son of Hamor the Hivite seizes and violates her. His soul is drawn to her and he asks his father to get her for his wife. Jacob hears while his sons are in the field; they return grieved and furious. Hamor proposes intermarriage and living together. The sons answer deceitfully: only if every male is circumcised. Hamor and Shechem persuade the town. On the third day, while they are in pain, Simeon and Levi enter the city with swords and kill all the males, including Hamor and Shechem, and take Dinah out. The other sons plunder the city. Jacob rebukes them for bringing trouble; they reply, 'Should he have treated our sister like a prostitute?'"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章要我们怎样看待暴行与报复？",
+        "en": "How does this chapter want us to view the violence and revenge?"
+      },
+      "answer": {
+        "zh": "经文叙述示剑的侵犯是错误的（34:7），但西缅和利未的欺骗与屠杀远超出应有的惩罚。雅各在临终时谴责他们的忿怒残忍（创世记 49:5-7）。这一章呈现了暴力的连锁反应，没有称赞他们的行动。",
+        "en": "The text treats Shechem's assault as wrong (34:7), but Simeon and Levi's deceit and slaughter go far beyond proportionate justice. Jacob condemns their anger as cruel on his deathbed (Genesis 49:5-7). The chapter shows the chain of violence without praising their act."
+      },
+      "relatedVerses": [
+        7,
+        25,
+        30
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "割礼在这里被怎样利用？",
+        "en": "How is circumcision used here?"
+      },
+      "answer": {
+        "zh": "割礼本是神与亚伯拉罕立约的记号（创世记 17 章），这里却被当作诡计的工具（34:13-17）。这显示圣礼被当作手段的危险，也提示读者：外在的记号如果没有对神的信靠，就会被扭曲。",
+        "en": "Circumcision, the covenant sign given to Abraham (Genesis 17), is here used as a tool of trickery (34:13-17). It shows the danger of turning a sacred sign into a means, and that outward signs without trust in God can be twisted."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "雅各在这件事上的角色是什么？",
+        "en": "What is Jacob's role in this episode?"
+      },
+      "answer": {
+        "zh": "雅各听说女儿被玷污，却保持沉默，等儿子们回来（34:5）。事后他只担心自己的名声和安全（34:30），没有表现出对底拿的关怀，也没有对神发出祷告。这反映了他当时的软弱。",
+        "en": "Jacob hears of Dinah's violation and keeps silent until his sons return (34:5). Afterward he worries only about his reputation and safety (34:30), showing no care for Dinah and no prayer to God. It reflects his weakness at that time."
+      },
+      "relatedVerses": [
+        5,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "在以色列中做了丑事",
+        "en": "A Disgraceful Thing in Israel"
+      },
+      "note": {
+        "zh": "经文对示剑行为的评价。",
+        "en": "The text's verdict on Shechem's act."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        25
+      ],
+      "title": {
+        "zh": "第三天",
+        "en": "On the Third Day"
+      },
+      "note": {
+        "zh": "利用割礼的疼痛行凶。",
+        "en": "Attacking while the circumcised are in pain."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "玷辱",
+      "note": {
+        "zh": "原文含有强暴之意，经文视为严重的恶行。",
+        "en": "The Hebrew conveys violation; the text treats it as a grave wrong."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "不义的伤害确实需要正视，但以更大的暴力和欺骗来回应，只会扩大伤害。求神赐智慧，以公义和怜悯行事。",
+    "en": "Injustice must be faced, but answering with greater violence and deceit only widens the harm. Ask God for wisdom to act with justice and mercy."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "bookId": "genesis",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 26 章：以撒在基拉耳",
+    "en": "Genesis 26: Isaac in Gerar"
+  },
+  "subtitle": {
+    "zh": "饥荒中神向以撒重申应许；以撒重蹈父亲称妻为妹的覆辙，却蒙福，重挖水井，与亚比米勒立约。",
+    "en": "In famine God renews the promise to Isaac; he repeats his father's 'sister' claim yet prospers, reopens wells, and makes a covenant with Abimelech."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "迦南地又遇饥荒，耶和华向以撒显现，叫他不要下埃及，要住在所指示的地方，应许与他同在、赐福，并把这些地赐给他的后裔，因为亚伯拉罕听从了神的话。以撒住在基拉耳，称利百加为妹妹，后来被亚比米勒发现，亚比米勒警告众人不可侵犯他们。以撒耕种，那年收成百倍，非利士人嫉妒，把亚伯拉罕挖的井填上，又要他离开。以撒重挖父亲的井，几次遇到争竞，最后挖到一口没有人争的井，叫利河伯。耶和华在别是巴向他显现，亚比米勒后来来见他，彼此立誓和好。以扫娶了赫人女子，使以撒和利百加心里愁烦。",
+    "en": "Another famine strikes, and the LORD appears to Isaac: do not go to Egypt, stay in the land; I will be with you and bless you and give these lands to your descendants, because Abraham obeyed. Isaac settles in Gerar and says Rebekah is his sister; Abimelech discovers the truth and warns his people not to touch them. Isaac sows and reaps a hundredfold; the Philistines envy him, stop up Abraham's wells, and ask him to leave. He reopens the wells, endures quarrels, and finally digs one without dispute, Rehoboth. The LORD appears at Beersheba, and Abimelech comes to make a peace oath. Esau marries Hittite wives, bringing grief to Isaac and Rebekah."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以撒与亚伯拉罕的经历为何如此相似？",
+        "en": "Why is Isaac's story so similar to Abraham's?"
+      },
+      "answer": {
+        "zh": "以撒面对饥荒、称妻为妹、与亚比米勒的往来（26:1,7,26），都与父亲的经历相似。圣经编者可能想表明应许在第二代延续，同时也显示软弱会代代重现。但神对他的应许是一样的（26:3-5）。",
+        "en": "Famine, the 'sister' claim, and dealings with Abimelech (26:1, 7, 26) all parallel Abraham's life. The narrator shows the promise continuing into the second generation, and also how weaknesses recur. God's promise to him is the same (26:3-5)."
+      },
+      "relatedVerses": [
+        1,
+        7,
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么神不让以撒下埃及？",
+        "en": "Why does God not let Isaac go to Egypt?"
+      },
+      "answer": {
+        "zh": "饥荒时下埃及是常见选择，亚伯拉罕也曾如此，但神要以撒留在应许之地（26:2-3）。这是要他依靠神，而不是靠表面看起来安全的办法。神同时应许同在与赐福。",
+        "en": "Going to Egypt in famine was common, and Abraham did so, but God tells Isaac to stay in the promised land (26:2-3). He is to rely on God rather than an apparently safer option, with the promise of presence and blessing."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么水井这么重要？",
+        "en": "Why do the wells matter?"
+      },
+      "answer": {
+        "zh": "在干旱地区，水井关系到生存和土地权。非利士人填井（26:15），以撒重挖并面对争竞，他起名埃色、西提拿，最后得到不争的井，叫利河伯，意为「宽阔」（26:20-22）。他以和平回应冲突，神使他在地上宽阔发展。",
+        "en": "In arid land, wells meant survival and land claims. The Philistines fill them in (26:15); Isaac reopens them amid quarrels, naming them Esek and Sitnah, then finds an uncontested one, Rehoboth, 'room' (26:20-22). He answers conflict with peace, and God gives him room to flourish."
+      },
+      "relatedVerses": [
+        15,
+        18,
+        20,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "我必与你同在",
+        "en": "I Will Be with You"
+      },
+      "note": {
+        "zh": "神对以撒的应许。",
+        "en": "God's promise to Isaac."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        22
+      ],
+      "title": {
+        "zh": "利河伯",
+        "en": "Rehoboth"
+      },
+      "note": {
+        "zh": "「耶和华给我们宽阔之地」。",
+        "en": "'The LORD has given us room.'"
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 12,
+      "word": "百倍",
+      "note": {
+        "zh": "丰收的表现，强调这是神的赐福。",
+        "en": "A bumper crop, stressing God's blessing."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "别是巴",
+      "note": {
+        "zh": "与亚伯拉罕所起的名相连（见 21:31），以撒再次确认。",
+        "en": "Connected to Abraham's naming (see 21:31), reconfirmed by Isaac."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "面对争竞，不一定要硬碰硬。以谦让和耐心回应，神常在别处给我们宽阔之地。",
+    "en": "Facing rivalry, we need not fight head on. Respond with patience and yielding; God often gives room elsewhere."
+  }
+}

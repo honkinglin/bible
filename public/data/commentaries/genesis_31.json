@@ -1,0 +1,145 @@
+{
+  "bookId": "genesis",
+  "chapter": 31,
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 31 章：雅各离开拉班",
+    "en": "Genesis 31: Jacob Leaves Laban"
+  },
+  "subtitle": {
+    "zh": "雅各在神的吩咐下带家人逃离；拉结偷了家神，拉班追赶后与雅各在基列立约。",
+    "en": "At God's command Jacob flees with his family; Rachel steals the household gods, and Laban pursues and makes a covenant with Jacob at Gilead."
+  },
+  "readingTime": "11 min",
+  "funOverview": {
+    "zh": "雅各听见拉班的儿子们埋怨他，拉班的脸色也不如从前。耶和华对他说：「你要回你祖你父之地去，我必与你同在。」雅各叫拉结和利亚到田野，说明拉班屡次改变他的工价，神却保护他。姐妹二人也说父亲拿她们当外人，同意跟他走。雅各趁拉班剪羊毛，带着妻儿牲畜逃走，拉结偷了父亲的家神。拉班追赶七日，神在夜间梦中警告他不可难为雅各。拉班搜查帐棚找家神，拉结坐在上面，没有被找到。雅各发怒，数说二十年的辛劳。两人在基列立约，堆石为证，各自回家。",
+    "en": "Jacob hears Laban's sons complaining and sees Laban's attitude has changed. The LORD says, 'Return to the land of your fathers... I will be with you.' Jacob calls Rachel and Leah to the field, explains Laban's cheating and God's protection, and they agree to go, feeling like outsiders to their father. Jacob flees while Laban shears sheep, and Rachel steals the household idols. Laban pursues seven days, but God warns him in a dream not to harm Jacob. Laban searches the tents; Rachel sits on the idols and they are not found. Jacob angrily recounts twenty years of service. They make a covenant at Gilead with a heap of stones and part."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "拉结为什么偷家神？",
+        "en": "Why does Rachel steal the household gods?"
+      },
+      "answer": {
+        "zh": "经文没有说明动机。一种常见的解释是，在古代近东，家神与家产继承权有关，她可能想保证自己应得的权益；也可能带有偶像崇拜的残余。无论怎样，这也表明雅各的家庭信仰仍不纯净。",
+        "en": "The text gives no motive. A common explanation is that in the ancient Near East household gods were tied to inheritance rights, so she may have wanted to secure her share; it may also reflect lingering idolatry. Either way, it shows Jacob's household faith was not yet pure."
+      },
+      "relatedVerses": [
+        19,
+        32,
+        34
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "雅各为什么不告诉拉班就走？",
+        "en": "Why does Jacob leave without telling Laban?"
+      },
+      "answer": {
+        "zh": "雅各怕拉班夺回女儿（31:31）。他离开是出于神的吩咐（31:3），但偷偷逃走使冲突加剧。拉班最终没有伤害他，是因为神在梦中警告了他（31:24,29）。这显示雅各的平安是靠神的保护，而不是自己的计谋。",
+        "en": "Jacob fears Laban will take his daughters by force (31:31). He leaves at God's command (31:3), but fleeing secretly heightens conflict. Laban does not harm him because God warned him in a dream (31:24, 29). Jacob's safety comes from God's protection, not his own schemes."
+      },
+      "relatedVerses": [
+        3,
+        20,
+        24,
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「米斯巴」的誓言是什么意思？",
+        "en": "What does the 'Mizpah' pledge mean?"
+      },
+      "answer": {
+        "zh": "拉班说：「我们彼此离别以后，愿耶和华在你我中间鉴察。」（31:49）这原是双方互不侵犯、善待女儿的誓约，不是后世常见的温情祝福。",
+        "en": "Laban says, 'May the LORD keep watch between you and me when we are absent one from the other' (31:49). It was originally a mutual pledge of non-aggression and good treatment of the daughters, not the warm farewell blessing it later became."
+      },
+      "relatedVerses": [
+        49,
+        50,
+        52
+      ],
+      "tag": {
+        "zh": "字词解释",
+        "en": "Word Study"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "回你祖你父之地去",
+        "en": "Return to the Land of Your Fathers"
+      },
+      "note": {
+        "zh": "神的呼召使雅各动身。",
+        "en": "God's call moves Jacob to act."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        42
+      ],
+      "title": {
+        "zh": "以撒所敬畏的神",
+        "en": "The Fear of Isaac"
+      },
+      "note": {
+        "zh": "雅各把自己的蒙保护归给神。",
+        "en": "Jacob credits God for his protection."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 19,
+      "word": "家神",
+      "note": {
+        "zh": "原文 teraphim，小型家庭偶像，可能与继承权有关。",
+        "en": "Hebrew teraphim, small household idols possibly tied to inheritance."
+      }
+    },
+    {
+      "verse": 47,
+      "word": "迦累得",
+      "note": {
+        "zh": "雅各所起的名字，意为「见证堆」。",
+        "en": "Jacob's name for the place, 'witness heap' (Galeed)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神保护祂的百姓，即使他们的做法并不完美。可以信靠神的保守，同时尽力以诚实待人。",
+    "en": "God protects his people even when their methods are imperfect. Trust his keeping, while striving to treat others honestly."
+  }
+}

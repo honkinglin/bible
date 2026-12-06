@@ -1,0 +1,146 @@
+{
+  "bookId": "genesis",
+  "chapter": 37,
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 37 章：约瑟被卖",
+    "en": "Genesis 37: Joseph Is Sold"
+  },
+  "subtitle": {
+    "zh": "约瑟因父亲偏爱和两个梦，被哥哥们嫉恨，卖给米甸商人，哥哥们用羊血衣欺骗父亲。",
+    "en": "Favored by his father and given two dreams, Joseph is hated by his brothers and sold to traders; they deceive Jacob with a bloodied robe."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "约瑟十七岁，和哥哥们一同牧羊，他把哥哥们的恶行告诉父亲。以色列爱约瑟过于爱他的众子，给他做了一件彩衣，哥哥们就恨他。约瑟做了两个梦，梦见捆麦时哥哥们的麦捆向他的麦捆下拜，又梦见日月和十一个星向他下拜，哥哥们更嫉妒他。后来约瑟奉父命去示剑找哥哥们，在多坍，他们远远看见他，说：「那做梦的来了！」要杀他。流便劝阻，让把他丢在坑里；犹大提议卖给以实玛利人。哥哥们把他卖了二十舍客勒银子，又用羊血染了彩衣，带给父亲。雅各以为约瑟被野兽吃了，哀哭不肯受安慰。米甸人把约瑟卖到埃及，给法老的内臣、护卫长波提乏。",
+    "en": "Seventeen-year-old Joseph tends flocks with his brothers and brings his father a bad report. Israel loves Joseph more than his other sons and makes him a long robe, and his brothers hate him. Joseph dreams that the brothers' sheaves bow to his, and that the sun, moon, and eleven stars bow to him, increasing their jealousy. Sent by Jacob to check on them, Joseph finds them at Dothan; they say, 'Here comes that dreamer!' and plot to kill him. Reuben urges throwing him into a pit; Judah proposes selling him to Ishmaelites for twenty shekels of silver. They dip the robe in goat's blood and show Jacob, who mourns, inconsolable. The Midianites sell Joseph in Egypt to Potiphar, captain of Pharaoh's guard."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约瑟的梦是什么意思？",
+        "en": "What do Joseph's dreams mean?"
+      },
+      "answer": {
+        "zh": "两个梦都表示家人要向约瑟下拜（37:7,9），预示他将来的地位。哥哥们和父亲都明白梦的含义（37:8,10）。约瑟的讲述方式可能显得年少轻率，但梦本身是神的预告，后来在创世记 42:6 应验。",
+        "en": "Both dreams show the family bowing to Joseph (37:7, 9), foreshadowing his future position. His brothers and father understand the meaning (37:8, 10). Joseph's telling may seem youthfully careless, but the dreams are God's preview, fulfilled in Genesis 42:6."
+      },
+      "relatedVerses": [
+        5,
+        7,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "哥哥们为什么恨约瑟？",
+        "en": "Why do the brothers hate Joseph?"
+      },
+      "answer": {
+        "zh": "原因有几个：约瑟向父亲打小报告（37:2），父亲明显偏爱（37:3-4），以及两个梦（37:8,11）。家庭中的偏爱与嫉妒是一连串伤害的根源，这个模式在雅各的家中重复出现。",
+        "en": "Several reasons: Joseph reports on them (37:2), the father's open favoritism (37:3-4), and the dreams (37:8, 11). Favoritism and jealousy in the family are the root of a chain of harm, a pattern repeated in Jacob's household."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        11
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这件事中有神的作为吗？",
+        "en": "Is God at work in this?"
+      },
+      "answer": {
+        "zh": "本章没有直接写神的名字或作为，但读者从整个故事中可以看出神的预定。创世记 45:5-8 与 50:20 中约瑟说，这是神差他先去为要保全生命。人的恶行并没有打乱神的计划。",
+        "en": "This chapter does not mention God directly, but the wider story reveals his purpose. In Genesis 45:5-8 and 50:20 Joseph says God sent him ahead to preserve life. Human evil did not overturn God's plan."
+      },
+      "relatedVerses": [
+        28,
+        36
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "偏爱与嫉妒",
+        "en": "Favoritism and Jealousy"
+      },
+      "note": {
+        "zh": "彩衣成为兄弟不和的象征。",
+        "en": "The robe becomes a symbol of discord."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        28
+      ],
+      "title": {
+        "zh": "卖到埃及",
+        "en": "Sold to Egypt"
+      },
+      "note": {
+        "zh": "约瑟故事的转折点。",
+        "en": "The turning point of Joseph's story."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "彩衣",
+      "note": {
+        "zh": "原文词义不确定，可能是长袖或长袍，象征特殊的地位。",
+        "en": "The Hebrew is uncertain, possibly a long-sleeved or long robe, signifying special status."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "二十舍客勒银子",
+      "note": {
+        "zh": "当时奴隶的价格。",
+        "en": "A typical price for a slave at the time."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "被人伤害时，不要以为神缺席。回顾后才看得到，祂常在看似混乱中预备道路。",
+    "en": "When wronged, do not assume God is absent. Looking back, we often see he was preparing a way amid the chaos."
+  }
+}

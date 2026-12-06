@@ -1,0 +1,144 @@
+{
+  "bookId": "genesis",
+  "chapter": 30,
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 30 章：雅各的儿女与羊群",
+    "en": "Genesis 30: Jacob's Children and Flocks"
+  },
+  "subtitle": {
+    "zh": "拉结与利亚争竞，使女也生子，拉结终于生了约瑟；雅各与拉班讲工价，羊群大增。",
+    "en": "Rachel and Leah compete with their servants' children until Rachel bears Joseph; Jacob bargains with Laban and his flocks multiply."
+  },
+  "readingTime": "10 min",
+  "funOverview": {
+    "zh": "拉结见自己没有生育，就嫉妒姐姐，对雅各说：「你给我孩子，不然我就死。」雅各发怒，说自己不能代替神。拉结把使女辟拉给雅各，生了但和拿弗他利；利亚也把使女悉帕给雅各，生了迦得和亚设。利亚用儿子的风茄换得与雅各同房，又生了以萨迦、西布伦和女儿底拿。神记念拉结，使她生了约瑟，说：「神除去了我的羞耻。」约瑟出生后，雅各要求回去，拉班挽留，并请他开出工价。雅各提议留下杂色的羊，并用剥了皮的树枝在水槽前使羊群配合，他就极其发达。",
+    "en": "Rachel, seeing she bears no children, envies Leah and tells Jacob, 'Give me children or I will die.' Jacob answers angrily that he is not in God's place. Rachel gives Bilhah, who bears Dan and Naphtali; Leah gives Zilpah, who bears Gad and Asher. Leah trades mandrakes for a night with Jacob and bears Issachar, Zebulun, and a daughter, Dinah. God remembers Rachel, who bears Joseph: 'God has taken away my shame.' Jacob then asks to leave, but Laban begs him to name his wages. Jacob proposes taking the speckled and spotted animals and uses peeled branches at the troughs; he grows exceedingly prosperous."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么让使女代生？",
+        "en": "Why give servants to bear children?"
+      },
+      "answer": {
+        "zh": "在古代近东，不育的妻子让使女代生是常见做法（30:3,9），孩子算在妻子名下。这里的竞争显示出一夫多妻家庭中的痛苦，利亚与拉结各自以生子来争取地位。经文呈现这些现象，并不表示赞同。",
+        "en": "In the ancient Near East, a barren wife giving a servant to bear children was known practice (30:3, 9), with the child counted as hers. The rivalry exposes the pain in a polygamous household, each wife seeking status through children. The text describes without endorsing."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "雅各用树枝让羊生杂色的羊，有效吗？",
+        "en": "Did Jacob's branches really make the flocks produce speckled young?"
+      },
+      "answer": {
+        "zh": "现代遗传学并不支持这种做法的效果。经文只记载雅各这样做（30:37-42），后来 31:10-12 他说是神在梦中指示并使之成就。因此这里的重点是神使雅各在受欺压中发达，而不是树枝的作用。",
+        "en": "Modern genetics does not support such a method working. The text only records what Jacob did (30:37-42); in 31:10-12 he says God showed him in a dream and caused it. The point is God prospering Jacob despite exploitation, not the branches."
+      },
+      "relatedVerses": [
+        37,
+        38,
+        43
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "雅各说「我岂能代替神」是什么意思？",
+        "en": "What does Jacob mean by 'Am I in the place of God?'"
+      },
+      "answer": {
+        "zh": "拉结把生育的压力压在雅各身上，雅各回答说，使她不能生育的是神（30:2）。他承认生命的赐予在于神，而不是人的能力。可惜他的回应带着怒气，没有安慰拉结。",
+        "en": "Rachel puts the pressure of childbearing on Jacob, who replies that it is God who has withheld children (30:2). He acknowledges that giving life belongs to God, not human ability, though his angry reply does not comfort Rachel."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        22,
+        23
+      ],
+      "title": {
+        "zh": "神记念拉结",
+        "en": "God Remembered Rachel"
+      },
+      "note": {
+        "zh": "约瑟出生。",
+        "en": "Joseph is born."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        27
+      ],
+      "title": {
+        "zh": "因你的缘故蒙福",
+        "en": "Blessed Because of You"
+      },
+      "note": {
+        "zh": "拉班承认神借雅各赐福于他。",
+        "en": "Laban admits the LORD blessed him on account of Jacob."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 14,
+      "word": "风茄",
+      "note": {
+        "zh": "古代认为有助于生育的植物。",
+        "en": "A plant in antiquity associated with fertility."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "约瑟",
+      "note": {
+        "zh": "意为「愿他增添」，拉结盼望再生一子。",
+        "en": "Means 'may he add,' as Rachel hopes for another son."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "比较与争竞会使家庭受伤。神的恩典不是靠争来的，而是被眷顾的人才能得到。",
+    "en": "Comparison and rivalry wound families. God's favor is not won by competing but received as a gift."
+  }
+}

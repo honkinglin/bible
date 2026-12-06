@@ -1,0 +1,134 @@
+{
+  "bookId": "genesis",
+  "chapter": 43,
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 43 章：带便雅悯再下埃及",
+    "en": "Genesis 43: The Second Journey with Benjamin"
+  },
+  "subtitle": {
+    "zh": "犹大担保便雅悯，雅各勉强允许；约瑟见到弟弟，设宴款待，对便雅悯格外优待。",
+    "en": "Judah pledges for Benjamin and Jacob reluctantly agrees; Joseph sees his brother, hosts a feast, and gives Benjamin special portions."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "饥荒仍然严重，家里的粮食吃完了，雅各叫儿子们再去买粮。犹大说，那人已严严地警告：「你们的兄弟若不与你们同来，你们就不得见我的面。」雅各埋怨他们为什么多嘴说还有兄弟。犹大说：「你让孩子与我同去，我自己担保，若不带他回来，我情愿永远担罪。」雅各让步，叫他们带上礼物和加倍的银子，并说：「愿全能的神使你们在那人面前蒙怜悯。」约瑟见便雅悯，叫管家预备筵席。哥哥们很害怕，向管家解释银子的事，管家说：「平安，不要惧怕，是你们的神赐给你们财宝。」约瑟看见便雅悯，心里急躁，进屋里哭了。他们一同吃饭，便雅悯所得的比别人多五倍。",
+    "en": "The famine remains severe and the grain runs out, so Jacob tells his sons to go again. Judah says the man warned, 'You will not see my face unless your brother is with you.' Israel complains they told the man about another brother. Judah says, 'Send the boy with me... I myself will be surety. If I do not bring him back, let me bear the blame forever.' Jacob yields, sending gifts and double silver: 'May God Almighty grant you mercy before the man.' Joseph sees Benjamin and orders a feast. Frightened, the brothers explain the silver to the steward, who says, 'Peace, do not be afraid. Your God... has given you treasure.' Joseph, moved at seeing Benjamin, weeps in private. At the meal Benjamin's portion is five times larger."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "犹大的担保有什么意义？",
+        "en": "What is the significance of Judah's pledge?"
+      },
+      "answer": {
+        "zh": "第 37 章犹大提议卖掉约瑟；现在他愿意亲自担保便雅悯（43:9）。这是他转变的开始，第 44 章他将进一步提出代替便雅悯为奴。犹大从自私走向舍己，成为后来作领袖的支派。",
+        "en": "In chapter 37 Judah proposed selling Joseph; now he personally pledges for Benjamin (43:9). It is the start of his transformation, which reaches fuller expression in chapter 44 when he offers to be a slave in Benjamin's place. Judah moves from selfishness to self-sacrifice, preparing the tribe's leadership."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "管家说「你们的神赐给你们财宝」是什么意思？",
+        "en": "What does the steward mean by 'your God has given you treasure'?"
+      },
+      "answer": {
+        "zh": "管家让他们不要害怕，把银子的事归于他们的神（43:23）。他是约瑟的仆人，这话可能受约瑟影响，显示约瑟家中对以色列的神有所认识。经文没有说明更多，只让读者感到神在暗中工作。",
+        "en": "The steward tells them not to fear and attributes the silver to their God (43:23). As Joseph's servant, his words may reflect Joseph's influence and some knowledge of Israel's God in the household. The text says no more, leaving a sense of God at work behind the scenes."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么便雅悯得的比别人多五倍？",
+        "en": "Why does Benjamin receive five times more?"
+      },
+      "answer": {
+        "zh": "约瑟给便雅悯五倍的份（43:34），既表示偏爱，也可能是试探哥哥们是否会嫉妒，像从前嫉妒约瑟那样。他们没有显出嫉妒，反而与他一同喝酒欢乐。",
+        "en": "Joseph gives Benjamin a portion five times larger (43:34), showing favor and possibly testing whether the brothers will be jealous as they once were of Joseph. They show no envy and drink and are merry with him."
+      },
+      "relatedVerses": [
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "我自己担保",
+        "en": "I Myself Will Be Surety"
+      },
+      "note": {
+        "zh": "犹大转变的开始。",
+        "en": "The beginning of Judah's change."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "愿全能的神使你们蒙怜悯",
+        "en": "May God Almighty Grant You Mercy"
+      },
+      "note": {
+        "zh": "雅各把他们交托给神。",
+        "en": "Jacob entrusts them to God."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 30,
+      "word": "动了爱弟之情",
+      "note": {
+        "zh": "原文意为内心激动，显示约瑟的深情。",
+        "en": "The Hebrew expresses deep inner emotion, showing Joseph's affection."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "勇于为他人承担责任，是成熟的表现。同时，把无法控制的事交托给神。",
+    "en": "Taking responsibility for others is a mark of maturity. And entrust to God what you cannot control."
+  }
+}

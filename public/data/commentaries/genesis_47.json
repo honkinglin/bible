@@ -1,0 +1,136 @@
+{
+  "bookId": "genesis",
+  "chapter": 47,
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 47 章：歌珊地与饥荒的政策",
+    "en": "Genesis 47: Goshen and the Famine Policy"
+  },
+  "subtitle": {
+    "zh": "雅各见法老，一家安居歌珊；约瑟在饥荒中为法老收购土地；雅各嘱咐葬在迦南。",
+    "en": "Jacob meets Pharaoh and the family settles in Goshen; Joseph acquires Egypt's land for Pharaoh in the famine; Jacob asks to be buried in Canaan."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "约瑟引五个哥哥见法老，他们说自己是牧人，法老叫他们住在歌珊地。约瑟又带父亲雅各见法老，法老问他多大年纪，雅各说：「我寄居的年日是一百三十岁，我平生的年日又少又苦。」雅各为法老祝福。饥荒越发严重，埃及和迦南的人先拿银子买粮，再卖牲畜，最后卖了田地和自身给法老。约瑟为法老买了全地，只有祭司的地没有买。约瑟定下规矩：收成的五分之一归法老。百姓说：「你救了我们的命。」雅各在埃及住了十七年，活到一百四十七岁。他叫约瑟起誓，要把他葬在祖先的墓地，约瑟应许了，以色列在床头上敬拜。",
+    "en": "Joseph presents five brothers to Pharaoh, who say they are shepherds, and Pharaoh settles them in Goshen. Joseph brings Jacob before Pharaoh, who asks his age: 'The years of my sojourn are 130; few and hard have been the years of my life.' Jacob blesses Pharaoh. As the famine worsens, Egyptians and Canaanites spend their silver, then livestock, then land and themselves for food. Joseph acquires all Egypt's land for Pharaoh except the priests' land and sets a law that a fifth belongs to Pharaoh. The people say, 'You have saved our lives.' Jacob lives seventeen years in Egypt, to 147. He makes Joseph swear to bury him with his fathers, and Israel bows in worship at the head of his bed."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "雅各为什么说自己的年日「又少又苦」？",
+        "en": "Why does Jacob call his years 'few and hard'?"
+      },
+      "answer": {
+        "zh": "雅各活了一百三十岁，仍觉得比祖先短，也经历了逃亡、欺骗、丧亲等苦难（47:9）。这是诚实的自我评价。但他同时是一个被神祝福并有权给法老祝福的人（47:7,10），这显示属灵地位与生活艰难并不矛盾。",
+        "en": "At 130 Jacob still feels his life is shorter than his fathers' and marked by flight, deceit and bereavement (47:9). It is an honest self-assessment. Yet he is the one who blesses Pharaoh (47:7, 10), showing that spiritual stature and hardship coexist."
+      },
+      "relatedVerses": [
+        7,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "约瑟的土地政策该怎么看？",
+        "en": "How should we view Joseph's land policy?"
+      },
+      "answer": {
+        "zh": "约瑟用储存的粮食换取百姓的银子、牲畜、土地与人身，使一切归法老（47:20-21）。人民说「你救了我们的命」（47:25），显示他们是感激的。这个政策也使埃及人成为附属，后来也为以色列在埃及的奴役埋下背景。经文没有评价它是否公义，读者需要自己思考。",
+        "en": "Joseph exchanges stored grain for the people's silver, livestock, land, and persons, putting all under Pharaoh (47:20-21). The people say 'You have saved our lives' (47:25), showing gratitude. The policy made Egyptians dependent and also forms background to Israel's later servitude. The text does not judge its justice; readers must reflect."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        25
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "雅各为什么要葬在迦南？",
+        "en": "Why does Jacob want burial in Canaan?"
+      },
+      "answer": {
+        "zh": "雅各要求不要葬在埃及，而是葬在祖先的墓地（47:29-30）。这表明他对神应许之地的信心：虽然住在埃及，他的归属仍在迦南。希伯来书 11:21 提到他倚着杖头敬拜。",
+        "en": "Jacob asks not to be buried in Egypt but with his fathers (47:29-30). It expresses faith in the promised land: though living in Egypt, he belongs in Canaan. Hebrews 11:21 mentions his worship leaning on his staff."
+      },
+      "relatedVerses": [
+        29,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "我寄居的年日",
+        "en": "The Years of My Sojourn"
+      },
+      "note": {
+        "zh": "雅各对人生的总结。",
+        "en": "Jacob's summary of his life."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        30
+      ],
+      "title": {
+        "zh": "葬在祖先的墓地",
+        "en": "Bury Me with My Fathers"
+      },
+      "note": {
+        "zh": "对应许之地的盼望。",
+        "en": "Hope in the promised land."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 6,
+      "word": "歌珊",
+      "note": {
+        "zh": "埃及东北部的肥沃牧地。",
+        "en": "Fertile pastureland in the northeast of Egypt."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "我们的身份不在于居住何处，而在于属于谁。即使在异乡，也可以保持对神应许的盼望。",
+    "en": "Our identity lies not in where we live but whose we are. Even in a foreign land we can keep hope in God's promise."
+  }
+}

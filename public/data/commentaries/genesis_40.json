@@ -1,0 +1,135 @@
+{
+  "bookId": "genesis",
+  "chapter": 40,
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 40 章：监里解梦",
+    "en": "Genesis 40: Dreams in Prison"
+  },
+  "subtitle": {
+    "zh": "约瑟为法老的酒政和膳长解梦，应验后酒政却忘了他。",
+    "en": "Joseph interprets the dreams of Pharaoh's cupbearer and baker; the interpretations come true, but the cupbearer forgets him."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "埃及王的酒政和膳长得罪了王，被关在护卫长的监里，交给约瑟伺候。一夜，两人各做了一梦，早晨愁容满面。约瑟问他们，说：「解梦不是出于神吗？请你们把梦告诉我。」酒政梦见葡萄树三根枝子，他把葡萄挤在法老杯中；约瑟说，三天之内法老必叫他官复原职，并求他得意时记念自己，施恩提拔。膳长看见解得吉利，也说了梦，他头顶三筐饼，被鸟吃了；约瑟说，三天之内法老必斩他的头，挂在木头上。第三日是法老的生日，一切如约瑟所说，但酒政竟忘记了约瑟。",
+    "en": "Pharaoh's cupbearer and baker offend him and are put in the captain of the guard's prison under Joseph's care. One night each has a dream and wakes troubled. Joseph asks, 'Do not interpretations belong to God? Tell me your dreams.' The cupbearer dreams of a vine with three branches and Pharaoh's cup; Joseph says in three days Pharaoh will restore him, and asks him to remember him and show kindness. Seeing the favorable meaning, the baker tells his dream of three baskets with birds eating from the top one; Joseph says in three days Pharaoh will lift off his head and hang him. On the third day, Pharaoh's birthday, it all happens as Joseph said, but the cupbearer forgets Joseph."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「解梦不是出于神吗」表明什么？",
+        "en": "What does 'Do not interpretations belong to God?' show?"
+      },
+      "answer": {
+        "zh": "约瑟把解梦的能力归于神，而不是自己的才能（40:8）。后来他在法老面前也重复这一点（41:16）。这与埃及依赖术士与智慧人的做法形成对比，强调神才是知道未来的那一位。",
+        "en": "Joseph credits dream interpretation to God, not his own skill (40:8), and repeats this before Pharaoh (41:16). It contrasts with Egypt's reliance on magicians and wise men, stressing that God is the one who knows the future."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "约瑟为什么请酒政记念他？",
+        "en": "Why does Joseph ask the cupbearer to remember him?"
+      },
+      "answer": {
+        "zh": "约瑟说自己是从希伯来人之地被拐来的，在这里也没有做过什么该下监的事（40:15）。他请酒政向法老提说，是合理地为自己申冤。酒政却忘记了他（40:23），这使约瑟又多待了两年（41:1）。",
+        "en": "Joseph says he was kidnapped from the land of the Hebrews and did nothing here to deserve prison (40:15). Asking the cupbearer to mention him to Pharaoh is a reasonable plea. But the cupbearer forgets him (40:23), and Joseph waits two more years (41:1)."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么两个梦结局不同？",
+        "en": "Why do the two dreams end differently?"
+      },
+      "answer": {
+        "zh": "酒政的梦是三根枝子，意思是三天；膳长的梦是三个筐，也是三天（40:12,18）。结局一个被恢复，一个被处死。这显示神的知识并非只带来好消息，约瑟也诚实地传达了不吉利的解释。",
+        "en": "The cupbearer's three branches and the baker's three baskets both mean three days (40:12, 18). One is restored, one executed. God's knowledge does not bring only good news, and Joseph honestly delivers the unfavorable interpretation."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "解梦是出于神",
+        "en": "Interpretations Belong to God"
+      },
+      "note": {
+        "zh": "约瑟的谦卑与信靠。",
+        "en": "Joseph's humility and trust."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        23
+      ],
+      "title": {
+        "zh": "酒政忘了他",
+        "en": "The Cupbearer Forgot Him"
+      },
+      "note": {
+        "zh": "等待仍在继续。",
+        "en": "The waiting continues."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 13,
+      "word": "抬起头来",
+      "note": {
+        "zh": "表示恢复职位；对膳长则同一词语带有被斩首的相反含义（40:19）。",
+        "en": "Means restoring to office; the same phrase for the baker implies beheading (40:19)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "即使被忘记，也要继续忠心。神没有忘记，祂的时间会到。",
+    "en": "Stay faithful even when forgotten. God has not forgotten, and his time will come."
+  }
+}
