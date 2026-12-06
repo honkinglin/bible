@@ -1,0 +1,219 @@
+{
+  "bookId": "luke",
+  "chapter": 15,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "路加福音 第 15 章：失而复得的三个比喻",
+    "en": "Luke 15: Three Parables of the Lost Found"
+  },
+  "subtitle": {
+    "zh": "迷失的羊、丢失的银币、浪子与他的哥哥，一章里讲透了天父怎样寻找并欢迎失丧的人。",
+    "en": "A lost sheep, a lost coin and two sons: one chapter shows how the Father seeks and welcomes the lost."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "税吏和罪人都来听耶稣讲道，法利赛人和文士却在一旁嘀咕：「这个人接待罪人，还同他们吃饭。」耶稣就讲了三个比喻来回应：牧人丢了一只羊，撇下九十九只去找；妇人丢了一块银币，点灯扫屋找到为止；两个儿子的故事则是全书最著名的比喻之一。小儿子要求分家业、挥霍殆尽，沦落到喂猪；醒悟之后回家，父亲远远看见就跑去拥抱他。但故事没有在宴会上结束：哥哥站在门外生气，不肯进去。父亲出来，同样恳切地邀请他。这三个比喻说的是同一件事：失丧的人被找回，天上就有欢乐。",
+    "en": "Tax collectors and sinners are crowding in to hear Jesus, while Pharisees and scribes grumble: \"This man welcomes sinners and eats with them.\" Jesus answers with three parables. A shepherd leaves ninety-nine sheep to find one; a woman lights a lamp and sweeps her house until she finds her coin; and then comes one of the best-known stories ever told. A younger son demands his inheritance, squanders it and ends up feeding pigs. He comes to his senses and heads home, and his father sees him from far off and runs to embrace him. But the story does not end at the party: the older brother stands outside, angry and unwilling to go in, and the father goes out to plead with him as well. All three say the same thing: when the lost are found, heaven rejoices."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣为什么一连讲了三个比喻？它们之间有什么关联？",
+        "en": "Why does Jesus tell three parables in a row, and how do they relate?"
+      },
+      "answer": {
+        "zh": "背景在 15:1-2：法利赛人不满耶稣与罪人同席。三个比喻共同回应这个批评。羊、银币、儿子，代表的是一步步更贴近的「失去」：一只羊（百分之一），一块银币（十分之一），一个儿子（二分之一）。同时，每个故事都有找回和欢乐。牧人和妇人主动去找，浪子的父亲则是在路上等候。三个故事合起来说明：神不仅接纳回头的人，也亲自寻找失丧的人，而他们的得救会使天上欢喜（15:7、10）。法利赛人的嘀咕，原来与天上的欢乐恰好相反。",
+        "en": "The setting in 15:1-2 is the Pharisees' complaint that Jesus eats with sinners, and the three parables answer it together. Sheep, coin and son move closer and closer to the heart: one in a hundred, one in ten, one in two. Each story ends in finding and rejoicing. The shepherd and the woman go looking; the father waits on the road. Together they show that God not only welcomes the returning but actively seeks the lost, and that heaven celebrates their return (15:7, 10). The Pharisees' grumbling is the very opposite of heaven's joy."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        7,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "小儿子要求「应得的家业」，在当时意味着什么？",
+        "en": "What did it mean in that culture for the younger son to ask for his share of the estate?"
+      },
+      "answer": {
+        "zh": "通常在父亲去世后才分产业，所以活着的时候就开口要，相当于说「我希望你不在」，这在当时的听众看来是极大的冒犯。可是父亲没有拒绝，也没有斥责，只是把产业分给他们（15:12）。这个细节很重要：爱不是强迫，父亲给了儿子离开的自由。小儿子带着钱到「远方」，浪费殆尽，又遇上饥荒，只好给人喂猪，而猪在犹太人看来是不洁净的动物（利未记 11:7）。耶稣用最低的底线，描绘了一个人能沦落到哪里。",
+        "en": "Normally an inheritance was divided only after the father's death, so asking for it while he lived amounted to saying, \"I wish you were gone,\" a grave insult to Jesus' hearers. Yet the father neither refuses nor scolds; he divides his property between his sons (15:12). That detail matters: love does not coerce, and the father leaves his son free to go. The son heads to a \"distant country,\" squanders everything, meets a famine and ends up feeding pigs, animals regarded as unclean by Jews (Leviticus 11:7). Jesus paints the lowest point a person can reach."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "浪子是真的悔改，还是只是饿了才回家？",
+        "en": "Was the prodigal truly repentant, or just hungry?"
+      },
+      "answer": {
+        "zh": "经文没有把动机说得很纯：他醒悟的起点是「我在这里要饿死了」（15:17）。他准备的话也像一份谈判词：「把我当作一个雇工」（15:19）。解经家对此有不同的看法，有人认为这是真正的悔改，有人认为只是求生。但耶稣的重点不在于儿子的动机，而在父亲的反应：远远看见，就动了慈心，跑去拥抱亲吻他（15:20）。他的话还没说完，父亲就已经开始给他穿衣、戴戒指。恩典走在悔改的前面。同时，儿子仍然承认「我得罪了天，又得罪了你」，说明他确实开始看清自己所做的。",
+        "en": "The text does not make his motives tidy: his awakening begins with \"I am starving to death\" (15:17), and the speech he rehearses sounds like negotiation: \"make me like one of your hired servants\" (15:19). Interpreters differ, some seeing true repentance and others survival instinct. But Jesus' focus is not the son's motives; it is the father's response: he sees him from far off, is filled with compassion, and runs to embrace and kiss him (15:20). The son has not finished his speech before the father begins dressing him with robe and ring. Grace runs ahead of repentance. Still, the son does confess, \"I have sinned against heaven and against you,\" which shows he has begun to see what he did."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么故事不在宴会上结束，而要写哥哥？",
+        "en": "Why does the story not end at the party but go on to the older brother?"
+      },
+      "answer": {
+        "zh": "因为耶稣说这些比喻，首先是对法利赛人讲的，他们就是「哥哥」。哥哥一直守在家里、没有违背命令，但他说的是「服事」和「奖赏」，不是关系：「我服事你这么多年，你从来没有给我一只山羊羔」（15:29）。他称弟弟为「你这个儿子」，不肯说「我的兄弟」。父亲的回答温柔却清楚：「你常和我同在，我一切所有的都是你的」，并改口称他为「你这个兄弟」（15:31-32）。故事没有交代哥哥是否进去，那个答案留给了听故事的法利赛人，也留给每一个读者。",
+        "en": "Because Jesus told these parables first to the Pharisees, and they are the older brother. He has stayed home and never disobeyed, but he speaks in terms of service and reward, not relationship: \"you never gave me even a young goat\" (15:29). He calls his brother \"this son of yours,\" refusing to say \"my brother.\" The father answers gently but clearly: \"you are always with me, and all that is mine is yours,\" and he corrects him: \"this brother of yours\" (15:31-32). The story never says whether the older son goes in; that answer is left to the Pharisees and to every reader."
+      },
+      "relatedVerses": [
+        25,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Life"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "撇下九十九只",
+        "en": "Leaving the ninety-nine"
+      },
+      "note": {
+        "zh": "牧人找到羊后，不是责备它，而是「欢欢喜喜地扛在肩上」，然后请朋友一起庆祝。这幅画面表明，神寻找失丧的人，不是出于无奈，而是带着喜乐。",
+        "en": "When the shepherd finds the sheep he does not scold it; he joyfully puts it on his shoulders and calls his friends to celebrate. God seeks the lost not reluctantly but with joy."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        20
+      ],
+      "title": {
+        "zh": "他父亲看见，就跑去",
+        "en": "His father saw him and ran"
+      },
+      "note": {
+        "zh": "在当时，有地位的老人是不会奔跑的，这个举动本身就打破了体面。父亲在儿子开口之前，就已经跑出去迎接。这是福音书里描写神的心意最动人的一幅画。",
+        "en": "In that culture, dignified older men did not run, and the act itself breaks decorum. The father runs out before his son says a word. It is one of the most moving pictures of God's heart in the Gospels."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        31,
+        32
+      ],
+      "title": {
+        "zh": "你常和我同在",
+        "en": "You are always with me"
+      },
+      "note": {
+        "zh": "哥哥拥有一切，却没有享受。父亲对他的邀请，同样充满恩典：不需要赚取，已经是你的。故事最后留给我们一个问题：我是在家里却像雇工，还是真正活在父亲的爱中？",
+        "en": "The older son has everything but enjoys none of it. The father's invitation to him is just as gracious: nothing needs earning, it is already yours. The story leaves a question: am I at home but living like a hired hand, or truly living in the Father's love?"
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "税吏",
+      "note": {
+        "zh": "为罗马政府收税的犹太人，常多收取差额中饱私囊，被同胞视为叛徒，与「罪人」并列。",
+        "en": "Jews who collected taxes for Rome, often keeping a surplus, and regarded by their countrymen as traitors, grouped here with \"sinners.\""
+      }
+    },
+    {
+      "verse": 8,
+      "word": "银币",
+      "note": {
+        "zh": "原文是德拉克马，大约相当于一个工人一天的工资。对贫穷的妇人来说，丢失一块并不是小事。",
+        "en": "The Greek is a drachma, roughly a day's wage for a laborer. For a poor woman, losing one was no small matter."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "猪",
+      "note": {
+        "zh": "犹太律法视猪为不洁净的动物（利未记 11:7），给外邦人喂猪，对犹太人来说是最低贱的工作。",
+        "en": "The Law counts pigs unclean (Leviticus 11:7), so feeding a Gentile's pigs was the most degrading work a Jew could do."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "戒指",
+      "note": {
+        "zh": "戒指通常刻有印记，代表家中的权柄。父亲给他戴上戒指，是恢复他儿子的身份，不是让他当雇工。",
+        "en": "A ring often bore a seal and stood for household authority. Putting it on him restores him as a son, not a hired worker."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "肥牛犊",
+      "note": {
+        "zh": "肥牛犊是留给特别场合的，宰了它，足够全村人一起吃。这是一场盛大的庆祝。",
+        "en": "The fattened calf was kept for special occasions, and killing it fed a whole village. This is a grand celebration."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "也许你像小儿子，觉得自己走得太远，不配回去；也许你更像哥哥，一直在家里，心里却有些委屈和比较。无论哪一种，天父都已经走出门来，等着你。今天可以对他说出那句最简单的话：「父亲，我在这里。」",
+    "en": "Perhaps you feel like the younger son, convinced you have gone too far to come home; perhaps you are more like the older brother, always at home yet quietly resentful and comparing. Either way, the Father has already come out to meet you. Today you can say the simplest words: \"Father, I am here.\""
+  }
+}

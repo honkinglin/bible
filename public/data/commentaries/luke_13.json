@@ -1,0 +1,244 @@
+{
+  "bookId": "luke",
+  "chapter": 13,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "路加福音 第 13 章：悔改、窄门与母鸡的翅膀",
+    "en": "Luke 13: Repentance, the Narrow Door and the Hen's Wings"
+  },
+  "subtitle": {
+    "zh": "从两场灾难谈到悔改，从一个驼背女人谈到神的国，最后耶稣为将要拒绝他的耶路撒冷流泪。",
+    "en": "From two disasters to a bent-over woman, Jesus speaks of repentance and the kingdom, and finally grieves over Jerusalem."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "耶稣仍在去耶路撒冷的路上。有人告诉他彼拉多杀了一批加利利人，他借此说明：灾祸不等于受害者更有罪，但每个人都需要悔改。接着讲了无花果树的比喻，神的忍耐是给人悔改的机会。安息日，耶稣在会堂里治好了一个弯腰十八年的女人，管会堂的人不满，耶稣称她为「亚伯拉罕的女儿」，为她争回尊严。随后用芥菜种和面酵说明神的国从小而大。有人问「得救的人少吗」，耶稣的回答是：努力进窄门。本章结尾，耶稣回应希律的威胁，为耶路撒冷发出哀叹：我多次愿意聚集你的儿女，如同母鸡聚集小鸡，只是你们不愿意。",
+    "en": "Jesus is still on the road to Jerusalem. Told that Pilate had killed some Galileans, he says disaster does not prove the victims were worse sinners, yet everyone needs to repent. The fig tree parable shows God's patience as a chance to change. On a Sabbath he heals a woman bent double for eighteen years; when the synagogue leader objects, Jesus calls her a daughter of Abraham and restores her dignity. The mustard seed and the yeast show the kingdom growing from small beginnings. Asked whether only a few will be saved, he answers: make every effort to enter the narrow door. The chapter ends as he answers Herod's threat and weeps over Jerusalem: how often I longed to gather your children as a hen gathers her chicks, but you were unwilling."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "彼拉多杀人、西罗亚楼倒塌，这些灾祸是因为受害者更有罪吗？",
+        "en": "Were those killed by Pilate or by the falling tower of Siloam worse sinners than others?"
+      },
+      "answer": {
+        "zh": "耶稣明确回答：不是（13:2-5）。当时很多人认为灾祸是对特定罪行的报应，约伯的朋友也有类似想法，但耶稣不接受这种简单的推算。他把问题转了个方向：不要只盯着别人为什么遭难，应当问自己是否需要悔改，「你们若不悔改，都要如此灭亡」。这不是说悔改能避免意外，而是说，死亡可以随时到来，每个人都需要回转。这样的回答既不把苦难归咎于受害者，也不让旁观者置身事外。",
+        "en": "Jesus answers plainly: no (13:2-5). Many assumed disaster was payback for particular sins, and Job's friends had thought much the same, but Jesus refuses that tidy arithmetic. He turns the question around: rather than asking why others suffered, ask whether you need to repent, \"unless you repent, you too will all perish.\" This does not promise that repentance prevents accidents; it says death can come at any moment and everyone needs to turn back to God. The answer neither blames the victims nor lets onlookers off the hook."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "无花果树的比喻想说什么？管园的为什么求再留一年？",
+        "en": "What does the fig tree parable mean, and why does the gardener ask for one more year?"
+      },
+      "answer": {
+        "zh": "葡萄园里的无花果树是一个熟悉的画面。旧约里，以色列常被比作神的葡萄园或无花果树（例如以赛亚书 5:1-7）。主人三年找不到果子，要砍掉它；管园的却请求再给一年，由他来松土施肥。这个比喻同时有两层意思：一是神的审判不是遥远的威胁，结果子是认真的期望；二是神的忍耐是真实的恩典，管园的愿意付出辛劳。比喻没有交代结局，似乎是留给听的人自己回答：这一年，我要怎么回应？",
+        "en": "A fig tree in a vineyard was a familiar sight, and in the Old Testament Israel is often pictured as God's vineyard or fig tree (for example Isaiah 5:1-7). The owner finds no fruit in three years and wants it cut down, but the gardener asks for one more year and promises to dig and fertilize. The parable holds two truths together: God's expectation of fruit is serious, and his patience is real grace, with someone willing to labor on the tree's behalf. The story ends without telling us the outcome, as if inviting the listener to answer: what will I do with this year?"
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣在安息日治病，为什么惹来管会堂的人不满？",
+        "en": "Why did the synagogue leader object to Jesus healing on the Sabbath?"
+      },
+      "answer": {
+        "zh": "安息日是神赐给以色列的重要记号，不做工是十诫的明文（出埃及记 20:8-10）。管会堂的人并不是恨恶病人，他的逻辑是：这女人病了十八年，再等一天也无妨，有六日可以来求医（13:14）。耶稣的回应很有力：你们安息日都要解开牛驴去饮水，何况这位「亚伯拉罕的女儿」，被捆绑了十八年，岂不更该被解开？耶稣不是废掉安息日，而是揭示它的本意：安息日是释放与恢复的日子。这位女人一被治好就荣耀神，群众也欢喜，而不满的是那些把规条看得比人更重的人。",
+        "en": "The Sabbath was a central sign given to Israel, and resting from work is commanded in the Ten Commandments (Exodus 20:8-10). The leader is not callous toward the sick; his reasoning is that after eighteen years one more day hardly matters, and there are six days for healing (13:14). Jesus' reply is sharp: you untie your ox or donkey on the Sabbath to water it, so should not this daughter of Abraham, bound eighteen years, be set free? He is not abolishing the Sabbath but revealing its purpose as a day of release and restoration. The woman glorifies God and the crowd rejoices; only those who value rules above people are unhappy."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「得救的人少吗？」耶稣为什么不直接回答，反而说要进窄门？",
+        "en": "\"Will only a few be saved?\" Why does Jesus answer with a narrow door?"
+      },
+      "answer": {
+        "zh": "发问的人想要一个数字，耶稣却把问题还给每一个听的人：你要努力进窄门（13:24）。「努力」原文有竞技、奋力的意思。这里要注意：耶稣并没有说得救靠自己的努力，而是说不要拖延、不要以为自己理所当然会进去。那些人说「我们在你面前吃过喝过，你也在我们的街上教训过人」，听起来是熟人，却不认识他（13:26-27）。靠近耶稣与真正跟随他是两回事。同时第 29 节也说，会有人从东西南北来坐席，可见神的国比人想的更宽广，窄的不是人数，而是入口：必须通过耶稣。",
+        "en": "The questioner wants a number; Jesus hands the question back to each listener: make every effort to enter the narrow door (13:24). The word \"effort\" carries the sense of striving as in a contest. Jesus is not saying salvation is earned, but warning against delay and against assuming one is already in. Those at the door say, \"We ate and drank with you, and you taught in our streets,\" which sounds like familiarity, yet he does not know them (13:26-27). Being near Jesus is not the same as following him. Verse 29 adds that people will come from east, west, north and south to feast in the kingdom, so what is narrow is not the number but the entrance, which is through Jesus himself."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "耶稣为什么称希律为「狐狸」？他为耶路撒冷的哀叹是什么意思？",
+        "en": "Why does Jesus call Herod a fox, and what is his lament over Jerusalem about?"
+      },
+      "answer": {
+        "zh": "这里的希律是希律·安提帕，统治加利利。在当时，狐狸常用来形容狡猾而不大有分量的人，耶稣没有被威胁吓倒，说他要继续赶鬼治病，「第三天我的事就成全了」，暗示他的行程由神安排，而非希律（13:32-33）。他接着说先知不能在耶路撒冷之外丧命，预示了十字架。随后是一段动人的哀叹：耶稣把自己比作母鸡，愿意用翅膀护卫雏鸡，可是「你们不愿意」（13:34）。神的心意是庇护，人的拒绝是真实的。这也呼应诗篇 91:4 里神的翅膀的意象。",
+        "en": "This is Herod Antipas, ruler of Galilee. A fox was a common image for someone sly but not especially powerful. Jesus is not frightened off; he will keep casting out demons and healing, and \"on the third day I will reach My goal,\" hinting that his schedule is set by God, not Herod (13:32-33). He adds that a prophet cannot perish outside Jerusalem, foreshadowing the cross. Then comes a moving lament: Jesus likens himself to a hen who longs to shelter her chicks under her wings, \"but you were unwilling\" (13:34). God's heart is to protect, and human refusal is real. The image echoes the wings of God in Psalm 91:4."
+      },
+      "relatedVerses": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        5
+      ],
+      "title": {
+        "zh": "你们若不悔改",
+        "en": "Unless you repent"
+      },
+      "note": {
+        "zh": "同一句话在短短几节里说了两遍。耶稣不让人把别人的不幸当作谈资，而是当作一面镜子。「悔改」不是只有遗憾，而是转向神、改变方向。这是一个紧迫又温和的邀请：趁今天还在，回转。",
+        "en": "The same sentence is repeated within a few verses. Jesus will not let other people's misfortune become conversation fodder; he turns it into a mirror. Repentance is not mere regret but a turn toward God, a change of direction. It is an urgent and gentle invitation: turn while there is time."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12,
+        13,
+        16
+      ],
+      "title": {
+        "zh": "亚伯拉罕的女儿",
+        "en": "A daughter of Abraham"
+      },
+      "note": {
+        "zh": "这位女人没有出声求医，是耶稣先看见她，叫她过来。他对她说话、按手，也在人前为她说话，称她为「亚伯拉罕的女儿」，让她重新被当作神子民的一员。身体得医治的同时，她的尊严也被恢复了。",
+        "en": "The woman does not ask for healing; Jesus sees her first and calls her over. He speaks to her, lays his hands on her, and then defends her in public, calling her a daughter of Abraham, a full member of God's people. Her body is healed, and so is her dignity."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        34
+      ],
+      "title": {
+        "zh": "母鸡与小鸡",
+        "en": "The hen and her chicks"
+      },
+      "note": {
+        "zh": "这是福音书里最温柔的比喻之一。母鸡遇到危险时会张开翅膀，让小鸡躲进去。耶稣这样说自己对耶路撒冷的心意，同时坦率地承认：这份爱可以被拒绝。「你们不愿意」这几个字，使这一节既温柔又沉重。",
+        "en": "This is one of the gentlest images in the Gospels. When danger comes, a hen spreads her wings and the chicks run under them. Jesus describes his heart for Jerusalem this way, and frankly admits that such love can be refused. The words \"you were unwilling\" make the verse both tender and heavy."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "彼拉多",
+      "note": {
+        "zh": "罗马派驻犹太地的总督，大约在主后 26-36 年任职。路加福音 23 章里，他也是判耶稣死刑的人。",
+        "en": "The Roman governor of Judea, in office roughly AD 26-36. He is also the man who sentences Jesus to death in Luke 23."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "西罗亚楼",
+      "note": {
+        "zh": "西罗亚是耶路撒冷城南的水池，附近有一座塔楼。耶稣提到的这次倒塌，没有别的福音书记载，可见是当时人们熟悉的事。",
+        "en": "Siloam was a pool in the south of Jerusalem, with a tower nearby. No other Gospel records this collapse, so it was probably something his hearers knew well."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "芥菜种",
+      "note": {
+        "zh": "芥菜种极小，却能长成一人多高的灌木。耶稣用它说明神的国开始时不起眼，最后却成长得令人惊讶。",
+        "en": "A mustard seed is tiny, yet grows into a shrub taller than a person. Jesus uses it to say the kingdom starts unnoticed and ends astonishingly large."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "三斗面",
+      "note": {
+        "zh": "「斗」是当时的容量单位，三斗是一大堆面粉，足够做很多人吃的饼。重点不在数字，而在一点点面酵能影响全团。",
+        "en": "The \"measure\" was a unit of volume, and three of them made a very large batch of flour. The point is not the figure but that a little yeast works through the whole lump."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "狐狸",
+      "note": {
+        "zh": "在当时，狐狸常指狡猾但不太有分量的人。耶稣用它回应希律，表明他并不惧怕。",
+        "en": "A fox suggested someone cunning but not especially weighty. Jesus uses it of Herod to show he is not afraid."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "听到别人遭遇不幸时，我们很容易在心里悄悄推算：他是不是做错了什么？耶稣请我们换一个问题：我自己今天需要回转吗？也许是一段久未修复的关系，也许是一个一直拖着没有放下的习惯。神的忍耐是给我们的时间，愿我们不要把它浪费在评论别人上。",
+    "en": "When we hear of someone's misfortune, it is easy to quietly work out what they must have done wrong. Jesus asks a different question: do I need to turn back today? Perhaps a relationship long left unmended, perhaps a habit we keep putting off. God's patience is time given to us; may we not waste it commenting on other people."
+  }
+}
