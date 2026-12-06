@@ -1,0 +1,227 @@
+{
+  "bookId": "genesis",
+  "chapter": 49,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "创世记 第 49 章：雅各给十二个儿子的祝福",
+    "en": "Genesis 49: Jacob's Blessings on His Twelve Sons"
+  },
+  "subtitle": {
+    "zh": "雅各临终前召集儿子，对每个支派说出将来的话，犹大的应许尤为突出，并嘱咐要葬在麦比拉洞。",
+    "en": "Before dying Jacob gathers his sons and speaks over each tribe, with the promise to Judah standing out, and charges them to bury him in the cave of Machpelah."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "雅各把儿子们叫来，说要告诉他们「日后必遇见的事」。他先说流便虽是长子，却因玷污父亲的床而不再居首；西缅和利未因暴怒杀人，要被分开、散在以色列中。轮到犹大，雅各说他的弟兄要赞美他，他像一只少壮狮子，「圭必不离犹大……直到细罗来到，万民都要归顺」。接着他分别说到西布伦、以萨迦、但、迦得、亚设、拿弗他利的特点，中间忽然说了一句：「耶和华啊，我向来等候你的救恩。」对约瑟他说了最长的祝福，称他是多结果子的树枝，经过弓箭手的攻击仍因雅各的大能者而坚固。最后讲到便雅悯像撕掠的狼。雅各嘱咐儿子们把他葬在麦比拉洞，与亚伯拉罕、以撒同葬，然后气绝，归了他的列祖。",
+    "en": "Jacob calls his sons to tell them what will happen to them in days to come. Reuben, though firstborn, will no longer excel because he defiled his father's bed. Simeon and Levi, violent in anger, will be scattered in Israel. Judah's brothers will praise him; he is a young lion, and \"the scepter will not depart from Judah... until Shiloh comes and the allegiance of the nations is his.\" Jacob then speaks of Zebulun, Issachar, Dan, Gad, Asher, and Naphtali, and in the middle cries out, \"I await Your salvation, O LORD.\" Joseph receives the longest blessing, a fruitful vine whose bow stayed steady by the hands of the Mighty One of Jacob. Benjamin is a ravenous wolf. Jacob charges his sons to bury him in the cave at Machpelah with Abraham and Isaac, then breathes his last and is gathered to his people."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么雅各对流便、西缅、利未说那么严厉的话？",
+        "en": "Why does Jacob speak so harshly of Reuben, Simeon, and Levi?"
+      },
+      "answer": {
+        "zh": "雅各的话是根据他们过去的行为。流便玷污了父亲的床（49:4，参考创世记 35:22），失去长子的尊荣；西缅和利未曾因妹妹底拿的事杀戮示剑人（49:5-7，参考创世记 34 章），雅各咒诅他们的怒气，而不是咒诅他们本人。这些话说明祝福并不是单纯的夸奖，而是父亲把每个儿子的品格与后果如实说出。",
+        "en": "Jacob's words reflect their past deeds. Reuben defiled his father's bed (49:4; see Genesis 35:22) and loses the firstborn's preeminence. Simeon and Levi slaughtered the men of Shechem over their sister Dinah (49:5-7; see Genesis 34), and Jacob curses their anger rather than the men themselves. These blessings are not simple praise but a father naming each son's character and its consequences."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「圭必不离犹大，直到细罗来到」是什么意思？",
+        "en": "What does \"the scepter will not depart from Judah until Shiloh comes\" mean?"
+      },
+      "answer": {
+        "zh": "这是创世记最著名也最有争议的经文之一（49:10）。「圭」象征王权，意思是王权将属于犹大。「细罗」一词的解释不一：有人认为是指一位人物，即弥赛亚，意为「那属他的」；也有人认为是地名。传统上，犹太人和基督徒多将这节看为指向大卫家的君王，并最终指向弥赛亚，后者在新约中被称为「犹大支派的狮子」（启示录 5:5）。",
+        "en": "This is one of Genesis' most famous and most debated verses (49:10). The scepter symbolizes kingship, meaning rule will belong to Judah. \"Shiloh\" is interpreted variously: as a person, the Messiah, perhaps \"he to whom it belongs,\" or as a place name. Traditionally both Jews and Christians have seen the verse pointing to the kings of David's line and ultimately to the Messiah, called \"the Lion of the tribe of Judah\" in Revelation 5:5."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么犹大得到了王权的应许，而不是长子流便或蒙爱的约瑟？",
+        "en": "Why does Judah receive the kingship rather than firstborn Reuben or beloved Joseph?"
+      },
+      "answer": {
+        "zh": "创世记常常是神拣选的方式出人意料，不一定按长幼次序。流便失去资格（49:4），西缅、利未也被撇在一边（49:5-7）。犹大本人在创世记 38 章也有明显的过失，但他在创世记 44:18-34 中愿意替便雅悯代罪，显出悔改后的改变。约瑟得到丰厚的祝福（49:22-26），但王权的应许归给犹大。经文强调的是神的拣选，不是人的功绩。",
+        "en": "Genesis often shows God choosing in surprising ways, not by birth order. Reuben forfeits his claim (49:4), and Simeon and Levi are set aside (49:5-7). Judah himself failed badly in Genesis 38, but in Genesis 44:18-34 he offers himself in Benjamin's place, showing change. Joseph receives rich blessings (49:22-26), yet the promise of kingship goes to Judah. The emphasis is on God's choosing, not human merit."
+      },
+      "relatedVerses": [
+        3,
+        8,
+        10,
+        22,
+        26
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这些祝福是预言每个支派将来的命运吗？",
+        "en": "Are these blessings predictions of each tribe's future?"
+      },
+      "answer": {
+        "zh": "雅各一开头就说要告诉他们「日后必遇见的事」（49:1），所以有预言的性质。但很多话也是用比喻和诗歌的方式描述支派的特点，如西布伦靠海（49:13）、以萨迦是强壮的驴（49:14-15）、便雅悯像狼（49:27）。有些话的具体指向，如但的蛇（49:17），学者们理解不同。读的时候可以把它们看作对支派性格与历史的诗意描述。",
+        "en": "Jacob begins by saying he will tell them what will happen \"in the days to come\" (49:1), so there is a prophetic element. But much is poetic imagery describing tribal character: Zebulun by the sea (49:13), Issachar a strong donkey (49:14-15), Benjamin a wolf (49:27). The specific reference of some images, such as Dan the snake (49:17), is understood differently by scholars. They can be read as poetic portraits of each tribe's character and history."
+      },
+      "relatedVerses": [
+        1,
+        13,
+        14,
+        17,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "雅各为什么坚持要葬在麦比拉洞？",
+        "en": "Why does Jacob insist on being buried in the cave of Machpelah?"
+      },
+      "answer": {
+        "zh": "麦比拉洞是亚伯拉罕向赫人以弗仑买下的坟地，亚伯拉罕和撒拉、以撒和利百加、雅各的利亚都葬在那里（49:29-32，参考创世记 23 章）。雅各虽然死在埃及，但他要葬在迦南，这表明他仍然相信神把那地赐给他们的应许。这个愿望也提醒后代，埃及不是他们的最终归宿。",
+        "en": "The cave of Machpelah is the burial ground Abraham bought from Ephron the Hittite, where Abraham and Sarah, Isaac and Rebekah, and Jacob's Leah are buried (49:29-32; see Genesis 23). Though Jacob dies in Egypt, he wants burial in Canaan, showing he still trusts God's promise of the land. His wish reminds his descendants that Egypt is not their final home."
+      },
+      "relatedVerses": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "犹大的圭",
+        "en": "The Scepter of Judah"
+      },
+      "note": {
+        "zh": "王权的应许归给犹大，线索贯穿大卫、耶稣的家谱，直到新约中的「犹大支派的狮子」。",
+        "en": "The promise of kingship goes to Judah, a thread running through David and Jesus' genealogy to \"the Lion of the tribe of Judah\" in the New Testament."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "「耶和华啊，我向来等候你的救恩」",
+        "en": "\"I Await Your Salvation, O LORD\""
+      },
+      "note": {
+        "zh": "在一连串对支派的话中，这是雅各的一句祷告，表明他的盼望不在儿子们，而在神的拯救。",
+        "en": "In the midst of the tribal sayings, this is Jacob's one-line prayer, showing his hope rests not in his sons but in God's salvation."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        24,
+        25
+      ],
+      "title": {
+        "zh": "雅各的大能者",
+        "en": "The Mighty One of Jacob"
+      },
+      "note": {
+        "zh": "约瑟在苦难中仍然坚固，经文说是因为神的手。这里神被称为牧者、以色列的磐石。",
+        "en": "Joseph remains steady in affliction because of God's hand. God is called the Shepherd and the Rock of Israel."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "日后",
+      "note": {
+        "zh": "原文可译为「末后的日子」，在圣经中常指将来的时期，不一定特指世界末日。",
+        "en": "The Hebrew can be rendered \"the last days,\" which in the Bible often means a future period, not necessarily the end of the world."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "细罗",
+      "note": {
+        "zh": "含义有争议：可能是人名、地名，或「那属他的」。这里依据经文本身，不作武断结论。",
+        "en": "Its meaning is disputed: possibly a person, a place, or \"he to whom it belongs.\" No firm conclusion is drawn here."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "多结果子的枝子",
+      "note": {
+        "zh": "用葡萄树的枝子比喻约瑟，表明他兴盛和繁衍，也与他的两个儿子以法莲和玛拿西相呼应。",
+        "en": "A fruitful branch pictures Joseph's flourishing, and it resonates with his two sons Ephraim and Manasseh."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "狼",
+      "note": {
+        "zh": "用撕掠的狼形容便雅悯支派的好战，士师记 20 章可作为参考。",
+        "en": "The ravenous wolf describes the warlike character of Benjamin; Judges 20 can be compared."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "雅各在临终时，既说了真话，也留下盼望。可以想想：当你面对家人，你是否愿意诚实地说出该说的话，同时把最终的盼望放在神的救恩上？",
+    "en": "At the end of his life Jacob speaks truthfully and leaves hope. Consider whether you are willing to speak honestly to those you love while placing your final hope in God's salvation."
+  }
+}
