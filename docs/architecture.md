@@ -17,7 +17,7 @@ bible/
 │   ├── App.tsx                     # routing, data loading, reading preferences
 │   ├── components/                 # reader, notes panel, header, pickers, About page
 │   ├── content/about.ts            # About page text (edit wording here)
-│   ├── lib/                        # router, localStorage helpers, feedback links, search
+│   ├── lib/                        # router, localStorage helpers, feedback links, search, share images
 │   ├── services/bibleService.ts    # fetches and caches data files
 │   └── types/                      # shared TypeScript types
 ├── scripts/                        # data, commentary and build tooling (see below)
@@ -45,6 +45,10 @@ Search runs entirely in the browser with [Pagefind](https://pagefind.app). At th
 The index is about 16 MB in total but split into small pieces: a search downloads only the pieces it needs (roughly 100–300 KB for the first one, less after that). `src/lib/search.ts` loads it on first use and ranks exact-phrase matches first; `src/components/SearchDialog.tsx` is the UI.
 
 The dev server has no index until you run `npm run build && npm run search:dev` (the copy in `public/pagefind/` is git-ignored).
+
+## Share images
+
+`src/lib/shareImage.ts` draws the image on a canvas in the browser (text wrapping, auto font size, QR code via `qrcode-generator`). `src/components/ShareDialog.tsx` is the UI and is loaded only when someone opens it. Unpaired quotation marks are removed from the excerpt, and CC BY-SA translations are credited on the image.
 
 ## Data formats
 

@@ -6,12 +6,16 @@ import {
   Check, 
   Sparkles, 
   HelpCircle,
-  Bookmark
+  Bookmark,
+  ImageIcon
 } from 'lucide-react';
 import { BookMeta, ChapterData, ViewMode, FontSize, ThemeMode, TranslationMeta, verseText } from '../types/bible';
 import { ChapterCommentary } from '../types/commentary';
 import { TranslationCredits } from './TranslationCredits';
 import { navigate, PAGE_PATHS } from '../lib/router';
+
+// 分享图对话框（含二维码库）只在第一次点击时下载
+const ShareDialog = React.lazy(() => import('./ShareDialog'));
 
 interface BibleReaderProps {
   book: BookMeta;
@@ -53,6 +57,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
   onOpenCommentaryForVerse,
 }) => {
   const [copiedVerse, setCopiedVerse] = React.useState<number | null>(null);
+  const [shareVerse, setShareVerse] = React.useState<number | null>(null);
   const isZh = uiLang === 'zh';
   const isDark = theme === 'dark';
 
@@ -246,6 +251,18 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
                     )}
                   </button>
 
+                  <button
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setShareVerse(vNum);
+                    }}
+                    className="p-1.5 rounded-lg text-stone-400 hover:text-stone-700 hover:bg-stone-200/50"
+                    title={isZh ? '生成分享图片' : 'Share as image'}
+                    aria-label={isZh ? '生成分享图片' : 'Share as image'}
+                  >
+                    <ImageIcon className="w-3.5 h-3.5" />
+                  </button>
+
                   {meta && onOpenCommentaryForVerse && (
                     <button
                       onClick={(e) => {
@@ -316,6 +333,24 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
           {isZh ? '关于本站 · 我们如何撰写解经' : 'About this site · How our notes are written'}
         </a>
       </footer>
+
+      {shareVerse !== null && (
+        <React.Suspense fallback={null}>
+          <ShareDialog
+            book={book}
+            chapterData={chapterData}
+            startVerse={shareVerse}
+            translations={translations}
+            zhVersion={zhVersion}
+            enVersion={enVersion}
+            viewMode={viewMode}
+            hasCommentary={!!commentary}
+            uiLang={uiLang}
+            theme={theme}
+            onClose={() => setShareVerse(null)}
+          />
+        </React.Suspense>
+      )}
     </div>
   );
 };
