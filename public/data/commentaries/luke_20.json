@@ -1,0 +1,243 @@
+{
+  "bookId": "luke",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "路加福音 第 20 章：权柄、凯撒与复活的争论",
+    "en": "Luke 20: Authority, Caesar and the Debate on Resurrection"
+  },
+  "subtitle": {
+    "zh": "圣殿里，宗教领袖接连设下难题，耶稣一一回应，反而让他们自己无话可说。",
+    "en": "In the temple, religious leaders set trap after trap, and Jesus' answers leave them speechless."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "耶稣进耶路撒冷后，天天在殿里教训人，这一章记载了几场连续的辩论。祭司长和文士先问他凭什么权柄做这些事，耶稣反问约翰的洗礼从哪里来，让他们无法回答。接着他讲了恶园户的比喻，指出神一再差遣仆人，最后差来爱子，却被杀害；领袖们知道这是对他们说的。他们派人试探：纳税给凯撒可不可以？耶稣用一个银钱化解了难题。撒都该人拿七兄弟娶一妇人的故事否定复活，耶稣从摩西书回答。最后耶稣自己提出一个问题：基督怎么既是大卫的子孙，又是大卫的主？结尾，他警告人要防备那些表面虔诚、实际侵吞寡妇家产的文士。",
+    "en": "After entering Jerusalem, Jesus teaches in the temple daily, and this chapter records a series of debates. The chief priests and scribes ask by what authority he acts; Jesus counters with a question about John's baptism that they cannot answer. He tells the parable of the wicked tenants, in which a vineyard owner sends servants and finally his beloved son, who is killed; the leaders know it is aimed at them. They send spies to ask whether paying taxes to Caesar is lawful, and Jesus disarms the trap with a coin. The Sadducees, who deny the resurrection, pose a puzzle about a woman who married seven brothers, and he answers from Moses. Finally Jesus asks his own question: how can the Christ be both David's son and David's Lord? He ends by warning against scribes who parade their piety while devouring widows' houses."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣为什么用问题回答问题？这是在逃避吗？",
+        "en": "Why does Jesus answer a question with a question? Is he dodging?"
+      },
+      "answer": {
+        "zh": "不是逃避。这是当时拉比常用的辩论方式，而且这里的问题本身是陷阱：祭司长和文士问的不是出于真心想知道，而是想在众人面前让他出丑，或者抓他的把柄。耶稣反问约翰的洗礼是从天上来的还是从人间来的（20:4）。这是一个切中要害的问题：约翰曾指着耶稣作见证，如果他们承认约翰是神差来的，就等于承认耶稣的权柄；如果说是从人间来的，又怕百姓（20:5-6）。他们选择了「不知道」，这暴露出问题不在知识，而在他们的态度。",
+        "en": "No. This was a common rabbinic way to debate, and here the question itself was a trap: the chief priests and scribes were not sincerely seeking an answer but trying to embarrass him or find grounds to accuse him. Jesus asks whether John's baptism was from heaven or from men (20:4). It goes right to the point: John had pointed to Jesus, so admitting John came from God would mean admitting Jesus' authority, while denying it would anger the people (20:5-6). They chose \"we don't know,\" exposing that the problem was not knowledge but attitude."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "恶园户的比喻在说什么？为什么领袖们听了想下手拿他？",
+        "en": "What is the parable of the wicked tenants about, and why did the leaders want to arrest him?"
+      },
+      "answer": {
+        "zh": "葡萄园在旧约里是以色列的象征（以赛亚书 5:1-7），听的人对这个意象很熟悉。园主一次次差遣仆人，被打、被凌辱，象征历代被拒绝的先知；最后差来「爱子」，却被推出园外杀了（20:13-15）。这是在预言耶稣自己的结局。接着他引用诗篇 118:22：「匠人所弃的石头，已作了房角的头块石头」，指出被弃绝的会成为根基（20:17）。路加特别写出，领袖们「看出这比喻是指着他们说的」（20:19），只因怕百姓才没有下手，可见他们明白他的意思。",
+        "en": "In the Old Testament the vineyard stands for Israel (Isaiah 5:1-7), so listeners knew the image. The owner sends servants who are beaten and shamed, standing for the prophets rejected through history; finally he sends his \"beloved son,\" who is thrown out and killed (20:13-15). It foretells Jesus' own end. He then quotes Psalm 118:22: the stone the builders rejected has become the cornerstone (20:17), meaning the rejected one becomes the foundation. Luke notes the leaders \"knew He had spoken this parable against them\" (20:19) and held back only for fear of the people."
+      },
+      "relatedVerses": [
+        9,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「凯撒的物当归给凯撒」是在说政治与信仰应该分开吗？",
+        "en": "Does \"render to Caesar\" mean politics and faith should be kept separate?"
+      },
+      "answer": {
+        "zh": "试探的人设了一个两难：说该纳税，会得罪痛恨罗马的百姓；说不该纳税，就会被告到罗马巡抚那里（20:20）。耶稣请他们拿出一个银钱，上面有凯撒的像和名号（20:24），既然他们使用着凯撒的钱，就应当还给凯撒应得的。接着他加上更重要的一句：「神的物当归给神」（20:25）。有些解经家指出，人是按神的形象造的（创世记 1:27），暗示人的整个生命都属于神。这句话并没有把信仰缩到私人领域，而是说：任何政权的要求都有限度，唯有神能要求人的全部。",
+        "en": "The spies set a dilemma: saying yes would offend a people who resented Rome, and saying no would earn an accusation before the Roman governor (20:20). Jesus asks for a denarius, bearing Caesar's image and inscription (20:24); since they use Caesar's coin, they should give Caesar what is his. Then comes the weightier line: \"and to God what is God's\" (20:25). Some interpreters note that humans bear God's image (Genesis 1:27), implying that all of life belongs to him. The saying does not shrink faith into a private corner; it says that any government's claim has limits, and only God may claim everything."
+      },
+      "relatedVerses": [
+        20,
+        22,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "复活之后「也不娶也不嫁」，那夫妻之爱到了天上就消失了吗？",
+        "en": "If there is no marrying in the resurrection, does married love just vanish?"
+      },
+      "answer": {
+        "zh": "撒都该人只承认摩西五经，不相信复活，他们用申命记 25:5-6 的「兄终弟及」律法编了一个七兄弟的故事来难倒耶稣。耶稣的回答分两层：第一，复活的生命和今世不同，不再需要婚姻来延续生命，「他们不能再死，和天使一样」（20:36）。「和天使一样」指不死的状态，并不是说人变成天使。第二，他引用出埃及记 3:6，神称自己是亚伯拉罕、以撒、雅各的神，神不是死人的神，乃是活人的神（20:37-38）。这一段并没有说爱会消失，而是说复活的生命远远超过我们现有的框架。",
+        "en": "The Sadducees accepted only the books of Moses and denied the resurrection; they built a story about seven brothers from the levirate law of Deuteronomy 25:5-6 to trip Jesus up. His answer has two parts. First, resurrection life differs from this age; marriage, which carries life forward, is no longer needed, \"for they can no longer die; they are like the angels\" (20:36). \"Like the angels\" speaks of being deathless, not of becoming angels. Second, he cites Exodus 3:6, where God calls himself the God of Abraham, Isaac and Jacob, and God is not the God of the dead but of the living (20:37-38). The passage does not say love disappears; it says resurrection life far exceeds our present categories."
+      },
+      "relatedVerses": [
+        27,
+        28,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「大卫既称他为主，他怎么又是大卫的子孙呢？」耶稣在问什么？",
+        "en": "\"David calls him Lord, so how is he his son?\" What is Jesus asking?"
+      },
+      "answer": {
+        "zh": "当时人们普遍期待弥赛亚（基督）是大卫的后裔。耶稣引用诗篇 110:1：「主对我主说：你坐在我的右边」，大卫在这里称那位将被高举的为「我主」（20:42-43）。如果弥赛亚只是大卫的后代，大卫为什么称他为主？这个问题没有被当场解答，却暗示：弥赛亚不仅是大卫的子孙，也比大卫更高。基督徒认为，这预示了耶稣既是人又是神的身份。使徒行传 2:34-36 中，彼得在五旬节也引用了这节诗篇来见证耶稣。",
+        "en": "People commonly expected the Messiah (Christ) to be David's descendant. Jesus quotes Psalm 110:1, \"The Lord said to my Lord, sit at My right hand,\" where David calls the one to be exalted \"my Lord\" (20:42-43). If the Messiah were only David's descendant, why would David call him Lord? The question is left unanswered on the spot, but it suggests that the Messiah is more than David's son; he is greater than David. Christians see this as pointing to Jesus as both human and divine. At Pentecost, Peter cites the same psalm in Acts 2:34-36 to bear witness to Jesus."
+      },
+      "relatedVerses": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        25
+      ],
+      "title": {
+        "zh": "神的物当归给神",
+        "en": "Give to God what is God's"
+      },
+      "note": {
+        "zh": "银钱上有凯撒的像，而人身上有神的像。这一句话把「纳税」的小问题，放进了更大的问题：我的生命归谁？",
+        "en": "The coin bears Caesar's image; people bear God's image. The saying lifts a small question about tax into a bigger one: to whom does my life belong?"
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        38
+      ],
+      "title": {
+        "zh": "神是活人的神",
+        "en": "God of the living"
+      },
+      "note": {
+        "zh": "耶稣从摩西书中一个简单的称呼，推出复活的盼望：神对亚伯拉罕的关系没有因死亡而结束。凡与神有关系的人，在他那里都是活着的。",
+        "en": "From a simple phrase in the books of Moses, Jesus draws the hope of resurrection: God's relationship with Abraham did not end at death. All who belong to God are alive to him."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        46,
+        47
+      ],
+      "title": {
+        "zh": "防备表面的虔诚",
+        "en": "Beware of show religion"
+      },
+      "note": {
+        "zh": "耶稣指出的不是某一类人，而是一种危险：爱被尊敬、爱高位，甚至借着长篇祷告掩饰对弱者的剥削。越是接近神的事，越要提防自己的动机。",
+        "en": "Jesus is naming not a class of people but a danger: loving honor and high seats, and using long prayers to cover exploitation of the weak. The closer we are to the things of God, the more we must watch our motives."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "祭司长",
+      "note": {
+        "zh": "圣殿事务的最高负责人，与文士、长老共同组成犹太公会的主要势力。",
+        "en": "The leading figures in temple affairs, who together with scribes and elders formed the main body of the Sanhedrin."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "银钱",
+      "note": {
+        "zh": "原文是第纳里，罗马银币，约等于一个工人一天的工资。上面刻着凯撒的头像和铭文。",
+        "en": "The denarius, a Roman silver coin worth roughly a day's wage, bearing Caesar's portrait and inscription."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "撒都该人",
+      "note": {
+        "zh": "一个与祭司阶层关系密切的犹太派别，只接受摩西五经为权威，不相信复活，也不信有天使和灵。",
+        "en": "A Jewish group linked to the priestly class that accepted only the books of Moses, and denied resurrection, angels and spirits."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "为哥哥生子立后",
+      "note": {
+        "zh": "指申命记 25:5-6 的「兄终弟及」律法：兄长无子而死，弟弟娶寡嫂，所生长子算作兄长的后嗣。",
+        "en": "Refers to the levirate law of Deuteronomy 25:5-6: when a brother died childless, his brother married the widow, and the firstborn counted as the dead man's heir."
+      }
+    },
+    {
+      "verse": 46,
+      "word": "长衣",
+      "note": {
+        "zh": "文士穿的显眼长袍，象征学问和地位。耶稣批评的是他们借此博取尊荣。",
+        "en": "The conspicuous long robes of the scribes, a mark of learning and status. Jesus criticizes their use of them to win honor."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "这一章里的人带着问题来见耶稣，有的是为了学习，有的是为了抓把柄，耶稣都回答了，却让人看清了他们自己的心。读经时我们也可以问自己：我是带着真实的问题来的，还是为了证明我已经有了答案？",
+    "en": "People come to Jesus with questions in this chapter, some to learn and some to trap him, and he answers all of them in a way that shows their hearts. When we read Scripture we can ask ourselves: am I coming with a real question, or only to prove I already have the answer?"
+  }
+}
