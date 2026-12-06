@@ -1,0 +1,191 @@
+{
+  "bookId": "psalms",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 4 篇：晚上的祷告",
+    "en": "Psalm 4: An Evening Prayer"
+  },
+  "subtitle": {
+    "zh": "在困苦里求怜恤，在床上学安静，最后安然睡下。",
+    "en": "Ask for mercy in distress, learn stillness in bed, and finally lie down in peace."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是大卫交与伶长、用丝弦乐器伴奏的诗。诗人先向神呼求，因为神曾在他困苦中使他宽广。然后他转向那些羞辱他的人，劝他们不要喜爱虚妄，要知道耶和华已经分别虔诚人归他自己。他劝人在床上思想、肃静，献上公义的祭。许多人问谁能指示我们什么好处，诗人却求神的脸光照他们，说神给他的喜乐胜过丰收的人。结尾他安然躺下睡觉。",
+    "en": "This psalm is David's, for the choirmaster with stringed instruments. The psalmist first calls on God, who gave him room when he was in distress. Then he turns to those shaming him, urging them not to love delusions and to know the LORD has set apart the godly for himself. He urges them to reflect on their beds and be silent, and to offer right sacrifices. Many ask, \"Who will show us some good?\" but he asks that God's face shine on them, and says the joy God gave him exceeds that of a rich harvest. At the end he lies down in peace and sleeps."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「在床上的时候，要心里思想」是什么意思？",
+        "en": "What does \"on your beds, search your hearts\" mean?"
+      },
+      "answer": {
+        "zh": "第 4 节说「应当畏惧，不可犯罪；在床上的时候，要心里思想，并要肃静」。这是睡前的自省：一天结束，在安静中检视自己的心。新约的以弗所书 4:26 写道「生气却不要犯罪」，许多解经家认为这是引用了这节诗的希腊文译本，原文「应当畏惧」也可以理解为「受搅动、发怒」。这里的重点是：情绪可以带到神面前，但不要让它引导我们犯罪。",
+        "en": "Verse 4 says, \"Tremble, and do not sin; on your beds, search your hearts, and be silent.\" It is bedtime self-examination: at day's end, in quiet, look at your heart. Ephesians 4:26 says \"Be angry and do not sin,\" which many interpreters take as drawing on the Greek translation of this verse; the Hebrew \"tremble\" can also mean be stirred up or angry. The point is that emotions can be brought to God without letting them steer us into sin."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「你使我心里快乐，胜过那丰收五谷新酒的人」比较了什么？",
+        "en": "What is compared in \"more joy than when their grain and wine abound\"?"
+      },
+      "answer": {
+        "zh": "在农业社会，丰收是最大的喜乐与保障。诗人说，神所给的喜乐比这更大。这并不是说物质不重要，而是说：当外在的一切都不稳定时（诗人此时正受人羞辱），神的同在仍然可以给人内在的喜乐。这与第 6 节的「谁能指示我们什么好处」形成对照：别人在向外寻找，他却已经在神的面光里找到。",
+        "en": "In an agrarian society a rich harvest was the greatest joy and security. The psalmist says the joy God gives is greater. It does not say material things do not matter but that when everything outward is unstable (he is being shamed), God's presence still gives inner joy. It contrasts with verse 6, \"Who will show us some good?\": others look outward while he has found it in the light of God's face."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「仰起脸来，光照我们」是什么意思？",
+        "en": "What does \"lift up the light of your face upon us\" mean?"
+      },
+      "answer": {
+        "zh": "这个说法与民数记 6:24-26 的祝福相呼应：「愿耶和华使他的脸光照你，赐恩给你」。神的脸向人发光，意思是神带着喜悦与恩惠看顾人。在诗人看来，真正的好处，不是别的，而是神本身的临在。",
+        "en": "It echoes the blessing of Numbers 6:24-26: \"The LORD make his face shine upon you and be gracious to you.\" God's face shining on someone means he looks on them with favor and grace. For the psalmist the real good is nothing less than God's own presence."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "诗篇 3 篇和 4 篇有什么联系？",
+        "en": "How are Psalms 3 and 4 connected?"
+      },
+      "answer": {
+        "zh": "诗篇 3 篇常被看作晨祷，因为诗人「醒着」；诗篇 4 篇的结尾是「安然睡觉」，常被看作晚祷。两篇都提到躺下睡觉，也都在敌对环境中表达信靠。这种联系有可能是编者有意排列的，但这只是一种常见的读法，不是定论。",
+        "en": "Psalm 3 is often seen as a morning prayer, since the psalmist wakes, while Psalm 4 ends with sleeping in peace and is often seen as an evening prayer. Both mention lying down to sleep and both express trust amid hostility. The placement may well be deliberate, though that is one common reading rather than a settled conclusion."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "你曾使我宽广",
+        "en": "You gave me room"
+      },
+      "note": {
+        "zh": "「宽广」与「困苦」（原意是狭窄）相对：神把人从窄处带到宽处。",
+        "en": "\"Room\" contrasts with \"distress\" (literally narrowness): God brings people from tight places into wide ones."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "心里思想，并要肃静",
+        "en": "Search your hearts and be silent"
+      },
+      "note": {
+        "zh": "一天结束时在安静中面对自己的心。",
+        "en": "At day's end, face your heart in quiet."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "安然躺下睡觉",
+        "en": "Lie down in peace"
+      },
+      "note": {
+        "zh": "安睡的原因不是环境安全，而是「独有你使我安然居住」。",
+        "en": "Peace comes not from safe surroundings but because \"you alone, LORD, make me dwell in safety.\""
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "显我为义的神",
+      "note": {
+        "zh": "直译是「我公义的神」，意思是神为他作出公正的判决，为他伸冤。",
+        "en": "Literally \"God of my righteousness\"; God who vindicates him."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "虚妄",
+      "note": {
+        "zh": "空虚、没有实质的东西。诗人指责人追逐没有价值的事。",
+        "en": "Emptiness, what has no substance; he accuses people of chasing worthless things."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "公义的祭",
+      "note": {
+        "zh": "按神的要求献上的祭，心与行为都正直。",
+        "en": "Sacrifices offered as God requires, with right heart and conduct."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "安然居住",
+      "note": {
+        "zh": "原文含有「没有恐惧地安稳居住」的意思。",
+        "en": "The Hebrew carries the sense of dwelling securely without fear."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "睡前花两分钟问自己：今天有什么情绪还在心里？把它交给神，再躺下。不必解决，只需要放下。",
+    "en": "Spend two minutes before bed asking what feelings from the day remain. Hand them to God, then lie down. You need not solve them, only release them."
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "bookId": "psalms",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 5 篇：清早的呼求",
+    "en": "Psalm 5: A Morning Cry"
+  },
+  "subtitle": {
+    "zh": "清晨把心意摆在神面前，在恶人包围中，求神引领我走正直的路。",
+    "en": "At dawn he lays his case before God and asks to be led in a straight path among his enemies."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这是大卫交与伶长、用吹的乐器的诗。他在早晨向神陈明心意，并等候。他深信神不喜悦恶事，恶人不能与神同居，说谎言的、好流人血弄诡诈的，神都憎恶。至于他自己，要凭神丰盛的慈爱进入神的居所，在圣殿下拜。他求神引领他，因为仇敌的口中没有诚实，喉咙像敞开的坟墓。他求神定他们的罪，也愿投靠神的人喜乐，因为神必赐福与义人，用恩惠如同盾牌护卫他。",
+    "en": "This psalm is David's, for the choirmaster with flutes. In the morning he lays his case before God and waits. He is sure God is not a God who delights in wickedness; evil cannot dwell with him; boastful people, liars and the bloodthirsty are detestable to him. As for himself, by God's abundant steadfast love he will enter God's house and bow in reverence. He asks to be led, because his enemies' mouths hold no truth and their throats are open graves. He asks God to declare them guilty, and for all who take refuge in him to rejoice, for God blesses the righteous and covers him with favor as with a shield."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「早晨我必向你陈明」是什么意思？",
+        "en": "What does \"in the morning I lay my requests before you\" mean?"
+      },
+      "answer": {
+        "zh": "「陈明」这个词在原文有「摆放整齐」的意思，常用在祭坛上摆放祭物（参利未记 1:7-8）。许多解经家认为，这里的画面是：诗人把自己的祷告像祭物那样，仔细摆在神面前，然后「警醒」等候回应。这不只是说一句话了事，而是祷告后期待神的作为。",
+        "en": "The Hebrew for \"lay out\" means to arrange in order, and is used for setting out sacrifices on the altar (see Leviticus 1:7-8). Many interpreters see a picture of the psalmist setting his prayer before God like an offering, carefully, then watching expectantly. It is not just speaking and moving on but waiting for God to act."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么诗人对「恶人」说得这么重？",
+        "en": "Why does the psalmist speak so strongly of \"the wicked\"?"
+      },
+      "answer": {
+        "zh": "第 4-6 节集中说明神的性情：他不是喜悦恶事的神，恶人不能与他同居。这不是诗人在发泄个人的恨，而是在说明神的圣洁与公义。信徒会期待神管理这个世界的不义，这本来就是对神良善的信靠。同时我们要留意，诗人并没有自己报复，而是把这事交给神。读这样的诗，也可以问：我自己有没有在说谎言、弄诡诈？",
+        "en": "Verses 4-6 focus on God's character: he is not a God who delights in wickedness and evil cannot dwell with him. It is not personal venting but a statement of God's holiness and justice. Expecting God to deal with injustice is itself a trust in his goodness. Note too that the psalmist does not avenge himself but leaves it to God. Reading it, we can also ask whether we ourselves tell lies or practice deceit."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「喉咙是敞开的坟墓」为什么保罗在罗马书里引用？",
+        "en": "Why does Paul quote \"their throat is an open grave\" in Romans?"
+      },
+      "answer": {
+        "zh": "罗马书 3:13 引用了这句话，与其他旧约经文串在一起，用来论证「世人都犯了罪」。在诗篇 5 篇中，它形容敌人说话的腐败与欺骗。保罗把它用在更普遍的层面，说明人类的罪不是少数人的问题。这个例子也说明，新约作者常常把旧约的话放在更大的救恩叙事里使用。",
+        "en": "Romans 3:13 quotes this line, strung with other Old Testament texts, to argue that all have sinned. In Psalm 5 it describes the corrupt, deceitful speech of the enemies. Paul uses it on a wider scale, to show that sin is not a problem of only a few. It also illustrates how New Testament writers use the Old Testament within the larger story of salvation."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "诗人凭什么进入神的居所？",
+        "en": "On what basis does the psalmist enter God's house?"
+      },
+      "answer": {
+        "zh": "第 7 节的答案是：「凭你丰盛的慈爱」（hesed，立约的、不离不弃的爱）。他没有说凭自己的义。他进去，是出于神的恩，并且「存敬畏你的心」下拜。这一点很重要：他对神的亲近，建立在神的慈爱之上，而不是自己的功劳。",
+        "en": "Verse 7 answers: \"by your abundant steadfast love\" (hesed, covenant faithful love). He does not say by his own righteousness. He enters by God's grace and bows in reverence. This matters: his access rests on God's love, not his merit."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "早晨",
+        "en": "In the morning"
+      },
+      "note": {
+        "zh": "把一天最先的时间给神，是一种姿态：先向神陈明，再面对事情。",
+        "en": "Giving the day's first hour to God is a posture: set it before him, then face things."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "凭你丰盛的慈爱",
+        "en": "By your abundant steadfast love"
+      },
+      "note": {
+        "zh": "亲近神的根基是他的慈爱。",
+        "en": "The foundation for approaching God is his steadfast love."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "如同盾牌",
+        "en": "As with a shield"
+      },
+      "note": {
+        "zh": "神的恩惠像盾牌四面护卫。",
+        "en": "God's favor surrounds like a shield."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "用吹的乐器",
+      "note": {
+        "zh": "原文可能指笛类乐器，具体所指不确定。",
+        "en": "Probably wind instruments such as flutes, though the exact meaning is uncertain."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "警醒",
+      "note": {
+        "zh": "原意是「守望」，是带着期待等候。",
+        "en": "Literally to watch expectantly, like a lookout."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "敞开的坟墓",
+      "note": {
+        "zh": "形容他们的话语散发死亡与腐败的气息。",
+        "en": "Picturing their words as exhaling death and decay."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "投靠",
+      "note": {
+        "zh": "与诗篇 2:12 的「投靠」是同一个词，两篇相呼应。",
+        "en": "The same word as \"take refuge\" in Psalm 2:12."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "明天早晨，在看手机之前，花一分钟把今天最重的一件事摆在神面前，然后「警醒」，留意他怎样回应。",
+    "en": "Tomorrow morning, before checking your phone, take one minute to lay the heaviest thing of your day before God, then watch for how he answers."
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "bookId": "psalms",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 3 篇：在逃亡的夜里安睡",
+    "en": "Psalm 3: Sleeping Through a Night on the Run"
+  },
+  "subtitle": {
+    "zh": "大卫逃避押沙龙时写下：敌人再多，我也能躺下睡觉。",
+    "en": "Written as David fled Absalom: however many foes, I can lie down and sleep."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "标题说这是大卫逃避他儿子押沙龙的时候作的诗，事见撒母耳记下 15 至 18 章。敌人的人数增加，有人说他得不着神的帮助。可是诗人说：你，耶和华，是我四围的盾牌，是我的荣耀，又是叫我抬起头来的。他躺下睡觉，醒来，都因为耶和华保佑他。虽有成万的百姓围攻，他也不怕。最后他求神起来救他，并承认：救恩属乎耶和华。",
+    "en": "The heading says David wrote this when he fled from his son Absalom (see 2 Samuel 15–18). His foes multiply, and many say there is no help for him in God. Yet the psalmist says: you, LORD, are a shield around me, my glory, the One who lifts my head. He lies down and sleeps and wakes again because the LORD sustains him. He does not fear though tens of thousands set themselves against him. He asks God to rise and save, and confesses: salvation belongs to the LORD."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗的背景是什么？",
+        "en": "What is the background of this psalm?"
+      },
+      "answer": {
+        "zh": "大卫的儿子押沙龙发动叛乱，大卫被迫离开耶路撒冷，一路哭泣、蒙头赤脚（撒母耳记下 15:30）。这不只是政治危机，而是父子之间的撕裂，所以诗中那种被许多人围攻的孤立感格外沉重。标题的信息是后来编者所加，但许多学者认为是可靠的传统，这首诗读起来也确实与这种处境契合。",
+        "en": "David's son Absalom rebelled and David was forced out of Jerusalem, weeping, with covered head and bare feet (2 Samuel 15:30). It is not just a political crisis but a tearing of father and son, which makes the sense of being surrounded unusually heavy. The heading was added by later editors, but many scholars regard it as a reliable tradition and the psalm fits the situation well."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「细拉」是什么？",
+        "en": "What is \"Selah\"?"
+      },
+      "answer": {
+        "zh": "「细拉」（Selah）在诗篇中出现了七十多次，它的确切意思已不可考。常见的推测是：它是音乐或朗诵上的停顿、提示，让人暂停、思想前面所唱的。我们无法确定，所以读到它时，不妨把它当作「停一下」的邀请。",
+        "en": "\"Selah\" appears over seventy times in the Psalms and its exact meaning is lost. Common guesses are a musical or recitation marker for a pause, inviting reflection on what was just sung. We cannot be sure, so when you meet it you can treat it as an invitation to stop for a moment."
+      },
+      "relatedVerses": [
+        2,
+        4,
+        8
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么在这样的处境中还能睡着？",
+        "en": "How can he sleep in such circumstances?"
+      },
+      "answer": {
+        "zh": "第 5 节说：「我躺下睡觉，我醒着，耶和华都保佑我。」诗人的安睡并不是因为危险消失了，而是因为他知道谁在看守。诗篇 4:8 说「我必安然躺下睡觉」，与此呼应。在逃亡之夜还能睡去，这是信靠的具体表现。诗篇 127:2 也说，神赐给他所爱的人安睡。",
+        "en": "Verse 5: \"I lie down and sleep; I wake again, because the LORD sustains me.\" His rest is not because danger has gone but because he knows who keeps watch. Psalm 4:8 echoes it with \"in peace I will lie down and sleep.\" Sleeping on a night on the run is trust in concrete form. Psalm 127:2 also says God gives sleep to those he loves."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「打了敌人的腮骨，敲碎恶人的牙齿」要怎么读？",
+        "en": "How should we read \"strike my enemies on the jaw, break the teeth of the wicked\"?"
+      },
+      "answer": {
+        "zh": "这是诗篇中常见的求神审判的语言，画面是野兽被制服，不能再撕咬。诗人没有自己动手报复，而是把申冤交给神，这一点值得留意。基督徒读这样的话，需要同时记住耶稣教导我们爱仇敌（马太福音 5:44）。许多解经家认为，这类祷告可以教我们诚实地把愤怒带到神面前，而不是自己报复。",
+        "en": "This is typical psalmic language asking God to judge, picturing a beast subdued so it can no longer bite. The psalmist does not take revenge himself but leaves vindication to God, which is worth noting. Christians reading such words need also to remember Jesus' call to love enemies (Matthew 5:44). Many interpreters say such prayers teach us to bring anger honestly to God rather than avenge ourselves."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "叫我抬起头来的",
+        "en": "The One who lifts my head"
+      },
+      "note": {
+        "zh": "一个被羞辱、低着头逃亡的人，被神扶起头来。",
+        "en": "A humiliated man fleeing with bowed head has it lifted by God."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "躺下睡觉",
+        "en": "I lie down and sleep"
+      },
+      "note": {
+        "zh": "安睡是信靠的见证。",
+        "en": "Sleep is a testimony of trust."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "救恩属乎耶和华",
+        "en": "Salvation belongs to the LORD"
+      },
+      "note": {
+        "zh": "整首诗的结论，也是诗人愿意把结果交出去的态度。",
+        "en": "The psalm's conclusion, and the psalmist's willingness to hand over the outcome."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "得不着神的帮助",
+      "note": {
+        "zh": "敌人的话直指他的信仰：连神也不管你了。这是信徒最痛的攻击之一。",
+        "en": "The enemies' words attack his faith directly: even God has abandoned you. One of the most painful attacks on a believer."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "盾牌",
+      "note": {
+        "zh": "遮挡攻击的防护，诗篇中常用来比喻神的保护。",
+        "en": "A defense against attack, a frequent psalm image for God's protection."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "圣山",
+      "note": {
+        "zh": "指锡安，神的居所。大卫虽然被迫离开，仍然向那里呼求。",
+        "en": "Zion, God's dwelling. Though driven away, David still calls toward it."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "求你起来",
+      "note": {
+        "zh": "诗篇中常见的呼求，请神采取行动。",
+        "en": "A common psalm cry asking God to act."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你今晚因为某件事睡不着，试着读一遍第 5 节，然后把那件事用一句话交给神。睡不着时的祷告，也是一种躺下。",
+    "en": "If you cannot sleep tonight over something, read verse 5 and hand that matter to God in a single sentence. Praying when sleepless is itself a kind of lying down."
+  }
+}
