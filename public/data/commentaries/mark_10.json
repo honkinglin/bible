@@ -1,0 +1,225 @@
+{
+  "bookId": "mark",
+  "chapter": 10,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马可福音 第 10 章：婚姻、财富与「人子来是要服事人」",
+    "en": "Mark 10: Marriage, Wealth, and \"The Son of Man Came to Serve\""
+  },
+  "subtitle": {
+    "zh": "耶稣论离婚、接待小孩子、对富有的人说话，第三次预言受难，回答雅各约翰的请求，并医治瞎子巴底买。",
+    "en": "Jesus teaches on divorce, welcomes children, speaks to a rich man, predicts his death a third time, answers James and John, and heals Bartimaeus."
+  },
+  "readingTime": "10 min",
+  "funOverview": {
+    "zh": "法利赛人来问离婚，耶稣把他们带回创造的起头：「神所配合的，人不可分开。」他又抱起小孩子祝福，说神国是属于这样的人。富有的少年人问如何承受永生，耶稣爱他，要他「变卖所有的，来跟从我」，他却忧愁地走了。耶稣第三次预言受难，对争座位的雅各、约翰说：「人子来是要服事人，并且舍命，作多人的赎价。」最后在耶利哥，瞎子巴底买大声呼求，得见光明，跟随耶稣。",
+    "en": "Jesus goes to Judea beyond the Jordan, and Pharisees test him: \"Is it lawful for a man to divorce his wife?\" He takes them back to creation: \"God made them male and female... the two will become one flesh... what God has joined together, let man not separate.\" People bring little children for Jesus to touch, the disciples rebuke them, and Jesus is indignant: \"Let the little children come to Me, and do not hinder them! For the kingdom of God belongs to such as these.\" A man runs up and kneels: \"Good Teacher, what must I do to inherit eternal life?\" Jesus looks at him, loves him, and says, \"There is one thing you lack: Go, sell everything you own and give to the poor... Then come, follow Me.\" The man goes away sorrowful, for he has great wealth. Jesus says how hard it is for the rich to enter the kingdom, and that a camel through a needle's eye is easier, yet all things are possible with God. On the road up to Jerusalem Jesus predicts his death for the third time. James and John ask for seats at his right and left, and Jesus says, \"even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.\" At Jericho the blind beggar Bartimaeus cries out, \"Son of David, have mercy on me!\" Jesus heals him, and he follows Jesus along the road."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣关于离婚的教导是什么意思？",
+        "en": "What does Jesus teach about divorce?"
+      },
+      "answer": {
+        "zh": "法利赛人问的是合不合律法（10:2），耶稣先问摩西怎么吩咐（10:3），再指出摩西的准许是因为人心硬（10:5），然后回到创造时神的心意：男女二人成为一体，神所配合的人不可分开（10:6-9）。对门徒，他进一步说休妻另娶就是犯奸淫（10:11-12）。马太福音 19:9 有「除非为淫乱的缘故」的例外句，基督徒对此如何理解有不同看法。马可的重点在于婚姻的严肃性，以及神的原初心意。",
+        "en": "The Pharisees ask what is lawful (10:2). Jesus first asks what Moses commanded (10:3), notes that Moses permitted divorce because of hardness of heart (10:5), and returns to God's design at creation: the two become one flesh, and what God has joined, man must not separate (10:6-9). To the disciples he adds that divorcing and remarrying is adultery (10:11-12). Matthew 19:9 contains an exception clause, \"except for sexual immorality,\" and Christians understand its bearing differently. Mark's emphasis is on the seriousness of marriage and God's original intention."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        8,
+        9,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「像小孩子一样接受神的国」是什么意思？",
+        "en": "What does it mean to receive the kingdom like a little child?"
+      },
+      "answer": {
+        "zh": "在当时的社会，小孩子没有地位，也没有什么可以夸耀的。门徒责备带孩子来的人，耶稣却很恼怒（10:13-14）。他说神国是属于这样的人，并且不像小孩子那样接受神国的，断不能进去（10:15）。重点是以接受礼物的态度来领受，而不是靠功劳去争取。接下来富有的少年人想「做什么」来承受永生，正好与此形成对比。",
+        "en": "In that society a child had no status and nothing to boast of. The disciples rebuke those bringing children, but Jesus is indignant (10:13-14). He says the kingdom belongs to such as these and that whoever does not receive it like a little child will never enter it (10:15). The point is receiving it as a gift rather than earning it. The rich man who follows asks what he must \"do\" to inherit eternal life, a deliberate contrast."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣为什么对富有的少年人说「你为什么称我是良善的？」",
+        "en": "Why does Jesus ask the rich man, \"Why do you call Me good?\""
+      },
+      "answer": {
+        "zh": "耶稣说：「除了神以外，没有一个是良善的」（10:18）。这句话不是否认自己的良善，而是促使对方思考：他称耶稣为「良善」时，是否明白自己在说什么。耶稣随后引用诫命的后半部分（10:19），那人说自己从小都遵守了（10:20）。耶稣爱他，指出他缺少的一件事，就是放下财物来跟从（10:21）。这里暴露的是他心中真正的主人。",
+        "en": "Jesus says, \"No one is good except God alone\" (10:18). He is not denying his own goodness but prompting the man to consider what he means by calling him good. Jesus then lists the commandments dealing with others (10:19), and the man says he has kept them from youth (10:20). Jesus loves him and names what he lacks: to let go of his possessions and follow (10:21). This exposes what really rules his heart."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "骆驼穿过针的眼，富人就不能得救吗？",
+        "en": "If a camel through a needle's eye is easier, can the rich not be saved?"
+      },
+      "answer": {
+        "zh": "骆驼是当地最大的牲畜，针眼极小，这是夸张的说法，用来表示靠自己绝无可能。门徒的反应是更加惊奇，问：「这样，谁能得救呢？」（10:26）耶稣回答：「在人是不能，在神却不然，因为神凡事都能」（10:27）。所以重点不是富人特别不可能，而是任何人得救都不是人自己能做到的，要靠神的恩典。",
+        "en": "The camel was the largest local animal and a needle's eye is tiny; the image is hyperbole for sheer impossibility by human effort. The disciples are even more astonished and ask, \"Who then can be saved?\" (10:26). Jesus answers, \"With man this is impossible, but not with God. For all things are possible with God\" (10:27). The point is not that the rich are uniquely hopeless, but that salvation is beyond anyone's own ability and depends on God's grace."
+      },
+      "relatedVerses": [
+        23,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「作多人的赎价」是什么意思？",
+        "en": "What does \"a ransom for many\" mean?"
+      },
+      "answer": {
+        "zh": "「赎价」指为释放被掳的人或奴隶所付的代价。耶稣说他来是要「舍命，作多人的赎价」（10:45），说明他的死不是意外，而是他来的目的，并且是代替别人。这句话出现在门徒争论谁为大的背景中，大的反而是服事人的。「多人」在这里并不是限制范围，而是强调许许多多的人。",
+        "en": "A ransom is the price paid to free captives or slaves. Jesus says he came \"to give His life as a ransom for many\" (10:45), so his death is not an accident but the purpose of his coming, and it is on behalf of others. It stands in the context of disciples jostling for greatness, where the great one is the one who serves. \"Many\" here emphasizes the multitude rather than setting a limit."
+      },
+      "relatedVerses": [
+        43,
+        44,
+        45
+      ],
+      "tag": {
+        "zh": "字词解释",
+        "en": "Word Study"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "神所配合的，人不可分开",
+        "en": "What God Has Joined"
+      },
+      "note": {
+        "zh": "耶稣越过摩西的准许，回到创造的旨意，把婚姻放在神的作为之下。",
+        "en": "Jesus bypasses Moses' concession and returns to the creation purpose, placing marriage under God's own act."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        21
+      ],
+      "title": {
+        "zh": "耶稣看着他，爱他",
+        "en": "Jesus Looked at Him and Loved Him"
+      },
+      "note": {
+        "zh": "这是福音书中少有的说耶稣「爱」某个人的地方。耶稣的要求出于爱，但那人仍选择了离开。",
+        "en": "A rare place where a Gospel says Jesus loved a particular person. His demand comes from love, yet the man still walks away."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        45
+      ],
+      "title": {
+        "zh": "人子来是要服事人",
+        "en": "The Son of Man Came to Serve"
+      },
+      "note": {
+        "zh": "这句话概括了耶稣的使命，也是全书后半部分的钥匙：服事与舍命。",
+        "en": "This summarizes Jesus' mission and is a key to the second half of the Gospel: service and self-giving."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "心硬",
+      "note": {
+        "zh": "指人对神的心意顽梗不听从。耶稣说摩西的准许是因为这个缘故，并不是神的原意。",
+        "en": "Refers to stubborn resistance to God's will. Jesus says Moses' concession was given because of this, not as God's ideal."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "缺少一件",
+      "note": {
+        "zh": "这一件事并不是再多做一件善行，而是放下所倚靠的财物，来跟从耶稣。",
+        "en": "The one thing is not another good deed but releasing the possessions he trusts, and following Jesus."
+      }
+    },
+    {
+      "verse": 38,
+      "word": "杯",
+      "note": {
+        "zh": "在旧约中常指神所分给的命运，有时指审判（如以赛亚书 51:17）。耶稣用它指自己即将受的苦难。",
+        "en": "In the Old Testament a cup often means one's God-given lot, sometimes judgment (e.g., Isaiah 51:17). Jesus uses it for the suffering he is about to undergo."
+      }
+    },
+    {
+      "verse": 47,
+      "word": "大卫的子孙",
+      "note": {
+        "zh": "弥赛亚的称号。巴底买虽然看不见，却比许多人更清楚耶稣是谁。",
+        "en": "A messianic title. Though blind, Bartimaeus sees who Jesus is more clearly than many."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "那位少年人问「我要做什么」，耶稣的回应却是「来跟从我」。可以想一想：有什么东西是你很难放手，却又阻碍你完全跟从耶稣的？也可以像巴底买一样，不被周围的声音压住，大声向耶稣呼求。",
+    "en": "The rich man asked what he must do, and Jesus replied, \"Come, follow Me.\" Consider what you find hardest to release that keeps you from following fully. And like Bartimaeus, do not let the voices around you drown out your cry to Jesus."
+  }
+}

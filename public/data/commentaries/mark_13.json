@@ -1,0 +1,194 @@
+{
+  "bookId": "mark",
+  "chapter": 13,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马可福音 第 13 章：橄榄山上的讲论",
+    "en": "Mark 13: The Olivet Discourse"
+  },
+  "subtitle": {
+    "zh": "耶稣预言圣殿将被拆毁，警告门徒不被迷惑、要忍耐到底，并以「警醒」作结。",
+    "en": "Jesus foretells the temple's destruction, warns the disciples against deception, calls for endurance, and ends with the command to keep watch."
+  },
+  "readingTime": "10 min",
+  "funOverview": {
+    "zh": "门徒夸赞圣殿的石头和建筑多么壮观，耶稣却说：「将来在这里没有一块石头留在石头上，不被拆毁了。」在橄榄山上，彼得、雅各、约翰和安得烈私下问他什么时候发生。耶稣先警告他们不要被迷惑，将有假基督出现，有战争、地震、饥荒，这只是「灾难的起头」。他们要被交给公会、站在君王面前作见证，福音必须先传给万民。耶稣说当看见「行毁坏可憎的」站在不当站的地方，犹太的人要逃到山上，那日子是从未有过的灾难。之后，人子要驾云降临，差遣天使聚集他的选民。耶稣用无花果树作比喻，又说那日子和时辰没有人知道，连天使和子也不知道，只有父知道。所以他再三嘱咐：「你们要谨慎，警醒祈祷。」",
+    "en": "The disciples admire the temple's stones and buildings, but Jesus says, \"Not one stone here will be left on another; every one will be thrown down.\" On the Mount of Olives Peter, James, John, and Andrew ask privately when this will happen. Jesus first warns against deception: false Christs will come, with wars, earthquakes, and famines, but these are only \"the beginning of birth pains.\" They will be handed over to councils and stand before kings as witnesses, and the gospel must first be proclaimed to all nations. When they see \"the abomination of desolation\" standing where it should not be, those in Judea must flee to the mountains, in days of unparalleled tribulation. Afterward they will see the Son of Man coming in the clouds, sending angels to gather his elect. Jesus gives the fig tree lesson and says that no one knows that day or hour, not the angels, nor the Son, but only the Father. So he repeats: \"Be on your guard and stay alert!\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章是在讲耶路撒冷的毁灭，还是世界末日？",
+        "en": "Is this chapter about Jerusalem's destruction or the end of the world?"
+      },
+      "answer": {
+        "zh": "门徒的问题是关于圣殿的毁灭（13:1-4），耶稣的回答则把近处的事和远处的事交织在一起。许多解经家认为，13:5-23 主要涉及公元 70 年耶路撒冷被毁，而 13:24-27 讲人子驾云降临。也有人认为整章都指向末世，或两者同时有应验。读者可以看出这段话有多层含义，理解上存在不同看法，不必强求某一种。",
+        "en": "The disciples ask about the temple's destruction (13:1-4), and Jesus' answer interweaves nearer and farther events. Many interpreters take 13:5-23 as chiefly about the fall of Jerusalem in AD 70 and 13:24-27 as the coming of the Son of Man. Others read the whole chapter as end-time, or as having both fulfillments. The passage has layered meaning and Christians hold differing views, so it is wise not to be dogmatic."
+      },
+      "relatedVerses": [
+        2,
+        4,
+        14,
+        24,
+        26
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「行毁坏可憎的」是什么？",
+        "en": "What is \"the abomination of desolation\"?"
+      },
+      "answer": {
+        "zh": "这个词出自但以理书（9:27；11:31；12:11），原指公元前 2 世纪安提阿古四世在圣殿中立起异教祭坛。马可说「读者要会意」（13:14），并说它「站在不当站的地方」。不同解经家认为它指公元 70 年罗马军队的亵渎，或指未来的敌基督。经文没有明确说明，所以更稳妥的是看出其核心意思：圣殿将被亵渎，要赶紧逃离。",
+        "en": "The phrase comes from Daniel (9:27; 11:31; 12:11) and originally recalls Antiochus IV setting up a pagan altar in the temple in the second century BC. Mark says \"let the reader understand\" (13:14) and that it stands \"where it should not be.\" Interpreters variously see it as the Roman desecration of AD 70 or a future antichrist figure. The text does not specify, so the safer reading is its central point: the temple will be desecrated and the right response is urgent flight."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "字词解释",
+        "en": "Word Study"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「这世代还没有过去，这些事都要成就」是什么意思？",
+        "en": "What does \"this generation will not pass away until all these things have happened\" mean?"
+      },
+      "answer": {
+        "zh": "这是本章最有争议的一句话（13:30）。一种看法是「这世代」指耶稣同时代的人，指的是公元 70 年的事。另一种看法认为「世代」可指「民族」，或指看见这些征兆的那一代人。这两种读法都需要结合 13:32，那日子和时辰只有父知道，所以不能用来计算日期。",
+        "en": "This is one of the chapter's most debated lines (13:30). One view takes \"this generation\" as Jesus' contemporaries, referring to the events of AD 70. Another says \"generation\" can mean \"race\" or the generation that sees these signs. Either reading must be held together with 13:32: only the Father knows the day and hour, so the verse cannot be used to calculate dates."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        32
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么说连子也不知道那日子和时辰？",
+        "en": "Why does Jesus say even the Son does not know the day or hour?"
+      },
+      "answer": {
+        "zh": "13:32 说：「至于那日子，那时辰，没有人知道，连天上的使者也不知道，子也不知道，惟有父知道。」这是福音书中少有的明确提到子的知识有限。许多基督徒把它理解为耶稣在道成肉身的地位上，主动顺服于父，不是否认他的神性。无论如何，这节经文的实际用意很清楚：不要去推算日期，而要警醒。",
+        "en": "Mark 13:32 says, \"No one knows about that day or hour, not even the angels in heaven, nor the Son, but only the Father.\" It is one of the few places in the Gospels that explicitly speaks of limits on the Son's knowledge. Many Christians understand it as Jesus, in his incarnate state, voluntarily submitting to the Father, not denying his deity. In any case the practical purpose is clear: do not calculate dates, but keep watch."
+      },
+      "relatedVerses": [
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        13
+      ],
+      "title": {
+        "zh": "坚忍到底的必得救",
+        "en": "The One Who Endures Will Be Saved"
+      },
+      "note": {
+        "zh": "耶稣没有应许信徒不受苦，而是应许在苦难中忍耐的人必得救。",
+        "en": "Jesus does not promise believers will avoid suffering, but that the one who perseveres through it will be saved."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        31
+      ],
+      "title": {
+        "zh": "我的话不能废去",
+        "en": "My Words Will Never Pass Away"
+      },
+      "note": {
+        "zh": "天地会废去，耶稣的话却不会。这是整章可靠性的根基。",
+        "en": "Heaven and earth will pass away, but Jesus' words will not. This is the foundation for trusting everything in the chapter."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        33,
+        37
+      ],
+      "title": {
+        "zh": "警醒",
+        "en": "Keep Watch"
+      },
+      "note": {
+        "zh": "整个讲论最后落在一句话：警醒。耶稣把这话对所有人说。",
+        "en": "The whole discourse lands on one word: watch. Jesus says it to everyone."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 8,
+      "word": "产难的起头",
+      "note": {
+        "zh": "「产难」的比喻表示这些事是痛苦的开始，而不是结束，之后会有新的出生。",
+        "en": "The birth-pains image says these things are the start of pain rather than the end, leading to a new birth."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "读者要会意",
+      "note": {
+        "zh": "这是马可对读者的插话，提示这里引用了但以理书，需要留心思考。",
+        "en": "Mark's aside to the reader, signaling an allusion to Daniel that requires careful reflection."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "人子",
+      "note": {
+        "zh": "「驾云降临」的画面来自但以理书 7:13-14，指人子得到权柄和国度。",
+        "en": "The image of coming in clouds draws on Daniel 7:13-14, where the Son of Man receives authority and a kingdom."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "不必为日期焦虑，也不必被各种说法吓倒。耶稣给的是一个清晰的方向：不被迷惑、忍耐到底、保持警醒。可以想想，今天什么会让你昏昏欲睡？",
+    "en": "There is no need to be anxious about dates or frightened by every claim. Jesus gives a clear direction: do not be deceived, endure, and keep watch. Ask what makes you drowsy today."
+  }
+}

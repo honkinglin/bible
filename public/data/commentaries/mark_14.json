@@ -1,0 +1,224 @@
+{
+  "bookId": "mark",
+  "chapter": 14,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马可福音 第 14 章：膏抹、晚餐、客西马尼与被捕受审",
+    "en": "Mark 14: Anointing, the Supper, Gethsemane, Arrest, and Trial"
+  },
+  "subtitle": {
+    "zh": "耶稣被一个女人膏抹，设立最后的晚餐，在客西马尼祷告，被犹大出卖，在公会受审，彼得三次否认主。",
+    "en": "Jesus is anointed, institutes the Last Supper, prays in Gethsemane, is betrayed by Judas, tried before the council, and denied by Peter."
+  },
+  "readingTime": "12 min",
+  "funOverview": {
+    "zh": "逾越节前两天，祭司长和文士想暗中捉拿耶稣。在伯大尼，一个女人打破玉瓶，把极贵的香膏浇在耶稣头上，有人恼怒她浪费，耶稣却说：「她所做的是一件美事。」十二门徒之一的犹大去找祭司长，答应出卖耶稣。逾越节晚上，耶稣说有一人要卖他，又拿起饼说：「你们拿着吃，这是我的身体。」拿起杯说：「这是我立约的血，为许多人流出来的。」他预言门徒都要跌倒，彼得说就是死也不会不认他，耶稣说鸡叫两遍以前他要三次不认主。在客西马尼，耶稣极其惊恐忧愁，祷告说：「阿爸，父啊，……求你将这杯撤去，然而不要照我所愿的，只要照你所愿的。」犹大带着人来，用亲嘴作暗号，门徒都离开他逃走了。在大祭司面前，耶稣承认自己是基督，被定为该死的罪。彼得在院子里三次否认，鸡叫了，他想起耶稣的话，就痛哭起来。",
+    "en": "Two days before the Passover the chief priests and scribes seek a covert way to arrest Jesus. At Bethany a woman breaks an alabaster jar of costly perfume over his head; some are indignant at the waste, but Jesus says, \"She has done a beautiful deed to Me.\" Judas Iscariot goes to the chief priests to betray him. At the Passover meal Jesus says one of them will betray him, then takes bread: \"Take it; this is My body,\" and the cup: \"This is My blood of the covenant, which is poured out for many.\" He predicts they will all fall away; Peter insists he never will, and Jesus says he will deny him three times before the rooster crows twice. In Gethsemane Jesus is deeply troubled and prays, \"Abba, Father... Take this cup from Me. Yet not what I will, but what You will.\" Judas arrives with a crowd and identifies Jesus with a kiss, and the disciples flee. Before the high priest Jesus affirms he is the Christ and is condemned as deserving death. In the courtyard Peter denies him three times, and when the rooster crows he remembers and weeps."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣为什么说这个女人的膏抹是为了他的安葬？",
+        "en": "Why does Jesus say the woman's anointing is for his burial?"
+      },
+      "answer": {
+        "zh": "在场的人觉得这是浪费，本来可以卖三百多银钱周济穷人（14:4-5）。耶稣说她所做的是美事，又说「她是尽她所能的，她是为我的安葬，把香膏预先浇在我身上」（14:6-8）。当时门徒还不明白他将要死，这个女人的举动却无意中预备了他的安葬。耶稣也说这件事将在福音所传到之处被述说，作为纪念（14:9）。",
+        "en": "Onlookers call it waste: it could have been sold for over three hundred denarii for the poor (14:4-5). Jesus calls it a beautiful deed and says, \"She has done what she could to anoint My body in advance of My burial\" (14:6-8). The disciples still do not grasp his coming death, yet her act prepares for his burial. Jesus says her deed will be told wherever the gospel is preached, in memory of her (14:9)."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「这是我的身体」「这是我立约的血」是什么意思？",
+        "en": "What does \"this is My body\" and \"this is My blood of the covenant\" mean?"
+      },
+      "answer": {
+        "zh": "耶稣在逾越节的晚餐中，把饼和杯赋予新的意义（14:22-24）。「立约的血」让人想起出埃及记 24:8，摩西用血与以色列人立约；「为许多人流出来」则呼应以赛亚书 53 章的受苦仆人。不同教会对饼和杯的理解有所不同，有的认为是象征，有的认为是真实临在。但共同点是：耶稣把自己的死看为立约的祭，是为别人而舍的。",
+        "en": "At the Passover meal Jesus gives the bread and cup new meaning (14:22-24). \"Blood of the covenant\" recalls Exodus 24:8, where Moses sealed the covenant with blood, and \"poured out for many\" echoes the suffering servant of Isaiah 53. Churches differ on how to understand the bread and cup, as symbol or as real presence. What they share is that Jesus sees his death as a covenant sacrifice given for others."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣在客西马尼为什么那样惊恐忧愁？",
+        "en": "Why is Jesus so distressed in Gethsemane?"
+      },
+      "answer": {
+        "zh": "马可写耶稣「惊恐、难过」（14:33），说「我心里甚是忧伤，几乎要死」（14:34），并求父把这杯撤去（14:36）。这说明耶稣真实经历了作为人的恐惧，面对的是被弃和受难。他仍然顺服，说「只要照你所愿的」。他称神为「阿爸」，说明这是与父亲亲密的呼求，而不是怀疑。",
+        "en": "Mark says Jesus began to be \"deeply troubled and distressed\" (14:33) and says, \"My soul is consumed with sorrow to the point of death\" (14:34), asking that the cup pass from him (14:36). Jesus truly experiences human dread before rejection and suffering. Yet he submits: \"what You will.\" Calling God \"Abba\" is the intimate cry of a son, not of doubt."
+      },
+      "relatedVerses": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么大祭司认为耶稣说了亵渎的话？",
+        "en": "Why does the high priest call Jesus' answer blasphemy?"
+      },
+      "answer": {
+        "zh": "大祭司问：「你是那当称颂者的儿子基督不是？」耶稣回答：「我是。你们必看见人子坐在那大能者的右边，驾着天上的云降临」（14:61-62）。这句话结合了诗篇 110:1 和但以理书 7:13，意思是耶稣自称要被高举到神的右边。大祭司撕裂衣服，认为他亵渎，众人定他该死（14:63-64）。",
+        "en": "The high priest asks, \"Are You the Christ, the Son of the Blessed One?\" Jesus answers, \"I am, and you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven\" (14:61-62). This combines Psalm 110:1 and Daniel 7:13, claiming exaltation to God's right hand. The high priest tears his clothes and calls it blasphemy, and they condemn him as deserving death (14:63-64)."
+      },
+      "relatedVerses": [
+        61,
+        62,
+        63,
+        64
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "那个逃走的赤身的少年人是谁？",
+        "en": "Who is the young man who runs away naked?"
+      },
+      "answer": {
+        "zh": "14:51-52 只有马可福音记载这件事，没有说这少年人是谁。有人推测他是马可自己，但经文没有明说，这只是推测。对读者来说，这一幕的意义在于：连耶稣身边那个并不属于十二门徒的跟随者，也在恐惧中逃跑，耶稣就是这样被所有人撇下的（14:50）。",
+        "en": "Only Mark records this (14:51-52) and he does not name the young man. Some suggest it was Mark himself, but that is a guess. For readers the scene shows that even a follower outside the Twelve flees in terror, so Jesus is left utterly alone (14:50)."
+      },
+      "relatedVerses": [
+        50,
+        51,
+        52
+      ],
+      "tag": {
+        "zh": "常见疑问",
+        "en": "Common Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        24
+      ],
+      "title": {
+        "zh": "为许多人流出来的约之血",
+        "en": "Blood of the Covenant, Poured Out for Many"
+      },
+      "note": {
+        "zh": "耶稣把自己的死说成立约的祭，为众人而舍。",
+        "en": "Jesus describes his death as a covenant sacrifice given on behalf of many."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        36
+      ],
+      "title": {
+        "zh": "「然而不要照我所愿的」",
+        "en": "\"Yet Not What I Will\""
+      },
+      "note": {
+        "zh": "耶稣把真实的恐惧带到父面前，同时选择了顺服。",
+        "en": "Jesus brings real dread to the Father and still chooses obedience."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        62
+      ],
+      "title": {
+        "zh": "「我是」",
+        "en": "\"I Am\""
+      },
+      "note": {
+        "zh": "这是马可福音中耶稣最明确承认自己身份的一刻，也直接导致他被定罪。",
+        "en": "The clearest moment in Mark when Jesus acknowledges his identity, and it directly leads to his condemnation."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "香膏",
+      "note": {
+        "zh": "原文是 nard，一种从印度进口的昂贵香料，装在玉瓶里。",
+        "en": "Nard, an expensive imported perfume kept in an alabaster jar."
+      }
+    },
+    {
+      "verse": 36,
+      "word": "阿爸",
+      "note": {
+        "zh": "亚兰文对父亲的亲密称呼，马可保留原文并附上希腊文翻译。",
+        "en": "The Aramaic intimate word for father, which Mark retains and translates."
+      }
+    },
+    {
+      "verse": 38,
+      "word": "心灵固然愿意，肉体却软弱了",
+      "note": {
+        "zh": "耶稣这句话既是对门徒的警告，也是理解的话，他们的意愿是好的，但力量不够。",
+        "en": "Jesus' word is both a warning and an understanding of the disciples: the will is good but strength falls short."
+      }
+    },
+    {
+      "verse": 72,
+      "word": "哭起来",
+      "note": {
+        "zh": "彼得想起耶稣的话，悔恨痛哭。这一幕在福音书中没有给出后续，要读到下一章后才看到福音的恩典。",
+        "en": "Peter remembers Jesus' word and weeps. Mark leaves the scene open; restoration appears later (see 16:7)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "彼得说得很勇敢，却在最后跌倒；耶稣说得简单，却顺服到底。可以把自己的软弱诚实地带到耶稣面前，也可以学习在难处中祷告：「不要照我所愿的，只要照你所愿的。」",
+    "en": "Peter spoke boldly and fell; Jesus spoke simply and obeyed to the end. Bring your weakness honestly to Jesus, and learn to pray in hard places: \"Not what I will, but what You will.\""
+  }
+}

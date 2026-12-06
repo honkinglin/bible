@@ -1,0 +1,195 @@
+{
+  "bookId": "mark",
+  "chapter": 11,
+  "status": "draft",
+  "generatedBy": {
+    "model": "GitHub Copilot",
+    "date": "2026-12-05",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "马可福音 第 11 章：骑驴进城、无花果树与洁净圣殿",
+    "en": "Mark 11: The Triumphal Entry, the Fig Tree, and the Temple"
+  },
+  "subtitle": {
+    "zh": "耶稣骑驴驹进入耶路撒冷，咒诅无花果树，洁净圣殿，教导信心与饶恕，并回应祭司长对他权柄的质问。",
+    "en": "Jesus enters Jerusalem on a colt, curses the fig tree, cleanses the temple, teaches faith and forgiveness, and answers the challenge to his authority."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "耶稣快到耶路撒冷时，差两个门徒去牵一匹没有人骑过的驴驹来。众人把衣服和树枝铺在路上，喊着：「和散那！奉主名来的是应当称颂的！」耶稣进了圣殿，周围看了一遍，因为天色已晚就出城回伯大尼。第二天他饿了，咒诅一棵只有叶子的无花果树，然后进圣殿赶出买卖的人，推倒兑换银钱的桌子，说：「我的殿必称为万国祷告的殿，你们倒使它成为贼窝了。」祭司长和文士想要除灭他。次日早晨，门徒看见无花果树已经枯干，耶稣教导他们要信服神、祷告，也要饶恕人。最后，祭司长、文士和长老质问他凭什么权柄做这些事，耶稣反问约翰的洗礼是从天上来的还是从人来的，他们不敢回答。",
+    "en": "As Jesus nears Jerusalem he sends two disciples to fetch a colt no one has ridden. The crowd spreads cloaks and branches and shouts, \"Hosanna! Blessed is He who comes in the name of the Lord!\" He enters the temple, looks around, and since it is late returns to Bethany. The next day, hungry, he curses a fig tree with only leaves, then drives out the buyers and sellers in the temple and overturns the tables of the money changers: \"My house will be called a house of prayer for all the nations, but you have made it a den of robbers.\" The chief priests and scribes look for a way to kill him. The next morning the fig tree is withered, and Jesus teaches them to have faith in God, to pray, and to forgive. Finally the chief priests, scribes, and elders ask by what authority he does these things, and Jesus counters with a question about John's baptism, which they will not answer."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣为什么要骑驴驹进耶路撒冷？",
+        "en": "Why does Jesus ride a colt into Jerusalem?"
+      },
+      "answer": {
+        "zh": "耶稣事先安排牵来一匹没有人骑过的驴驹（11:2），众人铺衣服、铺树枝，高喊「和散那」，并称颂「我们祖大卫的国」（11:7-10）。这与撒迦利亚书 9:9 所说的王骑驴驹进城相呼应。马可没有直接引用这节经文，但读者可以看出耶稣是在以行动宣告自己是王，是以谦卑而不是以战马的方式。",
+        "en": "Jesus arranges for a colt no one has ridden (11:2), and the crowd spreads cloaks and branches, shouting \"Hosanna\" and blessing \"the coming kingdom of our father David\" (11:7-10). This echoes Zechariah 9:9, where the king comes riding on a colt. Mark does not quote that verse, but readers can see Jesus acting out his kingship, in humility rather than on a warhorse."
+      },
+      "relatedVerses": [
+        2,
+        7,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣为什么咒诅一棵不到结果子季节的无花果树？",
+        "en": "Why does Jesus curse a fig tree that was not in season?"
+      },
+      "answer": {
+        "zh": "马可特别说明「因为不是收无花果的时候」（11:13），这使这件事显得难以理解。许多解经家注意到马可的结构：无花果树的事分成两段，中间夹着洁净圣殿（11:12-14, 20-21）。这表明两件事互相解释，枯干的树是对圣殿中徒有外表、没有结果的宗教的一个象征性警告。这是比较常见的解释，但经文没有明说。",
+        "en": "Mark adds that \"it was not the season for figs\" (11:13), which makes the event puzzling. Many interpreters note Mark's structure: the fig tree story is split in two with the temple cleansing in between (11:12-14, 20-21), so the two interpret each other. The withered tree becomes an enacted warning about a religion in the temple that has leaves but no fruit. This is a common reading, though the text does not say so explicitly."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard Passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣洁净圣殿，是在批评买卖本身吗？",
+        "en": "Is Jesus condemning commerce itself in cleansing the temple?"
+      },
+      "answer": {
+        "zh": "耶稣引用以赛亚书 56:7「我的殿必称为万国祷告的殿」和耶利米书 7:11「贼窝」（11:17）。第一句强调圣殿本来应是各国人祷告的地方，而外邦人的院里被买卖占据了；第二句指责人把圣殿当作躲避审判的庇护所，同时行不义。所以问题不仅是买卖，还有圣殿被用来牟利和排挤人，失去了祷告的本意。",
+        "en": "Jesus quotes Isaiah 56:7, \"My house will be called a house of prayer for all the nations,\" and Jeremiah 7:11, \"a den of robbers\" (11:17). The first stresses that the temple was meant to be a place of prayer for all peoples, yet the outer court was filled with trade. The second condemns treating the temple as a safe haven while practicing injustice. The issue is not trade as such but a temple used for profit and exclusion, losing its purpose of prayer."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「向这座山说，你挪开此地，投在海里」是叫人对神发命令吗？",
+        "en": "Does \"say to this mountain, be thrown into the sea\" mean we can command God?"
+      },
+      "answer": {
+        "zh": "耶稣这句话是对门徒说的，起头是「你们当信服神」（11:22）。这山可能指圣殿所在的山，也可能是一般的夸张说法，强调在神面前没有不可能的事（11:23）。接着的重点是祷告的信靠（11:24），并且祷告时要饶恕人（11:25）。这与把信心当作操控神的方法并不一致，而是教导人依靠神，也要与人和好。",
+        "en": "Jesus begins with \"Have faith in God\" (11:22). \"This mountain\" may refer to the temple mount or be general hyperbole stressing that nothing is impossible before God (11:23). The emphasis then falls on trust in prayer (11:24) and on forgiving others when praying (11:25). This is not a technique for controlling God but a call to depend on him and to be reconciled with others."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "和散那",
+        "en": "Hosanna"
+      },
+      "note": {
+        "zh": "引自诗篇 118:25-26。「和散那」原是「求你拯救」的呼求，在这里成为对来临的王的欢呼。",
+        "en": "Drawn from Psalm 118:25-26. \"Hosanna\" originally means \"save, we pray,\" and here becomes an acclamation for the coming king."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "万国祷告的殿",
+        "en": "A House of Prayer for All Nations"
+      },
+      "note": {
+        "zh": "耶稣把圣殿的目的重新指向祷告和万国。这是他与祭司阶层冲突升级的关键（11:18）。",
+        "en": "Jesus redirects the temple's purpose to prayer and all nations. This is the hinge of his escalating conflict with the priestly leadership (11:18)."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        25
+      ],
+      "title": {
+        "zh": "祷告与饶恕",
+        "en": "Prayer and Forgiveness"
+      },
+      "note": {
+        "zh": "耶稣把祷告和饶恕连在一起：站着祷告的时候，若想起有人得罪你，就当饶恕。",
+        "en": "Jesus joins prayer and forgiveness: when you stand to pray, if you hold anything against another, forgive it."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 9,
+      "word": "和散那",
+      "note": {
+        "zh": "希伯来文意思是「求你拯救」，源于诗篇 118:25，后来成为赞美的呼喊。",
+        "en": "Hebrew for \"save, we pray,\" from Psalm 118:25, which came to be a shout of praise."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "贼窝",
+      "note": {
+        "zh": "原意是强盗藏身的洞穴，出自耶利米书 7:11，指人犯罪后躲进圣殿以为安全。",
+        "en": "A robbers' hideout, from Jeremiah 7:11, referring to people who sin and then shelter in the temple as though safe."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "权柄",
+      "note": {
+        "zh": "祭司长、文士和长老是圣殿的当权者，这是对耶稣资格的正式质问。",
+        "en": "The chief priests, scribes, and elders are the temple authorities, and this is a formal challenge to Jesus' credentials."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "可以问问自己：我的信仰生活是只有叶子，还是也有果子？祷告的时候，是否有一个需要饶恕的人被我放在心里？",
+    "en": "Ask yourself whether your faith life has only leaves or also fruit, and whether there is someone you still need to forgive as you pray."
+  }
+}
