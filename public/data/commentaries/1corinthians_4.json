@@ -1,0 +1,252 @@
+{
+  "bookId": "1corinthians",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哥林多前书 第 4 章：忠心的管家",
+    "en": "1 Corinthians 4: Faithful Stewards"
+  },
+  "subtitle": {
+    "zh": "所求于管家的，是要他有忠心。",
+    "en": "What is required of stewards is that they be found faithful."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗说传道人应当被看作基督的执事、神奥秘事的管家，管家所要求的是忠心（1–2）。人怎样评价他，他看为极小的事，连自己也不论断自己，因为判断他的是主（3–5）。他提醒哥林多人：你有什么不是领受的？为何自夸（6–7）？接着是一段带有讽刺的话：你们已经饱足、丰富、作王了，而使徒却像被定死罪的囚犯，成了一台戏，被人当作世界的污秽、万物的渣滓（8–13）。保罗说他写这话不是叫人羞愧，而是像父亲劝戒儿女，求他们效法他（14–16）。他已打发提摩太去，自己若主许可也必去，到时要看的不是自高自大的人的言语，而是他们的权能；你们愿意我带刑杖去，还是存慈爱温柔的心去？（17–21）",
+    "en": "Paul says preachers should be regarded as servants of Christ and stewards of God's mysteries, and stewards must be found faithful (1–2). Being judged by the Corinthians or any human court is a very small thing; he does not even judge himself, for the Lord is his judge (3–5). He reminds them: what do you have that you did not receive? Why boast? (6–7) Then comes irony: you are already full, already rich, already kings, while the apostles are like men sentenced to death, a spectacle to the world, the scum of the world (8–13). He writes not to shame them but to admonish them as beloved children, appealing for them to imitate him (14–16). He has sent Timothy, and will come himself if the Lord wills, to see not the talk but the power of the arrogant. Shall I come with a rod, or with love and a spirit of gentleness? (17–21)"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「管家」是什么意思？",
+        "en": "What does \"steward\" mean?"
+      },
+      "answer": {
+        "zh": "管家是主人家业的管理者，所管理的东西不是自己的。保罗用这个比喻描述传道人：他们管理的是「神奥秘事」，也就是福音的真理，需要的品质不是口才或魅力，而是忠心（1–2）。这也是对哥林多人的提醒：评价传道人的标准是忠心，而不是受欢迎的程度。",
+        "en": "A steward manages a household that is not his own. Paul uses the image for preachers: what they manage is God's mysteries, the truth of the gospel, and the quality required is not eloquence or charm but faithfulness (1–2). It also tells the Corinthians that the measure of a preacher is faithfulness, not popularity."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "保罗说「连我自己也不论断自己」，是不需要自我省察吗？",
+        "en": "Paul says he does not even judge himself. Does that mean no self-examination?"
+      },
+      "answer": {
+        "zh": "不是。保罗在 11:28 也要求人自己省察。这里的意思是：他虽然良心没有觉得有错，但这并不能证明他是对的，因为最终的判断属于主（4）。所以他既不被别人的批评所压垮，也不因自己的良心而自以为义。这不是反对自省，而是把最终的评价权交给神。",
+        "en": "No; in 11:28 he asks people to examine themselves. The point is that although his conscience is clear, that does not prove him right, since final judgment belongs to the Lord (4). So he is neither crushed by others' criticism nor self-righteous over his own conscience. It is not against self-reflection but leaves the final verdict to God."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 6 节「不可过于圣经所记」是什么意思？",
+        "en": "What does \"not to go beyond what is written\" in verse 6 mean?"
+      },
+      "answer": {
+        "zh": "这句话在原文很简短，意思不明确，学者有不同看法。常见的读法有：（1）指前面所引的旧约经文，不要在经文之外去自夸、分党；（2）指一句当时流行的格言；（3）指保罗刚才所讲的原则。无论哪种，上下文的用意是：不要因为人而自高自大，贵重这个，轻看那个。",
+        "en": "The Greek is very short and unclear, so scholars differ. Common readings: (1) the Old Testament texts Paul has quoted, so do not boast or take sides beyond Scripture; (2) a proverb of the time; (3) the principles he has just laid out. Either way, the context points to not becoming puffed up over one person at the expense of another."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 8–13 节的讽刺是什么意思？",
+        "en": "What is the irony of verses 8–13?"
+      },
+      "answer": {
+        "zh": "保罗用反讽来对比：哥林多人自以为已经「作王」，享受一切福分；使徒们却像被定死罪的囚犯，又饥又渴、被人咒骂。这是用对比提醒他们：基督徒的道路有十字架的形状，不是现在就享受荣耀。「作王」让人想到天国的完成，哥林多人似乎过早地认为这一切已经实现。",
+        "en": "Paul uses irony: the Corinthians think they already reign and enjoy every blessing, while the apostles are like men condemned to death, hungry, thirsty and cursed. The contrast reminds them that the Christian path is cross-shaped, not already glory. Reigning suggests the kingdom's fulfillment; the Corinthians seem to think it has already arrived."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "保罗为什么说「我用福音生了你们」？",
+        "en": "Why does Paul say \"I became your father through the gospel\"?"
+      },
+      "answer": {
+        "zh": "保罗在哥林多建立教会，所以以属灵的父亲自居（15）。他所用的比喻是：师傅（直译为「教导的人」）可以有很多，但父亲只有一位。这并不是自夸，而是说明他的劝戒来自关怀，不是控制。他随后说：「求你们效法我」（16），并派提摩太来提醒他们他的行事为人。",
+        "en": "Paul founded the church in Corinth and so speaks as spiritual father (15). Many guides (literally tutors) may come, but a father is one. It is not boasting but shows his admonition comes from care, not control. He then asks them to imitate him (16) and sends Timothy to remind them of his ways."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "忠心的管家",
+        "en": "Faithful stewards"
+      },
+      "note": {
+        "zh": "忠心比才华与人气更重要。",
+        "en": "Faithfulness matters more than talent or popularity."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "主是审判者",
+        "en": "The Lord is judge"
+      },
+      "note": {
+        "zh": "不被人评价所定，也不以良心自义。",
+        "en": "Not decided by others' verdicts nor self-justified by conscience."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "凡事领受",
+        "en": "Everything received"
+      },
+      "note": {
+        "zh": "你有什么不是领受的？",
+        "en": "What do you have that you did not receive?"
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "使徒的处境",
+        "en": "The apostles' lot"
+      },
+      "note": {
+        "zh": "十字架的道路与世人的荣耀相反。",
+        "en": "The cross-shaped path contrasts with worldly glory."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "管家",
+      "note": {
+        "zh": "「管家」（oikonomos）是管理家业的人。",
+        "en": "\"Steward\" (oikonomos) manages a household."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "论断",
+      "note": {
+        "zh": "「论断」是评估、审查的意思。",
+        "en": "\"Judge\" means evaluate or examine."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "一台戏",
+      "note": {
+        "zh": "「一台戏」原文 theatron 指剧场中的表演。",
+        "en": "\"Spectacle\" (theatron) is something staged in a theater."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "渣滓",
+      "note": {
+        "zh": "「污秽」「渣滓」指被扫出去的垃圾。",
+        "en": "\"Refuse\" and \"scum\" are what is swept out."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "刑杖",
+      "note": {
+        "zh": "「刑杖」代表管教的权柄。",
+        "en": "The \"rod\" represents disciplinary authority."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你最在意被谁评价？今天把这个评价交给主，只问一件事：我是否忠心？",
+    "en": "Whose evaluation do you care about most? Hand it to the Lord today and ask one question: have I been faithful?"
+  }
+}

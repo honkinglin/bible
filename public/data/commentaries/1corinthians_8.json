@@ -1,0 +1,252 @@
+{
+  "bookId": "1corinthians",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哥林多前书 第 8 章：知识与爱心",
+    "en": "1 Corinthians 8: Knowledge and Love"
+  },
+  "subtitle": {
+    "zh": "知识叫人自高自大，惟有爱心能造就人。",
+    "en": "Knowledge puffs up, but love builds up."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章谈「祭偶像之物」：当时市场上的肉有些先在偶像庙里献过，有些哥林多人也在庙里的宴席上用餐。有「知识」的人说：偶像算不得什么，神只有一位，所以吃没有问题（1–6）。保罗承认这一点，并以一句话作回应：知识叫人自高自大，惟有爱心能造就人（1）。但是并非人人都有这知识，有人因拜惯了偶像，良心软弱，看见你坐在庙里吃，就也跟着吃，使他的良心受伤，甚至「沉沦」（7–11）。你们这样得罪弟兄，就是得罪基督（12）。因此保罗说：食物若叫我弟兄跌倒，我就永远不吃肉（13）。",
+    "en": "The chapter is about food offered to idols: some meat in the market had been sacrificed in pagan temples, and some Corinthians also dined in temple banquets. The people \"with knowledge\" say idols are nothing, there is only one God, so eating is fine (1–6). Paul grants the point and answers with one line: knowledge puffs up, but love builds up (1). But not everyone has this knowledge; some, accustomed to idols, have weak consciences, and seeing you eat in the temple they eat too, wounding their conscience and perhaps being \"destroyed\" (7–11). Sinning against your brothers is sinning against Christ (12). So Paul says: if food makes my brother stumble, I will never eat meat (13)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「我们都有知识」是谁的话？",
+        "en": "Whose words are \"we all have knowledge\"?"
+      },
+      "answer": {
+        "zh": "这很可能是哥林多人信里的话，保罗先承认，再加以限制。他同意偶像算不得什么，神只有一位（4–6），但指出「知识」若没有爱，就只会使人自高自大（1）。他所关心的是：知识需要以爱来运用，对有些人来说，吃祭偶像之物仍然有意义，不可无视。",
+        "en": "This was likely the Corinthians' own line in their letter, which Paul grants and then qualifies. He agrees idols are nothing and there is one God (4–6), but knowledge without love only puffs up (1). His concern is that knowledge be exercised in love; for some people eating food offered to idols still carries meaning and must not be ignored."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 6 节的「一位神，一位主」有什么特别？",
+        "en": "What is notable about \"one God, one Lord\" in verse 6?"
+      },
+      "answer": {
+        "zh": "这是一个简短的信仰宣告，类似申命记 6:4 的「以色列啊，你要听，耶和华我们神是独一的主」。保罗把「神」归于父，把「主」归于耶稣基督，并且说万物都是借着他有的。这是新约把基督纳入独一神认信中的重要经文之一，不少学者认为这反映了早期教会对基督的理解。",
+        "en": "A short confession reminiscent of Deuteronomy 6:4, \"the LORD our God, the LORD is one.\" Paul places \"God\" with the Father and \"Lord\" with Jesus Christ, through whom all things exist. It is one of the key New Testament texts folding Christ into the confession of the one God, which many scholars see as reflecting the early church's understanding of Christ."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "偶像既然算不得什么，为什么还有问题？",
+        "en": "If idols are nothing, why is it still a problem?"
+      },
+      "answer": {
+        "zh": "问题不在偶像是否真实，而在人的良心。有的信徒原本拜偶像，吃这类食物对他们仍然联想到偶像，因而良心受伤（7）。在庙里坐席尤其容易使人误解，也可能导致软弱的人因你的榜样而违背良心行事（10）。保罗在第 10 章 14–22 节对在偶像宴席上用餐有更严厉的警告。",
+        "en": "The issue is not whether idols are real but people's consciences. Some believers who once worshiped idols still associate such food with idols, and their conscience is wounded (7). Sitting in the temple is especially open to misunderstanding and may lead the weak to act against conscience following your example (10). In 10:14–22 Paul gives a sterner warning about dining at idol banquets."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「基督为他死的弟兄就因你的知识沉沦了」是不是说信徒会失去救恩？",
+        "en": "Does \"the brother for whom Christ died is destroyed\" mean believers can lose salvation?"
+      },
+      "answer": {
+        "zh": "这句话常被拿来讨论信徒能否失去救恩，各传统有不同解读：有的认为这是指真的有可能失落；有的认为「沉沦」指信心受到严重伤害，不一定是最终的灭亡；也有人认为是一种修辞性的警告，目的是显出轻率使用自由的严重后果。无论怎样读，保罗强调的是：软弱的弟兄是基督用生命换来的，不可轻忽。",
+        "en": "This line is often used in the debate on whether believers can lose salvation, and traditions read it differently: some say real loss is possible; some say \"destroyed\" means serious damage to faith, not necessarily final ruin; some see rhetorical warning showing how serious careless freedom is. In any case Paul stresses that the weak brother is one for whom Christ died and must not be treated lightly."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「我就永远不吃肉」是不是要求所有人都不吃肉？",
+        "en": "Does \"I will never eat meat\" mean everyone must stop eating meat?"
+      },
+      "answer": {
+        "zh": "不是。这是保罗说明自己的态度：如果我的自由会使弟兄跌倒，我愿意放弃（13）。他在第 10 章 25–27 节同样说，在市场上卖的肉可以吃，不必为良心的缘故查问。这里的原则是爱先于权利，不是一条普遍的饮食规定。",
+        "en": "No. It states Paul's own attitude: if exercising my freedom makes a brother stumble, I will give it up (13). In 10:25–27 he also says meat sold in the market may be eaten without raising questions of conscience. The principle is that love comes before rights, not a universal dietary rule."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "知识与爱",
+        "en": "Knowledge and love"
+      },
+      "note": {
+        "zh": "知识若没有爱，只会使人自高自大。",
+        "en": "Knowledge without love only puffs up."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "一位神一位主",
+        "en": "One God, one Lord"
+      },
+      "note": {
+        "zh": "独一神的信仰基础。",
+        "en": "The foundation of monotheistic faith."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "软弱人的良心",
+        "en": "The weak conscience"
+      },
+      "note": {
+        "zh": "自由不可成为别人的绊脚石。",
+        "en": "Freedom must not become a stumbling block."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "爱先于权利",
+        "en": "Love before rights"
+      },
+      "note": {
+        "zh": "宁愿放弃自由，也不要使弟兄跌倒。",
+        "en": "Better to give up freedom than make a brother fall."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "自高自大",
+      "note": {
+        "zh": "「自高自大」原文 physioo，意思是「膨胀」。",
+        "en": "\"Puffs up\" (physioo) means to inflate."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "偶像",
+      "note": {
+        "zh": "「偶像」指神像或其所代表的神明。",
+        "en": "\"Idol\" means the image or the deity it represents."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "良心",
+      "note": {
+        "zh": "「良心」（syneidesis）指内在的是非感。",
+        "en": "\"Conscience\" (syneidesis) is the inner sense of right and wrong."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "绊脚石",
+      "note": {
+        "zh": "「绊脚石」（proskomma）是使人绊倒的东西。",
+        "en": "\"Stumbling block\" (proskomma) is something one trips over."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "沉沦",
+      "note": {
+        "zh": "「沉沦」（apollymi）有灭亡、毁坏的意思。",
+        "en": "\"Destroyed\" (apollymi) means ruin or perish."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你有没有一件「我可以做」但会使别人受伤的事？今天为了爱，选择放下它，并且不要因此觉得自己吃亏。",
+    "en": "Is there something you are free to do that would hurt someone? Set it down today out of love, and do not count it as a loss."
+  }
+}

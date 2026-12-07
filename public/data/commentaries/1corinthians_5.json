@@ -1,0 +1,252 @@
+{
+  "bookId": "1corinthians",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哥林多前书 第 5 章：教会里的洁净",
+    "en": "1 Corinthians 5: Purity in the Church"
+  },
+  "subtitle": {
+    "zh": "一点面酵能使全团发起来。",
+    "en": "A little leaven leavens the whole lump."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗听说教会里有淫乱的事：有人收了自己的继母，这连外邦人中也没有。哥林多人不但没有哀痛，反而自高自大（1–2）。保罗说，他虽然身子不在，却已经判断了这个人，要奉主耶稣的名，在聚会时把这样的人交给撒但，败坏他的肉体，使他的灵魂在主的日子可以得救（3–5）。他用面酵的比喻：一点面酵能使全团发起来，要把旧酵除净，因为基督我们的逾越节羔羊已经被杀了（6–8）。他澄清先前写过的信：不是指世上一概行淫乱的人，而是指称为弟兄却仍然行这些事的人，不可与他相交（9–11）。审判教外的有神，教内的要由教会审判（12–13）。",
+    "en": "Paul hears of sexual immorality in the church: a man is living with his father's wife, something not even tolerated among pagans. The Corinthians are arrogant and have not mourned (1–2). Though absent in body, Paul has already pronounced judgment: when assembled in the name of the Lord Jesus, they are to deliver such a man to Satan for the destruction of the flesh, so his spirit may be saved in the day of the Lord (3–5). Using the leaven image, a little leaven leavens the whole lump; clean out the old leaven, for Christ our Passover lamb has been sacrificed (6–8). He clarifies an earlier letter: he did not mean immoral people of the world, but anyone who bears the name of brother yet lives in such sin; do not associate with such (9–11). God judges those outside; the church must purge the evil person from among them (12–13)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「收了他的继母」是什么意思？",
+        "en": "What does it mean that a man \"has his father's wife\"?"
+      },
+      "answer": {
+        "zh": "原文说是「有他父亲的妻子」，从上下文看，指的是他父亲的妻子（继母），并且是持续的关系。旧约律法禁止这样的关系（利未记 18:8），罗马法律也不允许，所以保罗说连外邦人也没有这样的事（1）。至于父亲是否还在世，经文没有说明。",
+        "en": "The Greek says he \"has his father's wife,\" meaning a stepmother in an ongoing relationship. The Old Testament prohibits it (Leviticus 18:8) and Roman law also did not allow it, hence Paul says not even pagans do such a thing (1). Whether the father was still alive the text does not say."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「交给撒但，败坏他的肉体」是什么意思？",
+        "en": "What does \"deliver to Satan for the destruction of the flesh\" mean?"
+      },
+      "answer": {
+        "zh": "这句话较难，有几种读法：（1）指把他逐出教会，使他回到撒但统治的世界；（2）指他可能因此遭遇身体上的苦难或疾病；（3）指「肉体」是旧性情，目的是使人悔改。有一点比较清楚：目的是救恩性的，使他的灵魂「在主的日子可以得救」（5）。同样的用语也见于提摩太前书 1:20。",
+        "en": "This is hard, and readings include: (1) excommunication, returning him to the realm under Satan; (2) that he may suffer bodily affliction or illness; (3) \"flesh\" as the old nature, with repentance in view. One point is clear: the purpose is redemptive, that his spirit may be saved in the day of the Lord (5). Similar language appears in 1 Timothy 1:20."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这是否就是哥林多后书 2 章里被饶恕的人？",
+        "en": "Is this the man forgiven in 2 Corinthians 2?"
+      },
+      "answer": {
+        "zh": "有些学者认为是同一个人：他悔改后，保罗劝教会饶恕并安慰他（哥林多后书 2:5–11）。也有学者认为那是另一件事，指的是对保罗个人的冒犯。圣经没有明说，所以只能算推测。可以确定的是：教会纪律的目的是挽回人，不是报复。",
+        "en": "Some scholars think so: after repentance, Paul urges the church to forgive and comfort him (2 Corinthians 2:5–11). Others think that was a different matter, an offense against Paul personally. Scripture does not say, so it remains a guess. What is clear is that church discipline aims at restoration, not revenge."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "面酵与逾越节的比喻是什么意思？",
+        "en": "What is the leaven and Passover image about?"
+      },
+      "answer": {
+        "zh": "以色列人在逾越节要除去家中的酵（出埃及记 12:15）。保罗说基督是我们的逾越节羔羊，已经被杀献祭了，所以信徒要像除去旧酵一样，除去教会里的恶毒与邪恶。「一点面酵能使全团发起来」说明容忍罪会渐渐影响全体。这并不是叫人没有悔改的余地，而是叫教会认真对待圣洁（6–8）。",
+        "en": "At Passover Israel removed leaven from their houses (Exodus 12:15). Paul says Christ our Passover lamb has been sacrificed, so believers should remove old leaven, the malice and evil in the church. \"A little leaven leavens the whole lump\" shows that tolerated sin gradually affects everyone. It does not rule out repentance but asks the church to take holiness seriously (6–8)."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「不可与他相交，就是与他吃饭都不可」要不要完全遵守？",
+        "en": "Should \"do not even eat with such a one\" be applied absolutely?"
+      },
+      "answer": {
+        "zh": "保罗把对象限定为「称为弟兄」却持续行这些事的人，而不是世上的人（10–11）。「吃饭」可能指日常的聚会餐饮，也可能指主餐，学者有不同看法。这条是在教会纪律的框架里说的，目的是使人羞愧而悔改，不是羞辱，也不是用来排斥与信仰观点不同的人。",
+        "en": "Paul restricts it to those who bear the name of brother yet persist in these sins, not to people of the world (10–11). \"Eating\" may mean ordinary shared meals or the Lord's Supper; scholars differ. It is said within church discipline to bring shame leading to repentance, not humiliation, nor as a rule to shun those with different views."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "不但不哀痛",
+        "en": "Not even mourning"
+      },
+      "note": {
+        "zh": "教会该为罪哀痛，而不是自高自大。",
+        "en": "The church should mourn sin, not be arrogant."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "交给撒但",
+        "en": "Handed over"
+      },
+      "note": {
+        "zh": "目的是使他的灵魂得救。",
+        "en": "The aim is the salvation of his spirit."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "面酵与逾越羔羊",
+        "en": "Leaven and the Passover lamb"
+      },
+      "note": {
+        "zh": "基督已经被杀，所以要除去旧酵。",
+        "en": "Christ has been sacrificed, so purge the old leaven."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "教内与教外",
+        "en": "Inside and outside"
+      },
+      "note": {
+        "zh": "审判教内之人是教会的责任。",
+        "en": "Judging those inside is the church's responsibility."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "淫乱",
+      "note": {
+        "zh": "「淫乱」（porneia）泛指各种性方面的不道德。",
+        "en": "\"Immorality\" (porneia) covers sexual sin generally."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "撒但",
+      "note": {
+        "zh": "「撒但」意思是「控告者」。",
+        "en": "\"Satan\" means \"the accuser.\""
+      }
+    },
+    {
+      "verse": 6,
+      "word": "面酵",
+      "note": {
+        "zh": "「面酵」是发面用的酵母。",
+        "en": "\"Leaven\" is the yeast that makes dough rise."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "逾越节",
+      "note": {
+        "zh": "「逾越节」纪念以色列人出埃及。",
+        "en": "\"Passover\" commemorates Israel's exodus."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "赶出去",
+      "note": {
+        "zh": "「赶出去」引自申命记，是教会纪律的最终手段。",
+        "en": "\"Drive out\" echoes Deuteronomy and is the last step of discipline."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你的教会或小组怎样面对「罪」？是漠不关心，还是用爱与诚实去挽回？今天为一位需要被挽回的人祷告。",
+    "en": "How does your church or group face sin: indifference, or restoring with love and honesty? Pray today for someone who needs to be restored."
+  }
+}

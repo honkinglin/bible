@@ -1,0 +1,249 @@
+{
+  "bookId": "1corinthians",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哥林多前书 第 2 章：神的灵所指教的智慧",
+    "en": "1 Corinthians 2: Wisdom Taught by the Spirit"
+  },
+  "subtitle": {
+    "zh": "只知道耶稣基督并他钉十字架。",
+    "en": "To know nothing but Jesus Christ and Him crucified."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗回顾自己在哥林多传道的方式：没有用高言大智，只定意知道耶稣基督并他钉十字架，在软弱、惧怕、战兢中传讲，却显出圣灵和大能的明证，使他们的信不在乎人的智慧（1–5）。然后他说，在成熟的人中，他们也讲智慧，但不是这世上的智慧，而是神在万世以前预定的奥秘的智慧，世上有权有位的人没有一个知道（6–8）。这智慧是借着圣灵显明的，因为只有神的灵知道神的事（9–12）。「属血气的人」不领会神圣灵的事，「属灵的人」能看透万事（13–15）。最后：「我们是有基督的心了。」（16）",
+    "en": "Paul recalls how he preached in Corinth: not with lofty speech or wisdom, but resolved to know nothing among them except Jesus Christ and Him crucified, in weakness, fear and much trembling, yet with a demonstration of the Spirit and power, so their faith would rest not on human wisdom (1–5). Among the mature he does speak wisdom, not of this age but God's secret and hidden wisdom decreed before the ages, which none of the rulers of this age understood (6–8). It is revealed through the Spirit, because only the Spirit of God knows the things of God (9–12). The natural person does not accept the things of the Spirit, while the spiritual person judges all things (13–15). Finally: \"we have the mind of Christ\" (16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "保罗为什么说「不知道别的，只知道耶稣基督并他钉十字架」？",
+        "en": "Why does Paul say he resolved to know nothing but Christ crucified?"
+      },
+      "answer": {
+        "zh": "这不是说他对其他事一无所知，而是说他传讲时的中心与出发点只有一个：钉十字架的基督。哥林多人看重口才与智慧，保罗特意放下这些，用软弱、惧怕、战兢的态度来传，使信心的根基是神的大能，而不是传道人的魅力（5）。",
+        "en": "It does not mean he knew nothing else, but that the center and starting point of his preaching was one thing: Christ crucified. Corinth prized eloquence and wisdom; Paul deliberately set those aside, preaching in weakness, fear and trembling, so that faith rested on God's power and not the preacher's charm (5)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 6–8 节的「世上有权有位的人」是谁？",
+        "en": "Who are \"the rulers of this age\" in verses 6–8?"
+      },
+      "answer": {
+        "zh": "有两种主要的理解。一是指人间的统治者，如罗马总督和犹太领袖，他们不明白而把耶稣钉了十字架（比较使徒行传 3:17）。二是指背后的灵界势力，因为「世上的」「将要败亡」这些词在保罗书信里有时指这样的势力（比较以弗所书 6:12）。也有人认为两者都包括。无论哪种，重点是：世人所谓的智慧看不见神的计划。",
+        "en": "Two main readings. One: human rulers such as Roman and Jewish authorities who did not understand and crucified Jesus (compare Acts 3:17). Two: spiritual powers behind them, since terms like \"of this age\" and \"coming to nothing\" sometimes refer to such powers in Paul (compare Ephesians 6:12). Some hold both. Either way, the point is that worldly wisdom fails to see God's plan."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 9 节「眼睛未曾看见」引自哪里？",
+        "en": "Where does \"what no eye has seen\" in verse 9 come from?"
+      },
+      "answer": {
+        "zh": "这句话与以赛亚书 64:4 的内容接近，也让人想到以赛亚书 65:17。保罗是综合引用，不是逐字照抄，所以注释者对确切来源有不同看法。他的用意是：神为爱他的人所预备的，超过人所能想的；而这些「奥秘」是借着圣灵向信徒显明的（10），不是只留给将来。",
+        "en": "It resembles Isaiah 64:4 and also recalls Isaiah 65:17. Paul combines rather than quoting word for word, so interpreters differ on the exact source. His point is that what God prepares for those who love Him exceeds imagination, and the Spirit reveals it to believers now (10), not only in the future."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「属血气的人」和「属灵的人」有什么区别？",
+        "en": "What is the difference between the \"natural\" and the \"spiritual\" person?"
+      },
+      "answer": {
+        "zh": "「属血气的」原文是 psychikos，指只靠人本身的天然能力、不接受神圣灵的人，他们觉得圣灵的事是愚拙（14）。「属灵的」是被圣灵引导的人。这不是把信徒分成两等，而是说明不靠圣灵就无法领会神的事。到了第 3 章，保罗对信徒中「属肉体」的也说话，说明信徒也可能不成熟。",
+        "en": "\"Natural\" is psychikos, a person relying only on native human capacity without receiving the Spirit of God, who finds spiritual things foolish (14). \"Spiritual\" is one led by the Spirit. It is not sorting believers into two classes but saying that without the Spirit one cannot grasp God's things. In chapter 3 Paul also speaks of believers who are \"of the flesh,\" showing that believers can be immature."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「我们是有基督的心了」是什么意思？",
+        "en": "What does \"we have the mind of Christ\" mean?"
+      },
+      "answer": {
+        "zh": "这句话引了以赛亚书 40:13「谁曾知道主的心」，然后说信徒有基督的心。这不是说信徒能全知，而是说借着圣灵，信徒能明白神在基督里所显明的旨意与价值。这也是对哥林多人的提醒：他们不需要靠世人的智慧，因为他们已经被赐予这一切。",
+        "en": "The verse draws on Isaiah 40:13, \"who has known the mind of the LORD,\" and says believers have the mind of Christ. It does not mean omniscience but that through the Spirit believers can understand what God has revealed in Christ and share His values. It also reminds the Corinthians they need no worldly wisdom since they have been given all this."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "只传基督",
+        "en": "Only Christ crucified"
+      },
+      "note": {
+        "zh": "保罗的信息只有一个中心。",
+        "en": "Paul's message has one center."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "软弱中的大能",
+        "en": "Power in weakness"
+      },
+      "note": {
+        "zh": "信心不靠人的智慧，只靠神的大能。",
+        "en": "Faith rests on God's power, not human wisdom."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "圣灵的启示",
+        "en": "The Spirit reveals"
+      },
+      "note": {
+        "zh": "只有神的灵知道神的事。",
+        "en": "Only the Spirit of God knows the things of God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "属灵的眼光",
+        "en": "Spiritual discernment"
+      },
+      "note": {
+        "zh": "基督的心使人看见神的智慧。",
+        "en": "The mind of Christ sees God's wisdom."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "奥秘",
+      "note": {
+        "zh": "「奥秘」（mysterion）是从前隐藏而如今启示的事。",
+        "en": "\"Mystery\" is what was hidden and is now revealed."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "明证",
+      "note": {
+        "zh": "「明证」是证据，指圣灵带来的能力。",
+        "en": "\"Demonstration\" is proof, the Spirit's power."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "完全的人",
+      "note": {
+        "zh": "「完全的」可译作「成熟的」。",
+        "en": "\"Mature\" may also be rendered \"perfect.\""
+      }
+    },
+    {
+      "verse": 10,
+      "word": "参透",
+      "note": {
+        "zh": "「参透」有探究深处的意思。",
+        "en": "\"Searches\" means probing the depths."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "属血气",
+      "note": {
+        "zh": "「属血气」原文 psychikos 与「魂」同源。",
+        "en": "\"Natural\" (psychikos) is related to the word for soul."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你的信心是更多建立在感动、口才或经历上，还是建立在十字架上？今天读一段福音书的受难记，求圣灵光照。",
+    "en": "Is your faith resting more on feelings, eloquence or experiences, or on the cross? Read a passion narrative today and ask the Spirit to illuminate it."
+  }
+}
