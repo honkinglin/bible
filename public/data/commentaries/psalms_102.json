@@ -1,0 +1,234 @@
+{
+  "bookId": "psalms",
+  "chapter": 102,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 102 篇：困苦人的呼求，与永不改变的神",
+    "en": "Psalm 102: A Sufferer's Cry and the God Who Does Not Change"
+  },
+  "subtitle": {
+    "zh": "惟独你永不改变；你的年数没有穷尽。",
+    "en": "But You are the same, and Your years will never end."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是教会传统中的「七篇悔罪诗」之一。标题直接写着：困苦人发昏的时候，在耶和华面前吐露苦情的祷告。诗人说，他的年日如烟云消灭，骨头如火把烧着，吃不下饭，像旷野的鹈鹕和房顶上孤单的麻雀。然后诗的视线转向神：惟你耶和华必存到永远；你必起来怜恤锡安，列国要敬畏耶和华的名。最后他又回到自己的软弱：我的力量中道衰弱，求你不要使我中年去世。但他想起神：天地都要灭没，你却长存；惟有你永不改变。",
+    "en": "One of the \"seven penitential psalms\" of church tradition. The heading says: a prayer of one afflicted, when he is faint and pours out his complaint before the LORD. He says his days vanish like smoke, his bones burn like a furnace, he forgets to eat, and he is like a desert owl and a lonely sparrow on the roof. Then the view turns to God: You, O LORD, are enthroned forever; You will arise and have compassion on Zion, and nations will fear the LORD's name. At the end he returns to his weakness: He has broken my strength; take me not away in the midst of my days. Yet he remembers: the heavens will perish but You remain; You are the same."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "什么是「七篇悔罪诗」？",
+        "en": "What are the \"seven penitential psalms\"?"
+      },
+      "answer": {
+        "zh": "教会传统把诗篇 6、32、38、51、102、130、143 归为一组，因为它们都表达了苦难与认罪的呼求。注意，诗篇 102 本身没有明确的认罪内容，所以这个分类主要是教会传统的编排，而不是诗篇本身的标签。",
+        "en": "Church tradition groups Psalms 6, 32, 38, 51, 102, 130 and 143 because they voice suffering and confession. Psalm 102 itself has no explicit confession, so this grouping is a church arrangement, not a label in the psalm."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "鹈鹕、鸮鸟、麻雀是什么意思？",
+        "en": "What are the pelican, owl and sparrow?"
+      },
+      "answer": {
+        "zh": "这些鸟都是孤独、荒凉的形象：鹈鹕和鸮鸟住在废墟里，麻雀独自站在房顶上。诗人借此描写自己的孤立和失眠。具体的鸟名在翻译上有不同看法，但意思都是孤单。",
+        "en": "These birds are images of loneliness and desolation: pelican and owl dwell in ruins; a sparrow sits alone on a roof. The poet uses them for his isolation and sleeplessness. Translations differ on the exact birds, but all mean solitude."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 13–22 节为什么突然谈锡安？",
+        "en": "Why the sudden turn to Zion?"
+      },
+      "answer": {
+        "zh": "许多解经家认为，诗人个人的痛苦和以色列的苦难连在一起，所以第 13 节的「日期已经到了」可能指被掳时期神施怜悯的时候。诗人从自己的小小困境，转向神对群体的拯救，这样祷告也扩大了他的视野。",
+        "en": "Many interpreters think the psalmist's suffering is bound to Israel's, so \"the appointed time has come\" in verse 13 may point to the time of God's mercy after exile. He moves from his private trouble to God's rescue of the community, which widens his vision."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "希伯来书怎样引用这首诗？",
+        "en": "How does Hebrews use this psalm?"
+      },
+      "answer": {
+        "zh": "希伯来书 1:10–12 引用了第 25–27 节，把它应用在圣子身上，说明圣子是创造者，天地都要如外衣渐渐旧了，他却永不改变。这是新约作者对诗篇的基督中心解读，诗篇原本是对耶和华说的话。",
+        "en": "Hebrews 1:10–12 quotes verses 25–27 and applies them to the Son as Creator who remains while heaven and earth wear out like clothing. It is the New Testament author's Christ-centered reading; the psalm originally addresses the LORD."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么这样一首苦情诗要强调神的永恒？",
+        "en": "Why stress God's eternity in such a lament?"
+      },
+      "answer": {
+        "zh": "诗人的生命如草枯干，所以他需要一位不会枯干的神。人的短暂越明显，神的永恒就越是安慰。这样的对比，也见诗篇 90 篇。",
+        "en": "The psalmist's life withers like grass, so he needs a God who does not wither. The more human frailty shows, the more God's eternity comforts. A similar contrast appears in Psalm 90."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        24,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "吐露苦情",
+        "en": "Pouring out complaint"
+      },
+      "note": {
+        "zh": "诗篇给困苦人一个可以直接使用的祷告。",
+        "en": "The psalm gives the afflicted a prayer they can use directly."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12,
+        13,
+        16
+      ],
+      "title": {
+        "zh": "神必起来",
+        "en": "God will arise"
+      },
+      "note": {
+        "zh": "视线从自己转向存到永远的神。",
+        "en": "His gaze turns from himself to the God who endures."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "永不改变",
+        "en": "Never changes"
+      },
+      "note": {
+        "zh": "天地如外衣，神却永不改变，这是全诗的根基。",
+        "en": "The heavens wear out like clothing; God does not change. The psalm's foundation."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "吐露苦情",
+      "note": {
+        "zh": "「吐露」是倾倒、全部说出来。",
+        "en": "\"Pours out\" means to empty one's heart completely."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "如烟云",
+      "note": {
+        "zh": "「烟」形容生命短暂而虚幻。",
+        "en": "\"Smoke\" pictures life as brief and insubstantial."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "鹈鹕",
+      "note": {
+        "zh": "「鹈鹕」的具体鸟名有不同译法，象征荒凉。",
+        "en": "The exact bird varies in translation; it symbolizes desolation."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "日期",
+      "note": {
+        "zh": "「日期已经到了」指神所定的救赎之时。",
+        "en": "\"The appointed time\" is the set time of redemption."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "永不改变",
+      "note": {
+        "zh": "「永不改变」是神的稳定与可靠。",
+        "en": "\"Same\" expresses God's stability and reliability."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当你觉得自己快被磨光时，先把苦情全部说给神听，然后读第 27 节三遍：「惟有你永不改变。」",
+    "en": "When you feel worn thin, pour out your complaint to God, then read verse 27 three times: \"You are the same.\""
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "bookId": "psalms",
+  "chapter": 103,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 103 篇：我的心哪，你要称颂耶和华",
+    "en": "Psalm 103: Bless the LORD, O My Soul"
+  },
+  "subtitle": {
+    "zh": "我的心哪，你要称颂耶和华！不可忘记他的一切恩惠！",
+    "en": "Bless the LORD, O my soul, and forget not all His benefits."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是诗篇中最受喜爱的赞美诗之一。诗人对自己的心说话：你要称颂耶和华，不可忘记他的一切恩惠。他列出这些恩惠：赦免罪孽、医治疾病、救赎性命、以慈爱和怜悯为冠冕、使你如鹰返老还童。接着诗人想起摩西得到的启示：耶和华有怜悯、有恩典、不轻易发怒，并有丰盛的慈爱。他没有照我们的罪过待我们；天离地多高，他的慈爱就何等大；东离西多远，他叫我们的过犯离我们也多远；他像父亲怜恤儿女。他知道我们不过是尘土。最后，诗人邀请天使、诸军、一切被造的都来称颂耶和华。",
+    "en": "One of the most beloved psalms of praise. The psalmist speaks to his own soul: bless the LORD, and do not forget His benefits. He lists them: forgives all your iniquity, heals all your diseases, redeems your life from the pit, crowns you with steadfast love and mercy, satisfies you so that your youth is renewed like the eagle's. He recalls what was revealed to Moses: the LORD is merciful and gracious, slow to anger and abounding in steadfast love. He has not dealt with us according to our sins; as high as the heavens are above the earth so great is His love; as far as east from west He removes our transgressions; as a father has compassion on his children so does the LORD, for He knows we are dust. At last angels, hosts and all creation are called to bless the LORD."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「医治你的一切疾病」是应许信徒不会生病吗？",
+        "en": "Does \"heals all your diseases\" promise believers will not get sick?"
+      },
+      "answer": {
+        "zh": "这句诗与前一句「赦免你的一切罪孽」并列，诗人在称颂神的整体恩惠，并不是写一份医疗保证。圣经里有信徒也生病的例子（提摩太前书 5:23；腓立比书 2:25–27）。许多解经家认为，这里的「疾病」既包含身体，也包含心灵与生命的破损，神最终会医治一切。不同的基督徒对神迹医治有不同的理解，读者可以向自己教会的牧者请教。",
+        "en": "This line stands beside \"forgives all your iniquity\"; the psalmist praises God's overall kindness, not writing a medical guarantee. Scripture also records believers falling ill (1 Timothy 5:23; Philippians 2:25–27). Many interpreters think \"diseases\" covers bodily and inner brokenness, which God will ultimately heal. Christians understand miraculous healing differently, and readers can ask their pastor."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「如鹰返老还童」是什么意思？",
+        "en": "What does \"youth renewed like the eagle's\" mean?"
+      },
+      "answer": {
+        "zh": "这是诗歌的比喻，描写神使人重新得力。以赛亚书 40:31 也说等候耶和华的人要如鹰展翅上腾。有人提到古人对鹰换羽毛的传说，不过诗中没有说明，所以不必过度解释。",
+        "en": "A poetic image of God renewing strength. Isaiah 40:31 also says those who wait on the LORD will mount up with wings like eagles. Some mention ancient beliefs about eagles molting, but the psalm does not explain, so it need not be over-read."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 7–8 节与摩西有什么关系？",
+        "en": "How do verses 7–8 relate to Moses?"
+      },
+      "answer": {
+        "zh": "第 8 节几乎是出埃及记 34:6 的重述，那是摩西在西奈山上听到神自己说的话，也被旧约反复引用（诗篇 86:15；约拿书 4:2）。以色列在金牛犊事件之后蒙赦免，才有这样的宣告。",
+        "en": "Verse 8 nearly restates Exodus 34:6, what Moses heard from God on Sinai, quoted repeatedly in the Old Testament (Psalm 86:15; Jonah 4:2). It came after Israel was forgiven following the golden calf."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「东离西有多远」是什么意思？",
+        "en": "What does \"as far as the east is from the west\" mean?"
+      },
+      "answer": {
+        "zh": "东和西永不相遇，不像南北有极点。所以这句话是说神把我们的罪移得无限远。这与弥迦书 7:19 「将我们的一切罪投于深海」相近，是赦免的形象。",
+        "en": "East and west never meet, unlike north and south which have poles. So the line means God removes our sin infinitely far. Micah 7:19 (\"cast all our sins into the depths of the sea\") is a similar image of forgiveness."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「他知道我们的本体」是什么意思？",
+        "en": "What does \"He knows our frame\" mean?"
+      },
+      "answer": {
+        "zh": "「本体」是人被造的样式，用的是陶匠塑泥的意象，指神记得人是尘土所造（创世记 2:7，3:19）。神的怜悯因此是明白人的软弱，而不是不了解人。",
+        "en": "\"Frame\" refers to how we were formed, using the potter's image; God remembers we were made of dust (Genesis 2:7; 3:19). His compassion is the compassion of One who understands human weakness."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "不可忘记",
+        "en": "Forget not"
+      },
+      "note": {
+        "zh": "第一个命令是回想神的恩惠，而不是新的要求。",
+        "en": "The first command is to recall God's kindness, not to make new demands."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "五项恩惠",
+        "en": "Five benefits"
+      },
+      "note": {
+        "zh": "赦免、医治、救赎、冠冕、知足，是神恩的清单。",
+        "en": "Forgiveness, healing, redemption, crown, satisfaction: a list of grace."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "有怜悯，有恩典",
+        "en": "Merciful and gracious"
+      },
+      "note": {
+        "zh": "神的品格比我们的罪更大。",
+        "en": "God's character is greater than our sin."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "title": {
+        "zh": "万物都称颂",
+        "en": "All creation blesses"
+      },
+      "note": {
+        "zh": "最后的邀请，从天使到一切受造物。",
+        "en": "The final call, from angels to all creation."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "我的心",
+      "note": {
+        "zh": "「心」原文是「魂」（nephesh），指整个人。",
+        "en": "\"Soul\" (nephesh) means the whole person."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "冠冕",
+      "note": {
+        "zh": "「冠冕」是以慈爱怜悯为荣耀，不是靠功绩。",
+        "en": "\"Crown\" is glory of love and compassion, not merit."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "不轻易发怒",
+      "note": {
+        "zh": "「不轻易发怒」是旧约反复引用的宣告。",
+        "en": "\"Slow to anger\" is a formula quoted repeatedly in the Old Testament."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "东离西",
+      "note": {
+        "zh": "东西永不相遇，描写罪被挪远。",
+        "en": "East and west never meet, picturing sin removed."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "怜恤",
+      "note": {
+        "zh": "「怜恤」原文有「母腹的怜爱」的意思。",
+        "en": "\"Compassion\" is related to the Hebrew for womb, tender love."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天写下神对你的五个恩惠，大声读出来。诗人说：「不可忘记。」",
+    "en": "Write down five of God's benefits to you today and read them aloud. The psalmist says: \"Forget not.\""
+  }
+}

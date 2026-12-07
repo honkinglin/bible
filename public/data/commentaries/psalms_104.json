@@ -1,0 +1,254 @@
+{
+  "bookId": "psalms",
+  "chapter": 104,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 104 篇：创造的诗歌",
+    "en": "Psalm 104: A Song of Creation"
+  },
+  "subtitle": {
+    "zh": "耶和华啊，你所造的何其多！都是你用智慧造成的。",
+    "en": "How many are Your works, O LORD! In wisdom You made them all."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "这是圣经中最长的创造赞美诗。诗人说：神以亮光为外袍，铺张穹苍如幔子；他立地的根基，叫深水退去，使泉源涌在山谷，使野地的走兽有水喝；他使草生长给牲畜吃，使菜蔬供人用，使酒悦人心，油润人面，粮养人心；黎巴嫩香柏、雀鸟、野山羊、沙番，月亮定节令，日头自知沉落；白天人做工，夜间狮子也向神寻求食物。海里有无数的动物。万物仰望神按时给它食物：他掩面，它们惊惶；他收回气，它们死亡；他发出灵，它们便受造。诗人愿神的荣耀存到永远，愿恶人归于无有。",
+    "en": "The longest creation hymn in Scripture. The psalmist says God wraps Himself in light as a garment, stretches out the heavens like a tent; He set the earth on its foundations, made the deep waters flee, sent springs to the valleys for the wild beasts; He makes grass for cattle and plants for people, wine to gladden the heart, oil to make the face shine, bread to strengthen; the cedars of Lebanon, birds, wild goats, the rock badgers; the moon marks seasons and the sun knows its going down; people go out to work by day, and even lions seek their food from God. The sea teems with creatures. All look to Him to give them food in due season: He hides His face and they are dismayed; He takes away their breath and they die; He sends His Spirit and they are created. The psalm ends with the wish that God's glory endure and the wicked be no more."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗与创世记 1 章有什么关系？",
+        "en": "How does it relate to Genesis 1?"
+      },
+      "answer": {
+        "zh": "许多读者指出，诗篇 104 篇的顺序和创世记 1 章大致相似：光、穹苍、水与陆地、植物、日月、动物、人。但这不是逐日对应，而是诗意的重述，重点放在神对世界的持续看顾上，而不只是起初的创造。",
+        "en": "Many readers note that the order loosely follows Genesis 1: light, heavens, waters and land, plants, sun and moon, animals, people. It is not a day-by-day match but a poetic retelling, stressing God's ongoing care for the world and not only the beginning."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        5,
+        6,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "有人说它与埃及的《阿顿颂》相似，是真的吗？",
+        "en": "Is it similar to the Egyptian Hymn to the Aten?"
+      },
+      "answer": {
+        "zh": "一些学者指出，这首诗和古埃及法老埃赫那顿时代的太阳神赞美诗有某些主题相似，例如夜里野兽出来、白天人去做工。不过两者的神观完全不同：圣经强调唯一的创造主，不是太阳。学者对两者是否有直接关系看法不一，这只是一种理论。",
+        "en": "Some scholars note thematic similarities with an ancient Egyptian hymn to the sun-disk from Akhenaten's time, such as wild beasts emerging at night and people going out to work by day. But the views of God differ completely: Scripture exalts the one Creator, not the sun. Scholars disagree on whether there is direct connection; it is only a theory."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 26 节的「鳄鱼」是什么？",
+        "en": "What is the \"Leviathan\" in verse 26?"
+      },
+      "answer": {
+        "zh": "和合本译作「鳄鱼」的词，原文是「利维坦」（Leviathan），在约伯记 41 章和诗篇 74:14 里是令人畏惧的海怪。这里的利维坦却是神所造、「在其中游戏」的受造物，与古代把海怪当成混乱之神的观念不同：对圣经来说，连最可怕的海中巨物也只是神的宠物。",
+        "en": "The word the CUV renders \"crocodile\" is Leviathan, a fearsome sea creature in Job 41 and Psalm 74:14. Here Leviathan is a creature God made to \"play\" in the sea, unlike ancient views of sea monsters as chaos gods: for Scripture even the most fearsome sea creature is God's creation."
+      },
+      "relatedVerses": [
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「你发出你的灵，它们便受造」是指圣灵吗？",
+        "en": "Does \"You send forth Your Spirit\" refer to the Holy Spirit?"
+      },
+      "answer": {
+        "zh": "原文的「灵」（ruach）也可以译作「气」或「风」，所以第 29 节说「收回它们的气」，第 30 节说「发出你的灵」，指神赐生命的气息。基督徒读者常把它与圣灵作为生命赐予者的工作联系起来（创世记 1:2；约伯记 33:4），不过诗人的直接意思首先是神对受造物的维系。",
+        "en": "The Hebrew ruach can mean spirit, breath or wind, so \"take away their breath\" (29) and \"send forth Your Spirit\" (30) refer to God's life-giving breath. Christian readers often link it with the Holy Spirit as giver of life (Genesis 1:2; Job 33:4), though the poet's immediate sense is God sustaining His creatures."
+      },
+      "relatedVerses": [
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "最后一节为什么提到恶人？",
+        "en": "Why mention the wicked at the end?"
+      },
+      "answer": {
+        "zh": "在这样美好的创造诗里，诗人还是提到：愿罪人从世上消灭。这是因为人的罪破坏了创造原本的和谐，诗人盼望世界重新全然称颂神。这也是为什么「哈利路亚」（你们要赞美耶和华）在圣经里第一次出现在诗篇 104 的结尾。",
+        "en": "Even in such a beautiful creation hymn he prays that sinners be consumed from the earth, because human sin spoils creation's harmony and he longs for a world that wholly praises God. \"Hallelujah\" (praise the LORD) also first appears in Scripture at the end of this psalm."
+      },
+      "relatedVerses": [
+        35
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "神的威严",
+        "en": "God's majesty"
+      },
+      "note": {
+        "zh": "亮光、穹苍、云车、风使，是神居所的华美图画。",
+        "en": "Light, heavens, cloud-chariots and wind messengers picture His splendor."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "神的供应",
+        "en": "God's provision"
+      },
+      "note": {
+        "zh": "水、草、酒、油、粮，神供应动物也供应人。",
+        "en": "Water, grass, wine, oil, bread: God provides for animals and people."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        24,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "智慧和丰富",
+        "en": "Wisdom and abundance"
+      },
+      "note": {
+        "zh": "诗的中心：万物都是神用智慧造的。",
+        "en": "The center: all things made in God's wisdom."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        29,
+        30
+      ],
+      "title": {
+        "zh": "气息与更新",
+        "en": "Breath and renewal"
+      },
+      "note": {
+        "zh": "生命每一刻都来自神，他使地面更换为新。",
+        "en": "Life each moment comes from God, who renews the earth."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "为衣服",
+      "note": {
+        "zh": "「衣服」是威严的比喻。",
+        "en": "\"Clothing\" is a metaphor for majesty."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "风的翅膀",
+      "note": {
+        "zh": "「风的翅膀」说明神在风中行动。",
+        "en": "\"Wings of the wind\" shows God moving through the wind."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "酒能悦人心",
+      "note": {
+        "zh": "圣经把酒视为神赐的喜乐，也警告醉酒（箴言 20:1）。",
+        "en": "Wine is a gift of joy, though Scripture warns against drunkenness (Proverbs 20:1)."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "沙番",
+      "note": {
+        "zh": "「沙番」是岩狸，一种住在岩石间的小动物。",
+        "en": "The \"rock badger\" (hyrax) is a small rock-dwelling animal."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "灵",
+      "note": {
+        "zh": "ruach，既可译「灵」，也可译「气」。",
+        "en": "ruach can mean spirit or breath."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天花五分钟，到窗外或阳台看看：一只鸟、一片云，一片叶子。照着诗人的话对自己说：「这都是你用智慧造成的。」",
+    "en": "Spend five minutes outside or at a window today looking at a bird, a cloud, a leaf, and tell yourself with the psalmist: \"In wisdom You made them all.\""
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "bookId": "psalms",
+  "chapter": 101,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 101 篇：君王的誓约",
+    "en": "Psalm 101: A King's Vow"
+  },
+  "subtitle": {
+    "zh": "我要歌唱慈爱和公平；我要用智慧行完全的道。",
+    "en": "I will sing of mercy and justice; I will walk in the way of integrity."
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "这是一首君王的誓词，题为「大卫的诗」。诗人开头说：我要歌唱慈爱和公平。随后是一连串「我必」「我不」：我要行完全的道，存完全的心行在我家中；邪僻的事不摆在眼前；弯曲的心思远离；暗中谗谤邻居的、眼目高傲的不容。他要寻找国中的诚实人与他同住，行诡诈、说谎话的不得住在他家里。最后一节说他每日早晨要剪除国中的恶人。这首诗读起来像一位领袖的就职誓词，也像一面镜子，让读者想一想：我的「家」里是什么标准？",
+    "en": "A royal vow headed \"A Psalm of David.\" It begins: I will sing of mercy and justice. Then a string of resolutions: I will walk with a blameless heart in my house; I will set no worthless thing before my eyes; I will keep far from a crooked heart; I will not tolerate the one who slanders his neighbor in secret or the proud. He will look to the faithful in the land to dwell with him, and no one who practices deceit or speaks falsehood will remain in his house. The last verse says every morning he will destroy the wicked of the land. It reads like an inaugural oath, and a mirror: what standard governs my own household?"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「你几时到我这里来呢？」是什么意思？",
+        "en": "What does \"when will You come to me?\" mean?"
+      },
+      "answer": {
+        "zh": "这句在原文是一个简短的祈求，插在诗人的誓言之中。有解经家认为，这是诗人承认自己无法单靠决心做到完全，需要神的同在与帮助。也有人认为它与大卫迎接约柜的时期有关（撒母耳记下 6 章），不过这没有定论。",
+        "en": "A short plea inserted in the middle of his vows. Some interpreters read it as the psalmist admitting resolve alone is not enough and he needs God's presence. Others link it with David bringing the ark to Jerusalem (2 Samuel 6), though that is uncertain."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「完全」是说诗人自称无罪吗？",
+        "en": "Does \"blameless\" mean he claims sinlessness?"
+      },
+      "answer": {
+        "zh": "「完全」在希伯来文里（tamim）是「正直、无亏欠」的意思，指心里专一、不分裂，不是没有任何过失。诗篇 51 篇里的大卫就承认自己的罪，所以这里更适合看作一种立志，而不是一种自夸。",
+        "en": "The Hebrew tamim means \"whole, upright,\" a heart undivided, not faultless. David confesses sin in Psalm 51, so this is better read as resolve than boast."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "最后一节的「灭绝」是不是太严厉？",
+        "en": "Is \"destroy the wicked\" in verse 8 too harsh?"
+      },
+      "answer": {
+        "zh": "这是君王审判的责任：古代以色列的王是最高审判官，有义务惩治犯罪的人，保护百姓。「每日早晨」像是君王早上听讼的习惯（耶利米书 21:12）。这首诗里的权力是为了伸张公义，不是为了满足自己的怒气。读者可以对照耶稣对待罪人的方式，思考审判与怜悯的关系。",
+        "en": "This is the king's judicial duty: Israel's king was the supreme judge, obliged to punish wrongdoing and protect the people. \"Every morning\" suggests the king's morning hearings (Jeremiah 21:12). The power is to serve justice, not vent anger. Readers may compare how Jesus treated sinners to reflect on judgment and mercy."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「我家」指什么？",
+        "en": "What does \"my house\" mean?"
+      },
+      "answer": {
+        "zh": "「家」可以指君王的家庭和宫廷，也可以指王国。诗人说他不容谗谤、骄傲、诡诈的人留在宫里，是因为周围的人会影响一个领导者。这对任何带领他人的人都有提醒。",
+        "en": "\"House\" may mean the king's household and court, or the kingdom. He will not keep slanderers, the proud or the deceitful near him, because those around a leader shape him. It reminds anyone who leads others."
+      },
+      "relatedVerses": [
+        2,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这首诗和新约有什么关系？",
+        "en": "How does this relate to the New Testament?"
+      },
+      "answer": {
+        "zh": "新约没有直接引用这首诗，但教会的传统常把它当作领袖品格的标准，与提摩太前书 3:1–7 对监督的要求相近。基督徒读者也可以看到，只有基督才真正完全地符合这样的标准。",
+        "en": "The New Testament does not quote it directly, but the church often treats it as a standard for leaders' character, close to the requirements for overseers in 1 Timothy 3:1–7. Christian readers may also see that only Christ fully fits such a standard."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "慈爱与公平",
+        "en": "Mercy and justice"
+      },
+      "note": {
+        "zh": "诗以两个主题开始：慈爱（hesed）和公平。",
+        "en": "The psalm begins with two themes: steadfast love and justice."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "不摆在眼前",
+        "en": "Not before my eyes"
+      },
+      "note": {
+        "zh": "从「看什么」「想什么」开始守心。",
+        "en": "Guarding the heart begins with what I look at and think."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "谁与我同住",
+        "en": "Who dwells with me"
+      },
+      "note": {
+        "zh": "领袖的品格取决于他所亲近的人。",
+        "en": "A leader's character depends on who is close."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "慈爱和公平",
+      "note": {
+        "zh": "「慈爱」（hesed）是立约的爱，「公平」是公正。",
+        "en": "\"Mercy\" (hesed) is covenant love and \"justice\" is fairness."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "完全",
+      "note": {
+        "zh": "tamim，指心专一，不是没有过失。",
+        "en": "tamim means a whole heart, not faultlessness."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "邪僻的事",
+      "note": {
+        "zh": "「邪僻的事」原文是「无价值的东西」，包括偶像和邪恶。",
+        "en": "\"Worthless thing\" can include idols and wickedness."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "谗谤",
+      "note": {
+        "zh": "「谗谤」是暗中毁坏别人名声的话。",
+        "en": "\"Slander\" is secretly damaging another's reputation."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "每日早晨",
+      "note": {
+        "zh": "「早晨」是古代审案的时间。",
+        "en": "\"Morning\" was the time for hearing cases."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想想你的「家」——家庭、办公室、群组——最近有什么「不摆在眼前」的事你却在看？今天做一个小小的取舍，把它放下。",
+    "en": "Think of your \"house\": home, office, group chat. What have you been looking at that you should not set before your eyes? Make one small choice today to put it down."
+  }
+}
