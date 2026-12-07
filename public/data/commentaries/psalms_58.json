@@ -1,0 +1,193 @@
+{
+  "bookId": "psalms",
+  "chapter": 58,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 58 篇：不公义的审判者",
+    "en": "Psalm 58: Unjust Judges"
+  },
+  "subtitle": {
+    "zh": "一首对不公义的统治者的强烈控诉：诗人把审判交给神，并宣告：在地上果有施行判断的神。",
+    "en": "A strong indictment of unjust rulers: the psalmist hands judgment to God and declares: there is a God who judges on earth."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "诗人开口就是质问：世人哪，你们默然不语，真合公义吗？施行审判，岂按正直吗？他们心中作恶，在地上秤出手所行的强暴。恶人一出母胎就走错路，说谎话，他们的毒气像蛇，如塞耳的聋虺，不听行法术的声音。诗人求神：敲碎他们口中的牙，敲掉少壮狮子的大牙，愿他们消灭如急流的水，像蜗牛消化过去，像未见天日的胎。结尾义人见仇敌遭报就欢喜，人必说：义人诚然有善报，在地上果有施行判断的神。",
+    "en": "The psalmist begins with a challenge: do you indeed decree what is right, you gods? Do you judge the children of man uprightly? No, in your hearts you devise wrongs; your hands deal out violence on earth. The wicked go astray from the womb, speaking lies; their venom is like a serpent's, like the deaf adder that stops its ear and will not heed the voice of charmers. The psalmist asks God to break their teeth, to tear out the fangs of the young lions, to let them vanish like water that runs away, like a snail that melts, like a stillborn child that never sees the sun. In the end the righteous rejoice when they see vengeance, and people will say: surely there is a reward for the righteous; surely there is a God who judges on earth."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 1 节的「世人」是谁？",
+        "en": "Who are the \"gods\" or \"people\" in verse 1?"
+      },
+      "answer": {
+        "zh": "这一节的希伯来文有疑难：和合本译作「世人哪，你们默然不语」。有些译本译为「你们这些神啊」，因为原文 elem 可能是 elim（诸神、有权柄者）的另一读法。这样，诗人是在质问手握审判权的统治者或「诸神」。诗篇 82 篇也有神在「诸神」中间审判的画面。不同译本的差异在这一节很明显。",
+        "en": "The Hebrew of this verse is difficult: the Chinese Union Version has \"you people, silent.\" Some translations read \"you gods,\" since elem may be another reading of elim (gods, powerful ones). Then the psalmist challenges rulers who hold judgment power, or \"gods.\" Psalm 82 also pictures God judging among the \"gods.\" Translations differ noticeably here."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么诗人这样强烈地求神惩罚？",
+        "en": "Why does the psalmist ask for such strong punishment?"
+      },
+      "answer": {
+        "zh": "诗人面对的是一种制度性的不公：本该主持公义的人，反而作恶。他不是在发泄私仇，而是在为受害的人呼求。第 6-8 节的图像很强烈，但目的是求神阻止他们继续伤害人。基督徒读时，可以与耶稣爱仇敌的教导并读，也要承认圣经确实有这样的诗：它让愤怒有一个可以安放的地方。",
+        "en": "The psalmist faces systemic injustice: those who should uphold justice do evil. He is not venting a private grudge but crying out for the victims. The images in verses 6-8 are intense, but the aim is that God stop them from continuing to harm. Christians reading may pair it with Jesus' teaching to love enemies, while acknowledging Scripture includes such psalms: they give anger a place to rest."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「在恶人的血中洗脚」是在庆祝杀戮吗？",
+        "en": "Is \"bathe his feet in the blood of the wicked\" celebrating killing?"
+      },
+      "answer": {
+        "zh": "第 10 节用了战场的夸张画面。这句话令许多读者不安。较稳妥的理解是：这是东方诗歌中胜利的夸张表达，意思是公义终将得胜。重点不在血，而在第 11 节的宣告：「在地上果有施行判断的神」。读者应当小心，不要把这个画面当成对暴力的认可。",
+        "en": "Verse 10 uses a hyperbolic battlefield image that unsettles many readers. A safer reading is that it is eastern poetry's exaggerated expression of victory: justice will finally win. The emphasis is not blood but the declaration of verse 11: \"there is a God who judges on earth.\" Readers should take care not to treat the image as endorsing violence."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「一出母胎就走错路」是说人天生就是恶人吗？",
+        "en": "Does \"go astray from the womb\" mean people are born wicked?"
+      },
+      "answer": {
+        "zh": "这句话与诗篇 51:5 相似，都用生命的起点形容罪性的深度。这里的重点是描述这些统治者，而不是对所有人下论断。读者可以参考诗篇 51 篇关于原罪的讨论，不同教会有不同理解。",
+        "en": "It resembles Psalm 51:5 in using life's beginning to describe the depth of sinfulness. Here the focus is on describing these rulers, not a verdict on everyone. Readers can consult the discussion of original sin at Psalm 51; churches understand it differently."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "施行审判，岂按正直吗",
+        "en": "Do you judge uprightly?"
+      },
+      "note": {
+        "zh": "对权力的质问。",
+        "en": "A challenge to power."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "求你敲碎他们口中的牙",
+        "en": "Break the teeth in their mouths"
+      },
+      "note": {
+        "zh": "求神制止伤害。",
+        "en": "Asking God to stop the harm."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "在地上果有施行判断的神",
+        "en": "There is a God who judges on earth"
+      },
+      "note": {
+        "zh": "诗的结论。",
+        "en": "The conclusion."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "默然不语",
+      "note": {
+        "zh": "原文 elem，也可能读作 elim（诸神）。",
+        "en": "Hebrew elem, possibly read as elim (gods)."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "聋虺",
+      "note": {
+        "zh": "一种据说不听弄蛇人声音的毒蛇。",
+        "en": "A venomous snake said not to heed charmers."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "蜗牛",
+      "note": {
+        "zh": "形容逐渐消失。",
+        "en": "Picturing gradual vanishing."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "洗脚",
+      "note": {
+        "zh": "战场胜利的夸张画面。",
+        "en": "A hyperbolic picture of battlefield victory."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你看到不公义的事，不要只是愤怒。这个星期，为一件具体的不公，祷告，并做一件你能做的小事。",
+    "en": "If you see injustice, do not stop at anger. This week pray over a specific injustice and do one small thing you can."
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "bookId": "psalms",
+  "chapter": 60,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 60 篇：神啊，你丢弃了我们",
+    "en": "Psalm 60: O God, You Have Rejected Us"
+  },
+  "subtitle": {
+    "zh": "战争失败之后的祷告：人的帮助是枉然的，我们倚靠神才得施展大能。",
+    "en": "A prayer after military defeat: human help is vain; through God we shall do valiantly."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "标题说这是大卫与亚兰人争战，约押转回在盐谷攻击以东、杀了一万二千人的时候所作。诗人说：神啊，你丢弃了我们，使我们破败，你向我们发怒，求你使我们复兴！地震动崩裂，求你医好裂口，你叫我们喝那使人东倒西歪的酒。他求神把旌旗赐给敬畏神的人，应允我们，用右手拯救我们。神已经指着他的圣洁说：我要欢乐，我要分开示剑，丈量疏割谷；基列是我的，玛拿西也是我的，以法莲是护卫我头的，犹大是我的杖，摩押是我的沐浴盆，我要向以东抛鞋。然后诗人问：谁能领我进坚固城？神啊，你不是丢弃了我们吗？结尾：求你帮助我们，因为人的帮助是枉然的；我们倚靠神才得施展大能，因为践踏我们敌人的就是他。",
+    "en": "The heading says David wrote this when he fought Aram-naharaim and Aram-zobah, and Joab returned and struck down twelve thousand Edomites in the Valley of Salt. The psalmist says: O God, you have rejected us, broken our defenses; you have been angry; oh, restore us! You have made the land to quake and torn it open; repair its breaches; you have made your people drink wine that makes us stagger. He asks God to give a banner to those who fear him, and to answer and save with his right hand. God has spoken in his holiness: I will exult, I will divide Shechem and portion out the Valley of Succoth. Gilead is mine, Manasseh is mine; Ephraim is my helmet, Judah my scepter; Moab is my washbasin; over Edom I cast my shoe. Then the psalmist asks: who will bring me to the fortified city? Have you not rejected us, O God? He ends: give us help against the foe, for vain is the salvation of man; with God we shall do valiantly; it is he who will tread down our foes."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "标题里的数字为什么与撒母耳记下不同？",
+        "en": "Why do the numbers in the heading differ from 2 Samuel?"
+      },
+      "answer": {
+        "zh": "标题说约押在盐谷杀了以东人一万二千，撒母耳记下 8:13 说是大卫杀了一万八千，历代志上 18:12 说是亚比筛杀了一万八千。这些记载在数字与人物上有差别，学者有不同的解释（如分别记载了同一场战役的不同阶段、统帅与军官的分工等）。我们不能确定，这里只是提醒读者：古代数字与归功的记载方式不同。",
+        "en": "The heading says Joab killed twelve thousand Edomites in the Valley of Salt; 2 Samuel 8:13 says David killed eighteen thousand; 1 Chronicles 18:12 says Abishai killed eighteen thousand. These records differ in number and person, and scholars explain it in various ways (different phases of one campaign, command and officers sharing credit). We cannot be sure; it is a reminder that ancient numbers and attribution worked differently."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么先说「你丢弃了我们」，后面又说神的话？",
+        "en": "Why begin with \"you have rejected us\" and then speak God's words?"
+      },
+      "answer": {
+        "zh": "诗人开头直接承认败仗是神的管教，没有找借口。接着第 6-8 节，他引用神过去对以色列的宣告：神是各支派地土的主人，示剑、疏割、基列、玛拿西、以法莲、犹大都属神，摩押、以东、非利士也在他之下。这样，在败局里，他提醒自己：土地与胜负，最终仍然归神。",
+        "en": "The psalmist begins by admitting the defeat as God's discipline without excuses. Then in verses 6-8 he recalls God's past declaration: God owns the tribal lands (Shechem, Succoth, Gilead, Manasseh, Ephraim, Judah), and Moab, Edom and Philistia are under him. In defeat he reminds himself that land and victory finally belong to God."
+      },
+      "relatedVerses": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「摩押是我的沐浴盆」是什么意思？",
+        "en": "What does \"Moab is my washbasin\" mean?"
+      },
+      "answer": {
+        "zh": "「沐浴盆」是用来洗脚的盆，表示摩押只配做仆役的工作。「向以东抛鞋」则可能表示宣告所有权（参路得记 4:7 的脱鞋之礼）或是轻蔑。这些是描写神对周围邻国的主权，用的是古代宣告所有权的象征语言。",
+        "en": "The \"washbasin\" is for washing feet, meaning Moab is fit only for servant work. \"Over Edom I cast my shoe\" may signal claiming ownership (compare the sandal custom in Ruth 4:7) or contempt. They describe God's sovereignty over neighboring nations in the symbolic language of claiming ownership."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「人的帮助是枉然的」是不要依靠任何人吗？",
+        "en": "Does \"human help is worthless\" mean never rely on anyone?"
+      },
+      "answer": {
+        "zh": "诗人的意思不是否定人的帮助，而是在战争失败的关头，说明人的力量不能成为最终的依靠。最后一节「我们倚靠神才得施展大能」，说的是真正的力量来自神。诗篇 108:7-13 重复了本篇的后半部分，可见这些话被后来的人反复使用。",
+        "en": "The psalmist does not deny human help but says at the point of defeat that human strength cannot be the final reliance. The last verse, \"with God we shall do valiantly,\" says true power comes from God. Psalm 108:7-13 repeats the second half of this psalm, showing later people used these words repeatedly."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "神啊，你丢弃了我们",
+        "en": "O God, you have rejected us"
+      },
+      "note": {
+        "zh": "承认失败是在神面前。",
+        "en": "Admitting defeat before God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "人的帮助是枉然的",
+        "en": "Human help is worthless"
+      },
+      "note": {
+        "zh": "在失败里看见真正的依靠。",
+        "en": "In failure seeing the real reliance."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "我们倚靠神才得施展大能",
+        "en": "With God we shall do valiantly"
+      },
+      "note": {
+        "zh": "结尾的盼望。",
+        "en": "The closing hope."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "盐谷",
+      "note": {
+        "zh": "死海南边的山谷。",
+        "en": "A valley south of the Dead Sea."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "东倒西歪的酒",
+      "note": {
+        "zh": "形容神的审判使人踉跄。",
+        "en": "Picturing judgment as wine making people stagger."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "旌旗",
+      "note": {
+        "zh": "聚集军队的旗帜。",
+        "en": "A banner to rally the troops."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "沐浴盆",
+      "note": {
+        "zh": "洗脚的盆，指摩押沦为仆役。",
+        "en": "A footbath; Moab is reduced to servant."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当一件事失败了，试着在祷告里先说一句真话：神啊，我们败了。然后再说第 12 节。",
+    "en": "When something fails, try first saying one true line in prayer: God, we have been defeated. Then say verse 12."
+  }
+}

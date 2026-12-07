@@ -1,0 +1,194 @@
+{
+  "bookId": "psalms",
+  "chapter": 59,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 59 篇：夜里的恶犬",
+    "en": "Psalm 59: Dogs at Night"
+  },
+  "subtitle": {
+    "zh": "扫罗派人监视大卫的房屋：到了晚上，任凭他们叫号如狗；早晨我要歌颂你的慈爱。",
+    "en": "Saul sends men to watch David's house: at evening they howl like dogs; in the morning I will sing of your steadfast love."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "标题说这是扫罗打发人窥探大卫的房屋、要杀他的时候，大卫所作。诗人求神救他脱离仇敌，把他安置在高处。他说：这不是为我的过犯，也不是为我的罪愆，我虽然无过，他们预备整齐跑来攻击我。他们晚上转回，叫号如狗，围城绕行，口中喷吐恶言，说：有谁听见？但神必笑话他们。诗人说：我的力量啊，我必仰望你，因为神是我的高台。他求神不要杀他们，恐怕我的民忘记，求神使他们四散，降为卑。叠句在结尾回来：到了晚上，任凭他们转回；但我要歌颂你的力量，早晨要高唱你的慈爱，因为你作过我的高台。",
+    "en": "The heading says David wrote this when Saul sent men to watch his house in order to kill him. The psalmist asks God to deliver him from enemies and set him on high. \"For no transgression or sin of mine, O LORD,\" he says; \"for no fault of mine, they run and make ready.\" Evening after evening they come back, howling like dogs and prowling the city, belching with their mouths, saying \"Who hears?\" But the LORD laughs at them. The psalmist says: O my Strength, I will watch for you, for you, O God, are my fortress. He asks God not to kill them, lest his people forget, but to scatter and bring them down. The refrain returns at the end: each evening let them come back and howl like dogs; but I will sing of your strength, I will sing aloud of your steadfast love in the morning, for you have been to me a fortress."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "标题背景是什么？",
+        "en": "What is the background in the heading?"
+      },
+      "answer": {
+        "zh": "撒母耳记上 19:11-17 记载，扫罗派人到大卫家门外窥探，要在早晨杀他，大卫的妻子米甲用计让大卫从窗户缒下逃脱。诗人在这一夜的紧张里写下祷告。这个背景给整首诗添了画面感：夜里的守候，窗外的脚步声。",
+        "en": "1 Samuel 19:11-17 records Saul sending men to watch David's house to kill him in the morning, and David's wife Michal helping him escape by lowering him through a window. The prayer was written in that tense night, giving the psalm vivid imagery: night watch and footsteps outside."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「恶犬」是什么意思？",
+        "en": "What are the \"dogs\"?"
+      },
+      "answer": {
+        "zh": "在古代近东，犬类常是野犬，在城外游荡，夜里觅食，晚上围着城叫号。用「如狗」形容敌人，是在说他们凶恶、不洁、夜里窥探。第 14-15 节说他们「走来走去，寻找食物，若不得饱就终夜在外」，是个很生动的画面。",
+        "en": "In the ancient Near East dogs were often wild dogs roaming outside cities, scavenging at night and howling around the city. Calling enemies \"dogs\" says they are fierce, unclean and lurking at night. Verses 14-15, wandering for food and howling if not satisfied, is a vivid picture."
+      },
+      "relatedVerses": [
+        6,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「不要杀他们，恐怕我的民忘记」是什么意思？",
+        "en": "What does \"do not kill them, lest my people forget\" mean?"
+      },
+      "answer": {
+        "zh": "这是一个有趣的祈求：诗人求神不要立刻消灭他们，而是让他们「四散、降为卑」，使人长久记得神的公义。这与先前诗中求神灭绝的语气不太一样，显示他在意神的作为被人记念。有解经家认为这反映了对神审判的一种教育意义。",
+        "en": "An interesting request: the psalmist asks God not to destroy them at once but to scatter and humble them so people long remember God's justice. It differs from the tone of other psalms asking for destruction, showing he cares that God's work be remembered. Some interpreters see an instructive purpose in God's judgment."
+      },
+      "relatedVerses": [
+        11,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「这不是为我的过犯」是自义吗？",
+        "en": "Is \"for no transgression of mine\" self-righteous?"
+      },
+      "answer": {
+        "zh": "和其他诗篇一样，这是对具体指控的辩白：在扫罗追杀他这件事上，大卫没有做错。这并不等于宣称自己毫无过犯。他同时也将审判交给神。",
+        "en": "As in other psalms, this is a defense against a specific charge: in Saul's pursuit, David had done no wrong. It does not claim to be without any fault. He also hands judgment to God."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "神是我的高台",
+        "en": "God is my fortress"
+      },
+      "note": {
+        "zh": "叠句，成为他的靠山。",
+        "en": "The refrain, his stronghold."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "早晨要高唱你的慈爱",
+        "en": "In the morning I will sing of your steadfast love"
+      },
+      "note": {
+        "zh": "夜里的恐惧，早晨的歌。",
+        "en": "Fear at night, song in the morning."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "耶和华必笑话他们",
+        "en": "But you, LORD, laugh at them"
+      },
+      "note": {
+        "zh": "神的主权让恶人显得渺小。",
+        "en": "God's sovereignty makes the wicked small."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "高处",
+      "note": {
+        "zh": "原文有「使我无法被攻击」的意思。",
+        "en": "The Hebrew means set beyond reach."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "叫号如狗",
+      "note": {
+        "zh": "形容夜里的号叫。",
+        "en": "Picturing howling at night."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "高台",
+      "note": {
+        "zh": "安全的避难所。",
+        "en": "A secure refuge."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "早晨",
+      "note": {
+        "zh": "与夜里的恐惧形成对比。",
+        "en": "In contrast to night's fear."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今晚睡前试着做一件事：把今天最担心的一件事，用「到了早晨，我要歌颂」来结束，写在一张纸条上。",
+    "en": "Tonight before sleep, write the thing you worry most about on a slip and end it with \"in the morning I will sing.\""
+  }
+}
