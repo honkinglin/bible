@@ -1,0 +1,269 @@
+{
+  "bookId": "leviticus",
+  "chapter": 24,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 24 章：灯、饼与亵渎者",
+    "en": "Leviticus 24: Lamps, Bread and the Blasphemer"
+  },
+  "subtitle": {
+    "zh": "以伤还伤，以眼还眼，以牙还牙。",
+    "en": "Fracture for fracture, eye for eye, tooth for tooth."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章先交代会幕里的两样日常事物：灯要用清橄榄油常常点着（1–4），陈设饼十二个摆两行，每安息日更换，归给亚伦和他的子孙在圣处吃（5–9）。接着是一个案件：一个以色列母亲和埃及父亲所生的人在营中争斗，亵渎了圣名，被收监等神指示（10–12）。神吩咐把他带到营外，听见的人按手在他头上，全会众用石头打死（13–16）。然后是一组刑罚原则：打死人的治死，打死牲畜的赔，使人残疾的「以伤还伤，以眼还眼，以牙还牙」，寄居的和本地人同归一例（17–22）。他们照神的吩咐行了（23）。",
+    "en": "First two daily tabernacle matters: the lamp kept burning with pure olive oil (1–4), and twelve loaves set in two rows, replaced each Sabbath, belonging to Aaron and his sons to eat in a holy place (5–9). Then a case: the son of an Israelite mother and Egyptian father fights in the camp and blasphemes the Name; he is held until God's decision (10–12). God says to bring him outside the camp, those who heard lay hands on his head, and the congregation stones him (13–16). Then principles of penalty: killing a man is capital, killing an animal requires restitution, injuring a person is repaid \"fracture for fracture, eye for eye, tooth for tooth,\" and the same law for sojourner and native (17–22). They did as the LORD commanded (23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「以眼还眼」是什么意思？",
+        "en": "What does \"eye for eye\" mean?"
+      },
+      "answer": {
+        "zh": "19–20 节的原则（lex talionis）是刑罚要与伤害相称，不能过度。它的目的是限制报复与保证公平，而不是鼓励个人报复。在以色列的法律中，这是由法庭执行的，并且在出埃及记 21:24 有对奴仆的例外与赎价（21:26–27）。耶稣在马太福音 5:38–39 谈到这条，教导不要以牙还牙，要饶恕。这不是否定法庭的公义，而是对个人报复的限制。",
+        "en": "The principle in 19–20 (lex talionis) is that the penalty fit the injury and not exceed it. Its purpose is to limit retaliation and ensure fairness, not to encourage personal revenge. In Israel it was administered by courts, and Exodus 21:26–27 gives exceptions for servants. Jesus addresses it in Matthew 5:38–39, teaching not to retaliate but forgive, not denying courts' justice but restricting personal revenge."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么亵渎神名要被处死？",
+        "en": "Why is blasphemy punished by death?"
+      },
+      "answer": {
+        "zh": "11–16 节记载一个人咒诅圣名，被石头打死。神的名代表神自己，亵渎它是严重的得罪（出埃及记 20:7）。这是神权国家的法律。基督徒不认为这条刑罚适用于今天，但仍然重视尊重神的名。读这段时也要注意：他是混血的人，22 节特意强调「寄居的与本地人同归一例」。",
+        "en": "Verses 11–16 record a man cursing the Name and being stoned. God's name represents Himself, and blasphemy is a grave offense (Exodus 20:7). This is the law of a theocratic nation. Christians do not apply this penalty today but still honor God's name. Note he is of mixed parentage, and verse 22 stresses \"the same rule for the sojourner and native.\""
+      },
+      "relatedVerses": [
+        10,
+        11,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「按手在他头上」是什么意思？",
+        "en": "What is laying hands on his head?"
+      },
+      "answer": {
+        "zh": "14 节要听见的人按手在他头上。这是少有的把按手与死刑联系的例子，学者的解释常是：听见的人把亵渎的罪责归还给他，或是作见证，使自己不再担这个罪。这与献祭的按手（1:4）意义不同。",
+        "en": "Verse 14 has those who heard lay hands on his head. This is a rare link of hand-laying with execution. Scholars often explain it as returning the guilt of the blasphemy to him or bearing witness so witnesses are free from the guilt. It differs from sacrificial hand-laying (1:4)."
+      },
+      "relatedVerses": [
+        14
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "陈设饼是什么？",
+        "en": "What is the bread of the Presence?"
+      },
+      "answer": {
+        "zh": "5–9 节十二个饼，代表十二个支派，每安息日更换，旧的归祭司吃。这表示百姓常在神面前，神也供应他们。后来耶稣在马太福音 12:3–4 提到大卫吃陈设饼的事，说明人的需要有时超越礼仪规定。",
+        "en": "The twelve loaves in 5–9 represent the twelve tribes, replaced every Sabbath, the old eaten by the priests. It shows the people continually before God and His provision for them. Jesus in Matthew 12:3–4 cites David eating the bread, showing human need sometimes outweighs ritual rules."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么这些规定放在一起？",
+        "en": "Why are these placed together?"
+      },
+      "answer": {
+        "zh": "学者注意到，灯与饼是会幕里日常的敬拜，案件与刑罚是日常生活的公义。把它们放在一起，表明敬拜与公义不可分开。也有人说，这一章的重点是「圣名」：灯与饼是尊敬圣名的方式，咒诅则是亵渎它。",
+        "en": "Scholars note lamp and bread are daily worship, the case and penalties daily justice. Together they show worship and justice are inseparable. Others say the chapter's theme is the holy Name: lamp and bread honor it, cursing profanes it."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "常点的灯",
+        "en": "The perpetual lamp"
+      },
+      "note": {
+        "zh": "亚伦从晚上到早晨经理。",
+        "en": "Aaron tends it evening to morning."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "陈设饼",
+        "en": "Bread of the Presence"
+      },
+      "note": {
+        "zh": "十二个饼，每安息日更换。",
+        "en": "Twelve loaves, renewed each Sabbath."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "亵渎圣名",
+        "en": "Blasphemy of the Name"
+      },
+      "note": {
+        "zh": "带到营外治死。",
+        "en": "Taken outside the camp."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "title": {
+        "zh": "公平的刑罚",
+        "en": "Fair penalties"
+      },
+      "note": {
+        "zh": "以眼还眼，同归一例。",
+        "en": "Eye for eye; one law for all."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "清橄榄油",
+      "note": {
+        "zh": "「清橄榄油」是捣成的油，最纯。",
+        "en": "\"Pure olive oil\" is beaten oil, the purest."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "纪念",
+      "note": {
+        "zh": "「纪念」（azkarah）是被记念的部分。",
+        "en": "\"Memorial\" (azkarah) is the portion remembered."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "亵渎",
+      "note": {
+        "zh": "「亵渎」（naqav）是刺穿、咒诅。",
+        "en": "\"Blaspheme\" (naqav) means to pierce or curse."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "以眼还眼",
+      "note": {
+        "zh": "「以眼还眼」限制报复，使之相称。",
+        "en": "\"Eye for eye\" limits retaliation to proportion."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "同归一例",
+      "note": {
+        "zh": "「同归一例」说明法律平等。",
+        "en": "\"One rule\" shows equality before the law."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你对待冒犯你的人，是想「多还一点」，还是只求公平并饶恕？今天对一个得罪过你的人，放下一件小小的计较。",
+    "en": "With those who wrong you, do you want to give back more, or seek fairness and forgive? Drop one small grudge today."
+  }
+}

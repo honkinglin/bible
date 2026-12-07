@@ -1,0 +1,276 @@
+{
+  "bookId": "leviticus",
+  "chapter": 25,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 25 章：安息年与禧年",
+    "en": "Leviticus 25: The Sabbath Year and Jubilee"
+  },
+  "subtitle": {
+    "zh": "你们要在遍地给一切的居民宣告自由。",
+    "en": "Proclaim liberty throughout the land to all its inhabitants."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章讲土地与人的安息。第七年地要守安息，不可耕种，自长的给人和牲畜吃（1–7）。七个安息年之后，第五十年七月初十赎罪日要吹角，「在遍地给一切的居民宣告自由。这年必为你们的禧年，各人要归自己的产业」（8–12）。买卖土地要按距禧年的年数计价（13–17）；神应许第六年赐三年的出产（18–22）。「地不可永卖，因为地是我的；你们在我面前是客旅，是寄居的」（23）。接着是赎回的规定：近亲可以赎回（24–34）；对贫穷的弟兄要帮补，不可取利（35–38）；卖身的弟兄不可当奴仆，到禧年要出去（39–46）；卖给外人的要被赎（47–55）。理由：「因为以色列人都是我的仆人，是我从埃及地领出来的」（42、55）。",
+    "en": "This chapter concerns rest for land and people. In the seventh year the land keeps a Sabbath, no sowing, what grows of itself is food for people and animals (1–7). After seven Sabbath years, in the fiftieth, trumpets sound on the Day of Atonement: \"proclaim liberty throughout the land to all its inhabitants. It shall be a jubilee for you, when each of you shall return to his property\" (8–12). Land sales are priced by years to the jubilee (13–17); God promises a three-year yield in the sixth (18–22). \"The land shall not be sold in perpetuity, for the land is mine. For you are strangers and sojourners with me\" (23). Then redemption: kin may redeem (24–34); the poor brother is to be helped without interest (35–38); one who sells himself is not a slave but a hired worker until jubilee (39–46); one sold to a foreigner is to be redeemed (47–55). The reason: \"For they are my servants, whom I brought out of the land of Egypt\" (42, 55)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "禧年真的实行过吗？",
+        "en": "Was the Jubilee ever practiced?"
+      },
+      "answer": {
+        "zh": "圣经没有明确记载禧年被完整地执行过。耶利米书 34:8–17 记载人民曾承诺释放奴仆又反悔；历代志下 36:21 说被掳七十年，是「地享受安息」，补偿了没有守的安息年。学者对禧年是否曾实行有不同看法。经文本身着重的是原则：土地归神，人不可永远沦为奴仆。",
+        "en": "Scripture does not clearly record the Jubilee fully practiced. Jeremiah 34:8–17 tells of promising to free servants and then reversing; 2 Chronicles 36:21 says the seventy-year exile let \"the land enjoy its Sabbaths,\" making up for neglected ones. Scholars differ on whether it was ever kept. The text stresses principles: land belongs to God and people must not remain permanent slaves."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「地是我的」有什么意义？",
+        "en": "What does \"the land is mine\" mean?"
+      },
+      "answer": {
+        "zh": "23 节说土地不可永卖，因为「地是我的；你们在我面前是客旅，是寄居的」。这个原则防止土地集中在少数人手里，也提醒人只是管家，不是主人。诗篇 24:1 与彼得前书 2:11 也有类似的「客旅」意识。",
+        "en": "Verse 23 says land is not to be sold permanently because \"the land is mine; you are strangers and sojourners with me.\" The principle prevents land concentrating in a few hands and reminds humans they are stewards, not owners. Psalm 24:1 and 1 Peter 2:11 have a similar sojourner awareness."
+      },
+      "relatedVerses": [
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 44–46 节关于外邦奴隶怎样理解？",
+        "en": "How should verses 44–46 on foreign slaves be read?"
+      },
+      "answer": {
+        "zh": "这几节允许以色列人从周围国家买奴仆，作为产业遗留给子孙，却禁止对以色列同胞「严严地辖管」。这是圣经中最令人不安的经文之一。读者需注意：它反映并规范了古代近东的奴隶制，但并不等于认可；整体来看，圣经对奴隶的待遇有保护（出 21:2–11、26–27），也有人认为这是对一个无法立刻废除的制度的限制。历史上，这类经文曾被用来为奴隶贸易辩护，这是对经文的严重误用；福音书与新约强调人人在基督里平等（加拉太书 3:28；腓利门书）。",
+        "en": "These verses allow Israelites to buy slaves from surrounding nations and leave them as inheritance, while forbidding ruling fellow Israelites \"ruthlessly.\" This is among the Bible's most disturbing texts. It reflects and regulates ancient Near Eastern slavery without endorsing it; the Bible gives protections (Exodus 21:2–11, 26–27), and some see limits on an institution that could not be abolished at once. Such texts have been abused to defend the slave trade, a serious misuse; the New Testament stresses equality in Christ (Galatians 3:28; Philemon)."
+      },
+      "relatedVerses": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么不可向穷人取利？",
+        "en": "Why no interest from the poor?"
+      },
+      "answer": {
+        "zh": "35–37 节说对贫穷的弟兄要帮补，不可取利，也不可多要。这是对困难者的互助原则，不是对商业贷款的规定。出埃及记 22:25 与申命记 23:19–20 有类似的规定，但申命记允许向外邦人取利。各时代对「利息」的理解不同，基督徒读者常把重点放在对穷人的怜悯。",
+        "en": "Verses 35–37 command helping the poor brother without interest or profit. This is mutual aid for the needy, not a rule on commercial loans. Exodus 22:25 and Deuteronomy 23:19–20 are similar, though Deuteronomy permits interest from foreigners. Understandings of interest vary across ages; Christians stress mercy to the poor."
+      },
+      "relatedVerses": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "耶稣怎样引用禧年？",
+        "en": "How does Jesus use the Jubilee?"
+      },
+      "answer": {
+        "zh": "路加福音 4:16–21 记载耶稣在拿撒勒会堂读以赛亚书 61:1–2「报告神悦纳人的禧年」（原文「宣告被掳的得释放」），说「今天这经应验在你们耳中了」。许多学者认为这与利未记 25 章的禧年意象有关，表示耶稣的使命带来释放与恢复。具体如何应用到经济与社会，则有不同的看法。",
+        "en": "Luke 4:16–21 records Jesus reading Isaiah 61:1–2 in the Nazareth synagogue, \"to proclaim liberty to the captives… the year of the LORD's favor,\" and saying \"Today this Scripture has been fulfilled.\" Many scholars link this to Leviticus 25's jubilee imagery, signaling release and restoration in Jesus' mission. How this applies economically and socially is debated."
+      },
+      "relatedVerses": [
+        10,
+        39,
+        40,
+        41,
+        54
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "安息年",
+        "en": "The Sabbath year"
+      },
+      "note": {
+        "zh": "地要歇息。",
+        "en": "The land rests."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "禧年",
+        "en": "The Jubilee"
+      },
+      "note": {
+        "zh": "宣告自由，各归自己的产业。",
+        "en": "Proclaim liberty; return to property."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "地是我的",
+        "en": "The land is mine"
+      },
+      "note": {
+        "zh": "不可永卖，可以赎回。",
+        "en": "Not sold forever; redeemable."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "title": {
+        "zh": "对弟兄的怜悯",
+        "en": "Mercy to the brother"
+      },
+      "note": {
+        "zh": "不取利，不当奴仆。",
+        "en": "No interest, no slavery."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "安息",
+      "note": {
+        "zh": "「安息」（shabbaton）是完全的歇息。",
+        "en": "\"Rest\" (shabbaton) is full rest."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "禧年",
+      "note": {
+        "zh": "「禧年」（yovel）源于羊角（角声）。",
+        "en": "\"Jubilee\" (yovel) derives from the ram's horn."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "自由",
+      "note": {
+        "zh": "「自由」（deror）是释放。",
+        "en": "\"Liberty\" (deror) is release."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "寄居",
+      "note": {
+        "zh": "「寄居」（toshav）是暂住的人。",
+        "en": "\"Sojourner\" (toshav) is a temporary resident."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "赎回",
+      "note": {
+        "zh": "「赎回」（ga'al）是近亲的责任。",
+        "en": "\"Redeem\" (ga'al) is the kinsman's duty."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你手中的财物，是自己的，还是神托付的？今天做一件「放手」的事：借出、送出或免去一笔亏欠。",
+    "en": "Is what you hold yours, or entrusted by God? Do one \"letting go\" today: lend, give, or forgive a debt."
+  }
+}

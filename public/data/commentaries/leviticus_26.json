@@ -1,0 +1,285 @@
+{
+  "bookId": "leviticus",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 26 章：祝福与咒诅",
+    "en": "Leviticus 26: Blessings and Curses"
+  },
+  "subtitle": {
+    "zh": "我要在你们中间行走；我要作你们的神，你们要作我的子民。",
+    "en": "I will walk among you and will be your God, and you shall be my people."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章是利未记的结尾劝勉。先有两条禁令：不可拜偶像，要守安息日（1–2）。接着是顺服的祝福：时雨、丰收、平安、胜过仇敌、生养众多，神说：「我要在你们中间立我的帐幕……我要在你们中间行走」（3–13）。不顺服则有一连串的咒诅，以「七倍」递进：疾病、仇敌、天如铁地如铜、野兽、刀剑、瘟疫、饥荒，甚至吃儿女的肉（14–33）。土地要荒凉，百姓被分散到列国，地要享受安息（34–39）。但若他们承认自己的罪，谦卑下来，神「就要记念我与雅各所立的约……我却不厌弃他们」（40–45）。",
+    "en": "The concluding exhortation of Leviticus. First two commands: no idols, keep Sabbaths (1–2). Then blessings for obedience: rain in season, harvest, peace, victory, fruitfulness; God says, \"I will make my dwelling among you… I will walk among you\" (3–13). Disobedience brings escalating curses by \"sevenfold\" stages: disease, enemies, sky like iron and earth like bronze, wild beasts, sword, plague, famine, even eating their children's flesh (14–33). The land will be desolate, the people scattered among the nations, and the land will enjoy its Sabbaths (34–39). But if they confess their sin and humble their hearts, God \"will remember my covenant with Jacob… I will not spurn them\" (40–45)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这些咒诅是预言还是警告？",
+        "en": "Are the curses prophecy or warning?"
+      },
+      "answer": {
+        "zh": "这是盟约的条款：顺服有福，背约有祸，与古代近东的宗主条约类似。14–39 节的咒诅在后来的历史中被先知引用（如耶利米书、以西结书），巴比伦的流放被视为这些咒诅的应验（历代志下 36:20–21）。同时，40–45 节留下回头的门，说明神的目标是恢复，不是毁灭。",
+        "en": "These are covenant terms: blessing for obedience, disaster for breach, like ancient Near Eastern suzerain treaties. The curses of 14–39 are echoed by later prophets (Jeremiah, Ezekiel), and the Babylonian exile is seen as their fulfillment (2 Chronicles 36:20–21). Verses 40–45 leave a door to return, showing God's aim is restoration, not destruction."
+      },
+      "relatedVerses": [
+        3,
+        14,
+        15,
+        16,
+        40,
+        41,
+        42
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「加七倍」是什么意思？",
+        "en": "What does \"sevenfold\" mean?"
+      },
+      "answer": {
+        "zh": "18、21、24、28 节四次说「加七倍」惩罚。这里的「七」更多是完全、递增的意思，不一定是精确的倍数。每一阶段都有「你们若还不听从我」，表示神每次先给机会，再加重惩罚。",
+        "en": "Verses 18, 21, 24, 28 four times say \"sevenfold.\" \"Seven\" suggests completeness and escalation, not necessarily an exact multiple. Each stage begins \"if you will not listen,\" showing God gives chance after chance before intensifying."
+      },
+      "relatedVerses": [
+        18,
+        21,
+        24,
+        28
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「吃儿子的肉」是真实的吗？",
+        "en": "Is eating children's flesh literal?"
+      },
+      "answer": {
+        "zh": "29 节预言围城之下的人要「吃儿子的肉，也要吃女儿的肉」。申命记 28:53–57 有类似的描述，列王纪下 6:28–29 与耶利米哀歌 4:10 记载围城中确实发生过。读者应当把它看作盟约咒诅的极端描绘，也是历史的警告。",
+        "en": "Verse 29 foretells that under siege they will \"eat the flesh of your sons and daughters.\" Deuteronomy 28:53–57 is similar, and 2 Kings 6:28–29 and Lamentations 4:10 record it happening in sieges. Read it as an extreme picture of covenant curse and as a historical warning."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "地的安息与流放有什么关系？",
+        "en": "How do the land's Sabbaths relate to exile?"
+      },
+      "answer": {
+        "zh": "34–35、43 节说，百姓被掳的时候，地要「享受众安息」，补上他们没有守的安息年。历代志下 36:21 引用这点，说七十年的流放是为了让地补足安息。学者认为这里有一个暗示：以色列没有守 25 章的安息年。",
+        "en": "Verses 34–35, 43 say while the people are exiled the land will \"enjoy its Sabbaths,\" making up those not kept. 2 Chronicles 36:21 cites this to explain the seventy years. Scholars infer Israel had neglected the Sabbath years of ch. 25."
+      },
+      "relatedVerses": [
+        34,
+        35,
+        43
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「未受割礼的心」是什么意思？",
+        "en": "What is \"uncircumcised heart\"?"
+      },
+      "answer": {
+        "zh": "41 节「他们未受割礼的心若谦卑了」，说明外在的记号需要内心的转变。申命记 10:16、30:6 与耶利米书 4:4 也有「心里的割礼」之说，保罗在罗马书 2:28–29 加以发挥。这表示神所要的是内心的顺服。",
+        "en": "Verse 41, \"if then their uncircumcised heart is humbled,\" shows the outward sign needs inward change. Deuteronomy 10:16, 30:6 and Jeremiah 4:4 also speak of heart circumcision, which Paul develops in Romans 2:28–29. God wants inner obedience."
+      },
+      "relatedVerses": [
+        40,
+        41,
+        42
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "偶像与安息日",
+        "en": "Idols and the Sabbath"
+      },
+      "note": {
+        "zh": "盟约的核心。",
+        "en": "The heart of the covenant."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "顺服的祝福",
+        "en": "Blessings of obedience"
+      },
+      "note": {
+        "zh": "神在他们中间行走。",
+        "en": "God walks among them."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "title": {
+        "zh": "背约的咒诅",
+        "en": "Curses of disobedience"
+      },
+      "note": {
+        "zh": "七倍递进的警告。",
+        "en": "Escalating warnings."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "title": {
+        "zh": "承认罪就记念约",
+        "en": "Confess and He remembers"
+      },
+      "note": {
+        "zh": "我却不厌弃他们。",
+        "en": "I will not spurn them."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "时雨",
+      "note": {
+        "zh": "「时雨」是适时的雨。",
+        "en": "\"Rains in their season\" are timely rains."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "行走",
+      "note": {
+        "zh": "「行走」令人想起伊甸园的神（创 3:8）。",
+        "en": "\"Walk\" recalls God in Eden (Gen 3:8)."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "七倍",
+      "note": {
+        "zh": "「七倍」表示递增与完全。",
+        "en": "\"Sevenfold\" suggests escalation and completeness."
+      }
+    },
+    {
+      "verse": 41,
+      "word": "割礼",
+      "note": {
+        "zh": "「未受割礼的心」指顽梗的心。",
+        "en": "\"Uncircumcised heart\" means a stubborn heart."
+      }
+    },
+    {
+      "verse": 45,
+      "word": "记念",
+      "note": {
+        "zh": "「记念」（zakhar）是采取行动。",
+        "en": "\"Remember\" (zakhar) is to act."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：神说「我要在你们中间行走」。你有没有给神留出时间，与你一起行走？今天散步十分钟，与神同行。",
+    "en": "God says \"I will walk among you.\" Do you leave time to walk with Him? Take a ten-minute walk today with God."
+  }
+}

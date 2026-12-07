@@ -1,0 +1,279 @@
+{
+  "bookId": "leviticus",
+  "chapter": 27,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 27 章：许愿与奉献的估价",
+    "en": "Leviticus 27: Vows and Valuations"
+  },
+  "subtitle": {
+    "zh": "凡人许愿，被许的人要按你所估的价值归给耶和华。",
+    "en": "When a person makes a special vow, the persons shall be valued at your valuation."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "全书的最后一章讲许愿与奉献。许愿把人奉献给神的，要按年龄和性别估价：二十到六十岁的男人五十舍客勒，女人三十舍客勒，以此类推（1–8）。许的是牲畜，要成为圣，不可更换；不洁净的牲畜要由祭司估价，赎回要加五分之一（9–13）。房屋与田地的奉献也要估价，要赎回就加五分之一（14–25）。头生的不可再奉献，因为本来归耶和华（26–27）。「永献的」不可赎，也不可卖（28–29）。最后是十分之一：地上的出产和牲畜的十分之一是耶和华的（30–33）。全书结尾：这就是耶和华在西奈山所吩咐摩西的命令（34）。",
+    "en": "The final chapter treats vows and dedication. Persons vowed to God are valued by age and sex: a man 20–60 fifty shekels, a woman thirty, and so on (1–8). A vowed animal becomes holy and may not be exchanged; an unclean animal is valued by the priest, with a fifth added to redeem (9–13). Houses and fields dedicated are also valued, with a fifth added to redeem (14–25). A firstborn cannot be vowed since it already belongs to the LORD (26–27). What is devoted may not be sold or redeemed (28–29). Finally the tithe: a tenth of the land's produce and herd belongs to the LORD (30–33). The book ends: these are the commandments the LORD gave Moses at Sinai (34)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么人的估价男女不同？",
+        "en": "Why do valuations differ for men and women?"
+      },
+      "answer": {
+        "zh": "3–7 节的估价是男人高于女人，成年高于老幼。学者普遍认为这是赎回许愿的「价银」，依据当时劳动力的市场价值，不是人的价值或灵魂的高低。这是一种赎回许愿的代价，而不是标价。这个解释也可使人避免把它读成对性别的评价。",
+        "en": "Verses 3–7 value men above women and adults above children and the old. Scholars generally take this as the redemption payment for a vow based on labor value of the time, not the worth of persons or souls. It is a price for redeeming a vow, not a price tag on people. This reading avoids taking it as a ranking of sexes."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要为赎回加五分之一？",
+        "en": "Why add a fifth to redeem?"
+      },
+      "answer": {
+        "zh": "13、15、19、27、31 节反复要求赎回所奉献的要加上五分之一。这与 5:16 和 6:5 的偿还相似，是对轻率许愿又反悔的一种代价，使人谨慎许愿。传道书 5:4–5 也说：「许愿不还，不如不许」。",
+        "en": "Verses 13, 15, 19, 27, 31 repeatedly require adding a fifth for redeeming what was dedicated. It resembles the restitution in 5:16 and 6:5, a cost for rash vows later regretted, encouraging care. Ecclesiastes 5:4–5 says, \"It is better that you should not vow than that you should vow and not pay.\""
+      },
+      "relatedVerses": [
+        13,
+        15,
+        19,
+        27,
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「永献的」是什么？",
+        "en": "What is \"devoted\" (cherem)?"
+      },
+      "answer": {
+        "zh": "28–29 节的「永献」（cherem）是完全归给神、不可赎回、不可卖的。在别处，这个词也指战争中被灭绝的人和物（如约书亚记 6–7 章）。29 节「从人中当灭的都不可赎」，学者认为是指被判定要灭绝的人。这些经文在今天读来很沉重，需要放在古代以色列的背景里，也需要小心不要被用来为现代暴力辩护。",
+        "en": "\"Devoted\" (cherem) in 28–29 means wholly given to God, not redeemable or sellable. Elsewhere it also names people and things destroyed in war (Joshua 6–7). \"Anyone devoted for destruction\" (29) is taken by scholars as persons condemned to destruction. These texts weigh heavily today; they must be placed in ancient Israel's setting and not used to justify modern violence."
+      },
+      "relatedVerses": [
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "十分之一是怎样规定的？",
+        "en": "How is the tithe defined?"
+      },
+      "answer": {
+        "zh": "30–33 节说地上的出产和牛羊的十分之一「是耶和华的」，是「归给耶和华为圣的」。民数记 18:21–32 规定十分之一归利未人，申命记 14:22–29 又有年度节期与每三年给穷人的安排。基督徒对奉献是否仍然按十分之一，有不同的看法，不少人以它为起点或参照，再加上甘心奉献（哥林多后书 9:7）。",
+        "en": "Verses 30–33 say a tenth of the land's produce and herd \"is the LORD's; it is holy.\" Numbers 18:21–32 assigns it to the Levites, and Deuteronomy 14:22–29 adds a festival tithe and a third-year tithe for the poor. Christians differ on whether the tenth still binds; many use it as a starting point or reference, adding cheerful giving (2 Corinthians 9:7)."
+      },
+      "relatedVerses": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这一章为什么放在最后？",
+        "en": "Why is this chapter last?"
+      },
+      "answer": {
+        "zh": "许多学者认为这一章是全书的附录，处理以许愿方式奉献给神的事，与 25–26 章的约结合：人在被拯救后，能够以甘心的献上回应。34 节的总结把整卷书放在西奈山的命令之中。",
+        "en": "Many scholars see this as an appendix on dedicating things to God by vow, connected to the covenant of chs. 25–26: those redeemed can respond with voluntary giving. The summary in 34 places the whole book among the commands given at Sinai."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        34
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "人的估价",
+        "en": "Valuing persons"
+      },
+      "note": {
+        "zh": "按年龄性别，穷人按力量。",
+        "en": "By age and sex; the poor by means."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "牲畜的奉献",
+        "en": "Dedicated animals"
+      },
+      "note": {
+        "zh": "不可更换。",
+        "en": "Not to be exchanged."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "房屋与田地",
+        "en": "Houses and fields"
+      },
+      "note": {
+        "zh": "赎回要加五分之一。",
+        "en": "Redeem with a fifth added."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "title": {
+        "zh": "头生、永献与十分之一",
+        "en": "Firstborn, devoted and tithe"
+      },
+      "note": {
+        "zh": "耶和华的是圣的。",
+        "en": "What is the LORD's is holy."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "特许的愿",
+      "note": {
+        "zh": "「特许的愿」（pala neder）是特别的许愿。",
+        "en": "\"Special vow\" (pala neder) is an extraordinary vow."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "估定",
+      "note": {
+        "zh": "「估定」（erek）是赎回的价值。",
+        "en": "\"Valuation\" (erek) is the redemption value."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "季拉",
+      "note": {
+        "zh": "「二十季拉为一舍客勒」是计价单位。",
+        "en": "\"Twenty gerahs to a shekel\" is the unit."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "永献",
+      "note": {
+        "zh": "「永献」（cherem）是完全归神。",
+        "en": "\"Devoted\" (cherem) is wholly given to God."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "十分之一",
+      "note": {
+        "zh": "「十分之一」（ma'aser）是什一奉献。",
+        "en": "\"Tithe\" (ma'aser) is the tenth."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你对神许过的愿，有没有还没还的？今天想一件，决定如何实现，或诚实地向神交代。",
+    "en": "Is there a vow to God you have not fulfilled? Think of one today and decide how to keep it, or be honest with God about it."
+  }
+}

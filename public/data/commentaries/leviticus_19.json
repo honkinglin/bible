@@ -1,0 +1,257 @@
+{
+  "bookId": "leviticus",
+  "chapter": 19,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 19 章：圣洁的生活：爱人如己",
+    "en": "Leviticus 19: The Holy Life: Love Your Neighbor"
+  },
+  "subtitle": {
+    "zh": "不可报仇，也不可埋怨你本国的子民，却要爱人如己。",
+    "en": "You shall not take vengeance… but you shall love your neighbor as yourself."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章以「你们要圣洁，因为我耶和华你们的神是圣洁的」开始（2），随后是一连串日常生活的诫命：孝敬父母、守安息日、不拜偶像（3–4）；献平安祭的规矩（5–8）；收割留给穷人和寄居的（9–10）；不偷盗、不欺骗、不起假誓、不欺压、及时付工钱（11–13）；不咒骂聋子、不将绊脚石放在瞎子面前（14）；审判公正、不搬弄是非（15–16）；不恨弟兄，要指摘，不报仇，「要爱人如己」（17–18）；不混种混织（19）；与婢女的事（20–22）；果树头三年不可吃（23–25）；禁止法术、剃头、刺花纹（26–28）；不使女儿为娼、敬老、爱外人、公道的秤和斗（29–37）。",
+    "en": "The chapter opens, \"You shall be holy, for I the LORD your God am holy\" (2), then a stream of everyday commands: honor parents, keep Sabbath, no idols (3–4); peace-offering rules (5–8); leave gleanings for the poor and sojourner (9–10); no stealing, deceiving, false oaths, oppressing, or withholding wages (11–13); do not curse the deaf or put a stumbling block before the blind (14); judge justly, do not slander (15–16); do not hate your brother, reprove, do not take vengeance, \"love your neighbor as yourself\" (17–18); no mixed breeding, seed or cloth (19); the case of the slave woman (20–22); fruit trees' first three years (23–25); no divination, cutting hair, tattoos (26–28); do not make your daughter a prostitute, honor the aged, love the sojourner, use honest scales (29–37)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「爱人如己」在这里的意思是什么？",
+        "en": "What does \"love your neighbor as yourself\" mean here?"
+      },
+      "answer": {
+        "zh": "18 节的「邻舍」原文（rea）在上下文里指同胞，34 节则明确延伸到寄居的外人：「爱他如己」。这个爱不是感觉，而是具体行动：公平审判、给工钱、不报仇、指摘而不恨。耶稣在马太福音 22:39 把它列为第二大诫命，在路加福音 10:25–37 用好撒玛利亚人的比喻扩大了「邻舍」的范围。",
+        "en": "\"Neighbor\" (rea) in verse 18 refers to fellow Israelites in context, and verse 34 explicitly extends it to the sojourner: \"love him as yourself.\" This love is not a feeling but concrete action: fair judgment, paid wages, no vengeance, reproof without hatred. Jesus names it the second great commandment (Matthew 22:39) and widens \"neighbor\" in the Good Samaritan (Luke 10:25–37)."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要给穷人留下田角？",
+        "en": "Why leave field corners for the poor?"
+      },
+      "answer": {
+        "zh": "9–10 节要求收割时不割尽田角、不拾遗落的、不摘尽葡萄，留给穷人和寄居者。这是制度化的怜悯：穷人要自己去拾取，保有尊严，而不是被施舍。路得记 2 章路得拾麦穗，就是这条规定的实践。",
+        "en": "Verses 9–10 require leaving field corners, gleanings and grapes for the poor and sojourner. It is institutionalized mercy: the poor gather for themselves, keeping dignity rather than receiving handouts. Ruth gleaning in Ruth 2 is an example."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 19 节的「不可混杂」是什么意思？",
+        "en": "What is the ban on mixing in verse 19?"
+      },
+      "answer": {
+        "zh": "19 节禁止不同种类牲畜配合、田里种两样种子、穿两样搀杂料子的衣服（申命记 22:9–11 类似）。学者的解释有：（1）保持被造秩序的分类；（2）与祭司圣衣用混合料子有关，对普通人是禁止的（出 28:6）；（3）反对迦南的宗教习俗。没有定论。今天基督徒一般不把它当作约束，因为这是以色列特殊身份的标记。",
+        "en": "Verse 19 bans breeding different animals, sowing two kinds of seed, and wearing mixed fabrics (similar in Deuteronomy 22:9–11). Explanations: (1) preserving created categories; (2) mixed fabric belongs to the priestly garments (Exodus 28:6) and is barred to others; (3) opposition to Canaanite cult practices. No consensus. Christians generally do not treat it as binding, as a marker of Israel's distinct identity."
+      },
+      "relatedVerses": [
+        19
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "不可刺花纹是指现代的纹身吗？",
+        "en": "Does the tattoo ban mean modern tattoos?"
+      },
+      "answer": {
+        "zh": "28 节说「不可为死人用刀划身，也不可在身上刺花纹」。上下文是为死人哀悼的外邦习俗，所以学者多认为它指与哀悼或异教崇拜有关的记号。把它直接应用到现代纹身，基督徒有不同看法：有人认为只要不涉及异教或割身，不在禁止之列；有人认为仍需谨慎。",
+        "en": "Verse 28 says, \"You shall not make any cuts on your body for the dead or tattoo yourselves.\" The context is pagan mourning practices, so scholars often see it as marks tied to mourning or pagan worship. Christians differ on applying it to modern tattoos: some say those without pagan or self-cutting associations are not covered; others urge caution."
+      },
+      "relatedVerses": [
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么第 20–22 节处理婢女的案件是这样的？",
+        "en": "What is verses 20–22 about the slave woman?"
+      },
+      "answer": {
+        "zh": "这几节说，已许配但还没有被赎的婢女，若与人行淫，两人受刑罚，「却不把他们治死，因为婢女还没有得自由」，男方要献赎愆祭。这条经文的细节很难解，学者对「刑罚」和为什么与婢女的情形不同有不同看法。有人认为这是对没有自由的女人受胁迫的一种考虑。我们应注意，这条规定反映的是古代奴隶制的社会背景，不是对它的认可。",
+        "en": "These verses say if a slave woman betrothed but not redeemed is lain with, there is a punishment but not death, \"because she was not free,\" and the man brings a guilt offering. Details are hard; scholars differ on the punishment and why her case differs. Some see allowance for a woman without freedom who may be coerced. The rule reflects the ancient slavery context and is not an endorsement of it."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "你们要圣洁",
+        "en": "Be holy"
+      },
+      "note": {
+        "zh": "因为我是圣洁的。",
+        "en": "Because I am holy."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "对穷人与弱者的公义",
+        "en": "Justice for the poor and weak"
+      },
+      "note": {
+        "zh": "田角、工价、聋子与瞎子。",
+        "en": "Corners, wages, deaf and blind."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "爱人如己",
+        "en": "Love your neighbor"
+      },
+      "note": {
+        "zh": "不恨、不报仇。",
+        "en": "No hatred, no vengeance."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "title": {
+        "zh": "敬老、爱外人、公道",
+        "en": "Elders, sojourners, fair measures"
+      },
+      "note": {
+        "zh": "你们在埃及也作过寄居的。",
+        "en": "You were sojourners in Egypt."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "圣洁",
+      "note": {
+        "zh": "「圣洁」（qadosh）是分别归神。",
+        "en": "\"Holy\" (qadosh) is set apart for God."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "过夜",
+      "note": {
+        "zh": "「不可过夜」说明穷人依赖当日的工价。",
+        "en": "\"Overnight\" shows the poor depend on daily wages."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "指摘",
+      "note": {
+        "zh": "「指摘」（yakach）是当面劝责。",
+        "en": "\"Reprove\" (yakach) is to confront directly."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "爱",
+      "note": {
+        "zh": "「爱」（ahav）是行动上的爱。",
+        "en": "\"Love\" (ahav) is love in action."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "外人",
+      "note": {
+        "zh": "「外人」（ger）是寄居者。",
+        "en": "\"Stranger\" (ger) is a resident alien."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：本章把圣洁落在工钱、田角、秤和斗上。你的工作或生意里，有没有一件需要更公道的小事？今天改一件。",
+    "en": "This chapter puts holiness into wages, field corners and scales. Is there one small thing in your work needing more fairness? Change it today."
+  }
+}

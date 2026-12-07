@@ -1,0 +1,279 @@
+{
+  "bookId": "leviticus",
+  "chapter": 22,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 22 章：圣物与蒙悦纳的祭",
+    "en": "Leviticus 22: Holy Gifts and Acceptable Offerings"
+  },
+  "subtitle": {
+    "zh": "我是叫你们成圣的耶和华。",
+    "en": "I am the LORD who sanctifies you."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章先讲祭司吃圣物的条件：身上有污秽的，如长大麻风或有漏症，不可吃圣物，直等洁净（1–9）；外人、寄居者和雇工不可吃，但祭司买的奴仆和生在家里的可以吃；祭司的女儿嫁外人不可吃，若成了无孩子的寡妇回父家，可以吃（10–16）。后半讲献给神的祭牲要「没有残疾」才蒙悦纳：瞎眼、折伤、有瘤子的都不可献（17–25）；才生的牲畜七天跟着母，八天以后才可献，不可同日宰母和子（26–28）；感谢祭要当天吃完（29–30）。结尾：「你们要谨守遵行我的诫命……我在以色列人中，却要被尊为圣」（31–33）。",
+    "en": "First, conditions for priests eating holy gifts: anyone unclean, such as with a skin disease or discharge, may not eat until clean (1–9); outsiders, sojourners and hired servants may not eat, but slaves bought or born in the house may; a priest's daughter married outside may not, but if widowed or divorced and childless she returns and may eat (10–16). Then offerings must be \"without blemish\" to be accepted: blind, injured or growth-ridden animals may not be offered (17–25); a newborn stays with its mother seven days and is acceptable from the eighth; mother and young are not killed the same day (26–28); a thanksgiving offering is eaten the same day (29–30). The close: keep my commandments… \"I will be sanctified among the people of Israel\" (31–33)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么奴仆可以吃，雇工却不可以？",
+        "en": "Why may slaves eat but hired servants not?"
+      },
+      "answer": {
+        "zh": "10–11 节说祭司买的奴仆、生在他家的人，可以吃圣物，而寄居者和雇工不可以。这是因为前者是祭司家的成员，后者只是暂时在家里工作。这条规定反映古代奴隶制的社会背景，奴仆在家庭中有较稳定的身份；不是对奴隶制的赞同。读者需区分经文的描述与神的理想。",
+        "en": "Verses 10–11 say slaves bought by the priest or born in his house may eat holy food, while sojourners and hired servants may not. The former are household members, the latter only temporary workers. It reflects ancient slavery's social background, where slaves have stable household standing; it is not an endorsement. Readers should distinguish description from God's ideal."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「亵渎圣物」为什么这样严重？",
+        "en": "Why is profaning holy things so serious?"
+      },
+      "answer": {
+        "zh": "2、3、9、15–16 节反复强调不要「亵渎」圣物，否则「担罪而死」。圣物属于神，随便使用就是轻视神。这与 10 章拿答、亚比户的事一致：亲近神的人要尊他为圣。",
+        "en": "Verses 2, 3, 9, 15–16 repeatedly warn against profaning holy gifts or bearing sin and dying. Holy things belong to God, and careless use despises Him. It matches ch. 10: those near God must honor Him as holy."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        9,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么献给神的要没有残疾？",
+        "en": "Why must offerings be unblemished?"
+      },
+      "answer": {
+        "zh": "19–25 节说献给神的牲畜必须纯全。玛拉基书 1:7–8 批评以色列人献瞎眼、瘸腿的，并问：你献给省长，他岂能喜悦吗？这条原则表示给神的应当是最好的，不是剩下的。彼得前书 1:19 把基督比作「无瑕疵、无玷污的羊羔」。",
+        "en": "Verses 19–25 require unblemished animals. Malachi 1:7–8 rebukes Israel for offering blind and lame animals: would your governor accept it? The principle: give God the best, not leftovers. 1 Peter 1:19 compares Christ to a lamb \"without blemish or spot.\""
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么不可同日宰母和子？",
+        "en": "Why not kill mother and young on the same day?"
+      },
+      "answer": {
+        "zh": "28 节禁止同日宰母和子。类似的规定在出埃及记 23:19 和申命记 22:6–7（不可取母鸟与雏）。学者常见的看法是：这表达对生命、母子关系的敬重，防止残忍。具体的原因经文没有说明。",
+        "en": "Verse 28 forbids killing mother and young the same day. Similar rules appear in Exodus 23:19 and Deuteronomy 22:6–7 (mother bird and young). A common view is respect for life and the mother-young bond, curbing cruelty. The text does not state a reason."
+      },
+      "relatedVerses": [
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「我是叫你们成圣的耶和华」为什么重复这么多次？",
+        "en": "Why \"who sanctifies you\" so often?"
+      },
+      "answer": {
+        "zh": "这句话在本章出现多次（9、16、32）。它表明成圣的主体是神：以色列的圣洁不是自己造成的，而是神使他们成为圣。出埃及记 31:13 与利未记 20:8 也有同样的说法。",
+        "en": "The phrase recurs (9, 16, 32). It shows God is the agent of sanctification: Israel's holiness is not self-made but made by God. Exodus 31:13 and Leviticus 20:8 say the same."
+      },
+      "relatedVerses": [
+        9,
+        16,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "祭司吃圣物的条件",
+        "en": "Conditions for eating"
+      },
+      "note": {
+        "zh": "身上有污秽不可吃。",
+        "en": "No eating while unclean."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "谁可以吃",
+        "en": "Who may eat"
+      },
+      "note": {
+        "zh": "家里的人可吃，外人不可。",
+        "en": "Household may, outsiders may not."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "无残疾才蒙悦纳",
+        "en": "Unblemished only"
+      },
+      "note": {
+        "zh": "瞎眼、折伤、有瘤子都不可。",
+        "en": "Blind, injured, growths not allowed."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "title": {
+        "zh": "被尊为圣",
+        "en": "Hallowed among them"
+      },
+      "note": {
+        "zh": "我是叫你们成圣的。",
+        "en": "I am who sanctifies you."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "远离",
+      "note": {
+        "zh": "「远离」是对圣物保持敬意的距离。",
+        "en": "\"Keep away\" is a respectful distance from holy things."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "剪除",
+      "note": {
+        "zh": "「剪除」（karet）是被隔绝。",
+        "en": "\"Cut off\" (karet) is separation."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "蒙悦纳",
+      "note": {
+        "zh": "「蒙悦纳」（ratson）是被接受。",
+        "en": "\"Accepted\" (ratson) means welcomed."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "残疾",
+      "note": {
+        "zh": "「残疾」（mum）是缺点、瑕疵。",
+        "en": "\"Blemish\" (mum) is a defect."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "尊为圣",
+      "note": {
+        "zh": "「尊为圣」（qadash）是被当作圣。",
+        "en": "\"Sanctified\" (qadash) is treated as holy."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你献给神的，是最好的，还是剩下的？今天把一段最清醒的时间，留给神。",
+    "en": "Is what you give God your best or your leftovers? Give Him your most alert time today."
+  }
+}

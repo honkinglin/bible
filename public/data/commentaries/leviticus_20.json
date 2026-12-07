@@ -1,0 +1,270 @@
+{
+  "bookId": "leviticus",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 20 章：违反圣洁的刑罚",
+    "en": "Leviticus 20: Penalties for Violating Holiness"
+  },
+  "subtitle": {
+    "zh": "你们要归我为圣，因为我耶和华是圣的。",
+    "en": "You shall be holy to me, for I the LORD am holy."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章重申并给 18 章与 19 章的一些禁令定出刑罚。献儿女给摩洛的，要治死，用石头打死（1–5）；偏向交鬼和巫术的，神要向他变脸（6、27）；咒骂父母的，治死（9）；各种性犯罪，如通奸、与继母或儿媳同房、男人与男人苟合、与兽淫合，大多要治死（10–16）；其他的近亲关系，要被剪除或无子女而死（17–21）。结尾再次强调：要谨守律例，免得那地把你们吐出（22）；神使他们与万民有分别，「归我为圣」（24–26）。",
+    "en": "The chapter restates and attaches penalties to some prohibitions of chs. 18–19. Giving children to Molech is punished by death, stoning (1–5); turning to mediums and necromancers draws God's face against them (6, 27); cursing parents, death (9); sexual offenses such as adultery, relations with a stepmother or daughter-in-law, male-male relations and bestiality are mostly capital (10–16); other kin relations lead to being cut off or dying childless (17–21). The close: keep the statutes so the land will not vomit you out (22); God has separated them from the peoples, \"to be mine\" (24–26)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这些死刑规定是否要今天执行？",
+        "en": "Are these death penalties to be applied today?"
+      },
+      "answer": {
+        "zh": "这些规定是给神权统治下的以色列国的民事与宗教法。基督徒普遍不认为这些刑罚适用于今天的国家或教会。耶稣处理犯奸淫的妇人（约翰福音 8:1–11）时没有执行死刑；新约对教会内的严重罪行的处理是纪律与逐出（哥林多前书 5）。读这类经文要注意：它们显示神对这些事的严重态度，而不是要求现代社会照搬。",
+        "en": "These are civil and religious laws for the theocratic nation of Israel. Christians generally do not apply these penalties to modern states or churches. Jesus did not carry out death in the case of the woman caught in adultery (John 8:1–11); the New Testament handles serious sin in the church by discipline and removal (1 Corinthians 5). They show God's seriousness about these matters; they are not a template for modern societies."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 13 节与同性关系怎样理解？",
+        "en": "How to understand verse 13 on same-sex relations?"
+      },
+      "answer": {
+        "zh": "13 节重申 18:22 的禁令，并规定「治死」。关于怎样应用，见 18 章的讨论：基督徒有传统观点和其他观点并存。可以说明的是：这节属于刑罚规定，而 18 章是禁令本身；新约学者对这节如何与新约教导相连，仍有不同看法。读者宜注意：这些经文曾被用来伤害人，需要以经文所要求的公义与怜悯来对待每一个人。",
+        "en": "Verse 13 restates 18:22's prohibition with death as the penalty. See ch. 18 for application, where Christians hold traditional and other views. This verse belongs to the penal rules while ch. 18 holds the prohibition itself; New Testament scholars still differ on how it connects with New Testament teaching. These texts have been used to harm people; justice and compassion toward every person are required."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「向他变脸」与「剪除」有什么关系？",
+        "en": "How do \"set my face\" and \"cut off\" relate?"
+      },
+      "answer": {
+        "zh": "3、5、6 节神说要「向那人变脸」，把他「从民中剪除」。这是神亲自对付的表达。5 节说，若百姓不处置，神就要亲自剪除那人和他的家。学者对「剪除」（karet）的确切意义没有定论（见 7:20）。这里强调社群有责任不能「佯为不见」（4）。",
+        "en": "In 3, 5, 6 God says He will \"set my face\" against the person and cut him off. It is God dealing personally. Verse 5 says if the people do not act, God will cut off the man and his family. Scholars have no consensus on the exact sense of karet (see 7:20). It stresses the community's duty not to \"hide their eyes\" (4)."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「无子女而死」是什么意思？",
+        "en": "What does \"die childless\" mean?"
+      },
+      "answer": {
+        "zh": "20–21 节说娶伯叔之妻或兄弟之妻的，「必无子女」。在古代，没有后裔是严重的惩罚。学者注意到这条与申命记 25:5–10 的兄弟之妻娶嫁（利未婚）形成张力，通常解释是后者是针对兄弟死后无子的特例。经文没有解释这些措辞。",
+        "en": "Verses 20–21 say one who takes an uncle's wife or brother's wife will be childless. In antiquity lacking offspring was a heavy penalty. Scholars note tension with Deuteronomy 25:5–10 (levirate marriage), usually explained as a special case when a brother dies childless. The text does not explain the wording."
+      },
+      "relatedVerses": [
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么「与万民有分别」？",
+        "en": "Why \"separated from the peoples\"?"
+      },
+      "answer": {
+        "zh": "24–26 节说神使以色列与万民有分别，所以也要分别洁净与不洁净的禽兽（可参 11 章）。这个分别的目的是「归我为圣」，不是自视高人一等。出埃及记 19:5–6 说他们是「祭司的国度」，要为万民服事。",
+        "en": "Verses 24–26 say God separated Israel from the peoples, so they also separate clean and unclean animals (see ch. 11). The aim is \"to be mine,\" not superiority. Exodus 19:5–6 calls them \"a kingdom of priests\" to serve the nations."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "摩洛的刑罚",
+        "en": "Penalty for Molech"
+      },
+      "note": {
+        "zh": "献儿女者治死。",
+        "en": "Death for giving children."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "交鬼与咒骂父母",
+        "en": "Mediums and cursing parents"
+      },
+      "note": {
+        "zh": "要自洁成圣。",
+        "en": "Consecrate yourselves."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "性犯罪的刑罚",
+        "en": "Penalties for sexual sin"
+      },
+      "note": {
+        "zh": "治死、剪除或无子女。",
+        "en": "Death, cut off or childless."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "归我为圣",
+        "en": "To be mine"
+      },
+      "note": {
+        "zh": "与万民有分别。",
+        "en": "Separated from the peoples."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "摩洛",
+      "note": {
+        "zh": "「摩洛」是迦南神，与献儿童有关。",
+        "en": "\"Molech\" is a Canaanite god linked to child offering."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "变脸",
+      "note": {
+        "zh": "「变脸」是神亲自对付。",
+        "en": "\"Set my face\" is God dealing personally."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "交鬼",
+      "note": {
+        "zh": "「交鬼」指与死人或鬼灵沟通。",
+        "en": "\"Mediums\" communicate with the dead or spirits."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "自洁",
+      "note": {
+        "zh": "「自洁成圣」是主动分别。",
+        "en": "\"Consecrate yourselves\" is active separation."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "归我为圣",
+      "note": {
+        "zh": "「归我为圣」是被分别给神。",
+        "en": "\"To be mine\" means set apart to God."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：神对人最严重的罪，是伤害最弱小、破坏家庭。今天为你周围受伤害的人做一件保护的事。",
+    "en": "God treats most seriously harm to the weakest and the breaking of families. Do one protective thing today for someone vulnerable near you."
+  }
+}
