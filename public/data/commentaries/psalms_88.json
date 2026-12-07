@@ -1,0 +1,248 @@
+{
+  "bookId": "psalms",
+  "chapter": 88,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 88 篇：没有光的祷告",
+    "en": "Psalm 88: A Prayer With No Light"
+  },
+  "subtitle": {
+    "zh": "耶和华啊，你为何丢弃我？为何掩面不顾我？",
+    "en": "Why, O LORD, do You reject me and hide Your face from me?"
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这是诗篇里最黑暗的一篇。标题说是以斯拉人希幔的诗，交与伶长。诗人说：我心里满了患难，我的性命临近阴间。他觉得自己像死人一样，被神丢在极深的坑里，神的忿怒重压在他身上，朋友也都远离他。他问：你岂要行奇事给死人看吗？坟墓里岂能述说你的慈爱吗？与其他哀歌不同，这首诗没有转向感谢，也没有出现盼望，结尾是「使我所认识的人进入黑暗里」。但诗人仍然开口祷告，开头第一句称神为「拯救我的神」。",
+    "en": "The darkest psalm in the Psalter. The heading names Heman the Ezrahite. The psalmist says: my soul is full of troubles and my life draws near to Sheol. He feels like one of the dead, put by God in the lowest pit; God's wrath lies heavy on him and friends have gone far from him. He asks: do You work wonders for the dead? Is Your steadfast love declared in the grave? Unlike other laments, it never turns to thanks or hope, ending with \"darkness is my closest friend.\" Yet he keeps praying, and the first line calls God \"the God of my salvation.\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么圣经里有一首没有出路的祷告？",
+        "en": "Why does the Bible include a prayer with no way out?"
+      },
+      "answer": {
+        "zh": "这首诗说明信仰不等于总是有感受上的出口。有解经家指出，诗人仍在对神说话（「我昼夜在你面前呼吁」，第 1、9、13 节），这本身就是信心。圣经没有把痛苦美化，也给在黑暗中的人一个可以用的祷告。读者不需要觉得自己的挣扎「不够属灵」。",
+        "en": "The psalm shows faith does not always bring a felt exit. Interpreters note that the psalmist keeps speaking to God (\"day and night I cry out,\" verses 1, 9, 13), which is itself faith. Scripture does not sanitize pain and gives people in darkness a prayer to use. Readers need not feel their struggle is \"unspiritual.\""
+      },
+      "relatedVerses": [
+        1,
+        9,
+        13
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「阴间」「坑」是什么意思？",
+        "en": "What do \"Sheol\" and \"the pit\" mean?"
+      },
+      "answer": {
+        "zh": "旧约常用「阴间」和「坑」指死人所在的地方，是一个黑暗、沉默、与神的敬拜隔绝的地方（诗篇 6:5、115:17）。诗人觉得自己已经像是在其中。旧约对死后的了解比较有限，后来的启示才更清楚地讲到复活（如以赛亚书 26:19；但以理书 12:2）。",
+        "en": "The Old Testament often uses Sheol and the pit for the place of the dead, a dark, silent place cut off from worship (Psalms 6:5; 115:17). The psalmist feels he is already there. The Old Testament's view of the afterlife is limited; later revelation speaks more clearly of resurrection (Isaiah 26:19; Daniel 12:2)."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "是神使他受苦吗？",
+        "en": "Did God cause his suffering?"
+      },
+      "answer": {
+        "zh": "诗人说「你把我放在极深的坑里」「你的忿怒重压我身」。这是诗人当时的感受与理解，他把一切都归给神。圣经没有说诗人受苦的原因；与约伯记不同，这里没有神的回答。读者需要谨慎，不要根据这类话推断别人的痛苦是神的惩罚。",
+        "en": "He says \"You have put me in the lowest pit\" and \"Your wrath lies heavy on me.\" This is his perception, attributing everything to God. Scripture does not say why he suffers; unlike Job, there is no divine answer here. Readers should be careful not to infer from such language that another person's pain is God's punishment."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 10–12 节的问题在问什么？",
+        "en": "What are verses 10–12 asking?"
+      },
+      "answer": {
+        "zh": "这些问题的答案都是「不能」：死人不能称赞神。这是诗人对神的论证：我若死了，你就失去一个称颂你的人。这在旧约祷告中很常见（诗篇 6:5；30:9）。这里的重点是请神趁现在拯救。",
+        "en": "The expected answer is \"no\": the dead do not praise God. It is the psalmist's argument: if I die You lose one who praises You, common in Old Testament prayer (Psalms 6:5; 30:9). The point is to ask God to act now."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "希幔是谁？",
+        "en": "Who is Heman?"
+      },
+      "answer": {
+        "zh": "标题提到「以斯拉人希幔」。列王纪上 4:31 提到所罗门比以斯拉人以探、希幔……更有智慧，可见他是有名的智慧人；历代志上 15–16 章里希幔也是大卫时代的乐师。学者对标题里的两个希幔是否同一人没有定论。",
+        "en": "The heading names Heman the Ezrahite. 1 Kings 4:31 says Solomon was wiser than Ethan the Ezrahite, Heman and others, so he was known for wisdom; a Heman also appears as a musician in David's time (1 Chronicles 15–16). Scholars are not agreed on whether these are the same person."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "仍然开口",
+        "en": "Still praying"
+      },
+      "note": {
+        "zh": "第一句称神为拯救我的神，是整首诗唯一的亮光。",
+        "en": "Calling God \"the God of my salvation\" is the psalm's only glimmer."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "如同死人",
+        "en": "Like the dead"
+      },
+      "note": {
+        "zh": "诗人用坑、阴间、坟墓描写自己的处境。",
+        "en": "He uses pit, Sheol and grave to describe his state."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "早晨的祷告",
+        "en": "Morning prayer"
+      },
+      "note": {
+        "zh": "他仍然在早晨祷告，一天又一天。",
+        "en": "He still prays each morning, day after day."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "黑暗是我的伴",
+        "en": "Darkness as companion"
+      },
+      "note": {
+        "zh": "诗以黑暗结尾，诚实面对没有解答的痛苦。",
+        "en": "The psalm ends in darkness, honest about unresolved pain."
+      },
+      "badge": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "麻哈拉利暗俄",
+      "note": {
+        "zh": "标题里的曲调名，意思不确定，可能与「忧伤」「受苦」有关。",
+        "en": "A tune name in the heading; the meaning is uncertain and may relate to sorrow or affliction."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "下坑的人",
+      "note": {
+        "zh": "「坑」是阴间的别称，指死亡之地。",
+        "en": "\"The pit\" is another name for Sheol, the place of the dead."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "举手",
+      "note": {
+        "zh": "举手是祷告的姿势，说明他仍在向神求。",
+        "en": "Lifting hands is a posture of prayer, showing he still pleads."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "阴魂",
+      "note": {
+        "zh": "「阴魂」（rephaim）指死人的影子，旧约中也指古代的族群。",
+        "en": "\"Shades\" (rephaim) denotes the dead, and also an ancient people elsewhere."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "黑暗",
+      "note": {
+        "zh": "原文结尾是「黑暗」，这是少数没有转向光明的诗篇。",
+        "en": "The Hebrew ends with \"darkness,\" one of few psalms that does not turn to light."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你现在也在黑暗里，这首诗给你一个许可：不必假装好起来，也不必停止祷告。今天对神说一句最诚实的话，即使是「我看不到出路」。",
+    "en": "If you are in darkness now, this psalm gives permission: you need not pretend to be better, and you need not stop praying. Tell God one honest sentence today, even \"I cannot see a way out.\""
+  }
+}

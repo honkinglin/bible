@@ -1,0 +1,224 @@
+{
+  "bookId": "psalms",
+  "chapter": 86,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 86 篇：困苦人的祷告",
+    "en": "Psalm 86: A Poor Man's Prayer"
+  },
+  "subtitle": {
+    "zh": "主啊，你本为良善，乐意饶恕人。",
+    "en": "You, O Lord, are good and ready to forgive."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这是第三卷里唯一题为「大卫的祈祷」的诗篇。诗人开口就说自己「困苦穷乏」，并反复称神为「主」。祷告里有许多句子与旧约其他经文相似，像是把一生读过的经文织成祈祷：第 15 节几乎是出埃及记 34:6 的重述——有怜悯有恩典，不轻易发怒，有丰盛的慈爱和诚实。诗人既求拯救，也求「将你的道指教我」「使我专心敬畏你的名」；又展望万民都要来敬拜神。最后他求神显出恩待的凭据，使恨他的人羞愧。",
+    "en": "The only psalm in Book Three titled \"A Prayer of David.\" The psalmist begins by calling himself poor and needy and keeps addressing God as Lord. Many lines echo other Scripture, as though a lifetime of reading were woven into prayer: verse 15 nearly repeats Exodus 34:6, a God merciful and gracious, slow to anger, abounding in steadfast love and faithfulness. He asks for rescue, but also: teach me Your way, unite my heart to fear Your name; and he looks ahead to all nations coming to worship. He closes asking for a sign of favor so that those who hate him are put to shame."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "诗人说自己「虔诚」，是自夸吗？",
+        "en": "Is calling himself \"godly\" boasting?"
+      },
+      "answer": {
+        "zh": "第 2 节的「虔诚人」原文是 hasid，与「慈爱」（hesed）同源，意思更接近「在神的约爱中的人」。诗人不是说自己完美，而是说自己属于神、倚靠神的仆人。所以这不是自夸，而是在表明身份。",
+        "en": "The word in verse 2 is hasid, from the same root as hesed (covenant love), closer to \"one who belongs to God's covenant love.\" The psalmist is not claiming perfection but stating that he is God's servant who trusts in Him. So it is not boasting but identification."
+      },
+      "relatedVerses": [
+        2,
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 15 节为什么像出埃及记 34:6？",
+        "en": "Why does verse 15 echo Exodus 34:6?"
+      },
+      "answer": {
+        "zh": "出埃及记 34:6 是摩西在西奈山上听到神对自己的宣告，这句话在旧约里反复被引用（诗篇 103:8、145:8；约拿书 4:2）。诗人在困苦中用神自己的话向他祷告：「你说过你是这样的神。」这是一种以神的应许作为祷告基础的方式。",
+        "en": "Exodus 34:6 is God's own self-description to Moses on Sinai, quoted repeatedly in the Old Testament (Psalms 103:8; 145:8; Jonah 4:2). In distress the psalmist prays back to God His own words: \"You have said who You are.\" It is a way of basing prayer on God's promises."
+      },
+      "relatedVerses": [
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么在个人祷告里提到万民？",
+        "en": "Why mention all nations in a personal prayer?"
+      },
+      "answer": {
+        "zh": "第 9 节说「你所造的万民都要来敬拜你」。诗人相信神不只是以色列的神，而是创造者。这种期待也出现在诗篇 22:27、66:4 等处。他把自己的小问题放在神的大计划里。",
+        "en": "Verse 9 says all nations You have made will come and worship. The psalmist believes God is not only Israel's God but Creator. The same expectation appears in Psalms 22:27 and 66:4. He sets his small problem inside God's large plan."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「使我专心敬畏」是什么意思？",
+        "en": "What does \"unite my heart\" mean?"
+      },
+      "answer": {
+        "zh": "原文是「使我的心合一」，意思是求神使人心不再分散，专一敬畏神。诗人承认自己的心会分心，需要神来整合，而不是靠自己努力。",
+        "en": "Literally \"unite my heart,\" asking God to gather a scattered heart into single devotion. He admits his heart can be divided and needs God to integrate it, not just effort."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「婢女的儿子」是什么意思？",
+        "en": "What is \"the son of Your maidservant\"?"
+      },
+      "answer": {
+        "zh": "这是谦卑的说法，表示自己从小就在神的家里，也见诗篇 116:16。诗人不以自己的身份自夸，而是说自己是神家中生的仆人，求神怜恤。",
+        "en": "A humble phrase meaning he was born in God's household, as also in Psalm 116:16. He claims no status but says he is a servant born in God's house and asks for mercy."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "我是困苦穷乏的",
+        "en": "I am poor and needy"
+      },
+      "note": {
+        "zh": "祷告的根基不是我的功劳，而是我的需要和神的良善。",
+        "en": "Prayer rests not on my merit but on my need and God's goodness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        15
+      ],
+      "title": {
+        "zh": "良善、饶恕、慈爱",
+        "en": "Good, forgiving, loving"
+      },
+      "note": {
+        "zh": "诗人两次提到神的品格，作为祈求的依据。",
+        "en": "Twice he cites God's character as the basis of his plea."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "求神教导，专心敬畏",
+        "en": "Teach me; unite my heart"
+      },
+      "note": {
+        "zh": "最深的祷告不只求脱离难处，也求心被神更新。",
+        "en": "The deepest prayer asks not only for escape but for a heart renewed."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "侧耳",
+      "note": {
+        "zh": "「侧耳」是把耳朵侧向说话的人，形容神留心聆听。",
+        "en": "\"Incline Your ear\" pictures God leaning in to hear."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "虔诚人",
+      "note": {
+        "zh": "hasid，与「慈爱」同根，意思是蒙神立约之爱的人。",
+        "en": "hasid, from the root of hesed, one who lives in God's covenant love."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "诸神之中",
+      "note": {
+        "zh": "「诸神」在这里指其他民族所拜的神，诗人说它们都无可比。",
+        "en": "\"Gods\" here are what other nations worship, none comparable."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "阴间",
+      "note": {
+        "zh": "「阴间」（Sheol）是死人所去的地方，是对死亡的极限描写。",
+        "en": "\"Sheol\" is the realm of the dead, the extreme picture of death."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "凭据",
+      "note": {
+        "zh": "「凭据」是神恩待的记号，让敌人也看见。",
+        "en": "A \"sign\" of God's favor that even enemies can see."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你的祷告常常是怎样开始的？学诗人，先说出真实的自己：「我是困苦穷乏的」，然后一句句把神对你的话说回去。",
+    "en": "How do your prayers usually begin? Do as the psalmist did: start with the truth, \"I am poor and needy,\" then pray God's own promises back to Him."
+  }
+}

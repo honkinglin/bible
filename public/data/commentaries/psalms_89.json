@@ -1,0 +1,267 @@
+{
+  "bookId": "psalms",
+  "chapter": 89,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 89 篇：神对大卫的应许与现实",
+    "en": "Psalm 89: God's Promise to David, and the Reality"
+  },
+  "subtitle": {
+    "zh": "我要歌唱耶和华的慈爱，直到永远。",
+    "en": "I will sing of the LORD's steadfast love forever."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "这是一首结构分明的诗：开头赞美神的慈爱和信实（1–18），中间引述神对大卫立约的话（19–37），最后却是一场危机：你恼怒你的受膏者，丢弃他，毁坏他的保障（38–45）。诗人问：这要到几时呢？你从前凭你的信实向大卫立誓要施行的慈爱在哪里呢？最后一节「耶和华是应当称颂的，直到永远。阿们！阿们！」是第三卷的结束颂赞，并不是对前面问题的回答。这首诗把神的应许和眼前的破碎并排放在一起，没有急着调和。",
+    "en": "A clearly structured psalm: praise of God's steadfast love and faithfulness (1–18), God's covenant words to David (19–37), then a crisis: You have been angry with Your anointed, rejected him, broken down his defenses (38–45). The psalmist asks how long and where is the steadfast love You swore to David. The final \"Blessed be the LORD forever. Amen and Amen\" closes Book Three and is not an answer to the questions. The psalm places God's promise beside present ruin without rushing to reconcile them."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "神对大卫的应许是什么？",
+        "en": "What was God's promise to David?"
+      },
+      "answer": {
+        "zh": "撒母耳记下 7 章记载神通过拿单对大卫说，要为他建立家，使他的国和宝座坚定到永远，他的后裔要被神当作儿子（撒母耳记下 7:12–16）。第 3–4、19–37 节在诗歌里回顾这个约。新约把这个应许与耶稣联系起来（路加福音 1:32–33；使徒行传 2:30–31）。",
+        "en": "2 Samuel 7 records God telling David through Nathan that He will establish his house and throne forever and treat his offspring as a son (2 Samuel 7:12–16). Verses 3–4 and 19–37 recall that covenant in poetry. The New Testament links the promise to Jesus (Luke 1:32–33; Acts 2:30–31)."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        19,
+        20,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 38–45 节是在写什么历史？",
+        "en": "What history do verses 38–45 describe?"
+      },
+      "answer": {
+        "zh": "诗中没有点名，学者常提出的可能性是犹大王的失败，例如犹大王朝晚期（约公元前 586 年）耶路撒冷陷落、末代诸王被掳的时期。有人提出具体是约雅斤或西底家，但没有定论。无论具体是哪一次，意思是：神所立的王竟然被击败，应许看起来落空。",
+        "en": "The psalm names no event. Scholars often suggest a defeat of a Judean king, such as the late monarchy around the fall of Jerusalem (586 BC), with Jehoiachin or Zedekiah sometimes named, though there is no consensus. Whichever it is, the point is that God's anointed king is defeated and the promise seems to fail."
+      },
+      "relatedVerses": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「拉哈伯」「南北」是什么意思？",
+        "en": "What do \"Rahab\" and \"north and south\" mean?"
+      },
+      "answer": {
+        "zh": "「拉哈伯」在诗歌里是混沌与海怪的形象，也是埃及的别称（见诗篇 87:4）。第 9–10 节说神管辖海的狂傲，打碎拉哈伯，是形容神制伏混乱的权能。第 12 节提到的「他泊」和「黑门」是以色列北部的两座山，「南北」泛指四方。",
+        "en": "\"Rahab\" in poetry is a chaos or sea monster image and a nickname for Egypt (see Psalm 87:4). Verses 9–10 speak of God ruling the raging sea and crushing Rahab, picturing His power over chaos. Tabor and Hermon in verse 12 are two northern mountains; \"north and south\" means all directions."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        12
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么神的「受膏者」会被丢弃？这不是违背了应许吗？",
+        "en": "Isn't rejecting the anointed one contrary to the promise?"
+      },
+      "answer": {
+        "zh": "第 30–33 节早已说明：若子孙离弃律法，神要用杖责罚，但不会收回慈爱。诗人面对的是一个张力：约是无条件的恩典，却也包括管教。诗人没有解决这个张力，只是把它带到神面前问。后来的先知继续在盼望一位理想的大卫后裔（以赛亚书 9:6–7；耶利米书 23:5–6）。",
+        "en": "Verses 30–33 already say that if the descendants forsake the law God will punish with rod and stripes but will not remove His love. The covenant is one of grace that includes discipline. The psalmist does not resolve the tension but brings it to God. Later prophets kept hoping for an ideal Davidic king (Isaiah 9:6–7; Jeremiah 23:5–6)."
+      },
+      "relatedVerses": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        38
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 52 节的颂赞是诗的一部分吗？",
+        "en": "Is verse 52's doxology part of the psalm?"
+      },
+      "answer": {
+        "zh": "诗篇分成五卷，每卷末尾都有类似的颂赞（41:13、72:18–19、106:48、150 篇）。许多学者认为这是编辑者加在第三卷末尾的。这样，哀歌之后的颂赞表示信徒仍然称颂神，不是因为问题已经得到解答。",
+        "en": "The Psalms are divided into five books, each ending with a similar doxology (41:13; 72:18–19; 106:48; Psalm 150). Many scholars think this verse was added by an editor to close Book Three. So praise follows lament not because the questions are answered but because believers still bless God."
+      },
+      "relatedVerses": [
+        52
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "歌唱慈爱与信实",
+        "en": "Sing of love and faithfulness"
+      },
+      "note": {
+        "zh": "「慈爱」和「信实」是全诗反复出现的两个词。",
+        "en": "\"Steadfast love\" and \"faithfulness\" recur throughout the psalm."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        19,
+        20,
+        24,
+        27,
+        28,
+        29
+      ],
+      "title": {
+        "zh": "与大卫立约",
+        "en": "The covenant with David"
+      },
+      "note": {
+        "zh": "神的话是诗的核心：我必不背弃我的约。",
+        "en": "God's word is the core: I will not violate My covenant."
+      },
+      "badge": {
+        "zh": "历史回顾",
+        "en": "History"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "title": {
+        "zh": "应许与现实的矛盾",
+        "en": "Promise versus reality"
+      },
+      "note": {
+        "zh": "「但你……」是整首诗的转折，说明应许似乎破碎。",
+        "en": "\"But You...\" is the pivot, as the promise seems broken."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        46,
+        49,
+        50,
+        51
+      ],
+      "title": {
+        "zh": "到几时？",
+        "en": "How long?"
+      },
+      "note": {
+        "zh": "诗人没有放弃，仍然呼求神的信实。",
+        "en": "He does not give up but keeps appealing to God's faithfulness."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "以探",
+      "note": {
+        "zh": "「以斯拉人以探」也被列为智慧人（列王纪上 4:31）。",
+        "en": "Ethan the Ezrahite is also listed among the wise (1 Kings 4:31)."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "神的众子",
+      "note": {
+        "zh": "「神的众子」指天上的存有，诗人说他们都不能与神相比。",
+        "en": "\"Sons of God\" are heavenly beings, none comparable to God."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "公义和公平",
+      "note": {
+        "zh": "「公义」与「公平」是神宝座的根基，慈爱与诚实走在前头。",
+        "en": "Righteousness and justice are the throne's foundation, with steadfast love and faithfulness before it."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "长子",
+      "note": {
+        "zh": "「长子」是君王的尊称，在这里指大卫的地位。",
+        "en": "\"Firstborn\" is a royal title here, describing David's standing."
+      }
+    },
+    {
+      "verse": 48,
+      "word": "阴间的权柄",
+      "note": {
+        "zh": "「阴间」再次出现，提醒人人都要面对死亡。",
+        "en": "Sheol appears again, reminding that everyone faces death."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当神的应许和你的现实看起来冲突时，不必急着调和。学诗人，把应许和你的处境同时放在神面前，说一句：「你曾说过，现在我看到的是……」",
+    "en": "When God's promise and your reality seem to clash, don't rush to reconcile. Place both before God and say, \"You said... and what I see is...\""
+  }
+}
