@@ -1,0 +1,251 @@
+{
+  "bookId": "romans",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "罗马书 第 2 章：神不偏待人",
+    "en": "Romans 2: God Shows No Partiality"
+  },
+  "subtitle": {
+    "zh": "神不偏待人。",
+    "en": "For God shows no partiality."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "保罗从第 1 章的人类堕落转向一个对话对象：「你这论断人的」。无论你是谁，你论断别人的事，自己也在做，所以也无可推诿（1–3）。神的恩慈、宽容、忍耐是要领人悔改，若人刚硬不悔改，就是为自己积蓄忿怒（4–5）。神必照各人的行为报应各人（6–11），犹太人和希腊人都一样，因为神不偏待人。接着谈律法：有律法的和没有律法的都要按各自所知受审判（12–16）；自称犹太人、倚靠律法的人，若教导别人却不教导自己，就使神的名在外邦人中受亵渎（17–24）；真割礼是心里的，在乎灵，不在乎仪文（25–29）。",
+    "en": "Paul turns from chapter 1's human failure to an interlocutor: \"you who judge.\" Whoever you are, you do the same things and are without excuse (1–3). God's kindness, forbearance and patience lead to repentance; a hard heart stores up wrath (4–5). He will repay each according to works (6–11), Jew and Greek alike, for God shows no partiality. Then the law: those with and without the law will be judged by what they know (12–16); the one who calls himself a Jew and relies on the law yet doesn't teach himself causes God's name to be blasphemed among Gentiles (17–24); true circumcision is of the heart, by the Spirit, not the letter (25–29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 1 节「你这论断人的」是在对谁说？",
+        "en": "To whom is verse 1 addressed?"
+      },
+      "answer": {
+        "zh": "保罗没有点名。解经家有几种看法：一，对犹太人（因为 17 节才明确提到「你称为犹太人」）；二，对任何道德上自义的人，包括外邦的道德家；三，是一个修辞上的对话者，用来拆穿「我比他们好」的态度。无论如何，第 2 章的要点是：任何人都不能因为指出别人的罪，而自己免于审判。耶稣也说过类似的话（马太福音 7:1–5）。",
+        "en": "Paul doesn't name them. Views: one, Jews (since 17 explicitly says \"you call yourself a Jew\"); two, any morally self-righteous person, including Gentile moralists; three, a rhetorical interlocutor exposing the \"I'm better than them\" attitude. Either way the point: no one escapes judgment by pointing out others' sins. Jesus said something similar (Matthew 7:1–5)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 6–10 节说「照行为报应」，与因信称义矛盾吗？",
+        "en": "Does judging \"according to works\" contradict justification by faith?"
+      },
+      "answer": {
+        "zh": "这是罗马书最有争议的问题之一。主要解释有：一，保罗在描述神审判的标准，是一个假设性的论证，目的是证明没有人能靠行为得救（见 3:20）；二，是说基督徒里面有圣灵，所以行为是信的证据（8:4）；三，是指最后审判时，神以行为作为信的外在显明。许多读者同时看雅各书 2:14–26。不同传统的看法不同，建议读到第 3–4 章再回头看。",
+        "en": "One of Romans' most debated questions. Main explanations: one, Paul describes God's standard of judgment in a hypothetical argument to show no one is saved by works (see 3:20); two, those who have the Spirit show their faith by works (8:4); three, at the final judgment works serve as evidence of faith. Many also read James 2:14–26. Traditions differ; return to this after chapters 3–4."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 14–15 节「没有律法的外邦人」是指谁？",
+        "en": "Who are the \"Gentiles who do not have the law\" in verses 14–15?"
+      },
+      "answer": {
+        "zh": "有两种主要读法：一，指一般的外邦人，他们的良心见证神的道德标准刻在心里；二，指外邦基督徒，他们在圣灵里成就了律法的要求（可对照耶利米书 31:33；罗马书 8:4）。保罗在这里的主要目的是说明：没有摩西律法的人，也不是没有道德责任的。",
+        "en": "Two main readings: one, Gentiles in general whose conscience testifies to moral standards written on their hearts; two, Gentile Christians who by the Spirit fulfill the law's requirement (compare Jeremiah 31:33; Romans 8:4). Paul's main aim is to show those without the Mosaic law still have moral accountability."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「割礼是心里的」是什么意思？",
+        "en": "What is \"circumcision of the heart\"?"
+      },
+      "answer": {
+        "zh": "这个说法在旧约已经出现（申命记 10:16；30:6；耶利米书 4:4）：外在的记号需要内在的顺服。保罗说：真犹太人是里面作的，称赞来自神而非人（28–29）。这不是否定犹太人的身份，而是说外在记号不能替代内心的实际。他在第 3 章会继续问：犹太人有什么长处？",
+        "en": "The idea is already in the Old Testament (Deuteronomy 10:16; 30:6; Jeremiah 4:4): the outward sign needs inner obedience. Paul says the true Jew is one inwardly, praised by God not people (28–29). It does not deny Jewish identity but says the outward sign cannot replace inner reality. Chapter 3 asks: what advantage has the Jew?"
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 4 节「恩慈领你悔改」说明什么？",
+        "en": "What does \"kindness leads you to repentance\" show?"
+      },
+      "answer": {
+        "zh": "神的忍耐不是纵容，而是给人悔改的机会（也见彼得后书 3:9）。保罗警告：把神的宽容当作可以不改变的理由，是藐视他的恩慈，并为自己积蓄忿怒。",
+        "en": "God's patience is not permissiveness but an opportunity to repent (also 2 Peter 3:9). Paul warns that treating God's forbearance as license despises His kindness and stores up wrath."
+      },
+      "relatedVerses": [
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "论断的陷阱",
+        "en": "The trap of judging"
+      },
+      "note": {
+        "zh": "指出别人的罪，自己却同样。",
+        "en": "Pointing out others' sin while doing the same."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "恩慈领人悔改",
+        "en": "Kindness leads to repentance"
+      },
+      "note": {
+        "zh": "神的宽容是悔改的机会。",
+        "en": "God's patience is an opportunity to repent."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "不偏待人",
+        "en": "No partiality"
+      },
+      "note": {
+        "zh": "犹太人与外邦人都在同一标准之下。",
+        "en": "Jew and Gentile under one standard."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        28,
+        29
+      ],
+      "title": {
+        "zh": "里面作的",
+        "en": "Inward reality"
+      },
+      "note": {
+        "zh": "真割礼在乎灵，称赞来自神。",
+        "en": "True circumcision is by the Spirit; praise is from God."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "论断",
+      "note": {
+        "zh": "「论断」是以定罪的态度评价他人。",
+        "en": "\"Judge\" is condemning evaluation of others."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "恩慈",
+      "note": {
+        "zh": "「恩慈」（chrestotes）是神的良善。",
+        "en": "\"Kindness\" (chrestotes) is God's goodness."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "偏待人",
+      "note": {
+        "zh": "「偏待人」原意是「看脸」。",
+        "en": "\"Partiality\" literally means \"receiving faces.\""
+      }
+    },
+    {
+      "verse": 15,
+      "word": "良心",
+      "note": {
+        "zh": "「良心」是内在的道德感。",
+        "en": "\"Conscience\" is an inner moral sense."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "里面作的",
+      "note": {
+        "zh": "「里面作的」指心里的实际。",
+        "en": "\"Inwardly\" is the heart's reality."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天当你想批评别人的某个缺点时，先问自己：我是否也有类似的？然后把这份批评改成一句为他祷告。",
+    "en": "When you want to criticize someone's fault today ask whether you share something similar, then turn the criticism into a prayer for them."
+  }
+}

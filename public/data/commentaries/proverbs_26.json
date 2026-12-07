@@ -1,0 +1,250 @@
+{
+  "bookId": "proverbs",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 26 章：愚昧人、懒惰人与传舌的人",
+    "en": "Proverbs 26: Fools, Sluggards and Gossips"
+  },
+  "subtitle": {
+    "zh": "不要照愚昧人的愚妄话回答他；要照愚昧人的愚妄话回答他。",
+    "en": "Do not answer a fool according to his folly; answer a fool according to his folly."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章有三组主题。第 1–12 节讲「愚昧人」：给愚昧人尊荣不相宜，像夏天落雪；鞭子是为马，刑杖是为愚昧人的背；愚昧人行愚妄事行了又行，就如狗转过来吃它所吐的。第 13–16 节讲「懒惰人」：他说道上有猛狮，他在床上转动像门在枢纽上转动，他以为自己比七个善于应对的人更有智慧。第 17–28 节讲争竞与「传舌人」：火缺了柴就熄灭，无人传舌，争竞便止息；甜言蜜语背后可能是怨恨；挖陷坑的自己掉在其中。注意：和合本没有第 19 节。",
+    "en": "Three groups. Verses 1–12 on the fool: honor is as unfitting as snow in summer; a whip for the horse, a rod for the fool's back; as a dog returns to its vomit, so a fool repeats his folly. Verses 13–16 on the sluggard: he says there is a lion in the road; he turns on his bed as a door on its hinge; he thinks himself wiser than seven who answer sensibly. Verses 17–28 on strife and the gossip: without wood the fire goes out, without a gossip strife ceases; smooth words may hide hatred; whoever digs a pit falls into it. Note the CUV has no verse 19."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 4、5 节为什么看似矛盾？",
+        "en": "Why do verses 4 and 5 seem to contradict?"
+      },
+      "answer": {
+        "zh": "两节紧挨着，说的正好相反：不要回答，要回答。常见的解释是：这不是互相取消，而是对不同情境的两面提醒：有时回答只会让自己落到同样的水平，有时不回答又会让愚昧人自以为有智慧。智慧的重点是要有判断力去分辨。这也说明箴言不是机械的规则，而是需要智慧去应用的格言。",
+        "en": "Placed side by side they say opposite things. A common explanation: they don't cancel but cover two situations. Sometimes replying drags you to his level; sometimes silence lets the fool think himself wise. The skill is discerning which. It shows proverbs are not mechanical rules but sayings requiring wisdom to apply."
+      },
+      "relatedVerses": [
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「狗转过来吃它所吐的」在新约被引用吗？",
+        "en": "Is the dog returning to its vomit quoted in the New Testament?"
+      },
+      "answer": {
+        "zh": "是的，彼得后书 2:22 引用了第 11 节，来描写那些认识真道后又回到旧生活的人。原句描写的是愚昧人重复同样的蠢事，形象鲜明且不太好听，说明愚昧的惯性。",
+        "en": "Yes, 2 Peter 2:22 quotes verse 11 of those who knew the truth and returned to old ways. The vivid, unpleasant image shows folly's inertia."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 12 节「愚昧人比他更有指望」是什么意思？",
+        "en": "What does verse 12 mean?"
+      },
+      "answer": {
+        "zh": "自以为有智慧的人，比愚昧人更难教导，因为他不认为自己需要学习。这节把「骄傲」视为比「无知」更严重的问题（也见 3:7；29:20）。",
+        "en": "A person who thinks himself wise is harder to teach than a fool since he feels no need to learn. It treats pride as a worse problem than ignorance (also 3:7; 29:20)."
+      },
+      "relatedVerses": [
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 20–22 节怎样说明争竞？",
+        "en": "How do verses 20–22 explain strife?"
+      },
+      "answer": {
+        "zh": "火要有柴才能烧，争竞要有人传舌才能延续。传舌人的话「如同美食」，让人爱听（也见 18:8）。这是实际的智慧：不添柴、不传话，是平息争端的开始。",
+        "en": "A fire needs wood; strife needs gossip to continue. Gossip is like choice morsels people enjoy (also 18:8). Practical wisdom: not adding wood and not passing words begins to quench quarrels."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「挖陷坑的，自己必掉在其中」是必然的吗？",
+        "en": "Is \"whoever digs a pit falls into it\" inevitable?"
+      },
+      "answer": {
+        "zh": "这是旧约常见的「自食其果」原则（诗篇 7:15–16；传道书 10:8）。这是一般性的观察，不是每一次必然应验的定律；它的功用是警告人，并给受害者盼望：神是公义的。",
+        "en": "A common Old Testament \"reaping\" principle (Psalm 7:15–16; Ecclesiastes 10:8): a general observation, not a law fulfilled every time. It warns and gives victims hope that God is just."
+      },
+      "relatedVerses": [
+        27
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "对付愚昧人",
+        "en": "Dealing with fools"
+      },
+      "note": {
+        "zh": "两种回答，需要智慧分辨。",
+        "en": "Two answers; wisdom discerns which."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "懒惰人",
+        "en": "The sluggard"
+      },
+      "note": {
+        "zh": "借口、转动与自以为是。",
+        "en": "Excuses, turning and self-conceit."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        20,
+        21,
+        22
+      ],
+      "title": {
+        "zh": "火缺了柴",
+        "en": "Fire needs wood"
+      },
+      "note": {
+        "zh": "无人传舌，争竞便止息。",
+        "en": "No gossip, no strife."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "甜言背后",
+        "en": "Behind sweet words"
+      },
+      "note": {
+        "zh": "假意终会显露。",
+        "en": "Pretense is exposed in time."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "回答",
+      "note": {
+        "zh": "「回答」是反应的方式，需要判断。",
+        "en": "\"Answer\" is a way of responding that needs discernment."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "狗",
+      "note": {
+        "zh": "「狗」在古代是不洁的动物。",
+        "en": "The dog was an unclean animal."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "揪住狗耳",
+      "note": {
+        "zh": "「揪住狗耳」比喻插手与己无关的争吵。",
+        "en": "\"Seizing a dog's ears\" figures meddling in others' quarrels."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "传舌",
+      "note": {
+        "zh": "「传舌」是搬弄是非。",
+        "en": "\"Gossip\" carries tales."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "陷坑",
+      "note": {
+        "zh": "「陷坑」是为别人挖的陷阱。",
+        "en": "A \"pit\" is a trap dug for others."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天遇到一个很难沟通的人时，先问自己：这次是该回答，还是该沉默？然后选择一个，并不用多说。",
+    "en": "With someone hard to reach today ask whether to answer or stay silent this time, and choose one without saying much more."
+  }
+}

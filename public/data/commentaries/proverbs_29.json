@@ -1,0 +1,237 @@
+{
+  "bookId": "proverbs",
+  "chapter": 29,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 29 章：没有异象，民就放肆",
+    "en": "Proverbs 29: Without Vision the People Cast Off Restraint"
+  },
+  "subtitle": {
+    "zh": "没有异象，民就放肆；惟遵守律法的，便为有福。",
+    "en": "Where there is no prophetic vision the people cast off restraint, but blessed is he who keeps the law."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章主要对比义人与恶人，以及统治者的责任。开头是一个严厉的警告：人屡次受责罚，仍然硬着颈项，他必顷刻败坏（1）。义人增多，民就喜乐；恶人掌权，民就叹息（2）。君王凭诚实判断穷人，他的国位必永远坚立（14）。第 18 节是著名的一句，「没有异象，民就放肆」。第 15、17 节谈管教孩子。第 23 节说人的高傲必使他卑下，谦逊的必得尊荣。第 25 节：惧怕人的陷入网罗，倚靠耶和华的必得安稳。",
+    "en": "Righteous versus wicked, and the responsibilities of rulers. It opens with a stern warning: one often reproved who stiffens his neck will suddenly be broken beyond healing (1). When the righteous increase the people rejoice; when the wicked rule the people groan (2). A king who judges the poor with truth, his throne will be established forever (14). Verse 18 is famous: \"Where there is no vision the people cast off restraint.\" Verses 15 and 17 on disciplining children. Verse 23: pride brings low, humility gains honor. Verse 25: the fear of man is a snare, but whoever trusts in the LORD is safe."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 18 节的「异象」是什么意思？",
+        "en": "What does \"vision\" mean in verse 18?"
+      },
+      "answer": {
+        "zh": "这节的「异象」（chazon）在旧约指先知所领受的启示，所以后半句接着说「惟遵守律法的便为有福」。因此它多半是说：缺少神话语的指引，社会会失去约束（和合本译「放肆」，也可译「放纵」）。「异象」这句话常被当作「人生目标」来引用，这是后来的应用，原意是神的启示。",
+        "en": "\"Vision\" (chazon) in the Old Testament means prophetic revelation, hence the second half: \"blessed is he who keeps the law.\" The sense is that without the guidance of God's word, society loses restraint (\"cast off restraint\" or \"run wild\"). It is often quoted for personal life goals, a later application; its original sense is divine revelation."
+      },
+      "relatedVerses": [
+        18
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 21 节「将仆人从小娇养」是什么意思？",
+        "en": "What does verse 21 mean?"
+      },
+      "answer": {
+        "zh": "这节在原文中非常难，不同译本读法不同：和合本译为「终久必成了他的儿子」，有些译本译作「终必成为忘恩」或「成为傲慢」。大意是：对仆人过分娇纵，会带来问题。由于原文难解，读者不宜对这节作过度的推论。",
+        "en": "The Hebrew is very difficult and versions vary: CUV \"he will become his son\" and others \"will become ungrateful/insolent.\" The general sense: over-indulging a servant brings problems. Because the text is obscure, readers should not over-interpret it."
+      },
+      "relatedVerses": [
+        21
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 24 节「听见叫人发誓的声音，却不言语」是什么意思？",
+        "en": "What does verse 24 mean?"
+      },
+      "answer": {
+        "zh": "「发誓的声音」指公开的审问或呼召见证人出来作证（利未记 5:1）。人若与盗贼同谋，听见这样的呼召却保持沉默，就是不愿作证，并连累自己。",
+        "en": "The \"oath\" refers to the public adjuration calling witnesses to testify (Leviticus 5:1). One who shares in theft and hears the call but stays silent refuses to testify and incriminates himself."
+      },
+      "relatedVerses": [
+        24
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 26 节「定人事乃在耶和华」是什么意思？",
+        "en": "What does \"justice for man comes from the LORD\" mean?"
+      },
+      "answer": {
+        "zh": "许多人求君王的恩，但真正的判断来自耶和华。原文「定人事」意为「人的判决」。这节提醒：不要把最终的盼望放在掌权者的恩惠上（也见诗篇 146:3）。",
+        "en": "Many seek the ruler's favor, but real justice is from the LORD (\"judgment of a man\"). Do not place ultimate hope in rulers' favor (also Psalm 146:3)."
+      },
+      "relatedVerses": [
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 15、17 节的管教应怎样理解？",
+        "en": "How are the discipline verses understood?"
+      },
+      "answer": {
+        "zh": "这些经文同 13:24、23:13–14 一样讲管教。「杖打和责备」在这里与「责备」并列，说明管教包括言语与行动。基督徒对如何应用有不同看法；读者应同时注意以弗所书 6:4，并考虑今日对儿童保护的认识。",
+        "en": "Like 13:24 and 23:13–14. \"Rod and reproof\" are paired, so discipline includes words and action. Christians differ on application; also note Ephesians 6:4 and today's understanding of child protection."
+      },
+      "relatedVerses": [
+        15,
+        17
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "屡次拒绝",
+        "en": "Repeated refusal"
+      },
+      "note": {
+        "zh": "一再拒绝劝诫，终必败坏。",
+        "en": "Repeated refusal of correction leads to ruin."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        14
+      ],
+      "title": {
+        "zh": "统治者的责任",
+        "en": "Rulers' duty"
+      },
+      "note": {
+        "zh": "公义使人民喜乐，君王需公平对待穷人。",
+        "en": "Righteous rule gives joy; rulers must treat the poor fairly."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "没有异象",
+        "en": "Without vision"
+      },
+      "note": {
+        "zh": "缺少神的启示，社会失去约束。",
+        "en": "Without revelation, restraint is lost."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        23,
+        25
+      ],
+      "title": {
+        "zh": "高傲与惧怕人",
+        "en": "Pride and fear of man"
+      },
+      "note": {
+        "zh": "谦逊得尊荣，倚靠耶和华得安稳。",
+        "en": "Humility gains honor; trust in the LORD brings safety."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "硬着颈项",
+      "note": {
+        "zh": "「硬着颈项」是拒绝转向。",
+        "en": "\"Stiffens the neck\" is refusing to turn."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "异象",
+      "note": {
+        "zh": "chazon，先知所领受的启示。",
+        "en": "chazon: prophetic revelation."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "放肆",
+      "note": {
+        "zh": "「放肆」原意是「脱去约束」。",
+        "en": "\"Cast off restraint\" literally means \"unrestrained.\""
+      }
+    },
+    {
+      "verse": 25,
+      "word": "惧怕人",
+      "note": {
+        "zh": "「惧怕人」使人受制于他人评价。",
+        "en": "\"Fear of man\" subjects one to others' opinions."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "定人事",
+      "note": {
+        "zh": "「定人事」是对人的判决。",
+        "en": "The \"justice\" is the judgment of a man."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天遇到一个让你「怕人怎么看」而不敢做对的事，选择一个小步骤，凭着信靠耶和华去做。",
+    "en": "When fear of what others think blocks doing right today, take one small step trusting the LORD."
+  }
+}

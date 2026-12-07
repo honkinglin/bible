@@ -1,0 +1,255 @@
+{
+  "bookId": "romans",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "罗马书 第 3 章：因信称义",
+    "en": "Romans 3: Justified by Faith"
+  },
+  "subtitle": {
+    "zh": "如今却蒙神的恩典，因基督耶稣的救赎，就白白地称义。",
+    "en": "They are justified by His grace as a gift, through the redemption that is in Christ Jesus."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "这一章是罗马书的中心。保罗先回答第 2 章引出的问题：犹太人有什么长处？大有好处，首先是神的圣言交托他们；即使有人不信，也不废掉神的信实（1–8）。接着他引用诗篇与以赛亚书，说明犹太人和外邦人「都在罪恶之下」，「没有义人，连一个也没有」（9–18）；律法使人知罪，而不是使人称义（19–20）。第 21–26 节是核心：神的义在律法以外已显明，借耶稣基督的信加给一切相信的人，因为世人都犯了罪，亏缺了神的荣耀，如今却蒙恩典，因基督耶稣的救赎白白地称义；神设立耶稣作「挽回祭」。结论：人称义是因信，不在乎遵行律法，这样并没有废了律法，更是坚固律法（27–31）。",
+    "en": "The center of Romans. Paul first answers chapter 2's implied question: what advantage has the Jew? Much in every way, first that they were entrusted with God's oracles; unbelief does not nullify God's faithfulness (1–8). He then cites the Psalms and Isaiah to show Jews and Gentiles alike are \"under sin,\" \"None is righteous, no, not one\" (9–18); the law brings knowledge of sin, not justification (19–20). Verses 21–26 are the core: the righteousness of God has been manifested apart from the law, through faith in Jesus Christ for all who believe; all have sinned and fall short of God's glory, and are justified as a gift by His grace through the redemption in Christ, whom God put forward as a propitiation. The conclusion: a person is justified by faith apart from works of the law, and this upholds the law (27–31)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 22 节「因信耶稣基督」有两种读法吗？",
+        "en": "Are there two readings of \"faith in Jesus Christ\" in verse 22?"
+      },
+      "answer": {
+        "zh": "是的。希腊文 pistis Christou 可译为「对基督的信」（宾格属格，传统读法，和合本采用），也可译为「基督的信实」（主格属格，强调基督自己的信实顺服）。两种读法在学界都有支持者。两种读法都承认信的重要，差别在于强调的重心：人的信，或基督的信实，或两者并有。",
+        "en": "Yes. The Greek pistis Christou can be \"faith in Christ\" (objective genitive, the traditional reading, used in the CUV) or \"the faithfulness of Christ\" (subjective genitive, emphasizing Christ's own faithful obedience). Scholars support both. Both affirm faith's importance; the difference is emphasis: human faith, Christ's faithfulness or both."
+      },
+      "relatedVerses": [
+        22
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「挽回祭」是什么意思？",
+        "en": "What is the \"propitiation\"?"
+      },
+      "answer": {
+        "zh": "第 25 节的希腊文 hilasterion 有几种译法：「挽回祭」（和合本）、「平息神怒」（propitiation）、「除罪」（expiation）、「施恩座」（旧约约柜的盖，利未记 16 章的背景）。不同传统对它的重点有不同强调：是平息神的忿怒，或是除去罪的污秽，或是神与人相遇之处。读者可以对照利未记 16 章（赎罪日）来理解。",
+        "en": "The Greek hilasterion has several renderings: \"propitiation\" (turning away wrath), \"expiation\" (removing sin), or \"mercy seat\" (the ark's cover, with Leviticus 16's Day of Atonement background). Traditions emphasize differently: appeasing wrath, cleansing sin, or the place where God meets people. Reading Leviticus 16 helps."
+      },
+      "relatedVerses": [
+        25
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「没有义人，连一个也没有」是对所有人的判断吗？",
+        "en": "Is \"no one is righteous\" a judgment on everyone?"
+      },
+      "answer": {
+        "zh": "保罗引用的是旧约经文（主要是诗篇 14、53 篇，以及诗篇 5、10、36、140 篇和以赛亚书 59 章）。他的目的是证明：犹太人和外邦人都在罪的权势下（9），所以没有人能靠自己在神面前自夸。这并不否认旧约中也有称为「义人」的人，而是说在神面前，没有人的义是足够的。",
+        "en": "Paul draws on Old Testament texts (mainly Psalms 14, 53, plus Psalms 5, 10, 36, 140 and Isaiah 59). His aim is to show Jew and Gentile alike are under sin's power (9), so none can boast before God. It does not deny the Old Testament calls some \"righteous\" but says no one's righteousness suffices before God."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 31 节「更是坚固律法」是什么意思？",
+        "en": "What does \"we uphold the law\" mean?"
+      },
+      "answer": {
+        "zh": "保罗说因信称义并没有废掉律法。常见的理解有：一，律法的见证（创世记 15 章亚伯拉罕因信，见第 4 章）与信相合；二，律法的要求在基督里得到成全（8:4）；三，律法本来的目的（使人知罪）得以完成。这是下一章的预备。",
+        "en": "Paul says justification by faith does not abolish the law. Common understandings: one, the law's own witness (Abraham's faith in Genesis 15, chapter 4) agrees; two, the law's requirement is fulfilled in Christ (8:4); three, the law's purpose (showing sin) is accomplished. It prepares the next chapter."
+      },
+      "relatedVerses": [
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 1–8 节的几个反问是什么？",
+        "en": "What are the objections in verses 1–8?"
+      },
+      "answer": {
+        "zh": "保罗设想批评者的几个问题：犹太人有什么长处？他们的不信会废掉神的信实吗？我们的不义若显出神的义，神发怒岂不是不公？既然如此，为什么不「作恶以成善」？他每次都以「断乎不能」回应。这种问答体式（diatribe）是当时哲学的辩论风格。保罗用它预防对「因信称义」的误解。",
+        "en": "Paul imagines objections: what advantage has the Jew? Will unbelief nullify God's faithfulness? If our unrighteousness shows God's righteousness, is God unjust to be angry? Why not \"do evil that good may come\"? Each is answered \"By no means!\" This question-and-answer form (diatribe) was a style of philosophical debate. Paul uses it to prevent misunderstanding of justification by faith."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "犹太人的长处",
+        "en": "The Jew's advantage"
+      },
+      "note": {
+        "zh": "神的圣言交托他们。",
+        "en": "The oracles of God entrusted to them."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "同在罪下",
+        "en": "All under sin"
+      },
+      "note": {
+        "zh": "犹太人与外邦人，没有人能自夸。",
+        "en": "Jew and Gentile alike; no room for boasting."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "神的义显明",
+        "en": "God's righteousness shown"
+      },
+      "note": {
+        "zh": "全书的核心经文，因信称义。",
+        "en": "The core text: justification by faith."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28,
+        31
+      ],
+      "title": {
+        "zh": "没有可夸的",
+        "en": "No boasting"
+      },
+      "note": {
+        "zh": "信不废律法，是坚固律法。",
+        "en": "Faith upholds the law."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "圣言",
+      "note": {
+        "zh": "「圣言」（logia）指神的启示。",
+        "en": "\"Oracles\" (logia) means God's revelation."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "因信",
+      "note": {
+        "zh": "pistis Christou 有两种读法。",
+        "en": "pistis Christou has two readings."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "称义",
+      "note": {
+        "zh": "「称义」是法庭上宣告无罪。",
+        "en": "\"Justified\" is a courtroom declaration of righteousness."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "救赎",
+      "note": {
+        "zh": "「救赎」原意是以代价赎出（如赎奴隶）。",
+        "en": "\"Redemption\" means purchasing release, as of a slave."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "挽回祭",
+      "note": {
+        "zh": "hilasterion，有「平息」「除罪」「施恩座」几种译法。",
+        "en": "hilasterion: propitiation, expiation or mercy seat."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "读第 23–24 节，把它们抄下来。今天对神说一句简单的「谢谢」，感谢这份「白白的」恩典。",
+    "en": "Copy out verses 23–24. Say a simple \"thank you\" to God today for the free gift."
+  }
+}

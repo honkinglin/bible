@@ -1,0 +1,239 @@
+{
+  "bookId": "proverbs",
+  "chapter": 28,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 28 章：承认离弃罪过的必蒙怜恤",
+    "en": "Proverbs 28: Whoever Confesses and Forsakes Finds Mercy"
+  },
+  "subtitle": {
+    "zh": "遮掩自己罪过的，必不亨通；承认离弃罪过的，必蒙怜恤。",
+    "en": "Whoever conceals his transgressions will not prosper, but he who confesses and forsakes them will obtain mercy."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章比较了义人与恶人，也谈到领导与律法。开头：恶人虽无人追赶也逃跑，义人却胆壮像狮子（1）。穷人欺压贫民，好像暴雨冲没粮食（3）。转耳不听律法的，他的祈祷也为可憎（9）。第 13 节是全章的重点：遮掩罪过的不亨通，承认并离弃的蒙怜恤。第 15–16 节说暴虐的君王像吼叫的狮子。第 20–22 节谈急速发财的危险。第 27 节说周济贫穷的不致缺乏，佯为不见的必多受咒诅。",
+    "en": "Righteous versus wicked, and leadership and the law. It opens: the wicked flee when no one pursues, but the righteous are bold as a lion (1). A poor man oppressing the poor is like a driving rain that leaves no food (3). If one turns his ear from hearing the law, even his prayer is an abomination (9). Verse 13 is the center: whoever conceals his sins does not prosper, but he who confesses and forsakes them finds mercy. Verses 15–16: a wicked ruler is like a roaring lion. Verses 20–22: the danger of hastening to be rich. Verse 27: the generous to the poor will not lack, but the one who hides his eyes will get many curses."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 13 节与新约的认罪有什么关系？",
+        "en": "How does verse 13 relate to New Testament confession?"
+      },
+      "answer": {
+        "zh": "这节与诗篇 32:3–5 和约翰一书 1:9 的思想相近：认罪并离弃，是得蒙怜恤的路。「承认」与「离弃」两个动词并列：只认而不改，或只想改而不认，都不完整。",
+        "en": "It is close to Psalm 32:3–5 and 1 John 1:9: confessing and forsaking is the path to mercy. The two verbs go together: confessing without turning, or turning without owning, is incomplete."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「转耳不听律法的，他的祈祷也为可憎」是什么意思？",
+        "en": "What does it mean that one who ignores the law has an abominable prayer?"
+      },
+      "answer": {
+        "zh": "这是先知传统中的常见说法：不顺服的人，所献的祷告与祭物并不蒙悦纳（15:8；以赛亚书 1:15）。重点不是祷告无用，而是把祷告与顺服分开是虚假的。",
+        "en": "A common prophetic theme: the disobedient's prayers and sacrifices are not accepted (15:8; Isaiah 1:15). It is not that prayer is useless but that separating prayer from obedience is hollow."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「律法」在箴言里指什么？",
+        "en": "What does \"law\" (torah) mean here?"
+      },
+      "answer": {
+        "zh": "这里的 torah 原意是「教导」，可以指摩西律法，也可以指父亲和智慧人的教训。箴言里的「律法」与「智慧」常常相通：遵守神的教导就是走智慧的路。",
+        "en": "The Hebrew torah means \"instruction\" and may refer to the Mosaic law or the teaching of fathers and the wise. In Proverbs law and wisdom overlap: keeping God's instruction is walking wisdom's path."
+      },
+      "relatedVerses": [
+        4,
+        7,
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 8 节「厚利」的意思是什么？",
+        "en": "What is the \"usury\" of verse 8?"
+      },
+      "answer": {
+        "zh": "原文指以高息剥削同胞来增加财物。律法禁止对同胞放高利贷（出埃及记 22:25；申命记 23:19–20）。这节说这样得来的财物，终将归给怜悯穷人的人。这是对不公平财富的一般性审判。",
+        "en": "The Hebrew refers to increasing wealth by exploitative interest on one's countrymen, which the law forbade (Exodus 22:25; Deuteronomy 23:19–20). Such wealth ends up with one who is kind to the poor, a general verdict on unjust gain."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 24 节「偷窃父母」是什么意思？",
+        "en": "What is \"robbing one's father or mother\" in verse 24?"
+      },
+      "answer": {
+        "zh": "指拿父母的财产，并说「这不是罪」。这是对违背孝道的警告，耶稣也批评过借口奉献而不供养父母的人（马可福音 7:10–13）。",
+        "en": "Taking parents' goods and saying \"it is no sin.\" A warning against dishonoring parents; Jesus rebuked those who used \"Corban\" to avoid supporting parents (Mark 7:10–13)."
+      },
+      "relatedVerses": [
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "胆壮如狮子",
+        "en": "Bold as a lion"
+      },
+      "note": {
+        "zh": "良心清洁的人不需要逃跑。",
+        "en": "A clear conscience needs no flight."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13
+      ],
+      "title": {
+        "zh": "认罪离弃",
+        "en": "Confess and forsake"
+      },
+      "note": {
+        "zh": "全章中心：遮掩不亨通，承认离弃蒙怜恤。",
+        "en": "The center: concealing fails; confessing and forsaking finds mercy."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16
+      ],
+      "title": {
+        "zh": "暴虐的君王",
+        "en": "The oppressive ruler"
+      },
+      "note": {
+        "zh": "狮子与熊的比喻。",
+        "en": "The lion and bear images."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        22,
+        27
+      ],
+      "title": {
+        "zh": "财富与慷慨",
+        "en": "Wealth and generosity"
+      },
+      "note": {
+        "zh": "急速发财的危险；周济穷人的不缺乏。",
+        "en": "The danger of hasty wealth; the generous will not lack."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "胆壮",
+      "note": {
+        "zh": "「胆壮」是内心的无愧。",
+        "en": "\"Bold\" is the confidence of a clear conscience."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "律法",
+      "note": {
+        "zh": "torah，意为「教导」。",
+        "en": "torah means \"instruction.\""
+      }
+    },
+    {
+      "verse": 13,
+      "word": "遮掩",
+      "note": {
+        "zh": "「遮掩」是隐瞒罪过。",
+        "en": "\"Conceal\" is hiding sin."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "熊",
+      "note": {
+        "zh": "「熊」与「狮子」都是暴力的象征。",
+        "en": "\"Bear\" and \"lion\" symbolize violence."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "佯为不见",
+      "note": {
+        "zh": "「佯为不见」是假装没看见穷人的需要。",
+        "en": "\"Hides his eyes\" is pretending not to see need."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "诚实地想一件你一直「遮掩」的事。今天向神说出来，并告诉一位可信的人，同时决定一个具体的「离弃」。",
+    "en": "Think of something you've been concealing. Tell God today and tell one trusted person, and decide one concrete step to forsake it."
+  }
+}

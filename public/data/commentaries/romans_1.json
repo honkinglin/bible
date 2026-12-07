@@ -1,0 +1,249 @@
+{
+  "bookId": "romans",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "罗马书 第 1 章：福音是神的大能",
+    "en": "Romans 1: The Gospel Is the Power of God"
+  },
+  "subtitle": {
+    "zh": "我不以福音为耻；这福音本是神的大能，要救一切相信的。",
+    "en": "I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "保罗写信给他还没去过的罗马教会。他先介绍自己是耶稣基督的仆人、奉召的使徒，福音是神借先知应许的，论到他儿子耶稣基督：按肉体是大卫的后裔，按圣善的灵因从死里复活，以大能显明是神的儿子（1–7）。接着是感谢和他想去罗马的心愿（8–15）。第 16–17 节是全书的主题：福音是神的大能，神的义在福音上显明，「义人必因信得生」。第 18–32 节转到人的问题：神的忿怒显明在一切不虔不义的人身上；人本可从受造之物认识神，却不尊他为神、变为拜偶像，于是神「任凭」他们。",
+    "en": "Paul writes to a church in Rome he has not yet visited. He introduces himself as a servant of Christ Jesus, called as apostle, and the gospel promised through the prophets concerning His Son, descended from David according to the flesh and declared Son of God in power by the resurrection (1–7). Then thanks and his desire to visit (8–15). Verses 16–17 state the letter's theme: the gospel is the power of God, the righteousness of God is revealed in it, \"the righteous shall live by faith.\" Verses 18–32 turn to the human problem: God's wrath is revealed against ungodliness; people could know God from creation but refused to honor Him and turned to idols, so God \"gave them up.\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 4 节「因从死里复活，显明是神的儿子」是说耶稣复活后才成为神的儿子吗？",
+        "en": "Does verse 4 mean Jesus became God's Son at the resurrection?"
+      },
+      "answer": {
+        "zh": "多数解经家不这样读。「显明」（horizo，也可译「立」「宣告」）强调的是：复活公开宣告并确认他本来就是神的儿子，并以大能显明他的身份。第 3 节说他「按肉体」是大卫的后裔，第 4 节「按圣善的灵」说明他的另一层身份，两节合在一起说明耶稣的两个层面。早期教会曾因类似经文讨论基督的位格，所以读者可以参考教会的历史讨论。",
+        "en": "Most interpreters do not read it so. \"Declared\" (horizo, also \"appointed\" or \"designated\") stresses that the resurrection publicly confirms what He already was, Son of God in power. Verse 3 says He is David's descendant \"according to the flesh,\" verse 4 \"according to the Spirit of holiness,\" together showing two aspects. The early church discussed Christ's person from such texts, so the historical debate can help."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「神的义」是什么意思？",
+        "en": "What is \"the righteousness of God\"?"
+      },
+      "answer": {
+        "zh": "这是罗马书最关键、也最有争论的词语之一。主要的理解有：神赐给人的义（称义的地位），神自己的公义（他的信实与拯救的作为），或两者兼有。第 17 节的「本于信，以至于信」也有不同读法：从神的信实到人的信、从信心的开始到成长、或是单单强调以信为凭。哈巴谷书 2:4 的引用说明义人靠信得生。读者可以参考不同的注释，并在后面第 3–4 章继续看这个词。",
+        "en": "One of the most crucial and debated terms in Romans. Main understandings: the righteousness God gives (a status of justification), God's own righteousness (His faithfulness and saving action), or both. \"From faith to faith\" in verse 17 is also read differently: from God's faithfulness to human faith, from beginning to growth in faith, or simply emphasizing faith alone. The Habakkuk 2:4 quotation says the righteous live by faith. Chapters 3–4 return to this term."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "人真的能从受造之物认识神吗？",
+        "en": "Can people really know God from creation?"
+      },
+      "answer": {
+        "zh": "第 19–20 节说神的永能和神性借着所造之物「明明可知」，使人无可推诿。这就是后来所称的「普遍启示」或「自然启示」（也见诗篇 19:1–4）。保罗的重点不是说人可以靠自然得救，而是说人没有任何借口。不同教会对自然启示的范围和作用，有不同看法。",
+        "en": "Verses 19–20 say God's eternal power and divine nature are \"clearly perceived\" in what has been made, leaving no excuse. This is called general or natural revelation (also Psalm 19:1–4). Paul's point is not that nature saves but that people are without excuse. Churches differ on its extent and function."
+      },
+      "relatedVerses": [
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「神任凭他们」是什么意思？",
+        "en": "What does \"God gave them up\" mean?"
+      },
+      "answer": {
+        "zh": "这个短语在 24、26、28 节出现三次。大多数解经家认为：「任凭」是神的审判方式，就是让人沿着自己所选择的路走下去，承担其结果，而不是神主动使人变坏。这与第 18 节的忿怒相关：神的忿怒包括放手让罪的后果发生。",
+        "en": "The phrase occurs three times (24, 26, 28). Most interpreters take it as God's mode of judgment: letting people follow their chosen path and bear the consequences, not actively making them worse, connected to the wrath of verse 18: part of God's wrath is allowing sin's results."
+      },
+      "relatedVerses": [
+        24,
+        26,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 26–27 节怎样理解？",
+        "en": "How are verses 26–27 understood?"
+      },
+      "answer": {
+        "zh": "这两节是现代最有争议的经文之一。主要读法有：一，传统的读法，认为是对同性性行为的否定，视为「违反本性」；二，认为保罗说的是古代罗马世界中与拜偶像、纵欲和剥削（如娈童制度）相关的做法，而不是现代意义上的忠诚同性关系；三，认为保罗引用「本性」是依循当时的文化观念。基督徒对此有不同解经立场，也有不同的牧养方式。读者要注意，整段（18–32）的修辞功能是描述人类普遍的失败，为第 2 章「你这论断人的」铺路，所以不适合被单独抽出来使用。建议结合上下文，并参考不同传统的注释。",
+        "en": "Among the most contested texts today. Main readings: one, the traditional view that it condemns same-sex sexual acts as \"contrary to nature\"; two, that Paul describes practices tied to idolatry, excess and exploitation in the Roman world (for example pederasty), not committed same-sex relationships in the modern sense; three, that Paul's appeal to \"nature\" follows contemporary cultural ideas. Christians differ in exegesis and pastoral practice. Note the passage (18–32) functions rhetorically to portray universal human failure, paving the way for chapter 2's \"you who judge,\" so it should not be lifted out alone. Read it in context with commentaries from various traditions."
+      },
+      "relatedVerses": [
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "福音的内容",
+        "en": "The gospel's content"
+      },
+      "note": {
+        "zh": "论到神的儿子，大卫的后裔，因复活显明。",
+        "en": "About God's Son, David's descendant, declared by resurrection."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        16,
+        17
+      ],
+      "title": {
+        "zh": "全书主题",
+        "en": "The letter's theme"
+      },
+      "note": {
+        "zh": "福音是神的大能；义人必因信得生。",
+        "en": "The gospel is God's power; the righteous live by faith."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "无可推诿",
+        "en": "Without excuse"
+      },
+      "note": {
+        "zh": "人虽知道神，却不尊他为神。",
+        "en": "People knew God but did not honor Him."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        26,
+        28
+      ],
+      "title": {
+        "zh": "任凭",
+        "en": "Given over"
+      },
+      "note": {
+        "zh": "神任凭人承担自己选择的结果。",
+        "en": "God lets people bear their choices' results."
+      },
+      "badge": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "仆人",
+      "note": {
+        "zh": "「仆人」（doulos）原意是奴仆，保罗以此自称。",
+        "en": "\"Servant\" (doulos) literally means slave, Paul's self-description."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "显明",
+      "note": {
+        "zh": "horizo，可译「显明」「宣告」「立」。",
+        "en": "horizo: \"declared,\" \"appointed.\""
+      }
+    },
+    {
+      "verse": 16,
+      "word": "不以为耻",
+      "note": {
+        "zh": "「不以福音为耻」暗示在罗马这样的权力中心，福音显得软弱而有被轻视的风险。",
+        "en": "\"Not ashamed\" implies the gospel could seem weak and despised in power-centered Rome."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "神的义",
+      "note": {
+        "zh": "「神的义」有几种读法，是罗马书的关键词。",
+        "en": "\"Righteousness of God\" has several readings, a key term in Romans."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "忿怒",
+      "note": {
+        "zh": "「忿怒」是神对罪的公义反应。",
+        "en": "\"Wrath\" is God's just reaction to sin."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你是否有时对福音「感到难为情」？今天对一个人用一句话诚实地说出你信什么，不要退缩，也不要论断。",
+    "en": "Do you sometimes feel embarrassed by the gospel? Today say in one sentence what you believe to someone, without retreating or judging."
+  }
+}
