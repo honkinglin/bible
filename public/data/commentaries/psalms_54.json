@@ -1,0 +1,193 @@
+{
+  "bookId": "psalms",
+  "chapter": 54,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 54 篇：神是帮助我的",
+    "en": "Psalm 54: God Is My Helper"
+  },
+  "subtitle": {
+    "zh": "西弗人告密，大卫在逃亡中短短的祷告：求你以你的名救我。",
+    "en": "The Ziphites inform on him, and David prays briefly on the run: save me by your name."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "标题说这是西弗人来对扫罗说「大卫岂不是在我们那里藏身吗？」之后，大卫所作（参撒母耳记上 23:19 与 26:1）。诗人开口就求：神啊，求你以你的名救我，凭你的大能为我伸冤。他求神听他的祷告，因为外人起来攻击他，强暴人寻索他的命，他们眼中没有神。接着他的语气一变：神是帮助我的，是扶持我命的。他要报应仇敌，并要把甘心祭献给神，称赞神的名。结尾他说：神从一切急难中救出我，我的眼睛也看见我仇敌遭报。",
+    "en": "The heading says David wrote this when the Ziphites came and told Saul, \"Is not David hiding among us?\" (compare 1 Samuel 23:19 and 26:1). The psalmist begins: save me, O God, by your name, and vindicate me by your might. He asks God to hear, for strangers have risen against him and ruthless men seek his life; they do not set God before themselves. Then the tone turns: behold, God is my helper; the Lord is the upholder of my life. He will repay his enemies, and the psalmist will sacrifice freely to God and give thanks to his name. He ends: God has delivered me from every trouble, and my eye has looked in triumph on my enemies."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗为什么这么短？",
+        "en": "Why is this psalm so short?"
+      },
+      "answer": {
+        "zh": "诗篇 54 篇只有七节，是一首简短、直接的祷告。大卫在逃亡中，没有时间写长诗，他的祷告是急迫的、不修饰的。短祷告也提醒我们，祷告不需要冗长，重要的是向神真实地开口。",
+        "en": "Psalm 54 has only seven verses, a short, direct prayer. On the run David had no time for a long poem; his prayer is urgent and unadorned. Short prayers remind us prayer need not be long; what matters is speaking truly to God."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「以你的名救我」是什么意思？",
+        "en": "What does \"save me by your name\" mean?"
+      },
+      "answer": {
+        "zh": "在圣经中，神的「名」代表他的品格与权能。「以你的名救我」意思是：凭你是谁、凭你的信实与大能救我。第 6 节「这名本为美好」，诗人也在称赞这个名。",
+        "en": "In Scripture God's \"name\" stands for his character and power. \"Save me by your name\" means save me by who you are, by your faithfulness and might. In verse 6 the psalmist also praises the name as good."
+      },
+      "relatedVerses": [
+        1,
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "西弗人为什么向扫罗告密？",
+        "en": "Why did the Ziphites inform on David?"
+      },
+      "answer": {
+        "zh": "西弗人住在犹大旷野，大卫在那一带躲避扫罗。撒母耳记上 23:19 与 26:1 记载他们两次向扫罗告发大卫的下落。他们是大卫的同族犹大支派，这使得这个背叛格外令人难过。经文没有说明他们的动机，可能是怕被扫罗报复，也可能是想讨好王。",
+        "en": "The Ziphites lived in the wilderness of Judah where David hid from Saul. 1 Samuel 23:19 and 26:1 record them twice informing on his whereabouts. They were of David's own tribe, Judah, making the betrayal especially sad. The text does not give their motives; they may have feared Saul's retaliation or sought the king's favor."
+      },
+      "relatedVerses": [
+        1,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「甘心祭」是什么？",
+        "en": "What is a \"freewill offering\"?"
+      },
+      "answer": {
+        "zh": "甘心祭（利未记 7:16、22:18）是出于自愿、不是被要求而献的祭，表示感谢或喜悦。诗人说他要献上甘心祭，意思是：他对神的感谢，不是出于勉强，而是出于真心。",
+        "en": "A freewill offering (Leviticus 7:16, 22:18) is given voluntarily, not required, expressing thanks or joy. The psalmist says he will offer one, meaning his thanks to God is not grudging but heartfelt."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "神啊，求你以你的名救我",
+        "en": "Save me, O God, by your name"
+      },
+      "note": {
+        "zh": "一句话的祷告。",
+        "en": "A prayer in one sentence."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "神是帮助我的",
+        "en": "God is my helper"
+      },
+      "note": {
+        "zh": "转折点，从求到宣告。",
+        "en": "The turn from asking to declaring."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "他从一切的急难中把我救出来",
+        "en": "He has delivered me from every trouble"
+      },
+      "note": {
+        "zh": "带着确信的结语。",
+        "en": "A conclusion of assurance."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "西弗人",
+      "note": {
+        "zh": "犹大旷野的居民。",
+        "en": "Inhabitants of the wilderness of Judah."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "外人",
+      "note": {
+        "zh": "可能指西弗人，也可能指敌人。",
+        "en": "Possibly the Ziphites or simply enemies."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "扶持",
+      "note": {
+        "zh": "原文有「支撑」的意思。",
+        "en": "The Hebrew means to sustain."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "甘心祭",
+      "note": {
+        "zh": "出于自愿的祭。",
+        "en": "A voluntary offering."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天如果你只有十秒钟祷告，用第 1 节：神啊，求你以你的名救我。这就够了。",
+    "en": "If you have only ten seconds to pray today, use verse 1: save me, O God, by your name. That is enough."
+  }
+}

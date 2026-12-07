@@ -1,0 +1,193 @@
+{
+  "bookId": "psalms",
+  "chapter": 53,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 53 篇：愚顽人",
+    "en": "Psalm 53: The Fool"
+  },
+  "subtitle": {
+    "zh": "与诗篇 14 篇几乎相同，神的名称与第 5 节有所不同。",
+    "en": "Nearly identical to Psalm 14, with differences in the divine name and verse 5."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这首诗开头与诗篇 14 篇几乎一样：愚顽人心里说「没有神」，他们都是邪恶，没有一个人行善。神从天上垂看世人，要看有没有明白的、寻求他的。结果是人人都退后，一同变为污秽，连一个行善的也没有。这些作孽的人吞吃神的百姓如同吃饭，并不求告神。不同在第 5 节：他们在无可惧怕之处就大大害怕，因为神把那安营攻击你之人的骨头散开了，神弃绝了他们。最后：但愿以色列的救恩从锡安而出。",
+    "en": "The psalm begins nearly like Psalm 14: the fool says in his heart, \"There is no God\"; they are corrupt and none does good. God looks down from heaven to see if any understand and seek him. All have fallen away, become corrupt together; there is none who does good, not even one. These evildoers devour God's people as they eat bread and do not call upon God. The difference is in verse 5: they are in great terror where there is no terror, for God scattered the bones of him who encamped against you; you put them to shame, for God rejected them. It ends: oh that salvation for Israel would come out of Zion!"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么有两首几乎相同的诗？",
+        "en": "Why are there two nearly identical psalms?"
+      },
+      "answer": {
+        "zh": "诗篇 14 与 53 的内容大体相同。主要差别：诗篇 14 用「耶和华」，诗篇 53 用「神」（Elohim）；诗篇 53 的第 5 节与诗篇 14:5-6 文字不同。学者推测这是诗篇编辑的结果：第二卷（42-72 篇）的编者倾向于用「神」这个名称，因此把耶和华改成了神。这是一种常见的解释，并非所有学者都同意。",
+        "en": "Psalms 14 and 53 are largely the same. Main differences: Psalm 14 uses \"LORD\" while Psalm 53 uses \"God\" (Elohim); verse 5 of Psalm 53 differs from Psalm 14:5-6. Scholars suggest it results from editing: the editors of Book II (Psalms 42-72) preferred the name \"God,\" so changed LORD to God. This is a common explanation, though not all scholars agree."
+      },
+      "relatedVerses": [
+        1,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "保罗为什么在罗马书引用这类诗？",
+        "en": "Why does Paul quote such psalms in Romans?"
+      },
+      "answer": {
+        "zh": "罗马书 3:10-12 引用了与诗篇 14 与 53 相同的内容（「没有义人，连一个也没有」），用来说明犹太人与外邦人都在罪的权势之下。因为两首诗内容相同，这里不分哪一首。详细的讨论可见诗篇 14 篇的解读。",
+        "en": "Romans 3:10-12 quotes the same content as Psalms 14 and 53 (\"None is righteous, no, not one\") to show Jews and Gentiles alike are under sin's power. Since the two psalms are the same, it does not matter which. See the discussion at Psalm 14."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 5 节有什么特别？",
+        "en": "What is special about verse 5?"
+      },
+      "answer": {
+        "zh": "诗篇 53:5 描述作恶之人「在无可惧怕之处就大大害怕」，因为神把攻击者的骨头散开了。这一句与诗篇 14:5 不同，有的解经家认为它可能与一场具体的军事胜利有关，但经文没有说明。无论如何，这里的重点是神对欺压他子民的人的审判。",
+        "en": "Psalm 53:5 says evildoers are \"in great terror, where there was no terror,\" because God scattered the attackers' bones. It differs from Psalm 14:5; some interpreters think it may relate to a specific military victory, but the text does not say. The emphasis is God's judgment on those who oppress his people."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "什么是「麻哈拉」？",
+        "en": "What is \"Mahalath\"?"
+      },
+      "answer": {
+        "zh": "标题中的「麻哈拉」（Mahalath）含义不明，可能是一个曲调名或乐器，诗篇 88 篇也有。我们不能确定。",
+        "en": "\"Mahalath\" in the heading is of unclear meaning, perhaps a tune or instrument, and also appears in Psalm 88. We cannot be sure."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "愚顽人心里说：没有神",
+        "en": "The fool says in his heart: no God"
+      },
+      "note": {
+        "zh": "参见诗篇 14 篇。",
+        "en": "See Psalm 14."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "神弃绝了他们",
+        "en": "God rejected them"
+      },
+      "note": {
+        "zh": "与诗篇 14 篇不同的一节。",
+        "en": "A verse that differs from Psalm 14."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "以色列的救恩从锡安而出",
+        "en": "Salvation for Israel out of Zion"
+      },
+      "note": {
+        "zh": "结尾的盼望。",
+        "en": "The closing hope."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "麻哈拉",
+      "note": {
+        "zh": "原文 Mahalath，含义不明。",
+        "en": "Hebrew Mahalath, unclear."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "训诲诗",
+      "note": {
+        "zh": "原文 maskil。",
+        "en": "Hebrew maskil."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "吞吃",
+      "note": {
+        "zh": "形容欺压的残酷。",
+        "en": "Picturing cruel oppression."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "救回被掳",
+      "note": {
+        "zh": "也可译作「恢复他们的境况」。",
+        "en": "Can also be rendered \"restores their fortunes.\""
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "两首几乎相同的诗被保存下来，也许说明这个信息值得我们读两遍。回头读一遍诗篇 14 篇，对照其中的差别。",
+    "en": "Two nearly identical psalms were preserved, perhaps because the message deserves two readings. Go back and read Psalm 14 and compare the differences."
+  }
+}

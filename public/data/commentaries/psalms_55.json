@@ -1,0 +1,196 @@
+{
+  "bookId": "psalms",
+  "chapter": 55,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 55 篇：但愿我有翅膀像鸽子",
+    "en": "Psalm 55: Oh That I Had Wings Like a Dove"
+  },
+  "subtitle": {
+    "zh": "最痛的不是仇敌，是知己的朋友背约；诗人说：把你的重担卸给耶和华。",
+    "en": "The deepest pain is not an enemy but a close friend who broke covenant; the psalmist says: cast your burden on the LORD."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "诗人求神留心听他的祷告。他心里疼痛，恐惧战兢，说：但愿我有翅膀像鸽子，我就飞去，得享安息，逃到旷野。他求神变乱敌人的舌头，因为他在城中见到强暴、争竞、欺压、诡诈。然后他说出最痛的：原来不是仇敌辱骂我，若是仇敌还可忍耐，不料是你；你原与我平等，是我知己的朋友，我们曾一同在神的殿中同行。他的口如奶油光滑，他的话比油柔和，其实是拔出来的刀。诗人说：至于我，我要求告神，早晨、晌午、晚上哀声悲叹，他必听。结尾：你要把你的重担卸给耶和华，他必抚养你，他永不叫义人动摇。",
+    "en": "The psalmist asks God to hear his prayer. His heart is in anguish; fear and trembling come upon him. He says: \"Oh that I had wings like a dove! I would fly away and be at rest; I would wander far away and lodge in the wilderness.\" He asks God to confuse the tongues of his enemies, for he sees violence, strife, oppression and deceit in the city. Then he voices the deepest pain: it is not an enemy who taunts me, for I could bear that; it is you, my equal, my companion, my familiar friend; we walked in the house of God together. His speech was smoother than butter, yet war was in his heart; his words were softer than oil, yet drawn swords. The psalmist says: as for me, I call to God; evening, morning and noon I complain and moan, and he hears. He ends: cast your burden on the LORD, and he will sustain you; he will never permit the righteous to be moved."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「知己的朋友」是谁？",
+        "en": "Who is the \"familiar friend\"?"
+      },
+      "answer": {
+        "zh": "经文没有说名字。有解经家联想到亚希多弗，他是大卫的谋士，后来背叛并加入押沙龙的叛乱（撒母耳记下 15-17 章），但诗中并没有明说。基督徒读者也常把这种被亲近之人背叛的经历，与耶稣被犹大出卖相联系，不过新约并没有明确地引用这首诗。",
+        "en": "The text does not name him. Some interpreters think of Ahithophel, David's counselor who betrayed him and joined Absalom's rebellion (2 Samuel 15-17), though the psalm does not say. Christian readers also often link this kind of betrayal with Jesus' betrayal by Judas, though the New Testament does not explicitly quote this psalm."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「像鸽子飞去」是在逃避吗？",
+        "en": "Is \"fly away like a dove\" escapism?"
+      },
+      "answer": {
+        "zh": "诗人的愿望是真实而人性的：在重压之下，谁不想逃走？圣经没有责备这种愿望，而是把它写进祷告。接着诗人没有真的逃走，而是转向神：「至于我，我要求告神」（第 16 节）。把逃避的渴望带到神面前，是诗篇常给的出路。",
+        "en": "The wish is real and human: under heavy pressure who does not want to flee? Scripture does not rebuke it but writes it into prayer. The psalmist then does not actually flee but turns to God: \"But I call to God\" (verse 16). Bringing the longing to escape before God is a way the Psalms often offer."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「变乱他们的舌头」是什么典故？",
+        "en": "What is the allusion in \"confuse their tongues\"?"
+      },
+      "answer": {
+        "zh": "第 9 节「求你吞灭他们，变乱他们的舌头」，让人想起创世记 11 章巴别塔，神变乱人的言语，使他们不能彼此沟通。诗人求神对城里的阴谋者行同样的事：让他们的谋划无法达成。",
+        "en": "Verse 9, \"confuse their tongues,\" recalls the Tower of Babel in Genesis 11 where God confused human speech so they could not communicate. The psalmist asks God to do the same to the city's plotters: that their plans fail."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「把重担卸给耶和华」怎样应用？",
+        "en": "How do we apply \"cast your burden on the LORD\"?"
+      },
+      "answer": {
+        "zh": "第 22 节的「重担」，原文有「所赐予的、分配的」意思，可以理解为神所分配给你的一切境遇。彼得前书 5:7「你们要将一切的忧虑卸给神，因为他顾念你们」，许多解经家认为与这句相呼应。卸给神，并不是不再努力，而是承认自己不能独自背负。",
+        "en": "The \"burden\" in verse 22 means literally what has been given or allotted, i.e., whatever circumstances God has assigned. 1 Peter 5:7, \"casting all your anxieties on him, because he cares for you,\" is thought by many interpreters to echo this line. Casting on God does not mean ceasing effort but admitting we cannot carry it alone."
+      },
+      "relatedVerses": [
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "但愿我有翅膀像鸽子",
+        "en": "Oh that I had wings like a dove"
+      },
+      "note": {
+        "zh": "谁没有过想逃的时刻？",
+        "en": "Who has not wished to flee?"
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "不料是你",
+        "en": "But it is you"
+      },
+      "note": {
+        "zh": "最深的痛来自最亲近的人。",
+        "en": "The deepest pain comes from the closest."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22
+      ],
+      "title": {
+        "zh": "把你的重担卸给耶和华",
+        "en": "Cast your burden on the LORD"
+      },
+      "note": {
+        "zh": "整首诗的出口。",
+        "en": "The psalm's way out."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 6,
+      "word": "鸽子",
+      "note": {
+        "zh": "温和、可以飞远的鸟。",
+        "en": "A gentle bird able to fly far."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "变乱",
+      "note": {
+        "zh": "与巴别塔「变乱言语」同一个字。",
+        "en": "The same verb as confusing speech at Babel."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "一同在神的殿中同行",
+      "note": {
+        "zh": "他们曾一起敬拜，这使背叛更痛。",
+        "en": "They worshiped together, making the betrayal sharper."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "奶油",
+      "note": {
+        "zh": "形容话语的光滑、甜美，却是伪装。",
+        "en": "Describes smooth, sweet speech that is a disguise."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你被亲近的人伤害，别急着选边站或逃走。今天只做一件事：把这份重担，用自己的话，写在一张纸上交给神。",
+    "en": "If you have been hurt by someone close, do not rush to take sides or flee. Today do just one thing: write the burden in your own words on a page and hand it to God."
+  }
+}

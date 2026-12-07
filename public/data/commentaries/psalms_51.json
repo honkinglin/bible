@@ -1,0 +1,211 @@
+{
+  "bookId": "psalms",
+  "chapter": 51,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 51 篇：求你为我造清洁的心",
+    "en": "Psalm 51: Create in Me a Clean Heart"
+  },
+  "subtitle": {
+    "zh": "最著名的悔罪诗：大卫在拿单指出他的罪之后，不辩解，只求神按慈爱怜恤。",
+    "en": "The best-known prayer of repentance: after Nathan confronted him, David makes no excuses but asks mercy according to God's steadfast love."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "标题说这是大卫与拔示巴同室以后，先知拿单来见他，他所作的诗（事见撒母耳记下 11-12 章）。诗人直接说：神啊，求你按你的慈爱怜恤我，涂抹我的过犯，将我的罪孽洗除净尽。我知道我的过犯，我的罪常在我面前。他承认：我向你犯罪，惟独得罪了你。他说自己在罪孽里生，求神用牛膝草洁净他，使他比雪更白，使他听见欢喜快乐的声音。他求：神啊，求你为我造清洁的心，使我里面重新有正直的灵，不要从我收回你的圣灵。他应许要把神的道指教有过犯的人。他承认神要的不是祭物，乃是忧伤痛悔的心。",
+    "en": "The heading says this was written when Nathan came to David after he had gone in to Bathsheba (2 Samuel 11-12). The psalmist asks directly: have mercy on me, O God, according to your steadfast love; blot out my transgressions, wash me thoroughly from my iniquity. I know my transgressions, and my sin is ever before me. He confesses: against you, you only, have I sinned. He says he was brought forth in iniquity and asks to be cleansed with hyssop, washed whiter than snow, to hear joy and gladness. He asks: create in me a clean heart, O God, and renew a right spirit within me; take not your Holy Spirit from me. He promises to teach transgressors your ways. He recognizes God desires not sacrifice but a broken and contrite heart."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「惟独得罪了你」是说没有伤害到别人吗？",
+        "en": "Does \"against you, you only, have I sinned\" mean he did not harm others?"
+      },
+      "answer": {
+        "zh": "在这个背景下，大卫伤害了乌利亚、拔示巴，甚至整个国家。诗人当然知道这一点。这句话的重点，是罪最根本的性质：它违背了神的律法与神的信任，神才是最终的审判者。第 14 节「救我脱离流人血的罪」也说明他知道自己的罪牵涉人命。所以「惟独」是强调的说法，不是否认他对别人的伤害。",
+        "en": "In this setting David wronged Uriah, Bathsheba and the nation, and the psalmist knows it. The line stresses sin's deepest nature: it offends God's law and trust, and God is the final judge. Verse 14, \"deliver me from bloodguiltiness,\" shows he knows his sin involved a life. So \"only\" is emphatic, not a denial of harm to others."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「我是在罪孽里生的」是教导原罪吗？",
+        "en": "Does \"I was brought forth in iniquity\" teach original sin?"
+      },
+      "answer": {
+        "zh": "第 5 节说「我在母亲怀胎的时候就有了罪」。基督教传统对此有不同理解：许多教会（天主教、改革宗、路德宗）把它看作原罪教义的一处证据，与罗马书 5:12 相联；也有人认为诗人是以夸张的诗歌语言，表示他的罪性之深，从人生开始就如此，而不是在讨论教义；东方教会的传统对原罪的理解又与西方不同。读者可以参考所属教会的教导。",
+        "en": "Verse 5 says \"in sin did my mother conceive me.\" Christian traditions read this differently: many churches (Catholic, Reformed, Lutheran) see it as evidence for original sin, linked with Romans 5:12; others take it as hyperbolic poetry showing how deep his sinfulness runs from life's beginning, not a doctrinal discussion; Eastern churches understand original sin differently from the West. Readers may consult their own church's teaching."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「牛膝草」与「比雪更白」是什么意思？",
+        "en": "What do \"hyssop\" and \"whiter than snow\" mean?"
+      },
+      "answer": {
+        "zh": "牛膝草是一种枝条柔软的植物，在旧约中用来洒血或洒洁净水，如出埃及记 12:22 和利未记 14:4-6、民数记 19:18 的洁净礼。诗人求神用这个方式洁净他，意思是：他知道自己无法使自己洁净，需要神的洁净。「比雪更白」与以赛亚书 1:18「你们的罪虽像朱红，必变成雪白」相呼应。",
+        "en": "Hyssop is a plant with flexible branches used in the Old Testament for sprinkling blood or cleansing water, as in Exodus 12:22 and the purification rites of Leviticus 14:4-6 and Numbers 19:18. He asks God to cleanse him this way, meaning he cannot cleanse himself. \"Whiter than snow\" echoes Isaiah 1:18, \"though your sins are like scarlet, they shall be as white as snow.\""
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「不要从我收回你的圣灵」是旧约信徒会失去圣灵吗？",
+        "en": "Does \"take not your Holy Spirit from me\" mean Old Testament believers could lose the Spirit?"
+      },
+      "answer": {
+        "zh": "圣灵在旧约中常常是临到特定人物、赋予特定使命，扫罗就曾失去神的灵（撒母耳记上 16:14）。大卫在这里的祷告，可能是担心自己像扫罗一样被弃。基督徒对圣灵与信徒关系的理解（例如新约中圣灵住在信徒里面）有不同强调，因此这一节不宜直接套用来讨论今天信徒能否失去救恩。",
+        "en": "In the Old Testament the Spirit often came on particular people for particular tasks, and Saul lost the Spirit (1 Samuel 16:14). David's prayer may fear being cast off like Saul. Christians emphasize differently the Spirit's relation to believers in the New Testament, so this verse should not be applied directly to whether believers today can lose salvation."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "最后两节为什么谈到耶路撒冷的城墙？",
+        "en": "Why do the last two verses mention Jerusalem's walls?"
+      },
+      "answer": {
+        "zh": "第 18-19 节转向「善待锡安，建造耶路撒冷的城墙」，看起来与前面个人的悔罪不连贯。有些学者认为这是后来（例如被掳之后）编辑加上的，使个人的祷告扩展为全体民众的祷告；也有人认为这是大卫为整个国家的祷告。经文没有说明，我们保持开放。",
+        "en": "Verses 18-19 turn to \"do good to Zion; build up the walls of Jerusalem,\" which seems disconnected from the personal repentance. Some scholars think this was added later (for instance after the exile) to widen a personal prayer to the whole people; others see David praying for the nation. The text does not say, so we stay open."
+      },
+      "relatedVerses": [
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "按你的慈爱怜恤我",
+        "en": "Have mercy according to your steadfast love"
+      },
+      "note": {
+        "zh": "悔罪的根据是神的慈爱，而不是自己的好。",
+        "en": "Repentance rests on God's love, not our goodness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "为我造清洁的心",
+        "en": "Create in me a clean heart"
+      },
+      "note": {
+        "zh": "「造」是神创造的用字，改变需要神做。",
+        "en": "\"Create\" is the creation verb; change needs God to do it."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "忧伤痛悔的心，你必不轻看",
+        "en": "A broken and contrite heart you will not despise"
+      },
+      "note": {
+        "zh": "神最看重的祭。",
+        "en": "The sacrifice God values most."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "涂抹",
+      "note": {
+        "zh": "像擦掉书写的字迹。",
+        "en": "As erasing something written."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "牛膝草",
+      "note": {
+        "zh": "旧约洁净礼中使用的植物。",
+        "en": "A plant used in Old Testament cleansing rites."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "造",
+      "note": {
+        "zh": "原文 bara，在圣经中专用于神的创造。",
+        "en": "Hebrew bara, used in Scripture of God's creating."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "痛悔",
+      "note": {
+        "zh": "原文「被压碎」，指谦卑破碎的状态。",
+        "en": "Literally \"crushed,\" a humble, broken state."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果有一件事一直压在你心里，用第 1-2 节为它祷告，不要说「但是」，只说「按你的慈爱」。",
+    "en": "If something has been pressing on your heart, pray verses 1-2 over it. Don't say \"but\"; only say \"according to your steadfast love.\""
+  }
+}
