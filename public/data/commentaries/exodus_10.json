@@ -1,0 +1,235 @@
+{
+  "bookId": "exodus",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "出埃及记 第 10 章：蝗灾与黑暗",
+    "en": "Exodus 10: Locusts and Darkness"
+  },
+  "subtitle": {
+    "zh": "你在我面前不肯自卑要到几时呢？",
+    "en": "How long will you refuse to humble yourself before Me?"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "神说他使法老的心刚硬，是要显他的神迹，也要叫摩西把这些事传给子孙，使他们知道他是耶和华（1–2）。摩西警告蝗虫要吃光冰雹所剩的一切；法老的臣仆劝他：「容这些人去吧，埃及已经败坏了」（3–7）。法老召回摩西，要他们去事奉，但只准壮年男人去，摩西不同意，被撵出去（8–11）。东风刮来蝗虫，遮满地面，连一点青的也没有留下（12–15）。法老又说「我得罪了耶和华」，西风把蝗虫吹入红海，但他又硬着心（16–20）。第九灾是黑暗，埃及乌黑三天，惟有以色列人家中有亮光（21–23）。法老提出把牲畜留下，摩西说连一蹄也不留；法老赶走他：「你见我面的那日就必死」（24–29）。",
+    "en": "God says He hardened Pharaoh's heart in order to display His signs and so that Moses may tell his children and grandchildren and they may know He is the LORD (1–2). Moses warns of locusts that will eat what the hail left; Pharaoh's servants plead, \"Let the men go... Do you not yet understand that Egypt is ruined?\" (3–7). Pharaoh recalls Moses, offering to let only the men go; Moses refuses and is driven out (8–11). An east wind brings locusts that cover the land; nothing green remains (12–15). Pharaoh says, \"I have sinned,\" a west wind blows the locusts into the Red Sea, yet he hardens again (16–20). The ninth plague is darkness for three days, with light in Israel's dwellings (21–23). Pharaoh offers to keep the livestock back; Moses insists not a hoof be left; Pharaoh banishes him: \"the day you see my face you shall die\" (24–29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么要把这些事讲给子孙听？",
+        "en": "Why tell these things to children?"
+      },
+      "answer": {
+        "zh": "第 2 节说，神行这些神迹，是要让摩西「传于你儿子和你孙子的耳中」。这是出埃及记的重要主题：记念与传承。逾越节（12:26–27）、头生的赎（13:14）都包含这样的教导。信仰要靠一代一代地讲述。",
+        "en": "Verse 2 says God does these signs so Moses may \"tell your son and grandson.\" It is a key theme of Exodus: memory and transmission. The Passover (12:26–27) and redemption of the firstborn (13:14) include such teaching. Faith is passed on by telling, generation to generation."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「红海」是哪里？",
+        "en": "What is \"the Red Sea\" here?"
+      },
+      "answer": {
+        "zh": "19 节的「红海」原文是 yam suph，字面是「芦苇海」。有学者认为这指现在的红海，有学者认为指尼罗河三角洲东部的某个湖泊或沼泽（所以有「苇海」的译法），也有人认为是苏伊士湾北部。出埃及的路线有多种说法，学者没有定论。七十士译本译作「红海」，所以后来的译本沿用。",
+        "en": "\"Red Sea\" in verse 19 is yam suph, literally \"sea of reeds.\" Scholars take it as the present Red Sea, a lake or marsh in the eastern Delta (hence \"Sea of Reeds\"), or the northern Gulf of Suez. Exodus routes are debated. The Septuagint renders it \"Red Sea,\" and later versions follow."
+      },
+      "relatedVerses": [
+        19
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "黑暗之灾针对什么？",
+        "en": "What did the darkness target?"
+      },
+      "answer": {
+        "zh": "许多学者认为这是针对埃及的太阳神拉（Ra）。「摸得着的黑暗」（21）可能是一种极浓的黑暗，有人推测与埃及的沙尘暴有关，但经文强调的是超自然的程度：持续三天，且以色列人家中有光（23）。这也预示最后一灾：黑暗之后便是死亡。",
+        "en": "Many scholars see the darkness aimed at the sun god Ra. \"Darkness to be felt\" (21) may be an intense darkness; some link it to Egyptian sandstorms, but the text stresses its supernatural degree: three days, with light in Israel's homes (23). It foreshadows the last plague: darkness, then death."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "法老为什么只肯让男人去？",
+        "en": "Why does Pharaoh permit only men?"
+      },
+      "answer": {
+        "zh": "法老先说「你们这壮年人去」（11），后来允许妇孺去，但牲畜要留下（24）。他的做法是让人质留在埃及，以确保他们回来。摩西坚持「连一蹄也不留下」（26），因为「我们未到那里，还不知道用什么事奉耶和华」。这表明敬拜神要包括全家和全部所有。",
+        "en": "Pharaoh first says only the men may go (11), later women and children but not livestock (24), keeping hostages to ensure return. Moses insists \"not a hoof shall be left\" (26), because \"we do not know with what we must serve the LORD until we arrive.\" Worship includes the whole family and all one has."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "传给子孙",
+        "en": "Tell your children"
+      },
+      "note": {
+        "zh": "神迹是要代代讲述。",
+        "en": "The signs are to be told for generations."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "臣仆的劝告",
+        "en": "The servants' counsel"
+      },
+      "note": {
+        "zh": "埃及已经败坏了。",
+        "en": "Egypt is ruined."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "蝗灾",
+        "en": "Locusts"
+      },
+      "note": {
+        "zh": "遮满地面，没有留下青的。",
+        "en": "Covering the land; nothing green remained."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "摸得着的黑暗",
+        "en": "Darkness to be felt"
+      },
+      "note": {
+        "zh": "三天乌黑，以色列家中有光。",
+        "en": "Three days of darkness; light in Israel's homes."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "自卑",
+      "note": {
+        "zh": "「自卑」（anah）是谦卑。",
+        "en": "\"Humble\" (anah) is to be lowly."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "蝗虫",
+      "note": {
+        "zh": "「蝗虫」（arbeh）指蝗灾的蚱蜢。",
+        "en": "\"Locust\" (arbeh) is the plague grasshopper."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "空前",
+      "note": {
+        "zh": "「以前没有这样的」说明灾难的严重。",
+        "en": "\"Never before\" stresses the severity."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "红海",
+      "note": {
+        "zh": "「红海」（yam suph）字面是「芦苇海」。",
+        "en": "\"Red Sea\" (yam suph) literally means \"sea of reeds.\""
+      }
+    },
+    {
+      "verse": 21,
+      "word": "摸得着",
+      "note": {
+        "zh": "「摸得着的黑暗」形容极浓的黑暗。",
+        "en": "\"Darkness to be felt\" describes thick darkness."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：神的警告是不是也是怜悯？今天读 7 节臣仆的话，想一想你是否也有需要听劝的时候。",
+    "en": "Is God's warning also mercy? Read the servants' words in verse 7 and ask where you need to listen to counsel."
+  }
+}
