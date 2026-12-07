@@ -1,0 +1,271 @@
+{
+  "bookId": "numbers",
+  "chapter": 19,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 19 章：红母牛与除污秽的水",
+    "en": "Numbers 19: The Red Heifer and the Water of Purification"
+  },
+  "subtitle": {
+    "zh": "这本是除罪的。",
+    "en": "It is a sin offering."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "神命以色列人牵一只没有残疾、未曾负轭、纯红的母牛，交给祭司以利亚撒，牵到营外宰了，把血向会幕弹七次，然后焚烧；香柏木、牛膝草和朱红色线都丢在火中（1–6）。参与的人，包括祭司、烧牛的人和收灰的人，都要不洁净到晚上，洗衣洗身（7–10）。牛灰收在营外洁净之处，用来调做「除污秽的水」（9）。摸了人的死尸的，七天不洁净，要在第三天和第七天用这水洁净自己，否则「玷污了耶和华的帐幕」，要被剪除（11–13、19–20）。人死在帐棚里，其中的人和器皿都不洁净（14–18）。",
+    "en": "God commands a red heifer without blemish and never yoked, given to Eleazar, taken outside the camp and killed, its blood sprinkled toward the tent seven times, then burned; cedar, hyssop and scarlet yarn are thrown into the fire (1–6). The priest, the burner and the gatherer of the ashes are each unclean until evening and wash (7–10). The ashes are kept outside the camp in a clean place for \"the water for impurity\" (9). One touching a human corpse is unclean seven days and must be cleansed on the third and seventh days with this water, or \"he defiles the tabernacle of the LORD\" and is cut off (11–13, 19–20). Death in a tent makes those inside and open vessels unclean (14–18)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么红母牛既洁净人，又使参与者不洁净？",
+        "en": "Why does the heifer cleanse yet defile those involved?"
+      },
+      "answer": {
+        "zh": "这是一个有名的悖论：牛灰可以洁净那沾染死尸的人，但处理它的祭司、烧牛的人和收灰的人，却都要不洁净到晚上（7–10 节），洒水的人也如此（21 节）。犹太拉比传统把它看作理性无法完全解释的律例（chuqqah），所罗门智慧最高也不能透彻明白。学者对它的象征有不同的看法，但常见的是：处理死亡的事，无论为了洁净，都会沾染死亡。",
+        "en": "A famous paradox: the ashes cleanse one defiled by a corpse, yet the priest, the burner and the gatherer are unclean until evening (7–10), as is the sprinkler (21). Rabbinic tradition treats it as a statute (chuqqah) not fully explicable by reason. Scholars differ on its symbolism, but commonly: dealing with death, even for cleansing, brings contact with death."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要有这样的仪式？",
+        "en": "Why this rite?"
+      },
+      "answer": {
+        "zh": "死亡与神（生命的主）是对立的，所以摸了死尸的人不能进圣所（13 节）。这个仪式让人从死亡的污染中得洁净，回到神的同在。「除罪」（9 节 chatta't）的字眼显示它与赎罪祭有关。",
+        "en": "Death opposes God, Lord of life, so one touching a corpse may not enter the sanctuary (13). The rite lets people be cleansed from death's contamination and return to God's presence. The word chatta't (9) links it to the sin offering."
+      },
+      "relatedVerses": [
+        9,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "希伯来书怎样引用这一章？",
+        "en": "How does Hebrews use this chapter?"
+      },
+      "answer": {
+        "zh": "希伯来书 9:13–14 说：「若山羊和公牛的血，并母牛犊的灰，洒在不洁的人身上，尚且叫人成圣，身体洁净，何况基督……的血，岂不更能洗净你们的良心，除去你们的死行吗？」这是新约把旧约的洁净礼与基督的血作对比，意思是基督的血更能洁净内心。",
+        "en": "Hebrews 9:13–14: \"If the blood of goats and bulls, and the sprinkling of defiled persons with the ashes of a heifer, sanctify for the purification of the flesh, how much more will the blood of Christ… purify our conscience from dead works.\" The New Testament contrasts the Old Testament rite with Christ's blood, which cleanses the inner conscience."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么要「纯红」「未曾负轭」？",
+        "en": "Why \"red\" and \"never yoked\"?"
+      },
+      "answer": {
+        "zh": "2 节的条件：没有残疾、纯红、未曾负轭。学者对「红」的象征有不同解释：与血、与罪、与洁净的联想。「未曾负轭」表示没有被日常使用，适合神圣的用途（比较撒母耳记上 6:7）。经文没有解释红色的理由。",
+        "en": "The conditions in 2: no blemish, wholly red, never yoked. Scholars differ on red's symbolism: associations with blood, sin, cleansing. \"Never yoked\" means not used for ordinary work and fit for holy use (compare 1 Samuel 6:7). The text gives no reason for red."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这条例与 5 章把不洁的人送出营外有什么关系？",
+        "en": "How does it relate to ch. 5?"
+      },
+      "answer": {
+        "zh": "5:2 要因死尸不洁净的人出营外，这里（19 章）提供了回营的方式：用除污秽的水，第三日与第七日两次洒水。这两章互相补充：一个讲隔离，一个讲恢复。",
+        "en": "5:2 sends those unclean by a corpse outside the camp; this chapter provides the way back: water of purification sprinkled on the third and seventh days. The two chapters complement each other: one isolation, the other restoration."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "红母牛的宰杀",
+        "en": "Slaughter of the heifer"
+      },
+      "note": {
+        "zh": "营外焚烧，血弹七次。",
+        "en": "Burned outside, blood sprinkled seven times."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "洁净与不洁净",
+        "en": "Clean and unclean"
+      },
+      "note": {
+        "zh": "参与者也不洁净到晚上。",
+        "en": "Participants unclean till evening."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "摸了死尸",
+        "en": "Touching the dead"
+      },
+      "note": {
+        "zh": "七天不洁，第三、第七日洒水。",
+        "en": "Seven days; sprinkle on days three and seven."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "title": {
+        "zh": "不洁净自己的后果",
+        "en": "Neglecting purification"
+      },
+      "note": {
+        "zh": "必从会中剪除。",
+        "en": "Cut off from the assembly."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "律例",
+      "note": {
+        "zh": "「律例」（chuqqah）是不必全懂的定例。",
+        "en": "\"Statute\" (chuqqah) need not be fully understood."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "纯红",
+      "note": {
+        "zh": "「红」（adumah）也与「地」（adamah）相近。",
+        "en": "\"Red\" (adumah) sounds like \"ground\" (adamah)."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "除罪",
+      "note": {
+        "zh": "「除罪」（chatta't）也是赎罪祭的词。",
+        "en": "\"Sin offering\" (chatta't) is also the offering's name."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "除污秽的水",
+      "note": {
+        "zh": "「除污秽的水」（mei niddah）是洁净用的水。",
+        "en": "\"Water of impurity\" (mei niddah) is cleansing water."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "牛膝草",
+      "note": {
+        "zh": "「牛膝草」（ezov）用于洒水。",
+        "en": "\"Hyssop\" (ezov) is used for sprinkling."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：接触了「死亡」的东西（哀伤、罪、损失），你怎样回到神面前？今天对神说出一件让你沉重的事，求他洁净你的心。",
+    "en": "After contact with \"death\" (grief, sin, loss), how do you return to God? Tell Him today one heavy thing and ask Him to cleanse your heart."
+  }
+}

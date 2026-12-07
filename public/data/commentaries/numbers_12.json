@@ -1,0 +1,254 @@
+{
+  "bookId": "numbers",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 12 章：米利暗和亚伦的毁谤",
+    "en": "Numbers 12: Miriam and Aaron Speak Against Moses"
+  },
+  "subtitle": {
+    "zh": "摩西为人极其谦和，胜过世上的众人。",
+    "en": "Now the man Moses was very meek, more than all people."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "摩西娶了古实女子，米利暗和亚伦因此毁谤他，又说：「难道耶和华单与摩西说话，不也与我们说话吗？」（1–2）。经文插入一句：「摩西为人极其谦和，胜过世上的众人」（3）。神突然召三人到会幕，在云柱中降临，说：若有先知，我在异象与梦中向他显现；惟独摩西，我「与他面对面说话，乃是明说，不用谜语」（4–8）。神发怒而去，米利暗长了大麻风，雪那样白（9–10）。亚伦求摩西，摩西哀求神医治她（11–13）。神说她要在营外关锁七天，百姓等到她回来才起行（14–16）。",
+    "en": "Moses has married a Cushite woman, and Miriam and Aaron speak against him, saying, \"Has the LORD indeed spoken only through Moses? Has he not spoken through us also?\" (1–2). The text inserts, \"Now the man Moses was very meek, more than all people\" (3). God suddenly summons the three to the tent and descends in the pillar of cloud: to a prophet He makes Himself known in visions and dreams, but with Moses \"I speak mouth to mouth, clearly, and not in riddles\" (4–8). God's anger burns and Miriam is leprous, white as snow (9–10). Aaron pleads with Moses, who cries to God to heal her (11–13). She is shut outside the camp seven days, and the people do not move on until she returns (14–16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「古实女子」是谁？",
+        "en": "Who is the Cushite woman?"
+      },
+      "answer": {
+        "zh": "1 节没有说明这女子是谁。有两种主要看法：（1）指摩西早年娶的西坡拉（出 2:21），而西坡拉是米甸人，「古实」在这里可能是对米甸地区的称呼（哈巴谷书 3:7 把古实与米甸并提）；（2）指另一位摩西后来娶的、来自埃塞俄比亚或努比亚的非洲女子。经文没有交代，学者没有定论。重点是米利暗和亚伦的动机：他们借这件事攻击摩西的权柄（2 节）。",
+        "en": "Verse 1 does not identify her. Two main views: (1) Zipporah (Exodus 2:21), a Midianite, with \"Cush\" here a term for the Midian region (Habakkuk 3:7 pairs Cushan with Midian); (2) another wife, an African woman from Ethiopia or Nubia, married later. The text does not say and scholars have no consensus. The point is their motive: they use it to attack Moses' authority (2)."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么只有米利暗长了大麻风？",
+        "en": "Why only Miriam stricken?"
+      },
+      "answer": {
+        "zh": "经文说神向他们二人发怒（9 节），但只有米利暗长了大麻风。学者的推测有：米利暗是带头的（1 节动词是阴性单数「说」）；也有人认为亚伦作为大祭司，若同样不洁，就无法为她代求。经文没有解释。亚伦的认罪（11 节）与米利暗被关锁七天，都显示神的审判带着怜悯。",
+        "en": "The text says God's anger was against both (9) yet only Miriam is stricken. Suggestions: she led, since the verb \"spoke\" in 1 is feminine singular; or Aaron as high priest, if equally unclean, could not intercede. The text does not explain. Aaron's confession (11) and her seven days outside show judgment tempered with mercy."
+      },
+      "relatedVerses": [
+        1,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「摩西为人极其谦和」这句话怎样理解？",
+        "en": "How to read \"Moses was very meek\"?"
+      },
+      "answer": {
+        "zh": "3 节是一句插入语，句子由第三人称写成。这句话常被用来讨论摩西是否亲自写了五经。传统认为摩西是作者，他谦和到愿意自己如此写；也有人认为这是后来编者所加。这里的「谦和」（anav）不是软弱，而是不为自己辩护，依靠神。摩西在这件事上没有为自己分辩，是神亲自为他出面。",
+        "en": "Verse 3 is a parenthetical in the third person, often raised in discussing Mosaic authorship. Tradition holds Moses wrote it, meek enough to say so; others see a later editor's addition. \"Meek\" (anav) is not weakness but not defending oneself and relying on God. Moses does not argue his case; God Himself steps in."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「面对面」与「异象」有什么不同？",
+        "en": "How does \"mouth to mouth\" differ from visions?"
+      },
+      "answer": {
+        "zh": "6–8 节神说对一般先知，他在异象与梦中说话，有谜语的性质；对摩西则是「面对面……明说」，且他「必见我的形象」。申命记 34:10 说以后再没有先知像摩西。出埃及记 33:11 同样说神「面对面」与摩西说话，但 33:20 又说没有人能见神的面而活，学者通常解释为：「面对面」是亲密直接，不等于看见神的全部本体。",
+        "en": "In 6–8 God says to a prophet He speaks in visions and dreams, with riddle-like quality; with Moses it is \"mouth to mouth, clearly,\" and he \"beholds the form of the LORD.\" Deuteronomy 34:10 says no prophet arose like Moses. Exodus 33:11 also says \"face to face,\" yet 33:20 says no one can see God's face and live; scholars usually take \"face to face\" as intimate and direct, not seeing God's full being."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "百姓为什么等米利暗？",
+        "en": "Why do the people wait for Miriam?"
+      },
+      "answer": {
+        "zh": "15 节说百姓没有行路，直等到把米利暗领进来。她虽被审判，仍受到团体的尊重与等候。这呼应她在出埃及记 15:20–21 带领妇女赞美的地位，也如弥迦书 6:4 把米利暗与摩西、亚伦并称，说神差遣她们作百姓的领袖。",
+        "en": "Verse 15 says the people did not move until Miriam was brought in. Though judged, she is respected and awaited by the community. It echoes her role leading the women's praise in Exodus 15:20–21, and Micah 6:4 names her with Moses and Aaron as leaders God sent."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "毁谤摩西",
+        "en": "Speaking against Moses"
+      },
+      "note": {
+        "zh": "古实女子与权柄。",
+        "en": "The Cushite wife and authority."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "神的回答",
+        "en": "God's answer"
+      },
+      "note": {
+        "zh": "面对面，明说。",
+        "en": "Mouth to mouth, clearly."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "米利暗长了大麻风",
+        "en": "Miriam's leprosy"
+      },
+      "note": {
+        "zh": "雪那样白。",
+        "en": "White as snow."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "摩西代求与关锁七天",
+        "en": "Moses intercedes; seven days"
+      },
+      "note": {
+        "zh": "百姓等她回来。",
+        "en": "The people wait for her."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "古实",
+      "note": {
+        "zh": "「古实」（Kushit）指非洲南部或阿拉伯地区。",
+        "en": "\"Cushite\" (Kushit) denotes Nubia or an Arabian region."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "谦和",
+      "note": {
+        "zh": "「谦和」（anav）是谦卑、仰望神。",
+        "en": "\"Meek\" (anav) is humble, depending on God."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "尽忠",
+      "note": {
+        "zh": "「尽忠」指对神的家的信实管理。",
+        "en": "\"Faithful\" means trustworthy management of God's house."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "面对面",
+      "note": {
+        "zh": "「面对面」（peh el peh）字面是「口对口」。",
+        "en": "\"Face to face\" (peh el peh) is literally \"mouth to mouth.\""
+      }
+    },
+    {
+      "verse": 13,
+      "word": "医治",
+      "note": {
+        "zh": "「求你医治她」是最简短的祷告之一。",
+        "en": "\"Heal her\" is among the shortest prayers."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你有没有因为嫉妒，说过身边领袖的闲话？今天为一位领袖说一句祝福的话，取代批评。",
+    "en": "Have you spoken ill of a leader out of jealousy? Say a word of blessing today for one leader instead of criticism."
+  }
+}
