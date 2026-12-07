@@ -1,0 +1,245 @@
+{
+  "bookId": "proverbs",
+  "chapter": 16,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 16 章：人心筹算，耶和华指引",
+    "en": "Proverbs 16: The Heart Plans, the LORD Directs"
+  },
+  "subtitle": {
+    "zh": "人心筹算自己的道路，惟耶和华指引他的脚步。",
+    "en": "The heart of man plans his way, but the LORD establishes his steps."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章围绕「人的计划与神的主权」展开。开头几节反复说：心中的谋算在乎人，舌头的应对由于耶和华（1）；你所做的要交托耶和华，你所谋的就必成立（3）；人心筹算自己的道路，惟耶和华指引他的脚步（9）。中间是一组关于君王的格言（10–15），后面有许多著名的句子：得智慧胜似得金子（16）、骄傲在败坏以先（18）、良言如同蜂房（24）、不轻易发怒的胜过勇士，治服己心的强如取城（32）、签放在怀里，定事由耶和华（33）。",
+    "en": "Human planning and divine sovereignty. Early sayings: the plans of the heart belong to man, but the answer of the tongue is from the LORD (1); commit your work to the LORD and your plans will be established (3); the heart plans its way but the LORD directs the steps (9). A group on kings follows (10–15), then famous lines: getting wisdom is better than gold (16), pride goes before destruction (18), pleasant words are a honeycomb (24), the slow to anger is better than the mighty and he who rules his spirit than he who takes a city (32), the lot is cast into the lap but its decision is from the LORD (33)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "人有计划，神又指引，人还有自由吗？",
+        "en": "If God directs, are human plans meaningless?"
+      },
+      "answer": {
+        "zh": "箴言同时说两件事：人要筹算、预备（也见 6:6–8；21:5），神又掌管结果（16:9；19:21；21:30–31）。它不试图解释两者怎样并存，只是要人勤勉地计划，并谦卑地承认最终的结果不在自己手中。基督徒对神的主权与人的责任有不同的神学说明，但这段经文的实用结论是：计划，并交托（3）。",
+        "en": "Proverbs says both: people should plan and prepare (also 6:6–8; 21:5), and God governs the outcome (16:9; 19:21; 21:30–31). It does not explain how they fit but asks us to plan diligently and acknowledge humbly that results are not ours. Christians explain sovereignty and responsibility differently; the practical conclusion is: plan, and commit it to the LORD (3)."
+      },
+      "relatedVerses": [
+        1,
+        3,
+        9
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 4 节「恶人也为祸患的日子所造」是什么意思？",
+        "en": "What does verse 4 mean about the wicked being made for the day of evil?"
+      },
+      "answer": {
+        "zh": "这一节难读，有几种读法：一，神使万物各适其用，包括恶人也在他的审判计划中有位置；二，原文「所造」也可译「安排」，意思是神使恶人的恶行终必带来祸患；三，强调神的主权而不是预定个人的命运。这节不应被读成「神造人让他们作恶」，因为圣经别处清楚说人要为自己的罪负责，神也不喜悦恶人灭亡（以西结书 18:23）。",
+        "en": "A hard verse with several readings: one, God makes everything fit His purposes, even the wicked within His judgment; two, the Hebrew \"made\" can mean \"arranged,\" so the wicked's evil ends in calamity under God's rule; three, it stresses sovereignty rather than predetermining individuals. It should not be read as God creating people to do evil, since Scripture holds people responsible and says God takes no pleasure in the wicked's death (Ezekiel 18:23)."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「签放在怀里」是什么意思？",
+        "en": "What is the lot \"cast into the lap\"?"
+      },
+      "answer": {
+        "zh": "古代以色列有时用掣签来作决定（利未记 16:8；约书亚记 18:6；使徒行传 1:26）。这节的重点不是教人用掣签，而是说：看似偶然的事，最终也在神的掌管下。这与 18:18 有关，掣签可以止息争竞。",
+        "en": "Ancient Israel sometimes used lots for decisions (Leviticus 16:8; Joshua 18:6; Acts 1:26). The point is not to recommend lots but that even seemingly chance events are under God's rule. It relates to 18:18, where lots can settle disputes."
+      },
+      "relatedVerses": [
+        33
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「驾驭己心胜过取城」是什么意思？",
+        "en": "What does ruling one's spirit beat taking a city?"
+      },
+      "answer": {
+        "zh": "古代战争中攻下一座城是最大的勇力。这节说：自制比军事胜利更难，也更有价值（比较 14:29；15:18）。所谓「治服己心」，包括脾气、欲望与言语。",
+        "en": "Taking a city was the greatest ancient feat. Self-control is harder and worth more than military victory (compare 14:29; 15:18), covering temper, desire and speech."
+      },
+      "relatedVerses": [
+        32
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "关于君王的几节（10–15）怎样读？",
+        "en": "How are the king sayings (10–15) read?"
+      },
+      "answer": {
+        "zh": "这几节描述理想的君王：口中有神语、喜爱公义、惩恶、他的恩典如春雨。它们是理想的写照，不是说每个君王都如此。读者可以把它们看作对所有掌权者的标准，也可以看作盼望那位完全公义的王（比较诗篇 72）。",
+        "en": "These verses portray the ideal king: oracles on his lips, loving righteousness, punishing evil, favor like spring rain. They are an ideal, not a claim that every king is so. Read them as a standard for all in power or, for Christians, as longing for the perfectly righteous King (compare Psalm 72)."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        3,
+        9
+      ],
+      "title": {
+        "zh": "计划与交托",
+        "en": "Plan and commit"
+      },
+      "note": {
+        "zh": "人筹算，神指引；要交托耶和华。",
+        "en": "People plan, God directs; commit it to Him."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        18,
+        19
+      ],
+      "title": {
+        "zh": "骄傲与败坏",
+        "en": "Pride and fall"
+      },
+      "note": {
+        "zh": "骄傲在败坏以先。",
+        "en": "Pride goes before destruction."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        24,
+        32
+      ],
+      "title": {
+        "zh": "良言与自制",
+        "en": "Good words and self-control"
+      },
+      "note": {
+        "zh": "蜂房般的话语，胜过取城的自制。",
+        "en": "Honeycomb words and self-control beat conquest."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        33
+      ],
+      "title": {
+        "zh": "定事由耶和华",
+        "en": "The decision is the LORD's"
+      },
+      "note": {
+        "zh": "看似偶然的事也在神手中。",
+        "en": "Even chance is in God's hand."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "衡量",
+      "note": {
+        "zh": "「衡量人心」是像称重一样鉴察。",
+        "en": "\"Weighs\" is examining as on a scale."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "各适其用",
+      "note": {
+        "zh": "原文也可译为「为自己的目的」。",
+        "en": "The Hebrew can be \"for its own purpose.\""
+      }
+    },
+    {
+      "verse": 18,
+      "word": "败坏",
+      "note": {
+        "zh": "「败坏」是崩塌、毁坏。",
+        "en": "\"Destruction\" is collapse."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "蜂房",
+      "note": {
+        "zh": "「蜂房」指蜜，比喻话语的甘甜。",
+        "en": "\"Honeycomb\" is honey, figuring sweet words."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "签",
+      "note": {
+        "zh": "「签」是掣签用的小石或小物件。",
+        "en": "The \"lot\" was a small stone or token."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天写下一件你正在筹划的事，然后用一句话把它交托给神，并写下你愿意放手的部分。",
+    "en": "Write down one thing you are planning today, commit it to God in a sentence, and note what you will release."
+  }
+}

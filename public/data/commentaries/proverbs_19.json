@@ -1,0 +1,237 @@
+{
+  "bookId": "proverbs",
+  "chapter": 19,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 19 章：借给耶和华",
+    "en": "Proverbs 19: Lending to the LORD"
+  },
+  "subtitle": {
+    "zh": "怜悯贫穷的，就是借给耶和华；他的善行，耶和华必偿还。",
+    "en": "Whoever is generous to the poor lends to the LORD, and He will repay him for his deed."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章有许多关于贫富、说话和家庭的格言。开头：行为纯正的穷人胜过乖谬愚妄的人（1）。财物使朋友增多，穷人朋友远离（4、7）。作假见证的必不免受罚（5、9）。第 11 节说宽恕人的过失便是自己的荣耀，第 13–14 节有关家庭中的争吵和「贤慧的妻是耶和华所赐的」，第 17 节说怜悯贫穷的就是借给耶和华，第 21 节说人心多有计谋，惟有耶和华的筹算才能立定，第 23 节说敬畏耶和华的得生命。",
+    "en": "Sayings on rich and poor, speech and family. It opens: better a poor man of integrity than a perverse fool (1). Wealth multiplies friends but the poor are deserted (4, 7). A false witness will not go unpunished (5, 9). Verse 11: it is a man's glory to overlook an offense. Verses 13–14: a quarreling wife like constant dripping, and a prudent wife from the LORD. Verse 17: generosity to the poor is lending to the LORD. Verse 21: many plans in the heart, but the LORD's purpose stands. Verse 23: the fear of the LORD leads to life."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「借给耶和华」是什么意思？",
+        "en": "What does it mean to lend to the LORD?"
+      },
+      "answer": {
+        "zh": "这节说：对穷人的善待，神视为对他自己的借贷，必定偿还。它是对慷慨的鼓励，也让人明白：穷人是神所关心的（14:31；17:5）。这不是说行善能「换取」回报，而是把对穷人的怜悯放在神的眼光里。耶稣在马太福音 25:40 也说，对最小的弟兄做的就是对他做的。",
+        "en": "Kindness to the poor is regarded by God as a loan to Himself, to be repaid. It encourages generosity and shows God cares for the poor (14:31; 17:5). It does not mean good deeds buy returns but places mercy to the poor in God's sight. Jesus says in Matthew 25:40 that what is done to the least is done to Him."
+      },
+      "relatedVerses": [
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 18 节「趁有指望，管教你的儿子」怎么读？",
+        "en": "How is verse 18 read?"
+      },
+      "answer": {
+        "zh": "这节的后半句在原文中难译：和合本译「你的心不可任他死亡」，另有译本作「不要一心要他死」，意思是管教要及时，不可因心软而放任。它与 13:24、23:13–14 同类，管教是出于爱的及时引导。",
+        "en": "The Hebrew second half is hard: CUV \"do not let your heart set on his death,\" others \"do not set your heart on putting him to death.\" The sense: discipline in time, not letting softness neglect it. It resembles 13:24 and 23:13–14: timely guidance from love."
+      },
+      "relatedVerses": [
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「宽恕人的过失便是自己的荣耀」是什么意思？",
+        "en": "What does overlooking an offense as glory mean?"
+      },
+      "answer": {
+        "zh": "这节说：人若有见识，就不容易发怒；宽恕别人的过失，反倒是荣耀。这不是叫人纵容不义，而是在小事上放下计较。这与箴言 10:12、17:9 一样强调饶恕。",
+        "en": "Those with discretion are slow to anger, and overlooking an offense is their glory. It does not excuse injustice but releases petty grievances. Like 10:12 and 17:9 it stresses forgiveness."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 21 节怎样与 16:9 对照？",
+        "en": "How does verse 21 compare with 16:9?"
+      },
+      "answer": {
+        "zh": "两节都是说：人的计划很多，但最终成就的是神的计划。这不是要人不计划（6:6–8），而是提醒人谦卑。这是整本箴言对神主权的一个常见主题。",
+        "en": "Both say human plans are many but God's purpose stands. It does not say do not plan (6:6–8) but invites humility, a common theme about God's sovereignty."
+      },
+      "relatedVerses": [
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么穷人的朋友远离？",
+        "en": "Why do the poor lose their friends?"
+      },
+      "answer": {
+        "zh": "第 4、7 节描述的是社会现象：人倾向亲近富有的人，远离贫穷的人。箴言并不赞同这种现象，而是让人看清现实，之后再说怜悯贫穷的有福（14:21）。",
+        "en": "Verses 4 and 7 describe a social fact: people gravitate to the rich and desert the poor. Proverbs does not approve but exposes reality before saying that pitying the poor is blessed (14:21)."
+      },
+      "relatedVerses": [
+        4,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        22
+      ],
+      "title": {
+        "zh": "诚实胜过财富",
+        "en": "Integrity over wealth"
+      },
+      "note": {
+        "zh": "纯正的穷人，胜过说谎的人。",
+        "en": "A poor man of integrity beats a liar."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "宽恕的荣耀",
+        "en": "Glory of overlooking"
+      },
+      "note": {
+        "zh": "不轻易发怒，宽恕是荣耀。",
+        "en": "Slow to anger; forgiveness is glory."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "借给耶和华",
+        "en": "Lending to the LORD"
+      },
+      "note": {
+        "zh": "善待穷人，神必偿还。",
+        "en": "Kindness to the poor, God repays."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        23
+      ],
+      "title": {
+        "zh": "神的筹算",
+        "en": "God's purpose"
+      },
+      "note": {
+        "zh": "人多计谋，惟神的筹算立定。",
+        "en": "Many plans, but His purpose stands."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "急快",
+      "note": {
+        "zh": "「脚步急快」指冲动行事。",
+        "en": "\"Hasty feet\" means impulsive action."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "宽恕",
+      "note": {
+        "zh": "「宽恕」原文是「越过」，意思是不计较。",
+        "en": "\"Overlook\" is literally \"pass over.\""
+      }
+    },
+    {
+      "verse": 13,
+      "word": "滴漏",
+      "note": {
+        "zh": "「连连滴漏」比喻持续的争吵。",
+        "en": "\"Constant dripping\" figures ceaseless quarreling."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "贤慧",
+      "note": {
+        "zh": "「贤慧的妻」是神所赐的福。",
+        "en": "A \"prudent wife\" is a gift from the LORD."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "借给",
+      "note": {
+        "zh": "「借给耶和华」说明善待穷人在神眼中的分量。",
+        "en": "\"Lends\" shows the weight of kindness to the poor."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天选一件「小冒犯」放下，不计较，并为一个有需要的人做一件实际的小事。",
+    "en": "Let go of one small offense today and do one practical thing for someone in need."
+  }
+}

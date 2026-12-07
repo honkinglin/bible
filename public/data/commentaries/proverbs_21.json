@@ -1,0 +1,237 @@
+{
+  "bookId": "proverbs",
+  "chapter": 21,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 21 章：行仁义公平，比献祭更蒙悦纳",
+    "en": "Proverbs 21: Justice Is More Acceptable Than Sacrifice"
+  },
+  "subtitle": {
+    "zh": "行仁义公平，比献祭更蒙耶和华悦纳。",
+    "en": "To do righteousness and justice is more acceptable to the LORD than sacrifice."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章有许多重要的格言。开头：王的心在耶和华手中，好像陇沟的水随意流转（1）。人所行的在自己眼中都看为正，惟有耶和华衡量人心（2）。行仁义公平比献祭更蒙悦纳（3）。殷勤筹划的足致丰裕，行事急躁的必缺乏（5）。宁可住在房顶的角上，不与争吵的妇人同住（9，19）。塞耳不听穷人哀求的，将来呼吁也不蒙应允（13）。第 30–31 节：没有人能以智慧、聪明、谋略敌挡耶和华；马是为打仗之日预备的，得胜乃在乎耶和华。",
+    "en": "Many important sayings. It opens: the king's heart is a stream of water in the LORD's hand, which He turns wherever He will (1). Every way of a man is right in his own eyes but the LORD weighs hearts (2). To do justice is more acceptable than sacrifice (3). Diligent plans lead to abundance, haste to want (5). Better a corner of the housetop than a house shared with a quarrelsome wife (9, 19). Whoever shuts his ear to the cry of the poor will cry out and not be answered (13). Verses 30–31: no wisdom, understanding or counsel can stand against the LORD; the horse is made ready for battle but victory belongs to the LORD."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「行仁义公平比献祭更蒙悦纳」是反对敬拜吗？",
+        "en": "Does verse 3 oppose worship?"
+      },
+      "answer": {
+        "zh": "不是。这是先知传统常有的强调（撒母耳记上 15:22；何西阿书 6:6；阿摩司书 5:21–24；弥迦书 6:6–8）：没有公义的生活，宗教仪式不能取悦神。耶稣也引用何西阿书 6:6（马太福音 9:13）。",
+        "en": "No. It echoes a common prophetic emphasis (1 Samuel 15:22; Hosea 6:6; Amos 5:21–24; Micah 6:6–8): ritual without just living does not please God. Jesus quotes Hosea 6:6 (Matthew 9:13)."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「王的心在耶和华手中」是什么意思？",
+        "en": "What does \"the king's heart is in the LORD's hand\" mean?"
+      },
+      "answer": {
+        "zh": "这是对神主权的宣告：连最有权势的君王，也在神的掌管之下。像陇沟的水，农夫能引导它流向他要的方向。这节常被引用来安慰处在权势下的人，不过不应被读成「所有君王的决定都是神的美意」。",
+        "en": "A declaration of God's sovereignty: even the most powerful king is under His governance, like irrigation channels a farmer directs. It often comforts people under authority but should not be read as every king's decision being God's good pleasure."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 9 节与 19 节为什么说「争吵的妇人」？",
+        "en": "Why \"a quarrelsome wife\" in verses 9 and 19?"
+      },
+      "answer": {
+        "zh": "这些句子是用幽默和夸张说明：争吵不休的家比孤零零的屋角更难受。它出自男性视角的古代格言，但读者可以把重点放在「家中的争吵」本身，而不是某一性别（箴言也说愚昧的丈夫或儿子让家不安，17:21；19:13）。",
+        "en": "These use humor and exaggeration: constant strife at home is worse than a lonely roof corner. They come from an ancient male perspective, but readers can focus on strife at home itself rather than one gender (Proverbs also speaks of a foolish husband or son disturbing the home, 17:21; 19:13)."
+      },
+      "relatedVerses": [
+        9,
+        19
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 14 节的「暗中送的礼物」赞成贿赂吗？",
+        "en": "Does verse 14 approve bribes?"
+      },
+      "answer": {
+        "zh": "不是。这节只是描述现实：礼物可以平息愤怒。其他经文明确反对贿赂（17:23；出埃及记 23:8）。箴言常用「描述」的方式来让人看清现实，而不一定赞同。",
+        "en": "No. It describes reality: gifts can calm anger. Other texts clearly oppose bribery (17:23; Exodus 23:8). Proverbs often describes without endorsing."
+      },
+      "relatedVerses": [
+        14
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 18 节「恶人作了义人的赎价」是什么意思？",
+        "en": "What does \"the wicked is a ransom for the righteous\" mean?"
+      },
+      "answer": {
+        "zh": "这节难读：一般读法是，神的审判使恶人遭灾，使义人得脱离，就像恶人替代了义人。这与以赛亚书 43:3–4 有些相似。它是对神公义的一般性盼望，而不是一种赎罪的神学。基督教对赎罪的教义主要依据别的经文。",
+        "en": "A hard verse: usually read as God's judgment striking the wicked while the righteous escape, as if the wicked stood in their place, somewhat like Isaiah 43:3–4. It is a general hope in God's justice, not a doctrine of atonement, which Christians draw from other texts."
+      },
+      "relatedVerses": [
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "神的主权与人心",
+        "en": "Sovereignty and hearts"
+      },
+      "note": {
+        "zh": "连君王的心也在神手中，神衡量人心。",
+        "en": "Even the king's heart is in God's hand; He weighs hearts."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "公义胜过祭祀",
+        "en": "Justice over sacrifice"
+      },
+      "note": {
+        "zh": "行公义是真敬拜的一部分。",
+        "en": "Doing justice is part of true worship."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13
+      ],
+      "title": {
+        "zh": "穷人的呼求",
+        "en": "The cry of the poor"
+      },
+      "note": {
+        "zh": "塞耳不听，自己也不被听。",
+        "en": "Whoever stops his ear will not be heard."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        30,
+        31
+      ],
+      "title": {
+        "zh": "得胜在乎耶和华",
+        "en": "Victory is the LORD's"
+      },
+      "note": {
+        "zh": "马是预备的，得胜属于神。",
+        "en": "The horse is ready; victory is the LORD's."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "陇沟",
+      "note": {
+        "zh": "「陇沟」是灌溉的水渠。",
+        "en": "\"Channels\" are irrigation ditches."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "公平",
+      "note": {
+        "zh": "「公平」（mishpat）是公义的审判与行为。",
+        "en": "\"Justice\" (mishpat) is right judgment and conduct."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "急躁",
+      "note": {
+        "zh": "「急躁」是冲动，与「殷勤筹划」相对。",
+        "en": "\"Haste\" is impulsiveness, opposite to \"diligent planning.\""
+      }
+    },
+    {
+      "verse": 13,
+      "word": "塞耳",
+      "note": {
+        "zh": "「塞耳」是故意不听。",
+        "en": "\"Stops his ear\" is deliberate refusal to hear."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "得胜",
+      "note": {
+        "zh": "「得胜」也可译「拯救」。",
+        "en": "\"Victory\" can also be \"salvation.\""
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天问自己：我有没有一件「宗教上做得很好」，却在公义与怜悯上亏欠的事？做一件具体的补上。",
+    "en": "Ask: is there something I do well religiously but neglect in justice and mercy? Do one concrete thing to make it up."
+  }
+}

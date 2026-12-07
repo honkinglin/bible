@@ -1,0 +1,240 @@
+{
+  "bookId": "proverbs",
+  "chapter": 22,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 22 章：教养孩童",
+    "en": "Proverbs 22: Train Up a Child"
+  },
+  "subtitle": {
+    "zh": "教养孩童，使他走当行的道，就是到老他也不偏离。",
+    "en": "Train up a child in the way he should go, and when he is old he will not depart from it."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章横跨两个部分：1–16 节是所罗门箴言集的结尾，17 节开始是「智慧人的言语」，通常称为「三十句箴言」（22:17–24:22）。开头：美名胜过大财，富户穷人都为耶和华所造（1–2）。第 6 节是最著名的一句：教养孩童。第 7 节说欠债的是债主的仆人。第 9 节说眼目慈善的必蒙福。从第 17 节起，作者以「你」呼召读者：侧耳听智慧人的言语，不可因贫穷抢夺穷人，不可与暴怒的人结交，不要为人作保，不要挪移先祖所立的地界。",
+    "en": "This chapter spans two sections: verses 1–16 end the collection of Solomon's proverbs, and from verse 17 begin \"the words of the wise,\" often called the \"Thirty Sayings\" (22:17–24:22). It opens: a good name is better than great riches, rich and poor are both made by the LORD (1–2). Verse 6 is the best known: train up a child. Verse 7: the borrower is the lender's slave. Verse 9: the generous will be blessed. From verse 17 the author addresses \"you\": incline your ear to the words of the wise; do not rob the poor; do not befriend the hot-tempered; do not put up security; do not move the ancient landmark."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 6 节是不是保证孩子长大不会离开信仰？",
+        "en": "Is verse 6 a guarantee that children won't leave the faith?"
+      },
+      "answer": {
+        "zh": "箴言是一般性的智慧，不是绝对的保证。好的教养通常带来好的结果，但并不能保证每个孩子都如此，因为每个人有自己的选择（以西结书 18 章）。读这节时，父母应该看到的是责任与盼望，而不是把孩子的选择完全归咎于自己。「当行的道」原文可译「照他的路」，有些解经家认为是顺着孩子的特质来教导。",
+        "en": "Proverbs is general wisdom, not absolute guarantee. Good training usually bears good results, but each person makes choices (Ezekiel 18). Parents should see responsibility and hope, not take all blame for a child's choices. \"The way he should go\" can be \"according to his way,\" which some read as teaching in line with the child's bent."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「三十句箴言」是什么？",
+        "en": "What are the \"Thirty Sayings\"?"
+      },
+      "answer": {
+        "zh": "22:20 说「谋略和知识的美事」，原文可能是「三十」（也可读作「前几天」），因此这段被称为三十句箴言（22:17–24:22）。学者发现它与埃及的《阿门尼莫比智训》（Amenemope）有相似之处，但相似程度和谁影响谁仍有争论。以色列的智慧文学与周边文化并非孤立，但箴言把一切建立在敬畏耶和华上。",
+        "en": "22:20 may read \"thirty\" (or \"previously\"), hence \"Thirty Sayings\" (22:17–24:22). Scholars note similarities with the Egyptian Instruction of Amenemope, though the degree and direction of influence are debated. Israelite wisdom was not isolated from surrounding cultures, but Proverbs founds everything on the fear of the LORD."
+      },
+      "relatedVerses": [
+        17,
+        20
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「抢夺穷人」为什么要特别禁止？",
+        "en": "Why is robbing the poor singled out?"
+      },
+      "answer": {
+        "zh": "第 22–23 节说耶和华必为穷人辨屈。穷人缺乏申诉的力量，所以神自己成为他们的辩护者（也见 23:10–11；诗篇 68:5）。这是旧约社会伦理的核心之一。",
+        "en": "Verses 22–23 say the LORD will plead the cause of the poor. The poor lack power to appeal, so God Himself defends them (also 23:10–11; Psalm 68:5). It is a core of Old Testament social ethics."
+      },
+      "relatedVerses": [
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「不可挪移地界」是什么意思？",
+        "en": "What is the \"ancient landmark\"?"
+      },
+      "answer": {
+        "zh": "地界是标志土地边界的石头。挪移地界就是偷窃别人的产业（申命记 19:14；箴言 23:10）。在以色列，土地是神所分配的产业，所以这也是对神所赐之安排的侵犯。",
+        "en": "Landmarks were boundary stones. Moving them stole others' inheritance (Deuteronomy 19:14; Proverbs 23:10). Land was an inheritance God assigned, so it violated His arrangement."
+      },
+      "relatedVerses": [
+        28
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 13 节懒惰人的借口说明什么？",
+        "en": "What does the sluggard's excuse in verse 13 show?"
+      },
+      "answer": {
+        "zh": "「外头有狮子」是夸大的借口。箴言用幽默讽刺：懒惰的人总能找到理由，哪怕是不可能的理由（26:13 重复）。这是对「合理化」的描绘。",
+        "en": "\"There is a lion outside\" is an exaggerated excuse. Proverbs satirizes the lazy who always find reasons, even absurd ones (repeated in 26:13), a picture of rationalizing."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "美名与同造",
+        "en": "Good name; common Maker"
+      },
+      "note": {
+        "zh": "穷富都是耶和华所造的。",
+        "en": "Rich and poor are alike made by the LORD."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "教养孩童",
+        "en": "Training a child"
+      },
+      "note": {
+        "zh": "一般性的智慧，不是绝对保证。",
+        "en": "General wisdom, not absolute guarantee."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "智慧人的言语",
+        "en": "Words of the wise"
+      },
+      "note": {
+        "zh": "新段落的开始，呼召留心听。",
+        "en": "A new section calling to listen."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23
+      ],
+      "title": {
+        "zh": "神为穷人辨屈",
+        "en": "God pleads for the poor"
+      },
+      "note": {
+        "zh": "抢夺穷人的，神必伸冤。",
+        "en": "God vindicates the robbed poor."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "美名",
+      "note": {
+        "zh": "「美名」是良好的声誉。",
+        "en": "\"Good name\" is a good reputation."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "教养",
+      "note": {
+        "zh": "「教养」原文有「奉献、开始」的意思，也用于房屋的启用。",
+        "en": "\"Train\" also means to dedicate or begin, as of a house."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "仆人",
+      "note": {
+        "zh": "「债主的仆人」说明欠债带来的束缚。",
+        "en": "\"Lender's slave\" shows debt's bondage."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "生气",
+      "note": {
+        "zh": "「好生气的人」指脾气暴躁，容易被效法。",
+        "en": "\"Hot-tempered\" is a temper others can imitate."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "地界",
+      "note": {
+        "zh": "「地界」是标志产业的石头。",
+        "en": "\"Landmark\" is a boundary stone."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天选一件你希望传给下一代的价值（诚实、慷慨、敬畏神），用一件具体的小事做给他们看。",
+    "en": "Choose one value you want to pass on (honesty, generosity, reverence) and show it in one small concrete act today."
+  }
+}

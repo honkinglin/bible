@@ -1,0 +1,239 @@
+{
+  "bookId": "proverbs",
+  "chapter": 17,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 17 章：熬炼人心",
+    "en": "Proverbs 17: The LORD Tests Hearts"
+  },
+  "subtitle": {
+    "zh": "喜乐的心乃是良药；忧伤的灵使骨枯干。",
+    "en": "A joyful heart is good medicine, but a crushed spirit dries up the bones."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章有许多关于家庭、友谊和说话的格言。开头：有块干饼大家相安，强过设筵满屋大家相争。鼎为炼银，炉为炼金，惟有耶和华熬炼人心（3）。戏笑穷人是辱没造他的主（5）。遮掩人过的寻求爱，屡次挑错的离间密友（9）。朋友乃时常亲爱，弟兄为患难而生（17）。喜乐的心乃是良药（22）。寡少言语的有知识（27），愚昧人静默也算智慧（28）。",
+    "en": "Many sayings on family, friendship and speech. It opens: a dry crust with peace beats a house full of feasting with strife. The crucible is for silver and the furnace for gold, but the LORD tests hearts (3). Mocking the poor insults their Maker (5). Covering an offense seeks love, repeating it separates friends (9). A friend loves at all times, and a brother is born for adversity (17). A joyful heart is good medicine (22). The one with restrained words has knowledge (27), and even a fool is thought wise when silent (28)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「熬炼人心」是什么意思？",
+        "en": "What does it mean that the LORD refines hearts?"
+      },
+      "answer": {
+        "zh": "银匠用火把银子里的渣滓去掉。「熬炼」是神藉着环境检验人心、使它纯净（也见彼得前书 1:6–7；玛拉基书 3:3）。这不是说一切苦难都是神特意的试炼，而是说神用人生的处境彰显和炼净内心。",
+        "en": "A silversmith burns away dross. \"Refining\" is God using circumstances to test and purify the heart (also 1 Peter 1:6–7; Malachi 3:3). It does not say all suffering is a deliberate trial but that God uses life to reveal and purify the heart."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「朋友乃时常亲爱，弟兄为患难而生」怎么读？",
+        "en": "How is verse 17 read?"
+      },
+      "answer": {
+        "zh": "原文可以读作：朋友在任何时候都爱，弟兄是为了患难时而生。也可读作两者并行，意思是真正的友谊在难处中显明。第 17 节与 18:24（有一朋友比弟兄更亲密）互相呼应。",
+        "en": "It may read: a friend loves at all times, and a brother is born for adversity; or the two parallel, showing true friendship in hardship. It pairs with 18:24, a friend who sticks closer than a brother."
+      },
+      "relatedVerses": [
+        17
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「喜乐的心乃是良药」是说信神就不会忧愁吗？",
+        "en": "Does a joyful heart mean believers should not grieve?"
+      },
+      "answer": {
+        "zh": "这是对心理与身体关系的观察，不是责备悲伤的人。箴言 14:10、25:20 也承认心中的苦楚和对伤心人唱歌的不合宜。这节是鼓励人珍惜喜乐，而不是要求人压抑悲伤。",
+        "en": "An observation about mind and body, not a rebuke of the sad. Proverbs 14:10 and 25:20 acknowledge inner bitterness and the unfitness of singing to the heavyhearted. It encourages valuing joy, not suppressing grief."
+      },
+      "relatedVerses": [
+        22
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 28 节「静默也算智慧」是说要少说话吗？",
+        "en": "Does verse 28 mean one should speak little?"
+      },
+      "answer": {
+        "zh": "这是带幽默的观察：愚昧人只要闭口，别人就以为他有智慧。重点是：话多容易暴露愚昧（也见 10:19；18:2）。但这不是叫人在该说话的时候沉默（比较 24:11–12）。",
+        "en": "A humorous observation: a fool who stays silent may seem wise. Many words readily expose folly (also 10:19; 18:2). It does not call for silence when one should speak (compare 24:11–12)."
+      },
+      "relatedVerses": [
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「宁可遇见丢崽子的母熊」是什么意思？",
+        "en": "What is \"a bear robbed of her cubs\"?"
+      },
+      "answer": {
+        "zh": "母熊失去幼崽时极度危险（撒母耳记下 17:8；何西阿书 13:8）。这节说：遇到一个愚昧且自以为是的人，比遇到愤怒的母熊更危险。这是夸张，用来说明愚昧的破坏力。",
+        "en": "A bear robbed of cubs is extremely dangerous (2 Samuel 17:8; Hosea 13:8). Meeting a self-assured fool, it says, is worse. It is hyperbole showing folly's destructiveness."
+      },
+      "relatedVerses": [
+        12
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "平安的饭",
+        "en": "Peace over feasting"
+      },
+      "note": {
+        "zh": "干饼与安宁强于满屋筵席与争吵。",
+        "en": "A crust with peace beats feasting with strife."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        5
+      ],
+      "title": {
+        "zh": "熬炼与造他的主",
+        "en": "Refined by the LORD"
+      },
+      "note": {
+        "zh": "神炼净人心，人对穷人的态度就是对造他之主的态度。",
+        "en": "God refines hearts; treatment of the poor is treatment of their Maker."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        17
+      ],
+      "title": {
+        "zh": "友谊",
+        "en": "Friendship"
+      },
+      "note": {
+        "zh": "遮掩人过，时常亲爱。",
+        "en": "Cover offenses and love at all times."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "喜乐与话语",
+        "en": "Joy and words"
+      },
+      "note": {
+        "zh": "喜乐的心是良药；寡言可显智慧。",
+        "en": "Joy is medicine; restraint shows wisdom."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "熬炼",
+      "note": {
+        "zh": "「熬炼」是用火炼净。",
+        "en": "\"Test\" is refining by fire."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "遮掩",
+      "note": {
+        "zh": "「遮掩」是饶恕，不是遮盖罪行。",
+        "en": "\"Covers\" is forgiving, not hiding wrong."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "患难",
+      "note": {
+        "zh": "「为患难而生」指在难处时站在身边。",
+        "en": "\"Born for adversity\" means standing by in trouble."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "良药",
+      "note": {
+        "zh": "「良药」说明喜乐对整个人有益。",
+        "en": "\"Medicine\" shows joy benefits the whole person."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "温良",
+      "note": {
+        "zh": "「温良」原文有「冷静」的意思。",
+        "en": "\"Even-tempered\" can mean cool-spirited."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天为一个朋友做一件在他「患难」时才会感觉到的事：一个电话、一个陪伴，或一份实际的帮助。",
+    "en": "Do one thing for a friend today that they'd feel in hardship: a call, presence or practical help."
+  }
+}
