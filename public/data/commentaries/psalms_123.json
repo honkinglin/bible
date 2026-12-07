@@ -1,0 +1,200 @@
+{
+  "bookId": "psalms",
+  "chapter": 123,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 123 篇：仆人的眼睛望主人的手",
+    "en": "Psalm 123: The Eyes of a Servant on His Master's Hand"
+  },
+  "subtitle": {
+    "zh": "我们的眼睛也照样望耶和华我们的神，直到他怜悯我们。",
+    "en": "So our eyes look to the LORD our God, till He has mercy on us."
+  },
+  "readingTime": "2 min",
+  "funOverview": {
+    "zh": "这首诗只有四节，是被藐视者的祈祷。诗人说：坐在天上的主啊，我向你举目。他用一个画面描写自己的盼望：仆人的眼睛怎样望主人的手，使女的眼睛怎样望主母的手，我们的眼睛也照样望耶和华我们的神，直到他怜悯我们。然后他呼求：求你怜悯我们，怜悯我们！因为我们被藐视，已到极处；我们被那些安逸人的讥诮和骄傲人的藐视，已到极处。",
+    "en": "A four-verse prayer of the despised. The poet says: to You I lift up my eyes, O You who are enthroned in the heavens. He pictures his hope: as the eyes of servants look to the hand of their master, as the eyes of a maidservant to the hand of her mistress, so our eyes look to the LORD our God, till He has mercy on us. Then the cry: have mercy on us, O LORD, have mercy, for we have had more than enough of contempt; our soul has had more than enough of the scorn of those who are at ease, of the contempt of the proud."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「仆人望主人的手」是什么意思？",
+        "en": "What does \"servant's eyes on the master's hand\" mean?"
+      },
+      "answer": {
+        "zh": "古代的仆人要靠主人手的动作领受指示：给食物、示意办事或保护。所以「望着手」的意思是：专注地等候、依靠。诗人把这个依靠的姿态比作对神：不是急着自己动手，而是仰望神施怜悯。有学者认为这个画面也可能指仆人在等候主人的赏赐或宽恕。",
+        "en": "Ancient servants watched the master's hand for signals: food, commands, protection. So \"eyes on the hand\" means attentive waiting and dependence. The poet applies that posture to God: not hurrying to act himself but looking to God for mercy. Some think it also pictures servants awaiting reward or pardon."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「安逸人」「骄傲人」是谁？",
+        "en": "Who are \"those at ease\" and \"the proud\"?"
+      },
+      "answer": {
+        "zh": "这些词没有指明具体的人，可能指当时的统治者或富有而轻视弱者的人。诗人的苦难不只是外在的灾难，而是被人看轻、被人嘲笑的羞辱。对今天的读者来说，也可以包括在职场、学校或社群里被轻视的经历。",
+        "en": "No specific people are named; they may be rulers or wealthy people who scorn the weak. His suffering is not just external calamity but the shame of being looked down on. Today's reader may also think of contempt at work, school or in community."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「坐在天上的主」有什么意义？",
+        "en": "What does \"enthroned in the heavens\" mean?"
+      },
+      "answer": {
+        "zh": "诗人在被人轻视的时候，抬头望向那位坐在天上的神。受苦者的视线从周围人的藐视，转向宇宙的王。这个转向本身就是祷告的开始：从人看人，转为向神看。",
+        "en": "When despised by people he looks up to the One enthroned in heaven. The sufferer's gaze moves from the scorn of those around to the King of the universe. The turn is itself the start of prayer: from people looking at people, to looking to God."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么诗人连说两次「怜悯我们」？",
+        "en": "Why twice \"have mercy\"?"
+      },
+      "answer": {
+        "zh": "重复表示迫切，也表示这是整首诗的核心请求。这也是新约中盲人巴底买喊叫的话（马可福音 10:47–48）：「可怜我吧」。这样的祷告很简短，却包含了所有的需要。",
+        "en": "Repetition shows urgency and marks the psalm's core request. It is also the cry of blind Bartimaeus (Mark 10:47–48): \"have mercy on me.\" Such prayer is short but holds all need."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "向天举目",
+        "en": "Eyes to heaven"
+      },
+      "note": {
+        "zh": "在被轻视时，诗人先抬头。",
+        "en": "When scorned, he first looks up."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "仆人的盼望",
+        "en": "The servant's expectation"
+      },
+      "note": {
+        "zh": "专注、等候、依靠，是祷告的姿态。",
+        "en": "Attention, waiting, dependence: the posture of prayer."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "已到极处",
+        "en": "More than enough"
+      },
+      "note": {
+        "zh": "他把被藐视的重量如实说出来。",
+        "en": "He states the weight of contempt honestly."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "举目",
+      "note": {
+        "zh": "「举目」是转向神的姿态。",
+        "en": "\"Lift eyes\" is the posture of turning to God."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "手",
+      "note": {
+        "zh": "「手」是主人给予或指示的象征。",
+        "en": "\"Hand\" symbolizes the master's giving or direction."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "怜悯",
+      "note": {
+        "zh": "「怜悯」（chanan）也有「恩待」的意思。",
+        "en": "\"Mercy\" (chanan) also means \"be gracious.\""
+      }
+    },
+    {
+      "verse": 4,
+      "word": "安逸人",
+      "note": {
+        "zh": "「安逸人」指自满、不顾别人苦难的人。",
+        "en": "\"At ease\" means complacent people indifferent to others' suffering."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "藐视",
+      "note": {
+        "zh": "「藐视」是被当作无价值的羞辱。",
+        "en": "\"Contempt\" is the shame of being treated as worthless."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当你被人轻看时，先别急着辩解。试着做这首诗的动作：抬头，说一句「求你怜悯我」，然后等候。",
+    "en": "When you feel looked down on, don't hurry to defend yourself. Do what the psalm does: look up, say \"have mercy on me,\" and wait."
+  }
+}

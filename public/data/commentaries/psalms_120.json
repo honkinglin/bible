@@ -1,0 +1,205 @@
+{
+  "bookId": "psalms",
+  "chapter": 120,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 120 篇：在说谎的人中间寄居",
+    "en": "Psalm 120: Dwelling Among the Deceitful"
+  },
+  "subtitle": {
+    "zh": "我愿和睦，但我发言，他们就要争战。",
+    "en": "I am for peace, but when I speak, they are for war."
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "这是「上行之诗」（诗篇 120–134 篇）的第一首。这十五首诗是朝圣者上耶路撒冷过节时唱的，也有人认为是登上圣殿台阶时唱的。这首诗从一个朝圣者的出发点开始：他还在远离锡安、被说谎的人包围的地方。诗人说：我在急难中求告耶和华，他就应允我；求你救我脱离说谎的嘴唇和诡诈的舌头。他问：诡诈的舌头，要给你什么呢？答案是勇士的利箭和罗腾木的炭火。他感叹：我寄居在米设，住在基达帐棚之中，有祸了！我愿和睦，但我发言，他们就要争战。",
+    "en": "The first of the Songs of Ascents (Psalms 120–134), fifteen songs sung by pilgrims going up to Jerusalem for the festivals, or perhaps sung on the temple steps. This one starts at the pilgrim's starting point: far from Zion, surrounded by liars. He says: in my distress I called to the LORD and He answered; deliver me from lying lips and a deceitful tongue. What will be done to a deceitful tongue? Sharp arrows of a warrior and burning coals of the broom tree. He laments: woe to me that I sojourn in Meshech, that I dwell among the tents of Kedar! I am for peace, but when I speak, they are for war."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「上行之诗」是什么意思？",
+        "en": "What are the \"Songs of Ascents\"?"
+      },
+      "answer": {
+        "zh": "诗篇 120–134 篇的标题都是「上行之诗」。「上行」可能指三次上耶路撒冷的节期朝圣（申命记 16:16），也可能指登上圣殿的台阶，或是被掳回归时的「上行」（以斯拉记 7:9）。学者们没有定论。这组诗内容简短、容易记忆，很适合行路时唱。",
+        "en": "Psalms 120–134 are titled \"Songs of Ascents.\" It may refer to going up to Jerusalem for the three pilgrimage festivals (Deuteronomy 16:16), climbing the temple steps, or the \"going up\" from exile (Ezra 7:9). Scholars have not settled it. The songs are brief and memorable, suited to singing on the road."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「米设」和「基达」是哪里？",
+        "en": "Where are \"Meshech\" and \"Kedar\"?"
+      },
+      "answer": {
+        "zh": "米设在遥远的北方（小亚细亚一带，见以西结书 38:2），基达在南方的阿拉伯沙漠。这两处相隔很远，不可能同时住在两处，所以诗人可能是在用比喻：他觉得自己住在野蛮、不信神的民族中间。这是一种夸张的修辞。",
+        "en": "Meshech lay far north (in Anatolia, Ezekiel 38:2) and Kedar in the Arabian desert to the south. They are far apart, so he cannot literally live in both; it is figurative: he feels he dwells among barbaric, godless peoples. It is rhetorical exaggeration."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「罗腾木的炭火」是什么？",
+        "en": "What are \"coals of the broom tree\"?"
+      },
+      "answer": {
+        "zh": "罗腾木是沙漠的灌木，据说烧成的炭很久不熄。诗人用「利箭」和「炭火」形容说谎者将受的审判，既快又长久。读者可以把这当作诗歌的夸张，以神的公义为背景。",
+        "en": "The broom tree is a desert shrub whose coals reportedly burn a long time. The poet uses sharp arrows and coals for the judgment on liars: swift and lasting. Readers may take it as poetic intensity set against God's justice."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么朝圣之歌从抱怨开始？",
+        "en": "Why does the pilgrim collection start with complaint?"
+      },
+      "answer": {
+        "zh": "朝圣始于离开不好的地方。诗人对周围的谎言、争战的环境感到疲倦，所以他需要上行。这给读者一个提醒：信仰的旅程常常从对现状的不满与呼求开始，但他一开始就说「我在急难中求告耶和华，他就应允我」，是以信心开始的。",
+        "en": "Pilgrimage begins by leaving a bad place. The poet is weary of lies and strife, so he needs to go up. Faith journeys often begin in discontent and cry, but he opens with \"in my distress I called and He answered,\" beginning in faith."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "出发点：求告",
+        "en": "The starting point: calling"
+      },
+      "note": {
+        "zh": "诗人先求告，再启程。",
+        "en": "He first calls on the LORD, then sets out."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "诡诈的舌头",
+        "en": "The deceitful tongue"
+      },
+      "note": {
+        "zh": "谎言是诗人最大的苦恼。",
+        "en": "Lies are his greatest trouble."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "愿和睦，却遇争战",
+        "en": "For peace, yet met by war"
+      },
+      "note": {
+        "zh": "一个爱和平的人，周围却是争吵。",
+        "en": "A peace-lover among the quarrelsome."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "上行",
+      "note": {
+        "zh": "「上行」可能指朝圣的上行或台阶。",
+        "en": "\"Ascent\" may mean pilgrimage or steps."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "说谎的嘴唇",
+      "note": {
+        "zh": "「说谎的嘴唇」强调话语的破坏力。",
+        "en": "\"Lying lips\" stresses the destructive power of words."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "米设",
+      "note": {
+        "zh": "米设在遥远的北方，可能是比喻。",
+        "en": "Meshech is far north, probably figurative."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "和睦",
+      "note": {
+        "zh": "「和睦」（shalom）是完整的平安。",
+        "en": "\"Peace\" (shalom) is wholeness."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "争战",
+      "note": {
+        "zh": "「争战」是对和平者的敌意。",
+        "en": "\"War\" is hostility toward the peacemaker."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你身边满是争吵或谎言，试着学诗人：先求告，再启程。今天对神说一句：「我愿和睦，求你帮我。」",
+    "en": "If you are surrounded by quarrels or lies, learn from the psalmist: call first, then set out. Tell God today, \"I want peace; help me.\""
+  }
+}

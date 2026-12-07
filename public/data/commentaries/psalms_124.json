@@ -1,0 +1,206 @@
+{
+  "bookId": "psalms",
+  "chapter": 124,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 124 篇：若不是耶和华帮助我们",
+    "en": "Psalm 124: If It Had Not Been the LORD"
+  },
+  "subtitle": {
+    "zh": "我们得帮助，是在乎倚靠造天地之耶和华的名。",
+    "en": "Our help is in the name of the LORD, who made heaven and earth."
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "这是一首得救后的感恩诗，题为「大卫上行之诗」。诗人用一个假设开头：若不是耶和华帮助我们，当人起来攻击我们、向我们发怒的时候，就把我们活活地吞了。接着是三幅图画：被吞吃的野兽之口，被波涛、河水、狂傲的水淹没，被捕鸟人的网罗捉住。然后他宣告：耶和华是应当称颂的！他没有把我们当野食交给他们吞吃。我们好像雀鸟，从捕鸟人的网罗里逃脱；网罗破裂，我们逃脱了。最后一节：我们得帮助，是在乎倚靠造天地之耶和华的名。",
+    "en": "A thanksgiving after deliverance, titled \"Of David, a Song of Ascents.\" It opens with a hypothetical: if it had not been the LORD who was on our side, when people rose up against us, they would have swallowed us alive. Three pictures follow: a beast's mouth, the flood and torrent of raging waters, the fowler's snare. Then the declaration: blessed be the LORD, who has not given us as prey to their teeth! We have escaped like a bird from the snare of the fowlers; the snare is broken and we have escaped. The final verse: our help is in the name of the LORD, who made heaven and earth."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么用「若不是……」开头？",
+        "en": "Why begin with \"if it had not been\"?"
+      },
+      "answer": {
+        "zh": "这是一种回想的方式：诗人想起自己险些丧命，然后从「如果没有神」的角度重新看自己的得救。它让人感到，得救不是应得的，而是神的恩典。这种句式也出现在诗篇 94:17 和 119:92。",
+        "en": "It is a way of recalling: the psalmist considers how close he came to death and views rescue from the angle of \"what if God had not.\" It makes deliverance feel unearned but gracious. The same pattern appears in Psalms 94:17 and 119:92."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「波涛」「狂傲的水」是什么意思？",
+        "en": "What do \"flood\" and \"raging waters\" mean?"
+      },
+      "answer": {
+        "zh": "水在圣经里常象征混乱与危险（诗篇 69:1–2；93:3–4）。「狂傲的水」是诗意的描写：水像骄傲的敌人一样淹没人。神是制伏洪水的主，所以信靠他的人不至淹没。",
+        "en": "Water often symbolizes chaos and danger in Scripture (Psalms 69:1–2; 93:3–4). \"Raging waters\" is poetic: water overwhelms like a proud enemy. God subdues floods, so those who trust Him are not drowned."
+      },
+      "relatedVerses": [
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "捕鸟人的网罗是什么意思？",
+        "en": "What is the fowler's snare?"
+      },
+      "answer": {
+        "zh": "这是一个暗中设计的危险（诗篇 91:3、124:7）。诗人说鸟已经逃脱，网罗已经破裂，是说危险已过。这幅图画也有轻快的感觉：被网住的小鸟，忽然自由飞走了。",
+        "en": "A hidden, planned danger (Psalms 91:3; 124:7). The bird has escaped and the snare is broken: the danger is past. The picture has a light feel: a trapped bird suddenly flying free."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "最后一节为什么是教会常用的开场？",
+        "en": "Why is the last verse a common liturgical opening?"
+      },
+      "answer": {
+        "zh": "「我们得帮助，是在乎耶和华的名」自古就被教会用作礼拜的开始语，作为对神的呼求和承认。这是教会后来的使用传统，诗篇本身是朝圣者的感恩。",
+        "en": "\"Our help is in the name of the LORD\" has long been used as an opening in Christian worship as a call and confession. It is a later church tradition; the psalm itself is a pilgrim's thanksgiving."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "若不是耶和华",
+        "en": "If not the LORD"
+      },
+      "note": {
+        "zh": "诗人回想危险，承认得救出于神。",
+        "en": "He recalls danger and admits rescue is from God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "三幅图画",
+        "en": "Three pictures"
+      },
+      "note": {
+        "zh": "野兽、洪水、网罗，三种危险。",
+        "en": "Beast, flood, snare: three dangers."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "逃脱与帮助",
+        "en": "Escape and help"
+      },
+      "note": {
+        "zh": "神是我们的帮助，造天地者的名。",
+        "en": "God is our help, the Maker of heaven and earth."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "以色列人要说",
+      "note": {
+        "zh": "「以色列人要说」是呼召会众一起说出。",
+        "en": "\"Let Israel say\" calls the congregation to say it together."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "活活地吞",
+      "note": {
+        "zh": "「吞」是把人像食物一样吃掉。",
+        "en": "\"Swallowed\" pictures being consumed like food."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "狂傲的水",
+      "note": {
+        "zh": "「狂傲的水」是水的拟人化。",
+        "en": "\"Raging waters\" personifies the waters."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "雀鸟",
+      "note": {
+        "zh": "「雀鸟」象征弱小的人。",
+        "en": "\"Bird\" symbolizes the weak."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "帮助",
+      "note": {
+        "zh": "「帮助」在这里与诗篇 121 篇相呼应。",
+        "en": "\"Help\" echoes Psalm 121."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "回想你生命里一个「险些」的时刻，写下一句：「若不是耶和华，我……」然后用这首诗的最后一节感谢他。",
+    "en": "Recall a near-miss in your life. Write: \"If it had not been the LORD, I...\" Then thank Him with this psalm's last verse."
+  }
+}

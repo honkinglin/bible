@@ -1,0 +1,262 @@
+{
+  "bookId": "psalms",
+  "chapter": 119,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 119 篇：在神的话语里生活",
+    "en": "Psalm 119: Living in the Word of God"
+  },
+  "subtitle": {
+    "zh": "你的话是我脚前的灯，是我路上的光。",
+    "en": "Your word is a lamp to my feet and a light to my path."
+  },
+  "readingTime": "20 min",
+  "funOverview": {
+    "zh": "这是圣经里最长的一章，共一百七十六节，是一首字母诗：全诗分成二十二段，每段八节，每一段的八行都以同一个希伯来字母开头，依次用完整个字母表。几乎每一节都用一个词来指神的话——律法、法度、训词、律例、命令、典章、言语、道路——是同一个主题的不同面。诗人在这首诗里既赞美神的话，也诉说自己的苦难：他被骄傲人嘲笑，被首领逼迫，常常求神把他救活。可是他每次都回到同一个地方：神的话。这首诗像一位老师反复敲着同一个钟，直到你听到它的声音。",
+    "en": "The longest chapter in the Bible, 176 verses, an acrostic: twenty-two stanzas of eight verses, each line of a stanza starting with the same Hebrew letter, running through the whole alphabet. Nearly every verse uses a word for God's Word: law, testimonies, precepts, statutes, commandments, rules, word, ways: different facets of one theme. The psalmist praises God's Word and also tells of his suffering: mocked by the proud, persecuted by princes, often asking God to revive him. But each time he returns to the same place: God's Word. It is like a teacher striking one bell until you hear it."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么这首诗这么长？",
+        "en": "Why is this psalm so long?"
+      },
+      "answer": {
+        "zh": "字母诗的结构要求写满二十二个字母，每个字母八节，所以全诗有完整、全面的意思：从「A」到「Z」，神的话涵盖一切。这样的结构也使诗人可以反复从不同角度说同一件事，像是在冥想中不断转动一块宝石。对读者来说，不必一次读完，可以每天读一段。",
+        "en": "The acrostic form requires all twenty-two letters with eight verses each, giving a sense of completeness: \"from A to Z,\" God's Word covers everything. It also lets the poet say one thing from many angles, like turning a gem in meditation. Readers need not read it in one sitting; one stanza a day works well."
+      },
+      "relatedVerses": [
+        1,
+        89,
+        105,
+        176
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "诗里的八个词有什么不同？",
+        "en": "What are the eight words and how do they differ?"
+      },
+      "answer": {
+        "zh": "诗人几乎每节都用以下词汇之一：律法（torah，教导）、法度（edot，见证）、训词（piqqudim，吩咐）、律例（chuqqim，规定）、命令（mitzvot）、典章（mishpatim，判决）、言语/话语（imrah / davar）。有人认为每个词强调神的话的一个面：教导、见证、命令、规定、判决。不过不同译本的译词不完全固定，读者不必拘泥。",
+        "en": "Nearly every verse uses one of: law (torah, instruction), testimonies (edot), precepts (piqqudim), statutes (chuqqim), commandments (mitzvot), rules or ordinances (mishpatim), and word (imrah / davar). Some see each stressing a facet: instruction, witness, charge, decree, judgment. Translations do not render them uniformly, so readers need not be rigid."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "诗人热爱律法，这不是律法主义吗？",
+        "en": "Isn't love of the law legalism?"
+      },
+      "answer": {
+        "zh": "诗人说他爱神的律法，是「喜爱」「甘甜」，不是靠遵守来换得神的接纳。他一再祈求「教训我」「开我的眼睛」（第 18 节），说明他需要神的帮助才能明白和遵行；他也承认自己会走迷，像亡羊（第 176 节）。保罗在罗马书 7:12 也说律法是圣洁、公义、良善的，但人需要恩典才能真正顺服。基督徒对律法在新约时代的角色有不同的理解，读者可以向牧者请教。",
+        "en": "The psalmist says he delights in God's law, finding it sweet, not earning acceptance by obedience. He repeatedly asks \"teach me\" and \"open my eyes\" (verse 18), needing God's help to understand and obey; he admits he strays like a lost sheep (verse 176). Paul says in Romans 7:12 the law is holy, righteous and good, yet people need grace to truly obey. Christians understand the law's role in the New Testament era differently; readers can ask their pastor."
+      },
+      "relatedVerses": [
+        18,
+        97,
+        103,
+        176
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 105 节「灯」和「光」是什么意思？",
+        "en": "What do \"lamp\" and \"light\" mean in verse 105?"
+      },
+      "answer": {
+        "zh": "古代的灯很小，只能照亮脚前几步，诗人说神的话是「脚前的灯」，不是探照灯。意思是：神通常不是一次把整条路指明，而是在你需要的时候照亮下一步。也有人指出，这与诗篇 119 篇整首诗的重复一致：每天回来读神的话。",
+        "en": "Ancient lamps were small and lit only a few steps ahead; God's Word is a lamp for the feet, not a searchlight. God usually does not show the whole road at once but lights the next step as needed. It also fits the psalm's repetition: return daily to God's Word."
+      },
+      "relatedVerses": [
+        105,
+        130
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "最后一节为什么是「亡羊」？",
+        "en": "Why does it end with a \"lost sheep\"?"
+      },
+      "answer": {
+        "zh": "这首赞美神话语的长诗，最后一节却是：我如亡羊走迷了路，求你寻找仆人。这说明诗人不是自称完美，而是仍然需要神来寻找。耶稣在路加福音 15:3–7 讲迷羊的比喻，与此相应。全诗的结论不是「我做到了」，而是「求你寻找我」。",
+        "en": "This long hymn of praise to God's Word ends with: I have gone astray like a lost sheep; seek Your servant. He does not claim perfection and still needs God to find him. Jesus' parable of the lost sheep (Luke 15:3–7) echoes it. The conclusion is not \"I did it\" but \"seek me.\""
+      },
+      "relatedVerses": [
+        176
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "有福的人",
+        "en": "The blessed"
+      },
+      "note": {
+        "zh": "诗以「有福」开头，与诗篇 1 篇相呼应。",
+        "en": "It opens with \"blessed,\" echoing Psalm 1."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "藏在心里的话",
+        "en": "The word hidden in the heart"
+      },
+      "note": {
+        "zh": "少年人用神的话洁净行为，这是常被引用的一段。",
+        "en": "A well-loved passage: how a young person keeps his way pure."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        71,
+        105,
+        130
+      ],
+      "title": {
+        "zh": "受苦、灯、亮光",
+        "en": "Affliction, lamp, light"
+      },
+      "note": {
+        "zh": "受苦有益，神的话是灯，也是亮光。",
+        "en": "Affliction is good, and God's Word is lamp and light."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        89,
+        160,
+        176
+      ],
+      "title": {
+        "zh": "话永远坚定，人却会走迷",
+        "en": "The Word stands; we stray"
+      },
+      "note": {
+        "zh": "全诗的张力与结论。",
+        "en": "The tension and conclusion of the whole."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 9,
+      "word": "洁净",
+      "note": {
+        "zh": "「洁净」是保持纯洁，少年人的难处在这里被正面回应。",
+        "en": "\"Pure\" means keeping clean; the youth's struggle is addressed directly."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "藏在心里",
+      "note": {
+        "zh": "「藏」是珍藏，像把宝物收在安全的地方。",
+        "en": "\"Hidden\" is treasured like valuables stored safely."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "开我的眼睛",
+      "note": {
+        "zh": "「开我的眼睛」是祈求神的光照。",
+        "en": "\"Open my eyes\" is a plea for God's illumination."
+      }
+    },
+    {
+      "verse": 71,
+      "word": "受苦与我有益",
+      "note": {
+        "zh": "诗人把苦难看作学习的机会。",
+        "en": "He sees affliction as an occasion to learn."
+      }
+    },
+    {
+      "verse": 105,
+      "word": "灯",
+      "note": {
+        "zh": "「灯」照亮脚前，是每日的指引。",
+        "en": "\"Lamp\" lights the next step, daily guidance."
+      }
+    },
+    {
+      "verse": 176,
+      "word": "亡羊",
+      "note": {
+        "zh": "「亡羊」是迷路的羊，需要牧人寻找。",
+        "en": "\"Lost sheep\" is a wandering sheep the shepherd must find."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "不必一次读完整篇。今天只读一段（八节），选一节抄下来，一整天默念它。",
+    "en": "No need to read it all at once. Read one stanza (eight verses) today, copy out one verse and ponder it all day."
+  }
+}

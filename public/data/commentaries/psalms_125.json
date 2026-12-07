@@ -1,0 +1,202 @@
+{
+  "bookId": "psalms",
+  "chapter": 125,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 125 篇：如同锡安山，永不动摇",
+    "en": "Psalm 125: Like Mount Zion, Never Shaken"
+  },
+  "subtitle": {
+    "zh": "倚靠耶和华的人好像锡安山，永不动摇。",
+    "en": "Those who trust in the LORD are like Mount Zion, which cannot be moved."
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "这首诗只有五节，是上行之诗的第六首。诗人说：倚靠耶和华的人好像锡安山，永不动摇。他描写朝圣者看见的景象：众山怎样围绕耶路撒冷，耶和华也照样围绕他的百姓，从今时直到永远。接着他提到威胁：恶人的杖不常落在义人的分上，免得义人伸手作恶。他求神善待那些为善和心里正直的人；至于那偏行弯曲道路的人，耶和华必使他和作恶的人一同出去。最后以一句祝福作结：愿平安归于以色列！",
+    "en": "A five-verse Song of Ascents, the sixth. The poet says: those who trust in the LORD are like Mount Zion, which cannot be moved but abides forever. He describes the pilgrim's view: as the mountains surround Jerusalem, so the LORD surrounds His people from this time forth and forevermore. Then the threat: the scepter of wickedness shall not rest on the land allotted to the righteous, lest the righteous stretch out their hands to do wrong. He asks the LORD to do good to the good and upright in heart; those who turn aside to crooked ways the LORD will lead away with evildoers. It ends with a blessing: peace be upon Israel!"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么把倚靠神的人比作锡安山？",
+        "en": "Why compare those who trust to Mount Zion?"
+      },
+      "answer": {
+        "zh": "锡安山在耶路撒冷，是神所选的居所，永远稳固。诗人说，倚靠神的人也像这座山，不是因为人自己多强，而是因为他所倚靠的神。第 2 节再补充：山围绕城，神围绕他的百姓，是保护的图画。",
+        "en": "Zion is God's chosen dwelling, enduring. The poet says those who trust in God are like this mountain, not because they are strong but because of the God they trust. Verse 2 adds that as hills surround the city, God surrounds His people, a picture of protection."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 3 节「恶人的杖」是什么意思？",
+        "en": "What is \"the scepter of wickedness\" in verse 3?"
+      },
+      "answer": {
+        "zh": "「杖」是统治者的权杖，这里指恶人（可能是外邦或不义的统治者）的统治。诗人说这样的统治不会永远落在义人的土地上，因为恐怕义人在压力下也会作恶。这是对人性的诚实认识：长期的压迫可以使人也走上歪路。",
+        "en": "The \"scepter\" is a ruler's staff; here the rule of the wicked (perhaps foreign or unjust rulers). He says such rule will not rest forever on the righteous' land lest even the righteous, under pressure, turn to wrongdoing. An honest view of human nature: prolonged oppression can bend people too."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「为善的人」会得善待吗？",
+        "en": "Will the good be treated well?"
+      },
+      "answer": {
+        "zh": "第 4–5 节是祷告，而非保证。诗人求神善待为善的人，并对付那偏行弯曲道路的人。这与诗篇 1 篇、37 篇的主题相似。读者要记得，旧约中也有义人受苦的例子（约伯记），所以这是对神公义的盼望。",
+        "en": "Verses 4–5 are prayer, not guarantee. He asks God to do good to the good and to deal with those who go crooked, like Psalms 1 and 37. Remember the Old Testament also shows the righteous suffering (Job), so this is hope in God's justice."
+      },
+      "relatedVerses": [
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么诗以「愿平安归于以色列」结束？",
+        "en": "Why end with \"peace upon Israel\"?"
+      },
+      "answer": {
+        "zh": "这句话也出现在诗篇 128:6，是朝圣者的祝福语。「平安」（shalom）是全面的幸福。加拉太书 6:16 保罗也用类似的话「愿平安怜悯加给……神的以色列民」。",
+        "en": "This line also appears in Psalm 128:6, a pilgrims' blessing. \"Peace\" (shalom) is wholeness. In Galatians 6:16 Paul uses a similar line, \"peace and mercy be upon... the Israel of God.\""
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "永不动摇",
+        "en": "Unshaken"
+      },
+      "note": {
+        "zh": "稳固的原因是倚靠，而不是人的力量。",
+        "en": "Stability comes from trust, not human strength."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "山围绕城，神围绕民",
+        "en": "Hills around Jerusalem, God around His people"
+      },
+      "note": {
+        "zh": "朝圣者看见的山，成为神保护的比喻。",
+        "en": "The hills a pilgrim sees become a picture of God's protection."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "对恶人与义人的祷告",
+        "en": "Prayer for the good and against the crooked"
+      },
+      "note": {
+        "zh": "求神保护正直人，并对付歪曲的人。",
+        "en": "Asking God to protect the upright and deal with the crooked."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "锡安山",
+      "note": {
+        "zh": "「锡安山」是耶路撒冷的圣山。",
+        "en": "Mount Zion is Jerusalem's holy hill."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "围绕",
+      "note": {
+        "zh": "「围绕」是四面包围的保护。",
+        "en": "\"Surround\" is protection on all sides."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "杖",
+      "note": {
+        "zh": "「杖」是统治权的象征。",
+        "en": "\"Scepter\" symbolizes rule."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "善待",
+      "note": {
+        "zh": "「善待」（tov）是以善相待。",
+        "en": "\"Do good\" means to treat well."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "平安",
+      "note": {
+        "zh": "「平安」是 shalom，是完整的平安。",
+        "en": "\"Peace\" is shalom, full wholeness."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天看一座山或一座高楼，对自己说：「倚靠耶和华的人，如同锡安山。」让这个画面稳住你的心。",
+    "en": "Look at a hill or tall building today and tell yourself: \"Those who trust in the LORD are like Mount Zion.\" Let the picture steady you."
+  }
+}

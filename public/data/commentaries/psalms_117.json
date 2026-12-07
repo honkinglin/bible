@@ -1,0 +1,174 @@
+{
+  "bookId": "psalms",
+  "chapter": 117,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 117 篇：最短的一章，向万国的邀请",
+    "en": "Psalm 117: The Shortest Chapter: An Invitation to All Nations"
+  },
+  "subtitle": {
+    "zh": "万国啊，你们都当赞美耶和华！",
+    "en": "Praise the LORD, all you nations!"
+  },
+  "readingTime": "1 min",
+  "funOverview": {
+    "zh": "这是诗篇里最短的一篇，也是整本圣经最短的一章，只有两节。诗人对万国、万民说话：你们都当赞美耶和华！理由是：他向我们大施慈爱；耶和华的诚实存到永远。这首诗虽短，却包含了旧约信仰的核心：慈爱（hesed）与诚实（emet）是神的品格，而这个品格的对象不只是以色列，万国都被邀请。保罗在罗马书 15:11 引用这首诗，来说明外邦人也可以赞美神。",
+    "en": "The shortest psalm, and the shortest chapter in the Bible: two verses. The poet addresses all nations and peoples: praise the LORD! The reason: His steadfast love toward us is great and the LORD's faithfulness endures forever. Though brief, it holds the core of Old Testament faith: steadfast love (hesed) and faithfulness (emet) are God's character, and the audience is not Israel alone but all nations. Paul quotes it in Romans 15:11 to show Gentiles may praise God."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么万国要因「他向我们大施慈爱」赞美神？",
+        "en": "Why should nations praise God for love shown \"to us\"?"
+      },
+      "answer": {
+        "zh": "诗人说的「我们」是以色列，但他邀请万国赞美。这表明：神对以色列的慈爱，并不只是以色列的事，而是向万国显明神的品格。亚伯拉罕之约本身就是要使万族得福（创世记 12:3）。",
+        "en": "The \"us\" is Israel, yet he invites all nations to praise. It suggests God's love to Israel is not only Israel's affair but displays God's character to all nations. The Abrahamic covenant itself aims at blessing all peoples (Genesis 12:3)."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "保罗怎样引用这首诗？",
+        "en": "How does Paul use this psalm?"
+      },
+      "answer": {
+        "zh": "罗马书 15:7–13 里，保罗劝犹太人和外邦信徒彼此接纳，并引用几处旧约（包括诗篇 117:1），说明旧约早就预告外邦人要赞美神。这是新约对这首诗最直接的应用。",
+        "en": "In Romans 15:7–13 Paul urges Jewish and Gentile believers to accept one another and cites several Old Testament texts including Psalm 117:1, showing the Old Testament foretold Gentiles praising God. It is the New Testament's most direct use."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「慈爱」和「诚实」是什么？",
+        "en": "What are \"love\" and \"faithfulness\"?"
+      },
+      "answer": {
+        "zh": "「慈爱」（hesed）是神立约的爱，「诚实」（emet）是他的信实可靠。这两个词常常一起出现（诗篇 25:10、40:10、85:10）。第 2 节说诚实「存到永远」，说明神的爱不是一时的。",
+        "en": "\"Steadfast love\" (hesed) is covenant love and \"faithfulness\" (emet) is reliability. The pair often appears together (Psalms 25:10; 40:10; 85:10). Verse 2 says faithfulness \"endures forever,\" so God's love is not momentary."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么这么短的诗放在这里？",
+        "en": "Why is such a short psalm placed here?"
+      },
+      "answer": {
+        "zh": "诗篇 117 位于哈列勒（113–118）当中，前面是个人的感谢诗（116），后面是君王的感恩（118）。这首短诗像一个中间的呼召，把个人的感恩延伸到万国。它也是《诗篇》中间的一座小桥。",
+        "en": "Psalm 117 sits within the Hallel (113–118), after the personal thanksgiving of 116 and before the royal thanks of 118. The short psalm is a calling that extends personal thanksgiving to the nations, a little bridge in the middle."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "万国都要赞美",
+        "en": "All nations praise"
+      },
+      "note": {
+        "zh": "邀请的对象是万国万民。",
+        "en": "The invitation is to all nations and peoples."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "慈爱与诚实",
+        "en": "Love and faithfulness"
+      },
+      "note": {
+        "zh": "邀请的理由：神的品格。",
+        "en": "The reason for invitation: God's character."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "万国",
+      "note": {
+        "zh": "「万国」与「万民」并列，强调没有例外。",
+        "en": "\"Nations\" and \"peoples\" together stress no exception."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "颂赞",
+      "note": {
+        "zh": "「颂赞」是在敬拜中夸耀神。",
+        "en": "\"Extol\" means boasting in God in worship."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "大施",
+      "note": {
+        "zh": "「大施」意思是「强有力地」，神的慈爱胜过一切。",
+        "en": "\"Great\" means mighty: God's love prevails."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "诚实",
+      "note": {
+        "zh": "emet，意思是可靠、信实。",
+        "en": "emet means reliable, faithful."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "最短的诗给你最简单的练习：今天对一个与你不同背景的人，真诚地说一句祝福。",
+    "en": "The shortest psalm gives the simplest exercise: today sincerely say one blessing to someone from a different background."
+  }
+}

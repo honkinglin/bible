@@ -1,0 +1,225 @@
+{
+  "bookId": "psalms",
+  "chapter": 116,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 116 篇：我拿什么报答耶和华",
+    "en": "Psalm 116: What Shall I Render to the LORD?"
+  },
+  "subtitle": {
+    "zh": "我拿什么报答耶和华向我所赐的一切厚恩？",
+    "en": "What shall I render to the LORD for all His benefits to me?"
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这是一首获救后的感谢诗，也属于逾越节的哈列勒。诗人开口就说：我爱耶和华，因为他听了我的声音。他回忆自己曾经被死亡的绳索缠绕，阴间的痛苦抓住他，那时他求告耶和华的名：求你救我的灵魂。神拯救了他，免了死亡、免了流泪、免了跌倒。接着是诗里最著名的一问：我拿什么报答耶和华？他的回答不是复杂的礼仪，而是三件事：举起救恩的杯，称扬耶和华的名；在众民面前还我所许的愿；以感谢为祭献给你。其中还有一句：在耶和华眼中，看圣民之死极为宝贵。",
+    "en": "A thanksgiving after rescue, also part of the Passover Hallel. The psalmist begins: I love the LORD because He heard my voice. He recalls being entangled in the cords of death, the pangs of Sheol finding him, and then calling on the LORD's name: save my life. God delivered him, from death, from tears, from stumbling. Then the psalm's famous question: what shall I render to the LORD? His answer is not elaborate ritual but three things: lift the cup of salvation and call on the LORD's name, pay my vows in the presence of all His people, and offer a sacrifice of thanksgiving. Along the way: precious in the sight of the LORD is the death of His saints."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「救恩的杯」是什么？",
+        "en": "What is the \"cup of salvation\"?"
+      },
+      "answer": {
+        "zh": "这个杯在旧约里可能指感恩祭中所用的酒杯，也可以是象征神所赐的福。因为这首诗属哈列勒，犹太人在逾越节晚餐诵读，所以也与逾越节的第三杯（「祝福的杯」）有联系。基督徒读者常联想到主耶稣设立圣餐时拿起杯（路加福音 22:20；哥林多前书 10:16），这是后来的联想，不是诗篇本身的说法。",
+        "en": "The cup may be a wine cup used in thanksgiving offerings or a symbol of God's blessings. Because the psalm belongs to the Hallel recited at Passover, it also connects with the Passover meal's third cup, the \"cup of blessing.\" Christian readers often think of the Lord's Supper (Luke 22:20; 1 Corinthians 10:16), a later association, not the psalm's own claim."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「看圣民之死极为宝贵」是什么意思？",
+        "en": "What does \"precious in the sight of the LORD is the death of His saints\" mean?"
+      },
+      "answer": {
+        "zh": "这句话常被用在安慰丧亲的人身上。原文的意思是：神不轻看信他的人的死亡，也不容它是无意义的。这里的「宝贵」也可以译为「代价沉重」，意思是神不会让他们轻易被夺去。这节没有清楚说明死后怎样，但表明神珍视他的圣民。",
+        "en": "Often used to comfort the bereaved. The Hebrew implies God does not treat the death of His faithful lightly and will not let it be meaningless. \"Precious\" can also mean \"costly,\" meaning He does not let them be taken easily. The verse does not explain what follows death but shows God values His people."
+      },
+      "relatedVerses": [
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 10–11 节「我因信，所以如此说话」是什么意思？",
+        "en": "What does \"I believed, even when I spoke\" mean?"
+      },
+      "answer": {
+        "zh": "诗人说，即使在极大的困苦里、在急着说「人都是说谎的」的时候，他仍然是在信中说话。保罗在哥林多后书 4:13 引用「我因信，所以如此说话」，用来说明信心使人开口作见证。这是新约对诗篇的借用。",
+        "en": "Even in great distress, hastily saying \"all men are liars,\" he was speaking in faith. Paul quotes \"I believed, and so I spoke\" in 2 Corinthians 4:13 to show faith leads to testimony, a New Testament borrowing of the psalm."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「你婢女的儿子」是什么意思？",
+        "en": "What is \"the son of Your maidservant\"?"
+      },
+      "answer": {
+        "zh": "诗人自称神仆人，也是「婢女的儿子」，意思是他出生就在神的家里，有着家庭的归属（也见诗篇 86:16）。「解开绑索」说明神把他从束缚中释放，但同时他成为神的仆人，这是一种甘心的归属。",
+        "en": "He calls himself God's servant and \"the son of Your maidservant,\" born into God's household and belonging to it (also Psalm 86:16). \"You have loosed my bonds\" shows deliverance from bondage, yet he becomes God's servant by willing belonging."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这首诗的节数为什么与有些译本不同？",
+        "en": "Why do verse numbers differ in some versions?"
+      },
+      "answer": {
+        "zh": "和合本的诗篇 116 篇有 18 节，有些英文译本和希伯来文原文的分节有 19 节，是编号方式的不同，内容并没有缺少。七十士译本还把诗篇的分篇方式调整过，所以不同译本的篇号和节号有时差一点，对照时要留意。",
+        "en": "The Chinese Union Version has 18 verses in Psalm 116 while some English translations and the Hebrew numbering have 19, a difference in numbering, not missing content. The Septuagint also divides the psalms differently, so psalm and verse numbers can differ across versions; check when comparing."
+      },
+      "relatedVerses": [
+        1,
+        18
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "我爱耶和华",
+        "en": "I love the LORD"
+      },
+      "note": {
+        "zh": "诗篇的开头很罕见：爱的原因是神听了他。",
+        "en": "An unusual opening: love because God heard him."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        8
+      ],
+      "title": {
+        "zh": "死亡与拯救",
+        "en": "Death and deliverance"
+      },
+      "note": {
+        "zh": "死亡的绳索与神的拯救形成对比。",
+        "en": "The cords of death contrast with God's rescue."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        17
+      ],
+      "title": {
+        "zh": "我拿什么报答",
+        "en": "What shall I render"
+      },
+      "note": {
+        "zh": "报答不是还债，而是感谢、赞美、还愿。",
+        "en": "Rendering is not repayment but thanks, praise and vows."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "死亡的绳索",
+      "note": {
+        "zh": "「绳索」是缠绕的比喻，指危险与死亡。",
+        "en": "\"Cords\" is an image of entanglement, danger and death."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "活人之路",
+      "note": {
+        "zh": "「行活人之路」意思是在活着的日子里敬拜神。",
+        "en": "\"Walk in the land of the living\" means worshiping God while alive."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "救恩的杯",
+      "note": {
+        "zh": "「救恩的杯」是感恩祭中的杯。",
+        "en": "The \"cup of salvation\" is the cup of thanksgiving."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "宝贵",
+      "note": {
+        "zh": "「宝贵」也有「代价高」的意思。",
+        "en": "\"Precious\" can also mean \"costly.\""
+      }
+    },
+    {
+      "verse": 16,
+      "word": "绑索",
+      "note": {
+        "zh": "「绑索」指被束缚，神解开它。",
+        "en": "\"Bonds\" are chains that God loosed."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：神曾经救你脱离什么？今天用诗人的三件事回应：举起一杯水感谢，对一个人讲出你的见证，并写下一个你要还的愿。",
+    "en": "Think of what God has delivered you from. Respond with the psalmist's three things: lift a glass in thanks, tell one person your story, and write down one vow to keep."
+  }
+}
