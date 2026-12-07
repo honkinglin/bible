@@ -1,0 +1,255 @@
+{
+  "bookId": "exodus",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "出埃及记 第 3 章：荆棘中的呼召",
+    "en": "Exodus 3: The Burning Bush"
+  },
+  "subtitle": {
+    "zh": "我是自有永有的。",
+    "en": "I AM WHO I AM."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "摩西在何烈山牧羊，看见荆棘着火却没有烧毁，就近前观看（1–3）。神从荆棘里呼叫：「摩西！摩西！」说：「不要近前来。当把你脚上的鞋脱下来，因为你所站之地是圣地」，并说他是亚伯拉罕、以撒、雅各的神（4–6）。耶和华说：「我的百姓在埃及所受的困苦，我实在看见了……我下来是要救他们脱离埃及人的手」，要打发摩西去见法老（7–10）。摩西说：「我是什么人？」神说：「我必与你同在」（11–12）。摩西问神的名字，神说：「我是自有永有的」，又说：「耶和华是我的名，直到永远」（13–15）。神还预告法老起初不会答应，必须经过神的奇事，以色列人去的时候不至于空手（16–22）。",
+    "en": "Moses was tending flocks near Horeb, and saw a bush burning but not consumed, and turned aside to look (1–3). God called, \"Moses, Moses!\" and said, \"Do not come near; take your sandals off, for the place where you are standing is holy ground,\" and identified Himself as the God of Abraham, Isaac and Jacob (4–6). The LORD said, \"I have surely seen the affliction of my people who are in Egypt... and I have come down to deliver them,\" and sends Moses to Pharaoh (7–10). Moses asks, \"Who am I?\" God says, \"I will be with you\" (11–12). Asked for His name, God says, \"I AM WHO I AM,\" and adds, \"The LORD... this is my name forever\" (13–15). God foretells that Pharaoh will not agree at first until God's wonders, and that Israel will not go out empty-handed (16–22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「我是自有永有的」是什么意思？",
+        "en": "What does \"I AM WHO I AM\" mean?"
+      },
+      "answer": {
+        "zh": "希伯来文 ehyeh asher ehyeh 可有多种译法：「我是我所是」「我将是我将是」「我必与你同在」等，因为动词形式可以指现在，也可以指将来。学者常见的理解有：（1）强调神的自存与永恒；（2）强调神的同在与行动（承接第 12 节「我必与你同在」）；（3）神拒绝被人定义。圣名「耶和华」（YHWH）与这个动词相关，学者对其确切的字源与含义仍有讨论。",
+        "en": "The Hebrew ehyeh asher ehyeh can be rendered \"I am who I am,\" \"I will be what I will be,\" or \"I will be with you,\" since the verb form allows present or future. Common readings: (1) God's self-existence and eternity; (2) God's presence and action (following verse 12, \"I will be with you\"); (3) God refusing to be defined. The divine name Yahweh (YHWH) is related to this verb, though its exact etymology and sense remain discussed."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「耶和华的使者」与「神」是同一位吗？",
+        "en": "Is \"the angel of the LORD\" the same as God?"
+      },
+      "answer": {
+        "zh": "第 2 节说「耶和华的使者」显现，第 4 节说「耶和华神」呼叫，经文在这里似乎把使者与神交替使用。基督徒传统常把这位使者与基督的预先显现联系起来，犹太传统则一般把他理解为神的代表，说话时以神的口吻。这是旧约里「耶和华的使者」问题的一个例子，学者有不同的解释。",
+        "en": "Verse 2 says \"the angel of the LORD\" appeared, verse 4 says \"God\" called, and the text seems to alternate between them. Christian tradition often connects the angel with a pre-incarnate appearance of Christ; Jewish tradition generally takes him as God's representative speaking in God's voice. It is one case of the Old Testament \"angel of the LORD\" question, with various explanations."
+      },
+      "relatedVerses": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么要「脱鞋」？",
+        "en": "Why take off the sandals?"
+      },
+      "answer": {
+        "zh": "脱鞋表示敬畏与顺服，因为神的同在使那地成为圣地（5）。「圣」的意思是被分别出来属于神。后来约书亚也在耶利哥得到相同的吩咐（约书亚记 5:15）。这个动作说明：圣不是地点本身带来的，而是神的同在。",
+        "en": "Removing sandals shows reverence and submission, because God's presence made the ground holy (5). \"Holy\" means set apart for God. Joshua got the same command at Jericho (Joshua 5:15). It shows holiness comes not from the place itself but from God's presence."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「夺去埃及人的财物」是什么意思？",
+        "en": "What does \"plunder the Egyptians\" mean?"
+      },
+      "answer": {
+        "zh": "21–22 节说以色列的妇女向邻舍要金银器和衣裳，「这样你们就把埃及人的财物夺去了」。有些读者对此感到困扰。可能的理解：（1）这是对多年苦工的补偿（工资的赔偿）；（2）「要」（sha'al）也可以译作「借」，有学者认为这是一种有预期归还的交易（但经文没有说他们会还）；（3）这是神对埃及人的审判。各看法有不同的重点。",
+        "en": "Verses 21–22 say Israelite women are to ask neighbors for silver, gold and clothing: \"you shall plunder the Egyptians.\" Some readers are troubled. Readings: (1) compensation for years of forced labor; (2) \"ask\" (sha'al) can mean \"borrow,\" with some seeing an exchange expected to be returned (though the text does not say they will return it); (3) God's judgment on Egypt. Each stresses something different."
+      },
+      "relatedVerses": [
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「流奶与蜜之地」是什么意思？",
+        "en": "What does \"a land flowing with milk and honey\" mean?"
+      },
+      "answer": {
+        "zh": "这是对肥沃、丰盛之地的形象说法，在旧约里反复出现。「奶」可能指羊群牧畜，「蜜」可能指蜂蜜，也可能指枣蜜。说这话的时候，以色列人是在埃及作奴隶，所以这个应许对他们尤其有意义。迦南地的实际情况并不全是富饶，所以这是一种应许式的描述。",
+        "en": "A vivid image of fertile abundance recurring in the Old Testament. \"Milk\" may suggest livestock, \"honey\" bee honey or date syrup. For Israelites enslaved in Egypt the promise meant much. Canaan's actual condition was not uniformly lush, so it is a promissory description."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "圣地",
+        "en": "Holy ground"
+      },
+      "note": {
+        "zh": "脱鞋，因为神在那里。",
+        "en": "Remove sandals; God is there."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "我实在看见了",
+        "en": "I have surely seen"
+      },
+      "note": {
+        "zh": "神看见、听见、知道、下来拯救。",
+        "en": "God sees, hears, knows and comes down."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "我必与你同在",
+        "en": "I will be with you"
+      },
+      "note": {
+        "zh": "回答「我是什么人」。",
+        "en": "Answer to \"Who am I?\""
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "神的名",
+        "en": "God's name"
+      },
+      "note": {
+        "zh": "「我是自有永有的」。",
+        "en": "\"I AM WHO I AM.\""
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "荆棘",
+      "note": {
+        "zh": "「荆棘」（seneh）可能与「西奈」的名字有关。",
+        "en": "\"Bush\" (seneh) may relate to the name \"Sinai.\""
+      }
+    },
+    {
+      "verse": 5,
+      "word": "圣地",
+      "note": {
+        "zh": "「圣」（qadosh）是被分别出来。",
+        "en": "\"Holy\" (qadosh) means set apart."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "下来",
+      "note": {
+        "zh": "「下来」说明神亲自参与。",
+        "en": "\"Come down\" shows God's personal involvement."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "自有永有",
+      "note": {
+        "zh": "「ehyeh」是「我是」或「我将是」。",
+        "en": "\"Ehyeh\" is \"I am\" or \"I will be.\""
+      }
+    },
+    {
+      "verse": 15,
+      "word": "耶和华",
+      "note": {
+        "zh": "「耶和华」（YHWH）是神的圣名。",
+        "en": "\"The LORD\" (YHWH) is God's sacred name."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：神对摩西说「我必与你同在」，而不是说「你很行」。今天面对一件你觉得能力不够的事，向神支取这句话。",
+    "en": "God told Moses \"I will be with you,\" not \"you are able.\" Facing something beyond your ability today, claim this promise."
+  }
+}

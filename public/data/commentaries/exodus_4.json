@@ -1,0 +1,241 @@
+{
+  "bookId": "exodus",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "出埃及记 第 4 章：摩西的推辞与神迹",
+    "en": "Exodus 4: Moses' Excuses and the Signs"
+  },
+  "subtitle": {
+    "zh": "谁造人的口呢？岂不是我耶和华吗？",
+    "en": "Who made man's mouth? Is it not I, the LORD?"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "摩西说以色列人必不信他，神给了他三个神迹：杖变蛇再变回杖，手长大麻风再复原，河水变成血（1–9）。摩西又说自己拙口笨舌，神说：「谁造人的口呢？……岂不是我耶和华吗？现在去吧，我必赐你口才」（10–12）。摩西仍然请神另派他人，神向他发怒，让他的哥哥亚伦作他的发言人（13–17）。摩西得到岳父的同意，带着妻儿回埃及（18–20）。神预告：「我要使他的心刚硬」，并要摩西对法老说「以色列是我的儿子，我的长子」，不放，神就要杀法老的长子（21–23）。路上有一件奇怪的事：耶和华遇见摩西想要杀他，西坡拉割了儿子的包皮，就放了他（24–26）。亚伦迎接摩西，百姓听见神的眷顾，就信了，低头下拜（27–31）。",
+    "en": "Moses says Israel will not believe him, and God gives three signs: staff to snake and back, a hand leprous and restored, and Nile water to blood (1–9). Moses then says he is slow of speech; God answers, \"Who has made man's mouth?... Is it not I, the LORD? Now go, and I will be with your mouth\" (10–12). Moses still asks God to send someone else; God's anger burns, and Aaron is appointed as his spokesman (13–17). With his father-in-law's blessing Moses returns with his wife and sons (18–20). God foretells, \"I will harden his heart,\" and instructs Moses to say, \"Israel is my firstborn son,\" and if Pharaoh refuses, God will kill his firstborn (21–23). Then a strange event on the way: the LORD met Moses and sought to put him to death, until Zipporah cut off her son's foreskin (24–26). Aaron meets Moses, and the people believe and bow down when they hear God has visited them (27–31)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「我要使他的心刚硬」是说神夺走法老的自由吗？",
+        "en": "Does \"I will harden his heart\" mean God removes Pharaoh's freedom?"
+      },
+      "answer": {
+        "zh": "这是出埃及记中最受讨论的问题之一。经文里有三种说法：神使法老的心刚硬（4:21；7:3；9:12 等）、法老使自己的心刚硬（8:15、32）、法老的心刚硬（7:13、22）。基督徒的看法不同：（1）神的主权是首位，刚硬是神的审判性行动（常见于改革宗传统，参罗马书 9:17–18）；（2）神的刚硬是回应法老自己已选择的路（常见于亚米念传统）；（3）强调出埃及记叙事中两者并存。有学者注意到，前几次是「法老使自己的心刚硬」，后来才是「神使他刚硬」。",
+        "en": "One of the most discussed questions in Exodus. The text says God hardened Pharaoh's heart (4:21; 7:3; 9:12 etc.), Pharaoh hardened his own (8:15, 32), and Pharaoh's heart was hard (7:13, 22). Views: (1) God's sovereignty is primary, hardening a judicial act (common in Reformed traditions; see Romans 9:17–18); (2) God's hardening answers a path Pharaoh already chose (common in Arminian traditions); (3) the narrative holds both together. Some note the first hardenings are by Pharaoh himself and only later by God."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶和华为什么想杀摩西？",
+        "en": "Why did the LORD seek to kill Moses?"
+      },
+      "answer": {
+        "zh": "这是旧约最难解的段落之一，经文没有明说「他」是谁（摩西还是他的儿子），也没有说明原因。常见的看法有：（1）摩西没有给儿子行割礼，违背了亚伯拉罕之约（创世记 17:14），即将回去领导神的子民的人，自己却没有遵守约的记号；（2）这与第 23 节「杀法老的长子」形成对比：长子的血能救人；（3）有人提出是摩西本人生病。「血郎」一词的含义也不清楚。因为西坡拉是米甸人，她割包皮的行动是对摩西的拯救。",
+        "en": "One of the hardest Old Testament passages; the text does not say whom (Moses or his son) or why. Common views: (1) Moses had not circumcised his son, violating the covenant with Abraham (Genesis 17:14), a man about to lead God's people not keeping the covenant sign; (2) it contrasts with the threat to Pharaoh's firstborn in verse 23, the blood of a firstborn saving; (3) some suggest Moses himself fell ill. The meaning of \"bridegroom of blood\" is also unclear. Zipporah, a Midianite, acts to save him."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "摩西为什么一再推辞？",
+        "en": "Why does Moses keep making excuses?"
+      },
+      "answer": {
+        "zh": "摩西给了几个理由：别人不信我（1）、我不能言（10）、请另派他人（13）。神一一回应，用神迹、用「谁造人的口」、用亚伦。到了第 14 节，「耶和华向摩西发怒」，说明推辞到了某一点，已经是不信。但神仍然给了亚伦，没有撤回呼召。这也是新约中使徒保罗说「我的恩典够你用」（哥林多后书 12:9）的背景之一。",
+        "en": "Moses gives several reasons: they will not believe me (1), I am not eloquent (10), send someone else (13). God answers each with signs, with \"who made man's mouth,\" and with Aaron. At verse 14 God's anger burns, showing that past some point the excuses amount to unbelief. Yet God provides Aaron and does not withdraw the call."
+      },
+      "relatedVerses": [
+        1,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「以色列是我的儿子，我的长子」是什么意思？",
+        "en": "What does \"Israel is my firstborn son\" mean?"
+      },
+      "answer": {
+        "zh": "这是旧约第一次称以色列为神的「儿子」，之后在何西阿书 11:1 也有类似的说法。「长子」在古代指特别的地位与产业，这里的意思是以色列在列国中有特殊的位置。神对法老的威胁（杀你的长子）与对以色列的称呼（我的长子）直接相连，说明这场冲突是关于谁的儿子。马太福音 2:15 把何西阿书 11:1 应用到基督身上。",
+        "en": "This is the first Old Testament calling of Israel God's \"son,\" echoed in Hosea 11:1. \"Firstborn\" in antiquity meant a special status and inheritance, here Israel's unique place among nations. God's threat (kill your firstborn) is tied directly to Israel's title (my firstborn), showing the conflict is about whose son. Matthew 2:15 applies Hosea 11:1 to Christ."
+      },
+      "relatedVerses": [
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "三个神迹",
+        "en": "Three signs"
+      },
+      "note": {
+        "zh": "杖、手、水。",
+        "en": "Staff, hand, water."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "谁造人的口",
+        "en": "Who made man's mouth"
+      },
+      "note": {
+        "zh": "神回应摩西的软弱。",
+        "en": "God answers Moses' weakness."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "亚伦作发言人",
+        "en": "Aaron as spokesman"
+      },
+      "note": {
+        "zh": "神的耐心与愤怒。",
+        "en": "God's patience and anger."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "路上的事",
+        "en": "The event on the road"
+      },
+      "note": {
+        "zh": "圣经中最难解的几节之一。",
+        "en": "Among the hardest verses."
+      },
+      "badge": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "杖",
+      "note": {
+        "zh": "「杖」是牧人的杖，后来成为「神的杖」（20）。",
+        "en": "\"Staff\" is a shepherd's staff, later \"the staff of God\" (20)."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "拙口笨舌",
+      "note": {
+        "zh": "「拙口笨舌」字面是「口重舌重」。",
+        "en": "\"Slow of speech\" is literally \"heavy of mouth and tongue.\""
+      }
+    },
+    {
+      "verse": 21,
+      "word": "刚硬",
+      "note": {
+        "zh": "「刚硬」（chazaq）是使坚固、强硬。",
+        "en": "\"Harden\" (chazaq) is to strengthen or make firm."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "长子",
+      "note": {
+        "zh": "「长子」（bekor）是特殊地位。",
+        "en": "\"Firstborn\" (bekor) is special status."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "血郎",
+      "note": {
+        "zh": "「血郎」的意思不清楚。",
+        "en": "\"Bridegroom of blood\" has an unclear meaning."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你对神的呼召有哪些「借口」？今天写下一个，对照第 11–12 节，想一想神是否已经回答了它。",
+    "en": "What excuses do you offer against God's calling? Write one today and compare it with verses 11–12; has God already answered it?"
+  }
+}

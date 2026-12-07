@@ -1,0 +1,240 @@
+{
+  "bookId": "exodus",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "出埃及记 第 5 章：没有草的砖",
+    "en": "Exodus 5: Bricks Without Straw"
+  },
+  "subtitle": {
+    "zh": "耶和华是谁，使我听他的话呢？",
+    "en": "Who is the LORD, that I should obey His voice?"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "摩西和亚伦去见法老：「耶和华—以色列的神这样说：容我的百姓去，在旷野向我守节」（1）。法老说：「耶和华是谁？……我不认识耶和华，也不容以色列人去」（2）。他反而加重他们的担子：不再供给做砖的草，要他们自己去捡，砖的数目却不能减少（4–9）。百姓散在埃及遍地捡碎秸，督工催逼，以色列的官长被责打（10–14）。官长向法老申诉，法老说：「你们是懒惰的！」（15–18）。官长埋怨摩西、亚伦，说他们使自己「在法老和他臣仆面前有了臭名」（19–21）。摩西回到耶和华面前质问：「你为什么苦待这百姓呢？为什么打发我去呢？……你一点也没有拯救他们」（22–23）。",
+    "en": "Moses and Aaron say to Pharaoh, \"Thus says the LORD, the God of Israel, 'Let my people go, that they may hold a feast to me in the wilderness'\" (1). Pharaoh replies, \"Who is the LORD, that I should obey His voice and let Israel go? I do not know the LORD, and moreover, I will not let Israel go\" (2). He then increases their burden: no more straw supplied, they must gather it themselves, with the same quota of bricks (4–9). The people scatter across Egypt gathering stubble; taskmasters press them and beat the Israelite foremen (10–14). The foremen appeal to Pharaoh, who says, \"You are idle!\" (15–18). They blame Moses and Aaron for making them \"stink\" in Pharaoh's sight (19–21). Moses returns to the LORD: \"Why have you done evil to this people? Why did you ever send me?... You have not delivered your people at all\" (22–23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "法老为什么说「我不认识耶和华」？",
+        "en": "Why does Pharaoh say \"I do not know the LORD\"?"
+      },
+      "answer": {
+        "zh": "古埃及人认为法老是神，也有许多神明，法老不认识这位「以色列的神」是自然的。这也是本书中心主题之一：「你就必知道我是耶和华」（7:5）。接下来的灾难就是要让法老和埃及人知道谁是真神，也让以色列人知道神是谁。",
+        "en": "Ancient Egyptians considered Pharaoh divine and worshiped many gods, so he naturally did not know \"Israel's God.\" This sets up a central theme: \"the Egyptians shall know that I am the LORD\" (7:5). The coming plagues show Pharaoh and Egypt who is God, and show Israel too."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "砖与草是怎么回事？",
+        "en": "What is the issue with bricks and straw?"
+      },
+      "answer": {
+        "zh": "埃及的泥砖常用切碎的秸秆混入泥中，增加强度。法老不再供草，却要保持同样的产量，实际上是在加重不可能完成的苦工。「捡碎秸当作草」（12）说明百姓要在田里找割后残留的秸秆。这与考古发现中泥砖含秸秆的情况一致。",
+        "en": "Egyptian mud bricks often contained chopped straw for strength. Pharaoh's refusal to supply straw while keeping the quota made the labor impossible. \"Gathering stubble for straw\" (12) means picking the stalks left after harvest. It agrees with archaeological finds of straw-tempered bricks."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么神的差遣反而使情况更糟？",
+        "en": "Why does obeying God make things worse?"
+      },
+      "answer": {
+        "zh": "摩西遵命而行，结果以色列人的处境更坏，百姓也埋怨他。这提醒读者：顺服神的呼召不保证立刻的顺利。摩西的祷告（22–23）是一个诚实的抱怨，没有受到责备，神在下一章回答他。圣经里有许多类似的「诚实的祷告」，如诗篇与耶利米书。",
+        "en": "Moses obeyed, and Israel's situation worsened; the people blamed him. It warns that obeying God's call does not guarantee immediate ease. Moses' prayer (22–23) is an honest complaint, not rebuked, and God answers it in the next chapter. Scripture has many such honest prayers, as in the Psalms and Jeremiah."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「在旷野向我守节」是欺骗法老吗？",
+        "en": "Is \"a feast in the wilderness\" a deception of Pharaoh?"
+      },
+      "answer": {
+        "zh": "有些读者认为这是一个策略性的请求（先要三天，实则要离开）；也有人认为请求本身是真实的，是神给的第一个步骤，法老若接受，事情会照这个方式发展；他的拒绝才显明他的心。经文没有说这是谎话，而在 3:18 神就已指示摩西这样说，并预告法老必不容。",
+        "en": "Some read it as a strategic request (three days, really leaving); others as a genuine first step God gave, with Pharaoh's refusal revealing his heart. The text does not call it a lie, and in 3:18 God already told Moses to say it while foretelling Pharaoh's refusal."
+      },
+      "relatedVerses": [
+        1,
+        3
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "耶和华是谁",
+        "en": "Who is the LORD"
+      },
+      "note": {
+        "zh": "法老的挑战，全书的问题。",
+        "en": "Pharaoh's challenge, the book's question."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "加重的苦工",
+        "en": "Heavier labor"
+      },
+      "note": {
+        "zh": "没有草，砖的数目不减。",
+        "en": "No straw, same quota."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "百姓的埋怨",
+        "en": "The people's complaint"
+      },
+      "note": {
+        "zh": "向顺服的人埋怨。",
+        "en": "Complaint against the obedient."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23
+      ],
+      "title": {
+        "zh": "摩西的质问",
+        "en": "Moses' question"
+      },
+      "note": {
+        "zh": "诚实的祷告。",
+        "en": "An honest prayer."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "守节",
+      "note": {
+        "zh": "「守节」（chagag）指朝圣欢宴。",
+        "en": "\"Hold a feast\" (chagag) is a pilgrimage festival."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "不认识",
+      "note": {
+        "zh": "「不认识」（yada）有「不承认」之意。",
+        "en": "\"Know\" (yada) may mean \"not acknowledge.\""
+      }
+    },
+    {
+      "verse": 7,
+      "word": "草",
+      "note": {
+        "zh": "「草」（teben）是切碎的秸秆。",
+        "en": "\"Straw\" (teben) is chopped stalks."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "官长",
+      "note": {
+        "zh": "「官长」是以色列人中的监工。",
+        "en": "\"Foremen\" are the Israelite supervisors."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "拯救",
+      "note": {
+        "zh": "「拯救」（natsal）是救出。",
+        "en": "\"Deliver\" (natsal) is to rescue."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你是否也经历过「顺服后更糟」？今天像摩西一样，把你的疑问诚实地告诉神。",
+    "en": "Have you experienced things worsening after obeying? Like Moses, tell God your questions honestly today."
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "bookId": "exodus",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "出埃及记 第 1 章：埃及的苦工",
+    "en": "Exodus 1: Bondage in Egypt"
+  },
+  "subtitle": {
+    "zh": "收生婆敬畏神，不照埃及王的吩咐行。",
+    "en": "The midwives feared God and did not do as the king commanded."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "出埃及记接着创世记的结尾，列出雅各的众子与家眷来到埃及，共七十人（1–5）。约瑟和他那一代的人都死了，以色列人生养众多，极其强盛，满了那地（6–7）。有不认识约瑟的新王起来，怕他们将来连合仇敌攻击埃及，就派督工辖制他们，用苦工为法老建造积货城比东和兰塞（8–14）。但以色列人越发多起来。埃及王吩咐两个收生婆施弗拉和普阿：希伯来妇人所生的男孩都要杀掉（15–16）。收生婆敬畏神，没有照办，她们对法老说希伯来妇人健壮，收生婆还没有到，她们已经生产了（17–19）。神厚待收生婆，叫她们成立家室（20–21）。最后法老吩咐全国：以色列人所生的男孩，都要丢在河里（22）。",
+    "en": "Exodus continues from Genesis, listing the sons of Israel who came to Egypt with Jacob, seventy persons in all (1–5). Joseph and his generation died; the Israelites were fruitful, increased greatly and filled the land (6–7). A new king who did not know Joseph arose, fearing they would join his enemies, and set taskmasters over them, building the store cities of Pithom and Raamses with hard labor (8–14). Yet they multiplied. The king ordered the Hebrew midwives, Shiphrah and Puah, to kill Hebrew baby boys (15–16). The midwives feared God and did not do it, telling Pharaoh the Hebrew women were vigorous and gave birth before they arrived (17–19). God dealt well with the midwives and gave them families (20–21). Finally Pharaoh commanded all his people to throw every newborn Hebrew boy into the Nile (22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「不认识约瑟的新王」是哪一位法老？",
+        "en": "Who was \"the new king who did not know Joseph\"?"
+      },
+      "answer": {
+        "zh": "经文没有说出法老的名字，学者对出埃及的时间有两种主要看法：（1）早期说，约在主前 15 世纪（依据列王记上 6:1 的 480 年）；（2）晚期说，约在主前 13 世纪（依据「兰塞」的名字，常联系到拉美西斯二世）。「不认识」可能指字面上的不知道，也可能指不承认约瑟的贡献。具体的法老是谁，学者没有定论。",
+        "en": "The text does not name the Pharaoh, and scholars hold two main dates for the exodus: (1) an early date, around the 15th century BC (from the 480 years of 1 Kings 6:1); (2) a late date, around the 13th century BC (from the name \"Raamses,\" often linked to Ramesses II). \"Did not know\" may mean literally unaware or not acknowledging Joseph's service. Which Pharaoh remains unsettled."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「七十人」与使徒行传 7:14 的「七十五人」怎么回事？",
+        "en": "Why \"seventy\" here but \"seventy-five\" in Acts 7:14?"
+      },
+      "answer": {
+        "zh": "希伯来文抄本（和合本据此）作七十人，而七十士译本（希腊文旧约）作七十五人，司提反在使徒行传 7:14 引用的是后者。差别在于是否把约瑟的孙子们（创世记 46:20 的七十士译本版）算在内。这是计算方法和抄本传统的差别，不一定是矛盾。",
+        "en": "The Hebrew text (followed by the Chinese Union Version) has seventy, while the Septuagint has seventy-five, which Stephen cites in Acts 7:14. The difference concerns whether Joseph's grandsons (in the Septuagint of Genesis 46:20) are counted. It reflects counting method and manuscript tradition, not necessarily contradiction."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "收生婆对法老说谎，神为什么还「厚待」她们？",
+        "en": "The midwives lied to Pharaoh; why does God reward them?"
+      },
+      "answer": {
+        "zh": "这是一个伦理上有争议的问题，基督徒的看法不一：（1）神嘉奖的是她们的「敬畏」，不是谎言（17、21），经文并没有明说神赞成她们的说法；（2）这是在暴政下保护生命的情形，有人认为在这种极端处境里欺骗是可以接受的；（3）也有人认为她们的话可能有部分真实（希伯来妇人确实生得快）。还有一个讨论：她们的名字被记住，法老的名字却没有。",
+        "en": "An ethically debated question among Christians: (1) God rewards their \"fear\" not their lie (17, 21), and the text does not say He approves their statement; (2) it is protecting life under tyranny, and some hold deception acceptable in such extremity; (3) some say what they said may be partly true (Hebrew women may have given birth quickly). Note too that the midwives' names are remembered while Pharaoh's is not."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「积货城」「比东和兰塞」在哪里？",
+        "en": "Where were the store cities Pithom and Raamses?"
+      },
+      "answer": {
+        "zh": "比东与兰塞是尼罗河三角洲东部的城市，现代学者对它们的具体位置有不同看法，兰塞常被联系到后来的「培尔-拉美西斯」（Pi-Ramesses）。这也是晚期说的重要依据之一。这些城市是用砖建造的（14），与考古发现中埃及三角洲使用泥砖的情况相符。",
+        "en": "Pithom and Raamses were cities in the eastern Nile Delta, and scholars differ on their exact locations; Raamses is often linked to later Pi-Ramesses, a main support for the late date. They were built with bricks (14), consistent with mud-brick construction found in the Delta."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "神的应许在成就",
+        "en": "The promise at work"
+      },
+      "note": {
+        "zh": "生养众多，满了那地。",
+        "en": "Fruitful and filling the land."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "新王与苦工",
+        "en": "A new king and hard labor"
+      },
+      "note": {
+        "zh": "压迫越深，百姓越多。",
+        "en": "The more they were oppressed, the more they grew."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "敬畏神的收生婆",
+        "en": "Midwives who feared God"
+      },
+      "note": {
+        "zh": "不照王命而行。",
+        "en": "They did not do as the king commanded."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22
+      ],
+      "title": {
+        "zh": "丢在河里",
+        "en": "Into the Nile"
+      },
+      "note": {
+        "zh": "压迫升级，为下一章的摩西铺路。",
+        "en": "Oppression escalates, preparing for Moses."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 8,
+      "word": "不认识",
+      "note": {
+        "zh": "「不认识」（yada）可指不知道，也可指不承认。",
+        "en": "\"Know\" (yada) may mean be unaware or not acknowledge."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "督工",
+      "note": {
+        "zh": "「督工」是监督强迫劳动的官员。",
+        "en": "\"Taskmasters\" supervised forced labor."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "希伯来",
+      "note": {
+        "zh": "「希伯来人」是外人对以色列人的称呼。",
+        "en": "\"Hebrew\" is the outsider's term for Israelites."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "敬畏神",
+      "note": {
+        "zh": "「敬畏神」是这些收生婆行动的原因。",
+        "en": "\"Feared God\" is the reason for the midwives' action."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "成立家室",
+      "note": {
+        "zh": "「成立家室」是神赐她们家庭与后裔。",
+        "en": "\"Families\" means God gave them households and descendants."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：在你的处境中，有没有需要「敬畏神过于顺从人」的事？今天为此祷告，求神给你勇气。",
+    "en": "In your situation, is there something where you must fear God above obeying people? Pray today for courage."
+  }
+}
