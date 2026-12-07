@@ -1,0 +1,258 @@
+{
+  "bookId": "romans",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "罗马书 第 7 章：我真是苦啊",
+    "en": "Romans 7: Wretched Man That I Am"
+  },
+  "subtitle": {
+    "zh": "我真是苦啊！谁能救我脱离这取死的身体呢？感谢神，靠着我们的主耶稣基督就能脱离了。",
+    "en": "Wretched man that I am! Who will deliver me from this body of death? Thanks be to God through Jesus Christ our Lord!"
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "这一章是罗马书最让人有共鸣、也最有争论的一章。保罗先用婚姻的比喻（1–6）：律法管人是在活着的时候；丈夫死了，妻子就脱离丈夫的律法。信徒借着基督的身体对律法死了，归于那从死里复活的。接着他回答：律法是罪吗？断乎不是！律法使人知罪（7–13）。最后是著名的第 14–25 节：「我所愿意的，我并不做；我所恨恶的，我倒去做。」「我真是苦啊！谁能救我脱离这取死的身体呢？」答案在第 25 节：感谢神，靠着我们的主耶稣基督。",
+    "en": "The most relatable and debated chapter of Romans. Paul first uses a marriage illustration (1–6): the law binds a person only while alive; if the husband dies the wife is free. Believers died to the law through Christ's body to belong to the risen one. Then: is the law sin? By no means! The law reveals sin (7–13). Finally the famous 14–25: \"For I do not do the good I want, but the evil I do not want is what I keep on doing.\" \"Wretched man that I am! Who will deliver me from this body of death?\" The answer: thanks be to God through Jesus Christ our Lord."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 7–25 节的「我」是谁？",
+        "en": "Who is the \"I\" in verses 7–25?"
+      },
+      "answer": {
+        "zh": "这是圣经解释中最著名的争论之一。主要读法有：一，保罗回顾归信前的自己（在律法下的挣扎）；二，是归信后基督徒的普遍经历（属灵争战，奥古斯丁和宗教改革传统多采此说）；三，「我」是修辞性的，代表在律法之下的以色列或亚当，而不是保罗个人的经历；四，是受律法审视的人，既包括归信前也包括归信后的某些状态。读者可以注意：第 8 章开头说「如今，那些在基督耶稣里的就不定罪了」，与 7 章结尾形成对比。",
+        "en": "One of the most famous interpretive debates. Main views: one, Paul looking back at his pre-conversion struggle under the law; two, the typical experience of a Christian in spiritual conflict (Augustine and Reformation traditions often hold this); three, a rhetorical \"I\" representing Israel under law or Adam, not Paul's own experience; four, anyone confronted by the law, including pre- and some post-conversion states. Note chapter 8 opens with \"no condemnation for those in Christ Jesus,\" contrasting with chapter 7's end."
+      },
+      "relatedVerses": [
+        7,
+        14,
+        15,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "保罗是不是在说律法不好？",
+        "en": "Is Paul saying the law is bad?"
+      },
+      "answer": {
+        "zh": "不是。他说「律法是圣洁的，诫命也是圣洁、公义、良善的」（12 节）。问题不在律法，而在罪：罪「趁着机会」借着诫命「引诱」人（8、11 节）。律法的作用是显出罪的真相，使罪「更显出是恶极了」（13 节）。",
+        "en": "No. He says \"the law is holy, and the commandment is holy and righteous and good\" (12). The problem is sin, which \"seizing an opportunity\" uses the commandment to deceive (8, 11). The law exposes sin, making it \"sinful beyond measure\" (13)."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "婚姻的比喻说明什么？",
+        "en": "What does the marriage illustration show?"
+      },
+      "answer": {
+        "zh": "保罗用一个法律上的原则：死亡终止约束。妇人在丈夫活着时被律法约束，丈夫死了就脱离（2–3 节）。他把它应用到信徒：我们借着基督的死在律法上也「死了」，可以归于复活的基督。这个比喻的细节（谁是丈夫、谁是妇人）不必逐项对应，重点是「死亡带来释放」。",
+        "en": "A legal principle: death ends obligation. A wife is bound while her husband lives, free when he dies (2–3). Paul applies it: through Christ's death we died to the law and can belong to the risen Christ. The details (who is the husband, who the wife) need not match one for one; the point is that death brings release."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 18 节「肉体之中没有良善」是什么意思？",
+        "en": "What does \"nothing good dwells in my flesh\" mean?"
+      },
+      "answer": {
+        "zh": "「肉体」（sarx）在保罗书信中常指人在罪的权势下的状态，不只是身体。「在我里头，就是我肉体之中，没有良善」说明：靠自己的力量无法持守律法。保罗没有说人的本性「全然」没有任何良善（他在第 2 章也承认外邦人有良心），而是说在对抗罪的争战中，人靠自己无力。",
+        "en": "\"Flesh\" (sarx) in Paul often means the human condition under sin's power, not only the body. \"Nothing good dwells in me, that is, in my flesh\" says that by one's own strength the law cannot be kept. Paul does not claim human nature has no good at all (chapter 2 grants Gentile conscience) but that in the struggle against sin one is powerless alone."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「谁能救我」的答案是什么？",
+        "en": "What is the answer to \"who will deliver me?\""
+      },
+      "answer": {
+        "zh": "第 25 节的答案是「感谢神，靠着我们的主耶稣基督」。有些学者认为 25 节的后半句似乎打断了论证，可能指出这个争战仍在持续（与第 8 章对比）。无论如何，答案不是更多的努力，而是基督，第 8 章接着展开圣灵的释放。",
+        "en": "Verse 25's answer is \"Thanks be to God through Jesus Christ our Lord.\" Some scholars see the second half as interrupting the argument, possibly noting the struggle continues (contrasted with chapter 8). Either way the answer is not more effort but Christ, and chapter 8 unfolds the Spirit's liberation."
+      },
+      "relatedVerses": [
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "婚姻的比喻",
+        "en": "Marriage illustration"
+      },
+      "note": {
+        "zh": "死亡终止律法的约束。",
+        "en": "Death ends the law's claim."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "律法使人知罪",
+        "en": "The law reveals sin"
+      },
+      "note": {
+        "zh": "律法是圣洁的，罪才是问题。",
+        "en": "The law is holy; sin is the problem."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "我所愿意的，我不做",
+        "en": "What I want I do not do"
+      },
+      "note": {
+        "zh": "保罗最坦诚的自我描写。",
+        "en": "Paul's most honest self-portrait."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25
+      ],
+      "title": {
+        "zh": "谁能救我",
+        "en": "Who will rescue me"
+      },
+      "note": {
+        "zh": "答案是耶稣基督。",
+        "en": "The answer is Jesus Christ."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "属肉体",
+      "note": {
+        "zh": "「属肉体」指在罪的权势下的状态。",
+        "en": "\"In the flesh\" means under sin's power."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "不可起贪心",
+      "note": {
+        "zh": "「不可起贪心」是第十条诫命。",
+        "en": "\"Do not covet\" is the tenth commandment."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "卖给罪",
+      "note": {
+        "zh": "「卖给罪」像奴隶被出售。",
+        "en": "\"Sold under sin\" is like a slave sold."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "里面的意思",
+      "note": {
+        "zh": "「里面的意思」指内在的人，喜欢神的律。",
+        "en": "\"Inner being\" delights in God's law."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "取死的身体",
+      "note": {
+        "zh": "「取死的身体」是受死亡与罪辖制的身体。",
+        "en": "\"Body of death\" is the body under sin and death."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你也有「想做却做不到」的挣扎，今天不要只靠加倍努力：用一句话把它交给神，并告诉一位可信的人。",
+    "en": "If you too struggle to do what you want, don't merely try harder today: hand it to God in a sentence and tell a trusted person."
+  }
+}

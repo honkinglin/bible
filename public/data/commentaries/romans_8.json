@@ -1,0 +1,263 @@
+{
+  "bookId": "romans",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "罗马书 第 8 章：没有定罪，没有隔绝",
+    "en": "Romans 8: No Condemnation, No Separation"
+  },
+  "subtitle": {
+    "zh": "无论是死，是生……都不能叫我们与神的爱隔绝；这爱是在我们的主基督耶稣里的。",
+    "en": "Neither death nor life... will be able to separate us from the love of God in Christ Jesus our Lord."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "这是罗马书的高峰，常被称为新约最伟大的章节之一。开头一句：如今，那些在基督耶稣里的就不定罪了（1）。圣灵的律释放了我们，使律法的义成就在随从圣灵的人身上（2–4）。体贴肉体的是死，体贴圣灵的是生命、平安（5–8）。神的灵住在信徒心里，使必死的身体也要活过来（9–11）。凡被神的灵引导的，都是神的儿子，因此呼叫「阿爸！父！」（12–17）。接着是对受造之物的盼望：现在的苦楚不足介意，受造之物一同叹息，等候得赎（18–25）。圣灵也替我们祷告（26–27）。「万事都互相效力」（28），预先所知道的又预先定下……（29–30）。最后是一连串的问题与得胜的宣告：谁能使我们与基督的爱隔绝？（31–39）。",
+    "en": "The summit of Romans, often called one of the greatest chapters of the New Testament. It opens: there is now no condemnation for those who are in Christ Jesus (1). The Spirit's law frees us so the law's righteous requirement is fulfilled in those who walk by the Spirit (2–4). To set the mind on the flesh is death, on the Spirit life and peace (5–8). God's Spirit dwells in believers and will give life to mortal bodies (9–11). All led by the Spirit are sons of God and cry \"Abba! Father!\" (12–17). Then hope for creation: present sufferings are not worth comparing; creation groans, awaiting redemption (18–25). The Spirit intercedes for us (26–27). \"All things work together for good\" (28); those He foreknew He predestined... (29–30). Finally a series of questions and a triumphant declaration: who shall separate us from Christ's love? (31–39)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「不定罪」是什么意思？",
+        "en": "What does \"no condemnation\" mean?"
+      },
+      "answer": {
+        "zh": "「定罪」是法庭上的判决。第 1 节说，在基督耶稣里的人，不再面对神的定罪判决（与第 5 章的「称义」相连）。这不是说信徒不会犯罪、不需要悔改，而是说他们的身份已经改变：不是在罪的权势下，而是在恩典与圣灵之下。",
+        "en": "\"Condemnation\" is a courtroom verdict. Verse 1 says those in Christ Jesus no longer face God's condemning verdict (linked to chapter 5's justification). It does not mean believers never sin or need repentance but that their status has changed: not under sin's power but under grace and the Spirit."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「阿爸，父」是什么意思？",
+        "en": "What is \"Abba, Father\"?"
+      },
+      "answer": {
+        "zh": "「阿爸」是亚兰文中孩子对父亲的亲切称呼。耶稣在客西马尼园也这样称呼神（马可福音 14:36）。保罗说信徒因圣灵而有「儿子的心」，不再是害怕的奴仆。常有人说「阿爸」等于「爸爸」，学者提醒这个说法并不完全准确，它是亲密的称呼，但也有尊敬的含义。",
+        "en": "\"Abba\" is the Aramaic child's address to a father. Jesus used it in Gethsemane (Mark 14:36). Paul says believers have the Spirit of sonship and are no longer fearful slaves. It is often glossed \"daddy,\" which scholars say is not quite accurate: it is intimate but also respectful."
+      },
+      "relatedVerses": [
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「受造之物」的叹息是什么意思？",
+        "en": "What is the groaning of creation?"
+      },
+      "answer": {
+        "zh": "第 19–22 节说受造之物「服在虚空之下」，一同叹息，等候神的众子显出来，脱离败坏的辖制。解经家一般理解为：堕落的影响波及整个受造界（创世记 3:17–19），并盼望将来的更新（启示录 21:1–5；以赛亚书 65:17）。这段常被用于基督教的环境关怀与新天新地的盼望。",
+        "en": "Verses 19–22 say creation was \"subjected to futility\" and groans, awaiting the sons of God's revealing, freed from corruption. Interpreters generally take it as the fall's effects touching the whole created order (Genesis 3:17–19) with hope for renewal (Revelation 21:1–5; Isaiah 65:17). It is often used for Christian creation care and new-creation hope."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 28 节「万事互相效力」是说所有的事都是好的吗？",
+        "en": "Does verse 28 mean everything is good?"
+      },
+      "answer": {
+        "zh": "不是。保罗没有说所有事情本身都好，而是说神使万事「互相效力，叫爱神的人得益处」。这个「益处」在上下文中指「效法他儿子的模样」（29 节），而不是一切顺利。原文的主语也有不同读法：「万事」或「神」使万事效力。这节经文不应被用来轻率地安慰正在经历巨大伤痛的人。",
+        "en": "No. Paul does not say all things are good but that God works all things together for the good of those who love Him. In context \"good\" is being conformed to His Son's image (29), not smooth circumstances. The grammatical subject also has readings: \"all things\" or \"God\" works. It should not be used glibly to comfort those in deep pain."
+      },
+      "relatedVerses": [
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「预先所知道的……预先定下」怎样理解？",
+        "en": "How are foreknowledge and predestination understood (29–30)?"
+      },
+      "answer": {
+        "zh": "这是神学上最具争论的问题之一。改革宗传统多认为神的预知即「预先爱」，预定是神无条件的拣选；阿米念传统多认为预知是神预见人的信心，预定是针对信的群体；天主教与东正教也有各自的说明。许多读者同时注意：保罗在这里的重点不是推测神的内幕，而是保证：被召的人必得荣耀（链条的终点是「得荣耀」，没有一环断裂），以此坚固患难中的信徒。",
+        "en": "One of the most debated theological topics. Reformed traditions often take foreknowledge as \"fore-loving\" and predestination as unconditional election; Arminian traditions take foreknowledge as God's foreseeing faith and predestination as for the group of believers; Catholic and Orthodox have their own accounts. Many note Paul's emphasis is not speculating on God's inner counsel but assuring that the called will be glorified (the chain ends in glory with no broken link), strengthening believers in suffering."
+      },
+      "relatedVerses": [
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "没有定罪",
+        "en": "No condemnation"
+      },
+      "note": {
+        "zh": "在基督里，不再面对定罪的审判。",
+        "en": "In Christ, no more condemning verdict."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "神的儿女",
+        "en": "Children of God"
+      },
+      "note": {
+        "zh": "因圣灵，我们呼叫「阿爸，父」。",
+        "en": "By the Spirit we cry \"Abba, Father.\""
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "叹息与盼望",
+        "en": "Groaning and hope"
+      },
+      "note": {
+        "zh": "受造之物、信徒与圣灵一同叹息，盼望将来的荣耀。",
+        "en": "Creation, believers and the Spirit groan, hoping for glory."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        37,
+        38,
+        39
+      ],
+      "title": {
+        "zh": "不能隔绝",
+        "en": "No separation"
+      },
+      "note": {
+        "zh": "没有任何事物能使我们与神的爱隔绝。",
+        "en": "Nothing can separate us from God's love."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "不定罪",
+      "note": {
+        "zh": "「不定罪」（katakrima）是法庭的定罪判决。",
+        "en": "\"No condemnation\" (katakrima) is a courtroom verdict."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "阿爸",
+      "note": {
+        "zh": "「阿爸」是亚兰文的亲切称呼。",
+        "en": "\"Abba\" is the Aramaic term of endearment."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "初结果子",
+      "note": {
+        "zh": "「初结的果子」指圣灵是将来全部收成的保证。",
+        "en": "\"First fruits\" means the Spirit pledges the full harvest."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "说不出来的叹息",
+      "note": {
+        "zh": "「说不出来的叹息」是圣灵为我们祷告的方式。",
+        "en": "\"Wordless groanings\" are how the Spirit intercedes."
+      }
+    },
+    {
+      "verse": 37,
+      "word": "得胜有余",
+      "note": {
+        "zh": "「得胜有余」（hypernikomen）是「超级得胜」。",
+        "en": "\"More than conquerors\" (hypernikomen) is super-conquering."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当你觉得自己不够好、不够强时，大声念第 38–39 节，并把其中一个「不能」换成你正面对的处境。",
+    "en": "When you feel not good or strong enough, read verses 38–39 aloud and replace one \"nothing\" with the situation you now face."
+  }
+}

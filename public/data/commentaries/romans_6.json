@@ -1,0 +1,248 @@
+{
+  "bookId": "romans",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "罗马书 第 6 章：向罪死，向神活",
+    "en": "Romans 6: Dead to Sin, Alive to God"
+  },
+  "subtitle": {
+    "zh": "罪的工价乃是死；惟有神的恩赐，在我们的主基督耶稣里，乃是永生。",
+    "en": "The wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "保罗回答一个自然的疑问：恩典既显多，我们可以仍在罪中吗？断乎不可！我们在罪上死了的人，岂可仍在罪中活着？他以洗礼为例：受洗归入基督耶稣的，是受洗归入他的死，与他同埋葬，也要与他同复活，使我们一举一动有新生的样式（1–11）。因此罪不应在你们必死的身上作王，要把肢体献给神，作义的器具（12–14）。后半用奴仆的比喻：你们献上自己作谁的奴仆，就作谁的奴仆；你们既从罪里得了释放，就作了义的奴仆，有成圣的果子，结局是永生（15–22）。最后一节：罪的工价乃是死，神的恩赐乃是永生（23）。",
+    "en": "Paul answers a natural question: shall we sin that grace may abound? By no means! How can we who died to sin still live in it? He points to baptism: those baptized into Christ Jesus were baptized into His death, buried with Him and will be raised with Him so we walk in newness of life (1–11). So sin must not reign in your mortal body; present yourselves to God as instruments of righteousness (12–14). The second half uses slavery imagery: you are slaves of the one you obey; freed from sin you became slaves of righteousness, with the fruit of sanctification and the end eternal life (15–22). The last verse: the wages of sin is death, the free gift of God eternal life (23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「受洗归入他的死」是什么意思？",
+        "en": "What does \"baptized into His death\" mean?"
+      },
+      "answer": {
+        "zh": "保罗用洗礼的图像说明信徒与基督的联合：下水象征与基督一同埋葬，出水象征一同复活。不同传统对洗礼的理解不同（有的强调洗礼本身的效力，有的强调它是信徒认同基督的标志），但在这里的重点是：信徒与基督的死与复活相联，所以不能再安然活在罪中。",
+        "en": "Paul uses baptism's imagery for the believer's union with Christ: going under pictures burial with Him, rising pictures resurrection. Traditions understand baptism differently (some stress its efficacy, others its sign of identification), but here the point is union with Christ's death and resurrection, so one cannot live comfortably in sin."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「旧人和他同钉十字架」是说罪的倾向消失了吗？",
+        "en": "Does \"our old self was crucified\" mean sin's tendency is gone?"
+      },
+      "answer": {
+        "zh": "不是。保罗接着说「不要容罪在你们必死的身上作王」（12 节），说明罪的势力仍在，信徒需要不断抵挡。「旧人」（old self）指在亚当里的旧身份与生命方式；「使罪身灭绝」（6 节）也可译「使罪的身体失去权势」。这是已经成就的身份，与每日要活出来的现实之间的张力（比较第 7 章）。",
+        "en": "No. Paul goes on: \"let not sin reign in your mortal body\" (12), so sin's power remains and believers must resist. The \"old self\" is the old identity and way of life in Adam; \"body of sin brought to nothing\" (6) can also mean \"rendered powerless.\" It is the tension between an accomplished status and a daily reality (compare chapter 7)."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「算为」（11 节）是什么意思？",
+        "en": "What does \"consider yourselves\" in verse 11 mean?"
+      },
+      "answer": {
+        "zh": "「看自己是死的」中的动词（logizomai）与第 4 章「算为义」同词，意思是「以……为真」。保罗要信徒按神已完成的事实来看自己，并据此生活。这不是自我暗示，而是按福音的事实重新定位。",
+        "en": "The verb (logizomai) is the same as \"counted\" in chapter 4: \"reckon as true.\" Paul asks believers to view themselves by what God has done and live accordingly. It is not self-suggestion but reorienting by gospel fact."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么说信徒是「奴仆」？",
+        "en": "Why call believers \"slaves\"?"
+      },
+      "answer": {
+        "zh": "第 16–22 节用奴仆的比喻：人总是服事某个主人，不是罪就是神。保罗说「照人的常话说」（19 节），承认比喻的局限。许多读者要注意：奴仆的比喻在古代世界的含义很具体，现代读者不应把它与人对人的奴役混同；保罗在这里的意思是：基督徒不是「自由到不属于任何人」，而是从罪的辖制转到公义与神的归属。",
+        "en": "Verses 16–22 use slavery imagery: people always serve some master, sin or God. Paul says \"I am speaking in human terms\" (19), admitting the image's limits. The metaphor had concrete meaning in the ancient world and should not be confused with human-over-human slavery; Paul means believers are not \"free to belong to no one\" but have moved from sin's rule to belonging to righteousness and God."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「罪的工价乃是死」怎样与「恩赐」对比？",
+        "en": "How does \"wages\" contrast with \"gift\"?"
+      },
+      "answer": {
+        "zh": "「工价」是做工应得的，「恩赐」（charisma）是白白的。保罗用同一个比喻说明：死是罪应得的结果，永生却不是人应得的，而是神的恩赐。这呼应第 4 章「做工的得工价」。",
+        "en": "\"Wages\" are earned, a \"gift\" (charisma) is free. Death is sin's earned result, but eternal life is not earned but God's gift, echoing chapter 4's \"wages to the worker.\""
+      },
+      "relatedVerses": [
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "恩典不是放纵",
+        "en": "Grace is not license"
+      },
+      "note": {
+        "zh": "断乎不可：向罪死了的岂可仍活在罪中。",
+        "en": "By no means: those dead to sin cannot live in it."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "与基督同死同活",
+        "en": "United with Christ"
+      },
+      "note": {
+        "zh": "受洗象征与基督的死与复活联合。",
+        "en": "Baptism symbolizes union with His death and resurrection."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "算为与献上",
+        "en": "Reckon and present"
+      },
+      "note": {
+        "zh": "按事实看自己，并把肢体献给神。",
+        "en": "See yourselves truly and present your members to God."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23
+      ],
+      "title": {
+        "zh": "成圣与永生",
+        "en": "Sanctification and eternal life"
+      },
+      "note": {
+        "zh": "罪的工价是死，神的恩赐是永生。",
+        "en": "The wages of sin is death; God's gift is eternal life."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "断乎不可",
+      "note": {
+        "zh": "「断乎不可」（me genoito）是强烈的否定。",
+        "en": "\"By no means\" (me genoito) is a strong denial."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "新生的样式",
+      "note": {
+        "zh": "「新生的样式」指生活方式。",
+        "en": "\"Newness of life\" is a way of living."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "算",
+      "note": {
+        "zh": "logizomai，以为真，按事实看待。",
+        "en": "logizomai: reckon as true."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "器具",
+      "note": {
+        "zh": "「器具」可指兵器或工具。",
+        "en": "\"Instruments\" can mean weapons or tools."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "恩赐",
+      "note": {
+        "zh": "charisma，白白的礼物。",
+        "en": "charisma: a free gift."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天选一个你习惯性「顺从」的旧反应，对自己说：「这不再是我的主。」然后做一个相反的小动作。",
+    "en": "Choose one old reflex you habitually obey, say \"this is no longer my master,\" and do one small opposite action."
+  }
+}

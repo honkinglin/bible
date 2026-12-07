@@ -1,0 +1,256 @@
+{
+  "bookId": "romans",
+  "chapter": 9,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "罗马书 第 9 章：拣选与怜悯",
+    "en": "Romans 9: Election and Mercy"
+  },
+  "subtitle": {
+    "zh": "这不在乎那定意的，也不在乎那奔跑的，只在乎发怜悯的神。",
+    "en": "So then it depends not on human will or exertion, but on God, who has mercy."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "保罗在第 8 章的高峰后，突然转向一个沉重的问题：他的同胞以色列人为什么大多没有接受基督？他先表达深切的忧伤，甚至愿意为他们被咒诅（1–5）。接着他说神的话没有落空，因为「从以色列生的不都是以色列人」，以撒、雅各（以扫与雅各）说明神的应许与拣选（6–13）。这引出反问：神有什么不公平吗？保罗引摩西与法老的例子，说神有怜悯的主权（14–18）。再用窑匠与泥的比喻（19–24），并引用何西阿书和以赛亚书说明神也呼召外邦人、并为以色列保留余数（25–29）。最后一段指出：外邦人因信得义，以色列人追求律法的义，却跌在绊脚石上（30–33）。",
+    "en": "After chapter 8's summit Paul turns abruptly to a heavy question: why have most of his fellow Israelites not accepted Christ? He expresses deep anguish, even willing to be accursed for them (1–5). He says God's word has not failed, for \"not all who are descended from Israel belong to Israel,\" illustrated by Isaac and Jacob (6–13). The objection: is God unjust? Paul cites Moses and Pharaoh on God's sovereign mercy (14–18), then the potter and clay (19–24), and quotes Hosea and Isaiah that God also calls Gentiles and keeps a remnant of Israel (25–29). The last section: Gentiles attained righteousness by faith, but Israel pursuing law-righteousness stumbled over the stumbling stone (30–33)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 5 节的「基督……是神」怎样断句？",
+        "en": "How is verse 5 punctuated?"
+      },
+      "answer": {
+        "zh": "希腊文原文没有标点，所以这句有两种读法：一，「基督……他是在万有之上，永远可称颂的神」，直接称基督为神（和合本、多数传统）；二，在「基督」之后断开，后半句成为对神的颂赞：「愿那在万有之上的神永远被称颂」。两种读法在学界都有支持者。多数基督教传统采第一种，因为它与保罗的其他经文（如腓立比书 2:6、提多书 2:13）一致。",
+        "en": "The Greek has no punctuation, so two readings: one, \"the Christ... who is God over all, blessed forever\" calling Christ God (the CUV and most traditions); two, a break after \"Christ\" making the rest a doxology: \"God who is over all be blessed forever.\" Scholars support both. Most Christian traditions take the first, consistent with Philippians 2:6 and Titus 2:13."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「雅各是我所爱的；以扫是我所恶的」是什么意思？",
+        "en": "What does \"Jacob I loved, Esau I hated\" mean?"
+      },
+      "answer": {
+        "zh": "这句引自玛拉基书 1:2–3。在希伯来语惯用法中，「爱」与「恶」常指「选择」与「不选择」（比较路加福音 14:26）。许多解经家指出，这里的「雅各」和「以扫」也代表以色列和以东两个民族，而不只是个人。创世记 25:23 说「大的要服事小的」，是神的拣选，不是因为人的行为（11 节）。关于是否涉及个人永恒的命运，不同传统看法不同。",
+        "en": "Quoted from Malachi 1:2–3. In Hebrew idiom \"love\" and \"hate\" often mean \"choose\" and \"not choose\" (compare Luke 14:26). Many point out \"Jacob\" and \"Esau\" also stand for the nations Israel and Edom, not only individuals. Genesis 25:23 says \"the older shall serve the younger,\" God's choosing independent of works (11). Traditions differ on whether this concerns individuals' eternal destiny."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「要叫谁刚硬就叫谁刚硬」是说神使人不信吗？",
+        "en": "Does \"He hardens whomever He wills\" mean God makes people unbelieve?"
+      },
+      "answer": {
+        "zh": "保罗引用法老的例子（出埃及记 9:16）。出埃及记里有时说法老自己刚硬（8:15），有时说神使他刚硬（9:12），解经家对二者关系有多种解释：神的刚硬是回应法老自己的刚硬，或是神在更深层的主权中使用人的刚硬。读者也需要同读第 11 章，那里保罗说神的目的是怜悯众人（11:32）。这段是拣选教义的核心经文之一，不同传统（改革宗、阿米念、天主教等）解释不同。",
+        "en": "Paul cites Pharaoh (Exodus 9:16). Exodus says Pharaoh hardened his own heart (8:15) and that God hardened it (9:12); interpreters explain the relation variously: God's hardening responds to Pharaoh's own, or God uses human hardness within deeper sovereignty. Read also chapter 11, where Paul says God's purpose is mercy for all (11:32). A central text for election, with Reformed, Arminian, Catholic and other traditions interpreting differently."
+      },
+      "relatedVerses": [
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "窑匠与泥的比喻想说什么？",
+        "en": "What is the potter and clay saying?"
+      },
+      "answer": {
+        "zh": "这个比喻来自旧约（以赛亚书 29:16；45:9；耶利米书 18:1–10）。保罗借此回应「他为什么还指责人」的质问（19 节），强调受造者没有资格要求造物主交代。解经家提醒：耶利米书 18 章里陶匠的比喻是说，如果国家悔改，神会改变计划，所以这个比喻不一定表示神的作为任意决定。第 22–23 节的「器皿」是个人还是群体、「预备遭毁灭」是神所预备还是自取，都有争论。",
+        "en": "The image comes from the Old Testament (Isaiah 29:16; 45:9; Jeremiah 18:1–10). Paul uses it against \"why does He still find fault?\" (19), stressing the creature cannot demand an account of the Creator. Interpreters note Jeremiah 18's potter says if a nation repents God changes His plan, so the image may not imply arbitrariness. Debated: are the \"vessels\" individuals or groups, and \"prepared for destruction\" by God or by themselves (22–23)."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「绊脚石」是什么？",
+        "en": "What is the \"stumbling stone\"?"
+      },
+      "answer": {
+        "zh": "第 33 节结合了以赛亚书 8:14 和 28:16：神在锡安放一块石头，对信靠的人是根基，对不信的人却成了绊脚的石头。保罗和彼得（彼得前书 2:6–8）都把它应用于基督。以色列人追求律法的义，却因着不凭信心而跌倒。",
+        "en": "Verse 33 joins Isaiah 8:14 and 28:16: God lays a stone in Zion, a foundation for those who trust and a stumbling stone to those who don't. Paul and Peter (1 Peter 2:6–8) both apply it to Christ. Israel pursued law-righteousness not by faith and stumbled."
+      },
+      "relatedVerses": [
+        31,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "深切的忧伤",
+        "en": "Deep sorrow"
+      },
+      "note": {
+        "zh": "保罗为同胞的心。",
+        "en": "Paul's heart for his people."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "以色列的特权",
+        "en": "Israel's privileges"
+      },
+      "note": {
+        "zh": "儿子的名分、诸约、律法、应许，基督从他们而出。",
+        "en": "Adoption, covenants, law, promises, and Christ came from them."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "神的怜悯",
+        "en": "God's mercy"
+      },
+      "note": {
+        "zh": "怜悯的主权。",
+        "en": "Sovereign mercy."
+      },
+      "badge": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "title": {
+        "zh": "外邦人与余数",
+        "en": "Gentiles and the remnant"
+      },
+      "note": {
+        "zh": "神呼召犹太人与外邦人，并为以色列存留余种。",
+        "en": "God calls Jew and Gentile and preserves a remnant."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "咒诅",
+      "note": {
+        "zh": "「咒诅」（anathema）是被隔绝。",
+        "en": "\"Accursed\" (anathema) is cut off."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "神",
+      "note": {
+        "zh": "此节的断句有两种读法。",
+        "en": "This verse has two punctuations."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "恶",
+      "note": {
+        "zh": "「恶」在希伯来语意中可指「不选择」。",
+        "en": "\"Hated\" in Hebrew idiom can mean \"not chosen.\""
+      }
+    },
+    {
+      "verse": 21,
+      "word": "窑匠",
+      "note": {
+        "zh": "「窑匠」是创造者的比喻。",
+        "en": "\"Potter\" is a creator image."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "绊脚石",
+      "note": {
+        "zh": "「绊脚石」出自以赛亚书 8:14。",
+        "en": "\"Stumbling stone\" is from Isaiah 8:14."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "这一章不适合快读。今天选第 14–16 节，念出来，并诚实对神说：这里有我不明白的地方。",
+    "en": "This chapter shouldn't be rushed. Today read verses 14–16 aloud and tell God honestly: there is something here I don't understand."
+  }
+}
