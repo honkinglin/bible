@@ -1,0 +1,197 @@
+{
+  "bookId": "psalms",
+  "chapter": 35,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 35 篇：为我争辩的神",
+    "en": "Psalm 35: The God Who Contends for Me"
+  },
+  "subtitle": {
+    "zh": "被无故恨恶的人，把案子交给神：他们以恶报善，我却曾为他们披麻禁食。",
+    "en": "One hated without cause hands his case to God: they repay evil for good, though I wore sackcloth and fasted for them."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "诗人向耶和华求：与我相争的，求你与他们相争。他求神拿起盾牌、枪来帮助他，对他的灵魂说：我是拯救你的。他求神使追赶他的人退后羞愧，像风前的糠，有神的使者追赶他们。因为他们无故暗设网罗。他数算：他们向我以恶报善，我却在他们有病时披麻禁食，为他们像为朋友、弟兄、母亲哀痛。他们在我患难时却聚集嘲笑，说「阿哈」。他求神不要闭口、不要远离，求神判清他的事，伸明他的冤。诗的结尾，他应许要在大会中称谢，用舌头终日论说神的公义。",
+    "en": "The psalmist asks: contend, LORD, with those who contend with me. He asks God to take shield and spear and say to his soul, \"I am your salvation.\" He asks that those who seek his life be put to shame, like chaff before the wind with the angel of the LORD driving them on, because without cause they hid a net for him. He recounts: they repay me evil for good, though when they were ill I put on sackcloth and fasted, grieving for them as for a friend or brother or mother. Yet in my stumbling they gather and mock, saying \"Aha!\" He asks God not to be silent or far, to vindicate him. He ends promising to thank the LORD in the great assembly and tell of his righteousness all day long."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗有些很强烈的咒诅，基督徒能读吗？",
+        "en": "This psalm has strong curses. Can Christians read it?"
+      },
+      "answer": {
+        "zh": "这样的诗被称为「咒诅诗」或「呼求审判的诗」。许多解经家提醒几点：第一，诗人没有自己动手报复，而是把审判交给神；第二，诗人这样祷告，是因为他受到了无故的、持久的恶待；第三，新约有耶稣爱仇敌的教导（路加福音 6:27-28），同时耶稣自己也引用类似的诗篇（见下）。这样的诗，可以帮助我们把真实的愤怒交给神，而不是压抑，也不是自己报复。",
+        "en": "Such psalms are called imprecatory or psalms of judgment. Many interpreters note: first, the psalmist does not take vengeance himself but leaves judgment to God; second, he prays this way because of unjust, sustained mistreatment; third, the New Testament has Jesus' teaching to love enemies (Luke 6:27-28), while Jesus himself quotes similar psalms (see below). Such psalms help us bring real anger to God instead of suppressing it or taking revenge."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣是否引用了这首诗？",
+        "en": "Did Jesus quote this psalm?"
+      },
+      "answer": {
+        "zh": "约翰福音 15:25 中耶稣说：「这是要应验他们律法上所记的话：他们无故地恨我。」这里的「律法」是广义的圣经。许多解经家认为这可能指诗篇 35:19 或 69:4，两处都有「无故恨我」的措辞，所以不能确定是哪一处，但这两首诗的受苦义人形象，在新约中常被用来描述耶稣。",
+        "en": "In John 15:25 Jesus says: \"This is to fulfill the word that is written in their Law: 'They hated me without a cause.'\" \"Law\" here is broad for Scripture. Many interpreters think it may refer to Psalm 35:19 or 69:4, both with \"hate me without cause,\" so we cannot be sure which, but the suffering righteous in these psalms is often used in the New Testament for Jesus."
+      },
+      "relatedVerses": [
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 13-14 节说的是什么？",
+        "en": "What are verses 13-14 about?"
+      },
+      "answer": {
+        "zh": "诗人说，当这些人有病时，他曾披麻、禁食，为他们祷告，好像为朋友、弟兄、母亲哀痛。可是现在他们以恶报善。这一段是诗人为自己辩白的根据：他不是无缘无故被人恨恶，而是善待他们之后，反被伤害。这样的描写，也令人想起诗篇 109:4-5。",
+        "en": "He says when these people were ill he wore sackcloth, fasted and prayed for them, grieving as for a friend, brother or mother. Now they repay evil for good. This is his ground for defending himself: he is not hated without reason but harmed after treating them kindly. It recalls Psalm 109:4-5."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「耶和华的使者」追赶他们是什么意思？",
+        "en": "What does it mean that \"the angel of the LORD\" pursues them?"
+      },
+      "answer": {
+        "zh": "第 5-6 节说，愿耶和华的使者赶逐、追赶他们。在圣经中，神的使者常常是神自己介入的方式（参出埃及记 14:19、以赛亚书 37:36）。诗人在这里不是自己行动，而是求神的使者代他行动。",
+        "en": "Verses 5-6 ask that the angel of the LORD drive and pursue them. In Scripture the LORD's angel is often how God himself intervenes (compare Exodus 14:19, Isaiah 37:36). Here the psalmist does not act but asks God's angel to act on his behalf."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "我是拯救你的",
+        "en": "I am your salvation"
+      },
+      "note": {
+        "zh": "最想听见的一句话。",
+        "en": "The words he most wants to hear."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "我披麻禁食",
+        "en": "I wore sackcloth and fasted"
+      },
+      "note": {
+        "zh": "善待之后被伤害，这是最痛的事。",
+        "en": "Harmed after showing kindness is the deepest hurt."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22
+      ],
+      "title": {
+        "zh": "求你不要闭口",
+        "en": "Do not be silent"
+      },
+      "note": {
+        "zh": "最后的恳求。",
+        "en": "The final plea."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "相争",
+      "note": {
+        "zh": "原文有法庭上辩论、诉讼的意思。",
+        "en": "The Hebrew has the sense of legal dispute."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "糠",
+      "note": {
+        "zh": "风吹走的外壳，没有重量。",
+        "en": "Husks blown away, weightless."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "咬牙",
+      "note": {
+        "zh": "形容愤怒与憎恨。",
+        "en": "Gnashing teeth, picturing rage."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "阿哈",
+      "note": {
+        "zh": "嘲笑的叹词。",
+        "en": "An exclamation of mockery."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "被人误会、伤害的时候，不妨写下一篇「给神的状子」，像这首诗一样，把事实与感受都摆出来，然后留在神那里。",
+    "en": "When misunderstood or hurt, try writing a \"petition to God\" as this psalm does, laying out both facts and feelings, and leave it with him."
+  }
+}

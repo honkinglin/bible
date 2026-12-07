@@ -1,0 +1,191 @@
+{
+  "bookId": "psalms",
+  "chapter": 34,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 34 篇：你们要尝尝主恩的滋味",
+    "en": "Psalm 34: Taste and See"
+  },
+  "subtitle": {
+    "zh": "装疯逃命的人，写下一首最温暖的感恩诗：耶和华靠近伤心的人。",
+    "en": "A man who feigned madness to escape wrote one of the warmest thanksgiving psalms: the LORD is near to the brokenhearted."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "标题说这是大卫在亚比米勒面前装疯、被赶出去之后所作。诗以称颂开头：我要时时称颂耶和华。他寻求耶和华，就蒙应允，被救脱离一切恐惧。他邀请众人：你们要尝尝主恩的滋味，便知道他是美善，投靠他的人有福了。接着他像智慧教师般教导：敬畏耶和华的一无所缺，要禁止舌头出恶言，离恶行善，寻求和睦。耶和华的眼目看顾义人，他靠近伤心的人，拯救灵性痛悔的人。义人多有苦难，但耶和华救他脱离这一切，并保全他的骨头，连一根也不折断。",
+    "en": "The heading says David wrote this when he feigned madness before Abimelech and was driven away. It begins with praise: I will bless the LORD at all times. He sought the LORD and was answered, delivered from all his fears. He invites all: taste and see that the LORD is good; blessed is the one who takes refuge in him. Then, like a wisdom teacher, he instructs: those who fear the LORD lack nothing; keep your tongue from evil, turn from evil and do good, seek peace and pursue it. The LORD's eyes are on the righteous; he is near to the brokenhearted and saves the crushed in spirit. Many are the afflictions of the righteous, but the LORD delivers him from them all and keeps all his bones; not one is broken."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "标题里的「亚比米勒」是谁？",
+        "en": "Who is the \"Abimelech\" in the heading?"
+      },
+      "answer": {
+        "zh": "撒母耳记上 21:10-15 记载大卫逃到迦特王面前，在他面前装疯，被赶出去，但那里的王名叫亚吉（Achish），不是亚比米勒。学者提出一种常见的解释：亚比米勒可能是非利士王的称号，类似「法老」，亚吉是他的名字。不过这也只是推测。无论如何，这首诗的背景是大卫在极度危险中被救。",
+        "en": "1 Samuel 21:10-15 tells of David fleeing to the king of Gath, feigning madness and being driven away, but that king is named Achish, not Abimelech. A common explanation is that Abimelech was a title for Philistine kings, like Pharaoh, with Achish as his name. That is a guess. Either way, the background is David rescued in extreme danger."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「尝尝主恩的滋味」是什么意思？",
+        "en": "What does \"taste and see\" mean?"
+      },
+      "answer": {
+        "zh": "诗人邀请人亲身经历，而不仅仅是听说。彼得前书 2:3 引用这个意思，说：「你们若尝过主恩的滋味」。信仰不只是知识，也是经验：亲自投靠神的人，才真正知道他的美善。同时，这并不意味着没有苦难，第 19 节马上就说「义人多有苦难」。",
+        "en": "The psalmist invites personal experience, not just hearsay. 1 Peter 2:3 echoes it: \"if you have tasted that the Lord is good.\" Faith is not only knowledge but experience: those who take refuge in God know his goodness. It does not mean no suffering, since verse 19 immediately says \"many are the afflictions of the righteous.\""
+      },
+      "relatedVerses": [
+        8,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「保全他一身的骨头，连一根也不折断」与耶稣有什么关系？",
+        "en": "How does \"not one of his bones is broken\" relate to Jesus?"
+      },
+      "answer": {
+        "zh": "约翰福音 19:36 记载，兵丁没有打断耶稣的腿，约翰说「这些事成就了，为要应验经上的话说：他的骨头一根也不可折断」。这句话可能同时指向出埃及记 12:46（逾越节羊羔）和诗篇 34:20。学者对约翰究竟引用哪一处有不同意见，但两处都与耶稣是逾越节的羔羊这一主题相呼应。在诗篇的原意里，这是对义人受神保护的一个形象描述。",
+        "en": "John 19:36 records that the soldiers did not break Jesus' legs, saying \"these things took place that the Scripture might be fulfilled: not one of his bones will be broken.\" This may point to Exodus 12:46 (the Passover lamb) and to Psalm 34:20. Scholars differ on which John cites, though both fit the theme of Jesus as Passover lamb. In the psalm's own sense it is a vivid image of the righteous being protected by God."
+      },
+      "relatedVerses": [
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「耶和华靠近伤心的人」怎样理解？",
+        "en": "How do we understand \"the LORD is near to the brokenhearted\"?"
+      },
+      "answer": {
+        "zh": "第 18 节是整首诗最温暖的句子之一。「灵性痛悔的人」指的是谦卑、知道自己软弱的人。神不是只靠近强者，而是靠近那些破碎的人。这与诗篇 51:17「神所要的祭就是忧伤的灵」相呼应。同时，经文没有说伤心的人不会再伤心，而是说神「靠近」。",
+        "en": "Verse 18 is among the warmest lines of the psalm. \"Crushed in spirit\" means those humble and aware of their weakness. God is near not only to the strong but to the broken. It echoes Psalm 51:17, \"the sacrifices of God are a broken spirit.\" The text does not say the brokenhearted will not hurt but that God is near."
+      },
+      "relatedVerses": [
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "你们要尝尝主恩的滋味",
+        "en": "Taste and see that the LORD is good"
+      },
+      "note": {
+        "zh": "邀请亲自体验。",
+        "en": "An invitation to experience."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "耶和华靠近伤心的人",
+        "en": "The LORD is near to the brokenhearted"
+      },
+      "note": {
+        "zh": "神的靠近，是给破碎的人的。",
+        "en": "God's nearness is for the broken."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "义人多有苦难",
+        "en": "Many are the afflictions of the righteous"
+      },
+      "note": {
+        "zh": "诚实面对苦难，也宣告拯救。",
+        "en": "Honest about suffering, and about deliverance."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "装疯",
+      "note": {
+        "zh": "大卫为保命而采取的策略。",
+        "en": "David's strategy to save his life."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "使者",
+      "note": {
+        "zh": "「耶和华的使者」在敬畏他的人四围安营。",
+        "en": "\"The angel of the LORD\" encamps around those who fear him."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "禁止舌头",
+      "note": {
+        "zh": "彼得前书 3:10-12 引用了第 12-16 节。",
+        "en": "1 Peter 3:10-12 quotes verses 12-16."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "灵性痛悔",
+      "note": {
+        "zh": "原文是「灵魂被压碎」，即谦卑而破碎的人。",
+        "en": "Literally \"crushed in spirit,\" humble and broken."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "这个星期，对一个正在难过的人，不说话，只是陪着坐一会。这是「靠近伤心的人」的一种做法。",
+    "en": "This week sit with someone who is hurting, saying little. It is one way to be \"near to the brokenhearted.\""
+  }
+}
