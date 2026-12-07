@@ -1,0 +1,253 @@
+{
+  "bookId": "joshua",
+  "chapter": 14,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 14 章：迦勒的请求",
+    "en": "Joshua 14: Caleb's Request"
+  },
+  "subtitle": {
+    "zh": "求你将耶和华那日应许我的这山地给我。",
+    "en": "Now therefore give me this hill country of which the LORD spoke on that day."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章开始记载河西的分地：祭司以利亚撒、约书亚和各支派族长用阄分给九个半支派（1–5）。犹大人来到吉甲，基尼洗人迦勒对约书亚说：四十五年前摩西在加低斯·巴尼亚起誓，他脚所踏之地要归他和子孙（6–9）。如今他八十五岁，还是强壮，求把有亚衲族人的山地给他（10–12）。约书亚祝福迦勒，把希伯仑给他，因为他「专心跟从耶和华」（13–15）。",
+    "en": "The western distribution begins: Eleazar, Joshua and tribal heads divide the land by lot to the nine and a half tribes (1–5). At Gilgal Caleb the Kenizzite reminds Joshua that Moses swore at Kadesh-barnea that the land he trod would be his (6–9). Now eighty-five and still strong, he asks for the hill country with its Anakim (10–12). Joshua blesses him and gives Hebron, because he \"wholly followed the LORD\" (13–15)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "迦勒为什么在八十五岁还要攻打亚衲人？",
+        "en": "Why does Caleb at eighty-five want the Anakim's land?"
+      },
+      "answer": {
+        "zh": "他不是要求安逸之地，而是要求当年探子觉得最可怕的那块地（民数记 13:28）。他的信心不是因为年轻，而是因为神的应许（12 节）。「专心跟从」（8、9、14 节）是整段的核心词。",
+        "en": "He does not ask for a comfortable portion but the very region the spies feared (Numbers 13:28). His faith rests on God's promise, not youth (v. 12). \"Wholly followed\" (vv. 8, 9, 14) is the key phrase."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "迦勒是以色列人吗？「基尼洗人」是谁？",
+        "en": "Is Caleb an Israelite? Who are the Kenizzites?"
+      },
+      "answer": {
+        "zh": "基尼洗人是以东的一个氏族（创世记 36:11、15），后来被并入犹大支派。迦勒可能是外族血统而被接纳进犹大，也可能是犹大支派内的一个氏族。圣经里这样的例子（如喇合、路得）说明以色列的边界是向信的人开放的。关于他的族谱，学者有不同看法。",
+        "en": "The Kenizzites were an Edomite clan (Genesis 36:11, 15), later absorbed into Judah. Caleb may have been of foreign descent incorporated into Judah, or a clan within Judah. Similar cases (Rahab, Ruth) show Israel's boundary open to the faithful. Scholars differ on his lineage."
+      },
+      "relatedVerses": [
+        6,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「四十五年」是怎么算的？",
+        "en": "How are the forty-five years counted?"
+      },
+      "answer": {
+        "zh": "7、10 节说迦勒那时四十岁，现在八十五岁，隔了四十五年。从加低斯到过约旦河约三十八年，再加上征服的时间约七年，大致相符。",
+        "en": "Caleb was forty then and now eighty-five. About thirty-eight years passed from Kadesh to the Jordan, plus roughly seven of conquest, which fits."
+      },
+      "relatedVerses": [
+        7,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "迦勒是向约书亚「争取」吗？",
+        "en": "Is Caleb lobbying for himself?"
+      },
+      "answer": {
+        "zh": "他不是在要求特权，而是在要求神已经许诺的。6 节说是「耶和华借摩西指着我与你所说的话」，约书亚也是同样的见证人。约书亚给予祝福，说明这是对忠心的正当承认。",
+        "en": "He is not seeking privilege but asking for what God promised; v. 6 says it is the word spoken about both him and Joshua. Joshua's blessing recognizes faithfulness rightly."
+      },
+      "relatedVerses": [
+        6,
+        9,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "希伯仑原来叫什么？",
+        "en": "What was Hebron called before?"
+      },
+      "answer": {
+        "zh": "15 节说原名「基列·亚巴」，亚巴是亚衲族中最尊大的人。希伯仑是亚伯拉罕、撒拉等人的葬地（创世记 23 章），这块地因此对以色列有重要的历史意义。",
+        "en": "Verse 15 says it was Kiriath-arba, named for Arba, greatest of the Anakim. Hebron is where Abraham and Sarah were buried (Genesis 23), giving it deep historical meaning."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "分地的方式",
+        "en": "How the Land Was Divided"
+      },
+      "note": {
+        "zh": "拈阄分给九个半支派。",
+        "en": "By lot to the nine and a half tribes."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "摩西的应许",
+        "en": "Moses' Promise"
+      },
+      "note": {
+        "zh": "因专心跟从，地要归迦勒。",
+        "en": "The land is Caleb's because he wholly followed."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "老而强壮",
+        "en": "Strong in Old Age"
+      },
+      "note": {
+        "zh": "八十五岁仍求山地。",
+        "en": "At eighty-five he still asks for the hill country."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "希伯仑为业",
+        "en": "Hebron as Inheritance"
+      },
+      "note": {
+        "zh": "约书亚祝福，把地给他。",
+        "en": "Joshua blesses him and gives the land."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 6,
+      "word": "基尼洗",
+      "note": {
+        "zh": "以东氏族之名。",
+        "en": "An Edomite clan name."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "专心跟从",
+      "note": {
+        "zh": "原文意思是「完全充满」地跟从。",
+        "en": "The Hebrew means to follow fully."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "山地",
+      "note": {
+        "zh": "希伯仑一带的高地。",
+        "en": "The highlands around Hebron."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "祝福",
+      "note": {
+        "zh": "约书亚公开认可迦勒的忠心。",
+        "en": "Joshua publicly recognized Caleb's loyalty."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "基列·亚巴",
+      "note": {
+        "zh": "亚巴之城，亚衲族的中心。",
+        "en": "City of Arba, an Anakim center."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "忠心不是年轻时的一阵冲动，而是四十五年来一直相信同一个应许。年纪不应成为不再跟从的理由。",
+    "en": "Faithfulness is not a youthful burst but forty-five years of believing the same promise. Age is no reason to stop following."
+  }
+}

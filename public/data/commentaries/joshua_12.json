@@ -1,0 +1,234 @@
+{
+  "bookId": "joshua",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 12 章：被击败诸王的名册",
+    "en": "Joshua 12: The List of Defeated Kings"
+  },
+  "subtitle": {
+    "zh": "三十一个王。",
+    "en": "Thirty-one kings in all."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "本章是征服的总结清单。前半记录摩西和以色列人在约旦河东击败的两个王：亚摩利王西宏（2–3）和巴珊王噩（4–5），他们的地赐给两个半支派（1、6）。后半记录约书亚在河西击败的诸王，从耶利哥王到得撒王，共三十一个（7–24）：包括耶利哥、艾城、耶路撒冷、希伯仑、耶末、拉吉、伊矶伦、基色、底璧等。",
+    "en": "This chapter is a conquest summary. First, the two kings defeated east of the Jordan by Moses and Israel: Sihon of the Amorites (2–3) and Og of Bashan (4–5), whose lands went to the two and a half tribes (1, 6). Then the kings Joshua defeated west of the Jordan, from the king of Jericho to the king of Tirzah, thirty-one in all (7–24), including Jericho, Ai, Jerusalem, Hebron, Jarmuth, Lachish, Eglon, Gezer and Debir."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么要有这样一份清单？",
+        "en": "Why such a list?"
+      },
+      "answer": {
+        "zh": "清单的作用是纪念：每一个名字都是神所成就之事的见证，类似民数记 33 章的路程记录。它也把河东与河西的得胜连成一个整体，强调征服是从摩西到约书亚一脉相承。",
+        "en": "A list memorializes: each name witnesses what God did, like the itinerary in Numbers 33. It also joins the eastern and western victories, stressing continuity from Moses to Joshua."
+      },
+      "relatedVerses": [
+        1,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这三十一个王都是在约书亚记 1–11 章里出现的吗？",
+        "en": "Are all thirty-one kings in chapters 1–11?"
+      },
+      "answer": {
+        "zh": "不是。有些名字（如基德、亚杜兰、伯特利王、他普亚王等）在前面的叙述里没有出现，说明清单不只是对前文的摘要，而是包含了更多的记录。学者对这份名单的来源有不同看法：官方记录，或后来的编辑汇总。",
+        "en": "No. Several names (Geder, Adullam, the king of Bethel, Tappuah and others) do not appear in earlier narrative, so the list is not merely a summary but includes further records. Scholars debate its source: official records or later compilation."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「王」在迦南是什么意思？",
+        "en": "What does \"king\" mean in Canaan?"
+      },
+      "answer": {
+        "zh": "迦南的「王」多是城邦的统治者，一座城邑和周围的村庄由一个王管辖，规模远小于后世的王国。这也说明为什么能列出三十一个王，因为地区被分成许多小的城邦。阿马尔纳书信里也记载了迦南小城邦王的情况，我对这一点的记忆来自一般的历史介绍，请核对。",
+        "en": "Canaanite \"kings\" were mostly city-state rulers over a town and nearby villages, far smaller than later kingdoms, which explains thirty-one. The Amarna letters likewise show small Canaanite city-state kings; my recollection comes from general history, so please verify."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        24
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这份清单对读者有什么属灵意义？",
+        "en": "What is its spiritual significance?"
+      },
+      "answer": {
+        "zh": "清单列出的是神的作为：每一个名字被「击杀」，是神在应许中信守诺言的证据。但也要注意，下一章马上指出还有许多未得的地（13:1），所以这份清单是回顾，而不是已经完成的宣告。",
+        "en": "The list records God's deeds: each name is evidence he kept his promise. But the next chapter immediately says much land remains (13:1), so this is retrospective, not a declaration of completion."
+      },
+      "relatedVerses": [
+        1,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "河东的西宏",
+        "en": "Sihon in the East"
+      },
+      "note": {
+        "zh": "亚摩利王西宏的地界。",
+        "en": "The territory of Sihon the Amorite king."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "巴珊王噩",
+        "en": "Og of Bashan"
+      },
+      "note": {
+        "zh": "利乏音人最后的一员。",
+        "en": "One of the last of the Rephaim."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "河西的得胜",
+        "en": "Victories West of the Jordan"
+      },
+      "note": {
+        "zh": "约书亚把地分给各支派。",
+        "en": "Joshua gives the land to the tribes."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24
+      ],
+      "title": {
+        "zh": "共三十一王",
+        "en": "Thirty-One Kings"
+      },
+      "note": {
+        "zh": "清单以总数作结。",
+        "en": "The list closes with a total."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "向日出之地",
+      "note": {
+        "zh": "指约旦河东。",
+        "en": "The area east of the Jordan."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "利乏音人",
+      "note": {
+        "zh": "古代高大民族的名称。",
+        "en": "A name for an ancient tall people."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "约书亚",
+      "note": {
+        "zh": "河西战事的领袖。",
+        "en": "Leader of the western campaigns."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "耶路撒冷王",
+      "note": {
+        "zh": "此时尚未被以色列攻取（15:63）。",
+        "en": "Not yet taken by Israel (15:63)."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "三十一个王",
+      "note": {
+        "zh": "总结数字，显示战果的广泛。",
+        "en": "A summary number showing the breadth of the victories."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "名单看似枯燥，却是记忆的方式：神的作为可以被数点，也值得被念出来。",
+    "en": "Lists look dry but are a way of remembering: God's acts can be counted, and are worth reading aloud."
+  }
+}

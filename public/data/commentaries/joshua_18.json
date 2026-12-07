@@ -1,0 +1,257 @@
+{
+  "bookId": "joshua",
+  "chapter": 18,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 18 章：示罗的会幕与余下的地",
+    "en": "Joshua 18: The Tent at Shiloh and the Remaining Land"
+  },
+  "subtitle": {
+    "zh": "你们耽延不去得，要到几时呢？",
+    "en": "How long will you put off going in to take possession of the land?"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "以色列全会众聚集在示罗，把会幕设立在那里（1）。还有七个支派没有分地，约书亚责备他们耽延（2–3）。他吩咐每支派选三个人走遍那地，把地势划成七分，写在册子上，他在示罗耶和华面前为他们拈阄（4–10）。便雅悯得了第一阄，地界在犹大和约瑟的子孙之间，包括耶利哥、伯特利、基遍、耶布斯（耶路撒冷）等城（11–28）。",
+    "en": "All Israel gathers at Shiloh and sets up the tent of meeting there (1). Seven tribes have not received land, and Joshua rebukes their delay (2–3). He tells them to choose three men per tribe to survey the land in seven portions and write it in a book, and he casts lots for them at Shiloh before the LORD (4–10). Benjamin receives the first lot, between Judah and Joseph, including Jericho, Bethel, Gibeon and Jebus (Jerusalem) (11–28)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么会幕设在示罗？",
+        "en": "Why the tent at Shiloh?"
+      },
+      "answer": {
+        "zh": "1 节说会众聚集在示罗，把会幕设立在那里。示罗在以法莲山地中央，位置适中。后来示罗成为约柜所在地，直到撒母耳记上 4 章约柜被非利士人掳去。耶利米书 7:12 以示罗的被毁警告耶路撒冷。",
+        "en": "Verse 1 says the assembly gathers at Shiloh and sets up the tent there, centrally placed in Ephraim's hills. It remained the ark's home until the Philistines captured it (1 Samuel 4). Jeremiah 7:12 uses Shiloh's fate as a warning to Jerusalem."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "约书亚为什么责备七个支派？",
+        "en": "Why does Joshua rebuke the seven tribes?"
+      },
+      "answer": {
+        "zh": "3 节责备他们「耽延不去得」。他们已经有了地的权利，却没有行动。这是约书亚记的一个提醒：神给的应许要我们去接受和使用。",
+        "en": "Verse 3 rebukes their delay in taking possession. They had the right but did not act. It reminds us that God's gift must be taken up and used."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "划地势、写册子有什么意义？",
+        "en": "What is the significance of the survey and written record?"
+      },
+      "answer": {
+        "zh": "4–9 节是一项有组织的勘察，先划地、写在册子，再拈阄，既公平，也透明。这与前面九个半支派的分法不同：这里先清楚知道地的价值，再让神决定。",
+        "en": "Verses 4–9 describe an organized survey, written down, before the lot, both fair and transparent. Unlike earlier distribution, they first know the land's worth, then let God decide."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "便雅悯的地界有什么特点？",
+        "en": "What marks Benjamin's territory?"
+      },
+      "answer": {
+        "zh": "便雅悯地小而位置重要，包括耶利哥、伯特利、基遍和耶路撒冷（耶布斯）。扫罗出自便雅悯，耶路撒冷后来成为首都，位置恰在其边界。28 节的「耶布斯就是耶路撒冷」说明此时仍有耶布斯人在那里（参 15:63）。",
+        "en": "Benjamin's land is small but strategic, including Jericho, Bethel, Gibeon and Jerusalem (Jebus). Saul came from Benjamin and Jerusalem later became the capital on its border. Verse 28's \"Jebus, that is Jerusalem\" shows the Jebusites still there (see 15:63)."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        28
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么利未人没有产业？",
+        "en": "Why no inheritance for Levi?"
+      },
+      "answer": {
+        "zh": "7 节重申利未人以「供耶和华祭司的职任」为产业，而河东的两个半支派已在摩西时得地。这是为了说明七个支派分的地是剩下的全部。",
+        "en": "Verse 7 reaffirms Levi's inheritance is the LORD's priesthood and that the two and a half tribes already received land east, clarifying that the seven tribes divide what remains."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "示罗的会幕",
+        "en": "The Tent at Shiloh"
+      },
+      "note": {
+        "zh": "全会众聚集，会幕设立。",
+        "en": "The whole assembly gathers and the tent is set up."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "耽延不去得",
+        "en": "Delay in Possessing"
+      },
+      "note": {
+        "zh": "七个支派迟迟不行动。",
+        "en": "Seven tribes put off acting."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "勘察与册子",
+        "en": "Survey and Record"
+      },
+      "note": {
+        "zh": "先划地，再拈阄。",
+        "en": "First survey, then the lot."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "便雅悯的地界",
+        "en": "Benjamin's Boundaries"
+      },
+      "note": {
+        "zh": "耶利哥到耶布斯。",
+        "en": "Jericho to Jebus."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "示罗",
+      "note": {
+        "zh": "会幕所在，约书亚时代以色列的宗教中心。",
+        "en": "Site of the tent, Israel's religious center in Joshua's era."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "耽延",
+      "note": {
+        "zh": "原文有「松懈」「懒散」的意思。",
+        "en": "The Hebrew suggests slackness."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "拈阄",
+      "note": {
+        "zh": "在神面前决定。",
+        "en": "Decided before the LORD."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "耶和华面前",
+      "note": {
+        "zh": "拈阄是在神面前进行的。",
+        "en": "The lot is cast in God's presence."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "耶布斯",
+      "note": {
+        "zh": "耶路撒冷的旧名。",
+        "en": "The old name of Jerusalem."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "拥有的权利并不等于已经拥有的事实。该去的地方，我们要行动，神才会显明他的供应。",
+    "en": "The right to possess is not yet possession. We must act, and God shows his provision as we do."
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "bookId": "joshua",
+  "chapter": 17,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 17 章：玛拿西的地业与约瑟家的抱怨",
+    "en": "Joshua 17: Manasseh's Inheritance and Joseph's Complaint"
+  },
+  "subtitle": {
+    "zh": "约瑟的子孙对约书亚说：你为什么仅将一阄一段之地分给我们为业呢？",
+    "en": "The people of Joseph said, Why have you given us but one lot and one portion?"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "玛拿西是约瑟的长子，玛吉得了基列和巴珊（1）。其余的子孙按宗族得地（2）。西罗非哈没有儿子，只有五个女儿，她们依摩西的吩咐从约书亚那里得了产业（3–6）。玛拿西的境界与以法莲交错（7–10），在以萨迦和亚设境内也有城邑，但没有赶出那里的迦南人（11–13）。约瑟的子孙抱怨只分得一阄之地，约书亚叫他们去砍伐树林，扩张山地，虽然迦南人有铁车也能赶出去（14–18）。",
+    "en": "Manasseh is Joseph's firstborn; Machir received Gilead and Bashan (1). The rest receive land by clan (2). Zelophehad had no sons but five daughters who, as Moses commanded, receive an inheritance (3–6). Manasseh's border interlocks with Ephraim's (7–10), with towns in Issachar and Asher, but the Canaanites there are not driven out (11–13). Joseph's people complain that they have only one lot; Joshua tells them to clear the forest and expand in the hills, for even with iron chariots they can drive out the Canaanites (14–18)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "西罗非哈的女儿为什么再次出现？",
+        "en": "Why do Zelophehad's daughters reappear?"
+      },
+      "answer": {
+        "zh": "3–4 节是她们在民数记 27、36 章所求之事的兑现：她们有自己的产业。这表明律法一旦确立，就在实际分地中得到执行，女性的继承权被认真对待。",
+        "en": "Verses 3–4 fulfill what she asked in Numbers 27 and 36: they get their own inheritance. Once the law was set, it was enforced in the actual distribution, taking women's inheritance seriously."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "约瑟家的抱怨为什么被约书亚驳回？",
+        "en": "Why does Joshua dismiss Joseph's complaint?"
+      },
+      "answer": {
+        "zh": "14–18 节约书亚的回答不是否认他们人多，而是说：既然人多，就去开拓山地，不必抱怨。16 节他们说山地容不下，平原的迦南人又有铁车。约书亚的回答是要他们对神有信心，而不是去找借口。",
+        "en": "In vv. 14–18 Joshua doesn't deny their numbers but says: since you are many, clear the hill country. In v. 16 they say hills are insufficient and the plains Canaanites have iron chariots. Joshua calls them to trust God rather than make excuses."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「铁车」是什么？",
+        "en": "What are \"iron chariots\"?"
+      },
+      "answer": {
+        "zh": "16、18 节的铁车是迦南平原城邦的战车，是当时先进的军事技术。以色列因这点惧怕，在士师记 1:19 中犹大也因铁车无法赶出平原居民。约书亚说神能胜过。",
+        "en": "The iron chariots of vv. 16 and 18 were the plains city-states' war chariots, advanced military technology. Israel's fear shows in Judges 1:19, where Judah could not drive out valley peoples because of them. Joshua says God can prevail."
+      },
+      "relatedVerses": [
+        16,
+        18
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "13 节的「做苦工」与 16:10 相同吗？",
+        "en": "Is v. 13 the same as 16:10?"
+      },
+      "answer": {
+        "zh": "相同：以色列强盛以后，让迦南人做苦工，却没有赶出。这个模式在约书亚记里重复出现，是士师记中信仰妥协的伏笔。",
+        "en": "The same: when Israel grew strong they made Canaanites do forced labor rather than drive them out. The pattern recurs in Joshua and foreshadows compromise in Judges."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "玛拿西的支派",
+        "en": "The Tribe of Manasseh"
+      },
+      "note": {
+        "zh": "长子支派得基列和巴珊。",
+        "en": "The firstborn tribe receives Gilead and Bashan."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "西罗非哈的女儿",
+        "en": "Zelophehad's Daughters"
+      },
+      "note": {
+        "zh": "产业依律法给了她们。",
+        "en": "The inheritance is given to them by law."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "约瑟家的抱怨",
+        "en": "Joseph's Complaint"
+      },
+      "note": {
+        "zh": "嫌地窄，怕铁车。",
+        "en": "Complaining of too little land and fearing iron chariots."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18
+      ],
+      "title": {
+        "zh": "约书亚的回答",
+        "en": "Joshua's Answer"
+      },
+      "note": {
+        "zh": "你们族大人多，也能赶出他们。",
+        "en": "You are many and strong; you can drive them out."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "勇士",
+      "note": {
+        "zh": "玛吉被称为勇士，所以得了基列和巴珊。",
+        "en": "Machir was a warrior, so received Gilead and Bashan."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "曷拉",
+      "note": {
+        "zh": "西罗非哈五个女儿之一。",
+        "en": "One of Zelophehad's five daughters."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "一阄一段",
+      "note": {
+        "zh": "约瑟家嫌少，因为他们是两个支派。",
+        "en": "Joseph's house felt shortchanged, as it counted two tribes."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "铁车",
+      "note": {
+        "zh": "迦南平原的战车。",
+        "en": "Canaanite plain war chariots."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "赶出",
+      "note": {
+        "zh": "要靠信心去争取，不是等别人给。",
+        "en": "To be won by faith, not simply handed over."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "与其抱怨地少、敌人强，不如把现有的使用起来。信心常表现为：先去做能做的，再倚靠神成全。",
+    "en": "Instead of complaining about too little land and strong foes, use what you have. Faith often means doing what you can and trusting God to complete it."
+  }
+}

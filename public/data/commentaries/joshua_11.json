@@ -1,0 +1,246 @@
+{
+  "bookId": "joshua",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 11 章：北方的联盟与征服的总结",
+    "en": "Joshua 11: The Northern Coalition and Summary of Conquest"
+  },
+  "subtitle": {
+    "zh": "凡耶和华所吩咐摩西的，约书亚没有一件懈怠不行的。",
+    "en": "Joshua left nothing undone of all that the LORD commanded Moses."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "夏琐王耶宾联合北方诸王，军队多如海沙，并有马匹车辆，在米伦水边安营（1–5）。神吩咐约书亚不要惧怕，要砍断他们马的蹄筋，用火焚烧车辆（6）。约书亚突然攻击，大胜，追击到西顿，并焚烧夏琐（7–11）。其他城邑除夏琐外没有被焚烧，人口被杀尽，牲畜财物取为掠物（12–15）。经文总结夺取全地，战争持续多年，除基遍外没有一城讲和，因为神使他们心里刚硬（16–20）。约书亚剪除了亚衲族人，只剩迦萨、迦特、亚实突有留存（21–22）。地得太平（23）。",
+    "en": "Jabin of Hazor rallies northern kings, an army like the sand with horses and chariots, camped at the waters of Merom (1–5). God tells Joshua not to fear and to hamstring the horses and burn the chariots (6). Joshua attacks suddenly and wins, pursuing to Sidon and burning Hazor (7–11). Other cities on mounds are not burned, their people killed and livestock and goods taken (12–15). A summary says he took the whole land after many years, no city but Gibeon made peace, since the LORD hardened their hearts (16–20). Joshua cuts off the Anakim, with remnants only in Gaza, Gath and Ashdod (21–22). The land rests from war (23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么要砍断马蹄筋、焚烧战车？",
+        "en": "Why hamstring horses and burn chariots?"
+      },
+      "answer": {
+        "zh": "6、9 节的目的是让以色列不依靠军事装备，而依靠神。申命记 17:16 也禁止君王多养马。这与诗篇 20:7「有人靠车，有人靠马，但我们要提到耶和华」同一个精神。后来大卫也砍断战车之马的蹄筋（撒母耳记下 8:4）。",
+        "en": "Verses 6 and 9 keep Israel from relying on military hardware. Deuteronomy 17:16 also restricts royal horse-breeding, and Psalm 20:7 says some trust in chariots and horses but we trust the LORD's name. David later hamstrung chariot horses (2 Samuel 8:4)."
+      },
+      "relatedVerses": [
+        6,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「使他们心里刚硬」是什么意思？",
+        "en": "What does \"hardened their hearts\" mean?"
+      },
+      "answer": {
+        "zh": "20 节说是神使迦南人心里刚硬，来与以色列争战，好使他们「不蒙怜悯」。这与法老的刚硬（出埃及记 4–14 章）以及西宏（申命记 2:30）相似。读者有不同看法：有人强调神的主权，认为这是神借人自己的顽梗成就计划；有人强调经文同时说明基遍人因认信而得生存（19 节），说明悔改的门并非关闭。也不可把它读作神任意使人不能悔改。",
+        "en": "Verse 20 says God hardened the Canaanites' hearts to fight Israel so they would get no mercy, like Pharaoh (Exodus 4–14) and Sihon (Deuteronomy 2:30). Some stress divine sovereignty working through human stubbornness; others note the Gibeonites survived by turning (v. 19), so repentance was not closed. It should not be read as God arbitrarily preventing repentance."
+      },
+      "relatedVerses": [
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「没有留下一个」与后来仍有迦南人的说法怎么协调？",
+        "en": "How does \"left none\" fit later mention of Canaanites?"
+      },
+      "answer": {
+        "zh": "8、11、14 节反复说「没有留下一个」，但 13 章说还有许多未得之地，士师记 1 章也说许多城邑未被占领。因此许多读者认为，这是古代战争报道的惯用夸张（总结性的话语），指打败了主要的军事力量，而不是每一个人。这不减轻其中的暴力，但有助于理解文体。13 节也指出，除夏琐外，建在山冈上的城没有被焚烧。",
+        "en": "Verses 8, 11 and 14 repeat \"left none,\" yet chapter 13 says much land remains and Judges 1 lists unconquered towns. Many readers see stock war-report hyperbole summarizing defeat of major forces rather than every person. It does not lessen the violence but helps with genre. Verse 13 also notes that, except Hazor, towns on mounds were not burned."
+      },
+      "relatedVerses": [
+        8,
+        11,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "夏琐为什么特别被焚烧？",
+        "en": "Why was Hazor singled out?"
+      },
+      "answer": {
+        "zh": "10 节说夏琐「在这诸国中是为首的」，是北方最大的城邦。考古显示夏琐遗址（特尔·哈佐尔）面积很大，并有一层被火焚毁的遗迹，但年代与归属学界仍有争论；我对遗址大小和焚毁层的记忆来自一般的考古介绍，请核对。",
+        "en": "Verse 10 says Hazor was the head of all those kingdoms, the largest northern city-state. Excavations at Tel Hazor show a very large site and a destruction layer by fire, though dating and attribution are debated. My recollection of its size and the burn layer comes from general archaeology summaries; please verify."
+      },
+      "relatedVerses": [
+        1,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "亚衲族为什么被特别提到？",
+        "en": "Why mention the Anakim?"
+      },
+      "answer": {
+        "zh": "21–22 节回应民数记 13 章探子的恐惧：当年探子说看见亚衲族「像蝗虫」。现在亚衲人被剪除，只剩迦萨、迦特、亚实突。后来非利士巨人歌利亚来自迦特（撒母耳记上 17 章），这是对这里的一个有趣回应。",
+        "en": "Verses 21–22 answer the spies' fear in Numbers 13 about the Anakim. Now they are cut off, with remnants only in Gaza, Gath and Ashdod. Goliath of Gath (1 Samuel 17) is an interesting later echo."
+      },
+      "relatedVerses": [
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "强大的联盟",
+        "en": "A Mighty Coalition"
+      },
+      "note": {
+        "zh": "人数多如海沙，并有马匹车辆。",
+        "en": "Numerous as sand, with horses and chariots."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        9
+      ],
+      "title": {
+        "zh": "不要惧怕",
+        "en": "Do Not Fear"
+      },
+      "note": {
+        "zh": "神再次保证，约书亚就顺服。",
+        "en": "God again assures and Joshua obeys."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "没有懈怠",
+        "en": "Nothing Left Undone"
+      },
+      "note": {
+        "zh": "约书亚忠实地执行神所吩咐摩西的。",
+        "en": "Joshua faithfully carried out what God commanded Moses."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20
+      ],
+      "title": {
+        "zh": "除基遍外无人讲和",
+        "en": "None Made Peace but Gibeon"
+      },
+      "note": {
+        "zh": "经文将这归于神使他们刚硬。",
+        "en": "The text attributes this to God's hardening."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "夏琐",
+      "note": {
+        "zh": "北方最大的城邦。",
+        "en": "The largest northern city-state."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "如海边的沙",
+      "note": {
+        "zh": "形容人数极多。",
+        "en": "Idiom for countless numbers."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "蹄筋",
+      "note": {
+        "zh": "砍断蹄筋使马不能作战。",
+        "en": "Cutting the tendon disables war horses."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "刚硬",
+      "note": {
+        "zh": "原文 chazaq，使坚定、顽梗。",
+        "en": "Hebrew chazaq, to make firm or stubborn."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "太平",
+      "note": {
+        "zh": "与全地的战事暂告一段落。",
+        "en": "A pause in the wars of the land."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "胜利若依靠自己的装备，就不是信心。放下可以倚靠的东西，才能真正倚靠神。",
+    "en": "Victory leaning on our own gear is not faith. Only by letting go of what we can lean on do we truly lean on God."
+  }
+}

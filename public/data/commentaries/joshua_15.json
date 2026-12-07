@@ -1,0 +1,250 @@
+{
+  "bookId": "joshua",
+  "chapter": 15,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 15 章：犹大支派的地业",
+    "en": "Joshua 15: The Inheritance of Judah"
+  },
+  "subtitle": {
+    "zh": "求你也给我水泉。",
+    "en": "Give me also springs of water."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "犹大支派得到最南的一块地，本章详细记载边界：南界从盐海到埃及小河（1–4）、东界是盐海（5）、北界经欣嫩子谷到耶路撒冷南边（6–11）、西界是大海（12）。迦勒从希伯仑赶出亚衲族三个族长，然后攻打底璧，悬赏女儿押撒给攻取的人，迦勒兄弟基纳斯的儿子俄陀聂得了（13–17）。押撒求父亲赐泉水，得了上泉下泉（18–19）。随后是犹大地的城邑清单，分南地、高原、山地、旷野（20–62）。最后一节指出犹大人不能赶出耶路撒冷的耶布斯人（63）。",
+    "en": "Judah receives the southernmost region, with boundaries from the Salt Sea to the Brook of Egypt (1–4), the Salt Sea east (5), a north border past the Valley of Hinnom south of Jerusalem (6–11), and the Great Sea west (12). Caleb drives three Anakim sons out of Hebron and offers his daughter Achsah to whoever takes Debir; Othniel son of Kenaz does (13–17). Achsah asks her father for springs and receives upper and lower springs (18–19). Then city lists for the Negeb, lowland, hill country and wilderness (20–62). Finally Judah cannot drive out the Jebusites of Jerusalem (63)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "押撒的要求是什么意思？",
+        "en": "What is Achsah's request?"
+      },
+      "answer": {
+        "zh": "18–19 节她劝丈夫向父亲求田，又亲自向父亲求水泉，因为南地干旱，没有水的地没有价值。迦勒就把上泉和下泉给了她。这个小故事表现一位有主见的女子，也说明水在应许地的重要。士师记 1:12–15 重复这个故事。",
+        "en": "In vv. 18–19 she urges her husband to ask for land and herself asks for springs, since the dry Negeb is worthless without water; Caleb gives upper and lower springs. It shows a spirited woman and water's importance in the land. Judges 1:12–15 repeats the story."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要用女儿作奖赏？",
+        "en": "Why offer a daughter as a prize?"
+      },
+      "answer": {
+        "zh": "16–17 节反映古代以婚姻作联盟和奖励的做法，对现代读者可能不太舒服。故事里押撒也有自己的发言权（18–19 节）。读者可以承认其文化背景，同时看到经文对她的态度并不是被动的。",
+        "en": "Verses 16–17 reflect ancient marriage as alliance and reward, uncomfortable to modern readers. Yet Achsah speaks for herself (vv. 18–19). One can acknowledge the cultural setting and note she is not portrayed passively."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么要列这么长的城邑清单？",
+        "en": "Why such long city lists?"
+      },
+      "answer": {
+        "zh": "20–62 节列出犹大地的四个区域和一百多座城，是产业分配的法律性记录，类似地契。清单也提供了研究古代地理和行政的材料。有学者认为其中有些部分反映的是后来王国时期的行政区划，对此有不同看法。",
+        "en": "Verses 20–62 list four regions and over a hundred towns, a legal record of allotment, like a deed. The lists also help study ancient geography and administration; some scholars think parts reflect later monarchy-era districts, a debated view."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        33,
+        48,
+        61
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "63 节的「不能赶出」有什么意义？",
+        "en": "What of v. 63, Judah unable to drive out the Jebusites?"
+      },
+      "answer": {
+        "zh": "耶路撒冷这座后来最重要的城，在约书亚时代没有被攻取。直到大卫才夺取（撒母耳记下 5 章）。这一节在以色列的胜利叙述中留下一个裂缝，预示未完成的任务。",
+        "en": "Jerusalem, later Israel's most important city, was not taken in Joshua's day, only by David (2 Samuel 5). The verse leaves a crack in the victory account, foreshadowing unfinished work."
+      },
+      "relatedVerses": [
+        63
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "希伯仑的亚衲族是怎么被赶出的？",
+        "en": "How were the Anakim driven from Hebron?"
+      },
+      "answer": {
+        "zh": "14 节说迦勒亲自赶出他们的三个族长：示筛、亚希幔、挞买（也见民数记 13:22）。这是对 14 章中他「或者耶和华照他所应许的与我同在，我就把他们赶出去」的信心的实现。",
+        "en": "Verse 14 says Caleb himself drove out three Anakim leaders, Sheshai, Ahiman and Talmai (Numbers 13:22 too), fulfilling his hope in 14:12 that if the LORD is with him he will drive them out."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "南界",
+        "en": "The Southern Border"
+      },
+      "note": {
+        "zh": "从盐海到埃及小河。",
+        "en": "From the Salt Sea to the Brook of Egypt."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "迦勒赶出亚衲人",
+        "en": "Caleb Drives Out the Anakim"
+      },
+      "note": {
+        "zh": "他以行动实现信心。",
+        "en": "His faith becomes action."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18,
+        19
+      ],
+      "title": {
+        "zh": "押撒求水泉",
+        "en": "Achsah Asks for Springs"
+      },
+      "note": {
+        "zh": "有了地，还要有水。",
+        "en": "With land, she asks for water."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        63
+      ],
+      "title": {
+        "zh": "耶布斯人仍在",
+        "en": "The Jebusites Remain"
+      },
+      "note": {
+        "zh": "耶路撒冷未被攻取。",
+        "en": "Jerusalem is not taken."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "拈阄",
+      "note": {
+        "zh": "阄的结果被看作神的分配。",
+        "en": "The lot's result was seen as God's allotment."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "欣嫩子谷",
+      "note": {
+        "zh": "耶路撒冷南边的山谷，后来「欣嫩」成为「地狱」(Gehenna)的字源。",
+        "en": "Valley south of Jerusalem; later source of the word Gehenna."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "俄陀聂",
+      "note": {
+        "zh": "后来成为第一位士师（士师记 3:9）。",
+        "en": "Later the first judge (Judges 3:9)."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "水泉",
+      "note": {
+        "zh": "南地缺水，泉水极重要。",
+        "en": "Water is scarce in the Negeb and vital."
+      }
+    },
+    {
+      "verse": 63,
+      "word": "耶布斯人",
+      "note": {
+        "zh": "耶路撒冷的居民，后被大卫攻取。",
+        "en": "Jerusalem's inhabitants, later conquered by David."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "有了土地，仍要有水。祝福要有可以使用的泉源，才能真正成为生活的祝福。",
+    "en": "Having land still requires water. A blessing becomes real only with a spring to sustain life."
+  }
+}

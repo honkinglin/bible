@@ -1,0 +1,224 @@
+{
+  "bookId": "joshua",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 20 章：逃城的设立",
+    "en": "Joshua 20: Cities of Refuge Established"
+  },
+  "subtitle": {
+    "zh": "使误杀人的都可以逃到那里，不死在报血仇人的手中。",
+    "en": "So that anyone who kills a person without intent may flee there and not die by the avenger's hand."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "神吩咐约书亚照着摩西所晓谕的，设立逃城，让无心而误杀人的可以逃到那里（1–3）。杀人者逃到城门口，向长老说明情形，长老收他进城，不可把他交给报血仇的（4–5）。他要住在那城，站在会众面前听审判，等到大祭司死了才可回家（6）。以色列人设立了六座逃城：河西有加利利的基低斯、以法莲山地的示剑、犹大山地的基列·亚巴（希伯仑）；河东有比悉、拉末、哥兰（7–8）。这些城为以色列人和寄居的外人而设（9）。",
+    "en": "God tells Joshua to appoint the cities of refuge Moses spoke of, for one who kills unintentionally (1–3). The killer flees to the city gate, states his case to the elders, who take him in and do not give him to the avenger (4–5). He stays there, stands before the congregation for judgment, until the high priest dies, then may return home (6). Six cities are designated: Kedesh in Galilee, Shechem in Ephraim and Kiriath-arba (Hebron) in Judah west of the Jordan; Bezer, Ramoth and Golan east (7–8). They serve Israelites and resident aliens (9)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "逃城制度的程序是什么？",
+        "en": "What is the procedure?"
+      },
+      "answer": {
+        "zh": "4–6 节：逃入者先到城门口陈述，长老暂时收留，然后他要站在会众面前听审判，若证明是误杀，就住在逃城，直到大祭司死去。这与民数记 35 和申命记 19 一致。重点是在复仇与审判之间插入一个法律程序。",
+        "en": "Verses 4–6: the fugitive states his case at the gate, elders shelter him, then he stands before the congregation for judgment; if manslaughter, he stays until the high priest dies. This matches Numbers 35 and Deuteronomy 19, inserting legal process between vengeance and judgment."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这六座城的分布有什么特点？",
+        "en": "How are the six cities distributed?"
+      },
+      "answer": {
+        "zh": "7–8 节：河西北、中、南各一座（基低斯、示剑、希伯仑），河东也是北、中、南（哥兰、拉末、比悉）。这样分布使大多数人在较短时间内可以到达。",
+        "en": "Verses 7–8: west of the Jordan north, center and south (Kedesh, Shechem, Hebron); east likewise (Golan, Ramoth, Bezer). The spacing makes one reachable within reasonable time for most people."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "寄居的外人也可以逃入吗？",
+        "en": "May foreigners also take refuge?"
+      },
+      "answer": {
+        "zh": "9 节明确说是「为以色列众人和在他们中间寄居的外人」。这表明法律对人命的保护不分身份，与民数记 35:15 一致。",
+        "en": "Verse 9 says explicitly for all Israel and the sojourner among them, consistent with Numbers 35:15, protecting life regardless of status."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "等到大祭司死有什么意义？",
+        "en": "What does waiting until the high priest's death mean?"
+      },
+      "answer": {
+        "zh": "6 节与民数记 35:25–28 相同，读者有几种解释：大祭司之死具有赎罪的意义；或是为过失划定一个期限。新约希伯来书把基督的死与大祭司的死联系起来，是后来的读法，不是本章的内容。",
+        "en": "Verse 6 matches Numbers 35:25–28. Readers see the high priest's death as atoning, or as a set term for the offense. Hebrews links Christ's death to a high priest's, a later reading, not stated here."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "设立逃城",
+        "en": "Appoint Cities of Refuge"
+      },
+      "note": {
+        "zh": "照摩西所说的执行。",
+        "en": "Carry out what Moses declared."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "程序",
+        "en": "The Procedure"
+      },
+      "note": {
+        "zh": "陈述、收留、审判、等候。",
+        "en": "Statement, shelter, judgment, waiting."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "六座城",
+        "en": "Six Cities"
+      },
+      "note": {
+        "zh": "河东河西各三座。",
+        "en": "Three east, three west."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "为外人也设",
+        "en": "For Sojourners Too"
+      },
+      "note": {
+        "zh": "保护不分身份。",
+        "en": "Protection regardless of status."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "逃城",
+      "note": {
+        "zh": "保护误杀者的城。",
+        "en": "Cities protecting those who kill unintentionally."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "无心",
+      "note": {
+        "zh": "原文有「不知不觉」「无意」之意。",
+        "en": "Hebrew suggests unknowing or unintentional."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "城门口",
+      "note": {
+        "zh": "古代审理和裁判的地点。",
+        "en": "The ancient place for hearing cases."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "大祭司死",
+      "note": {
+        "zh": "误杀者回家的期限。",
+        "en": "The term for the manslayer's return."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "基低斯",
+      "note": {
+        "zh": "加利利的逃城。",
+        "en": "The Galilean city of refuge."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "公义既要保护被害者，也要保护无意犯错的人。好的制度，给两边都留出程序与怜悯的空间。",
+    "en": "Justice protects victims and also those who err unintentionally. Good systems leave room for process and mercy for both."
+  }
+}
