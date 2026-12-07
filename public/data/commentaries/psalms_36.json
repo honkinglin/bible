@@ -1,0 +1,192 @@
+{
+  "bookId": "psalms",
+  "chapter": 36,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 36 篇：生命的源头",
+    "en": "Psalm 36: The Fountain of Life"
+  },
+  "subtitle": {
+    "zh": "先看恶人心里没有敬畏，再抬头看神的慈爱高过诸天；在你的光中，我们必得见光。",
+    "en": "First the wicked with no fear of God, then eyes lifted to a steadfast love that reaches the heavens: in your light we see light."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "诗的前四节描写恶人：他们的罪过在心里说「我眼中不怕神」，自夸自媚，口中尽是诡诈，在床上图谋罪孽。第 5 节突然转向：耶和华啊，你的慈爱上及诸天，你的信实达到穹苍，你的公义好像高山，你的判断如同深渊。世人投靠在神翅膀的荫下，因神殿里的肥甘得饱足，喝他乐河的水。因为在神那里有生命的源头，在神的光中，我们必得见光。诗人求神常施慈爱给认识他的人，不容骄傲人践踏他，并看见作孽的人仆倒。",
+    "en": "The first four verses portray the wicked: transgression speaks within his heart, \"There is no fear of God before his eyes.\" He flatters himself, his words are mischief and deceit, and he plots wrong on his bed. Verse 5 turns suddenly: your steadfast love, LORD, extends to the heavens, your faithfulness to the clouds, your righteousness is like the mountains, your judgments like the great deep. People take refuge in the shadow of God's wings, feast on the abundance of his house, and drink from the river of his delights. For with God is the fountain of life; in his light we see light. The psalmist asks for God's continued love to those who know him, that the proud not trample him, and sees evildoers fallen."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么先写恶人，再写神的慈爱？",
+        "en": "Why describe the wicked first, then God's love?"
+      },
+      "answer": {
+        "zh": "这是一个有意的对比：恶人的世界以自己为中心（「自夸自媚」），神的世界以慈爱、信实、公义为中心。当诗人看着恶人兴盛时，他没有被带着走，而是抬头看神。诗篇 73 篇也有类似的转折：进入神的圣所之后，才明白恶人的结局。",
+        "en": "It is a deliberate contrast: the wicked's world centers on himself (\"flatters himself\"), God's world on steadfast love, faithfulness and righteousness. Watching the wicked prosper, the psalmist does not follow but looks up at God. Psalm 73 has a similar turn: entering God's sanctuary changes how he sees the wicked."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「在你的光中，我们必得见光」是什么意思？",
+        "en": "What does \"in your light do we see light\" mean?"
+      },
+      "answer": {
+        "zh": "这是整首诗最为人熟悉的一句。大意是：我们是借着神的光，才能真正看明白一切。「光」在圣经中常指神的启示与生命。约翰福音 1:4 和 8:12 把「生命」与「光」联在一起，许多读者在这里联想到耶稣，但这是联想，不是明确的引用。",
+        "en": "This is the psalm's best-known line: we truly understand all things only by God's light. In Scripture light often means God's revelation and life. John 1:4 and 8:12 link life and light, and many readers think of Jesus here, though that is an association, not an explicit quotation."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「乐河」是什么？",
+        "en": "What is the \"river of delights\"?"
+      },
+      "answer": {
+        "zh": "「乐河」让人想起伊甸园的河流（创世记 2:10），因为「乐」与「伊甸」在希伯来文中同一词根（eden）。神的殿被描绘成一个丰盛的地方。启示录 22:1 也有生命水的河。这是一幅神供应、使人满足的画面。",
+        "en": "\"Delights\" recalls the river of Eden (Genesis 2:10), since \"delights\" and \"Eden\" share a Hebrew root. God's house is pictured as a place of abundance. Revelation 22:1 also has a river of the water of life. It is a picture of God providing and satisfying."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「你的判断如同深渊」是什么意思？",
+        "en": "What does \"your judgments are like the great deep\" mean?"
+      },
+      "answer": {
+        "zh": "「深渊」指深不可测。诗人用山的高与海的深，说明神的公义是宏大、稳固，又有人所不能全然测度的深度。这是一个谦卑的认识：我们看不清的地方，神仍然是公义的。",
+        "en": "\"The great deep\" suggests unfathomable depth. With mountains' height and the sea's depth, the psalmist says God's righteousness is vast, solid, and has depths we cannot fully measure. It is a humble recognition: where we cannot see, God is still just."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "你的慈爱上及诸天",
+        "en": "Your steadfast love reaches the heavens"
+      },
+      "note": {
+        "zh": "视野从恶人移到神。",
+        "en": "The view moves from the wicked to God."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "在你那里有生命的源头",
+        "en": "With you is the fountain of life"
+      },
+      "note": {
+        "zh": "生命的来源不在自己。",
+        "en": "Life's source is not in ourselves."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "投靠在你翅膀的荫下",
+        "en": "Refuge in the shadow of your wings"
+      },
+      "note": {
+        "zh": "亲近的庇护。",
+        "en": "Close protection."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "罪过",
+      "note": {
+        "zh": "原文 pesha，指叛逆。",
+        "en": "Hebrew pesha, rebellion."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "深渊",
+      "note": {
+        "zh": "原文 tehom，指深水。",
+        "en": "Hebrew tehom, the deep waters."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "肥甘",
+      "note": {
+        "zh": "指盛宴，丰盛的食物。",
+        "en": "Rich food, a feast."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "生命的源头",
+      "note": {
+        "zh": "泉水般涌流的生命。",
+        "en": "A spring-like fountain of life."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天找一个安静的时刻，想想：我的生命，是从哪里得到的？可以只对神说一句：你是我生命的源头。",
+    "en": "Find a quiet moment today to ask: where does my life come from? You might simply say to God: you are the fountain of my life."
+  }
+}

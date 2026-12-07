@@ -1,0 +1,197 @@
+{
+  "bookId": "psalms",
+  "chapter": 38,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 38 篇：重担与沉默",
+    "en": "Psalm 38: Burden and Silence"
+  },
+  "subtitle": {
+    "zh": "身体疼痛、朋友躲开、罪疚沉重；诗人没有辩解，只是等候：主啊，我的心愿都在你面前。",
+    "en": "Pain in the body, friends standing aloof, the weight of guilt; he offers no defense, only waiting: Lord, all my longing is before you."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "诗人求神不要在怒中责备他。他觉得神的箭射入他身，罪孽高过他的头，如同重担。他的伤口发臭流脓，终日哀痛，心跳动，力衰微，眼中无光。亲友因他的灾病远远站着，仇敌趁机设网罗，他却像聋子、像哑巴，不回话。他仰望神：耶和华啊，你必应允我。他承认罪孽，因罪忧愁。仇敌却强壮，无理恨他的增多，以恶报善。他最后求神：不要撇弃我，快快帮助我。",
+    "en": "The psalmist asks God not to rebuke him in anger. He feels God's arrows have sunk in him and his iniquities are higher than his head, a burden too heavy. His wounds stink and fester, he mourns all day, his heart throbs, his strength fails, the light of his eyes is gone. Friends and kin stand aloof from his plague, enemies set snares, yet he is like a deaf man who does not hear, a mute who does not open his mouth. He hopes in God: for you, LORD, do I wait; you will answer. He confesses his iniquity and is sorry for his sin. Yet his enemies are vigorous and many hate him wrongfully, repaying good with evil. He ends: do not forsake me; make haste to help me."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这是病痛，还是罪的后果？",
+        "en": "Is this illness or the consequence of sin?"
+      },
+      "answer": {
+        "zh": "诗中身体的痛苦与罪疚交织：「你的箭射入我身」「我的罪孽高过我的头」。有解经家认为，诗人把病痛看成与自己的罪有关，也有人认为他只是在多重苦难中感到被神压住。读者要小心：圣经（如约伯记、约翰福音 9:3）反对把一切苦难直接归因于个人的罪。这首诗是诗人自己的感受与祷告，不是一个公式。",
+        "en": "Bodily pain and guilt are intertwined: \"your arrows have sunk into me,\" \"my iniquities are higher than my head.\" Some interpreters think he saw his illness tied to his sin; others think he simply felt crushed by God amid multiple sufferings. Be careful: Scripture (Job, John 9:3) rejects tracing all suffering directly to personal sin. This is the psalmist's own feeling and prayer, not a formula."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么亲友都躲开他？",
+        "en": "Why do friends stand aloof?"
+      },
+      "answer": {
+        "zh": "生病在古代常被看作神的惩罚，患病的人常被孤立。诗人遭遇的是双重痛苦：病痛，加上孤独。约伯记 19:13-19 也有类似的描述。这提醒我们，苦难中的人也最需要被陪伴，而不是被远离。",
+        "en": "Illness was often seen in antiquity as divine punishment, and the sick were isolated. The psalmist faces double pain: illness and loneliness. Job 19:13-19 has a similar description. It reminds us that people in suffering most need company, not distance."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「我如聋子不听」是什么意思？",
+        "en": "What does \"I am like a deaf man\" mean?"
+      },
+      "answer": {
+        "zh": "面对敌人的恶言，诗人选择不回应、不辩解，而是把自己交给神：「耶和华啊，我仰望你，你必应允我」（第 15 节）。他的沉默不是软弱，而是把案子交给神。这与诗篇 39 篇的沉默有所不同（见下一篇）。",
+        "en": "Facing the enemies' slander, the psalmist chooses not to answer or defend but to entrust himself to God: \"for you, LORD, do I wait; it is you who will answer\" (verse 15). His silence is not weakness but handing the case to God. It differs from the silence of Psalm 39 (see next)."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "诗篇 38 与诗篇 6 有什么相似？",
+        "en": "How do Psalms 38 and 6 resemble each other?"
+      },
+      "answer": {
+        "zh": "两篇的开头几乎相同：「求你不要在怒中责备我，不要在烈怒中惩罚我」，都描述病痛、愁苦、仇敌，并且都属于传统的七篇忏悔诗。两者的区别是：诗篇 6 篇转向确信（「耶和华听了我哀哭的声音」），诗篇 38 篇结束时仍在求告，没有明显转变。这也是诚实的：祷告不一定每次都有当下的转折。",
+        "en": "The openings are nearly identical: \"Rebuke me not in your anger, nor discipline me in your wrath,\" both describe illness, distress and enemies, and both are among the traditional seven penitential psalms. Psalm 6 turns to assurance (\"the LORD has heard the sound of my weeping\"), while Psalm 38 ends still pleading, with no clear turn. That is also honest: prayer does not always have an immediate turning point."
+      },
+      "relatedVerses": [
+        1,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "我的罪孽高过我的头",
+        "en": "My iniquities are over my head"
+      },
+      "note": {
+        "zh": "罪疚的重量，如同重担。",
+        "en": "The weight of guilt like a heavy burden."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "我的心愿都在你面前",
+        "en": "All my longing is before you"
+      },
+      "note": {
+        "zh": "不必说得清楚，神也知道。",
+        "en": "Even unclear words are known to God."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "耶和华啊，我仰望你",
+        "en": "LORD, I wait for you"
+      },
+      "note": {
+        "zh": "把等候当作回应。",
+        "en": "Waiting as a response."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "纪念诗",
+      "note": {
+        "zh": "原文 lehazkir，意思是「使人记念」，具体含义不确定。",
+        "en": "Hebrew lehazkir, \"to bring to remembrance\"; the exact sense is uncertain."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "愚昧",
+      "note": {
+        "zh": "原文指缺乏智慧的行为。",
+        "en": "The Hebrew means foolish behavior."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "满腰是火",
+      "note": {
+        "zh": "形容发炎灼热的疼痛。",
+        "en": "Picturing burning, inflamed pain."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "聋子",
+      "note": {
+        "zh": "选择不回应。",
+        "en": "Choosing not to respond."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你背着一个说不出口的重担，第 9 节是一句很好的祷告：主啊，我的心愿都在你面前，我的叹息不向你隐瞒。",
+    "en": "If you carry a burden you cannot name, verse 9 is a good prayer: Lord, all my longing is before you; my sighing is not hidden from you."
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "bookId": "psalms",
+  "chapter": 40,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 40 篇：新歌与看哪，我来了",
+    "en": "Psalm 40: A New Song and \"Here I Am\""
+  },
+  "subtitle": {
+    "zh": "从淤泥中被拉上来，说出「祭物你不喜悦，我乐意照你的旨意行」。",
+    "en": "Drawn up from the miry bog, he says: you do not desire sacrifice; I delight to do your will."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "诗人说，他曾耐性等候耶和华，神垂听，从祸坑和淤泥中把他拉上来，使他脚立在磐石上，口唱新歌。他数算神的奇事，不可胜数。他说：祭物和礼物，你不喜悦，你已经开通我的耳朵。接着说：看哪，我来了！我的事在经卷上已经记载了。我的神啊，我乐意照你的旨意行，你的律法在我心里。他在大会中宣传神的公义，不隐瞒神的慈爱。后半首转为求救：无数祸患围困我，我的罪孽追上了我，求你速速帮助我。他自称困苦穷乏，但主仍顾念他。",
+    "en": "The psalmist says he waited patiently for the LORD, who heard him, drew him out of the pit of destruction, out of the miry bog, set his feet on a rock and put a new song in his mouth. He counts God's wondrous deeds, too many to number. He says: sacrifice and offering you did not desire; you have given me an open ear. Then: \"Here I am; in the scroll of the book it is written of me. I delight to do your will, O my God; your law is within my heart.\" He proclaimed God's righteousness in the great congregation and did not conceal his love. The second half turns to petition: innumerable evils surround me, my iniquities have overtaken me; make haste to help me. Though poor and needy, the Lord thinks of him."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "希伯来书怎样引用第 6-8 节？",
+        "en": "How does Hebrews quote verses 6-8?"
+      },
+      "answer": {
+        "zh": "希伯来书 10:5-10 引用诗篇 40:6-8，把它看作基督来到世上时所说的话：「祭物和礼物是你不愿意的，你曾给我预备了身体。」这里与希伯来文原文有差别：诗篇的希伯来文说「你已经开通我的耳朵」，而希伯来书引用的是希腊文旧约译本，写作「你给我预备了身体」。学者对这个差异有不同的解释，但许多人认为这两种说法都表达了完全的顺服。希伯来书的重点是：基督乐意成就神的旨意，成为一次的献祭。",
+        "en": "Hebrews 10:5-10 quotes Psalm 40:6-8 as Christ's words on coming into the world: \"Sacrifices and offerings you did not desire, but a body you have prepared for me.\" It differs from the Hebrew, which says \"you have given me an open ear\"; Hebrews follows the Greek translation, \"a body you prepared for me.\" Scholars explain the difference variously, but many see both as expressing complete obedience. Hebrews' point is that Christ gladly did God's will as a single sacrifice."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「祭物你不喜悦」是否否定了祭祀？",
+        "en": "Does \"you do not desire sacrifice\" reject sacrifice?"
+      },
+      "answer": {
+        "zh": "不是。旧约先知与诗篇常常强调：神要的不只是仪式，而是顺服与真心（撒母耳记上 15:22、诗篇 51:16-17、何西阿书 6:6）。诗人的意思是：外在的祭物不能取代内心的顺服，「你已经开通我的耳朵」是说，神要的是一颗愿意听从的心。",
+        "en": "No. The prophets and Psalms often stress that God wants not just ritual but obedience and sincerity (1 Samuel 15:22, Psalm 51:16-17, Hosea 6:6). The psalmist means external offerings cannot replace inner obedience; \"you have opened my ears\" means God wants a heart willing to listen."
+      },
+      "relatedVerses": [
+        6,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "前半首的欢乐与后半首的呼求怎样放在一起？",
+        "en": "How do the joy of the first half and the plea of the second fit together?"
+      },
+      "answer": {
+        "zh": "前半首是已得的拯救，后半首是仍然面对的患难（「我的罪孽追上了我」）。许多解经家认为这很真实：信徒可以一边为过去的拯救称谢，一边为当前的困境求救。第 13-17 节几乎与诗篇 70 篇相同，可见这一段祷告曾被单独使用。",
+        "en": "The first half is rescue already received; the second is trouble still faced (\"my iniquities have overtaken me\"). Many interpreters find this realistic: believers can thank God for past rescue while pleading in present trouble. Verses 13-17 are nearly the same as Psalm 70, showing this prayer was used on its own."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「我的事在经卷上已经记载了」指什么？",
+        "en": "What is \"in the scroll of the book it is written of me\"?"
+      },
+      "answer": {
+        "zh": "这句话有不同解释：可能指王的登基须按律法书行事（申命记 17:18-20），也可能指神的旨意在圣经中早已记载。希伯来书把它看作指向基督，在圣经中早有记载。对诗篇原来的意思，学者有不同看法，这里保持开放。",
+        "en": "The phrase is read differently: it may refer to the king's duty to follow the law book (Deuteronomy 17:18-20), or to God's will long written in Scripture. Hebrews reads it as pointing to Christ, long written of in Scripture. Scholars differ on the psalm's original sense, and we leave it open."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "他从祸坑里把我拉上来",
+        "en": "He drew me up from the pit"
+      },
+      "note": {
+        "zh": "被拯救的画面。",
+        "en": "A picture of rescue."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "我乐意照你的旨意行",
+        "en": "I delight to do your will"
+      },
+      "note": {
+        "zh": "顺服成为喜乐。",
+        "en": "Obedience becomes delight."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "主仍顾念我",
+        "en": "The Lord takes thought for me"
+      },
+      "note": {
+        "zh": "在困苦中仍被顾念。",
+        "en": "Still cared for in need."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "祸坑",
+      "note": {
+        "zh": "原文 bor shaon，意思是「喧嚷的坑」或「毁灭的坑」。",
+        "en": "Hebrew bor shaon, \"pit of tumult\" or \"of destruction.\""
+      }
+    },
+    {
+      "verse": 6,
+      "word": "开通我的耳朵",
+      "note": {
+        "zh": "原文「挖开」，可能指使人愿意听从。",
+        "en": "Literally \"dug out,\" perhaps making one willing to listen."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "经卷",
+      "note": {
+        "zh": "卷起来的书卷，古代的书籍形式。",
+        "en": "A rolled scroll, the ancient book form."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "比头发还多",
+      "note": {
+        "zh": "形容多到数不清。",
+        "en": "Picturing too many to count."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "回想一件神把你从「淤泥」中拉上来的事。写下来，再加一句：我乐意照你的旨意行。",
+    "en": "Recall a time God drew you out of the \"mire.\" Write it down, then add: I delight to do your will."
+  }
+}

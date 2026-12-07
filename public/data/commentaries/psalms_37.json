@@ -1,0 +1,196 @@
+{
+  "bookId": "psalms",
+  "chapter": 37,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 37 篇：不要为作恶的心怀不平",
+    "en": "Psalm 37: Do Not Fret Because of Evildoers"
+  },
+  "subtitle": {
+    "zh": "一首智慧诗：恶人亨通的时候，怎样保持心里的平安。",
+    "en": "A wisdom poem: how to keep a peaceful heart when evildoers prosper."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "诗人以劝勉开头：不要为作恶的心怀不平，不要嫉妒行不义的，因为他们如草快被割下。他给了一连串命令：倚靠耶和华而行善、以耶和华为乐、把你的事交托耶和华、默然倚靠、耐性等候、止住怒气。他一再说：作恶的必被剪除，谦卑人必承受地土。他对比义人与恶人，义人所有的虽少，强过恶人的富余。义人的脚步被耶和华立定，他虽失脚也不至全身仆倒。诗人以自己年老的见证作证：我未见过义人被弃。结尾说：义人得救是由于耶和华。",
+    "en": "The psalmist opens with a charge: do not fret because of evildoers or envy wrongdoers, for they will soon fade like grass. Then comes a string of commands: trust in the LORD and do good, delight yourself in the LORD, commit your way to the LORD, be still before him and wait patiently, refrain from anger. Repeatedly he says evildoers will be cut off and the meek will inherit the land. He contrasts the righteous and the wicked: the little the righteous have is better than the abundance of the wicked. The LORD establishes the steps of the righteous, who may stumble but not fall headlong. From old age he testifies: I have not seen the righteous forsaken. It ends: the salvation of the righteous is from the LORD."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「以耶和华为乐，他就将你心里所求的赐给你」是应许心想事成吗？",
+        "en": "Is \"delight yourself in the LORD, and he will give you the desires of your heart\" a promise of getting whatever you want?"
+      },
+      "answer": {
+        "zh": "这一节常被误用。「以耶和华为乐」是前提：当一个人真正以神为喜乐，他的心愿也会被塑造，与神的心意一致。诗人没有说神会满足任何欲望。同一首诗也承认义人会遇到困难（第 24 节「失脚」、第 39 节「患难」）。读这一节，不要把它当作交易，而是看成一种关系：愈亲近神，愈能明白什么是真正值得求的。",
+        "en": "This verse is often misused. \"Delight in the LORD\" is the premise: when one truly delights in God, one's desires are shaped to match his. The psalmist does not say God will grant any desire. The same psalm admits the righteous meet difficulty (verse 24 \"stumble,\" verse 39 \"trouble\"). Do not read it as a deal but as a relationship: the closer to God, the better we see what is worth asking."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「我未见过义人被弃」与现实矛盾吗？",
+        "en": "Does \"I have not seen the righteous forsaken\" contradict reality?"
+      },
+      "answer": {
+        "zh": "许多读者会想到约伯，或身边受苦的好人。这一节是诗人一生的观察，带有智慧文学的概括性：整体上，神不撇弃他的子民。圣经本身也处理这个张力：约伯记、诗篇 73 篇都面对义人受苦的现实。较稳妥的读法是：这里说的是神信实的大方向，而不是对每一件事的保证；「被弃」指被神最终撇弃。",
+        "en": "Many think of Job or of good people they know who suffer. This verse is the psalmist's lifetime observation, with the generalizing character of wisdom literature: overall God does not abandon his people. Scripture itself handles the tension: Job and Psalm 73 face the suffering of the righteous. A safer reading is that it speaks of God's faithful general direction, not a guarantee for every event; \"forsaken\" means finally abandoned by God."
+      },
+      "relatedVerses": [
+        25
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「承受地土」是什么意思？",
+        "en": "What does \"inherit the land\" mean?"
+      },
+      "answer": {
+        "zh": "在旧约，「地土」首先指神应许给以色列的土地。这首诗多次说谦卑人、义人必承受地土（第 9、11、22、29、34 节）。耶稣在马太福音 5:5 说「温柔的人有福了，因为他们必承受地土」，与第 11 节相呼应，把这个应许扩展到更广的层面。基督徒读者通常把它理解为神国中的产业。",
+        "en": "In the Old Testament \"the land\" first means the land promised to Israel. This psalm repeatedly says the meek and righteous will inherit the land (verses 9, 11, 22, 29, 34). Jesus says in Matthew 5:5, \"Blessed are the meek, for they shall inherit the earth,\" echoing verse 11 and widening the promise. Christian readers usually understand it as an inheritance in God's kingdom."
+      },
+      "relatedVerses": [
+        9,
+        11,
+        22,
+        29,
+        34
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么总是说「不要心怀不平」？",
+        "en": "Why the repeated \"do not fret\"?"
+      },
+      "answer": {
+        "zh": "第 1、7、8 节都出现了这个劝勉，原文「心怀不平」有「发热、燃烧」的意思，形容心里焦躁。诗人明白，看见恶人亨通，人心里很容易嫉妒、发怒，甚至自己也走偏（第 8 节「以致作恶」）。他的药方是：默然、等候、把事交托。诗篇 73 篇的诗人就曾有过这样的嫉妒。",
+        "en": "Verses 1, 7 and 8 repeat this charge; the Hebrew for \"fret\" means to burn or be heated, picturing inner agitation. The psalmist knows that seeing the wicked prosper easily breeds envy and anger, even leading oneself astray (verse 8, \"it tends only to evil\"). His remedy: be still, wait, commit your way. The poet of Psalm 73 once felt such envy."
+      },
+      "relatedVerses": [
+        1,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "将你的事交托耶和华",
+        "en": "Commit your way to the LORD"
+      },
+      "note": {
+        "zh": "原文是「把你的道路滚给耶和华」。",
+        "en": "Literally \"roll your way onto the LORD.\""
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "默然倚靠耶和华",
+        "en": "Be still before the LORD"
+      },
+      "note": {
+        "zh": "等候不是被动，而是安静地信靠。",
+        "en": "Waiting is not passive but quiet trust."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "义人所有的虽少",
+        "en": "The little that the righteous has"
+      },
+      "note": {
+        "zh": "价值不在多少。",
+        "en": "Worth is not in quantity."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "心怀不平",
+      "note": {
+        "zh": "原文有「发热」的意思。",
+        "en": "The Hebrew means to be hot or burn."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "交托",
+      "note": {
+        "zh": "原文「滚」，像把重担滚给神。",
+        "en": "Literally \"roll,\" as rolling a burden onto God."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "谦卑人",
+      "note": {
+        "zh": "指困苦而倚靠神的人。",
+        "en": "Those afflicted who rely on God."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "羊羔的脂油",
+      "note": {
+        "zh": "指被烧尽的祭物，形容消灭。",
+        "en": "The fat of sacrificial lambs consumed in fire, picturing destruction."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "下一次你因别人的顺利而心里不平，试着做第 5 节：把这件事「滚」给神，然后说一句祝福那个人的话。",
+    "en": "The next time you feel resentful over someone else's success, try verse 5: roll it onto God, then say a blessing for that person."
+  }
+}
