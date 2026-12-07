@@ -1,0 +1,256 @@
+{
+  "bookId": "2thessalonians",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "帖撒罗尼迦后书 第 1 章：患难中的忍耐与公义的审判",
+    "en": "2 Thessalonians 1: Endurance and God's Just Judgment"
+  },
+  "subtitle": {
+    "zh": "我们该为你们常常感谢神，因你们的信心格外增长。",
+    "en": "We ought always to give thanks to God for you, because your faith is growing abundantly."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "帖撒罗尼迦后书的开头，保罗、西拉、提摩太再次向帖撒罗尼迦教会问安。保罗感谢神，因为他们的信心格外增长，众人彼此相爱的心也都充足（3）。他们在逼迫和患难中仍存忍耐和信心，保罗在各教会为他们夸口（4）。这是「神公义判断的明证」，叫他们算为配得神的国，因为他们是为这国受苦（5）。神既是公义的，就必将患难报应那加患难给他们的人，也必使受患难的人与保罗同得平安（6–7）。那时，主耶稣同他有能力的天使从天上在火焰中显现，报应那不认识神和不听从福音的人，他们要受刑罚，就是「永远沉沦，离开主的面和他权能的荣光」（7–9）。那日子主要在他圣徒身上得荣耀，在一切信的人身上显为希奇（10）。保罗为他们祷告，愿神看他们配得过所蒙的召，用大能成就他们一切的良善与信心的工夫，使主的名在他们身上得荣耀（11–12）。",
+    "en": "At the start of 2 Thessalonians, Paul, Silvanus and Timothy again greet the church. Paul thanks God because their faith is growing abundantly and the love of every one of them for one another is increasing (3). In all their persecutions and afflictions they show steadfastness and faith, and Paul boasts of them among the churches (4). This is \"evidence of the righteous judgment of God,\" that they may be considered worthy of the kingdom for which they are suffering (5). God is just: He will repay with affliction those who afflict them, and grant relief to the afflicted along with Paul (6–7). When the Lord Jesus is revealed from heaven with His mighty angels in flaming fire, inflicting vengeance on those who do not know God and on those who do not obey the gospel (7–8), they will suffer \"the punishment of eternal destruction, away from the presence of the Lord and from the glory of his might\" (9). On that day He comes to be glorified in His saints and marveled at among all who have believed (10). Paul prays that God may make them worthy of His calling and fulfill every resolve for good and every work of faith by His power, so that the name of the Lord Jesus may be glorified in them (11–12)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "帖撒罗尼迦后书是谁写的？",
+        "en": "Who wrote 2 Thessalonians?"
+      },
+      "answer": {
+        "zh": "传统认为是保罗写的，信里也自称保罗（3:17）。有些学者怀疑，理由是文风比较正式，以及对末世的描述与前书似乎不同（前书说主的日子突然来临，这里讲有先兆）。也有学者认为这些差异可以用不同的处境来解释：后书可能是为纠正对前书的误解，所以强调先兆。早期教会普遍接受是保罗所写。这仍是学者讨论的问题。",
+        "en": "Tradition names Paul and the letter claims Paul (3:17). Some scholars doubt it, citing a more formal style and an eschatology that seems different from the first letter (which says the day comes suddenly, this one mentions signs). Others explain the differences by situation: the second letter may correct a misunderstanding of the first, hence the stress on signs. The early church broadly accepted Pauline authorship. It is still discussed among scholars."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「公义的审判」是指什么？",
+        "en": "What is the \"righteous judgment\"?"
+      },
+      "answer": {
+        "zh": "保罗说他们受苦是神公义审判的证据（5）。这不是说受苦是神的惩罚，而是说神将在末日按公义处理：为他们讨回公道（6–7）。他们所受的患难，也是被算为配得神的国的标志。这与启示录中对殉道者的安慰是同一类的盼望：神不会忘记受逼迫的人。",
+        "en": "Paul says their suffering is evidence of God's righteous judgment (5). It does not say suffering is God's punishment but that God will set things right at the end, vindicating them (6–7). Their affliction also marks them as counted worthy of the kingdom. It is the same kind of hope as the comfort to martyrs in Revelation: God does not forget the persecuted."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「永远沉沦」是什么意思？",
+        "en": "What does \"eternal destruction\" mean?"
+      },
+      "answer": {
+        "zh": "第 9 节「永远沉沦」是对那些不认识神、不听从福音的人的审判。基督徒对永远的审判的性质有不同的看法：（1）永远的有意识的刑罚（传统的主流看法）；（2）灭绝论（被永远灭绝，不再存在）；（3）少数人主张最终的和好（普救论），这在基督徒中是少数看法。「离开主的面」说明这个审判的核心是与神分离。我没有在这里取舍，只是说明经文的内容。",
+        "en": "\"Eternal destruction\" in verse 9 is the judgment on those who do not know God or obey the gospel. Christians differ on its nature: (1) eternal conscious punishment (the traditional mainstream view); (2) annihilationism (permanent destruction, ceasing to exist); (3) a minority hope in final reconciliation (universalism). \"Away from the presence of the Lord\" shows the core is separation from God."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「为这国受苦」的人为什么「配得」神的国？",
+        "en": "Why are those suffering \"worthy\" of the kingdom?"
+      },
+      "answer": {
+        "zh": "「配得」不是说人靠受苦赚取神的国。保罗说是被「算为」配得（5），是神的评价，而不是人的功劳。受苦是一个标志：显出他们属于神的国，并且忍耐到底。11 节的祷告也是求神「看你们配得过所蒙的召」，说明这是神的恩典成就的。",
+        "en": "\"Worthy\" does not mean earning the kingdom by suffering. Paul says they are \"counted worthy\" (5), God's assessment, not their merit. Suffering is a sign that they belong to the kingdom and endure. The prayer in verse 11, that God \"make you worthy of his calling,\" also shows it is accomplished by grace."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「在火焰中显现」是什么意思？",
+        "en": "What does \"in flaming fire\" mean?"
+      },
+      "answer": {
+        "zh": "这是旧约中神显现的图像（出埃及记 3:2；诗篇 97:3；以赛亚书 66:15）。火焰象征神的临在与审判的圣洁。基督徒对这些图像是字面还是象征有不同看法，但共同的重点是：基督要以荣耀与权能再临，施行公义的审判，并拯救信他的人。",
+        "en": "An Old Testament image of God's appearing (Exodus 3:2; Psalm 97:3; Isaiah 66:15). Fire symbolizes God's presence and the holiness of judgment. Christians differ on whether it is literal or symbolic, but all stress that Christ will return in glory and power to execute righteous judgment and save those who trust Him."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "信心增长",
+        "en": "Growing faith"
+      },
+      "note": {
+        "zh": "逼迫中信与爱同时增长。",
+        "en": "Faith and love grow under persecution."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "公义的神",
+        "en": "The just God"
+      },
+      "note": {
+        "zh": "神必为受患难的人伸冤。",
+        "en": "God will vindicate the afflicted."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "主的显现",
+        "en": "The Lord revealed"
+      },
+      "note": {
+        "zh": "审判与荣耀同时到来。",
+        "en": "Judgment and glory together."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "祷告",
+        "en": "Prayer"
+      },
+      "note": {
+        "zh": "愿神使他们配得所蒙的召。",
+        "en": "May God make them worthy of the calling."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "格外增长",
+      "note": {
+        "zh": "「格外增长」（huperauxano）是超乎寻常地增长。",
+        "en": "\"Growing abundantly\" (huperauxano) is exceptional growth."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "明证",
+      "note": {
+        "zh": "「明证」（endeigma）是证据或标志。",
+        "en": "\"Evidence\" (endeigma) is a proof or sign."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "平安",
+      "note": {
+        "zh": "「平安」（anesis）是松懈、缓解，与受压相对。",
+        "en": "\"Relief\" (anesis) is release from pressure."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "沉沦",
+      "note": {
+        "zh": "「沉沦」（olethros）是毁灭。",
+        "en": "\"Destruction\" (olethros) is ruin."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "配得",
+      "note": {
+        "zh": "「看你们配得」（axioo）是算为配得。",
+        "en": "\"Make worthy\" (axioo) is to count worthy."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你正在受的某个压力，是否也是神「算你配得」的一个标记？今天对神说：「让我忍耐到底。」",
+    "en": "Could a pressure you face now be a sign God counts you worthy? Say to God today: \"Help me endure to the end.\""
+  }
+}

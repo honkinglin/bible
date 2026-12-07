@@ -1,0 +1,258 @@
+{
+  "bookId": "2thessalonians",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "帖撒罗尼迦后书 第 3 章：安静做工",
+    "en": "2 Thessalonians 3: Work in Quiet"
+  },
+  "subtitle": {
+    "zh": "若有人不肯做工，就不可吃饭。",
+    "en": "If anyone is not willing to work, let him not eat."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗请他们为他祷告，好叫主的道快快行开，得着荣耀，也叫他们脱离无理之恶人的手（1–2）。但主是信实的，要坚固他们，保护他们脱离那恶者（3）。他愿主引导他们的心，叫他们爱神，并学基督的忍耐（5）。接着他处理一个实际问题：有人「不按规矩而行」，什么工都不做，反倒专管闲事（6，11）。保罗要他们远离这样的人；他们不要白吃人的饭，保罗自己与同工昼夜做工，免得叫人受累，这并不是没有权柄，乃是要给他们作榜样（7–9）。他们在那里的时候就吩咐：「若有人不肯做工，就不可吃饭」（10）。对这类人，要吩咐、劝戒他们安静做工，吃自己的饭（12）。他们行善不可丧志（13）。若有人不听从这信上的话，要记下他，不与他交往，叫他自觉羞愧；但不要以他为仇人，要劝他如弟兄（14–15）。最后保罗亲笔问安：「凡我的信都以此为记」（17）。",
+    "en": "Paul asks for prayer that the word of the Lord may speed ahead and be honored, and that they may be delivered from wicked and evil men (1–2). But the Lord is faithful; He will establish them and guard them from the evil one (3). May the Lord direct their hearts to the love of God and to the steadfastness of Christ (5). Then a practical problem: some walk \"in idleness,\" not busy at work but busybodies (6, 11). Paul tells them to keep away from such; they should imitate Paul and his companions who worked night and day so as not to burden anyone, not because they lacked the right but to give an example (7–9). \"If anyone is not willing to work, let him not eat\" (10). Such people are to be commanded and urged to do their work quietly and earn their own living (12). Do not grow weary in doing good (13). If anyone does not obey what we say in this letter, take note of him and have nothing to do with him, that he may be ashamed; do not regard him as an enemy but warn him as a brother (14–15). Paul adds a closing greeting in his own hand, \"This is the sign of genuineness in every letter\" (17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「不肯做工，就不可吃饭」是什么意思？",
+        "en": "What does \"not willing to work, let him not eat\" mean?"
+      },
+      "answer": {
+        "zh": "这句话常被引来谈论福利与救济，需要注意上下文：保罗针对的是「不按规矩而行」、有能力却不肯做工的人（6，11），他们可能以盼望主快来为由停止工作（比较前书 4:11）。「不肯」强调的是意愿，而不是没有能力或没有机会。这不是对无法工作者（病人、老人、失业者）的指示，也不是针对社会福利政策的总体原则。",
+        "en": "The line is often cited on welfare, but note the context: Paul addresses those living \"in idleness\" who could but would not work (6, 11), perhaps stopping because they expected the Lord soon (compare 1 Thessalonians 4:11). \"Not willing\" stresses will, not inability or lack of opportunity. It is not an instruction on those unable to work (sick, elderly, unemployed) nor a general principle on welfare policy."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这些人为什么「专管闲事」？",
+        "en": "Why were they \"busybodies\"?"
+      },
+      "answer": {
+        "zh": "原文有文字游戏：「什么工都不做」（ergazomenous）与「专管闲事」（periergazomenous）只差一个前缀，意思像「不做工，只做多管闲事」。有学者推测，这是因为他们认为主马上要来，所以不再做工；也有推测他们依赖富有的赞助人。保罗在前书 4:11 与 5:14 已经提过这个问题，这里更严厉地处理。",
+        "en": "There is wordplay: \"not working\" (ergazomenous) and \"busybodies\" (periergazomenous) differ by a prefix, like \"not busy but busybodies.\" Some think they stopped working because they thought the Lord was about to come; others that they depended on wealthy patrons. Paul touched on it in 1 Thessalonians 4:11 and 5:14 and here deals with it more firmly."
+      },
+      "relatedVerses": [
+        6,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「不和他交往」是要逐出教会吗？",
+        "en": "Does \"have nothing to do with him\" mean excommunication?"
+      },
+      "answer": {
+        "zh": "保罗的指示是「记下他，不和他交往，叫他自觉羞愧」，并加上「但不要以他为仇人，要劝他如弟兄」（14–15）。这是一种较轻的、带有恢复目的的纪律，与哥林多前书 5 章的严重案件有所不同。目的是使人羞愧而悔改，不是羞辱或断绝关系。「不交往」的具体范围，学者有不同看法，可能是不与他一同吃饭、不在社交上往来，但仍视他为弟兄。",
+        "en": "Paul's instruction is to note him and not associate with him so that he may be ashamed, adding \"do not regard him as an enemy but warn him as a brother\" (14–15). It is a milder discipline aimed at restoration, different from the serious case of 1 Corinthians 5. The aim is shame leading to repentance, not humiliation or severance. Scholars differ on the extent of \"not associating\" (perhaps not sharing meals or social contact) while still treating him as a brother."
+      },
+      "relatedVerses": [
+        6,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "保罗为什么不领他们的供养？",
+        "en": "Why did Paul not take their support?"
+      },
+      "answer": {
+        "zh": "保罗说他们「未尝白吃人的饭」，是要给他们作榜样（8–9），并强调这「并不是因我们没有权柄」。他在哥林多前书 9 章明确说使徒有权靠福音得供养。这里他选择自食其力，是为了在这个特殊的情况下给出榜样。这也说明了牧者的权利与自由使用权利的区别。",
+        "en": "Paul says they did not eat anyone's bread without paying, to set an example (8–9), stressing \"it was not because we do not have that right.\" In 1 Corinthians 9 he insists apostles have the right to support. Here he chose self-support to give an example in this situation, showing the difference between a minister's rights and the free use of them."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「凡我的信都以此为记」是什么意思？",
+        "en": "What does \"this is the sign of genuineness in every letter\" mean?"
+      },
+      "answer": {
+        "zh": "保罗在书信结尾亲笔问安，作为真伪的记号（17）。这呼应第 2:2「有冒我名的书信」：有人伪造保罗的信。这说明保罗书信的真实性在当时已经被重视，并有一种验证方法。其他书信也有类似的亲笔问安（哥林多前书 16:21；加拉太书 6:11；歌罗西书 4:18）。",
+        "en": "Paul adds a greeting in his own hand at the end as a mark of authenticity (17). It echoes 2:2, \"a letter seeming to be from us\": some forged Paul's name. It shows authenticity mattered early and that there was a verification method. Other letters have similar autograph greetings (1 Corinthians 16:21; Galatians 6:11; Colossians 4:18)."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "为福音祷告",
+        "en": "Pray for the word"
+      },
+      "note": {
+        "zh": "求主的道快快行开。",
+        "en": "That the word may speed ahead."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "不按规矩而行",
+        "en": "Walking in idleness"
+      },
+      "note": {
+        "zh": "保罗以身作则，自食其力。",
+        "en": "Paul sets an example by working."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "安静做工",
+        "en": "Work quietly"
+      },
+      "note": {
+        "zh": "不肯做工，就不可吃饭。",
+        "en": "If not willing to work, do not eat."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "劝他如弟兄",
+        "en": "Admonish as a brother"
+      },
+      "note": {
+        "zh": "纪律的目的是挽回。",
+        "en": "Discipline aims at restoration."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "无理",
+      "note": {
+        "zh": "「无理」（atopos）是不合宜、邪恶。",
+        "en": "\"Wicked\" (atopos) means improper, perverse."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "不按规矩",
+      "note": {
+        "zh": "「不按规矩」（ataktos）原指军队脱离队列。",
+        "en": "\"Idle\" (ataktos) originally means out of rank."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "闲事",
+      "note": {
+        "zh": "「专管闲事」（periergazomai）是多管闲事。",
+        "en": "\"Busybody\" (periergazomai) means meddling."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "丧志",
+      "note": {
+        "zh": "「丧志」（enkakeo）是灰心。",
+        "en": "\"Weary\" (enkakeo) means lose heart."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "亲笔",
+      "note": {
+        "zh": "「亲笔」是真伪的记号。",
+        "en": "\"Own hand\" is the mark of authenticity."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你的工作和日常责任，是你对神的服事的一部分吗？今天用「像为主做」的心去做一件你不喜欢的事。",
+    "en": "Is your work and daily responsibility part of your service to God? Do one task you dislike today \"as for the Lord.\""
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "bookId": "1thessalonians",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "帖撒罗尼迦前书 第 1 章：信心、爱心、盼望",
+    "en": "1 Thessalonians 1: Faith, Love and Hope"
+  },
+  "subtitle": {
+    "zh": "你们离弃偶像，归向神，等候他儿子从天降临。",
+    "en": "You turned to God from idols to serve the living and true God, and to wait for his Son from heaven."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "帖撒罗尼迦前书是保罗最早的书信之一，写给他在马其顿帖撒罗尼迦新建立的教会。保罗、西拉、提摩太问安后，感谢神，因为记念他们「因信心所做的工夫，因爱心所受的劳苦，因盼望我们主耶稣基督所存的忍耐」（2–3）。他知道他们是蒙拣选的，因为福音传到他们那里，不独在乎言语，也在乎权能、圣灵和充足的信心（4–5）。他们在大难之中，蒙了圣灵所赐的喜乐，效法保罗，也效法了主，成了马其顿和亚该亚所有信徒的榜样（6–7）。主的道从他们那里传开，别人都在谈论：「你们是怎样离弃偶像，归向神，要服事那又真又活的神，等候他儿子从天降临，就是他从死里复活的、那位救我们脱离将来忿怒的耶稣」（8–10）。",
+    "en": "1 Thessalonians is among Paul's earliest letters, written to the newly founded church in Thessalonica in Macedonia. After greeting from Paul, Silvanus and Timothy, he thanks God, remembering their \"work of faith and labor of love and steadfastness of hope in our Lord Jesus Christ\" (2–3). He knows they are chosen, because the gospel came to them not only in word but in power and in the Holy Spirit and with full conviction (4–5). In much affliction they received the word with joy of the Holy Spirit, imitating Paul and the Lord, and became an example to all believers in Macedonia and Achaia (6–7). The word of the Lord has sounded forth from them, and others report how they \"turned to God from idols to serve the living and true God, and to wait for his Son from heaven, whom he raised from the dead, Jesus who delivers us from the wrath to come\" (8–10)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "帖撒罗尼迦教会是怎样建立的？",
+        "en": "How was the Thessalonian church founded?"
+      },
+      "answer": {
+        "zh": "使徒行传 17:1–9 记载，保罗、西拉与提摩太在第二次宣教旅程中到帖撒罗尼迦，在会堂连续三个安息日讲道，有些犹太人和许多敬虔的希腊人信了，随后有人煽动暴乱，保罗等人被迫离开。这封信写于他们离开后不久（约公元 50–51 年），那时教会还年轻，正在受逼迫。",
+        "en": "Acts 17:1–9 records that Paul, Silas and Timothy on the second journey reached Thessalonica, reasoned in the synagogue on three Sabbaths, and some Jews and many devout Greeks believed, until a riot forced them out. The letter was written soon after their departure (about AD 50–51), when the church was young and under pressure."
+      },
+      "relatedVerses": [
+        1,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「信心、爱心、盼望」的三联有什么意思？",
+        "en": "What is the triad of faith, love and hope?"
+      },
+      "answer": {
+        "zh": "这是保罗常用的三联（也见哥林多前书 13:13；歌罗西书 1:4–5）。这里每一样都配有具体的行动：信心做工夫，爱心受劳苦，盼望存忍耐（3）。它们不是抽象的美德，而是在逼迫中的生活表现。这段也是新约中最早出现这三联的经文之一。",
+        "en": "A triad Paul often uses (also 1 Corinthians 13:13; Colossians 1:4–5). Here each is tied to action: faith works, love labors, hope endures (3). They are not abstract virtues but lived expressions under persecution. It is among the earliest appearances of the triad in the New Testament."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "保罗怎样知道他们是「蒙拣选的」？",
+        "en": "How does Paul know they are \"chosen\"?"
+      },
+      "answer": {
+        "zh": "保罗不是靠看不见的事，而是从明显的证据推断：福音在他们中间带来权能、圣灵和确信（5），他们在苦难中仍有喜乐，并转向神（6，9）。这是从「果效」认出「拣选」。他没有在这里讨论拣选的机制，基督徒对拣选的理解不同（见以弗所书 1）。",
+        "en": "Paul does not appeal to unseen things but infers from visible evidence: the gospel came with power, the Spirit and conviction (5); they had joy in affliction and turned to God (6, 9). He recognizes election from its fruit. He does not discuss the mechanism of election here, on which Christians differ (see Ephesians 1)."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「脱离将来的忿怒」是什么意思？",
+        "en": "What is \"the wrath to come\"?"
+      },
+      "answer": {
+        "zh": "这里的「忿怒」指神对罪的审判，与「救我们脱离」相对（10）。保罗的重点是耶稣的救赎：他从死里复活，救我们脱离将来的审判。基督徒对「脱离」何时、如何发生有不同看法，在第 4–5 章讨论到末世时更明显。这里的重点是：福音不仅关乎现在的生活，也关乎将来的盼望。",
+        "en": "\"Wrath\" here is God's judgment on sin, set against \"delivers us\" (10). Paul's point is Jesus' rescue: raised from the dead, He delivers us from coming judgment. Christians differ on when and how the deliverance occurs, more apparent in the end-times discussion of chapters 4–5. The point here is that the gospel concerns not only present life but future hope."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「转向神」之前的偶像是什么？",
+        "en": "What were the idols they turned from?"
+      },
+      "answer": {
+        "zh": "帖撒罗尼迦是希腊罗马的重要港口，有多种神明崇拜，包括皇帝崇拜。「离弃偶像，归向神」（9）说明教会的成员主要是外邦人（与使徒行传 17 章里也有犹太人信主的记载并不冲突）。这个转变在社会上有代价：他们会失去原有的社会关系，因此受逼迫。这也是信中安慰与劝勉的背景。",
+        "en": "Thessalonica was a major Greco-Roman port with many cults, including emperor worship. \"Turned to God from idols\" (9) shows many members were Gentiles (compatible with Acts 17 noting some Jews also believed). The turn had social costs: loss of former ties and thus persecution. This is the background of the letter's comfort and exhortation."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "信、爱、望",
+        "en": "Faith, love, hope"
+      },
+      "note": {
+        "zh": "在行动中看见。",
+        "en": "Seen in action."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "福音带着权能",
+        "en": "The gospel with power"
+      },
+      "note": {
+        "zh": "不独在乎言语。",
+        "en": "Not only in word."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "大难中的榜样",
+        "en": "Example in affliction"
+      },
+      "note": {
+        "zh": "圣灵所赐的喜乐。",
+        "en": "Joy given by the Spirit."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "归向神，等候主",
+        "en": "Turn and wait"
+      },
+      "note": {
+        "zh": "离弃偶像，服事真神，等候基督降临。",
+        "en": "Leave idols, serve God, wait for Christ."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "工夫",
+      "note": {
+        "zh": "「工夫」（ergon）是行动与工作。",
+        "en": "\"Work\" (ergon) is action and labor."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "确信",
+      "note": {
+        "zh": "「充足的信心」（plerophoria）是充分的确信。",
+        "en": "\"Full conviction\" (plerophoria) is complete assurance."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "效法",
+      "note": {
+        "zh": "「效法」（mimetes）是模仿榜样。",
+        "en": "\"Imitators\" (mimetes) copy an example."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "传扬",
+      "note": {
+        "zh": "「传扬」（execheo）有如号角声传开。",
+        "en": "\"Sounded forth\" (execheo) is like a trumpet carrying."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "等候",
+      "note": {
+        "zh": "「等候」（anameno）是带着盼望地等待。",
+        "en": "\"Wait\" (anameno) is waiting with expectation."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：别人谈到你的信仰时，会说什么？今天选一样（信心的工夫、爱心的劳苦、盼望的忍耐），做一件具体的事。",
+    "en": "What would others say about your faith? Pick one today (work of faith, labor of love, endurance of hope) and do one concrete thing."
+  }
+}

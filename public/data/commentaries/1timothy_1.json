@@ -1,0 +1,260 @@
+{
+  "bookId": "1timothy",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "提摩太前书 第 1 章：爱是命令的总归",
+    "en": "1 Timothy 1: Love Is the Aim of the Charge"
+  },
+  "subtitle": {
+    "zh": "基督耶稣降世，为要拯救罪人。",
+    "en": "Christ Jesus came into the world to save sinners."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗写信给在以弗所的提摩太，嘱咐他制止有人传异教，不要听从荒渺无凭的话语和无穷的家谱，因为命令的总归是爱，是从清洁的心、无亏的良心、无伪的信心生出来的（1–7）。他说律法原是好的，只要用得合宜（8–11）。保罗又见证自己：从前是亵渎神、逼迫人的，却蒙了怜悯。「基督耶稣降世，为要拯救罪人，在罪人中我是个罪魁」（12–17）。最后他嘱咐提摩太打那美好的仗，常存信心和无亏的良心，并提到许米乃和亚历山大的前车之鉴（18–20）。",
+    "en": "Paul writes to Timothy in Ephesus, charging him to stop certain people from teaching different doctrine and devoting themselves to myths and endless genealogies, for the aim of the charge is love from a pure heart, a good conscience and sincere faith (1–7). The law is good if used lawfully (8–11). Paul then testifies of himself: once a blasphemer and persecutor, yet shown mercy. \"Christ Jesus came into the world to save sinners, of whom I am the foremost\" (12–17). He ends by urging Timothy to wage the good warfare, holding faith and a good conscience, and warns of Hymenaeus and Alexander (18–20)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "谁写了提摩太前书？",
+        "en": "Who wrote 1 Timothy?"
+      },
+      "answer": {
+        "zh": "信的开头说是保罗（1），传统也这样认为。但很多现代学者对这封信（与提摩太后书和提多书，合称「教牧书信」）是否直接出自保罗之手，有不同意见：理由包括词汇与文风与其他保罗书信有差别，教会组织的描述较为发展，以及信中的历史情况不容易安置在使徒行传的记载里。主张保罗所写的学者则提出：可能是保罗晚年被释放后的作品，或由秘书协助写成。这是学者尚在讨论的问题。",
+        "en": "The letter opens with Paul (1) and tradition agrees. But many modern scholars differ on whether this letter (with 2 Timothy and Titus, the \"Pastoral Epistles\") comes directly from Paul, citing differences of vocabulary and style, more developed church structure, and historical details hard to fit into Acts. Defenders of Pauline authorship suggest it was written late after a release from prison, or with a secretary's help. It remains debated."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「荒渺无凭的话语和无穷的家谱」是什么？",
+        "en": "What are \"myths and endless genealogies\"?"
+      },
+      "answer": {
+        "zh": "保罗没有说明具体内容。可能的读法有：（1）犹太人对旧约家谱的玄想式的解释；（2）后来诺斯底主义的某些先驱思想（把灵界层层的等级以家谱形式描述）；（3）当时流行的地方传说。他的重点是这些教导「只生辩论」，而不是促进神所托付的信仰（4）；真正的目的是爱（5）。",
+        "en": "Paul does not say exactly. Possibilities: (1) speculative Jewish interpretation of Old Testament genealogies; (2) forerunners of later Gnostic ideas, describing layers of spiritual beings as genealogies; (3) local legends. His point is that they promote controversy rather than God's stewardship by faith (4); the true aim is love (5)."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「律法原是好的，只要人用得合宜」是什么意思？",
+        "en": "What does \"the law is good, if one uses it lawfully\" mean?"
+      },
+      "answer": {
+        "zh": "保罗肯定律法本身是好的（也见罗马书 7:12），问题在于使用的方式：把它当作救恩的途径或用来炫耀知识，就是用得不合宜。「律法不是为义人设立」意思是律法的功用在于揭露与约束罪人（9–10）。接着是一份罪单，包括「行淫」与「亲男色的」；对 10 节中 arsenokoitai 的确切含义，学者和译本有不同看法（比较哥林多前书 6:9）。",
+        "en": "Paul affirms the law itself is good (also Romans 7:12); the issue is how it is used: treating it as a way of salvation or for showing off knowledge is using it unlawfully. \"The law is not laid down for the just\" means its function is to expose and restrain sinners (9–10). A vice list follows, including sexual immorality and arsenokoitai; scholars and translations differ on the exact sense of the latter in verse 10 (compare 1 Corinthians 6:9)."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「在罪人中我是个罪魁」是保罗自我鄙视吗？",
+        "en": "Is \"of whom I am the foremost\" Paul's self-contempt?"
+      },
+      "answer": {
+        "zh": "保罗这样说不是自卑，而是把自己作为神恩典的例子：他曾是最不可能蒙恩的人，却蒙了怜悯（13–16）。「罪魁」强调基督的忍耐在他身上显明，作为后来信的人的榜样（16）。「因我是不信不明白的时候而做的」说明他的行为出于无知，但这并不使他无罪，他仍需要怜悯。",
+        "en": "It is not self-contempt but using himself as an example of God's grace: the least likely person to receive mercy did (13–16). \"Foremost\" stresses that Christ's patience is displayed in him as an example for later believers (16). \"I had acted ignorantly in unbelief\" says his actions came from ignorance, but that does not make him guiltless; he still needed mercy."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「把他们交给撒但」是什么意思？",
+        "en": "What does \"handed over to Satan\" mean?"
+      },
+      "answer": {
+        "zh": "保罗说他把许米乃和亚历山大交给撒但，「使他们受责罚就不再谤渎了」（20）。这与哥林多前书 5:5 的用语相近，学者通常理解为逐出教会的一种形式，使人回到撒但统治的世界中，希望他们因此醒悟（比较提摩太后书 2:17 对许米乃的记载）。目的是管教，不是毁灭。具体方式（逐出、身体的苦难）学者有不同看法。",
+        "en": "Paul says he handed Hymenaeus and Alexander over to Satan \"that they may learn not to blaspheme\" (20). The language is close to 1 Corinthians 5:5, usually understood as a form of excommunication returning them to the realm under Satan in hope of repentance (compare 2 Timothy 2:17 on Hymenaeus). The purpose is discipline, not destruction. Scholars differ on the form (expulsion, physical affliction)."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "命令的总归就是爱",
+        "en": "Love is the aim"
+      },
+      "note": {
+        "zh": "从清洁的心、无亏的良心、无伪的信心生出来。",
+        "en": "From a pure heart, good conscience, sincere faith."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "律法用得合宜",
+        "en": "Using the law lawfully"
+      },
+      "note": {
+        "zh": "律法是好的，用法要对。",
+        "en": "The law is good; use it rightly."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "蒙怜悯的罪魁",
+        "en": "Mercy to the foremost sinner"
+      },
+      "note": {
+        "zh": "基督耶稣降世，为要拯救罪人。",
+        "en": "Christ came to save sinners."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "美好的仗",
+        "en": "The good fight"
+      },
+      "note": {
+        "zh": "常存信心与无亏的良心。",
+        "en": "Hold faith and a good conscience."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "真儿子",
+      "note": {
+        "zh": "「真儿子」指属灵上的亲子关系。",
+        "en": "\"True child\" denotes a spiritual parent-child bond."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "家谱",
+      "note": {
+        "zh": "「无穷的家谱」指无尽的玄想。",
+        "en": "\"Endless genealogies\" means endless speculation."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "总归",
+      "note": {
+        "zh": "「总归」（telos）是目的、目标。",
+        "en": "\"Aim\" (telos) is goal or end."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "可信",
+      "note": {
+        "zh": "「这话是可信的」是教牧书信中的固定套语。",
+        "en": "\"Trustworthy saying\" is a formula in the Pastoral Epistles."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "破坏",
+      "note": {
+        "zh": "「船破坏」（nauageo）是船难。",
+        "en": "\"Shipwreck\" (nauageo) is the wreck of a ship."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你读圣经与参与教会时，目标是知识的辩论，还是「爱」？今天选一个与人的分歧，问自己：怎样做才能使爱得胜？",
+    "en": "In Bible reading and church involvement, is your aim argument or love? Choose one disagreement today and ask: how can love win?"
+  }
+}
