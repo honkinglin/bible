@@ -1,0 +1,252 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 30,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 30 章：归回、新的心与拣选生命",
+    "en": "Deuteronomy 30: Return, a Circumcised Heart and Choosing Life"
+  },
+  "subtitle": {
+    "zh": "我将生死祸福陈明在你面前，所以你要拣选生命。",
+    "en": "I have set before you life and death, blessing and curse. Therefore choose life."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "咒诅临到、被分散万国之后，若尽心尽性归向耶和华，神必怜恤，把他们从天涯招聚回来（1–5）。神要「除掉你们心里的污秽」，使人能爱他、得生命（6）。咒诅会转到仇敌身上，福会再临（7–9）。接着：这诫命不是难行，也不离你远，不在天上，也不在海外，就在口中，在心里（11–14）。摩西把生与福、死与祸摆在面前，呼天唤地作见证，劝百姓拣选生命（15–20）。",
+    "en": "After the curses, scattered among the nations, if Israel returns to the LORD with heart and soul, God will have compassion and gather them from the ends of the earth (1–5). God will circumcise their hearts so they love him and live (6). The curses fall on their enemies, and blessing returns (7–9). The command is not too hard, nor far away, not in heaven nor beyond the sea, but near in mouth and heart (11–14). Moses sets before them life and good, death and evil, calls heaven and earth to witness and urges them to choose life (15–20)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1–10 节是预言被掳后的归回吗？",
+        "en": "Do vv. 1–10 predict return from exile?"
+      },
+      "answer": {
+        "zh": "许多读者认为是的，并把它与被巴比伦掳走后的归回联系起来（参以斯拉记、尼希米记）。但这段话的措辞是条件式的：若归向，神就必招聚。它也被理解为一般性的悔改与恢复的原则。新约也把「心的割礼」与信徒的经验联系起来（罗马书 2:29）。",
+        "en": "Many readers see this as foreshadowing the return from Babylon (Ezra, Nehemiah). But the wording is conditional: if they turn, God will gather. It is also read as a general principle of repentance and restoration. The New Testament links \"circumcision of the heart\" to believers' experience (Romans 2:29)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 6 节是谁来做「除去污秽」的工作？",
+        "en": "Who performs the circumcision of the heart in v. 6?"
+      },
+      "answer": {
+        "zh": "这里是神自己做的：「耶和华你神必将你心里……污秽除掉」，不同于 10:16 的「你们要除掉」。两节合读，说明悔改既是人的责任，也是神的恩赐。这也是新约「新心」的预备（耶利米书 31:33、以西结书 36:26）。",
+        "en": "Here God himself does it, unlike 10:16 where Israel is told to do it. Together they show repentance as both human duty and divine gift, preparing the new-heart promises (Jeremiah 31:33; Ezekiel 36:26)."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「不在天上，不在海外」是什么意思？",
+        "en": "What does \"not in heaven, not beyond the sea\" mean?"
+      },
+      "answer": {
+        "zh": "11–14 节强调神的话是可以理解和实行的，不需要超凡的努力去取得。保罗在罗马书 10:6–8 引用这段，把「话就在你口中，在你心里」应用于信基督的信息。这是新约的使徒式应用，并不改变申命记原文的意思：律法并非不可能。",
+        "en": "Verses 11–14 stress that God's word can be understood and done, without superhuman effort to obtain it. Paul quotes it in Romans 10:6–8, applying \"the word is near you, in your mouth and heart\" to the message of Christ. It is an apostolic application and does not change Deuteronomy's own meaning that the law is not impossible."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「拣选生命」是不是说得救靠人的选择？",
+        "en": "Does \"choose life\" mean salvation depends on human choice?"
+      },
+      "answer": {
+        "zh": "19 节把选择摆在面前，同时 20 节说「他是你的生命」，生命在于爱神、听从祂。读者的神学传统对神的拣选与人的选择有不同看法；在这里，经文的语气是邀请与呼召，并没有讨论预定论的问题。",
+        "en": "Verse 19 sets the choice, while v. 20 says \"he is your life,\" so life consists in loving and obeying him. Traditions differ on divine election and human choice; here the tone is invitation and call, not a discussion of predestination."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么「呼天唤地」作见证？",
+        "en": "Why call heaven and earth as witnesses?"
+      },
+      "answer": {
+        "zh": "19 节的格式出自古代近东条约，用天地和山岳作为见证，它们是永恒的、不可贿赂的。申命记 4:26、31:28、32:1 也有同样的用法。",
+        "en": "This formula comes from ancient treaties, using heaven, earth and mountains as enduring witnesses that cannot be bribed. Deuteronomy 4:26, 31:28 and 32:1 use it too."
+      },
+      "relatedVerses": [
+        19
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "归回的盼望",
+        "en": "The Hope of Return"
+      },
+      "note": {
+        "zh": "归向神，神必怜恤，招聚回来。",
+        "en": "If you return, God will have compassion and gather you."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "神除去心里的污秽",
+        "en": "God Circumcises the Heart"
+      },
+      "note": {
+        "zh": "归向的力量也是神的恩赐。",
+        "en": "The power to return is itself God's gift."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "这话离你甚近",
+        "en": "The Word Is Near"
+      },
+      "note": {
+        "zh": "神的话不遥远，也不难行。",
+        "en": "God's word is neither far nor impossible."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "拣选生命",
+        "en": "Choose Life"
+      },
+      "note": {
+        "zh": "爱神、听从他、专靠他，就是生命。",
+        "en": "Loving, obeying and holding fast to God is life."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "心里追念",
+      "note": {
+        "zh": "「追念」是在流亡中想起神的话。",
+        "en": "Calling the words to mind in exile."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "救回被掳的子民",
+      "note": {
+        "zh": "原文含「使回转」之意，是转变处境。",
+        "en": "The Hebrew involves turning around, reversing fortunes."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "除掉污秽",
+      "note": {
+        "zh": "原文是「割礼」，指心的割礼。",
+        "en": "Hebrew \"circumcise,\" referring to the heart."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "口中、心里",
+      "note": {
+        "zh": "话已被学习、被说出，就能实行。",
+        "en": "What is learned and spoken can be done."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "生命",
+      "note": {
+        "zh": "整个申命记的核心词之一。",
+        "en": "One of Deuteronomy's central words."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神把选择摆在眼前：生命不是遥远的理想，而是在口中、心里，今天就可以回应的呼召。",
+    "en": "God sets the choice before us: life is not a distant ideal but a call near in mouth and heart that can be answered today."
+  }
+}

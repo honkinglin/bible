@@ -1,0 +1,251 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 25,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 25 章：鞭刑的限度、收继婚与公平的法码",
+    "en": "Deuteronomy 25: Limits on Flogging, Levirate Marriage and Honest Weights"
+  },
+  "subtitle": {
+    "zh": "不可笼住它的嘴。",
+    "en": "You shall not muzzle an ox while it treads out the grain."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "法庭要定义人有理，恶人若该受责打，最多四十下，不可过数，免得轻贱弟兄（1–3）。牛踹谷时不可笼住嘴（4）。弟兄同居而一人无子死去，其兄弟当娶寡妇，所生长子归死者名下；若不愿意，寡妇可在长老前脱他的鞋、吐唾沫，他的家名就叫「脱鞋之家」（5–10）。有一条关于妇人在争斗中抓住对方下体要砍手的规定（11–12）。法码、升斗必须公平（13–16）。最后要记念亚玛力人在路上击杀疲乏落后者，将来要把亚玛力的名号涂抹（17–19）。",
+    "en": "A court vindicates the righteous and condemns the guilty; a flogging may not exceed forty strokes lest the brother be degraded (1–3). An ox treading grain is not to be muzzled (4). If a brother dies childless, his brother is to marry the widow and the first son bears the dead man's name; if he refuses, she may remove his sandal and spit in his face, and his house is called \"the house of the unsandaled\" (5–10). A woman who seizes an attacker's genitals in a fight is to lose her hand (11–12). Weights and measures must be honest (13–16). Finally, remember how Amalek struck the weary stragglers at the rear, and blot out his name once Israel has rest (17–19)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么鞭打有四十下的上限？",
+        "en": "Why cap flogging at forty?"
+      },
+      "answer": {
+        "zh": "3 节的理由是「免得轻贱你的弟兄」：即使罪犯受罚，也仍是同胞，惩罚要保留其尊严。后来犹太传统为保险起见只打三十九下，保罗说他受过「四十减一」的鞭刑（哥林多后书 11:24），就是这个习惯。",
+        "en": "Verse 3 gives the reason: lest your brother be degraded. Even the guilty remain kin, and punishment must preserve dignity. Later Jewish practice gave thirty-nine strokes as a safeguard, and Paul's \"forty lashes minus one\" (2 Corinthians 11:24) reflects it."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「不可笼住牛的嘴」为什么放在这里？",
+        "en": "Why the muzzled ox law?"
+      },
+      "answer": {
+        "zh": "4 节看似是动物福利的条文，也与劳动者应得报酬的原则相连。保罗在哥林多前书 9:9 和提摩太前书 5:18 引用它，论证传道人应得供养。这是新约对这条律法的应用。",
+        "en": "It looks like animal welfare and also expresses that workers deserve their keep. Paul cites it in 1 Corinthians 9:9 and 1 Timothy 5:18 to argue that gospel workers should be supported, a New Testament application."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "收继婚是什么制度？",
+        "en": "What is levirate marriage?"
+      },
+      "answer": {
+        "zh": "5–6 节要求死者的兄弟娶寡妇，所生长子延续死者的名和产业。目的是保护寡妇的生计和家族的产业，在古代近东也有类似的习俗。创世记 38 章犹大和他玛、路得记中波阿斯和路得都与此相关。法庭上的耻辱仪式（9–10 节）表明社会对逃避这个责任有压力，但读者也应注意，这条规定也是对女性在丈夫死后保障的一种安排，而不是现代意义上的婚姻自由。",
+        "en": "Verses 5–6 require the dead man's brother to marry the widow, the first son carrying on the name and inheritance. It protects the widow's livelihood and the family land, with parallels elsewhere in the ancient Near East. Genesis 38 (Judah and Tamar) and Ruth with Boaz relate to it. The shaming ritual (vv. 9–10) shows social pressure to fulfill the duty; it is a security arrangement, not modern marital freedom."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "11–12 节的规定为什么这么奇怪？",
+        "en": "Why is the law in vv. 11–12 so strange?"
+      },
+      "answer": {
+        "zh": "这是旧约少有的、涉及身体伤害的「截肢」刑罚，读者常觉得困惑。有人解释为保护生育能力（对男子后代的伤害有严重后果）；也有人注意到它与「以眼还眼」的同态复仇原则不同，因此怀疑原意有特殊背景。学者对此没有定论，坦诚承认这一点比强行解释更好。",
+        "en": "This is a rare mutilation penalty in the Old Testament, and readers are puzzled. Some explain it as protecting reproductive capacity and descendants; others note it breaks the equal-retaliation pattern, suggesting a special background. Scholars have no settled view, and admitting that is better than forcing an explanation."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么要抹去亚玛力的名号？",
+        "en": "Why blot out Amalek?"
+      },
+      "answer": {
+        "zh": "17–19 节的理由是亚玛力在出埃及时攻击疲乏落后的人（出埃及记 17:8–16），而且「不敬畏神」。这是一个有具体历史原因的命令，后来在撒母耳记上 15 章扫罗的失败中有后续。如何应用此类命令是难读经文：不应当把它转为对任何今日民族的敌意。",
+        "en": "Verses 17–19 give the reason: Amalek attacked the weary stragglers in the exodus (Exodus 17:8–16) and did not fear God. It is a command with a specific historical grievance, followed up in Saul's failure (1 Samuel 15). Applying such commands is difficult, and it must not become hostility toward any people today."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "刑罚的限度",
+        "en": "Limits on Punishment"
+      },
+      "note": {
+        "zh": "罪犯仍是弟兄，不可过度。",
+        "en": "The guilty remain brothers; do not go beyond limits."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "不可笼住牛嘴",
+        "en": "Do Not Muzzle the Ox"
+      },
+      "note": {
+        "zh": "劳动者应得所做之工的益处。",
+        "en": "Workers deserve to benefit from their labor."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "公平的法码",
+        "en": "Honest Weights"
+      },
+      "note": {
+        "zh": "诡诈的买卖是神所憎恶的。",
+        "en": "Dishonest trade is an abomination to the LORD."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "记念亚玛力",
+        "en": "Remember Amalek"
+      },
+      "note": {
+        "zh": "他们攻击软弱的人，不敬畏神。",
+        "en": "They struck the weak and did not fear God."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "四十下",
+      "note": {
+        "zh": "设定上限，以免轻贱。",
+        "en": "A cap that prevents contempt."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "尽弟兄的本分",
+      "note": {
+        "zh": "拉丁文 levir 即「夫兄弟」，故称 levirate。",
+        "en": "Latin levir (husband's brother) gives the term levirate."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "脱鞋",
+      "note": {
+        "zh": "象征放弃土地权利的举动。",
+        "en": "A gesture symbolizing giving up a claim to land."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "法码",
+      "note": {
+        "zh": "一大一小，是借以欺骗的买卖工具。",
+        "en": "One heavy and one light, tools of cheating."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "软弱的人",
+      "note": {
+        "zh": "亚玛力专攻落后者。",
+        "en": "Amalek attacked those at the rear."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "公义落在细处：惩罚有限度，劳动者有回报，称重量要诚实，也要特别护着软弱落后的人。",
+    "en": "Justice lies in details: limits on punishment, rewards for labor, honest scales and special care for the weak at the rear."
+  }
+}

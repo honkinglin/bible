@@ -1,0 +1,261 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 33,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 33 章：摩西为各支派的祝福",
+    "en": "Deuteronomy 33: Moses' Blessing on the Tribes"
+  },
+  "subtitle": {
+    "zh": "耶和华从西奈而来。",
+    "en": "The LORD came from Sinai."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这是神人摩西在未死之先为以色列人所祝的福（1）。他以神从西奈、西珥、巴兰山降临开头（2–5），然后逐支派祝福：吕便（6）、犹大（7）、利未（8–11）、便雅悯（12）、约瑟（13–17）、西布伦和以萨迦（18–19）、迦得（20–21）、但（22）、拿弗他利（23）、亚设（24–25）。其中没有西缅。结尾赞美神的独特，没有能比祂的，以色列有福（26–29）。",
+    "en": "This is the blessing Moses, the man of God, gave Israel before his death (1). It opens with God coming from Sinai, Seir and Paran (2–5), then blesses tribe by tribe: Reuben (6), Judah (7), Levi (8–11), Benjamin (12), Joseph (13–17), Zebulun and Issachar (18–19), Gad (20–21), Dan (22), Naphtali (23) and Asher (24–25). Simeon is not named. It ends praising God's incomparability and Israel's blessedness (26–29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么西缅没有被提到？",
+        "en": "Why is Simeon missing?"
+      },
+      "answer": {
+        "zh": "传统希伯来文里没有西缅。解释有几种：西缅后来被并入犹大的地业；西缅在创世记 49 章已被「分散」的话语（创世记 49:5–7）；也有人认为是抄写时的遗漏。某些七十士译本的读法把西缅放入吕便的祝福中。这是一个没有定论的难题。",
+        "en": "Simeon is absent in the Hebrew. Explanations: Simeon was later absorbed in Judah's territory; Genesis 49:5–7 foretold his scattering; or a scribal omission. Some Septuagint readings place Simeon in Reuben's blessing. It remains unsettled."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这与创世记 49 章雅各的祝福有什么不同？",
+        "en": "How does this differ from Jacob's blessing in Genesis 49?"
+      },
+      "answer": {
+        "zh": "两者都是在死前为各支派祝福。雅各的祝福有许多责备的话（如吕便、西缅、利未），摩西的祝福则是比较温和的，且利未的地位被提升（8–11 节）。这是反映两个时代对支派地位的不同看法：创世记 49 章的预言性和申命记 33 章的祈祷式。",
+        "en": "Both are deathbed blessings for the tribes. Jacob's include many rebukes (Reuben, Simeon, Levi); Moses' are gentler and Levi is exalted (vv. 8–11). They reflect different perspectives on tribal standing, with Genesis 49 more prophetic and Deuteronomy 33 more prayer-like."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "利未的祝福里「乌陵和土明」是什么？",
+        "en": "What are Urim and Thummim in Levi's blessing?"
+      },
+      "answer": {
+        "zh": "8 节说它们在利未「虔诚人」那里。这是祭司用来求问神旨意的工具（出埃及记 28:30、民数记 27:21），具体如何运作，经文没有说明。利未的职责是教导典章（10 节）和献祭。",
+        "en": "Verse 8 says they belong to Levi's \"godly one.\" They were priestly means of seeking God's will (Exodus 28:30; Numbers 27:21), though how they worked is not described. Levi's tasks are teaching the rules (v. 10) and offering sacrifice."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "约瑟的祝福为什么特别丰盛？",
+        "en": "Why is Joseph's blessing so lavish?"
+      },
+      "answer": {
+        "zh": "13–17 节有天上的甘露、地里的泉水、日月所养的美果、永世之岭的宝物，并有「牛群中头生」的威严。以法莲和玛拿西在北方地域广阔、土地肥沃，这段祝福反映了约瑟支派在北方的地位。「那与弟兄迥别之人」（16 节）是指约瑟曾与弟兄分别。",
+        "en": "Verses 13–17 offer dew from heaven, springs, fruits of sun and moon, treasures of ancient hills and a firstborn bull's majesty. Ephraim and Manasseh held broad fertile northern territory, and the blessing reflects that. \"Prince among his brothers\" (v. 16) alludes to Joseph being set apart from his brothers."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这首诗的开头为什么描写神从西奈而来？",
+        "en": "Why open with God coming from Sinai?"
+      },
+      "answer": {
+        "zh": "2–5 节是古代的神显现诗，神从南方的山地（西奈、西珥、巴兰）带着烈火和众圣者而来，把律法传给以色列，并作王。这是先于祝福的神学基础：祝福来自作王的神。",
+        "en": "Verses 2–5 are an archaic theophany poem: God comes from southern highlands (Sinai, Seir, Paran) with fire and holy ones, gives the law and reigns. It is the theological base before the blessings: they flow from the reigning God."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "神的降临与作王",
+        "en": "God's Coming and Reign"
+      },
+      "note": {
+        "zh": "律法是雅各会众的产业。",
+        "en": "The law is the heritage of Jacob's assembly."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "利未的职分",
+        "en": "Levi's Role"
+      },
+      "note": {
+        "zh": "教导典章并献祭。",
+        "en": "Teach the rules and offer sacrifice."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "便雅悯与约瑟",
+        "en": "Benjamin and Joseph"
+      },
+      "note": {
+        "zh": "蒙爱者与丰盛的福。",
+        "en": "The beloved and the bountiful blessing."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "title": {
+        "zh": "没有能比神",
+        "en": "None Like God"
+      },
+      "note": {
+        "zh": "神是居所、盾牌和帮助。",
+        "en": "God is dwelling, shield and help."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "神人",
+      "note": {
+        "zh": "这是圣经中首次称一个人为「神人」。",
+        "en": "The first use of this title for an individual in Scripture."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "为王",
+      "note": {
+        "zh": "神是以色列的王。",
+        "en": "God is Israel's king."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "土明和乌陵",
+      "note": {
+        "zh": "祭司求问神旨意的工具。",
+        "en": "Priestly means of seeking God's will."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "他两肩之中",
+      "note": {
+        "zh": "形容神在便雅悯中间居住（耶路撒冷圣殿在便雅悯边境）。",
+        "en": "God dwelling among him, with Jerusalem's temple near Benjamin's border."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "永生的神",
+      "note": {
+        "zh": "他永久的膀臂在你以下。",
+        "en": "His everlasting arms are beneath you."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "摩西最后留给百姓的是祝福。临别之言不是责备，而是看着每一个人，用神的恩典为他祷告。",
+    "en": "Moses' last gift to the people is blessing. His parting words are not rebuke but prayer for each, in the grace of God."
+  }
+}

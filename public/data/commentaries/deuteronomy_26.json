@@ -1,0 +1,257 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 26 章：初熟的奉献与相互的认约",
+    "en": "Deuteronomy 26: Firstfruits and Mutual Covenant Declaration"
+  },
+  "subtitle": {
+    "zh": "我祖原是一个将亡的亚兰人。",
+    "en": "A wandering Aramean was my father."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "进地之后，要把初熟的土产放在筐里，带到所选之地交给祭司，并宣告：我已来到神应许的地（1–4）。然后诵读一段信仰告白：「我祖原是一个将亡的亚兰人」，下到埃及，受苦哀求，神用大能领出来，赐下这流奶与蜜之地（5–10）。要与利未人和寄居者一同欢乐（11）。每三年的十分之一之年，要分给利未人、寄居者、孤儿寡妇，并在神面前宣告已照命令行（12–15）。最后，神今日认以色列为子民，以色列也认耶和华为神（16–19）。",
+    "en": "After entering the land, Israel is to bring firstfruits in a basket to the chosen place, hand it to the priest and declare that they have come into the promised land (1–4). Then comes a confession: \"A wandering Aramean was my father,\" down to Egypt, oppressed, crying out, rescued by God's mighty hand and given this land flowing with milk and honey (5–10). They rejoice with the Levite and sojourner (11). In the third year the tithe goes to Levites, sojourners, orphans and widows, with a declaration of obedience (12–15). Finally, the LORD declares Israel his people and Israel declares the LORD its God (16–19)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「将亡的亚兰人」指的是谁？",
+        "en": "Who is the \"wandering Aramean\"?"
+      },
+      "answer": {
+        "zh": "5 节通常认为是指雅各（雅各与拉班的亚兰背景，创世记 25:20、28:5），也可能指亚伯拉罕。「将亡」的意思可译为「流浪」「将死」，表示这个祖先的软弱与无助。学者有时称这段为以色列的「小信经」，因为它用几句话概括了救恩历史；这是学界的称呼，不是经文本身的标题。",
+        "en": "Verse 5 is usually taken to refer to Jacob (his Aramean connections, Genesis 25:20, 28:5), possibly Abraham. \"Wandering\" or \"perishing\" conveys the ancestor's weakness. Scholars sometimes call this Israel's \"little credo\" for summarizing salvation history in a few lines, a scholarly label rather than the text's own."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要在奉献时重述历史？",
+        "en": "Why recite history while offering?"
+      },
+      "answer": {
+        "zh": "这个仪式让人把收成放在救恩故事里去理解：土地和果子不是靠自己，而是神所赐（10 节）。先回顾被拯救，再奉献，奉献就成为感恩，而不是交易。",
+        "en": "The rite places the harvest within the story of rescue: land and fruit are God's gift (v. 10). Recalling being rescued first makes the offering gratitude, not a transaction."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 13–14 节的宣告是在夸耀吗？",
+        "en": "Is the declaration in vv. 13–14 boasting?"
+      },
+      "answer": {
+        "zh": "这是一个诚实的汇报，说明已把「圣物」给了该得的人，没有在守丧或不洁净时使用。重点不是夸耀，而是向神交账并求祝福（15 节）。",
+        "en": "It is an honest report that the holy portion has been given to those entitled, not used in mourning or uncleanness. The point is accounting before God and asking blessing (v. 15), not boasting."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么要特别分给寄居者和孤儿寡妇？",
+        "en": "Why share with sojourners, orphans and widows?"
+      },
+      "answer": {
+        "zh": "12–13 节把对弱者的供养当作奉献的一部分，而不是额外的慈善。这是申命记的一贯主题：对弱者的关怀就是对神的敬拜（参 14:28–29、24:19–22）。",
+        "en": "Verses 12–13 treat support for the vulnerable as part of the offering itself, not extra charity, a steady Deuteronomic theme (14:28–29; 24:19–22)."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 17–19 节的「今日认」是什么意思？",
+        "en": "What is the mutual \"avowal\" in vv. 17–19?"
+      },
+      "answer": {
+        "zh": "这是一种相互认约的格式：以色列宣告耶和华是他们的神，耶和华也宣告以色列是他的子民。这种格式在古代近东条约和婚约的语言中也有。19 节的「超乎万民之上」是对圣洁和使命的描述，不是种族优越的宣告。",
+        "en": "It is a mutual avowal formula: Israel declares the LORD their God and he declares them his people, with parallels in ancient treaty and marriage language. Being \"high above all nations\" (v. 19) describes holiness and vocation, not ethnic superiority."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "初熟奉给神",
+        "en": "Firstfruits to God"
+      },
+      "note": {
+        "zh": "把最先的收成交给祭司。",
+        "en": "Bring the first yield to the priest."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "信仰告白",
+        "en": "The Confession"
+      },
+      "note": {
+        "zh": "用救恩的历史来表达感恩。",
+        "en": "Gratitude expressed through salvation history."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "三年的十分之一",
+        "en": "The Third-Year Tithe"
+      },
+      "note": {
+        "zh": "分给利未人、寄居者、孤儿寡妇。",
+        "en": "Given to Levites, sojourners, orphans and widows."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "彼此认约",
+        "en": "Mutual Avowal"
+      },
+      "note": {
+        "zh": "神认以色列，以色列认神。",
+        "en": "God claims Israel, Israel claims God."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "初熟",
+      "note": {
+        "zh": "最先的收成，表示全部收成都属神。",
+        "en": "The first yield acknowledging the whole belongs to God."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "亚兰人",
+      "note": {
+        "zh": "指祖先的出身，可能是雅各。",
+        "en": "The ancestor's origin, probably Jacob."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "大能的手",
+      "note": {
+        "zh": "出埃及的固定套语。",
+        "en": "A standard exodus expression."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "欢乐",
+      "note": {
+        "zh": "奉献后的庆祝，包括寄居者。",
+        "en": "Celebration after offering, including sojourners."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "子民",
+      "note": {
+        "zh": "原文 am segullah，珍贵的产业。",
+        "en": "Hebrew am segullah, a treasured possession."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "奉献不是在多余时的施舍，而是在回想自己曾被拯救之后的回应。故事在先，礼物在后。",
+    "en": "Giving is not an afterthought from surplus but a response after remembering rescue. Story first, gift after."
+  }
+}

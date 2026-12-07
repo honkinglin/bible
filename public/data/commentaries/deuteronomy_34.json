@@ -1,0 +1,247 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 34,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 34 章：摩西之死",
+    "en": "Deuteronomy 34: The Death of Moses"
+  },
+  "subtitle": {
+    "zh": "以后以色列中再没有兴起先知像摩西的。",
+    "en": "Since then no prophet has arisen in Israel like Moses."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "摩西从摩押平原登尼波山，上了毗斯迦山顶，耶和华把整片应许之地指给他看（1–3）。神对他说：「这就是我向亚伯拉罕、以撒、雅各起誓应许之地……你却不得过到那里去」（4）。摩西就死在摩押地，神亲自埋葬了他，只是到今日没有人知道他的坟墓（5–6）。他死时一百二十岁，眼目没有昏花，精神没有衰败（7）。以色列人为他哀哭三十日（8）。约书亚被智慧的灵充满，百姓听从他（9）。最后评价：再没有先知像摩西，他是耶和华「面对面」所认识的，在埃及和以色列面前行了神迹奇事（10–12）。",
+    "en": "Moses climbs from the plains of Moab to Nebo and Pisgah, and the LORD shows him the whole land (1–3). God says, \"This is the land I swore to Abraham, Isaac and Jacob... I have let you see it, but you shall not go over\" (4). Moses dies in Moab, the LORD himself buries him, and no one knows his grave to this day (5–6). He is 120, his eye undimmed and vigor unabated (7). Israel mourns thirty days (8). Joshua is full of the spirit of wisdom, and the people obey him (9). The closing verdict: no prophet has arisen like Moses, whom the LORD knew face to face, with signs and wonders in Egypt and mighty power before Israel (10–12)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "谁写了摩西死亡的记载？",
+        "en": "Who wrote the account of Moses' death?"
+      },
+      "answer": {
+        "zh": "这是一个传统与学术都讨论的问题。犹太传统有人认为约书亚所写，也有认为摩西在预言中写下。多数现代学者认为这一章是后来的编者所加（「到今日」「以后再没有兴起」说明写作距离摩西有一段时间）。这并不一定改变对五经整体的理解：五经的形成过程有不同看法。",
+        "en": "Tradition and scholarship both discuss this. Some Jewish tradition says Joshua wrote it, others that Moses wrote it prophetically. Most modern scholars see it as added by a later editor (\"to this day\" and \"since then no prophet\" show distance). This need not settle how one views the Pentateuch's formation, on which views differ."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        10
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么摩西不得进入应许地？",
+        "en": "Why is Moses not allowed to enter?"
+      },
+      "answer": {
+        "zh": "4 节只记载神的话：「你却不得过到那里去」。原因在申命记 1:37、3:26 与 32:51 中有不同侧重：因百姓的缘故、因米利巴水的事不尊神为圣。这个结局既严肃又温柔：神亲自让他看见应许的地。读者不必化解其中的张力，可以并存。",
+        "en": "Verse 4 records only God's statement. Reasons are emphasized differently in 1:37, 3:26 and 32:51: on the people's account and because of Meribah. The end is both stern and tender: God himself lets him see. Readers need not resolve the tension; both can stand."
+      },
+      "relatedVerses": [
+        1,
+        4
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「没有人知道他的坟墓」有什么意义？",
+        "en": "Why is the grave unknown?"
+      },
+      "answer": {
+        "zh": "6 节说神亲自埋葬，到今日没有人知道。一种常见解释是：防止坟墓成为崇拜的对象。犹大书 9 节提到天使长米迦勒与魔鬼争论摩西的尸首，这个传统来自犹太的口传，不是申命记本身的内容。",
+        "en": "Verse 6 says God himself buried him and no one knows the place, commonly explained as preventing the grave from becoming a shrine. Jude 9 mentions Michael disputing with the devil over Moses' body, a tradition from outside Deuteronomy."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 1 节提到的「但」是不是时代错乱？",
+        "en": "Is the mention of Dan in v. 1 anachronistic?"
+      },
+      "answer": {
+        "zh": "但人迁到北方的城后才改名为「但」（士师记 18:29），而摩西的时代这座城叫拉亿或利善。因此 1 节的地名反映了后来的称呼，这是学者认为这一章经过后世编辑的证据之一。",
+        "en": "The city was renamed Dan only after the Danites moved north (Judges 18:29); in Moses' time it was Laish or Leshem. The place name thus reflects a later name, one reason scholars see later editing in this chapter."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「面对面」是什么意思？",
+        "en": "What does \"face to face\" mean?"
+      },
+      "answer": {
+        "zh": "10 节用「面对面」描述摩西与神的关系，与民数记 12:8 的「与他口对口说话」相应。这是对摩西独特地位的描述，也为后来的先知设立了比较标准。新约把耶稣看作更大的启示者（希伯来书 3:1–6），这是基督教的读法。",
+        "en": "Verse 10 describes Moses' relationship with God as face to face, echoing Numbers 12:8's \"mouth to mouth.\" It marks his unique status and sets a standard for later prophets. The New Testament presents Jesus as a greater mediator (Hebrews 3:1–6), a Christian reading."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "站在山顶观望",
+        "en": "Seeing from the Mountain"
+      },
+      "note": {
+        "zh": "他看见了，却没有进去。",
+        "en": "He saw but did not enter."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "神亲自埋葬",
+        "en": "God Buries Him"
+      },
+      "note": {
+        "zh": "无人知道他的坟墓。",
+        "en": "No one knows his grave."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "精力未衰",
+        "en": "Strength Unabated"
+      },
+      "note": {
+        "zh": "一百二十岁，眼目不昏花。",
+        "en": "At 120, his eye undimmed."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "约书亚接棒",
+        "en": "Joshua Takes Over"
+      },
+      "note": {
+        "zh": "摩西的时代结束，新时代开始。",
+        "en": "Moses' era ends and a new one begins."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "毗斯迦山顶",
+      "note": {
+        "zh": "摩西观看应许之地的地方。",
+        "en": "Where Moses looked over the promised land."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "起誓",
+      "note": {
+        "zh": "应许由神的誓言保证。",
+        "en": "The promise rests on God's oath."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "埋葬",
+      "note": {
+        "zh": "神亲自处理，显出对仆人的看顾。",
+        "en": "God personally handles it, showing care for his servant."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "按手",
+      "note": {
+        "zh": "约书亚得智慧的灵，源于摩西按手。",
+        "en": "Joshua received wisdom through Moses' laying on of hands."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "面对面",
+      "note": {
+        "zh": "对摩西与神亲近关系的描述。",
+        "en": "A description of Moses' unique closeness with God."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "摩西没有进去，但他看见了，也把神的话交给了下一代。有时我们的任务不是走完全程，而是忠心地把棒交出去。",
+    "en": "Moses did not enter, but he saw it and handed God's word to the next generation. Sometimes our task is not to finish the road but to faithfully pass on the baton."
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 32,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 32 章：摩西之歌",
+    "en": "Deuteronomy 32: The Song of Moses"
+  },
+  "subtitle": {
+    "zh": "他是磐石，他的作为完全。",
+    "en": "The Rock, his work is perfect."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "摩西以「诸天哪，侧耳」开始（1–3），称神为磐石，作为完全公义（4），而百姓却乖僻（5–6）。神拣选雅各，在旷野保护他，像鹰托着雏鹰（7–14）。耶书仑肥胖后离弃神，拜别神和鬼魔（15–18）。神发怒，要以「不成子民」触动他们（19–25），却因怕仇敌夸口而不彻底灭绝（26–27）。神的判断（28–35），然后神必为他的百姓伸冤（36–43）。末了摩西劝百姓谨守律法，这不是虚空，而是你们的生命（44–47）。神吩咐摩西上尼波山观看，死在那里，因米利巴的缘故（48–52）。",
+    "en": "Moses begins \"Give ear, O heavens\" (1–3), calling God the Rock whose work is perfect (4) against a crooked people (5–6). God chose Jacob and sheltered him in the wilderness like an eagle with her young (7–14). Jeshurun grew fat and abandoned God for strange gods and demons (15–18). God is angry and will provoke them with \"no people\" (19–25), yet restrains himself lest enemies boast (26–27). Then his assessment (28–35), and he will vindicate his people (36–43). Moses urges obedience: it is no empty word but their life (44–47). God commands Moses to climb Mount Nebo and die there because of Meribah (48–52)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「磐石」这个称呼有什么意思？",
+        "en": "What does calling God the Rock mean?"
+      },
+      "answer": {
+        "zh": "4、15、18、30–31 节反复称神为「磐石」，强调祂的稳固、可靠和保护。与之对照的是他们转向的「磐石」，实际上并不稳固（31、37 节）。这个意象后来在诗篇里常用，新约也有用「磐石」指基督（哥林多前书 10:4）。",
+        "en": "Verses 4, 15, 18 and 30–31 repeatedly call God the Rock, stressing stability, reliability and protection, contrasted with the false \"rocks\" Israel turned to (vv. 31, 37). The image recurs in the Psalms, and the New Testament uses it of Christ (1 Corinthians 10:4)."
+      },
+      "relatedVerses": [
+        4,
+        15,
+        18,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 8 节「照以色列人的数目」有不同读法吗？",
+        "en": "Does v. 8 have alternate readings?"
+      },
+      "answer": {
+        "zh": "和合本据传统希伯来文读作「照以色列人的数目立定万民的疆界」。死海古卷和七十士译本的读法是「照神的众子的数目」。这影响对「至高者分配万国给神的众子（神圣存在）」的理解。这是文本批评的一个著名例子；我对抄本差异的细节来自一般学术讨论，请核对。",
+        "en": "The CUV follows the Masoretic text: boundaries set \"according to the number of the sons of Israel.\" The Dead Sea Scrolls and Septuagint read \"according to the number of the sons of God.\" This affects whether the Most High assigned nations to divine beings. It is a well-known textual variant; my recollection of manuscript details comes from general scholarship, so please verify."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「鬼魔」「不算为神的」是什么？",
+        "en": "What are the \"demons\" and \"no-gods\"?"
+      },
+      "answer": {
+        "zh": "17 节称他们所祭祀的是「鬼魔」（shedim），并非真神；21 节称他们为「不算为神的」「虚无」。这是申命记对其他神的态度：不是承认他们的平等，而是说这些偶像实质上是虚空，却也有属灵危险。",
+        "en": "Verse 17 calls what they sacrificed to \"demons\" (shedim), not God; v. 21 calls them \"no-gods,\" \"vanities.\" This is Deuteronomy's stance: not equal beings but empty idols with spiritual danger."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        21
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "伸冤报应「在我」，后来被谁引用？",
+        "en": "Who later quotes \"vengeance is mine\"?"
+      },
+      "answer": {
+        "zh": "35 节的「伸冤报应在我」被保罗在罗马书 12:19 引用，劝信徒不要自己报仇；希伯来书 10:30 也引用。这里的重点是：审判是神的权柄，而不是人的权利。这并不是说神的审判与人的责任无关，而是限制了人的复仇。",
+        "en": "Verse 35's \"vengeance is mine\" is cited by Paul in Romans 12:19 to dissuade believers from taking revenge, and by Hebrews 10:30. The emphasis is that judgment belongs to God, not a human right. It restrains human vengeance rather than denying human responsibility."
+      },
+      "relatedVerses": [
+        35,
+        36
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 43 节被后来引用吗？",
+        "en": "Is v. 43 quoted later?"
+      },
+      "answer": {
+        "zh": "43 节的呼召「你们外邦人当与主的百姓一同欢呼」被保罗在罗马书 15:10 引用，说明外邦人也进入神的子民的喜乐。希伯来书 1:6 也引用 43 节的一个读法（七十士译本版本，所含「众神」「天使」的字句不同）。这是诠释中的文本差异；我对具体差异的记忆来自一般学术讨论，请核对。",
+        "en": "Paul cites v. 43's \"rejoice, O nations, with his people\" in Romans 15:10 to show Gentiles joining God's people in joy. Hebrews 1:6 quotes a longer version found in the Septuagint with a phrase about gods or angels. This is a textual variation; my memory of the specific difference comes from general scholarship, so please verify."
+      },
+      "relatedVerses": [
+        43
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "磐石的名",
+        "en": "The Rock"
+      },
+      "note": {
+        "zh": "神的作为完全，诚实无伪。",
+        "en": "God's work is perfect and without injustice."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "如鹰搅动巢窝",
+        "en": "Like an Eagle"
+      },
+      "note": {
+        "zh": "神在旷野保护他，如同眼中的瞳人。",
+        "en": "God guards him in the wilderness like the apple of his eye."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "肥胖后的离弃",
+        "en": "Forsaking After Fatness"
+      },
+      "note": {
+        "zh": "富足使人忘记造他的神。",
+        "en": "Prosperity makes people forget their Maker."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        36,
+        39,
+        43
+      ],
+      "title": {
+        "zh": "神必伸冤并医治",
+        "en": "God Vindicates and Heals"
+      },
+      "note": {
+        "zh": "我使人死，我使人活。",
+        "en": "I kill and I make alive."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "诸天哪",
+      "note": {
+        "zh": "呼天唤地为见证，与条约格式相符。",
+        "en": "Calling heaven and earth as witnesses, in treaty form."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "磐石",
+      "note": {
+        "zh": "稳固的保护与根基。",
+        "en": "Stable protection and foundation."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "瞳人",
+      "note": {
+        "zh": "眼睛里最珍贵的部分。",
+        "en": "The most precious part of the eye."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "耶书仑",
+      "note": {
+        "zh": "以色列的诗意别称，意为「正直者」。",
+        "en": "A poetic name for Israel meaning \"upright one.\""
+      }
+    },
+    {
+      "verse": 39,
+      "word": "惟有我是神",
+      "note": {
+        "zh": "申命记中最强的独一神宣告之一。",
+        "en": "One of Deuteronomy's strongest monotheistic declarations."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当生活变得饱足时，最容易忘记那位磐石。这首歌是一面镜子，也是一个邀请：回到那稳固的神那里。",
+    "en": "In seasons of plenty it is easiest to forget the Rock. The song is a mirror and an invitation to return to the steadfast God."
+  }
+}

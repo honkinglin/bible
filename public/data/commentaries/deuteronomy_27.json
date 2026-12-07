@@ -1,0 +1,250 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 27,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 27 章：石头上的律法与基利心、以巴路的宣告",
+    "en": "Deuteronomy 27: Law on Stones and Blessings and Curses at Gerizim and Ebal"
+  },
+  "subtitle": {
+    "zh": "不坚守遵行这律法言语的，必受咒诅！",
+    "en": "Cursed be anyone who does not confirm the words of this law by doing them."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "过了约旦河，要立起大石头，墁上石灰，把这律法写在上面（1–4、8）。又要在以巴路山上筑石坛，用未凿的石头，献燔祭和平安祭（5–7）。摩西与祭司宣告以色列今日成为神的百姓（9–10）。六支派站在基利心山祝福，六支派站在以巴路山宣布咒诅（11–13）。利未人高声宣告十二条咒诅，涉及偶像、轻慢父母、挪地界、使瞎子走差路、屈枉寄居者、乱伦、杀人、受贿，百姓答「阿们」（14–26）。",
+    "en": "After crossing the Jordan, Israel is to set up plastered stones inscribed with the law (1–4, 8) and build an altar of uncut stones on Mount Ebal for burnt and peace offerings (5–7). Moses and the priests declare that Israel is now God's people (9–10). Six tribes stand on Mount Gerizim to bless and six on Mount Ebal to curse (11–13). The Levites then proclaim twelve curses, covering idols, dishonoring parents, moving boundaries, misleading the blind, perverting justice for sojourner and orphan, forbidden sexual relations, murder and bribery, with the people responding \"Amen\" (14–26)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么石坛不可动铁器？",
+        "en": "Why no iron tool on the altar stones?"
+      },
+      "answer": {
+        "zh": "5–6 节要求用未经凿过的石头，与出埃及记 20:25 一致。常见解释是：坛应当是神的恩赐，不是人手加工的作品；也有人认为这是对迦南高度雕饰的祭坛的区别。",
+        "en": "Verses 5–6 require uncut stones, as in Exodus 20:25. Common explanations: the altar should be God's gift, not a product of human craft; or a contrast with ornate Canaanite altars."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这些咒诅为什么多是「暗中」的罪？",
+        "en": "Why do many curses concern secret sins?"
+      },
+      "answer": {
+        "zh": "15、24、25 节提到「在暗中」「暗中杀人」「受贿赂」，这些都是人间法庭难以发现的罪。百姓答「阿们」，表示自己愿意承担这个约束。这是由社群共同宣誓的方式，把神的审判放在无人看见的地方。",
+        "en": "Verses 15, 24 and 25 mention secret idols, secret murder and bribery, sins human courts may not catch. The people's \"Amen\" accepts the sanction, placing God's judgment where no one sees."
+      },
+      "relatedVerses": [
+        15,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 26 节后来被谁引用？",
+        "en": "Who later cites v. 26?"
+      },
+      "answer": {
+        "zh": "保罗在加拉太书 3:10 引用这句：「凡不常照律法书上所写一切的，就被咒诅」，用来论证靠行律法称义没有人能做到。这是保罗对这节的神学运用；本节原有的上下文是以色列在约里的责任。",
+        "en": "Paul cites it in Galatians 3:10 to argue that no one can be justified by works of the law. It is Paul's theological use; the original context is Israel's covenant responsibility."
+      },
+      "relatedVerses": [
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "以巴路山还是基利心山？",
+        "en": "Ebal or Gerizim for the stones?"
+      },
+      "answer": {
+        "zh": "和合本在 4 节说在以巴路山立石头。撒玛利亚五经则读作基利心山，以支持他们在基利心山的圣所。这是文本异读的一例；我对撒玛利亚五经读法的记忆来自一般的学术讨论，请核对。",
+        "en": "The CUV in v. 4 says Mount Ebal. The Samaritan Pentateuch reads Gerizim, supporting their sanctuary there, an example of textual variation. My recollection of the Samaritan reading comes from general scholarship; please verify."
+      },
+      "relatedVerses": [
+        4,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么同时有祝福和咒诅，但这里只列咒诅？",
+        "en": "Why list curses only, though blessings are mentioned?"
+      },
+      "answer": {
+        "zh": "12 节说六支派祝福，但实际所录的只有咒诅（15–26 节）。常见解释是：祝福的话在 28 章的前半，而这里的仪式用咒诅作约的认罪回应。读者无需把此看作严苛：咒诅划出了约的边界，也暗示祝福的可能。",
+        "en": "Verse 12 mentions blessing but only curses are recorded (vv. 15–26). A common view is that blessings are in chapter 28's first half and the ritual here marks the covenant's boundary through curses. This need not read as harsh: curses mark the boundary and imply the possibility of blessing."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        4,
+        8
+      ],
+      "title": {
+        "zh": "写在石头上",
+        "en": "Written on Stones"
+      },
+      "note": {
+        "zh": "律法要明明地写出来，让人看见。",
+        "en": "The law is to be plainly written for all to see."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "未凿的石坛",
+        "en": "Altar of Uncut Stones"
+      },
+      "note": {
+        "zh": "坛是神所赐，不是人工的雕琢。",
+        "en": "The altar is gift, not human craftsmanship."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "暗中与弱者",
+        "en": "Secret Sins and the Weak"
+      },
+      "note": {
+        "zh": "偶像、轻慢父母、挪地界、屈枉弱者。",
+        "en": "Idols, dishonoring parents, moving boundaries, perverting justice."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26
+      ],
+      "title": {
+        "zh": "不坚守遵行",
+        "en": "Not Upholding the Law"
+      },
+      "note": {
+        "zh": "总括的咒诅，后来被保罗引用。",
+        "en": "The summary curse, later cited by Paul."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "墁上石灰",
+      "note": {
+        "zh": "石灰面便于书写，有永久见证的意思。",
+        "en": "Plaster provides a writing surface and lasting witness."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "成为百姓",
+      "note": {
+        "zh": "「今日」强调约的当下性。",
+        "en": "\"Today\" stresses the covenant's present force."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "阿们",
+      "note": {
+        "zh": "「确实如此」，百姓公开认可咒诅。",
+        "en": "\"So be it,\" the people's public assent to the sanction."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "瞎子",
+      "note": {
+        "zh": "对残疾人的欺骗被特别点名。",
+        "en": "Deceiving the disabled is singled out."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "坚守",
+      "note": {
+        "zh": "「立定」律法，意思是实行出来。",
+        "en": "To \"establish\" the law is to carry it out."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "约不只管公开的行为，也管无人看见的地方。对「阿们」要认真：我们在神面前答应的，是真的要去行的。",
+    "en": "The covenant covers not only public acts but also hidden places. Take \"Amen\" seriously: what we agree to before God we mean to do."
+  }
+}

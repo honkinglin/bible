@@ -1,0 +1,261 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 28,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 28 章：顺服的祝福与悖逆的咒诅",
+    "en": "Deuteronomy 28: Blessings for Obedience and Curses for Disobedience"
+  },
+  "subtitle": {
+    "zh": "你若留意听从耶和华你神的话，这以下的福必追随你。",
+    "en": "If you faithfully obey the LORD your God, all these blessings shall come upon you."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "前半章是顺服的祝福：城里田间、生养、牲畜、筐子、出入都蒙福；仇敌从一条路来，必从七条路逃跑；降雨按时，作首不作尾（1–13）。后半章是悖逆的咒诅，篇幅是祝福的三倍：从瘟疫、旱灾到败给仇敌、被掳、被围困（15–57）。围城中甚至出现吃儿女的惨况（53–57）。结尾提到分散万国，回到埃及为奴（58–68）。",
+    "en": "The first half lists blessings for obedience: in city and field, in children, livestock, basket and kneading bowl, going and coming; enemies come one way and flee seven; rain in season; head and not tail (1–13). The second half, about three times longer, lists curses for disobedience: plague, drought, defeat, exile, siege (15–57), even the horror of eating one's children in a siege (53–57). It ends with scattering among the nations and a return to Egypt in slavery (58–68)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "顺服就一定富足吗？这是「成功神学」吗？",
+        "en": "Does obedience guarantee prosperity? Is this prosperity theology?"
+      },
+      "answer": {
+        "zh": "这是约的框架：对一个生活在应许地、以农业为生的民族，顺服与繁荣是联系在一起的。但圣经内部也不把它当作普遍公式：约伯记、传道书、诗篇 73 篇都质疑简单的因果；新约也说信徒要受苦（约翰福音 16:33）。因此这章应当被理解为以色列国的约的条款，而不是对每个个人的保证。",
+        "en": "This is a covenant frame: for a land-based people, obedience and flourishing are tied. But Scripture itself does not treat it as a universal formula: Job, Ecclesiastes and Psalm 73 question simple causation, and the New Testament speaks of suffering (John 16:33). Read it as the terms of Israel's national covenant, not a guarantee for every individual."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么咒诅比祝福长那么多？",
+        "en": "Why are the curses so much longer?"
+      },
+      "answer": {
+        "zh": "这是古代近东条约的常见格式：违约的后果被详细列举，以加强约的严肃性。有些咒诅与近东条约的咒诅词汇相近，读者可以看到申命记用当时通行的政治语言表达神与以色列的约。",
+        "en": "This is typical of ancient Near Eastern treaties: consequences of breach are enumerated at length to underline seriousness. Some curses closely resemble treaty curse vocabulary, showing Deuteronomy uses the political language of its day for God's covenant with Israel."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这些咒诅在历史上应验了吗？",
+        "en": "Did these curses come true in history?"
+      },
+      "answer": {
+        "zh": "许多读者把 36–37、49–52、64 节与被亚述和巴比伦掳走联系起来，列王纪下 6:28–29 和耶利米哀歌 4:10 也记载围城中的吃人惨状，与 53–57 节相应；也有学者认为这些描述使用了近东条约中的惯用语，不宜一一对应。申命记式的历史观（列王纪）也是把被掳解释为违约的后果。",
+        "en": "Many readers link vv. 36–37, 49–52 and 64 to the Assyrian and Babylonian exiles, and 2 Kings 6:28–29 and Lamentations 4:10 record cannibalism in sieges, matching vv. 53–57. Some scholars note the language draws on stock treaty curses and should not be matched one to one. The Deuteronomistic history (Kings) interprets exile as covenant consequence."
+      },
+      "relatedVerses": [
+        36,
+        37,
+        49,
+        50,
+        52,
+        53,
+        64
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「坐船回埃及」是什么意思？",
+        "en": "What does the return to Egypt by ship mean?"
+      },
+      "answer": {
+        "zh": "68 节是整个咒诅的最后一击：回到曾被拯救出来的地方，反转出埃及。「却无人买」表示连奴隶也不如。这是对约的彻底反转的象征，也可能反映历史上流亡者逃往埃及的情形（耶利米书 43 章）。",
+        "en": "Verse 68 is the final blow: returning to the place they were rescued from, reversing the exodus; \"no one will buy\" even as slaves. It symbolizes the total reversal of the covenant and may echo historical refugees going to Egypt (Jeremiah 43)."
+      },
+      "relatedVerses": [
+        68
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "47 节说的是什么原因？",
+        "en": "What is the cause in v. 47?"
+      },
+      "answer": {
+        "zh": "47 节说原因是「富有的时候，不欢心乐意地事奉耶和华」。这不是说神要求勉强的快乐，而是指富足时的冷漠和忘记感恩（对照 8:11–17）。",
+        "en": "Verse 47 gives the cause: not serving the LORD joyfully and gladly in prosperity. It is not demanding forced cheer but warning against complacency and ingratitude in plenty (compare 8:11–17)."
+      },
+      "relatedVerses": [
+        47,
+        48
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "各方面蒙福",
+        "en": "Blessed in Every Sphere"
+      },
+      "note": {
+        "zh": "城里田间，出入都蒙福。",
+        "en": "Blessed in city and field, going out and coming in."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "首而不尾",
+        "en": "Head, Not Tail"
+      },
+      "note": {
+        "zh": "仇敌逃跑、降雨按时、居上不居下。",
+        "en": "Enemies flee, rain falls, you are above and not beneath."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        20,
+        45
+      ],
+      "title": {
+        "zh": "咒诅的临到",
+        "en": "The Curses"
+      },
+      "note": {
+        "zh": "离弃神，生活各方面都被扰乱。",
+        "en": "Abandoning God unsettles every part of life."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        47,
+        48
+      ],
+      "title": {
+        "zh": "不欢心事奉",
+        "en": "Serving Without Joy"
+      },
+      "note": {
+        "zh": "富足时的冷漠，成为灾祸的根源。",
+        "en": "Complacency in plenty becomes the root of disaster."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "超乎万民之上",
+      "note": {
+        "zh": "在约中的地位，不是种族的优越。",
+        "en": "A covenant status, not ethnic superiority."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "一条路…七条路",
+      "note": {
+        "zh": "「七」表示彻底的逃亡。",
+        "en": "\"Seven\" expresses complete rout."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "铜…铁",
+      "note": {
+        "zh": "天变铜、地变铁，形容严重的旱灾。",
+        "en": "Sky of bronze, earth of iron: severe drought."
+      }
+    },
+    {
+      "verse": 53,
+      "word": "吃儿女之肉",
+      "note": {
+        "zh": "围城惨状，与列王纪下 6 章相应。",
+        "en": "Siege horror, matching 2 Kings 6."
+      }
+    },
+    {
+      "verse": 68,
+      "word": "回埃及",
+      "note": {
+        "zh": "出埃及的反转。",
+        "en": "Reversal of the exodus."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "约有祝福，也有后果。读这章不是为了算计神的赏罚，而是看见：离开神，一切的美好都会失去根基。",
+    "en": "The covenant has blessing and consequence. Read the chapter not to calculate rewards but to see that, apart from God, all good things lose their foundation."
+  }
+}
