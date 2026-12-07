@@ -1,0 +1,231 @@
+{
+  "bookId": "psalms",
+  "chapter": 132,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 132 篇：大卫的誓言与神的誓言",
+    "en": "Psalm 132: David's Oath and God's Oath"
+  },
+  "subtitle": {
+    "zh": "耶和华啊，求你记念大卫所受的一切苦难！",
+    "en": "O LORD, remember in David's favor all his affliction."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这首诗围绕两个誓言：大卫的誓言和神的誓言。前半（1–10）回顾大卫的誓言：他发誓不进自己的帐幕、不上床榻、不容眼睛睡觉，直等为耶和华寻得居所。他们在以法他听说约柜，在基列·耶琳寻见了。于是祈求：耶和华啊，求你兴起，和你有能力的约柜同入安息之所。后半（11–18）是神的誓言：耶和华向大卫起了誓，必不反复：我要使你所生的坐在你的宝座上。神也拣选了锡安，说：这是我永远安息之所；我要叫大卫的角在那里发生，为我的受膏者预备明灯。",
+    "en": "Built around two oaths: David's and God's. The first half (1–10) recalls David's oath: he would not enter his house or go to bed or give sleep to his eyes until he found a place for the LORD. They heard of the ark in Ephrathah and found it in the fields of Jaar. So the prayer: arise, O LORD, to Your resting place, You and the ark of Your might. The second half (11–18) is God's oath to David: He swore and will not turn back: one of the sons of your body I will set on your throne. God also chose Zion: this is My resting place forever; there I will make a horn to sprout for David and prepare a lamp for My anointed."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以法他、基列·耶琳是哪里？",
+        "en": "What are Ephrathah and the fields of Jaar?"
+      },
+      "answer": {
+        "zh": "「以法他」是伯利恒一带的旧名（弥迦书 5:2；路得记 4:11），「基列·耶琳」（原文是「雅珥的田野」）指基列·耶琳，约柜被非利士人送回后放在那里（撒母耳记上 7:1–2；历代志上 13:5–6）。这些地名回顾了约柜被迎回的历史（撒母耳记下 6 章）。",
+        "en": "Ephrathah is an old name for the Bethlehem region (Micah 5:2; Ruth 4:11), and \"the fields of Jaar\" points to Kiriath-jearim, where the ark rested after the Philistines returned it (1 Samuel 7:1–2; 1 Chronicles 13:5–6). These names recall the ark's return (2 Samuel 6)."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "神对大卫的约是有条件的吗？",
+        "en": "Is God's covenant with David conditional?"
+      },
+      "answer": {
+        "zh": "第 11 节说神「必不反复」地起誓，第 12 节说「你的众子若守我的约」，他们的子孙就永远坐在宝座上。这看起来既有无条件的应许，也有条件。许多解经家认为，神对大卫王朝的永远应许是确定的，但某个君王是否在位，取决于他们是否顺服（比较撒母耳记下 7:14–16；诗篇 89:30–37）。",
+        "en": "Verse 11 says God swore and \"will not turn back,\" while verse 12 says \"if your sons keep My covenant\" their descendants will sit on the throne forever. It seems both unconditional and conditional. Many interpreters think God's promise of an eternal Davidic dynasty is sure, while whether a particular king reigns depends on obedience (compare 2 Samuel 7:14–16; Psalm 89:30–37)."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「大卫的角」「明灯」是什么意思？",
+        "en": "What are David's \"horn\" and \"lamp\"?"
+      },
+      "answer": {
+        "zh": "「角」象征力量与王权，「发生」是长出来，像新芽。「明灯」是王朝延续的象征（列王纪上 11:36）。路加福音 1:69 撒迦利亚说神在大卫家中「兴起了拯救的角」，许多基督徒读者以此联系到耶稣。",
+        "en": "\"Horn\" symbolizes strength and kingship, and \"sprout\" suggests a new shoot. \"Lamp\" symbolizes the dynasty's continuation (1 Kings 11:36). Luke 1:69 has Zechariah saying God raised up a \"horn of salvation\" in David's house, which many Christian readers link to Jesus."
+      },
+      "relatedVerses": [
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么说神拣选了锡安？",
+        "en": "Why does God choose Zion?"
+      },
+      "answer": {
+        "zh": "神拣选锡安作居所，是出于他的意愿：「因为是我所愿意的」（第 14 节）。这不是因为锡安本身有什么，而是神的恩典。他在这里要使「穷人饱足」「祭司披上救恩」，神的居所带来的是供应和救恩。",
+        "en": "God chooses Zion as His dwelling by His own will: \"for I have desired it\" (verse 14). Not because Zion has anything in itself but by grace. There He will satisfy the poor with bread and clothe priests with salvation; His dwelling brings provision and salvation."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "大卫的誓言",
+        "en": "David's oath"
+      },
+      "note": {
+        "zh": "大卫的热心：先为神寻得居所，再顾自己。",
+        "en": "David's zeal: find a dwelling for God before his own rest."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "约柜进入安息",
+        "en": "The ark comes to rest"
+      },
+      "note": {
+        "zh": "祈求神的同在进入他的居所。",
+        "en": "A prayer for God's presence to enter His resting place."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "神的誓言",
+        "en": "God's oath"
+      },
+      "note": {
+        "zh": "对大卫王朝的应许与条件。",
+        "en": "The promise and condition for David's dynasty."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "锡安与受膏者",
+        "en": "Zion and the anointed"
+      },
+      "note": {
+        "zh": "神的居所带来供应、救恩与盼望。",
+        "en": "God's dwelling brings provision, salvation and hope."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "苦难",
+      "note": {
+        "zh": "「苦难」可指大卫为寻找约柜所受的辛苦。",
+        "en": "\"Affliction\" may mean David's toil in seeking the ark."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "以法他",
+      "note": {
+        "zh": "「以法他」是伯利恒的旧称。",
+        "en": "Ephrathah is an old name for Bethlehem."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "安息之所",
+      "note": {
+        "zh": "「安息之所」是神居所的称呼。",
+        "en": "\"Resting place\" is a name for God's dwelling."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "凭诚实起了誓",
+      "note": {
+        "zh": "「凭诚实」是神的誓言可靠。",
+        "en": "\"In truth\" means God's oath is reliable."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "角",
+      "note": {
+        "zh": "「角」象征力量。",
+        "en": "\"Horn\" symbolizes strength."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "大卫宁可不睡也要为神寻得居所。今天想一想：你有没有给神的「居所」留出时间与空间？留出十分钟，只用来敬拜。",
+    "en": "David would not sleep until he found a dwelling for God. Do you leave time and space for God's \"dwelling\"? Set aside ten minutes today just for worship."
+  }
+}

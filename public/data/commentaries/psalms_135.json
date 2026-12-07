@@ -1,0 +1,231 @@
+{
+  "bookId": "psalms",
+  "chapter": 135,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 135 篇：赞美他的名，因他拣选了我们",
+    "en": "Psalm 135: Praise His Name, for He Chose Us"
+  },
+  "subtitle": {
+    "zh": "你们要赞美耶和华！你们要赞美耶和华的名！",
+    "en": "Praise the LORD! Praise the name of the LORD!"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这首诗以「你们要赞美耶和华」开头和结尾。它由几个部分编织而成：先召唤耶和华殿中的仆人赞美，因为耶和华本为善，拣选雅各归自己；然后赞美神是大神，超乎万神之上，在天上、地下、海中都随自己的意旨而行，他使云雾上腾、闪电随雨；他击杀埃及头生的，击杀西宏和噩，把迦南赐给以色列为业；之后是对偶像的讽刺：金银的偶像有口不能言；最后，再次召唤以色列家、亚伦家、利未家和敬畏耶和华的，要称颂耶和华。这首诗与诗篇 115、136 篇有许多相同的话，像是一首用旧材料编成的赞美诗。",
+    "en": "The psalm begins and ends with \"Praise the LORD.\" It weaves several parts: a call to the servants in the LORD's house to praise because the LORD is good and chose Jacob for Himself; praise that He is great, above all gods, doing whatever He pleases in heaven, earth, seas and depths, bringing clouds, lightning and wind; striking down Egypt's firstborn, Sihon and Og, giving Canaan as a heritage to Israel; then satire on idols that have mouths but cannot speak; and a final call to the house of Israel, Aaron, Levi and those who fear the LORD to bless Him. It shares many lines with Psalms 115 and 136, like a hymn made from familiar material."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么这首诗与别的诗篇这么像？",
+        "en": "Why is it so similar to other psalms?"
+      },
+      "answer": {
+        "zh": "诗篇 135 篇的许多句子出现在诗篇 115:4–11（偶像的讽刺与呼召三个群体）和诗篇 136:17–22（击杀西宏和噩）中，也有出埃及记、申命记的回响。这显示以色列的敬拜是一种在记忆中成长的传统：一代一代使用旧的话，重新用于新的赞美。这并不是抄袭，而是敬拜的编织。",
+        "en": "Many lines appear in Psalm 115:4–11 (satire on idols and calls to three groups) and Psalm 136:17–22 (Sihon and Og), with echoes of Exodus and Deuteronomy. It shows Israel's worship as a tradition growing in memory, reusing old words for new praise: not plagiarism but woven worship."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「拣选雅各归自己」是什么意思？",
+        "en": "What is \"chose Jacob for Himself\"?"
+      },
+      "answer": {
+        "zh": "「特作自己的子民」（segullah）指君王珍藏的财宝（出埃及记 19:5；申命记 7:6）。神拣选以色列，不是因为他们大或强，而是出于爱。这使这首诗的赞美有了理由：因为被拣选而感恩。",
+        "en": "\"His own possession\" (segullah) is a king's treasured property (Exodus 19:5; Deuteronomy 7:6). God chose Israel not because they were great but from love, giving the praise its reason: gratitude for being chosen."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "西宏和噩的故事怎么读？",
+        "en": "How should the story of Sihon and Og be read?"
+      },
+      "answer": {
+        "zh": "民数记 21 章记载以色列击败亚摩利王西宏和巴珊王噩，占领他们的地。这类战争叙事对现代读者是困难的，诗篇只用它来赞美神在历史中的作为，没有展开。读者可以将它与约书亚记中关于迦南的叙事一起阅读，并承认其中的难处。",
+        "en": "Numbers 21 records Israel defeating Sihon king of the Amorites and Og king of Bashan and taking their land. War narratives like this are difficult for modern readers; the psalm only uses it to praise God's action in history without elaborating. Readers can read it with the Joshua narratives about Canaan and acknowledge the difficulty."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「他要为他的百姓伸冤，为他的仆人后悔」是什么意思？",
+        "en": "What does \"He will vindicate His people and have compassion on His servants\" mean?"
+      },
+      "answer": {
+        "zh": "这句几乎来自申命记 32:36。「后悔」在这里是神回心转意、怜悯的意思，不是犯错而后悔。神的百姓虽受管教，但神最终要为他们伸冤。",
+        "en": "This is nearly from Deuteronomy 32:36. \"Have compassion\" (literally \"relent\") means God turning to mercy, not regret over a mistake. His people may be disciplined, but God will ultimately vindicate them."
+      },
+      "relatedVerses": [
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么特别提到「利未家」？",
+        "en": "Why mention \"the house of Levi\"?"
+      },
+      "answer": {
+        "zh": "诗篇 115:9–11 提到以色列家、亚伦家和敬畏耶和华的，这里又加上利未家。利未人是圣殿的仆役和乐手，所以这首诗是对包括圣殿服事者在内的所有人的呼召。",
+        "en": "Psalm 115:9–11 mentions Israel, Aaron and those who fear the LORD; here the house of Levi is added. Levites were temple servants and musicians, so the call includes all temple ministers."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        3
+      ],
+      "title": {
+        "zh": "赞美与美好",
+        "en": "Praise and goodness"
+      },
+      "note": {
+        "zh": "神本为善，所以赞美是合宜的。",
+        "en": "The LORD is good, so praise is fitting."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "神的主权",
+        "en": "God's sovereignty"
+      },
+      "note": {
+        "zh": "天上、地下、海中都随他的意旨。",
+        "en": "In heaven, earth, seas, all by His will."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "偶像的虚空",
+        "en": "Emptiness of idols"
+      },
+      "note": {
+        "zh": "偶像有口不能言，造他的要和他一样。",
+        "en": "Idols have mouths but cannot speak; makers become like them."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "仆人",
+      "note": {
+        "zh": "「耶和华的仆人」指殿中服事的人。",
+        "en": "\"Servants of the LORD\" are those serving in the temple."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "特作自己的子民",
+      "note": {
+        "zh": "segullah，是珍藏的宝物。",
+        "en": "segullah: treasured possession."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "云雾",
+      "note": {
+        "zh": "「云雾」是水气，神使它上腾。",
+        "en": "\"Clouds\" are vapors God raises."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "后悔",
+      "note": {
+        "zh": "「后悔」是神怜悯的转向。",
+        "en": "\"Relent\" is God turning toward compassion."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "锡安",
+      "note": {
+        "zh": "「锡安」是赞美的中心。",
+        "en": "\"Zion\" is the center of praise."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想想：神拣选了你。今天写下三句「因为他拣选我，所以我……」，作为你的赞美。",
+    "en": "Think: God chose you. Write three lines today starting \"Because He chose me, I...\" as your praise."
+  }
+}

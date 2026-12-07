@@ -1,0 +1,198 @@
+{
+  "bookId": "psalms",
+  "chapter": 134,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 134 篇：夜间站在耶和华殿中的",
+    "en": "Psalm 134: You Who Stand by Night in the House of the LORD"
+  },
+  "subtitle": {
+    "zh": "愿造天地的耶和华，从锡安赐福给你们！",
+    "en": "May the LORD, who made heaven and earth, bless you from Zion!"
+  },
+  "readingTime": "2 min",
+  "funOverview": {
+    "zh": "这是上行之诗的最后一首，只有三节，像一场夜间的礼拜。诗人先对夜间站在耶和华殿中的人说：你们当称颂耶和华！他们是守夜的祭司和利未人（历代志上 9:33）。接着他们向圣所举手，称颂耶和华。最后一节是回应：愿造天地的耶和华，从锡安赐福给你们！有的学者认为这是朝圣者与守夜的祭司之间的对答：朝圣者招呼他们，他们回祝福。",
+    "en": "The last of the Songs of Ascents, only three verses, like a night service. The poet calls to those who stand by night in the house of the LORD: bless the LORD! They are the night-watch priests and Levites (1 Chronicles 9:33). They lift hands to the sanctuary and bless the LORD. The last verse is the reply: may the LORD, who made heaven and earth, bless you from Zion! Some scholars think it is an exchange between pilgrims and the night-watch priests: the pilgrims greet them and they answer with a blessing."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "夜间站在殿中的是谁？",
+        "en": "Who stands in the temple by night?"
+      },
+      "answer": {
+        "zh": "这些是殿里守夜的祭司和利未人，负责照管圣殿，夜里也有人轮班（历代志上 9:33）。诗人称他们为「耶和华的仆人」，说明他们服事的意义。",
+        "en": "They are the priests and Levites keeping watch over the temple, with night shifts (1 Chronicles 9:33). The poet calls them \"servants of the LORD,\" showing the meaning of their service."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「举手」是什么意思？",
+        "en": "What does \"lift your hands\" mean?"
+      },
+      "answer": {
+        "zh": "举手是古代祷告和敬拜的姿势（诗篇 28:2、63:4、141:2），表示向神交托与渴望。原文还有「向圣所」或「在圣所里」两种可能。无论哪种，都是敬拜的姿态。",
+        "en": "Lifting hands is a gesture of prayer and worship (Psalms 28:2; 63:4; 141:2), showing surrender and longing. The Hebrew can mean \"toward the sanctuary\" or \"in holiness.\" Either way a posture of worship."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "最后一节是谁在说话？",
+        "en": "Who speaks in the last verse?"
+      },
+      "answer": {
+        "zh": "有可能是祭司对朝圣者的祝福，也可能是朝圣者对守夜者的回应。有的读者认为全诗是对话：朝圣者招呼，祭司祝福。这首诗位于上行之诗的末尾，有一种「到达，并蒙福而归」的意味。",
+        "en": "It may be the priests' blessing for pilgrims or pilgrims answering the watchers. Some read the whole as dialogue: pilgrims greet, priests bless. Placed at the end of the Songs of Ascents it carries the sense of arriving and going home blessed."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「造天地的耶和华」为什么强调？",
+        "en": "Why stress \"who made heaven and earth\"?"
+      },
+      "answer": {
+        "zh": "这句话也在诗篇 121:2、124:8 出现，说明朝圣者的神不是地方性的神，而是创造天地者。上行之诗开头与结尾都回到这一点：帮助与祝福来自创造者。",
+        "en": "The phrase also appears in Psalms 121:2 and 124:8, showing the pilgrims' God is not local but Creator of heaven and earth. The Songs of Ascents return to this: help and blessing come from the Creator."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "夜间的称颂",
+        "en": "Night praise"
+      },
+      "note": {
+        "zh": "夜间看守的人也被邀请赞美。",
+        "en": "Even night watchers are invited to praise."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "举手",
+        "en": "Lifted hands"
+      },
+      "note": {
+        "zh": "敬拜的身体语言。",
+        "en": "The body language of worship."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "祝福",
+        "en": "Blessing"
+      },
+      "note": {
+        "zh": "上行之诗以祝福结尾。",
+        "en": "The Songs of Ascents end with blessing."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "称颂",
+      "note": {
+        "zh": "「称颂」（barak）也是「祝福」，人祝福神，神祝福人。",
+        "en": "\"Bless\" (barak) works both ways: people bless God, God blesses people."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "夜间",
+      "note": {
+        "zh": "「夜间」指圣殿的守夜。",
+        "en": "\"By night\" means the temple's night watch."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "圣所",
+      "note": {
+        "zh": "「圣所」指圣殿最圣之处。",
+        "en": "\"Sanctuary\" is the holy place of the temple."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "从锡安",
+      "note": {
+        "zh": "「锡安」是祝福的源头。",
+        "en": "\"From Zion\" is the source of blessing."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "造天地",
+      "note": {
+        "zh": "「造天地」说明神的权能与主权。",
+        "en": "\"Made heaven and earth\" shows God's power and sovereignty."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "睡前用这首诗为白天的聚会、为在夜里工作的人（护士、保安、司机）祷告：「愿造天地的耶和华赐福给你们。」",
+    "en": "Before sleep, use this psalm to pray for those who work at night (nurses, guards, drivers): \"May the LORD, who made heaven and earth, bless you.\""
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "bookId": "psalms",
+  "chapter": 126,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 126 篇：流泪撒种的，必欢呼收割",
+    "en": "Psalm 126: Those Who Sow in Tears Reap With Joy"
+  },
+  "subtitle": {
+    "zh": "流泪撒种的，必欢呼收割！",
+    "en": "Those who sow in tears shall reap with shouts of joy!"
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "这是上行之诗里写「回家」的一首。诗人先回忆：当耶和华将那些被掳的带回锡安的时候，我们好像做梦的人；满口喜笑，满舌欢呼，连外邦人都说「耶和华为他们行了大事」。然后诗人转向现在：耶和华啊，求你使我们被掳的人归回，好像南地的河水复流。这说明回归已经开始，但还没有完成。最后是两句著名的话：流泪撒种的，必欢呼收割！那带种流泪出去的，必要欢欢乐乐地带禾捆回来！",
+    "en": "A Song of Ascents about coming home. The psalmist remembers: when the LORD restored the fortunes of Zion we were like those who dream; our mouths were filled with laughter and our tongues with shouts of joy, and even the nations said, \"The LORD has done great things for them.\" Then he turns to the present: restore our fortunes, O LORD, like streams in the Negeb. Restoration has begun but is not finished. It ends with two famous lines: those who sow in tears shall reap with shouts of joy; he who goes out weeping, bearing the seed for sowing, shall come home with shouts of joy, bringing his sheaves."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗写的是哪一次「被掳归回」？",
+        "en": "Which \"restoration\" is this?"
+      },
+      "answer": {
+        "zh": "许多解经家认为这是在写被掳巴比伦后的回归（公元前 538 年起，以斯拉记 1 章）。原文的「将被掳的带回」也可以译作「使锡安的境况转回」（restore the fortunes），并不一定指被掳，所以也有人认为是泛指神的拯救。诗人既回顾已经发生的欢喜，又祈求更多的恢复，说明恢复是一个过程。",
+        "en": "Many interpreters think it concerns the return from Babylon (from 538 BC, Ezra 1). The Hebrew phrase can also mean \"restored the fortunes\" and need not imply exile, so some take it as God's rescue in general. The poet recalls past joy and asks for more restoration, showing restoration is a process."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「好像做梦的人」是什么意思？",
+        "en": "What does \"like those who dream\" mean?"
+      },
+      "answer": {
+        "zh": "这个说法可以是「好得难以置信」，也可以是「像在梦里一样不真实」。回家的人不敢相信自己真的回来了。不同的译本也有「我们好像病愈的人」这样的读法，但不论哪种，都是表达难以置信的喜乐。",
+        "en": "It can mean \"too good to be true\" or the dazed unreality of a dream. Those returning cannot believe it. Some translations read \"like those restored to health,\" but either way the idea is incredulous joy."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「南地的河水」是什么意思？",
+        "en": "What are \"streams in the Negeb\"?"
+      },
+      "answer": {
+        "zh": "南地（Negeb）是干旱的沙漠，平时河床是干的，一场雨后水突然涌来，河床瞬间被充满。诗人求神使被掳的人归回，就像这样突然而丰盛。",
+        "en": "The Negeb is dry desert; its wadis are dry until rain suddenly fills them. The poet asks God to bring the exiles back as suddenly and abundantly."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「流泪撒种」是什么意思？",
+        "en": "What is \"sowing in tears\"?"
+      },
+      "answer": {
+        "zh": "古代农业中，种子很珍贵，尤其在饥荒的年头，把仅有的种子撒进地里是冒险的事，农夫可能边撒边哭。诗人用这个画面说：眼泪与盼望并存，现在的泪水将来要变成喜乐的收割。这不是说一切眼泪都立刻有回报，而是给受苦的人一个盼望的画面。",
+        "en": "In ancient farming seed was precious, especially in famine; sowing the last seed was a gamble and a farmer might weep as he sowed. The poet's picture: tears and hope coexist, and present tears will become joy in the harvest. It does not say every tear is immediately repaid but gives the sufferer a picture of hope."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "像做梦一样",
+        "en": "Like dreamers"
+      },
+      "note": {
+        "zh": "神的大事超乎想象，连外邦人也看见了。",
+        "en": "God's great deeds exceed imagination; even the nations noticed."
+      },
+      "badge": {
+        "zh": "历史回顾",
+        "en": "History"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "求再次恢复",
+        "en": "Restore again"
+      },
+      "note": {
+        "zh": "感恩之后，诗人仍然祈求更多。",
+        "en": "After thanks, he still asks for more."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "泪与收割",
+        "en": "Tears and harvest"
+      },
+      "note": {
+        "zh": "盼望的画面：眼泪播下，欢呼收割。",
+        "en": "A picture of hope: sown in tears, reaped in joy."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "带回",
+      "note": {
+        "zh": "「带回」也可译作「使……境况转回」。",
+        "en": "\"Brought back\" can also mean \"restored the fortunes.\""
+      }
+    },
+    {
+      "verse": 2,
+      "word": "大事",
+      "note": {
+        "zh": "「大事」强调神的作为之大。",
+        "en": "\"Great things\" stresses the greatness of God's deeds."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "南地",
+      "note": {
+        "zh": "「南地」是耶路撒冷以南的干旱地区。",
+        "en": "The Negeb is the dry region south of Jerusalem."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "撒种",
+      "note": {
+        "zh": "「撒种」是对未来的信心举动。",
+        "en": "\"Sowing\" is an act of faith in the future."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "禾捆",
+      "note": {
+        "zh": "「禾捆」是收割的成果。",
+        "en": "\"Sheaves\" are the harvest's fruit."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你正在「流泪撒种」，今天不必急着看到收成。做一件小小的、带着盼望的事，比如为一个人祷告，或写一封鼓励的信。",
+    "en": "If you are \"sowing in tears,\" do not rush to see a harvest. Do one small act of hope today, such as praying for someone or writing an encouraging note."
+  }
+}

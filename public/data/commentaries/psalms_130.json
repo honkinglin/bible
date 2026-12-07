@@ -1,0 +1,223 @@
+{
+  "bookId": "psalms",
+  "chapter": 130,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 130 篇：从深处向你求告",
+    "en": "Psalm 130: Out of the Depths"
+  },
+  "subtitle": {
+    "zh": "耶和华啊，我从深处向你求告！",
+    "en": "Out of the depths I cry to You, O LORD!"
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这是教会传统里「七篇悔罪诗」之一，也是路德最喜爱的诗篇之一。诗人开口就说：耶和华啊，我从深处向你求告！他先承认自己的罪：你若究察罪孽，谁能站得住呢？但他立刻说：但在你有赦免之恩，要叫人敬畏你。然后是等候：我等候耶和华，我的心等候，胜于守夜的等候天亮。最后他对以色列说：你当仰望耶和华！因他有慈爱，有丰盛的救赎；他必救赎以色列脱离一切的罪孽。",
+    "en": "One of the \"seven penitential psalms\" of church tradition and a favorite of Luther. He begins: out of the depths I cry to You, O LORD! He confesses: if You, O LORD, should mark iniquities, who could stand? But at once: with You there is forgiveness, that You may be feared. Then waiting: I wait for the LORD, my soul waits, more than watchmen for the morning. At last he tells Israel: hope in the LORD! For with the LORD there is steadfast love, and with Him is plentiful redemption; He will redeem Israel from all his iniquities."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「深处」是什么意思？",
+        "en": "What are \"the depths\"?"
+      },
+      "answer": {
+        "zh": "「深处」指深水，也是对绝望的比喻（诗篇 69:2、14）。这首诗没有说明他受什么苦，而是强调他的处境：从最低处向神呼求。拉丁文的开头 De profundis 也成为教会历史上有名的祷告词。",
+        "en": "\"Depths\" means deep waters and is a metaphor for despair (Psalm 69:2, 14). The psalm does not say what he suffered but stresses his place: calling to God from the lowest point. The Latin opening De profundis became a famous prayer in church history."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「你若究察罪孽，谁能站得住呢？」是什么意思？",
+        "en": "What does \"if You should mark iniquities\" mean?"
+      },
+      "answer": {
+        "zh": "诗人承认没有一个人经得起神对罪的细究。诗篇 143:2 也说「在你面前，凡活着的人都不能称义」，保罗在罗马书 3:20 引用类似的话。这是整本圣经的基本事实。但诗人的重点是下一句：神有赦免。",
+        "en": "He admits no one can withstand God's strict accounting of sin. Psalm 143:2 says \"no one living is righteous before You,\" and Paul echoes it in Romans 3:20. It is a basic biblical fact. But the poet's emphasis is the next line: with God there is forgiveness."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「要叫人敬畏你」为什么与赦免连在一起？",
+        "en": "Why is forgiveness tied to \"fear\"?"
+      },
+      "answer": {
+        "zh": "一般人会认为赦免使人轻忽神，但诗人说，赦免使人敬畏神。人被饶恕时，才会真正认识神的圣洁与慈爱。这里的「敬畏」不是惊吓，而是带着爱的尊敬。",
+        "en": "One might think forgiveness makes people casual toward God, but the poet says it produces reverence. Only when forgiven do we truly know God's holiness and love. \"Fear\" here is loving awe, not terror."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「守夜的等候天亮」是什么意思？",
+        "en": "What does \"watchmen waiting for morning\" mean?"
+      },
+      "answer": {
+        "zh": "守夜的人在黑暗中等待天亮，因为知道天亮必来。诗人说他等候神比他们更殷切，并且用重复强调。这是确定的等候，不是漫无目的的拖延。",
+        "en": "Watchmen wait in darkness for morning because they know it will come. The poet says he waits for God more earnestly, and repeats for emphasis. It is confident waiting, not aimless delay."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么诗的结尾转向「以色列」？",
+        "en": "Why turn to \"Israel\" at the end?"
+      },
+      "answer": {
+        "zh": "诗人从个人的呼求，转向对整个群体的呼召：你们当仰望耶和华。他个人的经历成为对大家的见证。第 8 节说「他必救赎以色列脱离一切的罪孽」，把赎罪的盼望扩展到全体百姓；基督徒读者常看到这一点在基督里的成全（马太福音 1:21）。",
+        "en": "From personal cry to a call to all: hope in the LORD. His own experience becomes testimony. Verse 8, \"He will redeem Israel from all his iniquities,\" extends the hope of redemption to the whole people; Christian readers often see its fulfillment in Christ (Matthew 1:21)."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "深处的呼求",
+        "en": "A cry from the depths"
+      },
+      "note": {
+        "zh": "从最低的地方开始祷告。",
+        "en": "Praying from the lowest place."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "赦免之恩",
+        "en": "The gift of forgiveness"
+      },
+      "note": {
+        "zh": "全诗的中心：神有赦免。",
+        "en": "The center: with God there is forgiveness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "等候天亮",
+        "en": "Waiting for morning"
+      },
+      "note": {
+        "zh": "等候是信心的姿态。",
+        "en": "Waiting is faith's posture."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "深处",
+      "note": {
+        "zh": "「深处」是深水，指绝望之处。",
+        "en": "\"Depths\" are deep waters, a place of despair."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "究察",
+      "note": {
+        "zh": "「究察」（shamar）原意为「保守、记着」，指神记录罪。",
+        "en": "\"Mark\" (shamar) means keep or record, as God recording sin."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "赦免",
+      "note": {
+        "zh": "「赦免」是神的恩典。",
+        "en": "\"Forgiveness\" is God's grace."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "守夜的",
+      "note": {
+        "zh": "「守夜的」是夜间看守城的人。",
+        "en": "\"Watchmen\" guard the city by night."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "救赎",
+      "note": {
+        "zh": "「救赎」是赎回，也指脱离罪的束缚。",
+        "en": "\"Redeem\" is buying back, including from sin's bondage."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今晚，在睡觉前说：「耶和华啊，我从深处向你求告。」然后静默等候，像守夜的人等待天亮。",
+    "en": "Tonight before sleep say: \"Out of the depths I cry to You, O LORD.\" Then wait quietly like a watchman for morning."
+  }
+}
