@@ -1,0 +1,246 @@
+{
+  "bookId": "joshua",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 3 章：过约旦河",
+    "en": "Joshua 3: Crossing the Jordan"
+  },
+  "subtitle": {
+    "zh": "你们就知道在你们中间有永生神。",
+    "en": "Hereby you shall know that the living God is among you."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "以色列人离开什亭，来到约旦河边，等了三日（1–2）。官长吩咐百姓跟着祭司抬的约柜，相离二千肘（3–4）。约书亚吩咐百姓自洁，因为神明天必行奇事（5）。神应许使约书亚在众人眼前尊大（7）。他宣告永生神在他们中间，必赶出迦南七族（9–10）。十二个人被选出（12）。抬约柜的祭司脚一入水，上游的水便在撒拉但旁的亚当城立起成垒，下流断绝，百姓在耶利哥对面从干地上过去（13–17）。",
+    "en": "Israel leaves Shittim and camps by the Jordan for three days (1–2). Officers tell the people to follow the ark carried by priests, keeping about 2,000 cubits behind (3–4). Joshua tells them to consecrate themselves for wonders tomorrow (5). God promises to exalt Joshua (7). He declares that the living God is among them and will drive out seven nations (9–10). Twelve men are chosen (12). When the priests' feet touch the water, the river upstream stands in a heap at Adam near Zarethan and the lower flow is cut off, so Israel crosses on dry ground opposite Jericho (13–17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约旦河的水是怎样断绝的？",
+        "en": "How did the Jordan stop?"
+      },
+      "answer": {
+        "zh": "16 节说水在上游「撒拉但旁的亚当城」立起成垒，地点在今天约旦河谷中游。有读者留意到，历史上约旦河谷曾因两岸塌方而暂时堵河，如公元 1267 年和 1927 年的记录，这可以说明经文所说的方式，但经文强调的是时机：恰在祭司脚入水时发生，又在收割涨水之时（15 节）。是否把它看作自然事件加上神的时机，或纯粹的神迹，是读者的信仰解读。这些历史塌方的细节来自我的记忆，请核对。",
+        "en": "Verse 16 says the waters piled up far upstream at Adam near Zarethan in the middle Jordan valley. Some note that historical landslides have temporarily dammed the river (recorded for AD 1267 and 1927), which could illustrate the mechanism, but the text stresses timing: exactly when the priests' feet touched the water, at flood stage (v. 15). Whether one sees natural means with divine timing or a pure miracle is a faith reading. The landslide details come from my memory, so please verify."
+      },
+      "relatedVerses": [
+        13,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要与约柜保持二千肘？",
+        "en": "Why keep 2,000 cubits from the ark?"
+      },
+      "answer": {
+        "zh": "4 节说是为了「使你们知道所当走的路」，因为这路从未走过。约二千肘约有九百米，可以让所有人看见约柜作路标。也体现约柜的圣洁，不可随意靠近。",
+        "en": "Verse 4 says so that they will know the way, which they had not traveled. Two thousand cubits is about 900 meters, enough for all to see the ark as a guide, and it reflects the ark's holiness."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这次过河与过红海有什么相似？",
+        "en": "How does this parallel the Red Sea?"
+      },
+      "answer": {
+        "zh": "两次都是神使水分开，百姓走干地过去（出埃及记 14 章）。4:23 明说神是「使约旦河的水干了……就如从前使红海干了一样」。出埃及是出发，过约旦河是进入，两者合起来是一个整体的救恩叙事。",
+        "en": "Both involve God dividing waters and Israel crossing on dry ground (Exodus 14). Joshua 4:23 says God did for the Jordan what he did at the Red Sea. The exodus is departure, the Jordan is entrance, together one saving narrative."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「永生神」在这里有什么意义？",
+        "en": "What does \"the living God\" signify here?"
+      },
+      "answer": {
+        "zh": "10 节宣告「永生神」在他们中间，对比迦南诸神是没有生命的偶像。这个称呼在圣经里常与神的行动相连：他能做事，也能赶出敌人。",
+        "en": "Verse 10 declares the living God among them, in contrast to lifeless Canaanite idols. In Scripture the title often goes with God's acting power, here driving out enemies."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "约书亚为何被神「尊大」？",
+        "en": "Why is Joshua exalted?"
+      },
+      "answer": {
+        "zh": "7 节神说要使约书亚在众人眼前尊大，让百姓知道神与他同在，像与摩西同在。4:14 说成就了。权威的移交不是靠自己争取，而是神公开地确认。",
+        "en": "Verse 7 says God will exalt Joshua so the people know God is with him as with Moses; 4:14 says it happened. Authority passes not by self-promotion but by God's public confirmation."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "跟随约柜",
+        "en": "Follow the Ark"
+      },
+      "note": {
+        "zh": "因为这条路你们向来没有走过。",
+        "en": "For you have not passed this way before."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "自洁",
+        "en": "Consecrate Yourselves"
+      },
+      "note": {
+        "zh": "神行奇事之前，人要预备自己。",
+        "en": "Before wonders, people prepare themselves."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "永生神在你们中间",
+        "en": "The Living God Among You"
+      },
+      "note": {
+        "zh": "他必赶出迦南诸族。",
+        "en": "He will drive out the nations before them."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "干地过河",
+        "en": "Crossing on Dry Ground"
+      },
+      "note": {
+        "zh": "祭司脚一入水，水就断绝。",
+        "en": "When the priests' feet touch the water, it stops."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "约柜",
+      "note": {
+        "zh": "神同在的记号，走在前头引路。",
+        "en": "Sign of God's presence, leading the way."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "奇事",
+      "note": {
+        "zh": "原文 pele，神超乎常理的作为。",
+        "en": "Hebrew pele, God's extraordinary acts."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "永生神",
+      "note": {
+        "zh": "对照无生命的偶像。",
+        "en": "In contrast to lifeless idols."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "涨过两岸",
+      "note": {
+        "zh": "收割时节河水泛滥，使过河更不可能。",
+        "en": "At harvest flood stage, making crossing more impossible."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "亚当城",
+      "note": {
+        "zh": "约旦河谷的一座城，位置约在今天的达米耶一带。",
+        "en": "A city in the Jordan valley, around modern Damiya."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神常在我们走过去之前先带路。他的同在在前面，我们只要一步一步地跟随。",
+    "en": "God often goes before us. His presence leads, and we simply follow step by step."
+  }
+}

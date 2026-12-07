@@ -1,0 +1,253 @@
+{
+  "bookId": "joshua",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 6 章：耶利哥城的倾覆",
+    "en": "Joshua 6: The Fall of Jericho"
+  },
+  "subtitle": {
+    "zh": "呼喊吧，因为耶和华已经把城交给你们了！",
+    "en": "Shout, for the LORD has given you the city."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "耶利哥城门紧闭，神吩咐以色列人绕城六日，每日一次，由七个祭司吹七个羊角，约柜随行；第七日绕七次，百姓呼喊，城墙就塌陷（1–5）。约书亚吩咐百姓不可出声，直到他吩咐呼喊（10）。依此执行（6–15）。第七日绕完，约书亚宣布城要归神毁灭，只有喇合全家存活，金银铜铁入耶和华的库中，不可取当灭的物（16–19）。城墙塌陷，百姓进城，将城中人畜杀尽，城被焚烧（20–21、24）。两个探子把喇合全家带出（22–23、25）。约书亚发誓：重建耶利哥的人要丧长子幼子（26），神与约书亚同在（27）。",
+    "en": "Jericho is shut tight. God tells Israel to march around it once a day for six days, seven priests with seven rams' horns before the ark, and seven times on the seventh day, then shout, and the wall will fall (1–5). Joshua orders silence until he commands the shout (10). They obey (6–15). At the seventh circuit Joshua declares the city devoted to destruction, with only Rahab and her household spared, and the metals set apart for the LORD's treasury, warning against taking devoted things (16–19). The wall falls, Israel enters, kills everything living and burns the city (20–21, 24). The two spies bring out Rahab's family (22–23, 25). Joshua pronounces a curse on whoever rebuilds the city (26), and the LORD is with him (27)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶利哥城的倒塌是考古事实吗？",
+        "en": "Is Jericho's fall archaeologically verified?"
+      },
+      "answer": {
+        "zh": "这是一个有争议的问题。考古学家在特尔·苏丹（古耶利哥）发现了多层被毁的遗迹：嘉士德（Garstang）认为是约公元前 1400 年，凯尼恩（Kenyon）认为是更早（约公元前 1550 年），后来的学者对年代有不同看法，有人主张在公元前 1200 年前后，已无明显的城墙；也有人（如伍德）重新支持较早的年代。关于年代与圣经叙事的对应，学界没有共识。这些考古人名和年代来自我的记忆，请核对。",
+        "en": "This is debated. Excavators at Tell es-Sultan (ancient Jericho) found multiple destruction layers: Garstang proposed about 1400 BC, Kenyon an earlier date (about 1550 BC), and later scholars differ, some arguing for about 1200 BC with little remaining wall; others (such as Wood) revived an earlier dating. There is no consensus on matching the evidence to the biblical account. The names and dates here come from my memory, so please verify."
+      },
+      "relatedVerses": [
+        20,
+        24
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这样的战术有什么意义？",
+        "en": "What is the meaning of this unusual strategy?"
+      },
+      "answer": {
+        "zh": "绕城七天、不出声、羊角、约柜，都是礼仪式的行动，强调这是神的战争，不是军事战术。第七日的七次和呼喊，也与圣经里「七」表示完全的用法相应。重点是以色列顺服，而城被神交付（2、16 节）。",
+        "en": "Seven days of silent marching, rams' horns and the ark are liturgical, stressing it is God's war, not military tactics. Seven circuits and the shout fit the biblical use of seven for completeness. The emphasis is Israel's obedience, while God hands over the city (vv. 2, 16)."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        10,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「用刀杀尽」该怎么读？",
+        "en": "How should we read the total slaughter?"
+      },
+      "answer": {
+        "zh": "21 节用的是「禁绝」（cherem）：把整个城献给神，不留给自己。这是圣经最难读的部分之一。读者有几种看法：特定的、一次性的神的审判；古代战争的夸张修辞（后来的叙事仍提到迦南居民仍在，如士师记 1 章）；以及神学上强调对偶像的彻底隔离。无论如何，这不能作为今日暴力的授权。同一章里喇合一家的得救也显示，信的人不在审判之内。",
+        "en": "Verse 21 uses herem: the whole city devoted to God, nothing kept. It is among Scripture's hardest passages. Readers see a unique act of divine judgment; ancient war hyperbole (later narratives still mention Canaanites remaining, as in Judges 1); or a theological insistence on total separation from idolatry. In no case is it a warrant for violence today. Rahab's rescue in the same chapter shows believers are not under the judgment."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        21
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "喇合家为什么被救？",
+        "en": "Why is Rahab's household saved?"
+      },
+      "answer": {
+        "zh": "17、22–25 节说她隐藏了探子，约书亚信守探子的誓言。喇合住在以色列中间，「直到今日」（25 节）。这与 2 章的故事首尾呼应：信心的行动带来拯救，包括她的家人。",
+        "en": "Verses 17 and 22–25 say she hid the spies and Joshua kept their oath. She lives among Israel to this day (v. 25). It echoes chapter 2: faith in action brings rescue, including her family."
+      },
+      "relatedVerses": [
+        17,
+        22,
+        23,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "26 节的咒诅应验了吗？",
+        "en": "Was the curse in v. 26 fulfilled?"
+      },
+      "answer": {
+        "zh": "列王纪上 16:34 记载伯特利人希伊勒在亚哈王时重建耶利哥，立根基时丧长子亚比兰，安门时丧幼子西割，正如约书亚所说。这是圣经里对这个咒诅的明确应验。",
+        "en": "1 Kings 16:34 records Hiel of Bethel rebuilding Jericho under Ahab, losing his firstborn Abiram at the foundation and youngest Segub at the gates, as Joshua said. It is Scripture's explicit fulfillment of the curse."
+      },
+      "relatedVerses": [
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "神的战争计划",
+        "en": "God's Battle Plan"
+      },
+      "note": {
+        "zh": "绕城、羊角、呼喊。",
+        "en": "Marching, horns and a shout."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "不可出声",
+        "en": "Do Not Shout Yet"
+      },
+      "note": {
+        "zh": "顺服包括等候命令。",
+        "en": "Obedience includes waiting for the command."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "当灭的物",
+        "en": "Devoted Things"
+      },
+      "note": {
+        "zh": "不可取，免得连累全营。",
+        "en": "Do not take them or bring trouble on the camp."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23,
+        25
+      ],
+      "title": {
+        "zh": "喇合的拯救",
+        "en": "Rahab Rescued"
+      },
+      "note": {
+        "zh": "信心使她与全家得救。",
+        "en": "Faith brings rescue to her and her household."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "交在你手中",
+      "note": {
+        "zh": "神在战前已宣告胜利。",
+        "en": "God announces victory before the battle."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "羊角",
+      "note": {
+        "zh": "祭司吹响，是礼仪性的信号。",
+        "en": "Priestly horn blasts, a liturgical signal."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "毁灭",
+      "note": {
+        "zh": "原文 cherem，完全归神。",
+        "en": "Hebrew herem, wholly given to God."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "归耶和华为圣",
+      "note": {
+        "zh": "金银铜铁归入圣库。",
+        "en": "Metals consecrated to the sanctuary treasury."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "咒诅",
+      "note": {
+        "zh": "后来在列王纪上 16:34 应验。",
+        "en": "Fulfilled later in 1 Kings 16:34."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "胜利有时从最不寻常的顺服开始：按神的方式、在神的时间，做神所说的。",
+    "en": "Victory sometimes starts with the strangest obedience: doing what God says, his way, in his time."
+  }
+}

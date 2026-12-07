@@ -1,0 +1,245 @@
+{
+  "bookId": "joshua",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 4 章：十二块石头的纪念",
+    "en": "Joshua 4: The Twelve Memorial Stones"
+  },
+  "subtitle": {
+    "zh": "这些石头是什么意思？",
+    "en": "What do these stones mean?"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "过河之后，神吩咐从河中祭司站立之处取十二块石头，每支派一块，放在宿营的地方（1–8）。约书亚另在河中立了十二块石头（9）。四万名战士带着兵器过河，神使约书亚在众人眼前尊大（10–14）。祭司从河里上来，河水回复原处（15–18）。正月初十日他们在吉甲安营，约书亚把十二块石头立在那里，吩咐日后儿子问起，就讲述神如何使约旦河干了，如同红海，使万民知道神的手大有能力，又使以色列永远敬畏他（19–24）。",
+    "en": "After crossing, God tells Joshua to take twelve stones from where the priests stood, one per tribe, and set them at the camp (1–8). Joshua also sets up twelve stones in the river bed (9). About forty thousand armed men cross, and Joshua is exalted (10–14). The priests come up and the waters return (15–18). On the tenth of the first month they camp at Gilgal, and Joshua sets up the twelve stones there, saying that when children ask, parents should tell how God dried up the Jordan as at the Red Sea, so all peoples know his mighty hand and Israel fears him always (19–24)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么要立石头纪念？",
+        "en": "Why memorial stones?"
+      },
+      "answer": {
+        "zh": "6–7、21–22 节直接说明目的：「日后你们的子孙问你们说：这些石头是什么意思？」石头是教导下一代的道具，让故事以可见的东西保存下来。这与申命记 6:20–25 的教导孩子相呼应。",
+        "en": "Verses 6–7 and 21–22 state it: when children ask what the stones mean, parents tell the story. The stones are a teaching aid, preserving the story in something visible, echoing Deuteronomy 6:20–25."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "有两处十二块石头吗？",
+        "en": "Are there two sets of stones?"
+      },
+      "answer": {
+        "zh": "有两处：一处是约书亚带到吉甲的（8、20 节），另一处是立在河中祭司站立的地方（9 节）。9 节的「直到今日」说明作者写作时仍有人能看见。读者对河中的石头怎么能保存有不同解释：水退时可能可见，或是传统的说法。",
+        "en": "Yes: one set carried to Gilgal (vv. 8, 20) and another set in the river where the priests stood (v. 9). \"To this day\" shows the author could point to them. How stones in the river bed survived is explained variously: perhaps visible at low water, or by tradition."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「约有四万人」与民数记的数字一致吗？",
+        "en": "Does the figure forty thousand match Numbers?"
+      },
+      "answer": {
+        "zh": "13 节说约四万人。民数记中吕便、迦得、玛拿西半支派的兵丁合计远多于此（民数记 26 章合计约十一万），所以读者推测四万人只是被选出过河的代表，或者数字有别的解释。关于古代数字的字面性，学者有不同看法。",
+        "en": "Verse 13 says about 40,000. The combined fighting men of Reuben, Gad and half Manasseh in Numbers 26 are far more, so readers suggest 40,000 were a selected contingent, or that the numbers need another explanation. Scholars differ on the literal sense of ancient numbers."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "吉甲为什么重要？",
+        "en": "Why is Gilgal important?"
+      },
+      "answer": {
+        "zh": "19–20 节记载以色列在耶利哥东边的吉甲安营，是征服期间的基地，也是下一章行割礼、守逾越节的地方。「吉甲」意为「滚」，下一章会解释。",
+        "en": "Verses 19–20 record camp at Gilgal east of Jericho, the base during the conquest and the site of circumcision and Passover in chapter 5. The name suggests \"rolling,\" explained next chapter."
+      },
+      "relatedVerses": [
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么神使他们永远敬畏他？",
+        "en": "Why does God want them to fear him always?"
+      },
+      "answer": {
+        "zh": "24 节有两个目的：使万民知道神的大能，使以色列永远敬畏。神迹不是只给当时的人看，也要成为未来的信仰教导。",
+        "en": "Verse 24 has two aims: let all peoples know God's power, and have Israel fear him always. The sign is not only for that moment but for future faith."
+      },
+      "relatedVerses": [
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "十二块石头",
+        "en": "Twelve Stones"
+      },
+      "note": {
+        "zh": "每支派一块，象征整体。",
+        "en": "One per tribe, symbolizing the whole."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "孩子的提问",
+        "en": "The Child's Question"
+      },
+      "note": {
+        "zh": "石头是教导下一代的开端。",
+        "en": "The stones open the way to teach the next generation."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "约书亚被尊大",
+        "en": "Joshua Exalted"
+      },
+      "note": {
+        "zh": "百姓敬畏他，像敬畏摩西。",
+        "en": "The people fear him as they feared Moses."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        23,
+        24
+      ],
+      "title": {
+        "zh": "如同红海",
+        "en": "As at the Red Sea"
+      },
+      "note": {
+        "zh": "神的大能要使万民知道。",
+        "en": "So all peoples may know God's might."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "取",
+      "note": {
+        "zh": "从河中取石头，是把神迹带上岸。",
+        "en": "Taking stones from the river brings the miracle onto the shore."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "纪念",
+      "note": {
+        "zh": "原文 zikkaron，使人记起神的作为。",
+        "en": "Hebrew zikkaron, prompting remembrance of God's acts."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "直到今日",
+      "note": {
+        "zh": "表明作者写作时石头仍可见。",
+        "en": "Shows the stones remained visible when the author wrote."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "正月初十日",
+      "note": {
+        "zh": "四天后便是逾越节（5:10）。",
+        "en": "Four days before Passover (5:10)."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "手",
+      "note": {
+        "zh": "神的手，象征能力。",
+        "en": "The LORD's hand, symbolizing power."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "记忆需要纪念物，也需要被讲述。让孩子有机会问「这是什么意思」，是信仰传承的开始。",
+    "en": "Memory needs memorials and also needs telling. Giving children room to ask \"what does this mean?\" begins faith's handing on."
+  }
+}

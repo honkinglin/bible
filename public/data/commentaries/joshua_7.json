@@ -1,0 +1,256 @@
+{
+  "bookId": "joshua",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 7 章：亚干的罪与艾城的失败",
+    "en": "Joshua 7: Achan's Sin and the Defeat at Ai"
+  },
+  "subtitle": {
+    "zh": "以色列啊，你们中间有当灭的物。",
+    "en": "There are devoted things in your midst, O Israel."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "犹大支派的亚干取了当灭的物，神的怒气就向以色列人发作（1）。约书亚派人窥探艾城，以为只要二三千人就能攻取，结果三千人逃跑，三十六人被杀（2–5）。约书亚撕衣俯伏在约柜前，质问神（6–9）。神说是因以色列犯了罪，取了当灭的物，除掉才可再与他们同在（10–15）。约书亚按支派、宗族、家室、人丁抽取，抽出亚干（16–18）。亚干认罪：看见一件示拿衣服、二百舍客勒银子和一条金子，就贪爱而拿去（19–21）。约书亚把亚干、他的家人和一切所有的带到亚割谷，用石头打死并焚烧（22–26）。",
+    "en": "Achan of Judah takes devoted things and the LORD's anger burns against Israel (1). Joshua sends men to Ai, who say 2,000 or 3,000 will do; the 3,000 flee and 36 die (2–5). Joshua tears his clothes and prostrates before the ark, questioning God (6–9). God says Israel has sinned and taken devoted things, and unless removed he will not be with them (10–15). Joshua draws by tribe, clan, household and man, and Achan is taken (16–18). He confesses seeing a fine Shinar cloak, 200 shekels of silver and a bar of gold, coveting and taking them (19–21). Joshua takes Achan, his family and all he owns to the Valley of Achor, where they are stoned and burned (22–26)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么一个人的罪使全以色列失败？",
+        "en": "Why does one man's sin bring defeat on all Israel?"
+      },
+      "answer": {
+        "zh": "1、11 节用复数：「以色列人犯了罪」。圣经的约把以色列看作一个整体，一人的违约影响整个群体。这种团体性今天读来很陌生，但也提醒我们：罪不只是私人的事。同时，读者也要注意，神的怒气被描述为向整个群体，同时，亚干在 18–19 节仍然被作为个人处理。",
+        "en": "Verses 1 and 11 use the plural: \"Israel has sinned.\" The covenant treats Israel as a unit, so one man's breach affects the whole. This corporate view is unfamiliar today but reminds us sin is not purely private. Yet Achan is still dealt with as an individual (vv. 18–19)."
+      },
+      "relatedVerses": [
+        1,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "亚干一家为什么也被处死？",
+        "en": "Why was Achan's family also executed?"
+      },
+      "answer": {
+        "zh": "24–25 节把他的儿女、牲畜和帐棚一同带到亚割谷处死，这是难读的段落。申命记 24:16 说不可因子杀父。读者有几种看法：家人是同谋（赃物藏在帐棚的地里，21–22 节，家人不可能不知情）；这是「禁绝」（cherem）律的适用，被亚干拿走的东西与他一同成为当灭的物（15 节）；也有读者认为这是古代对团体罪的处置，不是今日应有的做法。第 25 节只提到「众人用石头打死他」，学者对是否包括家人有不同的读法。",
+        "en": "Verses 24–25 bring his sons, daughters, livestock and tent to the Valley of Achor and execute them, a difficult passage; Deuteronomy 24:16 forbids killing children for fathers. Readers suggest: the family were complicit (the goods were hidden in the tent floor, vv. 21–22); herem law applied, making what he took and what he owned devoted (v. 15); or this reflects ancient corporate punishment, not a model for today. Verse 25 mentions only \"all Israel stoned him,\" and scholars read whether it includes the family differently."
+      },
+      "relatedVerses": [
+        15,
+        21,
+        22,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "约书亚的祷告说明什么？",
+        "en": "What does Joshua's prayer show?"
+      },
+      "answer": {
+        "zh": "7–9 节他质问神为何带他们过河，甚至说「我们不如住在约旦河那边倒好」。这与以色列的怨言相似，但他也在乎神的名（9 节）。神的回答是「起来！」：要先处理罪，而不是只是哀哭。",
+        "en": "In vv. 7–9 he questions why God brought them over, even saying they should have stayed east of the Jordan, echoing Israel's complaints, but he also cares for God's name (v. 9). God answers \"Get up!\": deal with the sin first, not just lament."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "抽签怎么找出亚干？",
+        "en": "How was Achan found by lot?"
+      },
+      "answer": {
+        "zh": "14–18 节的程序是逐级缩小：支派、宗族、家室、人丁。这是以抽签求问神的方式（参箴言 16:33）。在整个过程里，亚干有足够时间悔改，却没有，直到被抽出。",
+        "en": "Verses 14–18 narrow step by step: tribe, clan, household, individual, a way of consulting God by lot (cf. Proverbs 16:33). Achan had time to confess throughout, but did not until chosen."
+      },
+      "relatedVerses": [
+        14,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "艾城这次失败的另一个原因是什么？",
+        "en": "What else contributed to the Ai defeat?"
+      },
+      "answer": {
+        "zh": "2–4 节显示约书亚在没有求问神的情况下，听从探子的估计，只派三千人。这与 9 章基遍人事件中「并没有求问耶和华」（9:14）相呼应。读者可以看到：失败既有隐藏的罪，也有领袖的自信。",
+        "en": "Verses 2–4 show Joshua acting on the spies' estimate without seeking God, sending just 3,000. It parallels 9:14, \"did not ask counsel of the LORD.\" The defeat has both hidden sin and leadership overconfidence."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "亚干取了当灭的物",
+        "en": "Achan Takes the Devoted Things"
+      },
+      "note": {
+        "zh": "一个人的隐藏之罪影响全体。",
+        "en": "One man's hidden sin affects all."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "艾城的败阵",
+        "en": "Defeat at Ai"
+      },
+      "note": {
+        "zh": "百姓的心消化如水。",
+        "en": "The people's hearts melt like water."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "神的回答",
+        "en": "God's Answer"
+      },
+      "note": {
+        "zh": "先除掉罪，才有同在。",
+        "en": "Remove the sin first, then his presence."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "亚干认罪",
+        "en": "Achan's Confession"
+      },
+      "note": {
+        "zh": "看见、贪爱、拿去、藏起。",
+        "en": "He saw, coveted, took and hid."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "当灭的物",
+      "note": {
+        "zh": "原文 cherem，被奉献给神的物，不可私取。",
+        "en": "Hebrew herem, set apart for God and not for private use."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "消化如水",
+      "note": {
+        "zh": "形容勇气全消。",
+        "en": "Describes courage dissolving."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "愚妄",
+      "note": {
+        "zh": "原文 nevalah，严重的背约之恶。",
+        "en": "Hebrew nevalah, a grave covenant outrage."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "示拿",
+      "note": {
+        "zh": "指巴比伦地区，示拿衣服是精美的外国织品。",
+        "en": "The Babylon region; a fine imported garment."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "亚割谷",
+      "note": {
+        "zh": "「亚割」与「连累」同音，是双关语。",
+        "en": "\"Achor\" sounds like \"trouble,\" a wordplay."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "看见、贪爱、拿去、藏起，是罪的典型四步。把罪藏起来并不能让它消失，只会让整个群体承担后果。",
+    "en": "See, covet, take, hide: sin's typical four steps. Hiding sin does not remove it and may leave a whole community bearing the cost."
+  }
+}
