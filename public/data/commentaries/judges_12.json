@@ -1,0 +1,238 @@
+{
+  "bookId": "judges",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "士师记 第 12 章：示播列与几位士师",
+    "en": "Judges 12: Shibboleth and Several Judges"
+  },
+  "subtitle": {
+    "zh": "你说「示播列」。",
+    "en": "Say \"Shibboleth.\""
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "以法莲人又责怪没有被召同去，威胁要烧耶弗他的房屋（1）。耶弗他解释自己曾招他们而他们没来，并强调是耶和华把亚扪人交在他手中（2–3）。基列人与以法莲人交战，击败对方，把守约旦河渡口，用「示播列」的发音辨认逃亡者，杀了四万二千人（4–6）。耶弗他作士师六年死去（7）。接着简略记载以比赞、以伦、押顿三位士师（8–15）。",
+    "en": "Ephraim again complains of not being called and threatens to burn Jephthah's house (1). He replies that he did summon them, and that the LORD gave Ammon into his hand (2–3). Gilead fights and defeats Ephraim, seizes the Jordan fords and uses the word \"Shibboleth\" to identify fugitives, killing 42,000 (4–6). Jephthah judges six years and dies (7). Ibzan, Elon and Abdon are briefly noted (8–15)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章与 8 章基甸的处理有什么对比？",
+        "en": "How does this contrast with Gideon in ch. 8?"
+      },
+      "answer": {
+        "zh": "基甸用温和的话平息了以法莲的怒气（8:1–3），耶弗他则以争辩和武力回应（2–4 节）。有人看到这是士师记整体下滑的一个迹象：领袖越来越缺乏智慧，以色列内部的分裂越来越严重。",
+        "en": "Gideon calmed Ephraim with gentle words (8:1–3); Jephthah answers with argument and force (vv. 2–4). Some see it as a sign of Judges' downward trend: leaders with less wisdom and deeper internal division."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「示播列」是什么？",
+        "en": "What is \"Shibboleth\"?"
+      },
+      "answer": {
+        "zh": "6 节以法莲人把 sh 发成 s，说「西播列」。这个词原意是「谷穗」或「溪流」，后来在英语中成为「口令」「区别身份的暗号」的代称。故事的悲剧在于同一国家的同胞，因口音而被杀四万二千人。",
+        "en": "In v. 6 Ephraimites pronounced sh as s, saying \"Sibboleth.\" The word means \"ear of grain\" or \"stream\" and became an English term for a test phrase that marks identity. The tragedy is fellow Israelites killed over accent, 42,000 of them."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "四万二千人的数字应当怎么理解？",
+        "en": "How should 42,000 be understood?"
+      },
+      "answer": {
+        "zh": "6 节的数字与古代常见的「千」（可能指家族单位）有不同的解释，学者对大数字的含义有不同看法。无论具体数字如何，这是一场惨重的内战，经文把它当作以色列分裂的代价。",
+        "en": "Scholars differ on large numbers like this one, e.g. whether \"thousand\" can denote clan units. Whatever the figure, this is a grievous civil war, and the text treats it as the cost of Israel's division."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "以比赞、以伦、押顿为什么只有这么简短的记载？",
+        "en": "Why are Ibzan, Elon and Abdon so brief?"
+      },
+      "answer": {
+        "zh": "8–15 节记载的是他们的任期、家庭规模与葬地。特别是以比赞的儿女与押顿的子孙，显示他们的家业兴旺。读者可注意：这些时期没有压迫和呼求的记载，是士师记里相对平静的间隔，在参孙的故事之前。",
+        "en": "Verses 8–15 note terms, family sizes and burials; Ibzan's and Abdon's large families show prosperity. These intervals lack oppression and cries, a relative calm before Samson's story."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "以法莲的怒气",
+        "en": "Ephraim's Anger"
+      },
+      "note": {
+        "zh": "同样的指责，不同的回应。",
+        "en": "Same complaint, different answer."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "示播列",
+        "en": "Shibboleth"
+      },
+      "note": {
+        "zh": "同胞相残的悲剧。",
+        "en": "Kinsmen killing kinsmen."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "耶弗他的结局",
+        "en": "Jephthah's End"
+      },
+      "note": {
+        "zh": "作士师六年，死了。",
+        "en": "He judges six years and dies."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "三位次要士师",
+        "en": "Three Minor Judges"
+      },
+      "note": {
+        "zh": "以比赞、以伦、押顿。",
+        "en": "Ibzan, Elon, Abdon."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "北方",
+      "note": {
+        "zh": "指约旦河东的北边。",
+        "en": "North, probably east of the Jordan."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "逃亡的人",
+      "note": {
+        "zh": "基列人以此羞辱以法莲，引发冲突。",
+        "en": "Gilead's insult to Ephraim sparked the fight."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "示播列",
+      "note": {
+        "zh": "原意「谷穗」，成为暗号。",
+        "en": "Originally \"ear of grain,\" it became a password."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "外乡",
+      "note": {
+        "zh": "以比赞嫁女娶媳，扩大家族联系。",
+        "en": "Ibzan's marriages widened family ties."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "驴驹",
+      "note": {
+        "zh": "骑驴象征财富与地位。",
+        "en": "Riding donkeys signified wealth and standing."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "内部的伤害往往比外敌更深。争执发生时，先想怎样避免分裂，不要先证明自己是对的。",
+    "en": "Wounds from within often cut deeper than from outside. When conflict arises, think first of avoiding division, not of proving yourself right."
+  }
+}

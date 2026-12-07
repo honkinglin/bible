@@ -1,0 +1,237 @@
+{
+  "bookId": "judges",
+  "chapter": 15,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "士师记 第 15 章：狐狸、驴腮骨与泉水",
+    "en": "Judges 15: Foxes, a Jawbone and a Spring"
+  },
+  "subtitle": {
+    "zh": "你既借仆人的手施行这么大的拯救，岂可任我渴死呢？",
+    "en": "You have granted this great salvation by the hand of your servant; shall I now die of thirst?"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "参孙去看他的妻，岳父说已把她给了陪伴（1–2）。参孙说这次加害非利士人不算有罪，捉了三百只狐狸，用火把绑尾，烧了非利士人的庄稼（3–5）。非利士人烧死了妇人和她父亲，参孙报仇，大大击杀他们（6–8）。非利士人上犹大来要捆绑参孙，三千犹大人下到以坦磐，把他捆绑交出（9–13）。参孙在利希，耶和华的灵大大感动他，绳索脱落，他用驴腮骨击杀一千人（14–17）。他口渴，向耶和华求告，神使洼处裂开，涌出泉水（18–19）。他作士师二十年（20）。",
+    "en": "Samson visits his wife; her father says he gave her to a companion (1–2). Samson says he will be blameless for harming the Philistines, ties torches to the tails of 300 foxes and burns their crops (3–5). The Philistines burn the woman and her father; Samson takes revenge and strikes them hip and thigh (6–8). The Philistines go up against Judah to bind Samson; 3,000 men of Judah go to Etam and bind him and hand him over (9–13). At Lehi the Spirit rushes on him, the ropes fall off, and with a donkey's jawbone he kills a thousand (14–17). Thirsty, he calls to the LORD, who splits open a hollow and water flows (18–19). He judges twenty years (20)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章里的暴力循环是怎样展开的？",
+        "en": "How does the cycle of violence unfold?"
+      },
+      "answer": {
+        "zh": "婚事被拆散→参孙烧庄稼→非利士人烧死妇人和她父亲→参孙大大击杀→非利士人上犹大→参孙杀一千人。每一步都是私人的报复，每次都扩大。这与 14:4「出于耶和华」并置，说明神在人的纷争中仍然推进他的目的，但并不使这些纷争变得正当。",
+        "en": "The broken marriage → Samson burns crops → Philistines burn the woman and her father → Samson strikes them down → Philistines go up against Judah → Samson kills a thousand. Each step is personal revenge and escalates. Set beside 14:4, it shows God advancing his purpose through human feuds without making them righteous."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么犹大人要把参孙交给非利士人？",
+        "en": "Why did Judah hand Samson over?"
+      },
+      "answer": {
+        "zh": "11–13 节犹大人说「非利士人辖制我们，你不知道吗？」他们宁愿维持与压迫者的现状，也不愿站在拯救者一边。这显示以色列已经习惯于被辖制，连神兴起的拯救者也被他们当成麻烦。这是士师记里令人悲哀的细节。",
+        "en": "In vv. 11–13 Judah says, \"Do you not know the Philistines rule over us?\" They prefer the status quo with the oppressor to siding with the deliverer. Israel has grown used to domination and sees even God's raised deliverer as trouble, a sad detail."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "参孙为什么在十八节向神祷告？",
+        "en": "Why does Samson pray in v. 18?"
+      },
+      "answer": {
+        "zh": "这是参孙第一次向神祈求。他的话有感谢（「施行这么大的拯救」）也有自我中心（「岂可任我渴死」）。神仍然回应，涌出泉水，称为「隐·哈歌利」（「呼求者的泉」）。读者可以看到神的怜悯并不取决于祈求者的完美。",
+        "en": "This is Samson's first recorded prayer. It mixes acknowledgment (\"this great salvation\") with self-concern (\"shall I die of thirst\"). God still answers; the spring is named En-hakkore (\"spring of the caller\"). God's mercy does not depend on the petitioner's perfection."
+      },
+      "relatedVerses": [
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「驴腮骨」的故事有什么特别？",
+        "en": "What is special about the jawbone story?"
+      },
+      "answer": {
+        "zh": "15 节说他随手拾起一块「未干的驴腮骨」。这是一件死物，按拿细耳人规定本应避免接触（参民数记 6:6）。读者可以看到参孙的奉献一再被忽略，但神的灵仍然使他得胜。他的歌（16 节）用了双关语：「驴」与「堆」在希伯来文发音相近。",
+        "en": "Verse 15 has him pick up a fresh donkey's jawbone, a dead thing a Nazirite should avoid (cf. Numbers 6:6). His consecration is repeatedly neglected, yet the Spirit still gives victory. His song (v. 16) puns: \"donkey\" and \"heap\" sound alike in Hebrew."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "报复的开始",
+        "en": "Revenge Begins"
+      },
+      "note": {
+        "zh": "「这回我加害他们不算有罪」。",
+        "en": "\"This time I am blameless in harming them.\""
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "三百只狐狸",
+        "en": "Three Hundred Foxes"
+      },
+      "note": {
+        "zh": "烧了非利士人的庄稼。",
+        "en": "He burns the Philistines' crops."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "犹大人的交出",
+        "en": "Judah Hands Him Over"
+      },
+      "note": {
+        "zh": "他们宁愿顺服压迫者。",
+        "en": "They prefer submission to the oppressor."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19
+      ],
+      "title": {
+        "zh": "求告与泉水",
+        "en": "The Cry and the Spring"
+      },
+      "note": {
+        "zh": "神仍然怜悯他。",
+        "en": "God still shows mercy."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "不算有罪",
+      "note": {
+        "zh": "他把复仇当作正当的理由。",
+        "en": "He treats revenge as justification."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "连腿带腰",
+      "note": {
+        "zh": "字面是「小腿压大腿」，形容大规模的杀戮。",
+        "en": "A phrase for a great slaughter."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "以坦磐",
+      "note": {
+        "zh": "在犹大境内。",
+        "en": "In Judah's territory."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "拉末·利希",
+      "note": {
+        "zh": "「腮骨山」之意。",
+        "en": "Meaning \"jawbone height.\""
+      }
+    },
+    {
+      "verse": 19,
+      "word": "隐·哈歌利",
+      "note": {
+        "zh": "「呼求者的泉」。",
+        "en": "\"Spring of the caller.\""
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的怜悯超过我们的不完美。我们在求告的时候，不必先把自己整理好，但我们应当把神的恩赐用在配得的方式上。",
+    "en": "God's mercy exceeds our imperfection. We need not tidy ourselves before calling on him, but we should use his gifts in worthy ways."
+  }
+}
