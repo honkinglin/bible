@@ -1,0 +1,194 @@
+{
+  "bookId": "psalms",
+  "chapter": 27,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 27 篇：有一件事",
+    "en": "Psalm 27: One Thing"
+  },
+  "subtitle": {
+    "zh": "光、拯救、保障；一件事、一生一世、瞻仰他的荣美；然后是一句劝勉：要等候耶和华。",
+    "en": "Light, salvation, stronghold; one thing, all my life, gazing on his beauty; and finally a charge: wait for the LORD."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "诗以宣告开始：耶和华是我的亮光，是我的拯救，我还怕谁呢？即使军兵安营攻击，他的心也不害怕。他只求一件事：一生一世住在耶和华的殿中，瞻仰他的荣美。患难时，神必把他藏在帐幕的隐密处。后半首语气变成祈求：你说，你们当寻求我的面，我心就说，你的面我正要寻求。求神不要掩面，不要离弃，即使父母离弃，耶和华也必收留。他在黑暗中仍相信必在活人之地得见神的恩惠，并以对自己和读者的劝勉作结：要等候耶和华，当壮胆。",
+    "en": "The psalm opens with a declaration: the LORD is my light and my salvation; whom shall I fear? Though an army encamp against him his heart will not fear. He asks one thing: to dwell in the house of the LORD all his life, to gaze on the beauty of the LORD. In trouble God will hide him in his shelter. The second half becomes petition: you said, \"Seek my face,\" and my heart says, \"Your face, LORD, do I seek.\" He asks God not to hide his face or forsake him; even if father and mother forsake him, the LORD will take him in. He believes he will see God's goodness in the land of the living, and ends with a charge: wait for the LORD; be strong and let your heart take courage."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "前后半首的语气为什么不一样？",
+        "en": "Why do the two halves differ in tone?"
+      },
+      "answer": {
+        "zh": "前 6 节充满信心，后 8 节转为祈求，甚至带着不安。有些学者认为这是两首诗合并而成，也有人认为这是同一个人在不同时刻的心情。无论如何，这样的组合恰好反映信徒的真实经历：确据与恳求并存。信心不是没有恐惧，而是在恐惧里仍然仰望神。",
+        "en": "The first six verses brim with confidence, the last eight turn to petition, even unease. Some scholars think two poems were joined; others see one person's different moments. In either case the combination reflects real faith: assurance and pleading together. Faith is not the absence of fear but looking to God within it."
+      },
+      "relatedVerses": [
+        1,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「有一件事」是什么？",
+        "en": "What is the \"one thing\"?"
+      },
+      "answer": {
+        "zh": "诗人说，他一生所求的，是住在耶和华的殿中，瞻仰他的荣美，在殿里求问。这不是要搬到圣殿居住，而是渴望常常与神同在。耶稣在路加福音 10:42 对马大说「不可少的只有一件」，常被联想到此，但这是一种联想，并非引用。",
+        "en": "The psalmist asks that all his life he may dwell in the LORD's house, gaze on his beauty and inquire in his temple. It is not about moving into the temple but longing for constant nearness to God. Jesus' words to Martha, \"one thing is necessary\" (Luke 10:42), are often linked, though that is an association, not a quotation."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「我父母离弃我」是真的发生过吗？",
+        "en": "Did his parents really abandon him?"
+      },
+      "answer": {
+        "zh": "经文没有说具体发生过什么。这句话在希伯来诗歌里常是一种夸张的说法：即使最亲近、最该保护我的人都离我而去，神也不会。在撒母耳记上 22:3-4，大卫曾把父母托付给摩押王，可能与此相关，但这是推测。对许多被亲人伤害或离弃的读者，这句话有特别的安慰。",
+        "en": "The text does not say what happened. In Hebrew poetry it is often a hyperbolic statement: even if the closest people who should protect me leave, God will not. In 1 Samuel 22:3-4 David placed his parents with the king of Moab, which may be related, but that is speculation. For readers hurt or abandoned by family, this line is especially comforting."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「要等候耶和华」怎样等候？",
+        "en": "What does \"wait for the LORD\" look like?"
+      },
+      "answer": {
+        "zh": "圣经的「等候」不是被动闲坐，而是带着期待、仍然行动并信靠。第 14 节有两个命令：「要壮胆」「坚固你的心」。等候的人，需要有勇气，因为等的时间可能很长。诗篇 25 篇和 37 篇也多次提到等候。",
+        "en": "Biblical \"waiting\" is not passive sitting but hopeful expectation, still acting and trusting. Verse 14 gives two commands: \"be strong\" and \"let your heart take courage.\" Waiters need courage because waiting can be long. Psalms 25 and 37 also speak often of waiting."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "耶和华是我的亮光",
+        "en": "The LORD is my light"
+      },
+      "note": {
+        "zh": "光驱走黑暗，也指引方向。",
+        "en": "Light drives out darkness and shows direction."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "有一件事",
+        "en": "One thing"
+      },
+      "note": {
+        "zh": "一生的愿望，只要一件。",
+        "en": "A life's desire, just one."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "耶和华必收留我",
+        "en": "The LORD will take me in"
+      },
+      "note": {
+        "zh": "最后的保障。",
+        "en": "The final security."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "吃我肉",
+      "note": {
+        "zh": "形容敌人像野兽般要吞灭他。",
+        "en": "Picturing enemies like beasts wanting to devour him."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "荣美",
+      "note": {
+        "zh": "原文有「可喜悦、美好」的意思。",
+        "en": "The Hebrew means delightful, beautiful."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "磐石",
+      "note": {
+        "zh": "安全的高处。",
+        "en": "A safe, high place."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "活人之地",
+      "note": {
+        "zh": "相对于阴间，指现世。",
+        "en": "In contrast with Sheol, this life."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你心里有哪一件「一生所求」的事？把它写成一句话，贴在你常看到的地方。",
+    "en": "What is the \"one thing\" you ask for in your life? Write it in one sentence and put it where you see it often."
+  }
+}

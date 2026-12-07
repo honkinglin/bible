@@ -1,0 +1,192 @@
+{
+  "bookId": "psalms",
+  "chapter": 30,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 30 篇：哀哭变为跳舞",
+    "en": "Psalm 30: Mourning Turned to Dancing"
+  },
+  "subtitle": {
+    "zh": "一个从病危中被救起的人：一宿虽然有哭泣，早晨便必欢呼。",
+    "en": "A man raised from near death: weeping may tarry for the night, but joy comes in the morning."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "诗人说：耶和华啊，我要尊崇你，因为你曾提拔我。他曾呼求，神医治了他，把他的灵魂从阴间救上来。他邀请神的圣民一同歌颂，并说：神的怒气不过是转眼之间，他的恩典乃是一生之久。一宿虽然有哭泣，早晨便必欢呼。他坦白说，自己曾因为平顺而骄傲，说「我永不动摇」，等神掩面，才惊惶。于是他求告：我下到坑中有什么益处呢？尘土岂能称赞你？神把他的哀哭变为跳舞，脱去麻衣，披上喜乐。",
+    "en": "The psalmist says: I will extol you, LORD, for you have drawn me up. He cried out and God healed him, bringing his soul up from Sheol. He invites God's saints to sing, saying: his anger is but for a moment, his favor is for a lifetime; weeping may tarry for the night, but joy comes with the morning. He confesses that in prosperity he said, \"I shall never be moved,\" until God hid his face and he was dismayed. So he pleaded: what profit is there in my death? Will the dust praise you? God turned his mourning into dancing, took off his sackcloth and clothed him with gladness."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「献殿」是哪一个殿？",
+        "en": "Which \"dedication of the temple\" is meant?"
+      },
+      "answer": {
+        "zh": "标题的原文是「献殿之歌」，不容易确定指哪一次。大卫没有建殿，圣殿由所罗门建成。有人认为指大卫预备地基、献上土地的时候（撒母耳记下 24 章），也有人认为是后来圣殿重新奉献时使用，后来的犹太传统在修殿节（哈努卡）诵读这首诗。这些都是推测，标题的意思我们不能确定。",
+        "en": "The Hebrew heading is \"a song for the dedication of the house,\" and which dedication is unclear. David did not build the temple; Solomon did. Some link it to David acquiring the site (2 Samuel 24); others to later rededications, and Jewish tradition came to recite it at Hanukkah. These are guesses; we cannot be sure what the heading means."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「一宿有哭泣，早晨便欢呼」是承诺苦难很快过去吗？",
+        "en": "Does \"weeping for the night, joy in the morning\" promise suffering ends quickly?"
+      },
+      "answer": {
+        "zh": "这一句不是时间表，而是对比：神的怒气「转眼之间」，恩典「一生之久」。诗人的经历是：夜晚虽然漫长，神的恩典终究比苦难更长久。读的时候要小心，不要把它读成对每个人苦难长度的保证，圣经也记录了许多长久的苦难（如诗篇 13、88 篇）。",
+        "en": "This is not a timetable but a contrast: God's anger is \"for a moment,\" his favor \"for a lifetime.\" The psalmist's experience is that however long the night, God's favor outlasts the suffering. We should not read it as a guarantee of the length of anyone's trouble; Scripture also records long suffering (for example Psalms 13 and 88)."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「我永不动摇」为什么成了问题？",
+        "en": "Why was \"I shall never be moved\" a problem?"
+      },
+      "answer": {
+        "zh": "诗人坦白说，在日子顺利时，他说了「我永不动摇」，这是一种把安全感放在自己的处境，而不是放在神身上的心态。直到神「掩面」，他才惊惶。这是一个诚实的自我检讨：顺境更容易让我们忘记依靠。箴言 30:8-9 也有类似的提醒。",
+        "en": "The psalmist admits that in good times he said \"I shall never be moved,\" putting security in his circumstances instead of God. Only when God \"hid his face\" was he dismayed. It is an honest self-examination: prosperity makes dependence easier to forget. Proverbs 30:8-9 gives a similar warning."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么要对神说「尘土岂能称赞你」？",
+        "en": "Why say \"Will the dust praise you?\""
+      },
+      "answer": {
+        "zh": "这和诗篇 6:5 的论证类似：诗人不是否认死后的生命，而是向神陈明理由：让我活着，我才可以继续称颂你。这是以神的荣耀为理由的恳求。读者可以保持开放的心态：旧约后期与新约才逐渐更清楚地展开复活的盼望。",
+        "en": "Like Psalm 6:5, the psalmist is not denying life after death but giving God a reason: let me live so I can keep praising you. It is a plea that appeals to God's glory. Readers can stay open: the hope of resurrection unfolds more clearly later in the Old Testament and in the New."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "早晨便必欢呼",
+        "en": "Joy comes in the morning"
+      },
+      "note": {
+        "zh": "对黑夜之后的信心。",
+        "en": "Confidence beyond the night."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "我永不动摇",
+        "en": "I shall never be moved"
+      },
+      "note": {
+        "zh": "顺境中的盲点。",
+        "en": "A blind spot in good times."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "哀哭变为跳舞",
+        "en": "Mourning into dancing"
+      },
+      "note": {
+        "zh": "最具画面感的转折。",
+        "en": "The most vivid turn."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "提拔",
+      "note": {
+        "zh": "原文像从井里把水桶拉上来。",
+        "en": "The Hebrew pictures drawing a bucket up from a well."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "坑",
+      "note": {
+        "zh": "指阴间、死亡。",
+        "en": "The pit, Sheol, death."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "尘土",
+      "note": {
+        "zh": "人死后归于尘土（创世记 3:19）。",
+        "en": "Humans return to dust (Genesis 3:19)."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "麻衣",
+      "note": {
+        "zh": "哀悼时穿的粗布衣。",
+        "en": "Coarse cloth worn in mourning."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你现在在「夜里」，不要急着相信这一节。先读第 5 节，然后读第 9 节，让诗人的坦白与盼望一同陪着你。",
+    "en": "If you are in the \"night\" now, do not rush to believe verse 5. Read it, then read verse 9, and let the psalmist's honesty and hope keep you company."
+  }
+}
