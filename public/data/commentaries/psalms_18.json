@@ -1,0 +1,223 @@
+{
+  "bookId": "psalms",
+  "chapter": 18,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 18 篇：我爱你，耶和华，我的力量",
+    "en": "Psalm 18: I Love You, LORD, My Strength"
+  },
+  "subtitle": {
+    "zh": "大卫在一生的争战之后唱出的凯旋诗：神的降临、拯救，与对王权的确信。",
+    "en": "David's triumphant song after a lifetime of battles: God's coming, his rescue, and confidence in the royal line."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "标题说这是耶和华救大卫脱离一切仇敌和扫罗之手的日子所作。诗从一句爱的宣告开始：耶和华，我的力量啊，我爱你！接着堆叠了岩石、山寨、盾牌、高台等意象。诗人描述自己被死亡的绳索缠绕、呼求耶和华，神就像风暴一样降临，伸手把他拉出大水，领他到宽阔之处。他讲到神按他的清洁赏赐他，神使他能争战得胜，立他作列国的元首。最后他要在外邦中称谢神，因为神赐极大的救恩给他所立的王。",
+    "en": "The heading says David sang this when the LORD delivered him from all his enemies and from Saul. It opens with a declaration of love: \"I love you, LORD, my strength.\" He piles up images: rock, fortress, shield, stronghold. He describes being entangled by the cords of death, calling on the LORD, and God coming like a storm to draw him out of mighty waters and bring him to a spacious place. He speaks of being rewarded according to his cleanness, being equipped for battle, made head of nations. At the end he will praise God among the nations, for God gives great salvation to his king."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗和撒母耳记下 22 章有什么关系？",
+        "en": "How does this relate to 2 Samuel 22?"
+      },
+      "answer": {
+        "zh": "撒母耳记下 22 章几乎一字不差地记载了这首诗，只有少数用字不同。这说明这首诗在以色列很早就受到重视，在不同的传承中被保留。这并不奇怪，因为它是大卫一生的总结式祷告。",
+        "en": "2 Samuel 22 records this psalm almost word for word, with minor differences. It shows the psalm was valued early in Israel and preserved in different streams of transmission. That is no surprise, as it is a summary prayer of David's life."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 7-15 节的暴风雨是字面的吗？",
+        "en": "Is the storm in verses 7-15 literal?"
+      },
+      "answer": {
+        "zh": "这是一幅「神显现」的诗歌图像：地震、烟火、乌云、冰雹、闪电，都是神降临时的壮观景象，与西奈山（出埃及记 19）的显现相似。诗人用这样的画面，描述的是神怎样为他介入。许多解经家认为，这是以自然现象作为神权能的比喻，不必拘泥于字面。",
+        "en": "It is a poetic theophany image: earthquake, smoke, fire, dark clouds, hail and lightning, the spectacle of God's coming, much like Sinai (Exodus 19). The psalmist uses it to portray how God intervened for him. Many interpreters take it as nature imagery for God's power, not to be pressed literally."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「按着我的公义报答我」是在夸耀自己吗？",
+        "en": "Is \"reward me according to my righteousness\" boasting?"
+      },
+      "answer": {
+        "zh": "第 20-24 节读起来像是自夸，但要留意背景：这是一个王在面对仇敌的不义攻击时，宣告自己在这些冲突中没有背约。大卫的一生也有严重的失败（例如撒母耳记下 11 章），所以这不是在宣称自己毫无罪。更合理的理解是：他在这场冲突里的立场是清白的，并把这个见证交给神。",
+        "en": "Verses 20-24 can read like boasting, but note the setting: a king facing unjust enemies affirms he did not break covenant in these conflicts. David's life had serious failures (for example 2 Samuel 11), so it is not a claim of sinlessness. A better reading is that his stance in this conflict was clean and he entrusts that witness to God."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 25-26 节「以慈爱待慈爱的人」怎么理解？",
+        "en": "How do we read verses 25-26, \"with the merciful you show yourself merciful\"?"
+      },
+      "answer": {
+        "zh": "这几节是在描述神与人关系的一种原则：人以什么态度对待神，会经历神以相应的方式回应。「乖僻的人，你以弯曲待他」不是说神变坏，而是说，对那些扭曲的人，神的作为会显得与他们的扭曲针锋相对。许多解经家把它读作神公正的回应，而不是神的性情随人而变。",
+        "en": "These verses state a principle in God's dealings: how people approach him is met with a fitting response. \"With the crooked you make yourself seem tortuous\" does not mean God becomes bad but that to the perverse, his actions confront their perversity. Many interpreters read it as God's just response, not a character that changes with us."
+      },
+      "relatedVerses": [
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "最后一节为什么提到「大卫和他的后裔」？",
+        "en": "Why mention \"David and his offspring\" at the end?"
+      },
+      "answer": {
+        "zh": "这指向神对大卫的应许（撒母耳记下 7:12-16）：大卫的家必被坚立。罗马书 15:9 引用了第 49 节「在外邦中称谢你」，来说明神的救恩也临到外邦人。许多基督徒读者把这王权的盼望，看作指向基督。",
+        "en": "It points to God's promise to David (2 Samuel 7:12-16): his house will be established. Romans 15:9 quotes verse 49, \"I will praise you among the nations,\" to show salvation reaching Gentiles. Many Christian readers see the royal hope as pointing to Christ."
+      },
+      "relatedVerses": [
+        49,
+        50
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "我爱你，耶和华",
+        "en": "I love you, LORD"
+      },
+      "note": {
+        "zh": "全诗从爱开始。",
+        "en": "The psalm begins with love."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "他从殿中听了我的声音",
+        "en": "From his temple he heard my voice"
+      },
+      "note": {
+        "zh": "呼求被听见。",
+        "en": "The cry was heard."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        30
+      ],
+      "title": {
+        "zh": "神的道是完全的",
+        "en": "God's way is perfect"
+      },
+      "note": {
+        "zh": "凡投靠他的，他便作盾牌。",
+        "en": "A shield for all who take refuge."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "拯救我的角",
+      "note": {
+        "zh": "「角」象征力量，如公牛的角。",
+        "en": "\"Horn\" symbolizes strength, as a bull's horn."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "基路伯",
+      "note": {
+        "zh": "天上守卫神宝座的受造者。",
+        "en": "Heavenly beings who guard God's throne."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "宽阔之处",
+      "note": {
+        "zh": "与「困苦」（狭窄）相对。",
+        "en": "The opposite of \"distress\" (narrowness)."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "点着我的灯",
+      "note": {
+        "zh": "灯象征生命与延续，也象征王的福分。",
+        "en": "A lamp symbolizes life and continuity, also a king's prosperity."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你曾被神带出一个狭窄的处境，写下三句话，感谢他。第 19 节的「宽阔之处」，可能已经在你身上发生。",
+    "en": "If God has led you out of a tight place, write three sentences of thanks. The \"spacious place\" of verse 19 may already have happened to you."
+  }
+}

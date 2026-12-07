@@ -1,0 +1,195 @@
+{
+  "bookId": "psalms",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 20 篇：为王的祷告",
+    "en": "Psalm 20: A Prayer for the King"
+  },
+  "subtitle": {
+    "zh": "在出征之前，会众为王祷告：有人靠车，有人靠马，我们要提到耶和华的名。",
+    "en": "Before battle the assembly prays for the king: some trust chariots, some horses, but we trust the name of the LORD."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这是一首为王祷告的诗，很可能在出征前的敬拜中使用。会众先为王祷告：愿耶和华在你遭难的日子应允你，从锡安坚固你，记念你的供献，成就你一切筹算。然后第 6 节忽然转为「现在我知道」，宣告神必救护他所立的受膏者。第 7 节是全诗的核心：有人靠车，有人靠马，但我们要提到耶和华我们神的名。他们仆倒，我们却起来立得正直。末了求神拯救，愿王应允我们。",
+    "en": "This is a prayer for the king, likely used in worship before a battle. The assembly prays: may the LORD answer you in the day of trouble, send help from Zion, remember your offerings, grant your heart's desire and fulfill your plans. At verse 6 it suddenly turns: \"Now I know that the LORD saves his anointed.\" Verse 7 is the center: some trust in chariots and some in horses, but we trust in the name of the LORD our God. They collapse and fall, but we rise and stand upright. The psalm ends asking God to save the king and answer us when we call."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗是谁在说话？",
+        "en": "Who is speaking?"
+      },
+      "answer": {
+        "zh": "前 5 节的「你」是王，说话的是会众（或祭司）。第 6 节出现「我」，可能是某位代表，也可能是王或祭司在表达确信。第 9 节又回到众人。这样的声音切换，使这首诗像一场礼仪式的对答。",
+        "en": "In verses 1-5 \"you\" is the king, and the speaker is the assembly or a priest. \"I\" appears in verse 6, perhaps a representative, the king or a priest voicing assurance. Verse 9 returns to the group. The shifting voices make the psalm like a liturgical exchange."
+      },
+      "relatedVerses": [
+        1,
+        5,
+        6,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「有人靠车，有人靠马」是什么意思？",
+        "en": "What does \"some trust in chariots, some in horses\" mean?"
+      },
+      "answer": {
+        "zh": "战车和战马是当时最强的军事科技。这句话不是说不要有计划、不要有军备，而是说：最终的信靠，不放在这些东西上。申命记 17:16 也限制以色列的王不要「加添马匹」，这种信靠只在耶和华的传统由来已久。今天，我们也有各种的「车马」：资源、技术、地位，诗篇提醒我们最后信靠谁。",
+        "en": "Chariots and horses were the era's strongest military technology. The line does not forbid planning or armies but says ultimate trust is not placed in them. Deuteronomy 17:16 also restricts Israel's king from multiplying horses, an old tradition of trusting the LORD alone. We have our own chariots and horses today, resources, technology, status, and the psalm asks who we finally trust."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么要先「记念供献」？",
+        "en": "Why remember the offerings first?"
+      },
+      "answer": {
+        "zh": "在出征之前，王献上燔祭，是把战事交托给神的敬拜行动。会众求神「记念」供献，是求神悦纳王的敬拜和他的信靠。这也说明：战争的胜负，在以色列人的理解里，不只是军事问题，更是与神关系的问题。",
+        "en": "Before a campaign the king offered burnt offerings, an act of worship entrusting the war to God. The assembly asks God to \"remember\" the offerings, i.e., accept the king's worship and trust. In Israel's view, victory was not only a military matter but one of relationship with God."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "今天的人为什么也读这首诗？",
+        "en": "Why do we read this today?"
+      },
+      "answer": {
+        "zh": "这首诗读起来是为王与国家的战事，基督徒也常把它用在为领袖、为教会、为处于争战中的人祷告。新约鼓励信徒为在位的人祷告（提摩太前书 2:1-2）。这首诗也提醒我们：不要只靠自己的准备。",
+        "en": "It reads as a prayer for a king and his wars, yet Christians often use it to pray for leaders, the church and those in struggle. The New Testament urges prayer for those in authority (1 Timothy 2:1-2). The psalm also reminds us not to rely only on our own preparation."
+      },
+      "relatedVerses": [
+        1,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "我们要提到耶和华的名",
+        "en": "We trust the name of the LORD"
+      },
+      "note": {
+        "zh": "在资源之外，信靠另有所在。",
+        "en": "Trust lies beyond resources."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "现在我知道",
+        "en": "Now I know"
+      },
+      "note": {
+        "zh": "信心的确据在祷告中出现。",
+        "en": "Assurance arises within prayer."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "愿耶和华在你遭难的日子应允你",
+        "en": "May the LORD answer you in trouble"
+      },
+      "note": {
+        "zh": "为别人祷告。",
+        "en": "Praying for others."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "雅各神",
+      "note": {
+        "zh": "指神是祖先雅各所事奉的神，立约的神。",
+        "en": "The God of Jacob, the covenant God of the patriarchs."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "燔祭",
+      "note": {
+        "zh": "整只献上焚烧的祭，表示完全奉献。",
+        "en": "A whole burnt offering, signifying total dedication."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "竖立旌旗",
+      "note": {
+        "zh": "在得胜时举起旗帜庆贺。",
+        "en": "Raising banners in victory."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "受膏者",
+      "note": {
+        "zh": "指王，神所立的。",
+        "en": "The king, God's appointed."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一个你要为他祷告的人，把第 1-4 节中的「你」换成他的名字，为他念一遍。",
+    "en": "Think of someone to pray for, replace \"you\" in verses 1-4 with their name, and read it aloud for them."
+  }
+}
