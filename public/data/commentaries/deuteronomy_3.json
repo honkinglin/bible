@@ -1,0 +1,256 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 3 章：巴珊王噩与摩西的请求",
+    "en": "Deuteronomy 3: Og of Bashan and Moses' Request"
+  },
+  "subtitle": {
+    "zh": "主耶和华啊，你已将你的大力大能显给仆人看。",
+    "en": "O Lord GOD, you have only begun to show your servant your greatness."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "摩西继续回顾：以色列击败了巴珊王噩，夺取六十座坚固的城，把有人烟的城尽都毁灭（1–7）。他们得了亚嫩谷到黑门山的土地（8–11），摩西把河东的地分给吕便、迦得和玛拿西半支派（12–17），并要求这些支派的勇士先过河与兄弟同战（18–20）。摩西又勉励约书亚，不要怕（21–22）。然后他恳求神让他过河看美地，但神拒绝，只准他上毗斯迦山顶观望，并嘱咐他勉励约书亚（23–29）。",
+    "en": "Moses recalls the defeat of Og king of Bashan: sixty fortified cities taken and the inhabited towns put under the ban (1–7). Israel gained the land from the Arnon to Mount Hermon (8–11), and Moses distributed the east to Reuben, Gad and half of Manasseh (12–17), charging their warriors to cross and fight with their brothers (18–20). He encourages Joshua not to fear (21–22). Then he pleads to cross and see the good land, but God refuses and allows only a view from Pisgah, telling him to commission Joshua (23–29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "噩王的铁床有什么意义？",
+        "en": "What is the significance of Og's iron bed?"
+      },
+      "answer": {
+        "zh": "11 节说噩的床长九肘、宽四肘（约四米乘一米八）。这个细节是对他身躯的证明，是「利乏音人」最后的残余。也有学者认为「床」可能是石棺或黑玄武岩的棺椁（巴珊一带盛产黑玄武岩）。这个注解被放在括号里，像是后来的编辑补充，说明申命记的读者需要一个可见的证据来相信这些故事。",
+        "en": "Verse 11 says Og's bed was nine cubits by four (roughly four meters by 1.8). It attests his stature as the last of the Rephaim. Some scholars suggest the \"bed\" was a sarcophagus of black basalt, common in Bashan. The note, in parentheses, reads like an editorial aside giving readers something tangible to see."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "摩西为什么向神求情，却被拒绝？",
+        "en": "Why does Moses plead, and why is he refused?"
+      },
+      "answer": {
+        "zh": "25 节他恳求「过去看约旦河那边的美地」。神的回答是「罢了！你不要再提这事」（26 节），原因是「你们的缘故」，但民数记 20 章也指出摩西自己曾违命。神的拒绝并不是不爱他，而是承认这是他必须承担的限制，并转而赐他一个景象：上毗斯迦山顶观望（27 节）。",
+        "en": "In v. 25 he asks to see the good land beyond the Jordan. God's answer is \"Enough! Speak no more of this\" (v. 26), tied to \"you,\" though Numbers 20 also points to Moses' own disobedience. The refusal is not lack of love but a limit he must bear, and God gives him a vision from Pisgah (v. 27)."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "祷告被拒绝，意味着什么？",
+        "en": "What does it mean when prayer is refused?"
+      },
+      "answer": {
+        "zh": "摩西的经历表明，最亲近神的人也会遇到「不」。神对他的回应有两面：既坚持原定的后果，又给他安慰和任务（勉励约书亚，28 节）。后来新约在变化山上让摩西与耶稣同现（马太福音 17 章），常被读作这个祷告的另一种回应，但这是后世的解读。",
+        "en": "Moses shows even those closest to God hear \"no.\" God's reply is two-sided: the consequence stands, yet he gives comfort and a task (commission Joshua, v. 28). The New Testament has Moses appear with Jesus at the Transfiguration (Matthew 17), often read as another answer to this prayer, though that is a later reading."
+      },
+      "relatedVerses": [
+        23,
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么要两个半支派先过河参战？",
+        "en": "Why must the two and a half tribes cross and fight?"
+      },
+      "answer": {
+        "zh": "18–20 节重申民数记 32 章的约定：已经得了河东的支派要与兄弟一同参战，直到所有支派得享平安。这提醒我们，个人的安息不应脱离共同的使命。",
+        "en": "Verses 18–20 reaffirm the Numbers 32 agreement: tribes already settled must fight with their brothers until all have rest. Personal rest should not be detached from the shared mission."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这一章对约书亚有什么意义？",
+        "en": "What does this chapter mean for Joshua?"
+      },
+      "answer": {
+        "zh": "21–22、28 节两度提到约书亚：他亲眼见到神怎样击败二王，也将要领以色列过河。摩西要他「胆壮」，因为神必为他争战。这是权力交接的预备，也让下一代领袖有一个可靠的凭据：神的作为不是传说，而是他亲见的。",
+        "en": "Verses 21–22 and 28 mention Joshua twice: he saw what God did to the two kings and will lead Israel across. Moses calls him to courage because God will fight for him. It prepares the handover and gives the next leader solid ground: God's works are things he saw, not legends."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "噩王被交在手中",
+        "en": "Og Given into Their Hands"
+      },
+      "note": {
+        "zh": "神说「不要怕他」，应许像待西宏一样。",
+        "en": "God says \"fear him not\" and promises the same as with Sihon."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "河东分地",
+        "en": "Division of the East"
+      },
+      "note": {
+        "zh": "吕便、迦得和玛拿西半支派得产业。",
+        "en": "Reuben, Gad and half of Manasseh receive inheritance."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "摩西的祷告",
+        "en": "Moses' Plea"
+      },
+      "note": {
+        "zh": "求神容他过去，神说「罢了」。",
+        "en": "He asks to cross; God says \"enough.\""
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28
+      ],
+      "title": {
+        "zh": "毗斯迦山顶",
+        "en": "Atop Pisgah"
+      },
+      "note": {
+        "zh": "摩西得到观望的恩典，并被托付鼓励约书亚。",
+        "en": "Moses is given a view and a charge to encourage Joshua."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "亚珥歌伯",
+      "note": {
+        "zh": "巴珊的一片玄武岩地区，有坚固的城。",
+        "en": "A basalt region of Bashan with fortified cities."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "利乏音人",
+      "note": {
+        "zh": "古代高大民族的统称，噩是最后剩下的一人。",
+        "en": "A name for an ancient tall people; Og was the last."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "主耶和华",
+      "note": {
+        "zh": "「主耶和华」的用法在摩西的祷告中很罕见，显得格外恳切。",
+        "en": "This address (Adonai YHWH) is rare in Moses' prayers and sounds especially earnest."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "罢了",
+      "note": {
+        "zh": "这个词表明神结束这个话题，带着坚定而不是怒气。",
+        "en": "The word closes the matter with firmness more than rage."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "毗斯迦山",
+      "note": {
+        "zh": "在尼波山附近的高处，摩西在这里望见整个应许之地（申命记 34 章）。",
+        "en": "A height near Mount Nebo from which Moses sees the whole promised land (Deut 34)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "祷告不一定得到我们想要的答案，但神仍可能赐给我们另一种安慰与任务。",
+    "en": "Prayer may not bring the answer we want, but God may give another comfort and another task."
+  }
+}

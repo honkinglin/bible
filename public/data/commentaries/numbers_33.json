@@ -1,0 +1,249 @@
+{
+  "bookId": "numbers",
+  "chapter": 33,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 33 章：旷野四十年的路程",
+    "en": "Numbers 33: The Stages of the Wilderness Journey"
+  },
+  "subtitle": {
+    "zh": "摩西遵着耶和华的吩咐记载他们所行的路程。",
+    "en": "Moses recorded their journeys at the LORD's command."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这一章是一份路线清单：从埃及的兰塞出发，经疏割、红海、玛拉、以琳、西奈、基博罗·哈他瓦、加低斯，直到摩押平原（1–49）。其中有几个标记：逾越节的次日出埃及，埃及人在埋葬长子（3–4）；亚伦在何珥山死去，享年一百二十三岁（38–39）。最后神提醒他们进了迦南地要赶出居民、毁灭偶像和邱坛，按阄分地；若不赶出，居民就会成为眼中的刺、肋下的荆棘（50–56）。",
+    "en": "This chapter is an itinerary from Rameses in Egypt through Succoth, the sea, Marah, Elim, Sinai, Kibroth-hattaavah and Kadesh to the plains of Moab (1–49). Key markers: leaving the day after Passover while Egypt buries its firstborn (3–4), and Aaron dying on Mount Hor at 123 (38–39). God then charges Israel, once in Canaan, to drive out the inhabitants, destroy idols and high places, and divide the land by lot; if they do not, those left will become \"barbs in your eyes and thorns in your sides\" (50–56)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么要把路程一站一站记下来？",
+        "en": "Why record the journey stage by stage?"
+      },
+      "answer": {
+        "zh": "2 节说这是摩西「遵着耶和华的吩咐」记载的。这份清单是对旷野岁月的纪念：每一个地名背后都是神的带领，也有以色列的失败（如基博罗·哈他瓦）。地名也成为日后教导下一代的材料（参申命记 8:2：「你要记念耶和华你神在旷野引导你这四十年」）。",
+        "en": "Verse 2 says Moses wrote it at the LORD's command. The list memorializes the wilderness years: every place name marks God's leading and sometimes Israel's failures (e.g. Kibroth-hattaavah). It also becomes teaching material for the next generation (compare Deut 8:2, \"remember the whole way the LORD your God has led you these forty years\")."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这里的站数和出埃及记、民数记前文完全一致吗？",
+        "en": "Does this list match the earlier narratives exactly?"
+      },
+      "answer": {
+        "zh": "大体一致，但并不完全对应。例如这里提到的有些站名（如利提玛、立拿等）在叙事中没有出现，而叙事中发生在他伯拉、玛撒等事件的地点这里也未必逐一列出。学者对此有不同解释：这份清单可能是官方路线记录，选取了扎营点，而不是所有事件地点。许多地点的现代位置也不确定。",
+        "en": "Broadly yes, but not point for point. Several names here (e.g. Rithmah, Libnah) do not appear in the narratives, and some event sites in the narrative are not listed. Scholars explain this as an official route record that lists camps, not every event site. The modern location of many stops is uncertain."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「耶和华也败坏他们的神」是什么意思？",
+        "en": "What does \"the LORD executed judgments on their gods\" mean?"
+      },
+      "answer": {
+        "zh": "4 节回顾出埃及时十灾对埃及神明的审判（参出埃及记 12:12）。许多灾难正对应埃及人崇拜的对象，例如尼罗河、青蛙、太阳。这里的重点不是神明有实力，而是耶和华显明他们不是神。",
+        "en": "Verse 4 looks back at the plagues as judgment on Egypt's gods (see Exodus 12:12). Many plagues align with objects of Egyptian worship, such as the Nile, frogs and sun. The point is not that those gods had power but that the LORD exposed them as no gods."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "亚伦的死被特别记载有什么意义？",
+        "en": "Why is Aaron's death specially noted?"
+      },
+      "answer": {
+        "zh": "38–39 节给出了精确的日期（出埃及后四十年五月初一）和年龄（一百二十三岁），是整份路线中唯一写下的死亡。这既是对第一位大祭司的尊重，也标示出旷野世代的结束。",
+        "en": "Verses 38–39 give an exact date (fifth month, first day, fortieth year) and age (123), the only death recorded in the whole list. It honors the first high priest and marks the end of the wilderness generation."
+      },
+      "relatedVerses": [
+        37,
+        38,
+        39
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「眼中的刺、肋下的荆棘」是在警告什么？",
+        "en": "What does \"barbs in your eyes and thorns in your sides\" warn of?"
+      },
+      "answer": {
+        "zh": "55–56 节警告：若不彻底清除偶像和异教的影响，它们会成为长期的扰乱，神甚至会照他对那些居民的计划待以色列。后来士师记 2:1–5 和列王纪的叙述，正是这个警告的应验。需要小心的是，这些命令只针对当时迦南的具体处境，不能直接用来为今日对其他民族的敌意辩护。",
+        "en": "Verses 55–56 warn that unless idols and pagan influence are removed, they become a long-term irritation, and God will treat Israel as he planned for those peoples. Judges 2:1–5 and the books of Kings read as the fulfillment of this warning. These commands concern Canaan's specific situation and must not be used to justify hostility toward peoples today."
+      },
+      "relatedVerses": [
+        52,
+        55,
+        56
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "路程是被记念的",
+        "en": "The Journey Remembered"
+      },
+      "note": {
+        "zh": "记录使神的带领不被遗忘。",
+        "en": "Writing preserves God's leading from being forgotten."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "昂然无惧地出去",
+        "en": "Leaving Boldly"
+      },
+      "note": {
+        "zh": "出埃及的日子被明确记下，神击败埃及的神。",
+        "en": "The exodus date is recorded, with God defeating Egypt's gods."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        38,
+        39
+      ],
+      "title": {
+        "zh": "亚伦之死",
+        "en": "Aaron's Death"
+      },
+      "note": {
+        "zh": "旷野世代的结束被特别标明。",
+        "en": "The close of the wilderness generation is marked."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        52,
+        55,
+        56
+      ],
+      "title": {
+        "zh": "赶出居民的警告",
+        "en": "Warning to Drive Out"
+      },
+      "note": {
+        "zh": "不清除偶像，它们会成为长久的刺。",
+        "en": "Idols left in place become long-term thorns."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "路程",
+      "note": {
+        "zh": "「路程」原指起行的次数，带有「拔营前进」的意思，强调旅程是被神带领的一连串行动。",
+        "en": "The word for \"stages\" literally means breaking camp, framing the journey as a series of God-led departures."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "以琳",
+      "note": {
+        "zh": "有十二股水泉、七十棵棕树，是旷野中的绿洲；清单中少见这样的细节，显示它特别的意义。",
+        "en": "With twelve springs and seventy palms, an oasis, rare detail in such a list that marks its significance."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "没有水喝",
+      "note": {
+        "zh": "利非订的缺水记载虽简短，却对应出埃及记 17 章的事件。",
+        "en": "This terse note about water at Rephidim echoes Exodus 17."
+      }
+    },
+    {
+      "verse": 38,
+      "word": "何珥山",
+      "note": {
+        "zh": "亚伦死在何珥山，确切位置不详，传统指向佩特拉附近。",
+        "en": "Aaron died on Mount Hor, whose exact location is uncertain; tradition points near Petra."
+      }
+    },
+    {
+      "verse": 54,
+      "word": "拈阄",
+      "note": {
+        "zh": "按阄分地，人多的多分，人少的少分，兼顾公平与神的主权。",
+        "en": "Land by lot, more for larger tribes and less for smaller, balances fairness with God's sovereignty."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "回头看路程，是信心的练习：记得神在每一站做过什么，才有勇气迈出下一步。",
+    "en": "Looking back over the road is an exercise in faith: remembering what God did at each stop gives courage for the next step."
+  }
+}

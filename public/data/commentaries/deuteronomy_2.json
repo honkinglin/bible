@@ -1,0 +1,252 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 2 章：绕道以东、摩押与亚扪",
+    "en": "Deuteronomy 2: Passing Edom, Moab and Ammon"
+  },
+  "subtitle": {
+    "zh": "这四十年，耶和华你的神常与你同在，故此你一无所缺。",
+    "en": "For these forty years the LORD your God has been with you; you have lacked nothing."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "摩西接着叙述旷野绕行的岁月。神吩咐以色列转向北，经过以东人（以扫子孙）的地界，不可争战，要用钱买粮买水（1–8）。同样，摩押和亚扪是罗得的子孙，神没有把他们的地赐给以色列（9–23）。神提到这些民族也曾赶出原住的巨人族（以米人、何利人、散送冥）（10–12、20–23）。从加低斯到过撒烈溪共三十八年，那一代的兵丁死尽（13–16）。随后神吩咐过亚嫩谷攻打亚摩利王西宏，西宏拒绝借道，被击败，其城邑被毁灭（24–37）。",
+    "en": "Moses continues the wilderness story. God tells Israel to turn north, pass through Edom's territory without fighting, and buy food and water (1–8). Likewise Moab and Ammon are descendants of Lot, and God has not given Israel their land (9–23). He notes these nations had also displaced earlier giant peoples (the Emim, Horites, Zamzummim) (10–12, 20–23). Thirty-eight years from Kadesh to crossing the Zered, that generation of fighters dies out (13–16). Then Israel is told to cross the Arnon and fight Sihon, king of Heshbon, who refuses passage and is defeated; his cities are put under the ban (24–37)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么神不让以色列攻打以东、摩押和亚扪？",
+        "en": "Why does God forbid fighting Edom, Moab and Ammon?"
+      },
+      "answer": {
+        "zh": "因为他们是亲族：以东是以扫的后裔，摩押和亚扪是罗得的后裔。神说「我已将西珥山赐给以扫为业」（5 节），「亚珥赐给罗得的子孙」（9、19 节）。这表明神对其他民族也有他自己的分配，不是只关心以色列。阿摩司书 9:7 也说神带领过别的民族。",
+        "en": "Because they are kin: Edom from Esau, Moab and Ammon from Lot. God says he gave Mount Seir to Esau (v. 5) and Ar to Lot's descendants (vv. 9, 19). He has his own allotments for other nations too; Amos 9:7 likewise says God led other peoples."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        9,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「一无所缺」是在说旷野生活很轻松吗？",
+        "en": "Does \"you have lacked nothing\" mean the wilderness was easy?"
+      },
+      "answer": {
+        "zh": "不是。这里的意思是神一直供应，即使经过许多抱怨和管教（7 节）。后面 8:2–4 也说神用吗哪和不磨损的衣服供养他们。重点是神的信实，而非环境舒适。",
+        "en": "No. It means God kept providing despite complaints and discipline (v. 7). Deuteronomy 8:2–4 mentions manna and clothes that did not wear out. The emphasis is on God's faithfulness, not on comfort."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "以米人、利乏音人这些「巨人」是什么人？",
+        "en": "Who are the Emim and Rephaim \"giants\"?"
+      },
+      "answer": {
+        "zh": "10–11、20–21 节提到先前住在这些地方、身体高大的民族，被说成「像亚衲人」。这些名称在古代近东文献和圣经其他地方（如创世记 14:5）也出现。经文用他们说明：一个强大的民族也可以被神从地上除去，神可以把地给别人，所以以色列不必惧怕高大的敌人。",
+        "en": "Verses 10–11 and 20–21 mention earlier tall peoples \"like the Anakim,\" names also seen in Genesis 14:5 and other texts. The text uses them to show that a mighty people can be removed by God and the land given to others, so Israel need not fear tall enemies."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶和华使西宏「心中刚硬」，西宏有选择吗？",
+        "en": "If God hardened Sihon's heart, did Sihon have a choice?"
+      },
+      "answer": {
+        "zh": "30 节让人想起法老的情形。叙事同时强调两点：摩西先用「和睦的话」请求借道（26–29 节），是西宏自己拒绝；经文又说这符合神的计划。传统上多数读者认为这不是取消人的责任，而是说神使用人自己的顽梗成就他的旨意。",
+        "en": "Verse 30 recalls Pharaoh. The narrative stresses both: Moses first asked peacefully for passage (vv. 26–29), and Sihon himself refused; yet this fits God's plan. Most traditional readers see this as God working through human stubbornness, not erasing responsibility."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「尽都毁灭，没有留下一个」该怎么读？",
+        "en": "How should we read the total destruction in v. 34?"
+      },
+      "answer": {
+        "zh": "34 节用的是「禁绝」（cherem）的语言。这是旧约中最令人不安的主题之一。读者的理解各异：一些人认为是对特定时期、特定城邑的神的审判；一些人认为这是古代战争修辞，范围未必字面理解，因为后来的叙事仍提到这些民族的存在；也有人认为这是以色列的神学诠释，不应当作普遍的道德范例。无论如何，不可作为今日暴力的辩护，新约的教导是爱仇敌。",
+        "en": "Verse 34 uses herem language, among the most disturbing Old Testament themes. Readers vary: some see judgment on particular cities at a particular time; some see conventional ancient war rhetoric not meant literally, since later narratives still mention such peoples; others see it as Israel's theological interpretation, not a universal moral example. In no case is it a warrant for violence today, and the New Testament teaches love of enemies."
+      },
+      "relatedVerses": [
+        33,
+        34,
+        35
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "尊重亲族",
+        "en": "Respecting Kin"
+      },
+      "note": {
+        "zh": "不可与以东争战，要用钱买粮水。",
+        "en": "Do not fight Edom; buy food and water."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "一无所缺",
+        "en": "Lacking Nothing"
+      },
+      "note": {
+        "zh": "四十年的供应是神信实的见证。",
+        "en": "Forty years of provision testifies to God's faithfulness."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15
+      ],
+      "title": {
+        "zh": "三十八年",
+        "en": "Thirty-Eight Years"
+      },
+      "note": {
+        "zh": "那一代的兵丁在旷野中死尽。",
+        "en": "That generation of fighters dies in the wilderness."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25,
+        30,
+        31
+      ],
+      "title": {
+        "zh": "西宏的失败",
+        "en": "Sihon's Defeat"
+      },
+      "note": {
+        "zh": "神把西宏交在以色列手中，名声使万民惊恐。",
+        "en": "God gives Sihon to Israel and sends fear before them."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "脚掌可踏之处",
+      "note": {
+        "zh": "连一脚宽的地也不给，表示以东的土地是神所赐，不可侵占。",
+        "en": "Not even a foot's breadth: Edom's land is God's gift and may not be taken."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "一无所缺",
+      "note": {
+        "zh": "四十年中神一直供应，这句话对照之前的抱怨。",
+        "en": "God's provision for forty years contrasts with the earlier grumbling."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "三十八年",
+      "note": {
+        "zh": "从加低斯到撒烈溪的时间，加上之前的两年约为四十年。",
+        "en": "The time from Kadesh to Zered, plus the earlier two years, totals forty."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "惊恐惧怕",
+      "note": {
+        "zh": "万民听见名声而惧怕，呼应出埃及记 15 章摩西之歌。",
+        "en": "Nations hearing of Israel and fearing echoes the Song of Moses in Exodus 15."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "心中刚硬",
+      "note": {
+        "zh": "与法老的描述相似，神的主权与人的顽梗同时存在。",
+        "en": "Like Pharaoh, divine sovereignty and human stubbornness exist together."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神对别的民族也有他的分配与关怀。承认这一点，会让我们少一点自我中心，多一点对邻舍的尊重。",
+    "en": "God has his own allotments and care for other nations. Accepting this makes us less self-centered and more respectful of neighbors."
+  }
+}

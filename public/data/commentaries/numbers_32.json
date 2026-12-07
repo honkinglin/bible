@@ -1,0 +1,237 @@
+{
+  "bookId": "numbers",
+  "chapter": 32,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 32 章：约旦河东的产业",
+    "en": "Numbers 32: The Inheritance East of the Jordan"
+  },
+  "subtitle": {
+    "zh": "弟兄去打仗，你们竟坐在这里吗？",
+    "en": "Shall your brothers go to war while you sit here?"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "吕便和迦得人牲畜众多，看见雅谢和基列适合放牧，就请求摩西把这地给他们，不要过约旦河（1–5）。摩西严厉地提醒他们，上一代人在加低斯就是这样使以色列人灰心，招致四十年的旷野流浪（6–15）。两支派于是改口：他们愿意带兵器在前面开路，直到所有支派得了产业，只留妇孺在坚固的城里（16–19）。摩西同意，条件是他们必须兑现，否则「你们的罪必追上你们」（20–27）。摩西嘱咐以利亚撒、约书亚和众族长，将此事立为约定，玛拿西半支派也得了基列和巴珊（28–42）。",
+    "en": "The Reubenites and Gadites have huge herds and, seeing Jazer and Gilead as good pasture, ask Moses to give them the land and not take them across the Jordan (1–5). Moses is sharp: this is how the previous generation discouraged Israel at Kadesh and brought forty years of wandering (6–15). The two tribes revise their offer: they will arm and go ahead of Israel until all have inheritances, leaving only women and children in fortified towns (16–19). Moses agrees on condition, warning that \"your sin will find you out\" if they fail (20–27). He charges Eleazar, Joshua and the heads of the tribes with the agreement, and half of Manasseh also receives Gilead and Bashan (28–42)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "摩西为什么起初反应这么强烈？",
+        "en": "Why does Moses react so strongly at first?"
+      },
+      "answer": {
+        "zh": "他看到的是一个熟悉的模式：先祖在加低斯因为恐惧而不进迦南（8–13 节；民数记 13–14 章）。在摩西听来，「不要领我们过约旦河」像是同一种拒绝。他的责问「难道你们的弟兄去打仗，你们竟坐在这里吗」（6 节）强调的是群体责任，而不是土地本身。",
+        "en": "He hears a familiar pattern: the fathers at Kadesh refused to enter Canaan out of fear (vv. 8–13; Numbers 13–14). \"Do not take us across the Jordan\" sounds like the same refusal. His question \"Shall your brothers go to war while you sit here?\" (v. 6) is about shared responsibility, not simply about land."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "两支派的提议为什么被接受？",
+        "en": "Why was the revised proposal accepted?"
+      },
+      "answer": {
+        "zh": "因为他们作出了具体的承诺：带兵器在前面行（17 节），不回家直到别支派也得产业（18 节），并在耶和华面前履行（20–22 节）。摩西强调这是「在耶和华面前」的事，意思是责任并不只对人，而是对神。",
+        "en": "Because they gave concrete commitments: arm and go in front (v. 17), not return home until the others have their inheritance (v. 18), and do this before the LORD (vv. 20–22). Moses frames it as accountability to God, not only to people."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「你们的罪必追上你们」是什么意思？",
+        "en": "What does \"your sin will find you out\" mean?"
+      },
+      "answer": {
+        "zh": "23 节是一个警告而不是咒诅：若他们不履行承诺，后果会自己追上来。这句话常被单独引用，原意是说背约者无法逃避后果。后来约书亚记 22 章也记载这两个半支派信守了承诺，随后在河东筑坛引起误会，也说明他们始终是整体的一部分。",
+        "en": "Verse 23 is a warning, not a curse: if they break the commitment, consequences will overtake them. It is often quoted alone, but originally says covenant-breakers cannot outrun the result. Joshua 22 later shows the two and a half tribes did keep the promise, and the altar they built east of the Jordan caused misunderstanding that shows they remained part of the whole."
+      },
+      "relatedVerses": [
+        23,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "河东的土地算是应许之地吗？",
+        "en": "Is the land east of the Jordan part of the promised land?"
+      },
+      "answer": {
+        "zh": "这里很微妙。民数记 34 章划定的迦南疆界在河西，河东并不在其中；这两个半支派是以特别的方式得到了亚摩利人西宏与巴珊王噩的地（33 节）。后来的圣经叙述也承认河东是以色列住地，但在文化与信仰上较为边缘，例如约书亚记 22 章的祭坛事件。",
+        "en": "This is subtle. The Canaan boundaries in Numbers 34 lie west of the Jordan; the two and a half tribes received the former kingdoms of Sihon and Og (v. 33) by a special arrangement. Later Scripture treats the east as Israelite settlement yet somewhat peripheral, as the altar incident in Joshua 22 hints."
+      },
+      "relatedVerses": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "弟兄的责任",
+        "en": "Responsibility to One's Brothers"
+      },
+      "note": {
+        "zh": "自己安居，却让别人独自打仗，会使整体灰心。",
+        "en": "Settling in comfort while others fight alone drains the whole community."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "愿意先行",
+        "en": "Willingness to Go First"
+      },
+      "note": {
+        "zh": "两支派愿先带兵器行在前头，直到兄弟得业。",
+        "en": "The two tribes offer to go armed ahead of their brothers until all are settled."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        23
+      ],
+      "title": {
+        "zh": "罪必追上你们",
+        "en": "Sin Will Find You"
+      },
+      "note": {
+        "zh": "背弃承诺的后果不能逃避。",
+        "en": "Consequences of broken promises cannot be escaped."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        33,
+        39,
+        40,
+        41,
+        42
+      ],
+      "title": {
+        "zh": "产业的分定",
+        "en": "Distribution of the Land"
+      },
+      "note": {
+        "zh": "摩西把河东之地分给迦得、吕便和玛拿西半支派。",
+        "en": "Moses assigns the eastern land to Gad, Reuben and half of Manasseh."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "牲畜",
+      "note": {
+        "zh": "他们的财富来自牲畜，所以对土地的评判标准是「可牧放」，而非是否在应许范围内。",
+        "en": "Their wealth was in herds, so they judged land by its pasture, not by whether it lay within the promise."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "灰心丧胆",
+      "note": {
+        "zh": "摩西用「灰心」形容上一代的错误，指出不安的情绪会在群体里传染。",
+        "en": "Moses names the earlier failure as discouragement, noting how fear spreads through a community."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "罪人的数目",
+      "note": {
+        "zh": "「增添罪人的数目」说明摩西视他们的态度为旧罪的延续。",
+        "en": "\"Increase of sinful men\" shows Moses sees their attitude as a continuation of the old sin."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "无罪",
+      "note": {
+        "zh": "「向耶和华和以色列才为无罪」意思是在神与人面前都没有亏欠。",
+        "en": "\"Free of obligation to the LORD and to Israel\" means clear before both God and neighbors."
+      }
+    },
+    {
+      "verse": 38,
+      "word": "改了名",
+      "note": {
+        "zh": "尼波和巴力·免的名字含有异教神名，他们另起别名，可见在新地也要面对信仰上的取舍。",
+        "en": "Nebo and Baal-meon carry pagan divine names, and renaming them shows they faced faith choices in the new land."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "好的请求若只顾自己，会被看作逃避；同样的请求若同时愿意承担弟兄的重担，就成了祝福。",
+    "en": "A request that thinks only of oneself looks like evasion; the same request, paired with willingness to carry others' burdens, becomes a blessing."
+  }
+}

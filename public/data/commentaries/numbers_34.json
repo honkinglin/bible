@@ -1,0 +1,235 @@
+{
+  "bookId": "numbers",
+  "chapter": 34,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 34 章：应许之地的疆界与分地的人",
+    "en": "Numbers 34: Boundaries of the Land and the Men to Divide It"
+  },
+  "subtitle": {
+    "zh": "这四围的边界以内，要作你们的地。",
+    "en": "Within these borders the land shall be yours."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "神划定迦南的四境：南界从寻的旷野和盐海南端，经加低斯·巴尼亚，到埃及小河和大海（1–5）；西界是大海（6）；北界从大海划到何珥山、哈马口，直到哈萨·以难（7–9）；东界从示番下到基尼烈湖东边，沿约旦河到盐海（10–12）。摩西提醒河西的九个半支派要拈阄承受，因为两个半支派已在河东得业（13–15）。神任命祭司以利亚撒和约书亚负责分地，并从每个支派选一个首领协助，其中包括犹大的迦勒（16–29）。",
+    "en": "God sets Canaan's borders: south from the Wilderness of Zin and the southern end of the Salt Sea, past Kadesh-barnea to the Brook of Egypt and the sea (1–5); west the Great Sea (6); north from the sea to Mount Hor, Lebo-hamath and Hazar-enan (7–9); east from Shepham to the east of Chinnereth, down the Jordan to the Salt Sea (10–12). Moses reminds Israel that the nine and a half tribes will receive by lot since the two and a half have settled east (13–15). The LORD appoints Eleazar and Joshua to divide the land, with one leader from each tribe, including Caleb for Judah (16–29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这些疆界在今天地图上对应哪里？",
+        "en": "Where do these borders fall on a modern map?"
+      },
+      "answer": {
+        "zh": "许多地名无法确定，所以学者的复原并不一致。大致上，南边靠近西奈北部和内盖夫，西边是地中海，北边在黎巴嫩南部到哈马一带，东边是约旦河和死海。这个范围比以色列历史上多数时期实际控制的要大，只在大卫和所罗门时期接近。",
+        "en": "Many place names are uncertain, so scholarly reconstructions differ. Broadly: south around northern Sinai and the Negev, west the Mediterranean, north from southern Lebanon toward Hamath, east the Jordan and Dead Sea. This is larger than Israel controlled for most of its history, approached only under David and Solomon."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这些疆界和今日的政治有什么关系？",
+        "en": "How does this relate to modern politics?"
+      },
+      "answer": {
+        "zh": "这是个敏感问题。经文是在特定历史时期对古代以色列所作的划定，并非为今日任何国家或团体提供政治蓝图。基督徒内部对旧约土地应许与今日以色列国之间的关系有不同看法（比如字面应验、属灵应验、更新后的地等），本站不作定论，建议读者回到上下文，并带着对所有居民的尊重阅读。",
+        "en": "This is sensitive. The text defines land for ancient Israel at a particular time and is not a political blueprint for any modern state or group. Christians differ on how Old Testament land promises relate to the modern state of Israel (literal, spiritual, renewed-creation readings, and others). This site takes no side; readers should stay in context and read with respect for all who live there."
+      },
+      "relatedVerses": [
+        2,
+        12
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么要用拈阄分地？",
+        "en": "Why divide the land by lot?"
+      },
+      "answer": {
+        "zh": "13 节说这是神吩咐的方式。拈阄在旧约中表示把结果交给神（箴言 16:33），既避免争抢，也让各支派承认地是神所赐，而不是谁凭本事得来。33:54 又补充：人多的多分，人少的少分，所以拈阄决定位置，大小则按人口。",
+        "en": "Verse 13 says this is the LORD's commanded method. Lots in the Old Testament place the outcome with God (Proverbs 16:33), avoiding contention and affirming land as gift. Numbers 33:54 adds that larger tribes get more and smaller less, so the lot decides location while size follows population."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么特别列出每个支派的首领？",
+        "en": "Why list the tribal leaders by name?"
+      },
+      "answer": {
+        "zh": "17–29 节的名单显示分地不是一两个人的事，而是祭司、约书亚和各支派代表共同参与，彼此制衡。其中犹大的代表是迦勒（19 节），他是旷野世代里仅剩的两位见证人之一，也是最早被神应许进入迦南的人之一。",
+        "en": "The list in vv. 17–29 shows division is not the work of one or two men but of priest, Joshua and tribal representatives together, with mutual checks. Judah's representative is Caleb (v. 19), one of only two survivors of the wilderness generation and a man promised entry early."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "这是迦南地",
+        "en": "This Is Canaan"
+      },
+      "note": {
+        "zh": "疆界的划定使应许有了具体的轮廓。",
+        "en": "Boundaries give the promise a concrete shape."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "九个半支派",
+        "en": "Nine and a Half Tribes"
+      },
+      "note": {
+        "zh": "河西的土地由阄决定，河东已经分定。",
+        "en": "The land west is decided by lot; the east is already assigned."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        18
+      ],
+      "title": {
+        "zh": "分地的人",
+        "en": "Those Who Divide"
+      },
+      "note": {
+        "zh": "祭司与约书亚主持，各支派代表协助。",
+        "en": "Priest and Joshua preside, with tribal reps assisting."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "迦勒",
+        "en": "Caleb"
+      },
+      "note": {
+        "zh": "旷野世代里始终忠心的人，现在参与分地。",
+        "en": "The faithful man of the wilderness generation now helps divide the land."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "迦南四境之地",
+      "note": {
+        "zh": "迦南是一个有明确范围的地区，在埃及文献中也称为 Canaan。",
+        "en": "Canaan was a defined region, also attested in Egyptian texts."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "盐海",
+      "note": {
+        "zh": "即今日所称的死海，南端是边界起点。",
+        "en": "The Dead Sea, whose southern end begins the boundary."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "埃及小河",
+      "note": {
+        "zh": "指西奈北部的一条旱溪，常被认为是瓦迪阿里什。",
+        "en": "A seasonal watercourse in northern Sinai, often identified with Wadi el-Arish."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "哈马口",
+      "note": {
+        "zh": "北界的重要标志，位于今黎巴嫩与叙利亚之间的通道。",
+        "en": "A key northern marker at the pass between modern Lebanon and Syria."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "迦勒",
+      "note": {
+        "zh": "「基尼洗人耶孚尼的儿子」，在加低斯与约书亚一同相信神，仍保持了忠心。",
+        "en": "Son of Jephunneh the Kenizzite, who with Joshua trusted God at Kadesh and stayed faithful."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的应许是有具体边界的，信心也需要落在具体的地方、具体的责任上。",
+    "en": "God's promises have concrete borders, and faith has to land in concrete places and responsibilities."
+  }
+}
