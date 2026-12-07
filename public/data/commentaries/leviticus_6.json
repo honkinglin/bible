@@ -1,0 +1,256 @@
+{
+  "bookId": "leviticus",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 6 章：赎愆祭与祭司的条例",
+    "en": "Leviticus 6: Guilt Offering and Priestly Instructions"
+  },
+  "subtitle": {
+    "zh": "坛上的火要常常烧着，不可熄灭。",
+    "en": "The fire on the altar shall be kept burning on it; it shall not go out."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章前七节继续赎愆祭：对邻舍行诡诈、抢夺、欺压、说谎起誓的人，要「如数归还，另外加上五分之一」，并献公绵羊作赎愆祭，就必蒙赦免（1–7）。接着是给祭司的条例。燔祭：放在坛上，从晚上到天亮，坛上的火「要常常烧着，不可熄灭」；祭司要穿细麻布衣服，收灰倒在营外洁净之处（8–13）。素祭：祭司取一把，其余要不带酵地在圣处吃（14–18）。亚伦受膏日的常献素祭，要全烧，不可吃（19–23）。赎罪祭：在宰燔祭牲的地方宰，凡摸祭肉的要成为圣，血弹在衣服上要在圣处洗净，煮祭肉的瓦器要打碎，铜器要擦磨涮净；若血带进会幕，肉就不可吃，要用火焚烧（24–30）。",
+    "en": "The first seven verses continue the guilt offering: whoever deceives a neighbor in a deposit, robs, oppresses, or swears falsely about lost property must \"restore it in full and add a fifth to it,\" and bring a ram as a guilt offering, and he will be forgiven (1–7). Then instructions to the priests. The burnt offering lies on the altar all night until morning, and the fire \"shall be kept burning on it; it shall not go out\"; the priest wears linen and carries the ashes to a clean place outside the camp (8–13). The grain offering: a handful burned, the rest eaten unleavened in a holy place (14–18). Aaron's daily grain offering on the day of his anointing is wholly burned (19–23). The sin offering: killed where the burnt offering is killed; whatever touches the flesh becomes holy; blood on a garment must be washed in a holy place; the clay pot in which it is boiled must be broken, a bronze one scoured and rinsed; if blood is brought into the tent, the flesh is burned (24–30)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "悔改与偿还有什么关系？",
+        "en": "How do repentance and restitution relate?"
+      },
+      "answer": {
+        "zh": "2–5 节列出各种对邻舍的亏负：交付物、交易、抢夺、欺压、拾物说谎、假誓。他要「归还」并「加上五分之一」，才献赎愆祭（6–7）。这说明：对人的亏欠不能只对神认罪，还要对人赔偿。路加福音 19:8 撒该，马太福音 5:23–24 都有类似。注意：「干犯耶和华」（2）说明对邻舍的欺骗，同时是对神的得罪。",
+        "en": "Verses 2–5 list wrongs against a neighbor: entrusted goods, trade, robbery, oppression, lying about found property, false oath. He must \"restore\" it with a fifth added before the guilt offering (6–7). Confession to God is not enough; restitution is owed to people (compare Zacchaeus in Luke 19:8 and Matthew 5:23–24). Note \"a breach of faith against the LORD\" (2): deceiving a neighbor is also offense against God."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "坛上的火为什么不可熄灭？",
+        "en": "Why must the altar fire not go out?"
+      },
+      "answer": {
+        "zh": "9、12–13 节三次说坛上的火要常常烧着，不可熄灭。有几种理解：（1）献祭的持续，每日的燔祭不能中断；（2）神的火最初是神所降下的（利未记 9:24），不可让它熄灭；（3）祭司服事的忠心与持续。后来拿答与亚比户献「凡火」而死（利未记 10:1–2），说明火的来源也要谨慎。基督徒常以此联想「不要消灭圣灵的感动」（帖撒罗尼迦前书 5:19）。",
+        "en": "Verses 9, 12–13 say three times that the altar fire must be kept burning. Readings: (1) continuity of sacrifice, the daily burnt offering uninterrupted; (2) the fire was first sent by God (Leviticus 9:24) and must not die; (3) priestly faithfulness and perseverance. Later Nadab and Abihu died for offering \"unauthorized fire\" (Leviticus 10:1–2), so the source of fire matters. Christians often link it to \"do not quench the Spirit\" (1 Thessalonians 5:19)."
+      },
+      "relatedVerses": [
+        9,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「摸这祭肉的要成为圣」是什么意思？",
+        "en": "What does \"whatever touches the flesh shall become holy\" mean?"
+      },
+      "answer": {
+        "zh": "27 节「凡摸这祭肉的要成为圣」，学者有两种理解：（1）传染性的圣：接触者要小心，进入圣的范围，必须遵守圣的规条；（2）接触到的东西会成为圣物，不再用于平常用途。血弹在衣服上，要在圣处洗净；瓦器吸收了，必须打碎，铜器可以擦洗（28）。这是对「圣」的敬重。",
+        "en": "Verse 27 (\"whatever touches its flesh shall be holy\") is read as: (1) contagious holiness: those in contact must take care, entering the holy sphere and obeying its rules; (2) what touches becomes holy and no longer for common use. Blood on a garment must be washed in a holy place; a clay pot that absorbs it must be broken, a bronze one scoured (28). It teaches reverence for the holy."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "祭司在营外倒灰要换衣服是什么意思？",
+        "en": "Why must the priest change clothes to carry the ashes?"
+      },
+      "answer": {
+        "zh": "10–11 节要祭司穿细麻布衣服收灰，再「脱去这衣服，穿上别的衣服」把灰拿到营外洁净之处。这表示在圣所服事的圣衣不能带到平常的地方。圣与俗的区分，通过衣服表现出来。以西结书 44:19 有类似的规定。",
+        "en": "Verses 10–11 have the priest wear linen to collect ashes, then \"put on other garments\" to carry them outside the camp to a clean place. The holy garments for sanctuary service are not to go into ordinary places. The holy/common distinction is expressed by clothing. Ezekiel 44:19 has a similar rule."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "欺骗邻舍",
+        "en": "Deceiving a neighbor"
+      },
+      "note": {
+        "zh": "偿还加五分之一，再献赎愆祭。",
+        "en": "Restore plus a fifth, then guilt offering."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "常烧的火",
+        "en": "The perpetual fire"
+      },
+      "note": {
+        "zh": "不可熄灭。",
+        "en": "Not to go out."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "素祭的条例",
+        "en": "Grain offering rules"
+      },
+      "note": {
+        "zh": "祭司在圣处吃。",
+        "en": "Eaten by the priests in a holy place."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "title": {
+        "zh": "赎罪祭的条例",
+        "en": "Sin offering rules"
+      },
+      "note": {
+        "zh": "至圣；摸的要成为圣。",
+        "en": "Most holy; what touches becomes holy."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "诡诈",
+      "note": {
+        "zh": "「诡诈」（kachash）是欺骗、否认。",
+        "en": "\"Deceive\" (kachash) is to deny or lie."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "五分之一",
+      "note": {
+        "zh": "「五分之一」是加添的偿还。",
+        "en": "\"A fifth\" is the added restitution."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "条例",
+      "note": {
+        "zh": "「条例」（torah）是指示、律法。",
+        "en": "\"Law\" (torah) is instruction."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "熄灭",
+      "note": {
+        "zh": "「熄灭」（kavah）是熄掉。",
+        "en": "\"Go out\" (kavah) is to be extinguished."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "成为圣",
+      "note": {
+        "zh": "「成为圣」说明与圣物的接触。",
+        "en": "\"Become holy\" speaks of contact with holy things."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你心里的「火」有没有熄灭？今天为了让它不灭，做一件小事：读一段圣经，或写一句感恩的话。",
+    "en": "Has the \"fire\" in your heart gone out? To keep it burning, do one small thing today: read a passage or write a line of thanks."
+  }
+}

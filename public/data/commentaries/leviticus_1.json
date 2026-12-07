@@ -1,0 +1,263 @@
+{
+  "bookId": "leviticus",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 1 章：燔祭",
+    "en": "Leviticus 1: The Burnt Offering"
+  },
+  "subtitle": {
+    "zh": "他要按手在燔祭牲的头上，燔祭便蒙悦纳，为他赎罪。",
+    "en": "He shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "利未记从神在会幕中呼叫摩西开始（1），先讲五种祭中的第一种：燔祭。献祭的人可以从牛、羊或鸟中选择，要没有残疾的公牲畜（2–3）。他要按手在牲畜头上，「燔祭便蒙悦纳，为他赎罪」（4）。他自己宰牲，祭司要奉上血，洒在坛的周围（5）。牲畜被剥皮、切块，祭司把肉块、头和脂油摆在坛上的柴上，脏腑和腿要用水洗，「全烧在坛上」，是献与耶和华为馨香的火祭（6–9）。绵羊或山羊的献法类似（10–13）。穷人可以献斑鸠或雏鸽（14–17）。",
+    "en": "Leviticus begins with the LORD calling Moses from the tent of meeting (1), and turns to the first of the five offerings, the burnt offering. The worshiper may choose from herd, flock or birds, a male without blemish (2–3). He lays his hand on its head, and \"it shall be accepted for him to make atonement for him\" (4). He kills the animal, and the priests present the blood and throw it against the altar (5). The animal is skinned and cut up; the priests arrange the pieces, head and fat on the wood, the entrails and legs washed with water, and the priest burns \"all of it\" on the altar, a food offering, a pleasing aroma to the LORD (6–9). The flock offering is similar (10–13). The poor may offer turtledoves or pigeons (14–17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「按手」是什么意思？",
+        "en": "What does laying on of hands mean?"
+      },
+      "answer": {
+        "zh": "4 节的按手，常见的解释有两种：（1）认同，表示这牲畜代表献祭的人；（2）转移，表示罪或献祭人的身份转到牲畜上。学者对「按手」是否包括罪的转移有不同的看法。在利未记 16:21，大祭司按手在替罪羊头上，承认以色列人的罪，是明显的转移。对燔祭，学者多认为主要是认同与代表。「为他赎罪」说明有代替的意义。",
+        "en": "Two common readings of the hand-laying in verse 4: (1) identification, the animal represents the worshiper; (2) transfer, sin or the person's status passes to the animal. Scholars differ on whether sin is transferred. In Leviticus 16:21 the high priest lays hands on the scapegoat confessing Israel's sins, a clear transfer. For the burnt offering most see mainly identification and representation. \"To make atonement for him\" shows a substitutionary sense."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么燔祭要「全烧」？",
+        "en": "Why is the burnt offering wholly burned?"
+      },
+      "answer": {
+        "zh": "燔祭（olah）的字面意思是「上升」，整只牲畜在坛上烧成烟升到神那里（9）。与其他祭不同，祭司和献祭者都不分享肉，全部归神。它表示完全的奉献与委身，也有赎罪（4）与蒙悦纳（3）的意义。这个祭在每日的早晚都献（出埃及记 29:38–42），是整个献祭制度的基础。",
+        "en": "The burnt offering (olah) literally means \"that which goes up\": the whole animal goes up in smoke to God (9). Unlike other offerings, neither priest nor worshiper shares the meat; all belongs to God. It signifies full dedication, with atonement (4) and acceptance (3). It was offered daily morning and evening (Exodus 29:38–42), the foundation of the whole offering system."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「馨香的火祭」是什么意思？",
+        "en": "What does \"a pleasing aroma\" mean?"
+      },
+      "answer": {
+        "zh": "「馨香」（reach nichoach）字面是「安抚的香气」，是对献祭蒙神悦纳的描述（也见创世记 8:21）。这不是说神需要食物，而是用人能理解的语言表示神接受了奉献。保罗在以弗所书 5:2 说基督「为我们舍了自己，当作馨香的供物与祭物献给神」，用了同样的词。",
+        "en": "\"Pleasing aroma\" (reach nichoach) is literally \"soothing fragrance,\" describing the offering's acceptance by God (also Genesis 8:21). It does not mean God needs food but uses human language to show He accepts the gift. Paul says in Ephesians 5:2 that Christ \"gave himself up for us, a fragrant offering and sacrifice to God,\" using the same terms."
+      },
+      "relatedVerses": [
+        9,
+        13,
+        17
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么穷人可以献鸟？",
+        "en": "Why may the poor offer birds?"
+      },
+      "answer": {
+        "zh": "14–17 节规定穷人可以献斑鸠或雏鸽。这显示神照顾人的经济状况：敬拜的门不对穷人关闭。路加福音 2:24 记载马利亚在洁净礼时献了两只斑鸠或雏鸽，说明耶稣的家庭是贫穷的。",
+        "en": "Verses 14–17 allow the poor to offer turtledoves or pigeons, showing God accommodates economic status: the door of worship is not closed to the poor. Luke 2:24 records Mary offering two turtledoves or pigeons at her purification, showing Jesus' family was poor."
+      },
+      "relatedVerses": [
+        10,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "燔祭在新约中有什么意义？",
+        "en": "What is the burnt offering's significance in the New Testament?"
+      },
+      "answer": {
+        "zh": "新约把基督的献身看作完全的祭。希伯来书 10:5–10 说基督来是要成就神的旨意，一次献上自己的身体，完全了献祭的功用。罗马书 12:1 劝信徒「将身体献上，当作活祭」，也有燔祭「全然奉献」的意味。",
+        "en": "The New Testament sees Christ's self-offering as the complete sacrifice. Hebrews 10:5–10 says Christ came to do God's will, offering His body once for all, fulfilling the offerings' purpose. Romans 12:1 urges believers to present their bodies \"as a living sacrifice,\" carrying the sense of whole dedication."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "耶和华呼叫摩西",
+        "en": "The LORD calls Moses"
+      },
+      "note": {
+        "zh": "从会幕中说话。",
+        "en": "Speaking from the tent."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "按手与赎罪",
+        "en": "Laying on hands and atonement"
+      },
+      "note": {
+        "zh": "代表与代替。",
+        "en": "Representation and substitution."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "全烧在坛上",
+        "en": "All burned on the altar"
+      },
+      "note": {
+        "zh": "馨香的火祭。",
+        "en": "A pleasing aroma."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "羊与鸟",
+        "en": "Sheep and birds"
+      },
+      "note": {
+        "zh": "穷人也能献。",
+        "en": "Even the poor can offer."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "供物",
+      "note": {
+        "zh": "「供物」（qorban）是「奉上去的」。",
+        "en": "\"Offering\" (qorban) means \"that which is brought near.\""
+      }
+    },
+    {
+      "verse": 3,
+      "word": "燔祭",
+      "note": {
+        "zh": "「燔祭」（olah）是「上升」。",
+        "en": "\"Burnt offering\" (olah) means \"that which goes up.\""
+      }
+    },
+    {
+      "verse": 4,
+      "word": "赎罪",
+      "note": {
+        "zh": "「赎罪」（kaphar）是遮盖、赎回。",
+        "en": "\"Atone\" (kaphar) is to cover or ransom."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "馨香",
+      "note": {
+        "zh": "「馨香」（nichoach）是安抚、悦纳。",
+        "en": "\"Pleasing\" (nichoach) is soothing, accepted."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "撕开",
+      "note": {
+        "zh": "「撕开，只是不可撕断」是对鸟的处理方式。",
+        "en": "\"Tear it open without severing\" is how the bird is handled."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你献给神的是什么？今天想一想有没有「全然」交托的事：时间、金钱、关系，还是一个计划。",
+    "en": "What do you offer God? Consider today whether there is something you hand over wholly: time, money, a relationship or a plan."
+  }
+}

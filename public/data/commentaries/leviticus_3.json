@@ -1,0 +1,245 @@
+{
+  "bookId": "leviticus",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 3 章：平安祭",
+    "en": "Leviticus 3: The Peace Offering"
+  },
+  "subtitle": {
+    "zh": "脂油和血都不可吃。",
+    "en": "You shall eat neither fat nor blood."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "第三种祭是平安祭，从牛群或羊群中献，公母皆可，要没有残疾（1、6）。献祭的人要按手在牲畜头上，宰于会幕门口，祭司把血洒在坛的周围（2、8、13）。盖脏的脂油、两个腰子和肝上的网子都要取下，由祭司烧在坛上，是献给耶和华的火祭（3–5、9–11、14–16）。羊则连整肥尾巴也要取下（9）。本章结尾说：「在你们一切的住处，脂油和血都不可吃；这要成为你们世世代代永远的定例」（17）。",
+    "en": "The third offering is the peace offering, from the herd or flock, male or female, without blemish (1, 6). The worshiper lays his hand on its head and kills it at the tent's entrance, and the priests throw the blood against the altar (2, 8, 13). The fat covering the entrails, the two kidneys and the long lobe of the liver are removed and burned by the priests on the altar as a food offering to the LORD (3–5, 9–11, 14–16). For a sheep the fat tail is included (9). The chapter ends: \"It shall be a statute forever throughout your generations, in all your dwelling places, that you eat neither fat nor blood\" (17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "平安祭与其他祭有什么不同？",
+        "en": "How does the peace offering differ?"
+      },
+      "answer": {
+        "zh": "平安祭（shelamim）的特点是献祭者可以分享祭肉：脂油烧给神，胸和右腿归祭司（7:31–34），其余的肉由献祭者和家人在圣地同吃（7:15–21）。所以这是一个与神、与祭司、与人共同的「共享餐」。名称与「平安」（shalom）相关，可能表示和好、完整。祭的原因可以是感恩、还愿或甘心献上（7:11–18）。",
+        "en": "The peace offering (shelamim) lets the worshiper share the meat: fat burned to God, breast and right thigh to the priests (7:31–34), the rest eaten by the offerer and family in a holy place (7:15–21). It is a shared meal with God, priest and people. The name relates to \"peace\" (shalom), suggesting reconciliation and wholeness. Occasions include thanksgiving, vow or freewill (7:11–18)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么脂油要烧给神？",
+        "en": "Why is the fat burned for God?"
+      },
+      "answer": {
+        "zh": "脂油在古代被视为牲畜最好的部分，所以归给神（16 节：「脂油都是耶和华的」）。把最好的献给神，表示敬重。11 节说这是「献给耶和华为食物的火祭」，是用人的语言表示神悦纳。",
+        "en": "Fat was considered the animal's best part, so it belongs to God (verse 16, \"All fat is the LORD's\"). Giving the best shows honor. Verse 11 calls it \"the food of the offering,\" human language for God's acceptance."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        11,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么不可吃血？",
+        "en": "Why is eating blood forbidden?"
+      },
+      "answer": {
+        "zh": "17 节禁止吃脂油与血，是一个世世代代的定例。血代表生命（17:11 说「因为活物的生命是在血中」），所以归给神；这条禁令从诺亚之约起就有（创世记 9:4）。使徒行传 15:20、29 要求外邦信徒「禁戒血」，各时代基督徒对这条的应用不同：有的认为只是当时为了犹太人与外邦人的团契，有的认为仍然有效。",
+        "en": "Verse 17 forbids eating fat and blood as a perpetual statute. Blood represents life (17:11, \"the life of the flesh is in the blood\") and so belongs to God; the ban goes back to the Noahic covenant (Genesis 9:4). Acts 15:20, 29 asks Gentile believers to abstain from blood, and Christians differ on application: some see it as for fellowship between Jews and Gentiles then, others still binding."
+      },
+      "relatedVerses": [
+        17
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么平安祭与「基督」有关联？",
+        "en": "Why is the peace offering linked to Christ?"
+      },
+      "answer": {
+        "zh": "基督徒读者常把平安祭与基督在十字架上带来的「和平」联系起来（以弗所书 2:14–16；歌罗西书 1:20），也与圣餐的共享餐相联。这是后来基督徒的解读，利未记本身强调的是献祭者与神、与人的交通。",
+        "en": "Christian readers often link the peace offering with the peace Christ brings by the cross (Ephesians 2:14–16; Colossians 1:20) and the shared meal of the Lord's Supper. This is a later Christian reading; Leviticus itself stresses fellowship of the offerer with God and people."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "牛的平安祭",
+        "en": "From the herd"
+      },
+      "note": {
+        "zh": "公母皆可，没有残疾。",
+        "en": "Male or female, without blemish."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "羊的平安祭",
+        "en": "From the flock"
+      },
+      "note": {
+        "zh": "包括整肥尾巴。",
+        "en": "Including the fat tail."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        16
+      ],
+      "title": {
+        "zh": "山羊的平安祭",
+        "en": "The goat"
+      },
+      "note": {
+        "zh": "脂油都是耶和华的。",
+        "en": "All fat is the LORD's."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "不可吃脂油与血",
+        "en": "No fat or blood"
+      },
+      "note": {
+        "zh": "世世代代的定例。",
+        "en": "A statute for generations."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "平安祭",
+      "note": {
+        "zh": "「平安祭」（shelamim）与「平安」同字根。",
+        "en": "\"Peace offering\" (shelamim) shares a root with \"peace.\""
+      }
+    },
+    {
+      "verse": 2,
+      "word": "洒",
+      "note": {
+        "zh": "「洒」（zaraq）是向坛四周泼洒。",
+        "en": "\"Throw\" (zaraq) is to dash around the altar."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "网子",
+      "note": {
+        "zh": "「肝上的网子」是肝叶。",
+        "en": "\"Lobe\" of the liver."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "食物",
+      "note": {
+        "zh": "「食物」（lechem）是饼、食物。",
+        "en": "\"Food\" (lechem) is bread or food."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "血",
+      "note": {
+        "zh": "「血」是生命的象征。",
+        "en": "\"Blood\" symbolizes life."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你与神、与人有没有共享的「餐桌」？今天约一个人吃一顿饭，在饭前简单地感谢神。",
+    "en": "Is there a \"table\" you share with God and others? Invite someone for a meal today and thank God briefly before eating."
+  }
+}

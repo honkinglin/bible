@@ -1,0 +1,285 @@
+{
+  "bookId": "leviticus",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 4 章：赎罪祭",
+    "en": "Leviticus 4: The Sin Offering"
+  },
+  "subtitle": {
+    "zh": "为他赎罪，他必蒙赦免。",
+    "en": "The priest shall make atonement for him, and he shall be forgiven."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "第四种祭是赎罪祭，是为「误犯」所献的。分四种人：受膏的祭司，要献没有残疾的公牛犊，血弹七次在幔子前、抹在香坛的四角上，其余倒在燔祭坛脚，脂油烧在坛上，牛的皮肉搬到营外烧了（1–12）；全会众误犯，献公牛，由长老按手（13–21）；官长误犯，献公山羊，血抹在燔祭坛的角上（22–26）；平民误犯，献母山羊或母羊羔（27–35）。每一段都以「祭司要为他赎罪，他必蒙赦免」作结（20、26、31、35）。",
+    "en": "The fourth offering is the sin offering, for unintentional sin, for four kinds of persons: the anointed priest offers a bull without blemish, its blood sprinkled seven times before the veil and put on the horns of the altar of incense, the rest poured at the base of the altar of burnt offering, the fat burned, and the rest of the bull burned outside the camp (1–12); the whole congregation sinning unintentionally offers a bull, the elders laying hands (13–21); a ruler offers a male goat, the blood put on the horns of the altar of burnt offering (22–26); an ordinary person offers a female goat or lamb (27–35). Each section ends, \"the priest shall make atonement for him, and he shall be forgiven\" (20, 26, 31, 35)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「误犯」是什么意思？",
+        "en": "What does \"unintentionally\" mean?"
+      },
+      "answer": {
+        "zh": "「误犯」（shegagah）指无意中犯的罪，也指不是故意地违背神吩咐的事。民数记 15:27–31 把它与「故意」（直译「高举手」）的罪相对：故意的罪没有赎罪祭，要被剪除。学者对「误犯」与「故意」的界限有不同看法：有人认为包括因疏忽、软弱，有人认为严格指无知。这个祭说明：即使不是故意，罪仍是罪，需要处理。",
+        "en": "\"Unintentionally\" (shegagah) means sin done inadvertently, not deliberately violating God's commands. Numbers 15:27–31 contrasts it with sin \"with a high hand\": defiant sin has no sin offering and one is cut off. Scholars differ on the boundary between unintentional and deliberate, some including negligence and weakness, others strictly ignorance. The offering shows that even unintentional sin is still sin needing treatment."
+      },
+      "relatedVerses": [
+        2,
+        13,
+        22,
+        27
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么不同身份的人献不同的祭？",
+        "en": "Why different offerings for different people?"
+      },
+      "answer": {
+        "zh": "祭司和全会众犯罪，影响最大，要献公牛，血带进圣所；官长献公山羊；平民献母山羊或母羊羔，血抹在燔祭坛的角上。这说明：罪的影响与责任随身份而不同，领袖的罪更重，因为影响更多人。血带进圣所多深，表示污秽到达的范围。",
+        "en": "The priest's or whole congregation's sin has the widest effect, requiring a bull with blood brought into the sanctuary; a ruler offers a male goat; an ordinary person a female goat or lamb with blood on the altar of burnt offering. Sin's effect and responsibility vary with status; leaders' sins weigh more because they affect more. How deep the blood goes shows how far defilement reaches."
+      },
+      "relatedVerses": [
+        3,
+        13,
+        14,
+        22,
+        23,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么把牲畜搬到营外烧？",
+        "en": "Why burn the animal outside the camp?"
+      },
+      "answer": {
+        "zh": "12、21 节说赎罪祭牲的皮肉要搬到营外洁净之地烧了。这表示罪的污秽被除去，带出营外。希伯来书 13:11–12 说「耶稣……也在城门外受苦」，把这个场景与基督受死联系起来。这是新约的解读。",
+        "en": "Verses 12 and 21 say the rest of the sin offering is burned outside the camp in a clean place, showing sin's defilement removed and carried out. Hebrews 13:11–12 says \"Jesus also suffered outside the gate,\" linking the scene to Christ's death, the New Testament's reading."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "血抹在角上有什么意义？",
+        "en": "What does blood on the horns mean?"
+      },
+      "answer": {
+        "zh": "血抹在香坛的角上（7）或燔祭坛的角上（25、30、34），表示罪的污秽已经达到并污染了这个地方，需要血来洁净。这与利未记 16 章赎罪日洁净圣所的做法相联。学者对此有「污染圣所」一说：罪不只污染人，也污染神的居所。",
+        "en": "Blood on the horns of the incense altar (7) or burnt-offering altar (25, 30, 34) shows sin's defilement has reached and polluted the place, needing blood to cleanse it. It ties to the Day of Atonement cleansing of the sanctuary in Leviticus 16. Scholars speak of the \"pollution of the sanctuary\": sin defiles not only people but God's dwelling."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        25,
+        30,
+        34
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「蒙赦免」说明了什么？",
+        "en": "What does \"forgiven\" show?"
+      },
+      "answer": {
+        "zh": "每一段结尾的「他必蒙赦免」（20、26、31、35），说明赎罪祭的目的是使人得赦免。赎罪不是靠人的功劳，而是靠神所设立的办法。希伯来书 9:22 说「若不流血，罪就不得赦免」，10:4 又说公牛和山羊的血不能除罪，指向基督的一次献祭。",
+        "en": "The refrain \"he shall be forgiven\" (20, 26, 31, 35) shows the sin offering's purpose is forgiveness. It does not come by merit but by God's appointed means. Hebrews 9:22 says \"without the shedding of blood there is no forgiveness,\" and 10:4 says the blood of bulls and goats cannot take away sins, pointing to Christ's once-for-all offering."
+      },
+      "relatedVerses": [
+        20,
+        26,
+        31,
+        35
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "祭司的罪",
+        "en": "The priest's sin"
+      },
+      "note": {
+        "zh": "公牛，血带进圣所。",
+        "en": "A bull, blood into the sanctuary."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "会众的罪",
+        "en": "The congregation's sin"
+      },
+      "note": {
+        "zh": "长老按手。",
+        "en": "Elders lay on hands."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "官长的罪",
+        "en": "The ruler's sin"
+      },
+      "note": {
+        "zh": "公山羊。",
+        "en": "A male goat."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "title": {
+        "zh": "平民的罪",
+        "en": "The common person's sin"
+      },
+      "note": {
+        "zh": "母山羊或母羊羔，他必蒙赦免。",
+        "en": "A female goat or lamb; he will be forgiven."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "误犯",
+      "note": {
+        "zh": "「误犯」（shegagah）是无意地犯。",
+        "en": "\"Unintentionally\" (shegagah) is inadvertent."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "受膏的祭司",
+      "note": {
+        "zh": "「受膏的祭司」指大祭司。",
+        "en": "\"Anointed priest\" means the high priest."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "弹七次",
+      "note": {
+        "zh": "「七次」是完全的数字。",
+        "en": "\"Seven times\" is the number of completeness."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "营外",
+      "note": {
+        "zh": "「营外」（michutz lamachaneh）是洁净之地。",
+        "en": "\"Outside the camp\" is a clean place."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "赎罪",
+      "note": {
+        "zh": "「赎罪」（kaphar）是遮盖、赎回。",
+        "en": "\"Atone\" (kaphar) is to cover or ransom."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你是否也有「不知不觉」犯的罪？今天求神光照，指出你没有留意的一件事。",
+    "en": "Do you have sins committed without noticing? Ask God today to show you one thing you have overlooked."
+  }
+}

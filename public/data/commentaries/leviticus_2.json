@@ -1,0 +1,243 @@
+{
+  "bookId": "leviticus",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 2 章：素祭",
+    "en": "Leviticus 2: The Grain Offering"
+  },
+  "subtitle": {
+    "zh": "你们一切的供物都要配盐而献。",
+    "en": "With all your offerings you shall offer salt."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "第二种祭是素祭，用细面浇上油，加上乳香，带到祭司那里；祭司取出一把作为「纪念」烧在坛上，所剩的归祭司，是至圣的（1–3）。素祭可以是炉中烤的饼、铁鏊上做的、煎盘中做的，都要无酵、调油（4–10）。「凡献给耶和华的素祭都不可有酵」，也不可烧酵和蜜当作火祭（11–12）。「一切的供物都要配盐而献」，不可缺了「你神立约的盐」（13）。献初熟之物，要献烘了的禾穗子，抹上油，加上乳香（14–16）。",
+    "en": "The second offering is the grain offering of fine flour with oil and frankincense, brought to the priests; a handful with the oil and all the frankincense is burned as a memorial portion on the altar, and the rest is for the priests, a most holy portion (1–3). It may be baked in an oven, cooked on a griddle or in a pan, always unleavened and mixed with oil (4–10). \"No grain offering that you bring to the LORD shall be made with leaven,\" nor any leaven or honey burned as a food offering (11–12). \"You shall season all your grain offerings with salt; you shall not let the salt of the covenant with your God be missing\" (13). A firstfruits offering is of crushed new grain roasted with oil and frankincense (14–16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么素祭不可有酵和蜜？",
+        "en": "Why no leaven or honey?"
+      },
+      "answer": {
+        "zh": "11 节禁止在素祭中加酵和蜜。酵（发酵）在圣经里常象征腐败或罪（出埃及记 12:15；哥林多前书 5:6–8），蜜可能是因为容易发酵，或与迦南的宗教仪式有关。学者对禁蜜的原因没有定论。但初熟之物可以献有酵的饼（23:17），可见是与烧在坛上有关的规定。",
+        "en": "Verse 11 forbids leaven and honey in grain offerings. Leaven often symbolizes corruption or sin (Exodus 12:15; 1 Corinthians 5:6–8); honey may be banned because it ferments, or because of Canaanite rites. Scholars have no consensus on the honey ban. Yet leavened bread is allowed in the firstfruits offering (23:17), so the rule concerns what is burned on the altar."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「立约的盐」是什么意思？",
+        "en": "What is \"the salt of the covenant\"?"
+      },
+      "answer": {
+        "zh": "13 节说供物要配盐，不可缺了「立约的盐」。盐在古代近东用于防腐，象征持久与不变。「盐约」（民数记 18:19；历代志下 13:5）表示永久的约。这使每一次献祭提醒百姓：他们与神的关系是持久的约，不是临时的交易。耶稣说「你们要有盐在心里」（马可福音 9:50）。",
+        "en": "Verse 13 says each offering is salted, not lacking \"the salt of the covenant.\" Salt preserved food in the ancient Near East, symbolizing permanence. A \"covenant of salt\" (Numbers 18:19; 2 Chronicles 13:5) means a lasting covenant. Each offering reminds that their relationship with God is an enduring covenant, not a temporary transaction. Jesus says, \"Have salt in yourselves\" (Mark 9:50)."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "素祭与燔祭有什么不同？",
+        "en": "How does the grain offering differ from the burnt offering?"
+      },
+      "answer": {
+        "zh": "素祭（minchah）是谷物的供物，没有流血。它表示对神的感恩与献上劳动的成果，是对神作为供应者的回应。素祭常与燔祭一同献上（民数记 15:1–10）。要点是：人的劳力成果、日用的粮食，也是奉献的内容。",
+        "en": "The grain offering (minchah) is of cereal, without blood. It expresses thanksgiving and offering the fruit of labor, a response to God as provider. It is often offered with the burnt offering (Numbers 15:1–10). The point: the fruit of human labor and daily bread are also part of dedication."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「纪念」是什么意思？",
+        "en": "What is the \"memorial portion\"?"
+      },
+      "answer": {
+        "zh": "2、9、16 节说祭司取一把烧在坛上作「纪念」（azkarah），是代表整个供物的一部分，使献祭的人被神记念。「记念」在圣经里不是神忘记，而是神要采取行动。使徒行传 10:4 称哥尼流的祷告和周济「达到神面前，已蒙记念」。",
+        "en": "Verses 2, 9, 16 say the priest burns a handful as a \"memorial portion\" (azkarah), representing the whole offering, so that the offerer is remembered before God. In Scripture \"remember\" does not mean God forgot but that He acts. Acts 10:4 says Cornelius's prayers and alms \"have ascended as a memorial before God.\""
+      },
+      "relatedVerses": [
+        2,
+        9,
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "细面、油、乳香",
+        "en": "Flour, oil, frankincense"
+      },
+      "note": {
+        "zh": "祭司取一把作纪念。",
+        "en": "The priest takes a handful as memorial."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "各样做法",
+        "en": "Ways of preparation"
+      },
+      "note": {
+        "zh": "烤、鏊、煎盘。",
+        "en": "Oven, griddle, pan."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "不可有酵和蜜",
+        "en": "No leaven or honey"
+      },
+      "note": {
+        "zh": "酵与蜜不可烧在坛上。",
+        "en": "Not burned on the altar."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "盐与初熟之物",
+        "en": "Salt and firstfruits"
+      },
+      "note": {
+        "zh": "立约的盐。",
+        "en": "The salt of the covenant."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "素祭",
+      "note": {
+        "zh": "「素祭」（minchah）是礼物。",
+        "en": "\"Grain offering\" (minchah) is a gift."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "纪念",
+      "note": {
+        "zh": "「纪念」（azkarah）是被记念的部分。",
+        "en": "\"Memorial portion\" (azkarah) is the portion remembered."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "酵",
+      "note": {
+        "zh": "「酵」（se'or）是发酵的物。",
+        "en": "\"Leaven\" (se'or) is fermenting dough."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "盐",
+      "note": {
+        "zh": "「盐」是持久之约的象征。",
+        "en": "\"Salt\" symbolizes an enduring covenant."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "初熟",
+      "note": {
+        "zh": "「初熟」（bikkurim）是最先的收成。",
+        "en": "\"Firstfruits\" (bikkurim) are the first harvest."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你每天的工作成果，有没有「献」给神过？今天把一份日常的工作，在心中说一句：「这是献给你的。」",
+    "en": "Have you ever offered your daily work product to God? Today say inwardly over one ordinary task, \"This is for You.\""
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "bookId": "leviticus",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 5 章：赎愆祭与力所能及的献祭",
+    "en": "Leviticus 5: Guilt Offering and Provision for the Poor"
+  },
+  "subtitle": {
+    "zh": "他的力量若不够，就要带两只斑鸠或雏鸽。",
+    "en": "If he cannot afford a lamb, he shall bring two turtledoves or pigeons."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章先列出几种需要献赎罪祭的罪：听见发誓的声音却不作证（1）；摸了不洁的物而不知道（2–3）；冒失发誓（4）。一知道了就要「承认所犯的罪」，把母羊或山羊献为赎罪祭（5–6）。力量不够的，可以献两只斑鸠或雏鸽，一只作赎罪祭，一只作燔祭（7–10）；更穷的，可以献细面伊法十分之一，不加油和乳香（11–13）。接着是赎愆祭：误犯耶和华圣物的，要献没有残疾的公绵羊，并偿还，另外加五分之一给祭司（14–16）；不知道而犯了不可行的事，也要献公绵羊赎愆（17–19）。",
+    "en": "The chapter lists sins needing a sin offering: hearing a public charge to testify and not speaking (1); touching unclean things unaware (2–3); rash oaths (4). When he realizes, he must \"confess the sin\" and bring a ewe or goat as a sin offering (5–6). If he cannot afford a lamb, two turtledoves or pigeons, one for a sin offering and one for a burnt offering (7–10); if still poorer, a tenth of an ephah of fine flour without oil or frankincense (11–13). Then the guilt offering: for unintentional sin in the LORD's holy things, a ram without blemish and restitution plus a fifth to the priest (14–16); if he sins without knowing, a ram as a guilt offering (17–19)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "赎罪祭与赎愆祭有什么区别？",
+        "en": "How do sin and guilt offerings differ?"
+      },
+      "answer": {
+        "zh": "二者的区别学者有不同看法。大致上：赎罪祭（chatta't）处理的是罪的污秽与对神的得罪；赎愆祭（asham）则与「亏欠」有关，需要偿还（16；6:4–5）。赎愆祭常包括赔偿，使被亏负的人得到补偿。学者对两者的界线有讨论，有些情形（如 5:6–7）同时提到。",
+        "en": "Scholars differ on the distinction. Broadly, the sin offering (chatta't) deals with sin's defilement and offense against God, while the guilt offering (asham) relates to \"debt\" and requires restitution (16; 6:4–5). The guilt offering often involves compensation so the wronged party is repaid. Scholars debate the boundary, and some cases (e.g. 5:6–7) mention both."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「承认所犯的罪」是什么意思？",
+        "en": "What does \"confess the sin\" mean?"
+      },
+      "answer": {
+        "zh": "5 节要求献祭前先「承认」（hitvaddah）。这是旧约里认罪的重要环节：祭不是机械的，需要口头的认罪。民数记 5:7 与利未记 16:21 也有类似。后来诗篇 32:5 与约翰一书 1:9 把认罪与赦免联系起来。",
+        "en": "Verse 5 requires confession (hitvaddah) before the offering, a key element: sacrifice is not mechanical but requires verbal confession. Numbers 5:7 and Leviticus 16:21 are similar. Later Psalm 32:5 and 1 John 1:9 link confession with forgiveness."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么按人的力量分等级？",
+        "en": "Why graded by ability?"
+      },
+      "answer": {
+        "zh": "6–13 节依次是羊、鸟、细面，按人的经济能力而定。这是神对穷人的体恤：赦免的门对所有人敞开。注意：细面的赎罪祭「不可加上油，也不可加上乳香」（11），因为这是赎罪祭，不是素祭。希伯来书 9:22 说「若不流血，罪就不得赦免」，但这里最贫穷者用面粉，学者对此有不同的解释：有人认为面粉也代表一个例外，也有人认为这是在特殊的缓和。",
+        "en": "Verses 6–13 move from sheep to birds to flour by means, God's care for the poor: forgiveness is open to all. Note the flour sin offering has no oil or frankincense (11), since it is a sin offering, not a grain offering. Hebrews 9:22 says \"without the shedding of blood there is no forgiveness,\" yet here the poorest bring flour; scholars explain it as a concession or exception."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么要加五分之一？",
+        "en": "Why add a fifth?"
+      },
+      "answer": {
+        "zh": "16 节说因误犯圣物而偿还时，「另外加五分之一」给祭司。这是惩罚性的偿还，也在 6:5 重复。路加福音 19:8 撒该说「我若讹诈了谁，就还他四倍」，是比这个更高的偿还。赔偿加上五分之一，使得犯罪的人不能从中得益。",
+        "en": "Verse 16 says restitution for unwittingly violating a holy thing adds a fifth, given to the priest, a penal element repeated in 6:5. Zacchaeus' \"fourfold\" (Luke 19:8) goes beyond it. Adding a fifth ensures the offender gains nothing."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「听见发誓的声音」是什么意思？",
+        "en": "What is \"hearing a public adjuration\"?"
+      },
+      "answer": {
+        "zh": "1 节的「发誓的声音」指审判官公开要求知情者作证的召唤，并用诅咒约束。知情而不作证，就是罪。这是旧约对见证人责任的规定，与箴言 29:24 类似。这提醒我们：不说话也可以是罪（雅各书 4:17）。",
+        "en": "The \"adjuration\" of verse 1 is a public summons, with a curse, for witnesses to testify. One who knows and does not speak sins. It is the Old Testament's rule on a witness's duty, similar to Proverbs 29:24. It reminds that silence can be sin (James 4:17)."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "几种误犯",
+        "en": "Several unwitting sins"
+      },
+      "note": {
+        "zh": "不作证、不洁、冒失发誓。",
+        "en": "Withholding testimony, uncleanness, rash oaths."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "承认所犯的罪",
+        "en": "Confession"
+      },
+      "note": {
+        "zh": "认罪是献祭的一部分。",
+        "en": "Confession is part of the offering."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "因力量所及",
+        "en": "According to ability"
+      },
+      "note": {
+        "zh": "羊、鸟、细面。",
+        "en": "Sheep, birds, flour."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "赎愆祭与偿还",
+        "en": "Guilt offering and restitution"
+      },
+      "note": {
+        "zh": "另加五分之一。",
+        "en": "Plus a fifth."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "罪孽",
+      "note": {
+        "zh": "「担当罪孽」（nasa avon）是承担后果。",
+        "en": "\"Bear iniquity\" (nasa avon) is to bear consequences."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "承认",
+      "note": {
+        "zh": "「承认」（hitvaddah）是公开认罪。",
+        "en": "\"Confess\" (hitvaddah) is to acknowledge openly."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "力量",
+      "note": {
+        "zh": "「力量」指经济能力。",
+        "en": "\"Means\" refers to financial ability."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "赎愆祭",
+      "note": {
+        "zh": "「赎愆祭」（asham）与亏欠相关。",
+        "en": "\"Guilt offering\" (asham) relates to debt."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "五分之一",
+      "note": {
+        "zh": "「五分之一」是惩罚性的赔偿。",
+        "en": "\"A fifth\" is the penal addition."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你有没有该「偿还」的亏欠？今天想一件你亏欠的事或人，计划一次偿还或道歉。",
+    "en": "Is there a debt you ought to repay? Think of one thing or person you owe and plan a repayment or apology today."
+  }
+}
