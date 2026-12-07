@@ -1,0 +1,223 @@
+{
+  "bookId": "psalms",
+  "chapter": 84,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 84 篇：你的居所何等可爱",
+    "en": "Psalm 84: How Lovely Is Your Dwelling Place"
+  },
+  "subtitle": {
+    "zh": "在你的院宇住一日，胜似在别处住千日。",
+    "en": "A day in Your courts is better than a thousand elsewhere."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这是一首朝圣者的诗，属于可拉后裔。他羡慕渴想耶和华的院宇，连麻雀和燕子都能在祭坛旁找到窝，何况住在殿中的人。接着诗人描写朝圣的路：这些人心中想往锡安大道，经过「流泪谷」，叫这谷变为泉源之地，力上加力，终于到锡安朝见神。他祷告：神啊，你是我们的盾牌，求你垂顾你的受膏者。结尾的名句是：在你的院宇住一日，胜似在别处住千日；宁可在我神殿中看门，不愿住在恶人的帐棚里。",
+    "en": "A pilgrim's psalm by the sons of Korah. He longs for the courts of the LORD; even the sparrow and swallow find a nest near the altar, so how blessed are those who dwell in His house. He then paints the road: those whose hearts are set on pilgrimage pass through the Valley of Baca and make it a spring; they go from strength to strength till each appears before God in Zion. He prays: O God our shield, look on the face of Your anointed. The famous close: a day in Your courts is better than a thousand elsewhere; I would rather be a doorkeeper in the house of my God than dwell in the tents of the wicked."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「流泪谷」是哪里？",
+        "en": "Where is the \"Valley of Baca\"?"
+      },
+      "answer": {
+        "zh": "「巴迦」（baka）在希伯来文里和「哭泣」音近，所以和合本译作「流泪谷」。有人认为这是一个真实的地方，也可能是干旱之地的比喻。无论如何，意思是：朝圣者走过艰难之地，神使它变为泉源。第 6 节的「秋雨」也是应许的标志。",
+        "en": "\"Baca\" sounds like the Hebrew for weeping, hence \"Valley of Weeping.\" Some think it was a real dry valley; others take it as a metaphor. Either way, the pilgrims pass through hard country and God makes it a spring, with autumn rains as a sign of blessing."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "麻雀和燕子为什么出现在诗里？",
+        "en": "Why sparrows and swallows?"
+      },
+      "answer": {
+        "zh": "这是一个温柔的比较：最小的鸟都有地方在神的祭坛旁安家，诗人却不得靠近。这幅画面也说明圣殿是一个安全、接纳的地方。耶稣在马太福音 10:29–31 也用麻雀说明神的看顾。",
+        "en": "A tender comparison: even the smallest birds find a home near God's altar while the psalmist cannot yet approach. It shows the temple as a place of safety and welcome. Jesus uses sparrows similarly in Matthew 10:29–31 to show God's care."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「力上加力」是什么意思？",
+        "en": "What does \"from strength to strength\" mean?"
+      },
+      "answer": {
+        "zh": "原文可以指走路时不断得力，朝圣的路越走越有力量，不是越走越累。这是一个奇妙的矛盾：疲劳的旅人靠神得力。有的译本理解为「从一个营地走到另一个营地」。两种说法都说明朝圣是一步一步靠神。",
+        "en": "The Hebrew may mean pilgrims gain strength as they go, not lose it, a wonderful paradox of tired travelers strengthened by God. Some translations read it as going from stage to stage. Both stress that pilgrimage is made step by step in reliance on God."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「受膏者」是谁？",
+        "en": "Who is the \"anointed one\" in verse 9?"
+      },
+      "answer": {
+        "zh": "在这里通常指当时的王，因为诗人为他求神的保护。基督徒读者也可能在更大的意义上想到弥赛亚（「受膏者」就是「弥赛亚」一词的意思），不过诗里的直接对象是犹大的王。",
+        "en": "Here it usually means the reigning king, for whom the psalmist asks God's protection. Christian readers may also think in a wider sense of the Messiah (\"anointed\" is what \"Messiah\" means), but the immediate figure is Judah's king."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "看门的为什么比住恶人帐棚还好？",
+        "en": "Why is a doorkeeper better than living with the wicked?"
+      },
+      "answer": {
+        "zh": "看门是最卑微的职分，诗人说宁可站在门口，也不愿在恶人的帐棚里享受。这说明他看重的不是地位，而是与神靠近。第 11 节说神是日头和盾牌：日头给光和温暖，盾牌给保护。",
+        "en": "A doorkeeper held a humble post, yet the psalmist would rather stand at the threshold than enjoy comfort in the tents of the wicked. What he values is nearness to God, not status. Verse 11 calls God sun and shield: sun gives light and warmth, shield gives protection."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "羡慕渴想",
+        "en": "Longing"
+      },
+      "note": {
+        "zh": "全人的渴望：心肠和肉体都向永生神呼吁。",
+        "en": "A whole-person longing: heart and flesh cry out to the living God."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "朝圣路上",
+        "en": "On the pilgrim road"
+      },
+      "note": {
+        "zh": "心里有锡安大道的人，也能把流泪谷变成泉源。",
+        "en": "Those whose hearts are set on the road make even the valley of tears a spring."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11
+      ],
+      "title": {
+        "zh": "一日胜千日",
+        "en": "A day better than a thousand"
+      },
+      "note": {
+        "zh": "与神同在的价值超过一切。",
+        "en": "Being with God outweighs everything else."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "万军之耶和华",
+      "note": {
+        "zh": "「万军」指天上与地上的一切势力，神是最高统帅。",
+        "en": "\"LORD of Hosts\" means God commands every power in heaven and earth."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "永生神",
+      "note": {
+        "zh": "「永生神」表明神不像偶像，是活的。",
+        "en": "\"Living God\" contrasts Him with lifeless idols."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "泉源之地",
+      "note": {
+        "zh": "泉源代表神在困难中的供应。",
+        "en": "\"A place of springs\" stands for God's provision in hardship."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "盾牌",
+      "note": {
+        "zh": "盾牌是保护的象征，也见创世记 15:1。",
+        "en": "The shield is a symbol of protection, as in Genesis 15:1."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "日头",
+      "note": {
+        "zh": "「日头」是少见的比喻，把神比作光和生命的来源。",
+        "en": "\"Sun\" is a rare metaphor, picturing God as the source of light and life."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你的朝圣路上有没有「流泪谷」？不妨想想：有没有过一个当时很苦、后来却变成泉源的经历？",
+    "en": "Is there a \"valley of weeping\" on your road? Think of a hard season that later became a spring."
+  }
+}

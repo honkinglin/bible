@@ -1,0 +1,228 @@
+{
+  "bookId": "psalms",
+  "chapter": 85,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 85 篇：慈爱和诚实彼此相遇",
+    "en": "Psalm 85: Love and Truth Meet"
+  },
+  "subtitle": {
+    "zh": "慈爱和诚实彼此相遇；公义和平安彼此相亲。",
+    "en": "Mercy and truth have met; righteousness and peace have kissed."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这首诗由三段组成：回顾、祈求、盼望。诗人先回忆神曾经向这地施恩，救回被掳的雅各，赦免罪孽，收转怒气（1–3）。可是现实还没有完全恢复，所以他求：神啊，求你使我们回转，要发怒到永远吗？（4–7）。然后诗人安静下来说：我要听神所说的话，神应许将平安赐给他的圣民，他们却不可再转去妄行（8）。最后一段是动人的盼望画面：慈爱和诚实彼此相遇，公义和平安彼此相亲，诚实从地而生，公义从天而现，地也要多出土产。",
+    "en": "The psalm has three movements: remember, ask, hope. The psalmist recalls that God showed favor to the land, restored Jacob's fortunes, forgave iniquity and turned back His anger (1–3). The present is not fully restored, so he prays: restore us, will You be angry forever? (4–7). He then goes quiet: I will listen to what God the LORD says; He promises peace to His saints, but let them not return to folly (8). The last part is a moving picture of hope: mercy and truth meet, righteousness and peace kiss, truth springs from the earth and righteousness looks down from heaven, and the land yields its harvest."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「救回被掳的雅各」指哪一次？",
+        "en": "Which restoration does \"restored the fortunes of Jacob\" mean?"
+      },
+      "answer": {
+        "zh": "许多解经家认为这与被掳巴比伦回归（公元前 538 年）有关，因为后面的祈求像是回归后的处境，土地仍需复兴。也有人认为是泛指神多次拯救。原文可以译作「使雅各的命运转回」，不一定专指被掳。",
+        "en": "Many interpreters link it to the return from Babylonian exile (538 BC) because the prayer that follows sounds like the post-return situation, with the land still needing renewal. Others read it as God's repeated rescues. The Hebrew can mean \"restored the fortunes of Jacob,\" not necessarily exile only."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么已经回来了，还要求神使他们回转？",
+        "en": "Why pray \"restore us\" after restoration?"
+      },
+      "answer": {
+        "zh": "诗人看到恩典已经开始，但是完全的复兴还没有。这是一种「已经、还没有」的信仰处境：感谢神已经做的，同时求神完成。以斯拉记和尼希米记里，回归的人也面对艰难，说明这很真实。",
+        "en": "The psalmist sees grace begun but not complete. It is an \"already, not yet\" faith: thanking God for what He has done while asking Him to finish. Ezra and Nehemiah show returned exiles also facing hardship, so this is realistic."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 10 节的「相遇」「相亲」是什么意思？",
+        "en": "What do \"meet\" and \"kiss\" in verse 10 mean?"
+      },
+      "answer": {
+        "zh": "诗人把四种美德写成人格化的朋友：慈爱（hesed）、诚实（emet，信实）、公义、平安（shalom）。它们在神的作为中不再冲突，而是彼此相遇、相亲。基督徒读者常说这在十字架上有最深的成全：神的公义与慈爱同时显明（罗马书 3:25–26）。这是教会传统中常见的联想，诗的原意首先是对神拯救以色列的盼望。",
+        "en": "The psalmist personifies four virtues as friends: mercy (hesed), truth or faithfulness (emet), righteousness and peace (shalom). In God's work they no longer clash but meet and embrace. Christian readers often see the deepest fulfillment at the cross, where God's justice and mercy are shown together (Romans 3:25–26). That is a common reading in the church; the psalm's original sense is first hope for God's saving of Israel."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「诚实从地而生，公义从天而现」是什么意思？",
+        "en": "What do \"truth springs from the earth, righteousness looks down from heaven\" mean?"
+      },
+      "answer": {
+        "zh": "这是一幅天地合作的图画：地上的人回应神的信实，天上的神降下公义。这里没有说人靠自己生出公义，因为接着说「耶和华必将好处赐给我们」（第 12 节）。",
+        "en": "A picture of heaven and earth cooperating: people on earth answer with faithfulness while God sends righteousness from heaven. It does not say humans produce righteousness alone, since verse 12 continues, \"the LORD will give what is good.\""
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "诗人为什么说「我要听神所说的话」？",
+        "en": "Why \"I will listen to what God says\"?"
+      },
+      "answer": {
+        "zh": "诗人在祈求之后选择安静倾听。接下来的话是神的应许，也带着提醒：「他们却不可再转去妄行」。平安不是靠自己努力，而是需要听从。",
+        "en": "After praying, the psalmist chooses to listen. What he hears is promise with a warning: \"let them not turn back to folly.\" Peace is not self-made but requires obedience."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "回顾恩典",
+        "en": "Recalling grace"
+      },
+      "note": {
+        "zh": "赦免与收转怒气，是诗人信心的根据。",
+        "en": "Forgiveness and turned-back anger are the ground of his faith."
+      },
+      "badge": {
+        "zh": "历史回顾",
+        "en": "History"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "求，也听",
+        "en": "Ask, and listen"
+      },
+      "note": {
+        "zh": "诗人既大胆祈求，也愿意安静倾听。",
+        "en": "He both asks boldly and listens quietly."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "盼望的图画",
+        "en": "A picture of hope"
+      },
+      "note": {
+        "zh": "慈爱、诚实、公义、平安相亲，是整个圣经盼望的缩影。",
+        "en": "Mercy, truth, righteousness and peace embracing summarize the Bible's hope."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "遮盖",
+      "note": {
+        "zh": "「遮盖」是赦免的形象，见诗篇 32:1。",
+        "en": "\"Covered\" is an image of forgiveness (Psalm 32:1)."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "回转",
+      "note": {
+        "zh": "「回转」既是求神使我们转回，也是承认我们需要转回。",
+        "en": "\"Restore\" is both a plea for God to turn us and an admission that we need to turn."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "平安",
+      "note": {
+        "zh": "「平安」（shalom）是完整、圆满的福祉，不只是没有战争。",
+        "en": "\"Peace\" (shalom) is wholeness and well-being, not just the absence of war."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "慈爱",
+      "note": {
+        "zh": "「慈爱」（hesed）是立约的爱，「诚实」（emet）是信实。",
+        "en": "\"Mercy\" (hesed) is covenant love; \"truth\" (emet) is faithfulness."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "脚踪",
+      "note": {
+        "zh": "公义走在神前面，开路给他的脚踪。",
+        "en": "Righteousness goes before Him, making a path for His steps."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你正处在「已经开始，却还没完成」的阶段，不妨像诗人先感谢，再祈求，最后安静听神说话。今天留五分钟，什么都不求，只是听。",
+    "en": "If you are in an \"already begun, not yet finished\" season, do as the psalmist did: thank, ask, then listen. Today give five minutes to ask for nothing and just listen."
+  }
+}

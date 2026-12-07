@@ -1,0 +1,222 @@
+{
+  "bookId": "psalms",
+  "chapter": 82,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 82 篇：神在审判官的会中",
+    "en": "Psalm 82: God Presides Over the Judges"
+  },
+  "subtitle": {
+    "zh": "你们当为贫寒的人和孤儿伸冤。",
+    "en": "Defend the weak and fatherless; uphold the cause of the poor and oppressed."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这首短诗像一场法庭戏：神站在「有权力者的会中」，在「诸神」当中审判。他控告他们：你们审判不秉公义，徇恶人的情面。然后神宣告他们该做的事：为贫寒的人和孤儿伸冤，保护穷乏人，救他们脱离恶人的手。可是他们仍在黑暗中走来走去，地的根基都摇动了。神说：我曾说你们是神，是至高者的儿子；然而你们要死，与世人一样。诗人以祷告作结：神啊，求你起来审判世界，因为万邦本来就是你的产业。",
+    "en": "A short psalm that reads like a courtroom scene: God stands in the assembly of the mighty and judges among the \"gods.\" He charges them: you judge unjustly and show partiality to the wicked. He then states their duty: defend the weak and fatherless, rescue the needy from the hand of the wicked. Yet they walk in darkness, and the foundations of the earth are shaken. God says: I said, you are gods, sons of the Most High; but you will die like men. The psalmist ends with a prayer: Rise up, O God, judge the earth, for all the nations are Yours."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「诸神」是谁？",
+        "en": "Who are the \"gods\" in this psalm?"
+      },
+      "answer": {
+        "zh": "主要有两种看法。一种认为是天上的灵界存有，神把他们安排管理列国，却不公义（可比较申命记 32:8–9 的另一种古抄本读法）；另一种认为是人间的审判官和统治者，因为希伯来文「伊罗欣」（elohim）有时指审判官，例如出埃及记 21:6、22:8–9。两种看法都认为神是最高的审判者，也都不是说有许多平等的神。",
+        "en": "There are two main readings. One holds that they are heavenly beings whom God appointed over the nations but who judged unjustly (compare an alternative manuscript reading of Deuteronomy 32:8–9). The other holds that they are human judges and rulers, since the Hebrew elohim is sometimes used of judges, as in Exodus 21:6 and 22:8–9. Both agree that God alone is the supreme Judge and that the text does not teach several equal gods."
+      },
+      "relatedVerses": [
+        1,
+        6
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣引用第 6 节是什么意思？",
+        "en": "What does Jesus mean when he quotes verse 6?"
+      },
+      "answer": {
+        "zh": "在约翰福音 10:34–36，犹太人要用石头打耶稣，因为他自称与父为一。耶稣回答：「律法上不是写着『我曾说你们是神』吗？」他的论点是：既然经上连受托付审判的人都称为「神」，为什么父所分别为圣、差到世上来的，说「我是神的儿子」就算亵渎？他引用这节的论证方式，也取决于读者怎样理解「诸神」，解经家对此有不同意见。",
+        "en": "In John 10:34–36 some wanted to stone Jesus for claiming to be one with the Father. He replied, \"Is it not written in your Law, 'I have said you are gods'?\" His argument is that if Scripture calls even those entrusted with judgment \"gods,\" it cannot be blasphemy for the one whom the Father consecrated and sent to say \"I am God's Son.\" How the argument works depends partly on how \"gods\" is understood, and interpreters differ."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神为什么这样在意穷人和孤儿？",
+        "en": "Why does God care so much about the poor and fatherless?"
+      },
+      "answer": {
+        "zh": "圣经中对孤儿、寡妇、寄居的和穷人的关怀一再出现（出埃及记 22:22；申命记 10:18；箴言 31:8–9）。这首诗的重点是：公义不只是个人道德，而是权力的责任，掌权的人要用权力保护弱者。第 5 节说「地的根基都摇动」，意思是不公义使整个社会失去根基。",
+        "en": "Care for orphans, widows, foreigners and the poor runs throughout Scripture (Exodus 22:22; Deuteronomy 10:18; Proverbs 31:8–9). Here the point is that justice is not only personal morality but the duty of those with power to protect the weak. \"All the foundations of the earth are shaken\" means injustice undermines the whole social order."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「你们要死，与世人一样」是什么意思？",
+        "en": "What does \"you will die like men\" mean?"
+      },
+      "answer": {
+        "zh": "不管「诸神」指谁，他们的权力都有限，会像凡人一样倒下。这句话是对一切自视为神的权力的提醒：在至高者面前，没有人能靠地位逃避审判。如果指的是灵界存有，这里写的是他们的权柄被剥夺，不再被承认。",
+        "en": "Whoever the \"gods\" are, their power is limited and they will fall like mortals. It reminds every power that sets itself up as divine that no rank escapes the Most High. If the beings are heavenly, the verse describes the removal of their authority."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "结尾的祷告说明什么？",
+        "en": "What does the closing prayer show?"
+      },
+      "answer": {
+        "zh": "诗人看到现世的审判不公，于是求神自己起来审判。这是一个盼望：最后的公义不靠人的法庭，而靠神。基督徒读者常把「得万邦为业」与诗篇 2:8 和启示录 11:15 联系起来。",
+        "en": "Seeing earthly judgment fail, the psalmist asks God Himself to rise and judge. It is a hope that final justice rests with God, not human courts. Christian readers often link \"inherit all the nations\" with Psalm 2:8 and Revelation 11:15."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "神是审判官",
+        "en": "God as Judge"
+      },
+      "note": {
+        "zh": "神站在会中，众审判官被审判。",
+        "en": "God stands in the assembly; the judges are themselves judged."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "为弱者伸冤",
+        "en": "Defend the weak"
+      },
+      "note": {
+        "zh": "公义的具体内容：伸冤、保护、拯救。",
+        "en": "Justice made concrete: defend, protect, rescue."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "神，却要死",
+        "en": "Gods who die"
+      },
+      "note": {
+        "zh": "「诸神」的身份有不同看法，但结论是一致的：他们会像人一样倒下。",
+        "en": "The \"gods\" are read in different ways, but the conclusion is the same: they fall like men."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "诸神",
+      "note": {
+        "zh": "「诸神」（elohim）在这里的意思有不同看法，参见第一个问答。",
+        "en": "\"Gods\" (elohim) is read in different ways; see the first Q&A."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "徇情面",
+      "note": {
+        "zh": "「徇情面」原文是「抬起脸」，指偏袒有势力的人（利未记 19:15）。",
+        "en": "\"Show partiality\" literally means \"lift the face,\" favoring the powerful (Leviticus 19:15)."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "伸冤",
+      "note": {
+        "zh": "「伸冤」是为被冤枉的人辩护，使他们得到公正。",
+        "en": "\"Defend\" means to plead the cause of the wronged until they receive justice."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "根基都摇动",
+      "note": {
+        "zh": "「根基」指社会和地的秩序；不公义使整体动摇。",
+        "en": "\"Foundations\" are the order of society and earth; injustice shakes them."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "得万邦为业",
+      "note": {
+        "zh": "这是诗篇 2:8 的回响：万国终必归于神。",
+        "en": "An echo of Psalm 2:8: the nations ultimately belong to God."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你手里有什么「权力」——不论是职位、声音或影响力？今天做一件小事，用它为一个没有声音的人说句公道话。",
+    "en": "What power do you hold, whether position, voice or influence? Today, use it to speak a fair word for someone who has no voice."
+  }
+}

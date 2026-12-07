@@ -1,0 +1,234 @@
+{
+  "bookId": "psalms",
+  "chapter": 83,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 83 篇：神啊，求你不要静默",
+    "en": "Psalm 83: O God, Do Not Keep Silent"
+  },
+  "subtitle": {
+    "zh": "使他们知道：惟独你，名为耶和华的，是全地以上的至高者。",
+    "en": "Let them know that You alone, whose name is the LORD, are the Most High over all the earth."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是一首国家受到联盟攻击时的祷告。诗人说：仇敌喧嚷，他们同谋要灭绝以色列，使他的名不再被记念。接着列出十个结盟的国家与部族：以东、以实玛利、摩押、夏甲、迦巴勒、亚扪、亚玛力、非利士、泰尔，以及亚述。诗人求神像从前对付米甸、西西拉和耶宾那样对付他们，又用旋风、火焰、暴雨作比喻。最特别的是第 16 和 18 节：他求他们蒙羞，是为了让他们「寻求你耶和华的名」，知道惟独耶和华是全地以上的至高者。",
+    "en": "A prayer when a coalition attacks. The psalmist says enemies are in uproar and plot to wipe out Israel so that its name is remembered no more. A list of ten allies follows: Edom, the Ishmaelites, Moab, the Hagrites, Gebal, Ammon, Amalek, Philistia, Tyre, and Assyria. He asks God to deal with them as with Midian, Sisera and Jabin, using the images of whirlwind, fire and storm. The unusual twist is in verses 16 and 18: he asks that they be shamed so that they will seek the name of the LORD and know that He alone is Most High over all the earth."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这是哪次战争？",
+        "en": "Which war is this?"
+      },
+      "answer": {
+        "zh": "圣经没有哪一次历史事件刚好包括这十个民族一起联盟，所以难以确定。有人把它与历代志下 20 章约沙法面对摩押、亚扪和以东联军的事联系起来；也有人认为这是对多次威胁的综合描写。要谨慎，不要硬找出确切的年代。",
+        "en": "No known event matches all ten peoples allied together, so the occasion is uncertain. Some link it with Jehoshaphat facing Moab, Ammon and Edom in 2 Chronicles 20; others take it as a composite picture of repeated threats. It is wise not to force a precise date."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "米甸、西西拉、耶宾是谁？",
+        "en": "Who were Midian, Sisera and Jabin?"
+      },
+      "answer": {
+        "zh": "米甸是基甸时代的敌人，神用三百人打败了他们（士师记 7 章）。西西拉和耶宾是迦南的军队统帅和王，被底波拉和巴拉击败，西西拉死在雅亿手里（士师记 4–5 章），基顺河的水也帮助了以色列。第 10 节的隐·多珥与这场战争有关。第 11 节的俄立、西伊伯、西巴、撒慕拿是米甸的首领和王（士师记 7–8 章）。",
+        "en": "Midian was Gideon's enemy, defeated with three hundred men (Judges 7). Sisera and Jabin were a Canaanite commander and king defeated under Deborah and Barak, Sisera dying at Jael's hand (Judges 4–5), with the Kishon's waters helping Israel. En-dor in verse 10 is tied to that campaign. Oreb, Zeeb, Zebah and Zalmunna in verse 11 were Midianite princes and kings (Judges 7–8)."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这样的咒诅合适吗？",
+        "en": "Is such cursing appropriate?"
+      },
+      "answer": {
+        "zh": "这是一首咒诅诗。诗人不是自己报仇，而是求神行动。读这类诗，需要看到其中的两面：它诚实地表达受压迫者的呼求，同时也被耶稣爱仇敌的教导（马太福音 5:44）和保罗的教导（罗马书 12:19–21）所校正。不同的基督徒对如何运用这类诗有不同的看法，读者可以向牧者请教。",
+        "en": "This is an imprecatory psalm. The psalmist does not take revenge himself but asks God to act. Reading it means holding two things: it honestly voices the cry of the oppressed, and it is read alongside Jesus' call to love enemies (Matthew 5:44) and Paul's teaching in Romans 12:19–21. Christians differ on how to use such psalms; readers can ask a pastor."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "诗人为何求仇敌蒙羞，却又希望他们寻求神？",
+        "en": "Why ask that enemies be shamed yet seek God?"
+      },
+      "answer": {
+        "zh": "第 16 节「愿你使他们满面羞耻，好叫他们寻求你」，第 18 节「使他们知道惟独你是至高者」。这说明诗人的最终目的不只是敌人被毁灭，而是神的名被认识。这与旧约中列国终将敬拜神的盼望一致（诗篇 86:9）。第 17 节的措辞则更严厉，两种语气并存，诗歌并没有统一。",
+        "en": "Verse 16 asks that they be filled with shame \"so that they seek Your name,\" and verse 18 that they know God alone is Most High. The aim is not only the enemy's ruin but that God's name be known, in line with the Old Testament hope that the nations will worship Him (Psalm 86:9). Verse 17 is harsher, and both tones stand side by side without being harmonized."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「你所隐藏的人」是什么意思？",
+        "en": "What are \"those You cherish\" or \"hidden ones\" in verse 3?"
+      },
+      "answer": {
+        "zh": "原文是「你所隐藏的人」，指被神藏在保护之下的人（诗篇 27:5、31:20）。敌人的目标是神的子民，所以这其实是对神自己的攻击，第 5 节也说他们是「抵挡你」。",
+        "en": "The Hebrew speaks of those God has \"hidden,\" meaning sheltered under His protection (Psalm 27:5; 31:20). The enemy targets God's people, so it is really an attack on God Himself, as verse 5 says: \"against You.\""
+      },
+      "relatedVerses": [
+        3,
+        5
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "求神不要静默",
+        "en": "Do not be silent"
+      },
+      "note": {
+        "zh": "神的沉默是诗人最大的难处。",
+        "en": "God's silence is the psalmist's greatest trouble."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "十国联盟",
+        "en": "A ten-nation alliance"
+      },
+      "note": {
+        "zh": "列名是为了让神看见威胁的全貌。",
+        "en": "The list lays the whole threat before God."
+      },
+      "badge": {
+        "zh": "历史回顾",
+        "en": "History"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        18
+      ],
+      "title": {
+        "zh": "愿他们寻求你的名",
+        "en": "That they seek Your name"
+      },
+      "note": {
+        "zh": "求审判，也求认识神，是这首诗最特别的地方。",
+        "en": "Praying for judgment and for knowledge of God together is the psalm's distinctive note."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "静默",
+      "note": {
+        "zh": "「静默」是神不说话、不行动，也是诗篇里常见的恳求。",
+        "en": "\"Silence\" means God neither speaks nor acts, a common plea in the Psalms."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "剪灭",
+      "note": {
+        "zh": "「剪灭」是要连国名都除去，说明敌人的目标是彻底消灭。",
+        "en": "\"Cut off\" means to erase even the nation's name, a total aim."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "夏甲人",
+      "note": {
+        "zh": "夏甲人可能是夏甲后裔的一个部族（历代志上 5:10）。",
+        "en": "The Hagrites were likely a tribe linked to Hagar (1 Chronicles 5:10)."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "罗得子孙",
+      "note": {
+        "zh": "指摩押和亚扪，他们是罗得的后裔（创世记 19:36–38）。",
+        "en": "Moab and Ammon, descendants of Lot (Genesis 19:36–38)."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "至高者",
+      "note": {
+        "zh": "「至高者」（Elyon）强调耶和华是全地的主，不只是以色列的神。",
+        "en": "\"Most High\" (Elyon) stresses the LORD rules the whole earth, not only Israel."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当你觉得神沉默时，学诗人把你的「威胁清单」一件一件摆在神面前。今天写下三件让你害怕的事，作为祷告交给他。",
+    "en": "When God seems silent, do as the psalmist did and lay your list of threats before Him. Today, write down three things that frighten you and offer them as prayer."
+  }
+}

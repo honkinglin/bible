@@ -1,0 +1,225 @@
+{
+  "bookId": "psalms",
+  "chapter": 81,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 81 篇：节期的欢呼与神的叹息",
+    "en": "Psalm 81: A Festival Song and God's Sigh"
+  },
+  "subtitle": {
+    "zh": "你要大大张口，我就给你充满。",
+    "en": "Open wide your mouth, and I will fill it."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "诗篇一开头是节期的欢呼：吹角、打鼓、弹琴，在月朔和月望向「我们的力量」大声欢呼。从第 5 节后半起，说话的人变成神自己：我使你的肩得脱重担；你在急难中呼求，我就搭救你。神提醒百姓十诫的第一条——不可有别的神，并发出邀请：你要大大张口，我就给你充满。可是接下来是神的叹息：我的民不听我的声音。神便任凭他们随自己的计谋而行。诗的结尾又回到「甚愿」：若他们肯听从，神必叫仇敌臣服，并用上好的麦子和磐石出的蜂蜜喂饱他们。",
+    "en": "The psalm opens with festival joy: trumpets, tambourines, harps, shouts to God our strength at the new moon and full moon. From the second half of verse 5 the speaker becomes God: I relieved your shoulder of the burden; you called in distress and I rescued you. He recalls the first commandment, no foreign god among you, and issues an invitation: open wide your mouth and I will fill it. Then comes His sigh: My people did not listen to My voice. So He gave them over to their own stubborn counsels. The psalm ends with a wistful \"if only\": if they would listen, He would subdue their enemies and feed them with the finest wheat and honey from the rock."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「月朔并月望」是哪个节期？",
+        "en": "Which festival is \"new moon and full moon\"?"
+      },
+      "answer": {
+        "zh": "月朔是每月的初一，民数记 28:11–15 规定要献祭。「月望」是月中的满月。第 3 节说吹角，利未记 23:24 记载七月初一有吹角节，后来也有人把这首诗和七月十五的住棚节联系起来（住棚节在满月，利未记 23:34）。诗中没有点明是哪一个节，所以这只是推测。",
+        "en": "The new moon is the first of the month, when offerings were required (Numbers 28:11–15); the full moon is mid-month. Verse 3 mentions blowing the horn; Leviticus 23:24 describes a trumpet-blast on the first day of the seventh month, and some link the psalm to the Feast of Booths at the full moon (Leviticus 23:34). The psalm does not name the festival, so this is an inference."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 5 节后半「听见我所不明白的言语」是谁在说？",
+        "en": "Who speaks at \"a language I did not know\" in verse 5?"
+      },
+      "answer": {
+        "zh": "这是说话者的自述：他在崇拜中听见一个先前不熟悉的声音，随后就是神亲自说话（第 6 节起）。「不明白的言语」通常被理解为先知式启示的开头；也有人认为它指埃及的语言，但后一种读法与上下文不太连贯。",
+        "en": "This is the speaker's own report: in worship he hears a voice he had not known before, and then God speaks directly from verse 6. \"A language I did not know\" is usually taken as the opening of a prophetic oracle; some think it means the speech of Egypt, though that fits the context less well."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "米利巴的「试验」是什么事？",
+        "en": "What was the testing at Meribah?"
+      },
+      "answer": {
+        "zh": "出埃及记 17:1–7 记载百姓在利非订没有水喝，向摩西争闹，神吩咐摩西击打磐石出水；那地方叫玛撒和米利巴。民数记 20 章还有另一次类似的事。诗人回顾，是要说明神搭救他们，也「试验」他们的信心。申命记 33:8 也提到米利巴。",
+        "en": "Exodus 17:1–7 records the people, thirsty at Rephidim, quarrelling with Moses; God told him to strike the rock, and the place was named Massah and Meribah. Numbers 20 has a similar incident. The psalmist recalls that God both rescued them and tested their faith there; Deuteronomy 33:8 also mentions Meribah."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「任凭他们心里刚硬」是神推着人去犯罪吗？",
+        "en": "Does \"gave them over\" mean God pushes people into sin?"
+      },
+      "answer": {
+        "zh": "诗人说，因为百姓不听，神就让他们照自己的主意走。罗马书 1:24 也有类似的说法：神任凭人随着自己的私欲去。许多解经家认为这是一种审判：神不再拦阻，让人尝自己选择的后果，而不是说神制造了他们的悖逆。这段经文也可以让人思考：被神「放手」比被神管教更可怕。",
+        "en": "The psalmist says that because they would not listen, God let them follow their own counsels. Romans 1:24 has similar language: God gave them over to their desires. Many interpreters read this as judgment by withdrawal: God stops restraining and lets people taste the consequences of their choices, rather than saying He created their rebellion. Being let go can be more serious than being disciplined."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「磐石出的蜂蜜」是什么意思？",
+        "en": "What is \"honey from the rock\"?"
+      },
+      "answer": {
+        "zh": "申命记 32:13 也有「从磐石中咂蜜」的说法，是形容神在应许之地供应的丰盛，连石缝里也有蜜（野蜂常在石缝筑巢）。第 16 节把麦子和蜜放在一起，是最丰盛的饮食图画，显出神的心意是赐福，不是惩罚。",
+        "en": "Deuteronomy 32:13 also speaks of honey from the rock, a picture of abundance in the promised land, since wild bees nest in rock crevices. Wheat and honey together make a picture of the richest provision, showing God's heart is to bless rather than punish."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "为节期欢呼",
+        "en": "Shout for joy"
+      },
+      "note": {
+        "zh": "敬拜用歌声、乐器和节期，信仰不是冷冰冰的。",
+        "en": "Worship with song, instruments and festival: faith is not cold."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "张口，我就充满",
+        "en": "Open wide, I will fill"
+      },
+      "note": {
+        "zh": "神的邀请先是命令：不可有别的神，然后是承诺：他要充满。",
+        "en": "God's invitation: no other gods, and then the promise that He will fill."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "神的叹息",
+        "en": "God's lament"
+      },
+      "note": {
+        "zh": "「无奈」和「甚愿」道出了神的心：他渴望百姓听从。",
+        "en": "\"But\" and \"if only\" reveal God's heart: He longs for His people to listen."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "迦特乐器",
+      "note": {
+        "zh": "「迦特」（gittith）可能是乐器或曲调名，意思不确定，也见诗篇 8、84 篇标题。",
+        "en": "\"Gittith\" may be an instrument or tune; the meaning is uncertain (also in the headings of Psalms 8 and 84)."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "吹角",
+      "note": {
+        "zh": "「角」是公羊角做的号角，用来召集百姓、宣告节期。",
+        "en": "The horn was a ram's horn used to summon and announce festivals."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "筐子",
+      "note": {
+        "zh": "「筐子」可能指埃及为奴时搬砖运泥用的筐。",
+        "en": "\"Basket\" probably refers to the baskets for carrying bricks and clay in Egyptian slavery."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "大大张口",
+      "note": {
+        "zh": "这是邀请，也是比喻：向神敞开期待，神的供应超过人所求所想。",
+        "en": "This is an invitation and a metaphor: open your expectations to God, who provides more than we ask."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "上好的麦子",
+      "note": {
+        "zh": "原文直译是「麦子的脂油」，指最好的麦子。",
+        "en": "Literally \"the fat of wheat,\" meaning the finest wheat."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神说「你要大大张口」。你最近向他求的是太小的事吗？今天试着在祷告里多说一件你平时觉得「不好意思求」的事。",
+    "en": "God says \"open wide your mouth.\" Have you been asking for things too small? Today, add one request to your prayer that you usually feel too shy to ask."
+  }
+}
