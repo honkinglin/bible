@@ -1,0 +1,261 @@
+{
+  "bookId": "2corinthians",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哥林多后书 第 11 章：愚妄人的自夸",
+    "en": "2 Corinthians 11: A Fool's Boasting"
+  },
+  "subtitle": {
+    "zh": "我若必须自夸，就夸那关乎我软弱的事便了。",
+    "en": "If I must boast, I will boast of the things that show my weakness."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗说，请宽容我这一点愚妄。他像父亲把女儿许配一个丈夫，要把哥林多人如同贞洁的童女献给基督，只怕她们像夏娃被蛇诱惑一样，失去对基督纯一清洁的心（1–3）。有人来传另一个耶稣、另一个福音，他们却容让他们（4）。保罗说自己一点不在「最大的使徒」以下（5）。他提到自己不领哥林多教会的供给，是为了不累着他们（7–12）。那些人是「假使徒，行事诡诈，装作基督使徒的模样」，连撒但也装作光明的天使（13–15）。然后他以「愚妄人」的方式自夸：他是希伯来人、以色列人、亚伯拉罕的后裔，是基督的仆人，多受劳苦，多下监牢，受鞭打，冒死（16–23）；他列举了被鞭打、被棍打、被石头打、船坏、危险的清单（24–27），还有为众教会挂心的事（28–29）。他说：「我若必须自夸，就夸那关乎我软弱的事」（30），并讲到在大马士革被人用筐子从城墙缒下去的事（32–33）。",
+    "en": "\"Bear with me in a little foolishness.\" Like a father who betrothed his daughter to one husband, he wants to present the Corinthians as a pure virgin to Christ, afraid that, as the serpent deceived Eve, their minds may be led astray from a sincere and pure devotion to Christ (1–3). Someone comes preaching another Jesus, a different spirit or gospel, and they put up with it (4). Paul says he is not at all inferior to the \"super-apostles\" (5). He mentions not taking support from Corinth so as not to burden them (7–12). Those people are false apostles, deceitful workers disguising themselves as apostles of Christ; even Satan disguises himself as an angel of light (13–15). Then he boasts \"as a fool\": a Hebrew, an Israelite, offspring of Abraham, a servant of Christ, with far more labors, imprisonments, lashings, near death (16–23); he lists beatings, rods, stoning, shipwrecks, dangers (24–27), and the daily pressure of concern for all the churches (28–29). \"If I must boast, I will boast of the things that show my weakness\" (30), and he recalls being let down in a basket through a window in the wall at Damascus (32–33)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「最大的使徒」是谁？",
+        "en": "Who are the \"super-apostles\"?"
+      },
+      "answer": {
+        "zh": "这是 11:5 与 12:11 里出现的称呼。有两种主要看法：（1）指耶路撒冷的使徒（彼得、雅各、约翰），保罗说自己不在他们以下；（2）指到哥林多来的那些自称使徒的人，他们的教导与保罗不同（4 节，13 节）。多数学者倾向第二种，因为保罗在 13 节称这些人为「假使徒」。也有人认为是保罗讽刺的称呼。",
+        "en": "The term appears in 11:5 and 12:11. Two main views: (1) the Jerusalem apostles (Peter, James, John), and Paul says he is not inferior to them; (2) those who came to Corinth calling themselves apostles, whose teaching differed from Paul's (4, 13). Most scholars prefer the second, since in 13 he calls them false apostles. Some see it as Paul's ironic title."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        13
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「像蛇用诡诈诱惑了夏娃」是什么意思？",
+        "en": "What does \"as the serpent deceived Eve\" mean?"
+      },
+      "answer": {
+        "zh": "保罗用创世记 3 章作比喻：蛇用巧言诱惑夏娃，使她离开对神的单纯信靠。他担心哥林多人也被「另一个耶稣」「另一个灵」「另一个福音」引离对基督的纯一（3–4）。这里并没有说夏娃的身份或性别，而是把教会比作被许配的童女，把保罗比作父亲。",
+        "en": "Paul uses Genesis 3: the serpent used craftiness to draw Eve from simple trust in God. He fears the Corinthians may be led from pure devotion to Christ by \"another Jesus,\" \"a different spirit,\" \"a different gospel\" (3–4). It does not make claims about Eve's identity or gender; it pictures the church as a betrothed virgin and Paul as her father."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「撒但也装作光明的天使」是什么意思？",
+        "en": "What does \"Satan disguises himself as an angel of light\" mean?"
+      },
+      "answer": {
+        "zh": "这是说邪恶常常伪装成良善，因此带着美好外表与动听言语的人，不一定出于神（13–15）。重点是要依据教导的内容（耶稣、灵、福音，4 节）来判断，而不是依据外表、口才、头衔。这句话也不应用来怀疑每一个不同意见的人。",
+        "en": "Evil often disguises itself as good, so people with a pleasing appearance and fine words may not be from God (13–15). The test is the content of teaching (Jesus, spirit, gospel, v. 4), not appearance, eloquence or title. It should not be used to suspect everyone who disagrees."
+      },
+      "relatedVerses": [
+        4,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 24–27 节的清单是什么？",
+        "en": "What is the list in verses 24–27?"
+      },
+      "answer": {
+        "zh": "这是保罗受苦的一个具体清单：「被犹太人鞭打五次，每次四十减去一下」（申命记 25:3 规定最多四十下，犹太人常打三十九下以防数错）；被罗马人棍打三次（比较使徒行传 16:22–23）；被石头打一次（使徒行传 14:19）；船坏三次，一昼一夜在深海里；各种旅途的危险。使徒行传没有全部记载这些事，所以这份清单补充了我们对保罗生平的了解。",
+        "en": "A concrete list of Paul's sufferings: five times the \"forty lashes less one\" from Jews (Deuteronomy 25:3 limits to forty, and Jews commonly gave thirty-nine to be safe); three times beaten with rods by Romans (compare Acts 16:22–23); stoned once (Acts 14:19); shipwrecked three times, a night and a day adrift; many perils on journeys. Acts does not record all of these, so the list supplements our knowledge of his life."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么在最后提到被缒下城墙？",
+        "en": "Why mention being let down the wall at the end?"
+      },
+      "answer": {
+        "zh": "这是保罗的「夸软弱」的例子（30）：他不是夸自己如何勇敢地逃脱，而是夸自己被人在筐子里偷偷缒下，狼狈地逃走。这与罗马军队的荣誉奖励（第一个登上城墙的人得「城冠」）形成讽刺的对比。使徒行传 9:23–25 也有类似的记载；「亚哩达王」可能是纳巴泰王亚哩达四世，对大马士革的控制情况，学者有不同推测。",
+        "en": "It is Paul's example of boasting in weakness (30): not a daring escape but being lowered in a basket, sneaking away. It contrasts ironically with the Roman military honor of the \"wall crown\" given to the first over the wall. Acts 9:23–25 has a similar account; \"King Aretas\" is likely the Nabatean king Aretas IV, and scholars differ on how he controlled Damascus."
+      },
+      "relatedVerses": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "纯一清洁的心",
+        "en": "A pure devotion"
+      },
+      "note": {
+        "zh": "保罗像父亲保守教会对基督的忠贞。",
+        "en": "Paul guards the church's devotion like a father."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "假使徒",
+        "en": "False apostles"
+      },
+      "note": {
+        "zh": "分辨教导的内容，不是外貌。",
+        "en": "Judge the content of teaching, not appearance."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "title": {
+        "zh": "受苦的清单",
+        "en": "List of sufferings"
+      },
+      "note": {
+        "zh": "保罗以苦难证明使徒职分。",
+        "en": "Paul proves his apostleship by suffering."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        30,
+        32,
+        33
+      ],
+      "title": {
+        "zh": "夸软弱",
+        "en": "Boasting in weakness"
+      },
+      "note": {
+        "zh": "最狼狈的故事成了夸耀。",
+        "en": "His most humiliating story becomes his boast."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "愤恨",
+      "note": {
+        "zh": "「愤恨」（zelos）是为所爱的人而起的热心。",
+        "en": "\"Jealousy\" (zelos) is zeal for the beloved."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "最大的使徒",
+      "note": {
+        "zh": "「最大的使徒」是否带讽刺，有不同看法。",
+        "en": "Whether \"super-apostles\" is ironic is debated."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "光明的天使",
+      "note": {
+        "zh": "「光明的天使」是伪装的好天使。",
+        "en": "\"Angel of light\" is a disguise of a good angel."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "四十减去一下",
+      "note": {
+        "zh": "「四十减一」是为避免超过申命记的上限。",
+        "en": "\"Forty less one\" avoids exceeding Deuteronomy's limit."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "筐子",
+      "note": {
+        "zh": "「筐子」是编的篮子，可以缒人。",
+        "en": "\"Basket\" is a woven basket for lowering."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你最想隐藏的一次「狼狈」是什么？今天试着不再逃避，把它交给神，看他能怎样使用。",
+    "en": "What embarrassing episode do you most want to hide? Stop avoiding it today; give it to God and see how He might use it."
+  }
+}

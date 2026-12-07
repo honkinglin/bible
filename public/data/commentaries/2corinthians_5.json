@@ -1,0 +1,253 @@
+{
+  "bookId": "2corinthians",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哥林多后书 第 5 章：和好的职分",
+    "en": "2 Corinthians 5: The Ministry of Reconciliation"
+  },
+  "subtitle": {
+    "zh": "若有人在基督里，他就是新造的人，旧事已过，都变成新的了。",
+    "en": "If anyone is in Christ, he is a new creation; the old has passed away."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗说我们地上的帐棚若拆毁了，必得神所造、在天上永存的房屋；我们在帐棚里叹息，并非愿意脱下，乃愿意穿上，好叫必死的被生命吞灭（1–4）。神赐圣灵作凭据（5）。所以我们坦然无惧，更愿意离开身体与主同住，无论如何要得主的喜悦（6–9）。我们众人必要在基督台前显露出来，各人按所行的受报（10）。基督的爱激励我们：一人替众人死，众人就都死了；他替众人死，是叫活着的人不再为自己活（14–15）。我们不凭外貌认人了；若有人在基督里，他就是新造的人（16–17）。一切都出于神，他借着基督使我们与他和好，又将劝人和好的职分赐给我们（18–19）。我们作基督的使者，替基督求你们与神和好（20）。神使那无罪的替我们成为罪，叫我们在他里面成为神的义（21）。",
+    "en": "Paul says if our earthly tent is destroyed we have a building from God, a house not made with hands, eternal in the heavens; we groan, not wishing to be unclothed but further clothed, so that what is mortal may be swallowed up by life (1–4). God has given the Spirit as a guarantee (5). So we are of good courage, preferring to be away from the body and at home with the Lord, and aim to please Him (6–9). We must all appear before the judgment seat of Christ, to receive what is due for what we have done (10). The love of Christ controls us: one died for all, therefore all have died; and He died for all that those who live might no longer live for themselves (14–15). From now on we regard no one according to the flesh; if anyone is in Christ, he is a new creation (16–17). All this is from God, who reconciled us to Himself through Christ and gave us the ministry of reconciliation (18–19). We are ambassadors for Christ, as though God were making His appeal through us: be reconciled to God (20). For our sake He made Him to be sin who knew no sin, so that in Him we might become the righteousness of God (21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 1–10 节说的是死后的情形吗？",
+        "en": "Do verses 1–10 describe the state after death?"
+      },
+      "answer": {
+        "zh": "保罗说帐棚拆毁之后，有「神所造的房屋」；他宁愿「离开身体与主同住」（8）。基督徒对这一段的理解有不同：有的认为这是说信徒死后意识仍在，即刻与主同在（比较腓立比书 1:23）；有的认为所说的「房屋」指复活的身体，而「赤身」（3）是指没有身体的状态，这是保罗不愿的；也有认为指信徒的集体身体（教会）。无论哪种，保罗的态度是：对死亡有盼望，而不是惧怕。",
+        "en": "Paul says after the tent is destroyed we have a \"building from God,\" and he would rather be \"away from the body and at home with the Lord\" (8). Christians read this differently: some see conscious presence with the Lord immediately after death (compare Philippians 1:23); some take the \"building\" as the resurrection body and the \"naked\" state (3) as a bodiless condition Paul does not want; others see a corporate body, the church. In all cases Paul faces death with hope, not fear."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「基督台前」的审判是怎么回事？",
+        "en": "What is the judgment seat of Christ?"
+      },
+      "answer": {
+        "zh": "「台」（bema）是罗马法官的审判席。保罗说「我们众人」都要在基督台前显露，按所行的受报（10），他在这里的对象是信徒（包括他自己）。这不是质疑信徒的救恩，而是说行为是要被看见和评价的。在哥林多前书 3:13–15 有类似的说法。基督徒对这审判与得救的关系有不同的理解，但共同点是：生活是有责任的，神的审判是公义的。",
+        "en": "\"Seat\" (bema) is the Roman magistrate's tribunal. Paul says \"we must all appear,\" including himself, to receive what is due for what is done (10). It is not questioning believers' salvation but saying deeds will be seen and weighed. 1 Corinthians 3:13–15 is similar. Christians understand its relation to salvation differently, but share that life is accountable and God's judgment is just."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「不凭外貌认人」是什么意思？",
+        "en": "What does \"regard no one according to the flesh\" mean?"
+      },
+      "answer": {
+        "zh": "保罗说他以前也「凭着外貌认过基督」，现在不再这样（16）。这可能是说他从前把基督看成一个普通的、被钉十字架的罪犯，而现在看见他是复活的主；也可能是说他不再以人的标准（出身、地位、口才）衡量别人。上下文是：因为基督的死与复活，人对一切的看法都改变了，对人也是这样。",
+        "en": "Paul says he once regarded Christ \"according to the flesh\" but no longer (16). It may mean he once saw Christ as an ordinary crucified criminal and now sees the risen Lord, or that he no longer measures people by human standards (descent, status, eloquence). The context is that because of Christ's death and resurrection everything is seen differently, including people."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「新造的人」是什么意思？",
+        "en": "What does \"new creation\" mean?"
+      },
+      "answer": {
+        "zh": "原文没有「人」字，直译为「新造」（kaine ktisis），也可译为「新的受造物」或「新的造化」。它可以是说个人在基督里得到了新生命，也可以是说神在基督里开始了新的创造（比较以赛亚书 43:18–19；65:17）。保罗在加拉太书 6:15 也说「要紧的就是作新造的人」。两种理解并不冲突：个人的更新是整个新造的一部分。",
+        "en": "The Greek has no word for \"person\"; it is literally \"new creation\" (kaine ktisis), which can mean a new creature or a new creation. It can say an individual receives new life in Christ, or that God has begun a new creation in Christ (compare Isaiah 43:18–19; 65:17). Galatians 6:15 says what counts is a new creation. The two readings are compatible: personal renewal is part of the whole new creation."
+      },
+      "relatedVerses": [
+        17
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「使那无罪的替我们成为罪」是什么意思？",
+        "en": "What does \"he made him to be sin who knew no sin\" mean?"
+      },
+      "answer": {
+        "zh": "这是新约对基督受死意义最浓缩的说法之一。「成为罪」可以有不同理解：（1）成为「赎罪祭」（旧约中同一个字可指赎罪祭，如利未记 4 章）；（2）基督代替我们承担了罪的审判；（3）基督与罪人认同。基督徒对这代替的具体含义有不同的神学解释，但共同点是：基督是无罪的，他所承担的是我们的，我们在他里面得到的是「神的义」。",
+        "en": "One of the most condensed New Testament statements on Christ's death. \"Made to be sin\" has been read as: (1) a sin offering (the same Hebrew word can mean sin offering, as in Leviticus 4); (2) Christ bearing the judgment for sin in our place; (3) Christ's identification with sinners. Christians explain the substitution differently, but share that Christ was sinless, bore what was ours, and in Him we receive \"the righteousness of God.\""
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "帐棚与房屋",
+        "en": "Tent and building"
+      },
+      "note": {
+        "zh": "身体会朽坏，神预备永存的。",
+        "en": "The body perishes; God prepares what is eternal."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        14,
+        15
+      ],
+      "title": {
+        "zh": "基督的爱激励我们",
+        "en": "Christ's love controls us"
+      },
+      "note": {
+        "zh": "一人替众人死，活着的不再为自己活。",
+        "en": "One died for all, so the living no longer live for themselves."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "新造的人",
+        "en": "New creation"
+      },
+      "note": {
+        "zh": "在基督里，旧事已过，都变成新的。",
+        "en": "In Christ the old has passed away."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "和好的职分",
+        "en": "Ministry of reconciliation"
+      },
+      "note": {
+        "zh": "神使我们与他和好，又托付我们劝人和好。",
+        "en": "God reconciled us and entrusted us with the message."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "帐棚",
+      "note": {
+        "zh": "「帐棚」是比喻短暂的身体，保罗自己也是造帐棚的。",
+        "en": "\"Tent\" pictures the temporary body; Paul was a tentmaker."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "凭据",
+      "note": {
+        "zh": "「凭据」（arrabon）是预付的订金。",
+        "en": "\"Guarantee\" (arrabon) is a down payment."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "台前",
+      "note": {
+        "zh": "「台」（bema）是审判席。",
+        "en": "\"Seat\" (bema) is the tribunal."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "和好",
+      "note": {
+        "zh": "「和好」（katallasso）原指破裂的关系被修复。",
+        "en": "\"Reconcile\" (katallasso) means a broken relationship is restored."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "使者",
+      "note": {
+        "zh": "「使者」（presbeuo）指代表国家的大使。",
+        "en": "\"Ambassador\" (presbeuo) is a representative of a state."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：有没有一段关系，是你可以主动「劝和」的？今天先为对方祷告，再迈出一个具体的和好的步骤。",
+    "en": "Is there a relationship where you can take the first step toward reconciliation? Pray for them first, then take one concrete step today."
+  }
+}
