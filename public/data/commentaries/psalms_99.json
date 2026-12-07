@@ -1,0 +1,226 @@
+{
+  "bookId": "psalms",
+  "chapter": 99,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 99 篇：他本为圣",
+    "en": "Psalm 99: Holy Is He"
+  },
+  "subtitle": {
+    "zh": "你们要尊崇耶和华我们的神，在他的圣山下拜，因为他本为圣！",
+    "en": "Exalt the LORD our God and worship at His holy mountain, for the LORD our God is holy."
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "这首诗以「耶和华作王」开头，并有三次相似的副歌：他本为圣（第 3、5、9 节）。诗人先写神坐在二基路伯之上，在锡安为大；他是有能力、喜爱公平的王。然后诗人回顾历史上三位祷告的人：摩西、亚伦和撒母耳。他们求告耶和华，他就应允他们，在云柱中对他们说话。神是赦免他们的神，却也按他们所行的报应他们。诗的结尾回到开头的呼召：尊崇耶和华，在他的圣山下拜。",
+    "en": "It begins \"The LORD reigns\" and has a thrice-repeated refrain: Holy is He (verses 3, 5, 9). First God is enthroned above the cherubim and great in Zion, a mighty King who loves justice. Then the psalmist recalls three people of prayer: Moses, Aaron and Samuel. They called on the LORD and He answered, speaking to them from the pillar of cloud. God is a forgiving God to them, yet an avenger of their wrongdoings. It closes with the opening call: exalt the LORD and worship at His holy mountain."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「圣」是什么意思？",
+        "en": "What does \"holy\" mean?"
+      },
+      "answer": {
+        "zh": "「圣」的基本意思是「分别出来」，指神与一切受造物不同，超乎人的一切。这个词也带有道德的意思：神是纯洁、公义的。这首诗用重复三次的副歌，强调这个特点；以赛亚书 6:3 也有三次「圣哉」。",
+        "en": "Holy basically means \"set apart\": God is distinct from and above all creation. It carries moral sense too: He is pure and righteous. The psalm's thrice-repeated refrain stresses this, as does the triple \"Holy\" of Isaiah 6:3."
+      },
+      "relatedVerses": [
+        3,
+        5,
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「脚凳」是什么？",
+        "en": "What is the \"footstool\"?"
+      },
+      "answer": {
+        "zh": "「脚凳」在旧约里常指约柜或圣殿（历代志上 28:2；诗篇 132:7）。神的宝座在天上，约柜是他脚踏之处。诗人叫人在他的脚凳前下拜，就是在约柜或圣殿前敬拜。",
+        "en": "In the Old Testament \"footstool\" often means the ark or the temple (1 Chronicles 28:2; Psalm 132:7). God's throne is in heaven and the ark is where He rests His feet. Worshiping at His footstool means worshiping at the ark or temple."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么提到摩西、亚伦和撒母耳？",
+        "en": "Why mention Moses, Aaron and Samuel here?"
+      },
+      "answer": {
+        "zh": "这三人是祷告的榜样：摩西为百姓代求（出埃及记 32:11–14；民数记 14:13–20），亚伦是祭司，撒母耳为百姓祷告（撒母耳记上 7:8–9；耶利米书 15:1 把摩西和撒母耳并提）。诗人用他们说明：神在历史上回应祷告，也要求顺服。",
+        "en": "These three are models of prayer: Moses interceded for the people (Exodus 32:11–14; Numbers 14:13–20), Aaron was priest, Samuel prayed for Israel (1 Samuel 7:8–9; Jeremiah 15:1 pairs Moses and Samuel). The psalmist shows that God answers prayer in history and also requires obedience."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 8 节「按他们所行的报应」是什么意思？",
+        "en": "What does \"avenging their wrongdoings\" mean in verse 8?"
+      },
+      "answer": {
+        "zh": "这句有不同理解：一是神一面赦免，一面也管教他们的过犯（例如摩西因在米利巴的事不得进应许地，民数记 20:12）；另一种读法是神在赦免之外也惩治他们的恶行。无论哪种，都说明神的赦免不是漠视罪，圣与慈爱同在。",
+        "en": "The line is read differently: God forgave yet also disciplined their failings (for instance Moses not entering the land after Meribah, Numbers 20:12); or God forgave while still dealing with their wrongdoing. Either way, God's forgiveness does not ignore sin; holiness and mercy coexist."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这首诗在「作王诗」中有什么特点？",
+        "en": "What marks this among the enthronement psalms?"
+      },
+      "answer": {
+        "zh": "诗篇 93、96–99 都说「耶和华作王」，但诗篇 99 特别强调「圣」，也强调神与人通过祷告的关系。这样，诗人把神的威严和可亲近联系在一起：这位圣洁的王，也是回应祷告的神。",
+        "en": "Psalms 93 and 96–99 all say \"the LORD reigns,\" but Psalm 99 stresses holiness and God's relationship with His people through prayer. The holy King is also the God who answers prayer."
+      },
+      "relatedVerses": [
+        1,
+        4,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "耶和华作王，他本为圣",
+        "en": "The LORD reigns; holy"
+      },
+      "note": {
+        "zh": "全诗的主题与第一次副歌。",
+        "en": "The theme and the first refrain."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "公平与脚凳",
+        "en": "Justice and footstool"
+      },
+      "note": {
+        "zh": "神的王权以公平为特征，也有可敬拜的地方。",
+        "en": "His reign marked by justice and a place of worship."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "摩西、亚伦、撒母耳",
+        "en": "Moses, Aaron, Samuel"
+      },
+      "note": {
+        "zh": "祷告的人蒙应允，神也严肃对待罪。",
+        "en": "Those who pray are answered, and God takes sin seriously."
+      },
+      "badge": {
+        "zh": "历史回顾",
+        "en": "History"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "二基路伯",
+      "note": {
+        "zh": "「基路伯」是守卫神宝座的受造者，也塑在约柜上。",
+        "en": "Cherubim guard God's throne and were fashioned on the ark."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "圣",
+      "note": {
+        "zh": "「圣」是「分别为圣」，神全然不同。",
+        "en": "\"Holy\" means set apart; God is wholly other."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "脚凳",
+      "note": {
+        "zh": "「脚凳」指约柜或圣殿。",
+        "en": "\"Footstool\" refers to the ark or temple."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "云柱",
+      "note": {
+        "zh": "「云柱」是神在旷野同在的记号（出埃及记 13:21）。",
+        "en": "The pillar of cloud marked God's presence in the wilderness (Exodus 13:21)."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "报应",
+      "note": {
+        "zh": "「报应」是公义的回应，不是任性的报复。",
+        "en": "\"Avenger\" is a just response, not arbitrary revenge."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天花一分钟，不求任何事，只在心里重复三次：「你本为圣。」注意你的心有什么变化。",
+    "en": "Spend a minute today asking for nothing, only repeating three times in your heart: \"You are holy.\" Notice what changes."
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "bookId": "psalms",
+  "chapter": 98,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 98 篇：地的四极都看见神的救恩",
+    "en": "Psalm 98: All the Ends of the Earth Have Seen His Salvation"
+  },
+  "subtitle": {
+    "zh": "你们要向耶和华唱新歌！因为他行过奇妙的事。",
+    "en": "Sing to the LORD a new song, for He has done marvelous things."
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "这首诗与诗篇 96 篇相近，也以「新歌」开头。诗人说：因为他行过奇妙的事，他的右手和圣臂施行救恩；耶和华发明了他的救恩，在列邦人眼前显出公义。他记念向以色列家所发的慈爱和信实，地的四极都看见我们神的救恩。然后是一场全地的音乐会：琴、号、角声，海、大水、诸山一起欢呼，因为他来要审判遍地，按公义和公正审判万民。",
+    "en": "Close to Psalm 96, it also opens with a new song. The psalmist says: for He has done marvelous things; His right hand and holy arm have worked salvation; the LORD has made known His salvation and revealed His righteousness to the nations. He remembered His steadfast love and faithfulness to Israel, and all the ends of the earth have seen the salvation of our God. Then a worldwide concert: lyre, trumpets and horn, sea, floods and mountains shouting for joy, for He comes to judge the earth in righteousness and equity."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「右手和圣臂」是什么意思？",
+        "en": "What are \"right hand and holy arm\"?"
+      },
+      "answer": {
+        "zh": "这是神话语中常见的形象：右手和手臂象征神的大能和作为（出埃及记 15:6；以赛亚书 52:10）。第 1 节的奇事，通常被理解为神拯救以色列的作为，在列邦面前显明。",
+        "en": "Common images of God's power and action (Exodus 15:6; Isaiah 52:10). The \"marvelous things\" are usually understood as God's saving acts for Israel, displayed before the nations."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这首诗与以赛亚书有关吗？",
+        "en": "Is it related to Isaiah?"
+      },
+      "answer": {
+        "zh": "第 3 节「地的四极都看见我们神的救恩」与以赛亚书 52:10 几乎相同。两处可能共同取自当时的敬拜传统。许多读者认为这首诗与被掳回归的盼望有联系，不过诗中没有明确指出。",
+        "en": "Verse 3 nearly matches Isaiah 52:10. They may draw on a shared worship tradition. Many readers connect the psalm with the hope of return from exile, though the text does not say so."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "新约怎样回应这首诗？",
+        "en": "How does the New Testament respond?"
+      },
+      "answer": {
+        "zh": "马利亚的颂歌（路加福音 1:46–55）里「记念他的怜悯」等句子，与第 3 节「记念他向以色列家所发的慈爱」有呼应。许多基督徒也把「地的四极看见神的救恩」与福音向万国传开联系起来。路加福音 2:30–32 中西面也说到神的救恩「在万民面前」。",
+        "en": "Mary's song (Luke 1:46–55) with \"remembering His mercy\" echoes verse 3, \"He remembered His steadfast love to Israel.\" Many Christians link \"all the ends of the earth have seen His salvation\" with the gospel going to all nations. In Luke 2:30–32 Simeon also says God's salvation is \"prepared in the presence of all peoples.\""
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么海和山也要欢呼？",
+        "en": "Why do sea and mountains rejoice?"
+      },
+      "answer": {
+        "zh": "诗人让整个受造界参与敬拜：海、大水、诸山，甚至「大水拍手」。这在古人看来是对混乱势力的象征（诗篇 93），现在它们也服在王之下欢乐。罗马书 8:19–22 说受造之物也盼望得释放，与这样的想象相通。",
+        "en": "The poet calls all creation to worship: sea, floods, mountains, even \"floods clap their hands.\" To ancient eyes these symbolized chaos (Psalm 93); now they rejoice under the King. Romans 8:19–22, speaking of creation awaiting liberation, resonates with this."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这首诗和圣诞歌有关吗？",
+        "en": "Is this connected to a Christmas carol?"
+      },
+      "answer": {
+        "zh": "英国牧师艾萨克·华兹（Isaac Watts）在 1719 年根据这首诗写了赞美诗，就是后来的《普世欢腾》（Joy to the World）。他是以基督的降临来重新诠释这首诗，所以这首歌并不是诗篇的本意，而是教会的应用。",
+        "en": "Isaac Watts wrote a hymn based on this psalm in 1719, later known as \"Joy to the World.\" He reinterpreted it through Christ's coming, so the carol is a church application rather than the psalm's original sense."
+      },
+      "relatedVerses": [
+        4,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "神的救恩",
+        "en": "God's salvation"
+      },
+      "note": {
+        "zh": "右手、圣臂、慈爱、信实，是神救恩的四个形象。",
+        "en": "Right hand, holy arm, love, faithfulness: four images of salvation."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "各样乐器",
+        "en": "Every instrument"
+      },
+      "note": {
+        "zh": "琴、号、角，人的全部声音都用来赞美。",
+        "en": "Lyre, trumpets and horn: all human sound devoted to praise."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "万物欢呼",
+        "en": "All creation rejoices"
+      },
+      "note": {
+        "zh": "连海和山都在期待他来审判。",
+        "en": "Even sea and mountains look forward to His judging."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "新歌",
+      "note": {
+        "zh": "「新歌」是对神新的作为的回应。",
+        "en": "A \"new song\" answers God's new works."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "圣臂",
+      "note": {
+        "zh": "「圣臂」是神施行救恩的形象。",
+        "en": "\"Holy arm\" is the image of God working salvation."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "地的四极",
+      "note": {
+        "zh": "「四极」指极远之处，有「到地极」的意思。",
+        "en": "\"Ends of the earth\" means the farthest places."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "号和角声",
+      "note": {
+        "zh": "「号」是金属号，「角」是公羊角，用在庆典。",
+        "en": "The trumpet is metal and the horn a ram's horn, both used at festivals."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "拍手",
+      "note": {
+        "zh": "「大水拍手」是诗意的拟人，写自然也敬拜。",
+        "en": "\"Floods clap\" is poetic personification of nature worshiping."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天找一首你喜欢的诗歌，大声唱出来，不管唱得好不好。诗人说「要发起大声」。",
+    "en": "Pick a hymn you love today and sing it aloud, however it sounds. The psalmist says to \"burst into song.\""
+  }
+}

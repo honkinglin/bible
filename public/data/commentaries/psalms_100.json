@@ -1,0 +1,222 @@
+{
+  "bookId": "psalms",
+  "chapter": 100,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 100 篇：称谢进入他的门",
+    "en": "Psalm 100: Enter His Gates With Thanksgiving"
+  },
+  "subtitle": {
+    "zh": "因为耶和华本为善。他的慈爱存到永远。",
+    "en": "For the LORD is good; His love endures forever."
+  },
+  "readingTime": "2 min",
+  "funOverview": {
+    "zh": "这首只有五节的短诗，题为「称谢诗」，是诗篇里最广为人知的诗篇之一。诗人先邀请普天下向耶和华欢呼，乐意事奉他，来向他歌唱。然后是一句宣告：你们当晓得耶和华是神，我们是他造的，也是属他的，是他的民，也是他草场的羊。他邀请人称谢着进入他的门，赞美着进入他的院。理由是简单的三句话：耶和华本为善；他的慈爱存到永远；他的信实直到万代。",
+    "en": "A five-verse psalm titled \"A Psalm of Thanksgiving,\" among the best known. The psalmist invites all the earth to shout joyfully to the LORD, serve Him gladly, and come before Him with singing. Then a declaration: know that the LORD, He is God; it is He who made us and we are His, His people and the sheep of His pasture. He invites us to enter His gates with thanksgiving and His courts with praise. The reason is three simple lines: the LORD is good; His steadfast love endures forever; His faithfulness to all generations."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 3 节「我们是他造的，也是属他的」有什么不同读法？",
+        "en": "Is there a different reading of verse 3?"
+      },
+      "answer": {
+        "zh": "原文的抄本有两种读法：一种是「他造了我们，我们是属他的」（和合本采用），另一种是「他造了我们，不是我们自己」（见钦定本）。两者在希伯来文发音相同，只是写法不同。无论哪种，意思都是：人的生命是神所赐，人不是自己的主。",
+        "en": "The Hebrew tradition has two readings: \"He made us, and we are His\" (the Chinese Union Version) and \"He made us, and not we ourselves\" (as in the KJV). In Hebrew they sound alike and differ in spelling. Either way, our life is God's gift and we are not our own masters."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要「称谢」进入？",
+        "en": "Why enter with thanksgiving?"
+      },
+      "answer": {
+        "zh": "「门」和「院」指圣殿的出入口。诗人的邀请是：进入神的面前，从感谢开始，而不是从需要开始。这不是说不可求，而是提醒人首先要认出神的良善。",
+        "en": "\"Gates\" and \"courts\" refer to the temple entrances. The invitation: come before God starting from gratitude, not need. It does not forbid asking but reminds us first to recognize God's goodness."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「普天下」是指谁？",
+        "en": "Who are \"all the earth\"?"
+      },
+      "answer": {
+        "zh": "原文是「全地」，诗人邀请的不只是以色列，而是所有人（诗篇 96、98 也如此）。这是旧约里常见的盼望：万国要来敬拜神。",
+        "en": "The Hebrew says \"all the earth,\" so the invitation reaches beyond Israel, as in Psalms 96 and 98. A common Old Testament hope: all nations will worship God."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「草场的羊」是什么意思？",
+        "en": "What does \"sheep of His pasture\" mean?"
+      },
+      "answer": {
+        "zh": "这个比喻出现在诗篇 23、79、95 等处。羊依赖牧人，听从他的声音。这首诗说神是创造我们的神，也是牧养我们的神，把创造和关怀连在一起。",
+        "en": "This image appears in Psalms 23, 79 and 95. Sheep depend on the shepherd and heed his voice. The psalm says God is both our Maker and our Shepherd, joining creation and care."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这首诗在教会里怎么被使用？",
+        "en": "How has the church used this psalm?"
+      },
+      "answer": {
+        "zh": "1561 年，威廉·凯特（William Kethe）把它改写成英文赞美诗《All People That on Earth Do Dwell》，配上称为「老一百」（Old Hundredth）的曲调，至今仍被广泛使用。许多教会也在崇拜开始时诵读这首诗。",
+        "en": "In 1561 William Kethe turned it into the English hymn \"All People That on Earth Do Dwell,\" set to the tune known as Old Hundredth, still widely used. Many churches also read it at the start of worship."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "欢呼与事奉",
+        "en": "Shout and serve"
+      },
+      "note": {
+        "zh": "敬拜既是欢乐，也是事奉。",
+        "en": "Worship is both joy and service."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "我们是属他的",
+        "en": "We are His"
+      },
+      "note": {
+        "zh": "全诗的中心：创造者与牧人的身份。",
+        "en": "The center: Creator and Shepherd."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "善、慈爱、信实",
+        "en": "Good, loving, faithful"
+      },
+      "note": {
+        "zh": "三个理由概括了神的品格。",
+        "en": "Three reasons summarize God's character."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "称谢诗",
+      "note": {
+        "zh": "标题说明这是感恩祭时使用的诗歌。",
+        "en": "The heading marks a song used at the thanksgiving offering."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "事奉",
+      "note": {
+        "zh": "「事奉」既是服侍，也是敬拜，两者相连。",
+        "en": "\"Serve\" means both serving and worshiping, linked together."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "晓得",
+      "note": {
+        "zh": "「晓得」是亲身认识，不只是知道。",
+        "en": "\"Know\" is personal acquaintance, not only information."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "门",
+      "note": {
+        "zh": "「门」「院」指圣殿的出入口与院宇。",
+        "en": "\"Gates\" and \"courts\" are the temple's entrances and courtyards."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "慈爱",
+      "note": {
+        "zh": "「慈爱」（hesed）是立约的爱。",
+        "en": "\"Love\" (hesed) is covenant love."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今晚睡前，对神说三件今天值得感谢的事，用诗篇 100 的方式：先感谢，再谈别的。",
+    "en": "Tonight before sleep, name three things from today to thank God for, in the psalm's way: thanks first, everything else after."
+  }
+}
