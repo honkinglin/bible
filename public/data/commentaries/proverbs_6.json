@@ -1,0 +1,244 @@
+{
+  "bookId": "proverbs",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 6 章：作保、蚂蚁与六样可憎",
+    "en": "Proverbs 6: Surety, the Ant and the Six Things"
+  },
+  "subtitle": {
+    "zh": "懒惰人哪，你去察看蚂蚁的动作就可得智慧。",
+    "en": "Go to the ant, O sluggard; consider her ways and be wise."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章像几段短训的合集。先劝人为别人作保若已陷入，要赶快自救；接着叫懒惰人去看蚂蚁，没有官长督促也在夏天预备粮食；然后描写「无赖的恶徒」，用眼传神、用脚示意，心中乖僻，常布散纷争，灾难必忽然临到。第 16–19 节是一个「六样……连七样」的数字格言，列出耶和华所恨恶的事。后半再回到父亲的训诲，警告远离邻舍之妻，用「怀里搋火」的比喻说明后果。",
+    "en": "A collection of short lessons. First, if you have gone surety for another, free yourself quickly. Then the sluggard is sent to the ant, which stores food in summer with no overseer. Next, the \"worthless person\" who winks, scrapes his foot and points, always sowing discord, and whose calamity comes suddenly. Verses 16–19 are a \"six... even seven\" numerical saying on what the LORD hates. The last part returns to the father's teaching, warning against another man's wife with the image of fire in the lap."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "箴言反对为人作保吗？",
+        "en": "Does Proverbs forbid going surety?"
+      },
+      "answer": {
+        "zh": "第 1–5 节不是禁止帮助别人，而是警告：轻率替人担保（「击掌」是立约的动作），可能让自己陷入无法脱身的债务。箴言多次提到这点（11:15；17:18；22:26）。读者宜把它看作对「不经思考的承诺」的提醒，而不是反对一切互助。",
+        "en": "Verses 1–5 do not forbid helping others but warn that rash pledges (\"striking hands\" sealed an agreement) can trap you in debt. Proverbs repeats this (11:15; 17:18; 22:26). Read it as a caution against thoughtless commitments, not against mutual help."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "蚂蚁的例子要说什么？",
+        "en": "What does the ant teach?"
+      },
+      "answer": {
+        "zh": "蚂蚁没有元帅官长，仍自觉预备。重点是自我驱动的勤劳和对时节的敏感。这段不是说休息是罪（圣经也讲安息），而是批评把「再睡片时」变成习惯，以致贫穷如强盗忽然到来。",
+        "en": "The ant has no commander yet prepares on its own: self-driven diligence and a sense of season. It does not make rest sinful (Scripture also commands Sabbath) but criticizes making \"a little more sleep\" a habit until poverty arrives like a robber."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「六样……连七样」是什么写法？",
+        "en": "What is the \"six... seven\" form?"
+      },
+      "answer": {
+        "zh": "这是旧约常见的数字格言（也见约伯记 5:19；箴言 30:15、18、21、29；阿摩司书 1–2 章）。先说「六」，再加一成「七」，表示列举并不穷尽，重点落在最后一项。这里最后一项是「在弟兄中布散纷争的人」，与前面第 14 节呼应。",
+        "en": "A common Old Testament numerical saying (also Job 5:19; Proverbs 30:15, 18, 21, 29; Amos 1–2): \"six, even seven\" signals a list not exhaustive, with emphasis on the last item. Here it is the one who sows discord among brothers, echoing verse 14."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 30–31 节的「七倍」与律法一致吗？",
+        "en": "Is the \"sevenfold\" of verses 30–31 consistent with the law?"
+      },
+      "answer": {
+        "zh": "出埃及记 22:1–4 规定偷牛赔五倍、偷羊赔四倍。这里的「七倍」常被解释为诗歌式的数字，意思是「全部赔还」（「七」表示完全），并且与「家中所有的」相连。也有人认为反映另外的惯例。这处不必勉强统一，重点是对比：饥饿的贼尚且要付代价，何况犯奸淫的人。",
+        "en": "Exodus 22:1–4 sets fourfold or fivefold restitution. \"Sevenfold\" is often taken as poetic, meaning full repayment (seven = completeness), tied to \"all the wealth of his house.\" Others see another custom. No need to force harmony; the point is contrast: even a hungry thief pays, so how much more the adulterer."
+      },
+      "relatedVerses": [
+        30,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "急忙自救",
+        "en": "Free yourself quickly"
+      },
+      "note": {
+        "zh": "陷入轻率的担保，要像鹿脱离猎人那样急。",
+        "en": "Like a gazelle from the hunter, hurry out of a rash pledge."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "去看蚂蚁",
+        "en": "Consider the ant"
+      },
+      "note": {
+        "zh": "勤劳不靠别人督促。",
+        "en": "Diligence without an overseer."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "耶和华所恨恶的",
+        "en": "What the LORD hates"
+      },
+      "note": {
+        "zh": "高傲的眼、撒谎的舌，最后是布散纷争。",
+        "en": "Haughty eyes, lying tongue, and finally discord."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28,
+        29
+      ],
+      "title": {
+        "zh": "怀里搋火",
+        "en": "Fire in the lap"
+      },
+      "note": {
+        "zh": "不能玩火而不被烧。",
+        "en": "One cannot play with fire unburned."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "击掌",
+      "note": {
+        "zh": "「击掌」是古代立约、担保的动作。",
+        "en": "\"Strike hands\" was the gesture sealing a pledge."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "懒惰人",
+      "note": {
+        "zh": "「懒惰人」在箴言中反复出现，是智慧的反面形象。",
+        "en": "The \"sluggard\" recurs in Proverbs as wisdom's opposite."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "无赖的恶徒",
+      "note": {
+        "zh": "原文是「彼列的人」，指毫无价值的人。",
+        "en": "Literally a \"man of Belial,\" a worthless person."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "高傲的眼",
+      "note": {
+        "zh": "「高傲的眼」是居高临下的态度。",
+        "en": "\"Haughty eyes\" is a looking-down attitude."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "灯",
+      "note": {
+        "zh": "「诫命是灯，法则是光」是对神话语的比喻（诗篇 119:105）。",
+        "en": "\"Commandment is a lamp\" figures God's word (Psalm 119:105)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天看一看你有没有一个「再睡片时」的拖延，或一个没想清楚就答应的承诺。选一个，今天处理它。",
+    "en": "Is there a \"little more sleep\" delay or a promise made without thinking? Pick one and deal with it today."
+  }
+}

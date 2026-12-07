@@ -1,0 +1,235 @@
+{
+  "bookId": "proverbs",
+  "chapter": 9,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 9 章：两个宴席",
+    "en": "Proverbs 9: Two Banquets"
+  },
+  "subtitle": {
+    "zh": "敬畏耶和华是智慧的开端；认识至圣者便是聪明。",
+    "en": "The fear of the LORD is the beginning of wisdom, and knowledge of the Holy One is understanding."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章是箴言前九章的总结。智慧建造房屋，凿成七根柱子，宰牲畜、调旨酒、摆筵席，打发使女出去在城中高处呼叫：愚蒙人可以转到这里来！吃我的饼，喝我调和的酒，舍弃愚蒙，就得存活。中间几节讲怎样对待亵慢人和智慧人：责备亵慢人，他恨你；责备智慧人，他爱你。然后「愚昧的妇人」也坐在门口，用同样的话召唤路人：偷来的水是甜的。但进去的人不知道，她的客在阴间的深处。",
+    "en": "The summary of Proverbs 1–9. Wisdom has built her house, hewn her seven pillars, slaughtered, mixed wine, set her table, and sent her maidens to call from the city heights: let the simple turn in here! Eat my bread, drink my wine, leave folly, and live. In between: how to treat scoffers and the wise: rebuke a scoffer and he hates you; rebuke a wise man and he loves you. Then Folly sits at her door and calls with the same words: stolen water is sweet. But the guests do not know they are in the depths of Sheol."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「七根柱子」是什么意思？",
+        "en": "What are the \"seven pillars\"?"
+      },
+      "answer": {
+        "zh": "「七」在圣经里常表示完全，所以这是说智慧的家完整稳固。古代也有人试图把七根柱子对应具体的美德或其他事物，但经文没有说明，不应看得太死。",
+        "en": "Seven often means completeness, so Wisdom's house is complete and secure. Some tried to match the pillars to specific virtues, but the text does not say, so avoid over-specifying."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么两个女人用同样的话召唤？",
+        "en": "Why do the two women call with the same words?"
+      },
+      "answer": {
+        "zh": "第 4 节和第 16 节几乎一字不差：「谁是愚蒙人，可以转到这里来！」这是刻意的对比：智慧与愚昧都在公开邀请，决定在于听者选择去哪一家。差别在结局：一个得存活，一个到阴间。",
+        "en": "Verses 4 and 16 are nearly identical: \"Whoever is simple, let him turn in here!\" A deliberate contrast: both invite openly, and the listener must choose. The difference is the end: life or Sheol."
+      },
+      "relatedVerses": [
+        4,
+        16,
+        6,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么不要责备亵慢人？",
+        "en": "Why not rebuke a scoffer?"
+      },
+      "answer": {
+        "zh": "第 7–9 节不是说永远不要纠正人，而是提醒：对愿意受教的人，指教有益；对一味嘲笑的人，指教只会招来侮辱。耶稣也说「不要把圣物给狗」（马太福音 7:6）。读者需要靠智慧判断，不是把它当作逃避责任的借口。",
+        "en": "Verses 7–9 do not say never to correct but that teaching helps the teachable, while a persistent scoffer only returns insult. Jesus also said not to give what is holy to dogs (Matthew 7:6). Discernment is needed; it is no excuse to avoid responsibility."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「偷来的水是甜的」是什么意思？",
+        "en": "What is \"stolen water is sweet\"?"
+      },
+      "answer": {
+        "zh": "这是愚昧妇人的口号：禁止的事因秘密而更有吸引力。前面第 5 章把水比作婚姻中的喜乐，这里的「偷来的水」是对比。这句话是诱惑的逻辑：享受在眼前，代价被隐藏。",
+        "en": "Folly's slogan: forbidden things are more attractive for being secret. Chapter 5 likens water to marital joy; \"stolen water\" is its counterfeit. It is temptation's logic: pleasure is visible, the cost hidden."
+      },
+      "relatedVerses": [
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 10 节为什么是全书开头的回响？",
+        "en": "Why does verse 10 echo the book's opening?"
+      },
+      "answer": {
+        "zh": "第 10 节几乎重复 1:7，这是前九章的前后呼应（「首尾相接」）。这表示：整个序言的核心就是敬畏耶和华，之后第 10 章开始才是具体的格言集。",
+        "en": "Verse 10 nearly repeats 1:7, bookending chapters 1–9: the whole preface is anchored in the fear of the LORD, after which chapter 10 begins the specific proverbs."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "智慧的筵席",
+        "en": "Wisdom's feast"
+      },
+      "note": {
+        "zh": "免费的邀请，要求是舍弃愚蒙。",
+        "en": "A free invitation requiring leaving folly."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "教导的智慧",
+        "en": "Wisdom in teaching"
+      },
+      "note": {
+        "zh": "对不同的人用不同的方法。",
+        "en": "Different approaches for different people."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "愚昧的筵席",
+        "en": "Folly's feast"
+      },
+      "note": {
+        "zh": "同样的呼召，不同的结局。",
+        "en": "Same call, different end."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "七根柱子",
+      "note": {
+        "zh": "「七」表示完整。",
+        "en": "\"Seven\" means complete."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "愚蒙人",
+      "note": {
+        "zh": "「愚蒙人」是还未定型、容易被引导的人。",
+        "en": "\"Simple\" are the unformed, easily led."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "亵慢人",
+      "note": {
+        "zh": "「亵慢人」是嘲笑教训的人。",
+        "en": "A \"mocker\" scorns instruction."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "至圣者",
+      "note": {
+        "zh": "「至圣者」是复数形式，强调神的圣洁。",
+        "en": "\"Holy One\" is plural in form, emphasizing holiness."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "偷来的水",
+      "note": {
+        "zh": "「偷来的水」比喻非法的享乐。",
+        "en": "\"Stolen water\" figures illicit pleasure."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "诚实问自己：我现在是在「哪个筵席」？对一个愿意听的人，说一句真诚的鼓励或提醒。",
+    "en": "Ask honestly which banquet you are at. To someone willing to listen, say one sincere word of encouragement or correction."
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "bookId": "proverbs",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 10 章：义人与恶人的对照",
+    "en": "Proverbs 10: The Righteous and the Wicked Contrasted"
+  },
+  "subtitle": {
+    "zh": "义人的口是生命的泉源；强暴蒙蔽恶人的口。",
+    "en": "The mouth of the righteous is a fountain of life, but the mouth of the wicked conceals violence."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "从这一章开始，箴言从长篇训诲转为一句一句的格言（10:1–22:16 归于所罗门）。这一章的格言大多用「对比」的形式：智慧子与愚昧子、手懒与手勤、义人与恶人、嘴的善用与滥用。反复出现的主题包括：勤劳（4–5）、口舌（8、11、19–21、31–32）、正直（9）、财富与公义（2、15–16）和耶和华的看顾（3、22、27、29）。恨能挑启争端，爱能遮掩一切过错（12）。",
+    "en": "From here Proverbs shifts from long discourses to single sayings (10:1–22:16 are attributed to Solomon). Most are contrasts: wise and foolish son, idle and diligent hands, righteous and wicked, good and bad use of the mouth. Recurring themes: diligence (4–5), speech (8, 11, 19–21, 31–32), integrity (9), wealth and righteousness (2, 15–16) and the LORD's care (3, 22, 27, 29). Hatred stirs up strife, but love covers all offenses (12)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "怎样读这种一句一句的格言？",
+        "en": "How should one read these single-line sayings?"
+      },
+      "answer": {
+        "zh": "每句格言是一个独立的观察，不是完整的神学。它们多用「平行对比」：前半句讲一件事，后半句讲相反的事。读时要留意它们是「一般而言」，并要与其他经文一起读（例如约伯记、传道书）。同一主题的格言散在各处，需要把它们放在一起才能看到全貌。",
+        "en": "Each saying is an independent observation, not a complete theology. They use antithetic parallelism: one half states a thing, the other its opposite. Read them as general truths alongside other Scripture (Job, Ecclesiastes), and gather scattered sayings on one theme to see the whole."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「耶和华不使义人受饥饿」（3 节）是绝对应许吗？",
+        "en": "Is verse 3 an absolute promise?"
+      },
+      "answer": {
+        "zh": "这是智慧文学对神看顾的一般性信靠，不是说义人永不会挨饿。圣经里有义人受苦（约伯记；诗篇 73）和殉道的例子。这节的意思是：神是义人最终的依靠，恶人的贪欲得不到真正的满足。",
+        "en": "It is a general wisdom-style trust in God's care, not a claim that the righteous never go hungry. Scripture shows righteous sufferers (Job; Psalm 73) and martyrs. The sense: God is the righteous person's ultimate provision, while the wicked's craving is never truly satisfied."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「爱能遮掩一切过错」是什么意思？",
+        "en": "What does \"love covers all transgressions\" mean?"
+      },
+      "answer": {
+        "zh": "这句常被引用（雅各书 5:20；彼得前书 4:8）。意思不是掩盖罪恶或纵容伤害，而是不到处张扬别人的过失、愿意饶恕。前半句「恨能挑启争端」说明：恨总在翻旧账，爱则选择不去传扬。",
+        "en": "Often quoted (James 5:20; 1 Peter 4:8). It does not mean covering up wrongdoing or tolerating abuse but not broadcasting others' faults and being willing to forgive. Hatred stirs strife by dredging up old wrongs; love chooses not to spread them."
+      },
+      "relatedVerses": [
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「不义之财毫无益处」是什么意思？",
+        "en": "What does \"treasures of wickedness profit nothing\" mean?"
+      },
+      "answer": {
+        "zh": "不是说不义之财不能买东西，而是说它不能救命、不能在危难中保护人（比较路加福音 12:16–21）。第 2 节与 11:4 几乎相同，反映箴言常重复主题。",
+        "en": "Not that ill-gotten gain buys nothing, but that it cannot save life or protect in crisis (compare Luke 12:16–21). Verse 2 nearly matches 11:4, showing Proverbs often repeats themes."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「多言多语难免有过」是在说不要说话吗？",
+        "en": "Does verse 19 mean never to speak?"
+      },
+      "answer": {
+        "zh": "不是。同一章里说义人的口是生命的泉源（11）、教养多人（21）。重点是：话多容易说错，所以要学会节制。这是对口舌的智慧，不是沉默的命令（比较雅各书 1:19；3 章）。",
+        "en": "No. The same chapter says the righteous mouth is a fountain of life (11) and feeds many (21). The point: many words invite error, so learn restraint. It is wisdom for speech, not a command to silence (compare James 1:19; ch. 3)."
+      },
+      "relatedVerses": [
+        11,
+        19,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "开篇的三句",
+        "en": "Opening sayings"
+      },
+      "note": {
+        "zh": "家庭的喜乐、公义与神的看顾。",
+        "en": "Family joy, righteousness and God's care."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "勤与懒",
+        "en": "Diligent and idle"
+      },
+      "note": {
+        "zh": "手勤得富足，收割时睡觉是羞耻。",
+        "en": "Diligent hands prosper; sleeping at harvest brings shame."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "口的力量",
+        "en": "The power of the mouth"
+      },
+      "note": {
+        "zh": "生命泉源或暴力的遮盖。",
+        "en": "Fountain of life or cover for violence."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        27,
+        29
+      ],
+      "title": {
+        "zh": "耶和华的福",
+        "en": "The LORD's blessing"
+      },
+      "note": {
+        "zh": "福来自耶和华，不加忧虑。",
+        "en": "Blessing comes from the LORD with no sorrow."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "箴言",
+      "note": {
+        "zh": "从这里起是一句一句的所罗门格言。",
+        "en": "Single Solomonic sayings start here."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "纪念",
+      "note": {
+        "zh": "「纪念」指人死后被怎样记起。",
+        "en": "\"Memory\" is how one is remembered."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "遮掩",
+      "note": {
+        "zh": "「遮掩」是饶恕，不是掩盖罪恶。",
+        "en": "\"Covers\" is forgiveness, not cover-up."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "福",
+      "note": {
+        "zh": "耶和华所赐的福「不加上忧虑」。",
+        "en": "The LORD's blessing \"adds no sorrow.\""
+      }
+    },
+    {
+      "verse": 31,
+      "word": "割断",
+      "note": {
+        "zh": "「舌被割断」是比喻，指乖谬的话终必被除去。",
+        "en": "\"Cut off\" figures perverse speech finally removed."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天遇到一件别人的过错，选择不向第三人说，并为那人说一句好话。",
+    "en": "When you meet another's fault today, choose not to tell a third person and say one good thing about them."
+  }
+}

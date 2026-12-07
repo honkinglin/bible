@@ -1,0 +1,240 @@
+{
+  "bookId": "proverbs",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 12 章：喜爱管教的就是喜爱知识",
+    "en": "Proverbs 12: Whoever Loves Discipline Loves Knowledge"
+  },
+  "subtitle": {
+    "zh": "说话浮躁的，如刀刺人；智慧人的舌头却为医人的良药。",
+    "en": "Rash words are like sword thrusts, but the tongue of the wise brings healing."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章继续对比。开头是尖锐的一句：喜爱管教的就是喜爱知识，恨恶责备的却是畜类。接着有关于品格的几个主题：才德的妇人是丈夫的冠冕（4）；义人顾惜牲畜的命（10）；愚妄人以为自己正直，智慧人肯听劝（15）；说话的力量——真话与谎言（17–19、22）；勤劳与懒惰（24、27）；一句良言使忧虑的心欢乐（25）。结尾是一个盼望：在公义的道上有生命，其路之中并无死亡。",
+    "en": "The contrasts continue. It opens bluntly: whoever loves discipline loves knowledge, but he who hates reproof is stupid. Then themes of character: a worthy wife is her husband's crown (4); the righteous care for their animals' lives (10); the fool thinks his way right, the wise listen to advice (15); the power of speech, truth and lies (17–19, 22); diligence and laziness (24, 27); a good word cheers an anxious heart (25). It ends with hope: in the path of righteousness there is life."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「恨恶责备的却是畜类」是不是太严厉？",
+        "en": "Is \"he who hates reproof is stupid\" too harsh?"
+      },
+      "answer": {
+        "zh": "这是箴言常用的夸张笔法，目的是震动人。「畜类」（或「愚笨」）是说：拒绝学习的人，像不会思考的牲畜。箴言并不说被责备是愉快的，而是说愿意受教是智慧的标志（也见 9:8；15:32）。",
+        "en": "A common Proverbs exaggeration meant to jolt. \"Stupid\" (or \"brutish\") says one who refuses to learn is like an unthinking beast. Proverbs does not say reproof is pleasant but that willingness to be taught marks wisdom (also 9:8; 15:32)."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 4 节「才德的妇人」是谁？",
+        "en": "Who is the \"excellent wife\" of verse 4?"
+      },
+      "answer": {
+        "zh": "「才德」（chayil）也指「有力、有能」，同一个词在箴言 31:10 的「才德的妇人」。她是丈夫的「冠冕」，能使家得荣耀。后半句相对：使丈夫蒙羞的妻子如同骨中的朽烂。这是以丈夫的角度写的格言，但其中的价值——品格带来的荣耀与羞耻——也适用于夫妻双方。",
+        "en": "\"Excellent\" (chayil) also means strong, capable, the same word as in Proverbs 31:10. She is her husband's \"crown,\" bringing honor. The contrast: a wife who shames him is like rot in his bones. It is written from the husband's view, but its value, that character brings honor or shame, applies to both spouses."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「义人顾惜他牲畜的命」有什么意义？",
+        "en": "Why \"the righteous care for the life of their beast\"?"
+      },
+      "answer": {
+        "zh": "这节说明品格延伸到对动物的态度。恶人「怜悯也是残忍」是说：恶人即使显出怜悯，也往往带着私心，结局残忍。律法也有关于善待牲畜的规定（申命记 25:4；22:6–7）。",
+        "en": "It shows character extends to how animals are treated. The wicked's \"mercy is cruel\" means even their kindness is usually self-serving and ends cruelly. The law also has rules for kindness to animals (Deuteronomy 25:4; 22:6–7)."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「一句良言，使心欢乐」怎样与第 18 节连起来？",
+        "en": "How do verses 18 and 25 connect?"
+      },
+      "answer": {
+        "zh": "第 18 节说话浮躁如刀刺人，智慧人的舌头是良药；第 25 节说忧虑使人压低，良言使人欢乐。箴言一再强调：语言是有治愈力也有伤害力的，使用时要有意识。",
+        "en": "Verse 18: rash words stab, wise tongues heal; verse 25: anxiety weighs down, a good word cheers. Proverbs repeatedly stresses that speech can heal or hurt and should be used deliberately."
+      },
+      "relatedVerses": [
+        18,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "最后一节「并无死亡」是应许不死吗？",
+        "en": "Does \"no death\" in verse 28 promise immortality?"
+      },
+      "answer": {
+        "zh": "一般的读法是：在公义的路上有「生命」，也就是活泼、有意义、不走向毁灭的人生。有些译本把后半句读作「其路径使人不死」。这里的「死亡」多半指走向败坏的结局，而不是肉体不死。新约把永生的盼望更清楚地讲出来。",
+        "en": "The usual reading: on righteousness's path there is \"life,\" a vital, meaningful life not heading to ruin. Some translations render the second half as \"its pathway leads not to death.\" \"Death\" here is mostly a ruinous end, not bodily immortality. The New Testament states the hope of eternal life more explicitly."
+      },
+      "relatedVerses": [
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "爱管教",
+        "en": "Loving discipline"
+      },
+      "note": {
+        "zh": "愿意受教是智慧的开始。",
+        "en": "Teachability is wisdom's start."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        17,
+        18,
+        19,
+        22
+      ],
+      "title": {
+        "zh": "真话与谎言",
+        "en": "Truth and lies"
+      },
+      "note": {
+        "zh": "真话坚立，谎言只存片时。",
+        "en": "Truth stands; lies last a moment."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16
+      ],
+      "title": {
+        "zh": "自以为正直",
+        "en": "Thinking oneself right"
+      },
+      "note": {
+        "zh": "愚妄人自己觉得对，智慧人听劝。",
+        "en": "The fool thinks himself right; the wise listen."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        25,
+        28
+      ],
+      "title": {
+        "zh": "良言与生命",
+        "en": "A good word and life"
+      },
+      "note": {
+        "zh": "一句话能使人欢乐，公义的路有生命。",
+        "en": "A word cheers; righteousness leads to life."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "畜类",
+      "note": {
+        "zh": "「畜类」或译「愚笨」，指不愿思考的状态。",
+        "en": "\"Stupid/brutish\" means unwilling to think."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "才德",
+      "note": {
+        "zh": "chayil，有力、有才能。",
+        "en": "chayil: strong, capable."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "怜悯",
+      "note": {
+        "zh": "「恶人的怜悯也是残忍」是说其「善意」亦不可靠。",
+        "en": "Even the wicked's \"kindness\" is untrustworthy."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "良药",
+      "note": {
+        "zh": "「医人的良药」说明言语有治愈力。",
+        "en": "\"Healing\" shows speech can restore."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "忧虑",
+      "note": {
+        "zh": "「忧虑」使心「屈而不伸」。",
+        "en": "\"Anxiety\" bends down the heart."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天对一个人说一句具体的鼓励（不是泛泛的「很好」），并留意对方的反应。",
+    "en": "Say one specific word of encouragement to someone today (not a vague \"good\") and note their response."
+  }
+}

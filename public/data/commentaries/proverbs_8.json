@@ -1,0 +1,253 @@
+{
+  "bookId": "proverbs",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 8 章：智慧的自白",
+    "en": "Proverbs 8: Wisdom Speaks"
+  },
+  "subtitle": {
+    "zh": "得着我的，就得着生命，也必蒙耶和华的恩惠。",
+    "en": "Whoever finds me finds life and obtains favor from the LORD."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章是箴言的高峰：智慧在山顶、路旁、城门口大声说话。她先说自己的言语正直，比银子、黄金、珍珠更宝贵；她与聪明同住，恨恶骄傲和邪恶；君王借她掌权。然后第 22–31 节她讲自己的来历：耶和华造化之初就有了她，大地未造以前她已被立；神立天、划海界时她在那里，「为工师」，日日为他所喜爱，在他面前踊跃，也喜悦住在世人之间。最后她邀请众子听从，得着她的就得生命。",
+    "en": "The high point of Proverbs: Wisdom speaks on the heights, by the road and at the city gates. First she says her words are right, more precious than silver, gold and rubies; she dwells with prudence and hates pride and evil; kings reign by her. Then verses 22–31 tell her origin: the LORD brought her forth at the beginning, before the earth; she was there when He set the heavens and marked the sea's boundary, as a \"craftsman\" at His side, His daily delight, rejoicing before Him and in the human world. Finally she invites: whoever finds me finds life."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「智慧」是一个位格吗？",
+        "en": "Is Wisdom a person here?"
+      },
+      "answer": {
+        "zh": "这一章是文学上的拟人：智慧像一位有声音的女子（比较第 9 章的「愚昧」）。多数解经家认为这是诗歌式的人格化，用来表达神的智慧与创造秩序。基督徒读者常把它与新约联系：基督是「神的智慧」（哥林多前书 1:24），万物是借着他造的（歌罗西书 1:15–17）。这种联想有传统，但不同解经家对第 8 章是否直接指基督看法不一。",
+        "en": "This is literary personification: Wisdom as a woman with a voice (compare Folly in chapter 9). Most interpreters see poetic personification expressing God's wisdom and the order of creation. Christian readers often link it to the New Testament: Christ as \"the wisdom of God\" (1 Corinthians 1:24), through whom all things were made (Colossians 1:15–17). This has a long tradition, but interpreters differ on whether chapter 8 refers directly to Christ."
+      },
+      "relatedVerses": [
+        1,
+        22,
+        30
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 22 节「造化」应怎样译？",
+        "en": "How should \"created\" in verse 22 be translated?"
+      },
+      "answer": {
+        "zh": "希伯来文 qanah 可译「创造」「拥有」「获得」。和合本译「有了我」，BSB 译「造」。古代教会曾为此争论，尤其是在关于基督是否被造的辩论中。注释者常强调：这是诗歌，是在说智慧在神的计划中先于万物，不应从中推出对基督位格的细节。",
+        "en": "The Hebrew qanah can mean create, possess or acquire. The CUV says \"had me\"; the BSB says \"created me.\" The early church debated it, especially in controversies about whether Christ was created. Commentators often stress it is poetry saying wisdom precedes all things in God's plan, and that details about Christ's person should not be derived from it."
+      },
+      "relatedVerses": [
+        22
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 30 节的「工师」是什么意思？",
+        "en": "What is the \"craftsman\" of verse 30?"
+      },
+      "answer": {
+        "zh": "原文 amon 意义难定：可译「工匠」（和合本、BSB），也可译「养子」「被抚养者」。两种读法的共同点是：智慧在创造中和神同在。她「日日为他所喜爱」，使创造被描绘为带着喜乐的作为，而不只是机械的程序。",
+        "en": "The Hebrew amon is uncertain: \"craftsman\" (CUV, BSB) or \"nursling/ward.\" Both place Wisdom with God in creation. She is His daily delight, picturing creation as joyful work, not mere mechanism."
+      },
+      "relatedVerses": [
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「王借我坐国位」是什么意思？",
+        "en": "What does \"by me kings reign\" mean?"
+      },
+      "answer": {
+        "zh": "这是说：公正的统治需要智慧。君王与审判官若要「定公平」，就离不开智慧。这呼应所罗门求智慧治理百姓的故事（列王纪上 3 章），也是对所有掌权者的提醒。",
+        "en": "Just government needs wisdom: kings and judges who \"decree justice\" need her. It echoes Solomon asking for wisdom to govern (1 Kings 3) and reminds all in authority."
+      },
+      "relatedVerses": [
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "智慧所应许的「丰富尊荣」是金钱吗？",
+        "en": "Are the \"riches and honor\" money?"
+      },
+      "answer": {
+        "zh": "第 18–21 节的「丰富尊荣、恒久的财」是智慧文学里一般性的祝福，但先说「我的果实胜过黄金」（19）：智慧本身比财富更好。这与箴言 3:13–16 相似。它不是对财富的保证，约伯记提醒义人也会受苦。",
+        "en": "Verses 18–21 are general blessings in wisdom literature, but verse 19 first says her fruit is better than gold: wisdom itself is better than wealth, as in Proverbs 3:13–16. It is no guarantee of wealth; Job reminds that the righteous suffer."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        21
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "公开的呼喊",
+        "en": "A public cry"
+      },
+      "note": {
+        "zh": "智慧在街口公开邀请每个人。",
+        "en": "Wisdom invites everyone openly at the crossroads."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        13
+      ],
+      "title": {
+        "zh": "胜过金银",
+        "en": "Better than gold"
+      },
+      "note": {
+        "zh": "敬畏耶和华就是恨恶邪恶。",
+        "en": "To fear the LORD is to hate evil."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "title": {
+        "zh": "创造之先",
+        "en": "Before creation"
+      },
+      "note": {
+        "zh": "智慧在世界被造以前就有。",
+        "en": "Wisdom was there before the world."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        30,
+        31
+      ],
+      "title": {
+        "zh": "在他面前踊跃",
+        "en": "Rejoicing before Him"
+      },
+      "note": {
+        "zh": "创造是喜乐的，神喜悦世人。",
+        "en": "Creation is joyful; God delights in people."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 13,
+      "word": "敬畏耶和华",
+      "note": {
+        "zh": "「敬畏耶和华」在这里被定义为恨恶邪恶。",
+        "en": "\"Fear of the LORD\" is here defined as hating evil."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "造化",
+      "note": {
+        "zh": "qanah，可译「造」「拥有」「获得」。",
+        "en": "qanah can mean create, possess or acquire."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "划出圆圈",
+      "note": {
+        "zh": "「圆圈」指地平线，创造时神划定界限。",
+        "en": "The \"circle\" is the horizon God marked at creation."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "工师",
+      "note": {
+        "zh": "amon，译「工匠」或「养子」，意义有争论。",
+        "en": "amon: \"craftsman\" or \"nursling,\" debated."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "门口",
+      "note": {
+        "zh": "「在我门口仰望」是殷勤等候的学生形象。",
+        "en": "\"Watching at my doors\" pictures an eager pupil."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天读这一章，选一句你想背下来的话（例如第 11、17 或 35 节）。",
+    "en": "Read this chapter today and choose one line to memorize (for example verse 11, 17 or 35)."
+  }
+}

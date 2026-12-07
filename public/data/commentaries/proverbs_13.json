@@ -1,0 +1,219 @@
+{
+  "bookId": "proverbs",
+  "chapter": 13,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 13 章：所盼望的迟延",
+    "en": "Proverbs 13: Hope Deferred"
+  },
+  "subtitle": {
+    "zh": "所盼望的迟延未得，令人心忧；所愿意的临到，却是生命树。",
+    "en": "Hope deferred makes the heart sick, but a desire fulfilled is a tree of life."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章仍是对比格言。主题包括：聪明子听父亲的教训（1）、守口得保生命（3）、懒惰人的欲望与殷勤人的丰裕（4）、假装富足与假装贫穷（7）、骄傲启争竞（10）、不劳而得之财必消耗（11）、盼望迟延的心痛（12）、与智慧人同行的得智慧（20）、不忍用杖打儿子的是恨恶他（24）等。结尾对比义人吃得饱足、恶人缺粮。",
+    "en": "More contrasting sayings. Themes: a wise son heeds his father (1), guarding the mouth preserves life (3), the sluggard craves while the diligent prosper (4), pretending to be rich or poor (7), pride breeds strife (10), easy wealth dwindles (11), the heartache of deferred hope (12), walking with the wise (20), and the saying about the rod (24). It ends contrasting the righteous eating to satisfaction and the wicked's belly wanting."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 12 节在说什么？",
+        "en": "What does verse 12 say?"
+      },
+      "answer": {
+        "zh": "这是对人性的真实观察：长期的期盼落空，会使人心病；愿望实现则带来生命般的满足。它同情「盼望的苦」，但并不叫人放弃盼望。圣经在别处也谈到等候神的时机（诗篇 27:14；罗马书 8:24–25）。",
+        "en": "A realistic observation: long-unfulfilled hope sickens the heart, while fulfilled desire gives life. It sympathizes with the pain of hoping without telling anyone to give up. Elsewhere Scripture speaks of waiting on God's timing (Psalm 27:14; Romans 8:24–25)."
+      },
+      "relatedVerses": [
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 24 节「不忍用杖打儿子的，是恨恶他」是指体罚吗？",
+        "en": "Is verse 24 about corporal punishment?"
+      },
+      "answer": {
+        "zh": "这节是箴言中最常被争论的经文之一。「杖」在古代也是牧人引导羊群的工具（诗篇 23:4），可以理解为「管教」的象征。不同基督徒对它如何应用有不同看法：有人认为是字面的体罚，有人强调「管教」的原则而非方法。读者需要注意：箴言是一般性智慧而非命令；同样要看圣经对父亲的整体劝告（以弗所书 6:4；歌罗西书 3:21），以及儿童保护与现代研究。",
+        "en": "One of the most debated verses. The \"rod\" was also a shepherd's guide for sheep (Psalm 23:4) and can symbolize discipline. Christians differ: some take it as literal corporal punishment, others stress the principle of discipline rather than method. Proverbs is general wisdom, not command; read with Scripture's wider counsel to fathers (Ephesians 6:4; Colossians 3:21) and with child-protection concerns."
+      },
+      "relatedVerses": [
+        24
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 7 节「假作富足……装作穷乏」是什么意思？",
+        "en": "What does verse 7 mean?"
+      },
+      "answer": {
+        "zh": "这句说明外表与实际常常不符：有人为了炫耀装富，也有人为了躲避责任或贪心而装穷。箴言要人看重真正的品格与真实的状况，而不是表面。",
+        "en": "Appearance often differs from reality: some pose as rich to impress, others pose as poor to avoid duty or from greed. Proverbs urges attention to real character and condition, not surface."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「谨守口的，得保生命」是什么意思？",
+        "en": "What does \"guarding the mouth preserves life\" mean?"
+      },
+      "answer": {
+        "zh": "口舌的失言会带来严重后果：失去信任、友谊、职位，甚至性命。这是对说话谨慎的呼吁（比较 10:19；雅各书 3:2–6）。",
+        "en": "Careless speech can cost trust, friendship, position, even life. A call to careful speech (compare 10:19; James 3:2–6)."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "听与说",
+        "en": "Listening and speaking"
+      },
+      "note": {
+        "zh": "聪明子听教训，智慧人守口。",
+        "en": "The wise son listens; the wise guard the mouth."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "耐心与盼望",
+        "en": "Patience and hope"
+      },
+      "note": {
+        "zh": "钱要慢慢积蓄；盼望也需要等候。",
+        "en": "Money grows by gathering; hope needs waiting."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        20
+      ],
+      "title": {
+        "zh": "同行的人",
+        "en": "Companions"
+      },
+      "note": {
+        "zh": "与智慧人同行的得智慧。",
+        "en": "Walk with the wise and become wise."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24
+      ],
+      "title": {
+        "zh": "管教与爱",
+        "en": "Discipline and love"
+      },
+      "note": {
+        "zh": "一节有争议的经文：爱中有管教。",
+        "en": "A debated verse: love includes discipline."
+      },
+      "badge": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "保生命",
+      "note": {
+        "zh": "「谨守口」是保守性命的智慧。",
+        "en": "Guarding the mouth preserves life."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "假作",
+      "note": {
+        "zh": "「假作富足」指虚饰。",
+        "en": "\"Pretends\" is false display."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "生命树",
+      "note": {
+        "zh": "「生命树」是满足与活力。",
+        "en": "\"Tree of life\" is fulfillment and vitality."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "同行",
+      "note": {
+        "zh": "「同行」是长期的相伴。",
+        "en": "\"Walks with\" implies long companionship."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "杖",
+      "note": {
+        "zh": "「杖」可指管教的工具，也是牧人的杖。",
+        "en": "\"Rod\" is a discipline tool and also a shepherd's staff."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你现在有一个「迟延的盼望」吗？今天对神老实说出它，并问问自己有没有一位「智慧人」可以同行。",
+    "en": "Do you have a deferred hope? Tell God honestly today, and ask whether there is a wise person you can walk with."
+  }
+}

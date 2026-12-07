@@ -1,0 +1,244 @@
+{
+  "bookId": "proverbs",
+  "chapter": 15,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 15 章：回答柔和，使怒消退",
+    "en": "Proverbs 15: A Soft Answer"
+  },
+  "subtitle": {
+    "zh": "回答柔和，使怒消退；言语暴戾，触动怒气。",
+    "en": "A soft answer turns away wrath, but a harsh word stirs up anger."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章讲话语、心情与对耶和华的敬畏。开头是全书最有名的格言之一：回答柔和，使怒消退。后面有不少关于口舌（2、4、7、23、28）、心与脸（13、15、30）、对神的认识（3、8、9、11、29）、谦卑与敬畏（16、33）、谋士与商议（22）的格言。两节关于宁可少有财宝、宁可吃素菜但彼此相爱（16–17）的比较读来很温暖。结尾：敬畏耶和华是智慧的训诲，尊荣以前，必有谦卑。",
+    "en": "Speech, mood and the fear of the LORD. It opens with one of the book's best-known sayings: a soft answer turns away wrath. Then sayings on the tongue (2, 4, 7, 23, 28), heart and face (13, 15, 30), knowing God (3, 8, 9, 11, 29), humility and fear (16, 33) and counselors (22). Two warm comparisons: better a little with the fear of the LORD, a dinner of herbs where love is (16–17). It closes: the fear of the LORD is instruction in wisdom, and humility comes before honor."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「回答柔和」是软弱吗？",
+        "en": "Is a soft answer weakness?"
+      },
+      "answer": {
+        "zh": "不是。柔和的回答需要自制，是更大的力量（比较 16:32）。它的作用不是躲避真理，而是不让怒气升级。耶稣的言行也展示了这点，他对仇敌也能温和回应，却不放弃真理。",
+        "en": "No. A soft answer takes self-control, a greater strength (compare 16:32). It does not dodge truth but prevents anger escalating. Jesus showed this, responding gently to opponents without abandoning truth."
+      },
+      "relatedVerses": [
+        1,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「恶人献祭，为耶和华所憎恶」是什么意思？",
+        "en": "What does \"the sacrifice of the wicked is an abomination\" mean?"
+      },
+      "answer": {
+        "zh": "这不是说祭祀本身不好，而是说：外在的宗教行为若没有正直的生活，神不悦纳（也见 21:27；以赛亚书 1:11–17；阿摩司书 5:21–24）。第 8–9 节说明神看重的是心与道路。",
+        "en": "Not that sacrifice itself is bad but that outward religion without upright life does not please God (also 21:27; Isaiah 1:11–17; Amos 5:21–24). Verses 8–9 show God values heart and way."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 11 节的「阴间和灭亡」是什么？",
+        "en": "What are \"Sheol and Abaddon\" in verse 11?"
+      },
+      "answer": {
+        "zh": "Sheol 是死者的居所，Abaddon（灭亡）是它的另一个名称（约伯记 26:6；启示录 9:11）。这节的逻辑是：最幽暗的死亡之地神都清楚，何况活人的心。",
+        "en": "Sheol is the realm of the dead and Abaddon (\"destruction\") another name (Job 26:6; Revelation 9:11). The logic: even death's darkest place is open to God, how much more human hearts."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 16–17 节要说什么？",
+        "en": "What do verses 16–17 say?"
+      },
+      "answer": {
+        "zh": "这是所谓「好过」格言（「……强如……」）：少而敬畏耶和华，强过多而烦乱；吃素菜彼此相爱，强过吃肥牛彼此相恨。这不是赞美贫穷，而是说关系与敬畏比财富重要。",
+        "en": "These are \"better-than\" sayings: little with fear of the LORD beats much with turmoil; herbs with love beat a fatted ox with hatred. They do not praise poverty but rank relationship and reverence above wealth."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「商议」与「谋士」说明什么？",
+        "en": "What do \"counsel\" and \"advisers\" show?"
+      },
+      "answer": {
+        "zh": "第 22 节：不先商议，所谋无效；谋士众多，所谋乃成。箴言多次强调：智慧不是个人英雄主义，需要听别人的意见（11:14；24:6）。",
+        "en": "Verse 22: plans fail without counsel, succeed with many advisers. Proverbs repeatedly stresses that wisdom is not solitary heroism but takes others' input (11:14; 24:6)."
+      },
+      "relatedVerses": [
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        4
+      ],
+      "title": {
+        "zh": "话语的力量",
+        "en": "The power of words"
+      },
+      "note": {
+        "zh": "柔和使怒消退，温良的舌是生命树。",
+        "en": "Gentleness quiets anger; a gentle tongue is a tree of life."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        11,
+        29
+      ],
+      "title": {
+        "zh": "神的眼目",
+        "en": "God's eyes"
+      },
+      "note": {
+        "zh": "神鉴察一切，也听义人的祷告。",
+        "en": "God sees all and hears the righteous."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17
+      ],
+      "title": {
+        "zh": "少而好",
+        "en": "Little but better"
+      },
+      "note": {
+        "zh": "敬畏与爱，强过财富与仇恨。",
+        "en": "Fear and love beat wealth and hatred."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        31,
+        32,
+        33
+      ],
+      "title": {
+        "zh": "谦卑在尊荣之前",
+        "en": "Humility before honor"
+      },
+      "note": {
+        "zh": "接受责备是智慧的路。",
+        "en": "Accepting reproof is the path of wisdom."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "柔和",
+      "note": {
+        "zh": "「柔和」是不加火上浇油的回应。",
+        "en": "\"Soft\" is a response that does not fuel the fire."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "生命树",
+      "note": {
+        "zh": "「温良的舌」是生命树，呼应创世记。",
+        "en": "A \"gentle tongue\" is a tree of life, recalling Genesis."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "灭亡",
+      "note": {
+        "zh": "「灭亡」Abaddon，死亡之处。",
+        "en": "\"Abaddon\" is the place of destruction."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "面带笑容",
+      "note": {
+        "zh": "「喜乐」在脸上显出来。",
+        "en": "Joy shows on the face."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "谦卑",
+      "note": {
+        "zh": "「谦卑」在尊荣以前，是 18:12 的回响。",
+        "en": "\"Humility\" before honor echoes 18:12."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天遇到一个让你生气的话，试着先停一下，再用柔和的话回应一次。",
+    "en": "When someone's words anger you today, pause and answer once with a soft word."
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "bookId": "proverbs",
+  "chapter": 14,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 14 章：有一条路，人以为正",
+    "en": "Proverbs 14: There Is a Way That Seems Right"
+  },
+  "subtitle": {
+    "zh": "有一条路，人以为正，至终成为死亡之路。",
+    "en": "There is a way that seems right to a man, but in the end it leads to death."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章有很多贴近生活的格言。开头：智慧妇人建立家室，愚妄妇人亲手拆毁。「家里无牛，槽头干净」说明有得必有付出（4）。有几句关于见证与说话：诚实见证人不说谎话（5）、愚蒙人是话都信（15）、轻易发怒的行事愚妄（17）、不轻易发怒的大有聪明（29）。穷人与富人的现实（20–21）、怜悯穷乏就是尊敬造他的主（31）、公义使邦国高举（34）。第 12 节与 16:25 几乎相同。",
+    "en": "Many everyday sayings. It opens: a wise woman builds her house, a foolish one tears it down with her hands. \"Where there are no oxen, the manger is clean\" shows gain has a cost (4). On witness and speech: a faithful witness does not lie (5), the simple believe anything (15), the quick-tempered act foolishly (17), the slow to anger have great understanding (29). The reality of poor and rich (20–21), oppressing the poor insults their Maker (31), righteousness exalts a nation (34). Verse 12 nearly equals 16:25."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「有一条路，人以为正」要说什么？",
+        "en": "What is the point of verse 12?"
+      },
+      "answer": {
+        "zh": "这是对自我判断的警告：人凭自己的感觉和逻辑，可能走上毁灭之路。第 16:25 重复了这句。它不是叫人不思考，而是叫人谦卑，愿意受神的话和他人的劝告校正（比较 3:5–7；15:22）。",
+        "en": "A warning about self-judgment: by one's own feeling and logic one can walk toward ruin. 16:25 repeats it. It does not say do not think but be humble and open to correction by God's word and others (compare 3:5–7; 15:22)."
+      },
+      "relatedVerses": [
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「家里无牛，槽头干净」是什么意思？",
+        "en": "What does \"no oxen, a clean manger\" mean?"
+      },
+      "answer": {
+        "zh": "没有牛就没有饲料槽的脏乱，却也没有收成。意思是：任何有生产力的事都带着麻烦，想要一切整洁、没有代价，就得不到成果。这是对「完美主义」和「怕麻烦」的实际提醒。",
+        "en": "No oxen means no mess in the manger but also no harvest. Productive things come with mess; wanting everything tidy and costless yields no result. A practical caution against perfectionism and fear of trouble."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 20 节「贫穷人连邻舍也恨他」是赞同这种现象吗？",
+        "en": "Does verse 20 approve how the poor are treated?"
+      },
+      "answer": {
+        "zh": "不是赞同，而是如实描述社会现象；紧接着第 21 节说：藐视邻舍的有罪，怜悯贫穷的有福；31 节说欺压贫寒的是辱没造他的主。箴言常用「描述」来让人看清现实，再给出神的看法。",
+        "en": "It describes society as it is without approving; verse 21 says despising one's neighbor is sin and pitying the poor is blessed; verse 31 says oppressing the poor insults their Maker. Proverbs often describes reality and then gives God's view."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 34 节「公义使邦国高举」怎样应用？",
+        "en": "How does verse 34 apply?"
+      },
+      "answer": {
+        "zh": "这是对公共生活的一般性观察：一个社会的兴衰与公义有关。读者可以把它用于关心公共伦理和社会公义，不过需要谨慎，不要把某个国家或政党直接等同于「公义」。",
+        "en": "A general observation about public life: a society's rise and fall relate to justice. It can inform concern for public ethics and social justice, though caution is needed not to equate any nation or party with \"righteousness.\""
+      },
+      "relatedVerses": [
+        34
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「心中安静是肉体的生命」是什么意思？",
+        "en": "What does \"a tranquil heart gives life to the flesh\" mean?"
+      },
+      "answer": {
+        "zh": "第 30 节说内心平静有益整体健康，嫉妒像骨中的朽烂。这与现代对压力和情绪影响身体的观察有相通之处，但箴言是智慧格言，不是医学论断。",
+        "en": "Verse 30 says inner calm benefits the whole person and envy rots the bones. This parallels modern observations about stress and the body, but Proverbs is wisdom, not medical claim."
+      },
+      "relatedVerses": [
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "建造与拆毁",
+        "en": "Building and tearing down"
+      },
+      "note": {
+        "zh": "家是靠智慧建造，也可能被拆毁。",
+        "en": "A home is built by wisdom and torn down by folly."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12,
+        16
+      ],
+      "title": {
+        "zh": "以为正",
+        "en": "Seems right"
+      },
+      "note": {
+        "zh": "自以为对的路不一定是对的。",
+        "en": "A way that seems right may not be."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        29,
+        30
+      ],
+      "title": {
+        "zh": "急躁与安静",
+        "en": "Haste and calm"
+      },
+      "note": {
+        "zh": "不轻易发怒是聪明；心里安静是生命。",
+        "en": "Slowness to anger is understanding; calm is life."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        31
+      ],
+      "title": {
+        "zh": "怜悯穷乏",
+        "en": "Pity the poor"
+      },
+      "note": {
+        "zh": "对穷人的态度就是对造他之主的态度。",
+        "en": "Treatment of the poor is treatment of their Maker."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "槽头",
+      "note": {
+        "zh": "「槽头」是牲畜的饲料槽。",
+        "en": "\"Manger\" is the animals' feed trough."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "死亡之路",
+      "note": {
+        "zh": "这节与 16:25 相同，是箴言重要的警告。",
+        "en": "Same as 16:25, an important warning."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "愚蒙人",
+      "note": {
+        "zh": "「是话都信」说明缺乏判断。",
+        "en": "\"Believes anything\" shows lack of discernment."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "安静",
+      "note": {
+        "zh": "「安静」也有「医治」的意思。",
+        "en": "\"Tranquil\" also means \"healing.\""
+      }
+    },
+    {
+      "verse": 34,
+      "word": "高举",
+      "note": {
+        "zh": "「高举」指国家的荣耀与兴盛。",
+        "en": "\"Exalts\" means a nation's honor and flourishing."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天遇到一个你很确定的判断时，问一位你信任的人的看法，再决定。",
+    "en": "When you feel very sure of a judgment today, ask a trusted person's view before deciding."
+  }
+}

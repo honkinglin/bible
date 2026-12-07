@@ -1,0 +1,243 @@
+{
+  "bookId": "proverbs",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 11 章：公平的法码",
+    "en": "Proverbs 11: A Just Weight"
+  },
+  "subtitle": {
+    "zh": "有施散的，却更增添；有吝惜过度的，反致穷乏。",
+    "en": "One gives freely, yet grows all the richer; another withholds, and only suffers want."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章用许多对比说明诚实、谦逊、慷慨与正直的价值。开头是商业伦理：诡诈的天平为耶和华憎恶，公平的法码为他喜悦。接着是骄傲与谦逊（2）、正直与奸诈（3）、义与恶（4–8）、言语对邻舍的影响（9–13）、为他人作保（15）、慷慨与吝啬（24–26）、倚仗财物的结局（28）。第 22 节「美貌而无见识的妇女，如同金环带在猪鼻上」是一个著名的鲜明比喻。结尾第 31 节说义人在世尚且受报，何况恶人。",
+    "en": "This chapter uses many contrasts to show the worth of honesty, humility, generosity and integrity. It opens with business ethics: false scales are an abomination, a just weight His delight. Then pride and humility (2), integrity and treachery (3), righteousness and wickedness (4–8), speech's effect on neighbors (9–13), going surety (15), generosity and stinginess (24–26), trust in riches (28). Verse 22, a beautiful woman without discretion like a gold ring in a pig's snout, is a vivid image. It closes: if the righteous are repaid on earth, how much more the wicked."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么第一节说到天平？",
+        "en": "Why open with scales?"
+      },
+      "answer": {
+        "zh": "古代商业用天平和法码称银子，作弊容易。把诚实的买卖放在第一句，说明信仰不是只在圣所，而在市场上。申命记 25:13–16 与利未记 19:35–36 也有同样的规定。",
+        "en": "Ancient trade weighed silver with scales and weights, and cheating was easy. Opening with honest dealing shows faith is lived in the market, not only the sanctuary. Deuteronomy 25:13–16 and Leviticus 19:35–36 say the same."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「有施散的，却更增添」是奉献致富的应许吗？",
+        "en": "Is verse 24 a promise that giving makes you rich?"
+      },
+      "answer": {
+        "zh": "这是一个反直觉的一般观察：慷慨的人往往收获更多，吝啬者反而受损。箴言 3:9–10 与 11:25 有类似说法。但这不是把奉献当作投资的保证（读者要留意约伯记、传道书对例外的处理），也不能用它来要求别人「奉献得富足」。其着重在心态：慷慨常带来关系和信任的收获。",
+        "en": "A counterintuitive general observation: generous people often gain more and the stingy lose. Proverbs 3:9–10 and 11:25 are similar. It is no guaranteed investment (see Job and Ecclesiastes on exceptions) and should not be used to demand giving for wealth. The emphasis is posture: generosity often yields relational and trust gains."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 22 节的比喻为什么这么尖锐？",
+        "en": "Why is the image in verse 22 so sharp?"
+      },
+      "answer": {
+        "zh": "猪在古代以色列是不洁的动物（利未记 11:7），金环带在猪鼻上是美丽而不合宜。这句话是说：外表的美若缺少见识，就像放错了地方的装饰。箴言用幽默与夸张教导，但读者要留意，这是对品格的强调，并不是在贬低外貌或性别。",
+        "en": "The pig was unclean in ancient Israel (Leviticus 11:7); a gold ring in its snout is beauty out of place. Outward beauty without discernment is misplaced ornament. Proverbs teaches with humor and exaggeration; the emphasis is character, not belittling appearance or gender."
+      },
+      "relatedVerses": [
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「有智慧的，必能得人」是什么意思？",
+        "en": "What does \"he who is wise wins souls\" mean?"
+      },
+      "answer": {
+        "zh": "第 30 节原文 laqach nephashot 可译「得人」（和合本）或「抓住生命」，也可译「赢得人心」。有些译本读作智慧人「得人心」，也有人读作「救人的性命」。不同读法的共同点是：智慧人能对他人产生正面的影响。新约中「得人」的传福音意义是后来的联想。",
+        "en": "The Hebrew laqach nephashot can be \"wins souls\" (CUV), \"takes lives,\" or \"wins people.\" Some read it as winning hearts, others saving lives. In common: the wise positively influence others. The New Testament evangelistic sense of \"winning souls\" is a later association."
+      },
+      "relatedVerses": [
+        30
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 31 节在新约怎样被引用？",
+        "en": "How is verse 31 used in the New Testament?"
+      },
+      "answer": {
+        "zh": "彼得前书 4:18 引用了七十士译本的读法：「义人尚且仅仅得救，不敬虔和犯罪的人将有何结局呢？」说明基督徒面对审判时的严肃。这是对箴言的神学应用。",
+        "en": "1 Peter 4:18 quotes the Septuagint reading: \"If the righteous is scarcely saved, what will become of the ungodly and sinner?\" It conveys the seriousness of judgment, a theological use of Proverbs."
+      },
+      "relatedVerses": [
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "诚实的买卖",
+        "en": "Honest business"
+      },
+      "note": {
+        "zh": "公平的法码为耶和华所悦。",
+        "en": "A just weight is His delight."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "义的价值",
+        "en": "The worth of righteousness"
+      },
+      "note": {
+        "zh": "骄傲来，羞耻也来；谦逊有智慧。",
+        "en": "Pride brings shame; humility has wisdom."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        24,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "慷慨",
+        "en": "Generosity"
+      },
+      "note": {
+        "zh": "施散的更增添。",
+        "en": "The generous grow richer."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        28,
+        30
+      ],
+      "title": {
+        "zh": "根基与果子",
+        "en": "Foundation and fruit"
+      },
+      "note": {
+        "zh": "倚仗财物的跌倒，义人像青叶。",
+        "en": "Trusting wealth falls; the righteous flourish like leaves."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "法码",
+      "note": {
+        "zh": "「法码」是称重量的石头。",
+        "en": "\"Weights\" were the stones for weighing."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "谦逊",
+      "note": {
+        "zh": "「谦逊」原意是「自知有限」。",
+        "en": "\"Humility\" means knowing one's limits."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "谋士",
+      "note": {
+        "zh": "「谋士」指劝告者，强调集体智慧。",
+        "en": "\"Counselors\" stress collective wisdom."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "金环",
+      "note": {
+        "zh": "「金环」是鼻环饰品。",
+        "en": "A \"gold ring\" is a nose ornament."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "生命树",
+      "note": {
+        "zh": "「生命树」呼应创世记的伊甸园。",
+        "en": "\"Tree of life\" recalls Genesis's Eden."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天在一件小事上，选择比必要的更慷慨一点（时间、话语或金钱），不期待回报。",
+    "en": "Today in one small matter choose to be more generous than required (time, words or money) without expecting return."
+  }
+}
