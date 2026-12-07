@@ -1,0 +1,229 @@
+{
+  "bookId": "psalms",
+  "chapter": 108,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 108 篇：我心坚定",
+    "en": "Psalm 108: My Heart Is Steadfast"
+  },
+  "subtitle": {
+    "zh": "神啊，我心坚定；我口要唱诗歌颂！",
+    "en": "My heart is steadfast, O God; I will sing and make music."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这首诗由两首旧诗拼合而成：第 1–5 节几乎是诗篇 57:7–11，第 6–13 节几乎是诗篇 60:5–12。诗人开头说：神啊，我心坚定；琴瑟啊，你们当醒起，我自己要极早醒起。他要在万民中称谢神，因为神的慈爱大过诸天，诚实达到穹苍。然后是求神拯救，并引用神在圣所里的应许：基列、玛拿西、以法莲、犹大、摩押、以东、非利士。最后诗人承认：人的帮助是枉然的，我们倚靠神才得施展大能。",
+    "en": "A composite of two older psalms: verses 1–5 are nearly Psalm 57:7–11 and verses 6–13 nearly Psalm 60:5–12. The psalmist begins: my heart is steadfast, O God; awake, lyre and harp, I will awaken the dawn. He will thank God among the peoples, for His steadfast love is higher than the heavens and His faithfulness reaches the clouds. Then comes a plea for rescue and God's oracle from the sanctuary: Gilead, Manasseh, Ephraim, Judah, Moab, Edom, Philistia. At the end: human help is worthless; with God we shall do valiantly."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么把两首诗拼在一起？",
+        "en": "Why combine two psalms?"
+      },
+      "answer": {
+        "zh": "诗篇 57 篇是大卫在洞里逃避扫罗时的祷告，诗篇 60 篇是战争中的求助。把二者合并，也许是为了在新的情境（例如被掳回归后）重新使用这些诗，让前半的信心支持后半的祈求。这种重新使用旧诗的做法，说明诗篇是活的祷告，可以在新处境里再用。",
+        "en": "Psalm 57 is David's prayer hiding from Saul and Psalm 60 a plea in war. Combining them may reflect reuse in a new situation (perhaps after exile), the first half's confidence supporting the second half's plea. Reusing older psalms shows the Psalms are living prayers that can serve new circumstances."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「我自己要极早醒起」是什么意思？",
+        "en": "What does \"I will awaken the dawn\" mean?"
+      },
+      "answer": {
+        "zh": "原文可以理解为「我要唤醒黎明」，诗人说他要在天还没亮时就起来歌唱。他不是等神来叫醒，而是主动醒起。这是一种敬拜的热忱。",
+        "en": "The Hebrew can mean \"I will wake the dawn\": he will rise to sing before daylight, not waiting to be awakened. It shows eager worship."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「摩押是我的沐浴盆」是什么意思？",
+        "en": "What does \"Moab is my washbasin\" mean?"
+      },
+      "answer": {
+        "zh": "这是神在圣所里宣告对周围列国的权柄：以色列的各支派属他，摩押被降为洗脚的盆，以东被抛鞋（表示拥有的权利，路得记 4:7），非利士要被呼喊得胜。这些画面描写神对周围邻国的主权。",
+        "en": "God declares His authority over the nations around: Israel's tribes are His, Moab is reduced to a washbasin, over Edom He throws His sandal (a sign of claiming ownership, Ruth 4:7), and over Philistia He shouts in triumph. The images picture God's sovereignty over neighboring peoples."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 11 节「你不是丢弃了我们吗？」是什么意思？",
+        "en": "What does \"Have You not rejected us?\" mean?"
+      },
+      "answer": {
+        "zh": "诗人承认，之前的败仗让人觉得神已经离开。这是真诚的疑问，不是不信。他把这个疑问放在祈祷里，然后宣告第 12–13 节：人的帮助是枉然的，我们倚靠神。这个结尾说明，对现实的诚实和对神的信靠可以并存。",
+        "en": "The psalmist admits that earlier defeat made it feel as if God had left. This is honest questioning, not unbelief. He places the question in prayer and then declares verses 12–13: human help is vain; we rely on God. Honest assessment of reality and trust in God can coexist."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这首诗的「慈爱」和「诚实」有什么含义？",
+        "en": "What do \"steadfast love\" and \"faithfulness\" mean here?"
+      },
+      "answer": {
+        "zh": "「慈爱」（hesed）是神立约的爱，「诚实」（emet）是神的信实可靠。第 4 节说这两样超过诸天，达到穹苍，是想说神的爱没有边界。这也是整首诗信心的根基。",
+        "en": "\"Steadfast love\" (hesed) is God's covenant love and \"faithfulness\" (emet) His reliability. Verse 4 says they exceed the heavens and reach the clouds: God's love has no limits. It is the foundation of the psalm's confidence."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "醒起歌唱",
+        "en": "Awake to sing"
+      },
+      "note": {
+        "zh": "信心带来行动：先立定，后歌唱。",
+        "en": "Faith leads to action: steadfast first, then singing."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "慈爱大过诸天",
+        "en": "Love higher than the heavens"
+      },
+      "note": {
+        "zh": "神的爱没有高度和边界。",
+        "en": "God's love has no height or bound."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "人的帮助是枉然的",
+        "en": "Human help is vain"
+      },
+      "note": {
+        "zh": "结尾把信靠放在神，而不是人。",
+        "en": "The conclusion rests trust in God, not people."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "坚定",
+      "note": {
+        "zh": "「坚定」意思是稳固、确定，心不摇动。",
+        "en": "\"Steadfast\" means firm and settled, heart not shaken."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "圣洁",
+      "note": {
+        "zh": "「圣洁」指神在圣所里发出的话，也指他的誓言。",
+        "en": "\"Holiness\" is God's word from the sanctuary, also His oath."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "向以东抛鞋",
+      "note": {
+        "zh": "「抛鞋」是表示占有的动作（路得记 4:7）。",
+        "en": "Throwing a sandal is an act of claiming possession (Ruth 4:7)."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "坚固城",
+      "note": {
+        "zh": "「坚固城」指以东的首都，也有人认为是比喻。",
+        "en": "The \"fortified city\" probably is Edom's stronghold, though some take it figuratively."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "施展大能",
+      "note": {
+        "zh": "「施展大能」意思是「行得有力」，是靠神才能。",
+        "en": "\"Valiantly\" means acting with strength, but only through God."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在一个新的难处里，不妨「重新使用」一首你以前用过的祷告。今天读诗篇 57:7–11，用它作为今天的开始。",
+    "en": "In a new difficulty, \"reuse\" a prayer you have prayed before. Read Psalm 57:7–11 today as the start of your day."
+  }
+}

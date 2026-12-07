@@ -1,0 +1,222 @@
+{
+  "bookId": "psalms",
+  "chapter": 110,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 110 篇：祭司君王",
+    "en": "Psalm 110: Priest and King"
+  },
+  "subtitle": {
+    "zh": "耶和华对我主说：你坐在我的右边，等我使你仇敌作你的脚凳。",
+    "en": "The LORD says to my Lord: Sit at My right hand until I make Your enemies a footstool for Your feet."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这是新约中被引用最多的诗篇之一。诗人说：耶和华对我主说，你坐在我的右边，等我使你仇敌作你的脚凳。这位「主」要在锡安掌权，他的民甘心牺牲自己；耶和华起了誓，说：你是照着麦基洗德的等次永远为祭司。诗的后半写他在列邦中审判，最后一节说他要喝路旁的河水，抬起头来。这首诗只有七节，却把君王和祭司两个身份合在一起，而这在旧约中是特别的：君王属犹大，祭司属利未，两者通常分开。",
+    "en": "One of the most quoted psalms in the New Testament. The psalmist says: The LORD says to my Lord, sit at My right hand until I make Your enemies a footstool. This \"Lord\" will rule from Zion, and his people offer themselves freely; the LORD has sworn: You are a priest forever after the order of Melchizedek. The latter part has him judging among nations, and the last verse says he will drink from the brook by the way and lift up his head. Only seven verses, yet it joins king and priest, unusual in the Old Testament, where kings came from Judah and priests from Levi."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣怎样用这首诗？",
+        "en": "How does Jesus use this psalm?"
+      },
+      "answer": {
+        "zh": "马太福音 22:41–46 记载耶稣问法利赛人：基督是谁的子孙？他们说是大卫的子孙。耶稣引用第 1 节问：大卫既被圣灵感动，称他为主，怎么又是他的儿子呢？这不是要否定基督是大卫的后裔，而是指出这位基督大于大卫。使徒行传 2:34–35 彼得也引用这节说明耶稣的复活与升天。",
+        "en": "In Matthew 22:41–46 Jesus asks the Pharisees whose son the Christ is; they say David's. He quotes verse 1: if David, inspired by the Spirit, calls him Lord, how is he his son? It is not denying the Christ is David's descendant but showing he is greater than David. Peter also cites it in Acts 2:34–35 for Jesus' resurrection and ascension."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「麦基洗德」是谁？",
+        "en": "Who is Melchizedek?"
+      },
+      "answer": {
+        "zh": "创世记 14:18–20 记载撒冷王麦基洗德是至高神的祭司，他为亚伯兰祝福，亚伯兰给他十分之一。他在旧约里只出现这两处。希伯来书 5–7 章用这首诗说明耶稣是照着麦基洗德等次的永远大祭司，不是照着利未支派亚伦的等次。",
+        "en": "Genesis 14:18–20 records Melchizedek king of Salem as priest of God Most High who blessed Abram and received a tenth. He appears only here and in this psalm. Hebrews 5–7 uses this psalm to show Jesus is a priest forever after the order of Melchizedek, not of Levi and Aaron."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「耶和华对我主说」是谁对谁说话？",
+        "en": "Who is speaking to whom?"
+      },
+      "answer": {
+        "zh": "第一个「耶和华」是神的名字，第二个「主」是另一个称呼（adoni，「我的主」）。在旧约背景下，诗人称一位君王为「我主」，神对他说话。新约把「我主」理解为基督，是神对基督说话。在原来的情境下，也有人认为这是对大卫的某位后裔君王加冕的宣告。",
+        "en": "The first \"LORD\" is God's name; the second \"Lord\" is a different word (adoni, \"my lord\"). In the Old Testament setting the poet calls a king \"my lord\" and God addresses him. The New Testament understands \"my Lord\" as the Christ, God speaking to Him. Some see the original setting as an enthronement oracle for a Davidic king."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 3 节和第 7 节为什么难懂？",
+        "en": "Why are verses 3 and 7 hard?"
+      },
+      "answer": {
+        "zh": "第 3 节原文很难，和合本译作「你的民要以圣洁的妆饰为衣，甘心牺牲自己；你的民多如清晨的甘露」，不同译本差别很大，有的译作「在圣山上」或「你的青年人像晨露」。第 7 节「喝路旁的河水」也不易解，有人认为是战士在追击中得力。因此不要对这两节的具体字句过度推论。",
+        "en": "Verse 3 is difficult: the Chinese Union Version reads \"your people will offer themselves freely in holy attire, your people like morning dew,\" while other translations read \"on the holy mountains\" or \"your young men like dew.\" Verse 7, drinking from the brook, is also unclear; some think it refers to a warrior refreshed in pursuit. So avoid over-reading these two verses."
+      },
+      "relatedVerses": [
+        3,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「脚凳」是什么意思？",
+        "en": "What does \"footstool\" mean?"
+      },
+      "answer": {
+        "zh": "古代君王把敌人踩在脚下，象征完全得胜（约书亚记 10:24）。这里是神应许：他要使仇敌降服。哥林多前书 15:25 保罗引用这节说基督必须作王，直到神把一切仇敌都放在他的脚下。",
+        "en": "Ancient kings put feet on conquered enemies' necks as a sign of full victory (Joshua 10:24). God promises to subdue the enemies. In 1 Corinthians 15:25 Paul cites it: Christ must reign until God has put all His enemies under His feet."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "坐在我的右边",
+        "en": "Sit at My right hand"
+      },
+      "note": {
+        "zh": "新约引用最多的一节，指向基督的尊荣。",
+        "en": "The most-quoted verse in the New Testament, pointing to Christ's exaltation."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "从锡安掌权",
+        "en": "Ruling from Zion"
+      },
+      "note": {
+        "zh": "君王的权柄与百姓甘心的回应。",
+        "en": "The king's authority and his people's willing response."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "祭司君王",
+        "en": "Priest-king"
+      },
+      "note": {
+        "zh": "全诗最特别的一节：君王又是祭司，永远不变。",
+        "en": "The most distinctive verse: king and priest forever, with an oath."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "我主",
+      "note": {
+        "zh": "「我主」（adoni）是对君王的尊称。",
+        "en": "\"My Lord\" (adoni) is a title of respect for a king."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "右边",
+      "note": {
+        "zh": "「右边」是最尊贵的位置。",
+        "en": "The right hand is the place of highest honor."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "甘心",
+      "note": {
+        "zh": "「甘心」指自愿，没有强迫。",
+        "en": "\"Freely\" means willingly, without compulsion."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "起了誓",
+      "note": {
+        "zh": "「起了誓」说明这个祭司职分是神亲自立誓的。",
+        "en": "\"Sworn\" shows God personally confirmed this priesthood by oath."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "麦基洗德",
+      "note": {
+        "zh": "「麦基洗德」意思是「公义的王」（希伯来书 7:2）。",
+        "en": "\"Melchizedek\" means \"king of righteousness\" (Hebrews 7:2)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想想你生命里谁是「王」。今天默念这一节：「你坐在我的右边。」用一句话把一件你想自己掌控的事交给他。",
+    "en": "Who reigns in your life? Today meditate on this verse and entrust one thing you want to control to Him in a single sentence."
+  }
+}

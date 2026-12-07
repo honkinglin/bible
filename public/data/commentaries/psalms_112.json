@@ -1,0 +1,224 @@
+{
+  "bookId": "psalms",
+  "chapter": 112,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 112 篇：敬畏耶和华的人有福",
+    "en": "Psalm 112: Blessed Is the One Who Fears the LORD"
+  },
+  "subtitle": {
+    "zh": "他心坚定，倚靠耶和华。",
+    "en": "His heart is steady, trusting in the LORD."
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "这是与诗篇 111 配对的字母诗。111 篇讲神的作为，112 篇讲敬畏神的人。诗人说：敬畏耶和华、甚喜爱他命令的人有福。他的后裔强盛，他家有财物，他的公义存到永远。正直人在黑暗中有光向他发现，他有恩惠、有怜悯、有公义。他施恩、借贷、周济贫穷；他不怕凶恶的信息，心里坚定。最后恶人看见便恼恨，他们的心愿要归灭绝。",
+    "en": "The acrostic companion to Psalm 111. That psalm is about God's works; this one about the person who fears Him. Blessed is the one who fears the LORD and delights in His commandments. His offspring will be mighty, wealth is in his house, and his righteousness endures forever. Light dawns in the darkness for the upright; he is gracious, merciful and righteous. He lends generously and gives freely to the poor, and is not afraid of bad news, his heart steady. The wicked see it and are angry; their desire comes to nothing."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗是承诺信神的人一定富有吗？",
+        "en": "Does this promise believers will be rich?"
+      },
+      "answer": {
+        "zh": "第 3 节说「他家中有货物，有钱财」，但同样重要的是第 5、9 节：他施恩、借贷、周济贫穷。许多解经家认为这是智慧文学的概括性描写，说明慷慨和敬畏神的人通常得到祝福，而不是保证每一个信徒必得财富。约伯记和传道书也提醒，义人也会遇到患难。",
+        "en": "Verse 3 says wealth is in his house, but equally important are verses 5 and 9: he lends generously and gives to the poor. Many interpreters see this as a general wisdom description that generosity and fear of God are typically blessed, not a guarantee of wealth for every believer. Job and Ecclesiastes remind us that the righteous also suffer."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 4 节「有恩惠，有怜悯，有公义」是形容谁？",
+        "en": "Who is described in verse 4?"
+      },
+      "answer": {
+        "zh": "这几个词在诗篇 111:4 是形容神的，在这里形容敬畏神的人。意思是：敬畏神的人逐渐有神的样式。这也是新约「效法神」的主题（以弗所书 5:1）。",
+        "en": "These words describe God in Psalm 111:4 and here describe the one who fears God, suggesting that those who fear God come to resemble Him. It is also the New Testament theme of imitating God (Ephesians 5:1)."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「他的仁义存到永远」是什么意思？",
+        "en": "What does \"his righteousness endures forever\" mean?"
+      },
+      "answer": {
+        "zh": "「仁义」原文是 tsedaqah，包含公义和对穷人的慈善。哥林多后书 9:9 引用第 9 节，说明基督徒的施舍也有永远的价值。",
+        "en": "The Hebrew tsedaqah means righteousness including generosity to the poor. 2 Corinthians 9:9 quotes verse 9 to show Christian giving has lasting value."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么说「必不怕凶恶的信息」？",
+        "en": "Why \"not afraid of bad news\"?"
+      },
+      "answer": {
+        "zh": "不是说他从不遇到坏消息，而是说他的心因为倚靠神而不被惊动（第 7–8 节）。这是信靠的结果：不是没有难处，而是不被难处压垮。",
+        "en": "Not that he never gets bad news, but that trusting God keeps his heart unshaken (verses 7–8). Trust does not remove difficulty but keeps one from being crushed."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "最后一节的恶人为什么「咬牙」？",
+        "en": "Why do the wicked \"gnash their teeth\"?"
+      },
+      "answer": {
+        "zh": "恶人看到义人蒙福而恼恨，这是一幅嫉妒的图画（诗篇 37:12）。他们的心愿归于灭绝，是对比：义人的名被记念（第 6 节），恶人的盼望消灭。",
+        "en": "The wicked see the righteous blessed and are enraged, a picture of envy (Psalm 37:12). Their desires perish, in contrast to the righteous being remembered (verse 6)."
+      },
+      "relatedVerses": [
+        6,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "有福的人",
+        "en": "The blessed"
+      },
+      "note": {
+        "zh": "敬畏神的人喜爱他的命令。",
+        "en": "Those who fear God delight in His commands."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        9
+      ],
+      "title": {
+        "zh": "慷慨的人",
+        "en": "The generous"
+      },
+      "note": {
+        "zh": "施舍与怜悯是敬畏神的表现。",
+        "en": "Giving and mercy show fear of the LORD."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "心坚定",
+        "en": "A steady heart"
+      },
+      "note": {
+        "zh": "面对坏消息，心仍然稳固。",
+        "en": "A steady heart amid bad news."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "甚喜爱",
+      "note": {
+        "zh": "「甚喜爱」是以他的命令为乐，不只是遵守。",
+        "en": "\"Delights\" is taking joy in His commands, not mere compliance."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "光",
+      "note": {
+        "zh": "「光」是在黑暗中的指引与希望。",
+        "en": "\"Light\" is guidance and hope in darkness."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "记念",
+      "note": {
+        "zh": "「被记念」指名字不被遗忘。",
+        "en": "\"Remembered\" means his name is not forgotten."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "周济",
+      "note": {
+        "zh": "「周济」是散布，像撒种一样慷慨。",
+        "en": "\"Scatter\" means giving freely, like sowing seed."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "角",
+      "note": {
+        "zh": "「角」象征尊荣与力量。",
+        "en": "\"Horn\" symbolizes honor and strength."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天做一件小事：选一个需要帮助的人，以不被察觉的方式周济他，这是「施恩」的最小一步。",
+    "en": "Do one small thing today: choose someone in need and help them quietly. That is the smallest step of generosity."
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "bookId": "psalms",
+  "chapter": 111,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 111 篇：耶和华的作为本为大",
+    "en": "Psalm 111: Great Are the LORD's Works"
+  },
+  "subtitle": {
+    "zh": "敬畏耶和华是智慧的开端。",
+    "en": "The fear of the LORD is the beginning of wisdom."
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "这首诗以「你们要赞美耶和华」开头，是一首字母诗：原文每一行以希伯来字母顺序开头，共二十二行，像一首便于记忆的赞美歌。诗人说他要在正直人的大会中一心称谢耶和华。他赞美神的作为本为大，他的公义存到永远；他行奇事使人记念，有恩惠有怜悯；他赐粮食给敬畏他的人，永远记念他的约；他向百姓施行救赎。最后一节说：敬畏耶和华是智慧的开端，凡遵行他命令的是聪明人。",
+    "en": "An acrostic psalm: each line begins with the next letter of the Hebrew alphabet, twenty-two lines, easy to memorize. After \"Praise the LORD,\" the poet will thank the LORD with his whole heart in the assembly of the upright. He praises God's works as great, His righteousness enduring forever; He has made His wonders memorable, gracious and merciful; He provides food for those who fear Him and remembers His covenant; He sent redemption to His people. The last verse: the fear of the LORD is the beginning of wisdom; all who practice it have good understanding."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "什么是字母诗？",
+        "en": "What is an acrostic psalm?"
+      },
+      "answer": {
+        "zh": "字母诗是每一行（或每一节）依次用希伯来字母开头的诗，像诗篇 9–10、25、34、37、111、112、119、145。这样的结构帮助记忆，也象征「从头到尾」的完整，意思是赞美神的话是全面的。中文翻译里看不到这个结构，所以需要在注解里说明。",
+        "en": "An acrostic begins each line or verse with successive Hebrew letters, as in Psalms 9–10, 25, 34, 37, 111, 112, 119 and 145. It aids memory and suggests completeness, \"from A to Z.\" The structure is invisible in Chinese translation, so a note is needed."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 5 节「赐粮食」是什么意思？",
+        "en": "What does \"gives food\" mean?"
+      },
+      "answer": {
+        "zh": "「粮食」可能指神在旷野赐吗哪（出埃及记 16 章），也可以指神日常的供应。第 5 节紧接着说「他必永远记念他的约」，说明神的供应与他的约连在一起。",
+        "en": "\"Food\" may recall the manna in the wilderness (Exodus 16) or God's daily provision. The next phrase, \"He remembers His covenant forever,\" ties provision to the covenant."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么说「他的名圣而可畏」？",
+        "en": "Why \"holy and awesome is His name\"?"
+      },
+      "answer": {
+        "zh": "第 9 节的「可畏」是敬畏的意思，不是惊吓。圣洁与可敬畏是神的名的两面，也是诗人在赞美中所强调的：神既施行救赎，也不可被轻看。这是旧约里常见的神观。",
+        "en": "\"Awesome\" here means reverence, not terror. Holiness and awe are two sides of God's name, and the poet stresses that God redeems and is also not to be trifled with. A common Old Testament view of God."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「敬畏是智慧的开端」是什么意思？",
+        "en": "What does \"fear of the LORD is the beginning of wisdom\" mean?"
+      },
+      "answer": {
+        "zh": "这句话也出现在箴言 1:7、9:10 和约伯记 28:28。「敬畏」不是害怕，而是承认神是神，自己不是，并愿意顺从他。「开端」既指起点，也指首要的部分。这句话把诗篇和智慧书联系在一起。",
+        "en": "This also appears in Proverbs 1:7 and 9:10 and Job 28:28. \"Fear\" is not terror but acknowledging that God is God and I am not, and willingness to obey. \"Beginning\" can mean both starting point and chief part. It links the Psalms to wisdom literature."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这首诗和诗篇 112 篇有什么关系？",
+        "en": "How does it relate to Psalm 112?"
+      },
+      "answer": {
+        "zh": "诗篇 111 和 112 都是字母诗，结构相似：111 篇讲神的品格，112 篇讲敬畏神的人。许多词句在两篇里重复（例如「他的公义存到永远」「有恩惠有怜悯」），好像敬畏神的人像神。读两篇时可以对比着读。",
+        "en": "Psalms 111 and 112 are both acrostics with parallel structure: 111 is about God's character, 112 about the person who fears Him. Phrases repeat (\"His righteousness endures forever,\" \"gracious and merciful\"), as though those who fear God resemble Him. Read them side by side."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "一心称谢",
+        "en": "With the whole heart"
+      },
+      "note": {
+        "zh": "赞美从公共的聚会开始，也是全心的。",
+        "en": "Praise begins in the assembly and is wholehearted."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        9
+      ],
+      "title": {
+        "zh": "恩惠、怜悯、约",
+        "en": "Grace, mercy, covenant"
+      },
+      "note": {
+        "zh": "神的作为包含记念、供应和救赎。",
+        "en": "God's works include remembering, providing and redeeming."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "智慧的开端",
+        "en": "Beginning of wisdom"
+      },
+      "note": {
+        "zh": "诗以智慧书的话结尾。",
+        "en": "It ends with a wisdom-literature line."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "一心",
+      "note": {
+        "zh": "「一心」是全心，不是分散的。",
+        "en": "\"With the whole heart\" is undivided."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "考察",
+      "note": {
+        "zh": "「考察」是用心研究，神的作为值得深入思考。",
+        "en": "\"Studied\" means careful pondering; God's works deserve it."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "记念",
+      "note": {
+        "zh": "神的作为被设计成让人「记念」。",
+        "en": "God's works are made memorable."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "救赎",
+      "note": {
+        "zh": "「救赎」是赎回，常指出埃及。",
+        "en": "\"Redemption\" is buying back, often meaning the Exodus."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "开端",
+      "note": {
+        "zh": "「开端」也有「首要」的意思。",
+        "en": "\"Beginning\" can also mean \"chief part.\""
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天选一件神过去为你做过的事，把它写成一句话，贴在你每天看得见的地方。",
+    "en": "Choose one thing God has done for you in the past and write it in a single line where you will see it daily."
+  }
+}

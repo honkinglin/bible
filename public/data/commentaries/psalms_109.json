@@ -1,0 +1,252 @@
+{
+  "bookId": "psalms",
+  "chapter": 109,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 109 篇：受冤屈者的咒诅与求告",
+    "en": "Psalm 109: The Prayer of the Falsely Accused"
+  },
+  "subtitle": {
+    "zh": "任凭他们咒骂，惟愿你赐福。",
+    "en": "Let them curse, but You will bless."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这是诗篇里最严厉的咒诅诗。诗人说：恶人的嘴和诡诈人的口攻击我，他们以恶报善、以恨报爱，但我专心祷告。接着是长长的一段咒诅（6–19 节）：愿他受审时被定罪，愿他的年日短少，愿他的儿女成为孤儿，愿他的名字被涂抹。然后诗人转向自己：我困苦穷乏，内心受伤；求你照你的慈爱拯救我，使他们知道这是你的手。最后他说：任凭他们咒骂，惟愿你赐福；他必站在穷乏人的右边，救他脱离审判他灵魂的人。",
+    "en": "The harshest imprecatory psalm. The psalmist says: wicked and deceitful mouths are opened against me; they repay evil for good and hatred for love, but I am a man of prayer. Then a long series of curses (6–19): let him be condemned when tried, his days few, his children fatherless, his name blotted out. Then he turns to himself: I am poor and needy, my heart is wounded; deliver me in Your steadfast love so they know this is Your hand. At the end: let them curse, but You will bless; He stands at the right hand of the needy to save him from those who condemn his soul."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这些咒诅是诗人自己的话吗？",
+        "en": "Are these curses the psalmist's own words?"
+      },
+      "answer": {
+        "zh": "有解经家提出，第 6–19 节可能是诗人引用敌人对他所说的咒诅，第 20 节（「这就是我对头……所受的报应」）可以读作「这就是我对头从耶和华那里所要的报应」，因为这些咒诅从复数的敌人忽然变成单数的「他」。这是一种读法，但并非所有学者都同意。另一种读法认为这些话就是诗人自己的祈求。",
+        "en": "Some interpreters suggest verses 6–19 may be the enemies' curses against him, quoted by the psalmist, since the plural enemies suddenly become a singular \"he,\" and verse 20 could read \"this is the reward of my accusers from the LORD [they wish on me].\" That is one reading but not all scholars agree. Another reading takes the words as the psalmist's own prayer."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        20
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "基督徒怎样读这样的诗？",
+        "en": "How should Christians read such a psalm?"
+      },
+      "answer": {
+        "zh": "许多基督徒认为这样的诗不是我们对敌人说的话，而是让我们诚实地把怒气和伤痛交给神，由神来审判。耶稣教导要爱仇敌、为逼迫我们的人祷告（马太福音 5:44），保罗也说「不要自己伸冤」（罗马书 12:19）。所以应当同时看这两面：诗歌表达受害者的呼求，福音带来饶恕的路径。",
+        "en": "Many Christians read such psalms not as words to speak to enemies but as honest ways to hand anger and hurt to God, who judges. Jesus teaches love for enemies and prayer for persecutors (Matthew 5:44), and Paul says do not avenge yourselves (Romans 12:19). Both sides belong: the psalm voices the victim's cry, the gospel opens a path of forgiveness."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "使徒行传怎样引用第 8 节？",
+        "en": "How does Acts quote verse 8?"
+      },
+      "answer": {
+        "zh": "使徒行传 1:20 记载彼得在犹大死后引用「愿别人得他的职分」，说明要补选一个使徒。这是新约作者把诗篇的话应用到犹大的事上。这并不表示所有这类咒诅诗都是预言，而是说诗篇的话可以与基督的事连在一起。",
+        "en": "Acts 1:20 records Peter quoting \"let another take his office\" after Judas's death to justify choosing a replacement apostle. The New Testament writer applies the psalm's words to Judas. It does not mean all such psalms are predictions but that the psalm's language can connect with Christ's story."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「我专心祈祷」是什么意思？",
+        "en": "What does \"I am a man of prayer\" mean?"
+      },
+      "answer": {
+        "zh": "第 4 节原文很简短，直译是「我是祷告」。意思是诗人面对攻击，唯一的回应就是祷告，没有以暴制暴。这句话是整首诗的关键：所有的咒诅，都是在祷告中向神说的。",
+        "en": "The Hebrew of verse 4 is terse, literally \"I am prayer.\" It means that facing attack the psalmist's only response is prayer, not violence. It is the key: all the curses are spoken to God in prayer."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "结尾的「站在穷乏人的右边」是什么意思？",
+        "en": "What does \"stands at the right hand of the needy\" mean?"
+      },
+      "answer": {
+        "zh": "第 6 节说恶人站在被告「右边」作控告者，第 31 节说神站在穷乏人「右边」作辩护者。同一个位置，两种角色。结尾的盼望是：神站在受冤屈的人一边。",
+        "en": "Verse 6 places an accuser at the defendant's right hand; verse 31 puts God at the right hand of the needy as defender. Same position, opposite roles. The hope at the end is that God stands with the wronged."
+      },
+      "relatedVerses": [
+        6,
+        31
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "无故的攻击",
+        "en": "Attacked without cause"
+      },
+      "note": {
+        "zh": "以恶报善，以恨报爱，诗人的回应是祷告。",
+        "en": "Evil for good, hatred for love; his response is prayer."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "咒诅的段落",
+        "en": "The curses"
+      },
+      "note": {
+        "zh": "难读的一段，需要与第 20 节的读法并看。",
+        "en": "The hard section, to be read with attention to verse 20."
+      },
+      "badge": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21,
+        22,
+        26
+      ],
+      "title": {
+        "zh": "转向神的慈爱",
+        "en": "Turning to God's love"
+      },
+      "note": {
+        "zh": "求救的依据是神的慈爱，不是自己的义。",
+        "en": "The basis of his plea is God's steadfast love, not his righteousness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        28,
+        30,
+        31
+      ],
+      "title": {
+        "zh": "他赐福",
+        "en": "You will bless"
+      },
+      "note": {
+        "zh": "结尾回到赞美，神站在受冤屈者一边。",
+        "en": "It ends in praise: God stands with the wronged."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "闭口不言",
+      "note": {
+        "zh": "「闭口不言」是神的沉默，诗人最怕神不作声。",
+        "en": "\"Silent\" is God's silence, what the psalmist fears most."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "祈祷",
+      "note": {
+        "zh": "原文是「我是祷告」，意思是以祷告回应。",
+        "en": "\"I am prayer\" means he answers with prayer."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "对头",
+      "note": {
+        "zh": "「对头」（satan）原指控告者，也是后来「撒但」一词的字根。",
+        "en": "\"Accuser\" (satan) is the root of the later name Satan."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "祖宗的罪孽",
+      "note": {
+        "zh": "这里提到家族的罪，说明诗人觉得恶行深重。",
+        "en": "Mention of ancestral sin shows how grievous the wrong is."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "右边",
+      "note": {
+        "zh": "「右边」是辩护者站的位置。",
+        "en": "The right hand is where the defender stands."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你被人冤枉，这首诗给你一条路：不要先报复，先去神面前把话说完。今天写下一件你想对某人说的狠话，把它改写成给神的祷告。",
+    "en": "If you have been wronged, this psalm offers a way: don't retaliate first; finish your words before God. Write one harsh thing you want to say to someone today and rewrite it as a prayer to God."
+  }
+}

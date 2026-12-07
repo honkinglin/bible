@@ -1,0 +1,204 @@
+{
+  "bookId": "psalms",
+  "chapter": 114,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 114 篇：大地啊，你因见主的面就震动",
+    "en": "Psalm 114: Tremble, O Earth, at the Presence of the Lord"
+  },
+  "subtitle": {
+    "zh": "大地啊，你因见主的面，就是雅各神的面，便要震动。",
+    "en": "Tremble, O earth, at the presence of the Lord, at the presence of the God of Jacob."
+  },
+  "readingTime": "2 min",
+  "funOverview": {
+    "zh": "这是一首回忆出埃及的短诗，也属于哈列勒。诗人只用八节，把整个出埃及写成一幅画：以色列出了埃及，雅各家离开说异言之民；犹大成了神的圣所，以色列成了他所治理的国度。沧海看见就奔逃，约旦河倒流，大山像公羊一样踊跃，小山像羊羔一样跳舞。然后诗人突然发问：沧海啊，你为何奔逃？大山啊，你为何踊跃？答案：大地啊，你因见主的面便要震动。最后他叫磐石变为水池，坚石变为泉源。",
+    "en": "A short Exodus poem, also part of the Hallel. In eight verses the poet paints the whole Exodus: Israel went out of Egypt, the house of Jacob from a people of foreign speech; Judah became His sanctuary, Israel His dominion. The sea looked and fled, the Jordan turned back, the mountains skipped like rams, the hills like lambs. Then the poet asks: what ails you, sea, that you flee? Mountains, why skip? The answer: tremble, O earth, at the presence of the Lord. The last line: He turns the rock into a pool, the flint into a spring."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "海和约旦河为什么「奔逃」「倒流」？",
+        "en": "Why do the sea and Jordan \"flee\" and \"turn back\"?"
+      },
+      "answer": {
+        "zh": "诗人把出埃及时红海分开（出埃及记 14 章）和约书亚带领以色列过约旦河（约书亚记 3 章）并列在一起，写成大自然在神面前的反应。「海」和「河」被拟人化，仿佛看见神就吓得逃跑，这是古代近东人对水域的混乱形象的颠覆：神一出现，混乱就让路。",
+        "en": "The poet pairs the parting of the sea at the Exodus (Exodus 14) and the crossing of the Jordan under Joshua (Joshua 3) as nature's response to God. Sea and river are personified as fleeing in fear, overturning ancient Near Eastern imagery of chaotic waters: when God appears, chaos makes way."
+      },
+      "relatedVerses": [
+        3,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「说异言之民」是什么意思？",
+        "en": "What are \"people of strange language\"?"
+      },
+      "answer": {
+        "zh": "指埃及人，说着以色列人听不懂的话。这个说法强调以色列在埃及是异乡人（诗篇 81:5）。",
+        "en": "Egyptians, who spoke a language Israel did not understand, emphasizing Israel as foreigners in Egypt (Psalm 81:5)."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么山会像公羊羔一样跳舞？",
+        "en": "Why do mountains skip like rams and lambs?"
+      },
+      "answer": {
+        "zh": "这可能与西奈山的地震和神的显现有关（出埃及记 19:18；士师记 5:4–5）。诗人用欢快的画面写受造物对神同在的反应。第 7 节的答案揭示：不是因为山有意志，而是因为神的面。",
+        "en": "It may recall the quaking of Sinai at God's appearing (Exodus 19:18; Judges 5:4–5). The poet uses a playful image for creation's response to God's presence. Verse 7 gives the answer: not because the mountains choose, but because of God's face."
+      },
+      "relatedVerses": [
+        4,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "磐石变水池是指什么？",
+        "en": "What is the rock turned into a pool?"
+      },
+      "answer": {
+        "zh": "回顾出埃及记 17:6 和民数记 20:11，神使磐石出水。诗人用这个作为对神的供应的总结：连最坚硬的石头也能成为生命的泉源。保罗在哥林多前书 10:4 把旷野的磐石与基督联系起来，这是新约的解读。",
+        "en": "Recalls Exodus 17:6 and Numbers 20:11 where God brought water from the rock. The poet uses it to sum up God's provision: even flint becomes a spring of life. In 1 Corinthians 10:4 Paul connects the wilderness rock with Christ, a New Testament reading."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "出埃及与圣所",
+        "en": "Exodus and sanctuary"
+      },
+      "note": {
+        "zh": "出埃及的目的是让神的百姓成为他的圣所。",
+        "en": "The Exodus aims at God's people becoming His sanctuary."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "自然的反应",
+        "en": "Nature's response"
+      },
+      "note": {
+        "zh": "海逃、河退、山跳，是对神同在的反应。",
+        "en": "Sea flees, river turns, mountains skip: reactions to God's presence."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "主的面",
+        "en": "The Lord's face"
+      },
+      "note": {
+        "zh": "答案终于出现：因为神在这里。",
+        "en": "The answer arrives: because God is here."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "雅各家",
+      "note": {
+        "zh": "「雅各家」指以色列人。",
+        "en": "\"House of Jacob\" means the Israelites."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "圣所",
+      "note": {
+        "zh": "「圣所」指神所居住的地方，也指他的百姓。",
+        "en": "\"Sanctuary\" is where God dwells, here His people."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "倒流",
+      "note": {
+        "zh": "「倒流」指约旦河在约书亚过河时的水停住。",
+        "en": "\"Turned back\" refers to the Jordan stopping when Joshua crossed."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "震动",
+      "note": {
+        "zh": "「震动」是惧怕与敬畏，也可以是地震。",
+        "en": "\"Tremble\" is fear and awe, perhaps quaking."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "坚石",
+      "note": {
+        "zh": "「坚石」是硬石，指最难出水的地方。",
+        "en": "\"Flint\" is hard stone, the least likely place for water."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你生命里什么「海」或「河」好像挡在路上？今天对它说：「你为何奔逃？」然后想起神就在这里。",
+    "en": "What \"sea\" or \"river\" seems to block your way? Say to it today, \"Why do you flee?\" Then remember God is here."
+  }
+}

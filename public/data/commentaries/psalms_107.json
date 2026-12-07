@@ -1,0 +1,257 @@
+{
+  "bookId": "psalms",
+  "chapter": 107,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 107 篇：四种人，同一首感谢歌",
+    "en": "Psalm 107: Four Kinds of People, One Song of Thanks"
+  },
+  "subtitle": {
+    "zh": "但愿人因耶和华的慈爱和他向人所行的奇事都称赞他。",
+    "en": "Let them give thanks to the LORD for His steadfast love and His wondrous works to the children of man."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这是诗篇第五卷的开篇。诗人邀请「耶和华的赎民」说话，就是从东、西、南、北招聚来的人。然后他描写四种陷入绝境的人：旷野里漂流、又饥又渴的人；坐在黑暗里、被铁链捆锁的囚犯；因过犯受苦、临近死门的愚妄人；在海上遭遇狂风、无计可施的水手。每一组都是同样的模式：他们在苦难中哀求耶和华，他从祸患中搭救他们。然后是同样的副歌：愿人因他的慈爱称赞他。最后诗人提到神怎样使旷野变水潭、使骄傲的君王蒙羞，并呼吁有智慧的人留心思想耶和华的慈爱。",
+    "en": "The opening of Book Five. The psalmist calls on \"the redeemed of the LORD,\" those gathered from east, west, north and south. He describes four groups in distress: wanderers in the desert, hungry and thirsty; prisoners in darkness bound in chains; fools afflicted because of their sin, near the gates of death; sailors in a storm at sea, at their wits' end. Each follows the same pattern: they cried to the LORD in trouble and He delivered them, then the refrain: let them thank the LORD for His steadfast love. The psalm ends with God's reversals, turning desert to pools and bringing princes low, and a call for the wise to ponder the LORD's steadfast love."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗的四种人分别是谁？",
+        "en": "Who are the four groups?"
+      },
+      "answer": {
+        "zh": "第 4–9 节是旷野迷路的人；第 10–16 节是被囚的人，诗人说他们是因「违背神的话语」；第 17–22 节是病重的愚妄人，因自己的过犯受苦；第 23–32 节是遇到风暴的水手。这四种可能分别对应流亡、被囚、疾病和航海的真实经历，也可以看作人生各种绝境的代表。",
+        "en": "Verses 4–9 are desert wanderers; 10–16 prisoners, said to be there because they rebelled against God's words; 17–22 the sick fools afflicted by their own sin; 23–32 sailors in a storm. They may reflect real experiences of exile, imprisonment, illness and sea travel, and also represent various kinds of human desperation."
+      },
+      "relatedVerses": [
+        4,
+        10,
+        17,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么重复「他们在苦难中哀求耶和华」？",
+        "en": "Why repeat \"they cried to the LORD in their trouble\"?"
+      },
+      "answer": {
+        "zh": "这是一种教学式的重复，第 6、13、19、28 节几乎一样。这样重复，是让读者记住：无论是什么困境，出路是一样的——向神呼求。这也是对读者的邀请：你若在其中一种处境，也可以这样做。",
+        "en": "A teaching repetition: verses 6, 13, 19 and 28 are nearly identical. It teaches that whatever the trouble, the way out is the same: cry to God. It is also an invitation: if you are in one of these situations, you can pray likewise."
+      },
+      "relatedVerses": [
+        6,
+        13,
+        19,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "受苦都是因为自己犯罪吗？",
+        "en": "Is all suffering due to one's own sin?"
+      },
+      "answer": {
+        "zh": "第 11、17 节说第二、三组人受苦是因为违背神的话和自己的过犯，但第一组（旷野）和第四组（海上）并没有这样说。这首诗没有把一切苦难都归结为罪。约伯记反对这种简单化的结论，耶稣在约翰福音 9:1–3 也拒绝把一个人的盲眼简单归于罪。",
+        "en": "Verses 11 and 17 attribute the second and third groups' suffering to rebelling and sin, but the desert wanderers and sailors are not so described. The psalm does not reduce all suffering to sin. Job argues against that simple conclusion, and Jesus rejects it in John 9:1–3."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        17
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 29 节的风浪平静让人想到什么？",
+        "en": "What does the calming of the storm recall?"
+      },
+      "answer": {
+        "zh": "许多读者会想到耶稣平静风浪（马可福音 4:35–41），门徒问：「这到底是谁，连风和海也听从他了？」旧约里只有神能使风浪平静，所以这个事件让人看见耶稣所做的事与诗篇的话有联系。这是新约读者的联想，不是诗篇本身的说法。",
+        "en": "Many readers think of Jesus calming the storm (Mark 4:35–41), where the disciples ask, \"Who then is this, that even wind and sea obey Him?\" In the Old Testament only God calms the waves, so the event links Jesus' deed with the psalm's words. This is a New Testament readers' association, not the psalm's own claim."
+      },
+      "relatedVerses": [
+        25,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 33–42 节为什么写神的翻转？",
+        "en": "Why describe God's reversals in verses 33–42?"
+      },
+      "answer": {
+        "zh": "这几节写神使江河变为旷野，又使旷野变为水潭；使骄傲的人卑下，使穷乏人高升。诗人想说：世界的处境不是固定的，神可以改变。「这都因其间居民的罪恶」（第 34 节）说明这是公义的审判，而不是任意的。",
+        "en": "These verses show God turning rivers to desert and desert to pools, bringing princes low and lifting the needy. The point: circumstances are not fixed, and God can change them. \"Because of the wickedness of its inhabitants\" (verse 34) shows this is just judgment, not arbitrary."
+      },
+      "relatedVerses": [
+        33,
+        34,
+        35,
+        40,
+        41
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "赎民说话",
+        "en": "Let the redeemed speak"
+      },
+      "note": {
+        "zh": "诗从邀请被救赎的人开口开始。",
+        "en": "The psalm begins by inviting the redeemed to speak."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        13,
+        19,
+        28
+      ],
+      "title": {
+        "zh": "同一个呼求",
+        "en": "The same cry"
+      },
+      "note": {
+        "zh": "四次相同的句子，说明路径一样：求告耶和华。",
+        "en": "Four identical lines show the same path: call on the LORD."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        15,
+        21,
+        31
+      ],
+      "title": {
+        "zh": "四次副歌",
+        "en": "The refrain four times"
+      },
+      "note": {
+        "zh": "「但愿人因他的慈爱称赞他」是诗的节奏。",
+        "en": "\"Let them thank Him for His steadfast love\" is the poem's rhythm."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        43
+      ],
+      "title": {
+        "zh": "有智慧的，要留心",
+        "en": "The wise will heed"
+      },
+      "note": {
+        "zh": "结论是邀请人思想神的慈爱。",
+        "en": "The conclusion invites reflection on God's steadfast love."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "称谢",
+      "note": {
+        "zh": "「称谢」是诗的主题，也是对读者的邀请。",
+        "en": "\"Give thanks\" is the theme and an invitation."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "赎民",
+      "note": {
+        "zh": "「赎民」是被救赎的人，参见出埃及记 15:13。",
+        "en": "\"Redeemed\" are those ransomed; see Exodus 15:13."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "死荫",
+      "note": {
+        "zh": "「死荫」是极深的黑暗，见诗篇 23:4。",
+        "en": "\"Shadow of death\" is deep darkness, as in Psalm 23:4."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "醉酒的人",
+      "note": {
+        "zh": "「醉酒的人」形容水手在船上站立不稳。",
+        "en": "\"Drunk\" describes the sailors' unsteadiness on deck."
+      }
+    },
+    {
+      "verse": 43,
+      "word": "慈爱",
+      "note": {
+        "zh": "「慈爱」（hesed）呼应全诗，是神立约的爱。",
+        "en": "\"Steadfast love\" (hesed) echoes throughout, God's covenant love."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你现在属于这四种处境里的哪一种？今天读那一段，并把那句「他们在苦难中哀求耶和华」变成自己的祷告。",
+    "en": "Which of the four situations are you in? Read that section today and make \"they cried to the LORD in their trouble\" your own prayer."
+  }
+}

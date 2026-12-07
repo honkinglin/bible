@@ -1,0 +1,250 @@
+{
+  "bookId": "psalms",
+  "chapter": 106,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 106 篇：我们与祖宗一同犯罪",
+    "en": "Psalm 106: We Have Sinned, Like Our Fathers"
+  },
+  "subtitle": {
+    "zh": "我们与我们的祖宗一同犯罪；他因自己的名拯救他们。",
+    "en": "We have sinned, like our fathers; yet He saved them for His name's sake."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "这是一首认罪的历史诗，与诗篇 105 篇正好成对：105 篇只讲神的信实，106 篇讲以色列的失败。诗人开头说：要称谢耶和华，因他本为善。随后他坦白：我们与我们的祖宗一同犯罪。他回顾红海边的悖逆、旷野的贪欲、可拉一党的叛乱、何烈山的金牛犊、不信美地、巴力·毗珥的偶像、米利巴的怨言，以及进入迦南后学习外邦人的行为，甚至把儿女祭祀偶像。可是每一次，神都因他的名拯救、因记念他的约而后悔。诗人最后求神从外邦中招聚他们，并以对神的称颂作为第四卷的结束。",
+    "en": "A confessional history psalm, the counterpart of Psalm 105: that one tells of God's faithfulness, this one of Israel's failures. It begins: give thanks to the LORD, for He is good. Then the confession: we have sinned like our fathers. He recalls rebellion at the Red Sea, craving in the wilderness, Dathan and Abiram's revolt, the golden calf at Horeb, despising the land, idolatry at Baal-peor, grumbling at Meribah, and after entering Canaan imitating the nations, even sacrificing children to idols. Yet each time God saved for His name's sake and relented remembering His covenant. The prayer ends asking God to gather them from the nations, followed by the doxology closing Book Four."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么要认祖宗的罪？",
+        "en": "Why confess the fathers' sins?"
+      },
+      "answer": {
+        "zh": "第 6 节说「我们与我们的祖宗一同犯罪」，不是把责任推给前辈，而是承认这一代人和前辈同样在犯罪。这与利未记 26:40、尼希米记 9 章、但以理书 9 章的认罪祷告相似。群体的认罪让后人知道，历史不是只有荣耀。",
+        "en": "Verse 6 says \"we have sinned like our fathers,\" not shifting blame but admitting this generation shares the same sin. Similar corporate confessions appear in Leviticus 26:40, Nehemiah 9 and Daniel 9. Confessing together reminds descendants that history is not only glory."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 15 节「将他们所求的赐给他们，却使他们的心灵软弱」是什么意思？",
+        "en": "What does verse 15 mean: God gave what they asked, but sent leanness to their souls?"
+      },
+      "answer": {
+        "zh": "这回顾的是民数记 11 章（对照诗篇 78:29–31）：百姓贪求肉食，神给了鹌鹑，也降灾。和合本说「使他们的心灵软弱」，有的译本译作「使他们消瘦」。无论哪种，意思都是：得到所贪求的，却失去灵里的健康。",
+        "en": "This recalls Numbers 11 (compare Psalm 78:29–31): the people craved meat, God gave quail and sent a plague. The Chinese Union Version says \"weakened their souls\"; other translations say \"sent a wasting disease among them.\" Either way: getting what they craved cost them spiritual health."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "非尼哈为什么「算为义」？",
+        "en": "Why was Phinehas \"counted as righteousness\"?"
+      },
+      "answer": {
+        "zh": "民数记 25 章记载以色列人在巴力·毗珥与外邦女子淫乱、拜偶像，瘟疫流行，祭司非尼哈起来执行审判，瘟疫止息。「那就算为他的义」（第 31 节）与创世记 15:6 对亚伯拉罕的话用词相同。这段经文涉及暴力，需要连同民数记 25 章一起读，并要把它看作非常特殊的历史情境，不可当作今天信徒的行为榜样。",
+        "en": "Numbers 25 records Israel's immorality and idolatry at Baal-peor with plague, and the priest Phinehas executing judgment so the plague stopped. \"Counted to him as righteousness\" (verse 31) uses the same wording as Genesis 15:6 for Abraham. The passage involves violence and should be read with Numbers 25 as a very particular situation, not a model for believers' conduct today."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 37–38 节的「祭祀鬼魔」是什么？",
+        "en": "What is sacrificing to \"demons\" in verses 37–38?"
+      },
+      "answer": {
+        "zh": "这里写以色列人学迦南人的做法，把自己的儿女献给偶像。申命记 12:31 和耶利米书 7:31 都严厉谴责这样的行为。诗人说「那地就被血污秽了」，说明这不是小事，而是最严重的背叛。",
+        "en": "Israel imitated Canaanite practice and offered their own children to idols. Deuteronomy 12:31 and Jeremiah 7:31 condemn this severely. \"The land was polluted with blood\" shows it was no small matter but the gravest betrayal."
+      },
+      "relatedVerses": [
+        37,
+        38,
+        39
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "诗为什么以神的怜悯结束？",
+        "en": "Why end with God's compassion?"
+      },
+      "answer": {
+        "zh": "在整段失败的历史之后，诗人写神听见他们的哀告，记念他的约，照丰盛的慈爱后悔（第 44–46 节）。这给读者的信息是：神的信实比人的失败更大。最后第 48 节是诗篇第四卷的结尾颂赞，与第 1 节的「赞美」前后呼应。",
+        "en": "After a long history of failure the psalmist writes that God heard their cry, remembered His covenant and relented in abundant love (verses 44–46). The message: God's faithfulness is greater than human failure. Verse 48 is the doxology closing Book Four, echoing the praise of verse 1."
+      },
+      "relatedVerses": [
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "我们一同犯罪",
+        "en": "We have sinned"
+      },
+      "note": {
+        "zh": "认罪的开始：不推给祖宗，也不推给环境。",
+        "en": "Confession begins by not blaming ancestors or circumstances."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "换了荣耀",
+        "en": "Exchanged glory"
+      },
+      "note": {
+        "zh": "把荣耀的神换成吃草之牛的像，是偶像崇拜的荒谬。",
+        "en": "Exchanging glory for the image of a grass-eating ox shows idolatry's absurdity."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        23
+      ],
+      "title": {
+        "zh": "摩西站在当中",
+        "en": "Moses in the breach"
+      },
+      "note": {
+        "zh": "摩西为百姓代求，神的忿怒转消。",
+        "en": "Moses interceded and God's anger turned away."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        44,
+        45,
+        46
+      ],
+      "title": {
+        "zh": "神仍然怜悯",
+        "en": "God still shows mercy"
+      },
+      "note": {
+        "zh": "最后的回应是神的信实，不是人的功劳。",
+        "en": "The final answer is God's faithfulness, not human merit."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "公平",
+      "note": {
+        "zh": "「遵守公平」把第 3 节的「有福」与整首诗的认罪连在一起。",
+        "en": "\"Justice\" ties the blessing of verse 3 to the psalm's confession."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "红海",
+      "note": {
+        "zh": "「红海」（原文是「芦苇海」）是出埃及的渡海之处。",
+        "en": "The \"Red Sea\" (literally \"Sea of Reeds\") is where they crossed in the Exodus."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "何烈山",
+      "note": {
+        "zh": "「何烈山」是西奈山的别称，金牛犊事件见出埃及记 32 章。",
+        "en": "Horeb is another name for Sinai; the golden calf is in Exodus 32."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "站在当中",
+      "note": {
+        "zh": "「站在当中」是为百姓代求的形象，原文有「站在破口」的意思。",
+        "en": "\"Stood in the breach\" pictures intercession for the people."
+      }
+    },
+    {
+      "verse": 45,
+      "word": "后悔",
+      "note": {
+        "zh": "「后悔」是神回心转意、怜悯的表达，不是失误。",
+        "en": "\"Relented\" expresses God's change of response in mercy, not error."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你常觉得自己「又失败了」，这首诗给你一个方向：先承认，再看神的信实。今天对神说一句：「我与我的祖宗一样会犯罪，但你仍然信实。」",
+    "en": "If you often feel \"I failed again,\" this psalm gives direction: confess first, then look at God's faithfulness. Tell God today: \"I sin as my fathers did, but You remain faithful.\""
+  }
+}
