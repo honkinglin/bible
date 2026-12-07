@@ -1,0 +1,198 @@
+{
+  "bookId": "psalms",
+  "chapter": 72,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 72 篇：公义的王",
+    "en": "Psalm 72: The Righteous King"
+  },
+  "subtitle": {
+    "zh": "为王的祷告：愿他为穷人伸冤，愿他的名存到永远，愿万国因他蒙福。",
+    "en": "A prayer for the king: may he defend the poor, may his name endure forever, and may all nations be blessed in him."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "诗以祈求开始：神啊，求你将判断的权柄赐给王，将公义赐给王的儿子。他要按公义审判神的民，为困苦人伸冤，拯救穷乏的人，压碎欺压人的。他的王权像雨降在已割的草地，使义人发旺，平安如月亮长存。他的权柄从这海直到那海，从大河到地极，他施、示巴、西巴的王都要进贡，诸王都要叩拜他。因为穷乏人呼求，他要搭救；他们的血在他眼中看为宝贵。他的名要存到永远，万国要因他蒙福。诗以颂赞结束，也是诗篇第二卷的结束：独行奇事的耶和华以色列的神是应当称颂的，愿他荣耀充满全地，阿们！阿们！",
+    "en": "The psalm begins with petition: give the king your justice, O God, and your righteousness to the royal son. May he judge your people with righteousness and your poor with justice, defend the poor, save the needy and crush the oppressor. May he be like rain on mown grass, may the righteous flourish and peace abound until the moon is no more. May he have dominion from sea to sea and from the River to the ends of the earth; the kings of Tarshish, Sheba and Seba bring tribute; all kings bow down. For he delivers the needy who cry out; their blood is precious in his sight. May his name endure forever; may all nations be blessed in him. A doxology closes the psalm and Book II: blessed be the LORD God, the God of Israel, who alone does wondrous things; may the whole earth be filled with his glory. Amen and Amen."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这是在讲所罗门，还是弥赛亚？",
+        "en": "Is this about Solomon or the Messiah?"
+      },
+      "answer": {
+        "zh": "标题说是「所罗门的诗」或「为所罗门」，所以最初很可能是为新君王登基而作的祷告。但诗中的描述（统治从海到海、万国服事、永远长存）超出了任何一位历史君王的实际成就，所以犹太与基督教传统都把它读作指向理想中的弥赛亚王。基督徒读者常在这里看到耶稣，如马太福音 2 章中的东方博士献礼与第 10-11 节有相合之处，但这是后来的联想。",
+        "en": "The heading says \"of Solomon\" or \"for Solomon,\" so it was probably first a prayer for a new king's accession. But the description (rule from sea to sea, nations serving, enduring forever) exceeds any historical king's actual achievement, so both Jewish and Christian traditions read it as pointing to the ideal messianic king. Christian readers often see Jesus here; the magi's gifts in Matthew 2 resemble verses 10-11, but that is a later association."
+      },
+      "relatedVerses": [
+        1,
+        8,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么这首诗特别关注穷人？",
+        "en": "Why does it focus on the poor?"
+      },
+      "answer": {
+        "zh": "一个王的好坏，在古代近东被看作取决于他怎样对待穷乏人、孤儿、寡妇。第 4、12-14 节反复提到：为困苦人伸冤、拯救穷乏、救赎他们脱离欺压。「他们的血在他眼中看为宝贵」是很有分量的一句：每一个人的性命都很重要。圣经的公义观，不只是个人的品行，也是社会的制度。",
+        "en": "A king's quality in the ancient Near East was judged by how he treated the poor, orphans and widows. Verses 4 and 12-14 repeat: vindicate the afflicted, save the needy, redeem them from oppression. \"Their blood is precious in his sight\" carries weight: every life matters. The Bible's view of justice is not only personal conduct but social order."
+      },
+      "relatedVerses": [
+        4,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「人要因他蒙福」和亚伯拉罕的应许有什么关系？",
+        "en": "How does \"in him shall people be blessed\" relate to Abraham's promise?"
+      },
+      "answer": {
+        "zh": "第 17 节「人要因他蒙福；万国要称他有福」，明显呼应神对亚伯拉罕的应许：「地上的万族都要因你得福」（创世记 12:3）。这表明，大卫王室的盼望，与亚伯拉罕的应许相连：通过这位王，万国得福。",
+        "en": "Verse 17, \"in him shall people be blessed, all nations call him blessed,\" clearly echoes God's promise to Abraham: \"in you all the families of the earth shall be blessed\" (Genesis 12:3). It shows the Davidic hope is tied to Abraham's promise: through this king all nations are blessed."
+      },
+      "relatedVerses": [
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 20 节为什么说「大卫的祈祷完毕」？",
+        "en": "Why does verse 20 say \"the prayers of David are ended\"?"
+      },
+      "answer": {
+        "zh": "这是编辑加上的一句话，标记了诗篇第二卷的结束。这并不意味着后面没有大卫的诗（如诗篇 86、101 等仍有大卫的名字），可能是指这一集大卫诗的结束。这也表明诗篇是分阶段汇集起来的。",
+        "en": "This is an editorial note marking the end of Book II. It does not mean no later psalms are by David (86, 101 and others bear his name), but perhaps the end of that collection of Davidic psalms. It also shows the Psalter was gathered in stages."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "将判断的权柄赐给王",
+        "en": "Give the king your justice"
+      },
+      "note": {
+        "zh": "权柄的来源是神。",
+        "en": "Authority comes from God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "穷乏人呼求的时候，他要搭救",
+        "en": "He delivers the needy who call"
+      },
+      "note": {
+        "zh": "王的标准：对弱者的态度。",
+        "en": "The king's measure: how he treats the weak."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "万国要因他蒙福",
+        "en": "All nations will be blessed in him"
+      },
+      "note": {
+        "zh": "与亚伯拉罕的应许相呼应。",
+        "en": "Echoing Abraham's promise."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "所罗门的诗",
+      "note": {
+        "zh": "原文可译为「所罗门的」或「为所罗门」。",
+        "en": "The Hebrew can mean \"of Solomon\" or \"for Solomon.\""
+      }
+    },
+    {
+      "verse": 6,
+      "word": "已割的草地",
+      "note": {
+        "zh": "割过的草地，雨能使它重新生长。",
+        "en": "Mown grass which rain makes grow again."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "他施",
+      "note": {
+        "zh": "遥远的西方港口，具体位置不确定。",
+        "en": "A distant western port; location uncertain."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "独行奇事",
+      "note": {
+        "zh": "只有神才能行的作为。",
+        "en": "Works only God can do."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想你所在的地方，有谁是「穷乏、没有人帮助的」？今天为一件具体的事祷告，并想一想你可以做什么。",
+    "en": "Think of who in your community is needy and has no helper. Pray for one concrete matter today and consider what you could do."
+  }
+}

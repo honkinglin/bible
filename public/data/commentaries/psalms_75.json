@@ -1,0 +1,195 @@
+{
+  "bookId": "psalms",
+  "chapter": 75,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 75 篇：神断定",
+    "en": "Psalm 75: God Is the Judge"
+  },
+  "subtitle": {
+    "zh": "不要举角，不要挺着颈项；高举非从东、非从西，惟有神断定。",
+    "en": "Do not lift up your horn, do not speak with stiff neck; promotion comes not from east or west, but God is the judge."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "诗以感恩开始：神啊，我们称谢你，我们称谢你！因为你的名相近，人都述说你奇妙的作为。接着是神自己的声音：我到了所定的日期，必按正直施行审判。地和其上的居民都消化了，我曾立了地的柱子。神对狂傲人说：不要举角，不要挺着颈项说话。因为高举非从东、非从西，也非从南而来，惟有神断定，他使这人降卑，使那人升高。耶和华手里有杯，其中的酒起沫，搀杂，他倒出来，地上的恶人必都喝尽。诗人说：我要宣扬，歌颂雅各的神。恶人一切的角我要砍断，惟有义人的角必被高举。",
+    "en": "The psalm begins with thanks: we give thanks to you, O God; we give thanks, for your name is near; we recount your wondrous deeds. Then God speaks: at the set time that I appoint I will judge with equity. When the earth totters, with all its inhabitants, it is I who keep steady its pillars. To the boastful I say: do not boast; to the wicked: do not lift up your horn; do not lift up your horn on high or speak with haughty neck. For not from the east or from the west and not from the wilderness comes lifting up, but it is God who executes judgment, putting down one and lifting up another. In the hand of the LORD there is a cup with foaming wine, well mixed, and he pours out from it, and all the wicked of the earth shall drain it down to the dregs. The psalmist says: I will declare forever; I will sing praises to the God of Jacob. All the horns of the wicked I will cut off, but the horns of the righteous shall be lifted up."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「举角」是什么意思？",
+        "en": "What does \"lift up the horn\" mean?"
+      },
+      "answer": {
+        "zh": "「角」在圣经里象征力量与尊荣，像公牛的角。「举角」是骄傲自夸的姿态，「砍断角」是摧毁其势力。诗人警告狂傲人不要自夸，因为力量的升降，都不是他们自己决定的。",
+        "en": "In Scripture the \"horn\" symbolizes strength and honor, like a bull's horn. \"Lifting the horn\" is a posture of pride; \"cutting off horns\" destroys power. The psalmist warns the arrogant not to boast, since the rise and fall of power is not theirs to decide."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        10
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「非从东、非从西、非从南」少了什么？",
+        "en": "What is missing from \"not from east or west or wilderness\"?"
+      },
+      "answer": {
+        "zh": "原文列出东、西、「旷野」（和合本译作南），没有提到北方。有学者认为，没有提北方，是因为暗示高举来自在北方的锡安，或来自神自己；也有人认为「旷野」本身指向南方，诗人只是列举了地理方位来表示「从任何地方」。这是一种推测，经文没有解释。",
+        "en": "The original lists east, west and \"wilderness\" (the Chinese Union Version says south) but not north. Some scholars think leaving out north hints the lifting up comes from God, perhaps Zion in the north; others think \"wilderness\" simply points south and the poet lists directions to mean \"from anywhere.\" These are guesses; the text does not explain."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「杯」是什么意思？",
+        "en": "What is the \"cup\"?"
+      },
+      "answer": {
+        "zh": "「杯」在旧约中常是神审判的象征（参耶利米书 25:15、诗篇 11:6）。「起沫」「搀杂」形容酒的浓烈。恶人要把杯里的酒「喝尽」，意思是审判不是浅尝，而是要全部承受。新约耶稣在客西马尼祷告「这杯」，许多人联想到这个意象，但这是后来的联想。",
+        "en": "The \"cup\" in the Old Testament is often a symbol of God's judgment (compare Jeremiah 25:15, Psalm 11:6). \"Foaming\" and \"mixed\" describe strong wine. The wicked drink it \"to the dregs,\" meaning judgment is not sipped but fully received. Many link Jesus' prayer about \"this cup\" in Gethsemane, but that is a later association."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这首诗与哈拿的歌、马利亚的赞歌有什么相似？",
+        "en": "How does this resemble Hannah's song and Mary's Magnificat?"
+      },
+      "answer": {
+        "zh": "撒母耳记上 2:1-10 的哈拿之歌，说「耶和华使人贫穷，也使人富足；使人降卑，也使人升高」，与第 7 节相似，也提到「角」。路加福音 1:52 马利亚说「他叫有权柄的失位，叫卑贱的升高」，也有类似的主题。这样的「神使人升降」是圣经中一再出现的主题。",
+        "en": "Hannah's song in 1 Samuel 2:1-10 says \"The LORD makes poor and makes rich; he brings low and he exalts,\" similar to verse 7, and mentions the \"horn.\" In Luke 1:52 Mary says \"he has brought down the mighty from their thrones and exalted those of humble estate.\" The theme of God raising and bringing low recurs in Scripture."
+      },
+      "relatedVerses": [
+        4,
+        7,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "你的名相近",
+        "en": "Your name is near"
+      },
+      "note": {
+        "zh": "神是近的。",
+        "en": "God is near."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "惟有神断定",
+        "en": "It is God who executes judgment"
+      },
+      "note": {
+        "zh": "权力的升降在神手里。",
+        "en": "The rise and fall of power is in God's hand."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "义人的角必被高举",
+        "en": "The horns of the righteous will be lifted"
+      },
+      "note": {
+        "zh": "结局的盼望。",
+        "en": "The final hope."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "调用休要毁坏",
+      "note": {
+        "zh": "见诗篇 57 篇。",
+        "en": "See Psalm 57."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "地的柱子",
+      "note": {
+        "zh": "古人想象大地由柱子支撑。",
+        "en": "The ancients imagined the earth held by pillars."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "举角",
+      "note": {
+        "zh": "骄傲自夸的姿态。",
+        "en": "A posture of pride."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "渣滓",
+      "note": {
+        "zh": "酒底沉淀的残渣，指审判的全部。",
+        "en": "The dregs, the full extent of judgment."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你最近很想「举角」，向别人证明自己，试着先念第 6-7 节，然后什么也不证明地过一天。",
+    "en": "If you have wanted to \"lift your horn\" recently to prove yourself, first read verses 6-7, then spend a day proving nothing."
+  }
+}
