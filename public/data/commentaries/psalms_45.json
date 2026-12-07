@@ -1,0 +1,196 @@
+{
+  "bookId": "psalms",
+  "chapter": 45,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 45 篇：王的婚礼",
+    "en": "Psalm 45: A Royal Wedding"
+  },
+  "subtitle": {
+    "zh": "一首为王婚礼写的歌：美辞、荣耀的王、新娘的邀请；希伯来书把第 6-7 节用在神的儿子身上。",
+    "en": "A song written for a king's wedding: fair words, a glorious king, a call to the bride; Hebrews applies verses 6-7 to the Son."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "诗人说：我心里涌出美辞，我论到我为王做的事，我的舌头是快手笔。他赞美王比世人更美，嘴里满有恩惠，神赐福给他，直到永远。他描绘王为真理、谦卑、公义赫然坐车前往，无不得胜。然后说：神啊，你的宝座是永永远远的，你的国权是正直的；你喜爱公义，恨恶罪恶，所以神就是你的神，用喜乐油膏你。王的衣服有香气，王后佩戴俄斐金饰站在他右边。诗人对新娘说：要听，不要记念你的民和父家，王就羡慕你的美貌，他是你的主。她被引到王前，进入王宫。诗以对王的祝愿作结：你的名必被万代记念。",
+    "en": "The poet says: my heart overflows with a pleasing theme; I address my verses to the king; my tongue is like the pen of a ready scribe. He praises the king as the most handsome of men, with grace on his lips, blessed by God forever. He pictures the king riding out victoriously for truth, meekness and righteousness. Then: \"Your throne, O God, is forever and ever. The scepter of your kingdom is a scepter of uprightness; you love righteousness and hate wickedness, therefore God, your God, has anointed you with the oil of gladness.\" The king's robes are fragrant; the queen stands at his right in gold of Ophir. The poet tells the bride: hear, forget your people and your father's house, and the king will desire your beauty; since he is your lord, bow to him. She is led to the king and enters the palace. The poem ends wishing the king: I will cause your name to be remembered in all generations."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这是在为哪一位王写的？",
+        "en": "For which king was this written?"
+      },
+      "answer": {
+        "zh": "诗中没有说出王的名字。有人认为是所罗门，也有人认为是某位以色列或犹大的君王的婚礼，因此诗的内容也许最初是一首宫廷颂歌。这个具体的人我们不能确定。不过，这首诗被收入诗篇，并被后来的人读作指向弥赛亚的诗。",
+        "en": "The psalm does not name the king. Some think of Solomon, others of some Israelite or Judean king's wedding, so it may originally have been a court song. We cannot be sure who. Yet it was included in the Psalter and read by later people as pointing to the Messiah."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「神啊，你的宝座」是称王为神吗？",
+        "en": "Does \"Your throne, O God\" call the king God?"
+      },
+      "answer": {
+        "zh": "第 6 节在希伯来文中的翻译有争议：可译为「神啊，你的宝座」（称呼王为「神」），也可译为「你的宝座是神的宝座」「神是你的宝座」。希伯来书 1:8-9 引用第 6-7 节，把「神啊，你的宝座是永永远远的」用在神的儿子身上，作为基督神性的证据。在诗篇原本的语境中，对王的称呼是否用到「神」字，学者有不同意见。",
+        "en": "The translation of verse 6 is disputed: \"Your throne, O God\" (addressing the king as \"God\"), or \"Your throne is God's throne\" or \"God is your throne.\" Hebrews 1:8-9 quotes verses 6-7, applying \"Your throne, O God, is forever and ever\" to the Son as evidence of his deity. In the psalm's original setting, scholars differ on whether the king is addressed as \"God.\""
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这首诗与基督有什么关系？",
+        "en": "How does this psalm relate to Christ?"
+      },
+      "answer": {
+        "zh": "基督教传统把这首诗看作指向基督与教会的关系：王是基督，新娘是教会。以弗所书 5:25-32 把婚姻比作基督与教会，旧约先知也常用婚姻作神与子民的比喻（何西阿书 2、以赛亚书 62:5）。不过这首诗的原意首先是一场王室婚礼，把它与基督联系是后来的延伸，需要分清。",
+        "en": "Christian tradition sees the psalm pointing to Christ and the church: the king is Christ, the bride the church. Ephesians 5:25-32 compares marriage to Christ and the church, and prophets often used marriage for God and his people (Hosea 2, Isaiah 62:5). But the psalm's original sense is a royal wedding, so the link to Christ is a later extension to distinguish."
+      },
+      "relatedVerses": [
+        2,
+        6,
+        7,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "给新娘的话是什么意思？",
+        "en": "What is the advice to the bride?"
+      },
+      "answer": {
+        "zh": "第 10 节劝新娘「不要记念你的民和你的父家」。在古代，王室联姻常有外国公主，她要离开本国、融入王室。读者需要注意这是古代宫廷的背景，不应直接套用到今天的婚姻关系。基督徒读者多把它延伸为对信徒的劝勉：全心属于主。",
+        "en": "Verse 10 tells the bride to \"forget your people and your father's house.\" In antiquity royal marriages often involved foreign princesses who left their homeland and joined the court. This is an ancient court setting and should not be applied directly to modern marriage. Christian readers often extend it as counsel to believers to belong wholeheartedly to the Lord."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "我心里涌出美辞",
+        "en": "My heart overflows with a pleasing theme"
+      },
+      "note": {
+        "zh": "美好的话，出于满溢的心。",
+        "en": "Good words from an overflowing heart."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "你的宝座是永永远远的",
+        "en": "Your throne is forever"
+      },
+      "note": {
+        "zh": "希伯来书引用此节论基督。",
+        "en": "Hebrews quotes this about Christ."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "你的名必被万代记念",
+        "en": "Your name will be remembered in all generations"
+      },
+      "note": {
+        "zh": "全诗的祝愿。",
+        "en": "The psalm's wish."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "百合花",
+      "note": {
+        "zh": "原文 Shoshannim，可能是曲调名。",
+        "en": "Hebrew Shoshannim, perhaps a tune name."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "爱慕歌",
+      "note": {
+        "zh": "原文 shir yedidot，意思是「爱歌」。",
+        "en": "Hebrew, a \"love song.\""
+      }
+    },
+    {
+      "verse": 8,
+      "word": "没药、沉香、肉桂",
+      "note": {
+        "zh": "贵重的香料。",
+        "en": "Costly spices."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "俄斐金",
+      "note": {
+        "zh": "俄斐以出产优质黄金著名。",
+        "en": "Ophir was famous for fine gold."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "婚礼上的话语可以美好，也可以流于形式。这个星期，对你身边最亲近的一个人，说一句你一直没有说出口的欣赏。",
+    "en": "Wedding words can be lovely or merely formal. This week say to one person closest to you the appreciation you have never voiced."
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "bookId": "psalms",
+  "chapter": 41,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 41 篇：朋友的背叛",
+    "en": "Psalm 41: A Friend's Betrayal"
+  },
+  "subtitle": {
+    "zh": "病榻上最痛的，是吃过我饭的朋友用脚踢我；耶稣在最后的晚餐引用了这句话。",
+    "en": "What hurts most on a sickbed is a friend who ate my bread kicking me; Jesus quoted this at the Last Supper."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "诗以一个祝福开头：眷顾贫穷的有福了，他遭难的日子，耶和华必搭救他。接着诗人讲自己：他病重在榻，求神怜恤医治，因为他得罪了神。仇敌盼他快死，来探病的人说假话，心存奸恶，出去才说出来。最痛的是：连我知己的朋友，我所倚靠、吃过我饭的，也用脚踢我。他求神使他起来，并相信神喜爱他，因他纯正而扶持他。诗以一句颂赞作结，也是诗篇第一卷的结束：耶和华以色列的神是应当称颂的，阿们！阿们！",
+    "en": "The psalm begins with a blessing: blessed is the one who considers the poor; the LORD delivers him in the day of trouble. Then the psalmist speaks of himself: he lies sick, asking God to be gracious and heal him, for he has sinned. His enemies wish him dead; visitors speak falsehood while gathering mischief in their hearts and spread it outside. The sharpest pain: even my close friend in whom I trusted, who ate my bread, has lifted his heel against me. He asks to be raised up and trusts God delights in him and upholds him in his integrity. It closes with a doxology that also ends Book I of the Psalter: blessed be the LORD, the God of Israel, from everlasting to everlasting. Amen and Amen."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "耶稣为什么引用第 9 节？",
+        "en": "Why did Jesus quote verse 9?"
+      },
+      "answer": {
+        "zh": "约翰福音 13:18，在最后的晚餐上，耶稣说：「我说的不是你们众人……但要应验经上的话：同我吃饭的人用脚踢我。」他指的是犹大。在诗篇的原意里，这是大卫被亲近的人背叛的经历（有人联想到亚希多弗，撒母耳记下 15-17 章，但经文未明说）。耶稣把这句话用在自己身上，表示他也经历了亲近之人的背叛。",
+        "en": "In John 13:18, at the Last Supper, Jesus says: \"I am not speaking of all of you... but the Scripture will be fulfilled: 'He who ate my bread has lifted his heel against me.'\" He means Judas. In the psalm itself it is David's experience of betrayal by a close friend (some think of Ahithophel, 2 Samuel 15-17, though the text does not say). Jesus applies it to himself, as one who also suffered betrayal by someone close."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「我得罪了你」是说病是惩罚吗？",
+        "en": "Does \"I have sinned against you\" mean the illness was punishment?"
+      },
+      "answer": {
+        "zh": "第 4 节诗人求医治，同时承认自己得罪了神。有的解经家认为诗人把病与罪联在一起，也有人认为这只是一个祷告者在困境中诚实地承认自己的不完全。圣经（约伯记、约翰福音 9:3）明确反对把一切病痛都归因于个人的罪，所以这里应该读作诗人个人的感受与认罪，而不是一条普遍的规律。",
+        "en": "In verse 4 the psalmist asks for healing and admits he has sinned. Some interpreters think he links the illness to sin; others see simply a person in trouble honestly admitting imperfection. Scripture (Job, John 9:3) explicitly resists attributing all sickness to personal sin, so this should be read as the psalmist's own feeling and confession, not a general rule."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 10 节「好报复他们」怎么读？",
+        "en": "How do we read \"that I may repay them\" in verse 10?"
+      },
+      "answer": {
+        "zh": "诗人求神使他起来，「好报复他们」，这句话让现代读者不安。较稳妥的理解是：这是诗人在受伤时的真实呼求，诗篇没有隐藏这种情绪。基督徒读时，可以与耶稣的教导（马太福音 5:44；罗马书 12:19）并读：把伸冤交给神，也诚实地向神说出愤怒。耶稣自己在被背叛时，并没有以恶报恶。",
+        "en": "The psalmist asks God to raise him up \"that I may repay them,\" which unsettles modern readers. A safe reading: it is a real cry from a wounded person, and the Psalms do not hide such feeling. Christians can read it with Jesus' teaching (Matthew 5:44; Romans 12:19): hand vindication to God and honestly speak anger to him. Jesus himself did not repay evil for evil when betrayed."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "诗末的颂赞有什么作用？",
+        "en": "What is the closing doxology for?"
+      },
+      "answer": {
+        "zh": "诗篇一共分为五卷（1-41、42-72、73-89、90-106、107-150），每一卷的结尾都有一句颂赞。诗篇 41:13 是第一卷的结束。这样的分卷，可能是编辑时有意为之，也与摩西五经的五卷相呼应。这是一种常见的看法，并非每位学者都同意。",
+        "en": "The Psalter is divided into five books (1-41, 42-72, 73-89, 90-106, 107-150), each ending with a doxology. Psalm 41:13 closes Book I. The division was probably deliberate in editing and may echo the Pentateuch's five books. That is a common view, though not all scholars agree."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "眷顾贫穷的有福了",
+        "en": "Blessed is the one who considers the poor"
+      },
+      "note": {
+        "zh": "整首诗以关怀弱者起头。",
+        "en": "The psalm begins with care for the weak."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "我所倚靠、吃过我饭的也用脚踢我",
+        "en": "My bread-eating friend lifted his heel"
+      },
+      "note": {
+        "zh": "背叛最痛的是来自亲近的人。",
+        "en": "The deepest betrayal comes from the closest."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "你因我纯正就扶持我",
+        "en": "You uphold me in my integrity"
+      },
+      "note": {
+        "zh": "最后的确据。",
+        "en": "The final assurance."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "眷顾",
+      "note": {
+        "zh": "原文有「留心、仔细思想」的意思。",
+        "en": "The Hebrew means to consider carefully."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "铺床",
+      "note": {
+        "zh": "神亲自照顾病人，改换病榻。",
+        "en": "God himself tends the sickbed."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "脚踢",
+      "note": {
+        "zh": "「举起脚跟」，是背叛与攻击的姿态。",
+        "en": "\"Lifted the heel,\" a gesture of treachery and attack."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "阿们",
+      "note": {
+        "zh": "表示「确实如此」。",
+        "en": "Meaning \"so be it.\""
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "这个星期，想一想你认识的一位正在病中或困难中的人，不要等他开口，主动给他一个具体的帮助。",
+    "en": "This week think of someone you know who is ill or struggling and, without waiting to be asked, offer one concrete help."
+  }
+}

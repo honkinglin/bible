@@ -1,0 +1,198 @@
+{
+  "bookId": "psalms",
+  "chapter": 44,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 44 篇：为你的缘故终日被杀",
+    "en": "Psalm 44: For Your Sake We Are Killed All Day"
+  },
+  "subtitle": {
+    "zh": "一首集体的哀歌：我们没有背约，你却丢弃我们；求你睡醒，起来帮助我们。",
+    "en": "A communal lament: we have not broken covenant, yet you have rejected us; wake, arise and help us."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "诗开头回忆神在古时的作为：他赶出外邦人，栽培了列祖，不是靠刀剑，乃是靠神的右手。他们说：神啊，你是我的王，我必不靠我的弓。但接着，一个沉重的「但」：如今你丢弃了我们，使我们受辱，不和我们的军兵同去。我们像羊被卖，成为邻国的笑谈。最令人不解的是：这都临到我们身上，我们却没有忘记你，也没有违背你的约。我们为你的缘故终日被杀，如将宰的羊。他们呼求：主啊，求你睡醒，为何尽睡呢？求你起来，凭你的慈爱救赎我们。",
+    "en": "The psalm begins by recalling what God did in the past: he drove out nations and planted the fathers, not by their sword but by his right hand. The people say: you are my King, O God; I will not trust in my bow. Then a heavy \"but\": now you have rejected and disgraced us and no longer go out with our armies. We are like sheep sold and a byword among our neighbors. Most puzzling: all this has come upon us though we have not forgotten you or been false to your covenant. For your sake we are killed all the day long, regarded as sheep to be slaughtered. They cry: awake, Lord! Why are you sleeping? Rise up; redeem us for the sake of your steadfast love."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗说「我们没有背约」是否自义？",
+        "en": "Is claiming \"we have not broken covenant\" self-righteous?"
+      },
+      "answer": {
+        "zh": "在旧约的神学中，常常把国家的灾难与不忠联系起来（如申命记 28 章）。这首诗却提出一个例外：会众说他们没有忘记神，也没有违背约。这是对一般模式的质问。圣经也承认存在无辜受苦的情况（约伯记）。这并不是说他们全无过犯，而是在此刻，这灾难与他们的不忠不成比例。诗篇没有解答，只是把这个问题摆在神面前。",
+        "en": "Old Testament theology often links national disaster to unfaithfulness (as in Deuteronomy 28). This psalm raises an exception: the congregation says they did not forget God or betray the covenant. It questions the usual pattern. Scripture also admits innocent suffering (Job). It does not mean they were without fault, but at this moment the calamity seems out of proportion to their unfaithfulness. The psalm offers no resolution; it simply sets the question before God."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "保罗怎样引用第 22 节？",
+        "en": "How does Paul use verse 22?"
+      },
+      "answer": {
+        "zh": "罗马书 8:36 引用「我们为你的缘故终日被杀，人看我们如将宰的羊」，来说明基督徒也会遭遇患难、逼迫，但这一切不能使我们与神的爱隔绝（罗马书 8:35-39）。这首诗的哀歌，在保罗那里成了信徒受苦的写照，但他随即以确信作答：「靠着爱我们的主，在这一切的事上，已经得胜有余。」",
+        "en": "Romans 8:36 quotes \"For your sake we are killed all the day long; we are regarded as sheep to be slaughtered\" to show that Christians also face affliction and persecution, yet nothing separates us from God's love (Romans 8:35-39). The psalm's lament becomes in Paul a portrait of believers' suffering, answered at once by assurance: \"in all these things we are more than conquerors through him who loved us.\""
+      },
+      "relatedVerses": [
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「求你睡醒」是说神真的在睡觉吗？",
+        "en": "Does \"awake\" mean God is really asleep?"
+      },
+      "answer": {
+        "zh": "这是一种拟人的诗歌语言，表达人感觉神似乎不介入。圣经他处说，以色列的神「不打盹，也不睡觉」（诗篇 121:4）。这样的呼求，是把「我感觉你不在」诚实地说出来，并且恳求神行动。",
+        "en": "This is anthropomorphic poetic language expressing the feeling that God is not intervening. Elsewhere Scripture says Israel's God \"will neither slumber nor sleep\" (Psalm 121:4). Such a cry honestly says \"I feel you are absent\" and asks God to act."
+      },
+      "relatedVerses": [
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这首诗的历史背景是什么？",
+        "en": "What is the historical background?"
+      },
+      "answer": {
+        "zh": "诗中描述军事失败、被分散到列邦（第 11 节），但没有说明具体是哪一次。学者提出过不同的可能（如某次战败或被掳时期），难以确定。可以确定的是，它是一首会众在国难中的祷告，被保存下来，供后来的人在类似的处境中使用。",
+        "en": "The psalm describes military defeat and being scattered among nations (verse 11) but does not say which event. Scholars propose various possibilities (a defeat or the exile period), none certain. What is clear is that it is a congregation's prayer in national distress, preserved for later people in similar situations."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "乃是靠你的右手",
+        "en": "But your right hand"
+      },
+      "note": {
+        "zh": "胜利从来不是自己的。",
+        "en": "Victory was never their own."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "我们却没有忘记你",
+        "en": "Yet we have not forgotten you"
+      },
+      "note": {
+        "zh": "在不明白时仍然忠心。",
+        "en": "Faithful even when not understanding."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        26
+      ],
+      "title": {
+        "zh": "凭你的慈爱救赎我们",
+        "en": "Redeem us for the sake of your steadfast love"
+      },
+      "note": {
+        "zh": "最后的根据是神的慈爱，不是我们的无辜。",
+        "en": "The final ground is God's love, not their innocence."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "栽培",
+      "note": {
+        "zh": "像栽种葡萄树，神把列祖种在地土上。",
+        "en": "As planting a vine, God planted the fathers in the land."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "卖了也不赚利",
+      "note": {
+        "zh": "神把子民白白交出，没有索价。",
+        "en": "God gave up his people without gain."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "野狗之处",
+      "note": {
+        "zh": "指荒凉之地。",
+        "en": "A desolate place."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "睡醒",
+      "note": {
+        "zh": "拟人的说法，求神行动。",
+        "en": "Figurative, asking God to act."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你或你的教会正在不明白的苦难中，可以把这首诗当作你们的祷告，不需要先弄明白，只需要把「为什么」交出来。",
+    "en": "If you or your church are in suffering you do not understand, you can pray this psalm; you need not understand first, only give up the \"why.\""
+  }
+}

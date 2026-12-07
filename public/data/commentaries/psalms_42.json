@@ -1,0 +1,194 @@
+{
+  "bookId": "psalms",
+  "chapter": 42,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 42 篇：如鹿切慕溪水",
+    "en": "Psalm 42: As the Deer Pants"
+  },
+  "subtitle": {
+    "zh": "心灵干渴，人问「你的神在哪里」；诗人对自己的心说：应当仰望神。",
+    "en": "The soul thirsts, people ask \"Where is your God?\"; the psalmist speaks to his own heart: hope in God."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "诗人说：神啊，我的心切慕你，如鹿切慕溪水。他渴想永生的神，昼夜以眼泪当饮食，人不住地问：你的神在哪里？他追想从前带领人到神殿守节的日子，心就悲伤。然后他对自己说话：我的心哪，你为何忧闷？应当仰望神，我还要称赞他。他从约旦地、黑门岭记念神，说深渊与深渊响应，波浪洪涛漫过我身。他仍然说：白昼，耶和华必向我施慈爱，黑夜，我要歌颂祷告。最后他再次对自己的心说：你为何忧闷？应当仰望神。",
+    "en": "The psalmist says: as the deer pants for flowing streams, so pants my soul for you, O God. He thirsts for the living God; his tears have been his food day and night while people ask, \"Where is your God?\" He remembers leading the festival procession to God's house, and his soul is cast down. Then he addresses himself: why are you cast down, O my soul? Hope in God, for I shall again praise him. From the land of Jordan and the heights of Hermon he remembers God; deep calls to deep, waves and billows have gone over him. Still he says: by day the LORD commands his steadfast love, and at night his song is with me. At the end he addresses his soul again: why are you cast down? Hope in God."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "诗篇 42 和 43 是同一首诗吗？",
+        "en": "Are Psalms 42 and 43 one poem?"
+      },
+      "answer": {
+        "zh": "许多学者认为这两篇原本是一首诗：诗篇 43 篇没有标题，而且三次重复同样的叠句（42:5、42:11、43:5）：「我的心哪，你为何忧闷？……应当仰望神」。有些希伯来文抄本也把它们合在一起。现在的分篇是传统所留下的，不过合起来读，三段的结构更清楚。",
+        "en": "Many scholars think these were originally one poem: Psalm 43 has no heading and the same refrain recurs three times (42:5, 42:11, 43:5): \"Why are you cast down, O my soul?... Hope in God.\" Some Hebrew manuscripts also join them. The current division is traditional, though reading them together makes the three-part structure clearer."
+      },
+      "relatedVerses": [
+        5,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「你的神在哪里」是什么问题？",
+        "en": "What is the question \"Where is your God?\""
+      },
+      "answer": {
+        "zh": "这是旁人的嘲讽，也是诗人内心的疑惑。对一个远离圣殿的人来说，看不到神的踪迹，这样的问题格外刺痛。诗篇 79:10、115:2 也有类似的话。诗人没有压抑这个问题，而是把它放进祷告。",
+        "en": "It is others' mockery and also the psalmist's inner doubt. For someone far from the temple, seeing no trace of God, such a question stings. Psalm 79:10 and 115:2 have similar lines. The psalmist does not suppress it but brings it into prayer."
+      },
+      "relatedVerses": [
+        3,
+        10
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「深渊与深渊响应」是什么意思？",
+        "en": "What does \"deep calls to deep\" mean?"
+      },
+      "answer": {
+        "zh": "诗人身处约旦河源头、黑门山一带（第 6 节），那里有瀑布、水声不断。他用水的意象来描述自己的状态：一层又一层的苦难，像波浪洪涛漫过。「深渊与深渊响应」可能是一个比喻：苦难的深处，与神的深处彼此呼应。具体怎样理解，不同解经家有不同看法。",
+        "en": "The psalmist is in the region of the Jordan's source and Mount Hermon (verse 6), with waterfalls and constant rushing water. He uses water imagery for his state: wave after wave of suffering. \"Deep calls to deep\" may be a figure: the depths of trouble answering the depths of God. Interpreters understand it variously."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "对自己的心说话有什么意义？",
+        "en": "What is the point of speaking to one's own soul?"
+      },
+      "answer": {
+        "zh": "诗人三次对自己说：「我的心哪，你为何忧闷？」这是一种自我对话：不否认忧闷，也不被忧闷控制，而是提醒自己仰望神。许多基督徒在低落时借用这个方法，把「应当仰望神」当作对自己的劝勉。它承认情绪是真实的，也提醒情绪不是最后的话。",
+        "en": "Three times the psalmist says to himself, \"Why are you cast down, my soul?\" It is a self-address: not denying the gloom, not ruled by it, but reminding himself to hope in God. Many Christians borrow this when low, treating \"hope in God\" as counsel to themselves. It admits feelings are real and reminds us feelings are not the last word."
+      },
+      "relatedVerses": [
+        5,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "如鹿切慕溪水",
+        "en": "As the deer pants for streams"
+      },
+      "note": {
+        "zh": "对神的渴慕。",
+        "en": "Longing for God."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "应当仰望神",
+        "en": "Hope in God"
+      },
+      "note": {
+        "zh": "叠句，提醒自己。",
+        "en": "The refrain reminding himself."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "白昼，耶和华必向我施慈爱",
+        "en": "By day the LORD commands his love"
+      },
+      "note": {
+        "zh": "黑暗中也有歌。",
+        "en": "A song even in darkness."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "可拉后裔",
+      "note": {
+        "zh": "在殿中服事的利未人，诗篇有十一篇与他们相关。",
+        "en": "Levites serving in the temple; eleven psalms are connected to them."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "永生神",
+      "note": {
+        "zh": "指活着的神，与偶像相对。",
+        "en": "The living God, in contrast to idols."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "黑门岭",
+      "note": {
+        "zh": "北方的黑门山，约旦河源头附近。",
+        "en": "Mount Hermon in the north, near the Jordan's source."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "米萨山",
+      "note": {
+        "zh": "具体位置不明。",
+        "en": "Location unknown."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当你心里「忧闷」时，试着像诗人一样对自己的心说话，念一句：应当仰望神，因我还要称赞他。不必立刻相信，只需要先说出来。",
+    "en": "When you feel \"cast down,\" try speaking to your soul as the psalmist does: hope in God, for I shall again praise him. You need not feel it at once; just say it."
+  }
+}
