@@ -1,0 +1,193 @@
+{
+  "bookId": "psalms",
+  "chapter": 65,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 65 篇：你以恩典为年岁的冠冕",
+    "en": "Psalm 65: You Crown the Year with Your Bounty"
+  },
+  "subtitle": {
+    "zh": "一首感恩的诗：赦免罪孽的神，也是浇灌大地、让草场欢呼的神。",
+    "en": "A song of thanks: the God who forgives iniquity is also the God who waters the earth and makes the meadows shout."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "诗开头说：神啊，锡安的人都等候赞美你，所许的愿也要向你偿还。听祷告的主啊，凡有血气的都要来就你。罪孽胜了我，至于我们的过犯，你都要赦免。你所拣选、使他亲近你、住在你院中的人便为有福。接着诗人转向创造：神以大能束腰，安定诸山，使海的响声和万民的喧哗都平静了。住在地极的人因他的神迹惧怕。然后是一连串丰收的画面：神眷顾地，降下透雨，神的河满了水，浇透地的犁沟，降甘霖，使地软和。你以恩典为年岁的冠冕，你的路径都滴下脂油，旷野的草场，小山以欢乐束腰，草场以羊群为衣，谷中长满五谷，这一切都欢呼歌唱。",
+    "en": "The psalm begins: praise is due to you, O God, in Zion, and to you shall vows be performed. O you who hear prayer, to you shall all flesh come. When iniquities prevail against me, you atone for our transgressions. Blessed is the one you choose and bring near, to dwell in your courts. Then the poet turns to creation: God, clothed with might, established the mountains and stilled the roaring of the seas and the tumult of the peoples. Those at the ends of the earth fear his signs. Then a series of harvest pictures: you visit the earth and water it; the river of God is full of water; you soak its furrows and settle its ridges, softening it with showers. You crown the year with your bounty; your wagon tracks overflow with abundance; the pastures of the wilderness overflow, the hills gird themselves with joy, the meadows clothe themselves with flocks, the valleys deck themselves with grain, and they shout and sing together for joy."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "一首感恩诗为什么先谈罪孽？",
+        "en": "Why does a thanksgiving psalm begin with iniquity?"
+      },
+      "answer": {
+        "zh": "第 3 节：「罪孽胜了我；至于我们的过犯，你都要赦免。」诗人在赞美之前，先承认自己的软弱和神的赦免。这里的「赦免」原文 kaphar 与「遮盖、赎罪」相关，是赎罪日的用词。这一节表明，亲近神的前提是被赦免，才能「住在你院中」（第 4 节）。",
+        "en": "Verse 3: \"When iniquities prevail against me, you atone for our transgressions.\" Before praise the psalmist admits weakness and God's forgiveness. The word \"atone\" is kaphar, related to covering or atonement, the Day of Atonement vocabulary. It shows that nearness to God, dwelling in his courts (verse 4), rests on being forgiven."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 6-8 节的海与山为什么重要？",
+        "en": "Why do the sea and mountains matter in verses 6-8?"
+      },
+      "answer": {
+        "zh": "在古代人的想象中，海代表混乱与可怕的力量，诸山代表稳固。神「安定诸山」「使海平静」，说明他驯服混乱。然后诗人加上「万民的喧哗」，也让人平静下来：神不但管自然，也管人间的动荡。这使后面的丰收更有意义：自然的秩序，是神的看顾。",
+        "en": "For the ancients the sea stood for chaos and fearful power, and mountains for stability. God \"established the mountains\" and \"stilled the seas,\" taming chaos. The poet adds \"the tumult of the peoples\" also stilled: God rules not only nature but human upheavals. This gives the harvest more meaning: nature's order is God's care."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「神的河满了水」是什么河？",
+        "en": "What is \"the river of God\"?"
+      },
+      "answer": {
+        "zh": "这不是一条具体的河，而是一个形象：天上的水源，降下雨水。在迦南地，农业依赖雨水而非河流（申命记 11:10-12），所以降雨被看作神直接的赐予。诗人说，天上的水库「满了水」，浇灌大地。",
+        "en": "It is not a literal river but an image: heaven's reservoir sending rain. In Canaan farming depended on rain rather than rivers (Deuteronomy 11:10-12), so rain was seen as God's direct gift. The poet says heaven's reservoir is \"full of water\" and waters the earth."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么说「以恩典为年岁的冠冕」？",
+        "en": "Why \"you crown the year with your bounty\"?"
+      },
+      "answer": {
+        "zh": "古代常把冠冕戴在受尊荣者的头上。诗人说，一年的收成，是神给这一年戴上的冠冕。这可能与秋收的节期（住棚节）有关，不过经文没有明说。无论如何，这个说法提醒我们：丰收不是靠人的努力，而是神的恩典。",
+        "en": "Crowns were placed on the honored. The psalmist says the year's harvest is God's crown on the year. It may relate to the autumn harvest festival (Tabernacles), though the text does not say. It reminds us harvest comes not from human effort alone but God's grace."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "听祷告的主啊",
+        "en": "O you who hear prayer"
+      },
+      "note": {
+        "zh": "神的名号之一。",
+        "en": "One of God's descriptions."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "我们的过犯，你都要赦免",
+        "en": "You atone for our transgressions"
+      },
+      "note": {
+        "zh": "赞美的前提是赦免。",
+        "en": "The ground of praise is forgiveness."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "你以恩典为年岁的冠冕",
+        "en": "You crown the year with your bounty"
+      },
+      "note": {
+        "zh": "日常的恩典。",
+        "en": "Everyday grace."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "赦免",
+      "note": {
+        "zh": "原文 kaphar，遮盖、赎罪。",
+        "en": "Hebrew kaphar, cover, atone."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "透雨",
+      "note": {
+        "zh": "充足的雨水。",
+        "en": "Plentiful rain."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "路径都滴下脂油",
+      "note": {
+        "zh": "车辙滴下肥沃，形容极度丰盛。",
+        "en": "Cart tracks overflowing, picturing great abundance."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "羊群为衣",
+      "note": {
+        "zh": "草场上满是羊群，像穿上衣服。",
+        "en": "Pastures covered with flocks as with clothing."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天吃饭前，不要只说「谢谢」，试着想一想食物从土地、雨水、人手来到你桌上的路径，然后为这一整条路感谢。",
+    "en": "Today before eating, instead of just saying thanks, think of the path from soil, rain and hands to your table, and give thanks for the whole route."
+  }
+}

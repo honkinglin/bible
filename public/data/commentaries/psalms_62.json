@@ -1,0 +1,196 @@
+{
+  "bookId": "psalms",
+  "chapter": 62,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 62 篇：惟独在神面前默默等候",
+    "en": "Psalm 62: For God Alone My Soul Waits in Silence"
+  },
+  "subtitle": {
+    "zh": "六次的「惟独」：我的磐石、我的拯救、我的高台，惟独他。",
+    "en": "Repeated \"only\" or \"alone\": my rock, my salvation, my fortress, he alone."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "诗人说：我的心默默无声，专等候神，我的救恩是从他而来。惟独他是我的磐石，我的拯救，我的高台，我必不很动摇。他转向攻击他的人：你们大家攻击一人，把他毁坏，如同毁坏歪斜的墙、将倒的壁，要到几时呢？他们喜爱谎话，口虽祝福，心却咒诅。诗人对自己说：我的心哪，你当默默无声，专等候神，因为我的盼望是从他而来。他劝众民：当时时倚靠他，在他面前倾心吐意。人都是虚空，不要仗势欺人，也不要把财宝放在心上。「神说了一次、两次，我都听见：就是能力都属乎神。主啊，慈爱也是属乎你。」",
+    "en": "The psalmist says: for God alone my soul waits in silence; from him comes my salvation. He alone is my rock and my salvation, my fortress; I shall not be greatly shaken. He turns to his attackers: how long will all of you attack a man to batter him, like a leaning wall, a tottering fence? They take pleasure in falsehood; they bless with their mouths but inwardly they curse. He says to himself: for God alone, O my soul, wait in silence, for my hope is from him. He urges the people: trust in him at all times; pour out your heart before him; God is a refuge for us. People are but a breath; do not trust in extortion or take pride in robbery; if riches increase, set not your heart on them. \"Once God has spoken; twice have I heard this: that power belongs to God, and that to you, O Lord, belongs steadfast love.\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「惟独」在这首诗里为什么重复？",
+        "en": "Why is \"only/alone\" repeated?"
+      },
+      "answer": {
+        "zh": "希伯来文 'ak（「惟独、确实」）在这首诗中出现了多次（第 1、2、4、5、6、9 节），表达专一的倚靠。诗人把全部的信靠，只放在神一位身上，与攻击他的人只想着「要从他的尊位上把他推下」形成对比。这样的重复，是诗人对自己的心的训练。",
+        "en": "The Hebrew 'ak (\"only, surely\") recurs in this psalm (verses 1, 2, 4, 5, 6, 9), expressing exclusive trust. The psalmist places all his trust in God alone, in contrast to those who think only of toppling him from his place. The repetition is a discipline for his own heart."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「默默无声」是什么意思？",
+        "en": "What does \"silence\" mean?"
+      },
+      "answer": {
+        "zh": "原文 dumiyyah 的意思是安静、不抱怨，也可以指安静地等候。这不是被动的沉默，而是诗人对自己的心说话：「你当默默无声」，停止焦虑与自我辩解，把一切交给神。诗篇 37:7、46:10 也有类似的呼召。",
+        "en": "The Hebrew dumiyyah means quiet, not complaining, quietly waiting. It is not passive silence but the psalmist speaking to his own soul: be silent, stop anxiety and self-defense, and entrust everything to God. Psalm 37:7 and 46:10 have similar calls."
+      },
+      "relatedVerses": [
+        1,
+        5
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「在他面前倾心吐意」是什么意思？",
+        "en": "What is \"pour out your heart before him\"?"
+      },
+      "answer": {
+        "zh": "诗人劝众民把心里的话，毫无保留地倾倒在神面前，像倒水一样。这与前面的「默默无声」似乎矛盾，其实是互补：向人安静，向神倾诉。圣经鼓励我们把情绪、疑问、恐惧都带到神面前（诗篇 142:2；彼得前书 5:7）。",
+        "en": "He urges the people to pour out what is in their hearts before God without reserve, like water. It seems to contradict \"silence\" but they are complementary: quiet before others, pouring out before God. Scripture encourages bringing feelings, questions and fears to God (Psalm 142:2; 1 Peter 5:7)."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「神说了一次、两次」是什么意思？",
+        "en": "What does \"God has spoken once, twice\" mean?"
+      },
+      "answer": {
+        "zh": "这是智慧文学常见的「数字格言」形式，如箴言 30 章的「三样……四样」。意思是：这个真理被反复听见、非常确定：能力属神，慈爱也属神。两个并列的属性：神有能力，也有慈爱，前者使人敬畏，后者使人安慰。",
+        "en": "It is a common numerical proverb form in wisdom literature, like Proverbs 30's \"three things... four.\" The sense: this truth has been heard repeatedly and is certain: power belongs to God, and steadfast love belongs to him. Two attributes together: power evokes awe, love brings comfort."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "我的心默默无声，专等候神",
+        "en": "My soul waits in silence for God alone"
+      },
+      "note": {
+        "zh": "整首诗的核心。",
+        "en": "The core of the psalm."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "在他面前倾心吐意",
+        "en": "Pour out your heart before him"
+      },
+      "note": {
+        "zh": "向神诚实。",
+        "en": "Honest before God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "能力和慈爱都属乎神",
+        "en": "Power and steadfast love belong to God"
+      },
+      "note": {
+        "zh": "全诗的两个确据。",
+        "en": "The psalm's two assurances."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "耶杜顿",
+      "note": {
+        "zh": "诗班领袖的名字。",
+        "en": "A choir leader's name."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "歪斜的墙",
+      "note": {
+        "zh": "形容被推倒前的脆弱。",
+        "en": "Picturing fragility before being pushed over."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "比空气还轻",
+      "note": {
+        "zh": "放在天平上，比一口气还轻。",
+        "en": "On the scales, lighter than a breath."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "财宝加增",
+      "note": {
+        "zh": "不要把心系在财物上。",
+        "en": "Do not set your heart on riches."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天找十分钟，把手机放远，对自己的心说：惟独在神面前默默等候。",
+    "en": "Today take ten minutes, put your phone away, and say to your soul: wait in silence for God alone."
+  }
+}
