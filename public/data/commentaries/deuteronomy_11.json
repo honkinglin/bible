@@ -1,0 +1,256 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 11 章：爱神、遵行与祝福咒诅",
+    "en": "Deuteronomy 11: Love, Obey, and Blessing and Curse"
+  },
+  "subtitle": {
+    "zh": "我今日将祝福与咒诅的话都陈明在你们面前。",
+    "en": "See, I am setting before you today a blessing and a curse."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "摩西叫百姓回想亲眼见的事：埃及的神迹、红海、旷野、地开口吞了大坍和亚比兰（1–7）。他们要守诫命，好进去得地（8–9）。那地不像埃及要「用脚浇灌」，而是有山有谷、雨水滋润、神眷顾之地（10–12）。顺服则降雨丰收，悖逆则天闭塞不下雨（13–17）。这些话要记在心上，教导儿女，写在门框上（18–21）。顺服必得疆土、无人能站立得住（22–25）。祝福与咒诅摆在面前，进地后要在基利心山和以巴路山宣告（26–32）。",
+    "en": "Moses recalls what they saw: the plagues, the Red Sea, the wilderness, and the earth swallowing Dathan and Abiram (1–7). Keeping the commands will let them take the land (8–9), a land unlike Egypt, watered by rain and watched over by God (10–12). Obedience brings rain and harvest; turning to other gods brings drought (13–17). These words are to be on heart, taught to children and written on doorposts (18–21). Obedience brings territory and fearless advance (22–25). Blessing and curse are set before them, to be proclaimed on Mount Gerizim and Mount Ebal (26–32)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「用脚浇灌」是什么意思？",
+        "en": "What does \"watered with your foot\" mean?"
+      },
+      "answer": {
+        "zh": "10 节指埃及依靠尼罗河和灌溉工具，可能是用脚踏水车或用脚开关水渠的沟。相比之下，迦南依赖雨水，等于必须依靠神。这使迦南的信仰处境更为紧张，因为巴力被认为掌管雨水。",
+        "en": "Verse 10 refers to Egypt's irrigation from the Nile, possibly foot-operated water wheels or channels opened with the foot. Canaan depends on rain, i.e. on God, which sharpens the issue since Baal was believed to control rain."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "顺服就必降雨、悖逆就必干旱，这是公式吗？",
+        "en": "Is obedience-rain, disobedience-drought a formula?"
+      },
+      "answer": {
+        "zh": "13–17 节在申命记的约的框架里，把农业丰歉与忠诚连结。圣经本身也看到这个框架的限制，例如约伯记和传道书挑战了简单的因果。读者应当理解这是约的原则，而不是对每一场旱灾的解释。",
+        "en": "Verses 13–17 tie harvest to loyalty within Deuteronomy's covenant frame. Scripture itself shows the limits of simple causation (Job, Ecclesiastes). Read it as a covenant principle, not an explanation of every drought."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "基利心山和以巴路山有什么特别？",
+        "en": "Why Mount Gerizim and Mount Ebal?"
+      },
+      "answer": {
+        "zh": "29–30 节吩咐在两山宣告祝福与咒诅，它们位于示剑附近。约书亚记 8:30–35 记载约书亚照此举行仪式。撒玛利亚人后来视基利心山为圣山。",
+        "en": "Verses 29–30 command proclaiming blessing and curse on these mountains near Shechem. Joshua 8:30–35 records Joshua doing so. The Samaritans later regarded Gerizim as the holy mountain."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么要再次强调系在手上、写在门框上？",
+        "en": "Why repeat hand, forehead and doorposts?"
+      },
+      "answer": {
+        "zh": "18–20 节几乎重复 6:6–9。重复本身就是教导方法，也说明这些话需要持续进入日常。",
+        "en": "Verses 18–20 nearly repeat 6:6–9. Repetition is itself a teaching method, showing these words must keep entering daily life."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「凡你们脚掌所踏之地」是什么意思？",
+        "en": "What does \"every place your foot treads\" mean?"
+      },
+      "answer": {
+        "zh": "24 节的疆界从旷野、黎巴嫩、幼发拉底河到西海，比民数记 34 章的范围更大。这类说法在圣经中常是理想性的，实际上要到大卫、所罗门时期才接近。",
+        "en": "The borders in v. 24 run from wilderness and Lebanon to the Euphrates and the western sea, larger than Numbers 34. Such language is often idealized and was only approached under David and Solomon."
+      },
+      "relatedVerses": [
+        24
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "亲眼所见",
+        "en": "What You Saw"
+      },
+      "note": {
+        "zh": "这一代亲眼看见神的作为。",
+        "en": "This generation saw God's acts with their own eyes."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "雨水之地",
+        "en": "A Land Watered by Rain"
+      },
+      "note": {
+        "zh": "依靠神，而不是自己的灌溉。",
+        "en": "Depending on God, not one's own irrigation."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17
+      ],
+      "title": {
+        "zh": "被迷惑的警戒",
+        "en": "Warning Against Deception"
+      },
+      "note": {
+        "zh": "心受迷惑，偏去事奉别神。",
+        "en": "Hearts deceived turn to other gods."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "祝福与咒诅",
+        "en": "Blessing and Curse"
+      },
+      "note": {
+        "zh": "把选择摆在眼前。",
+        "en": "The choice is set before them."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "爱",
+      "note": {
+        "zh": "爱神与遵守诫命紧密相连。",
+        "en": "Love for God is bound to keeping his commands."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "大坍、亚比兰",
+      "note": {
+        "zh": "民数记 16 章的叛乱者，被地吞下。",
+        "en": "Rebels of Numbers 16 who were swallowed by the earth."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "用脚浇灌",
+      "note": {
+        "zh": "指埃及的灌溉方式。",
+        "en": "Refers to Egyptian irrigation."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "秋雨春雨",
+      "note": {
+        "zh": "巴勒斯坦的农业依赖这两个雨季。",
+        "en": "Palestinian farming depends on both rainy seasons."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "基利心山",
+      "note": {
+        "zh": "祝福之山，位于示剑附近。",
+        "en": "The mount of blessing near Shechem."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "选择就摆在面前：爱与顺服带来生命，偏离带来荒凉。神把人当作有能力选择的人来对待。",
+    "en": "The choice is set out: love and obedience lead to life, turning aside to desolation. God treats people as able to choose."
+  }
+}

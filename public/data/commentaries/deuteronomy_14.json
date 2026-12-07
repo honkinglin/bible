@@ -1,0 +1,256 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 14,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 14 章：圣洁的子民与什一奉献",
+    "en": "Deuteronomy 14: A Holy People and the Tithe"
+  },
+  "subtitle": {
+    "zh": "你们是耶和华你们神的儿女。",
+    "en": "You are the children of the LORD your God."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "以色列是神的儿女，是圣洁的民，不可为死人划身或剃光额头（1–2）。接着是洁净与不洁净的食物：可吃的走兽（3–8）、水中可吃的有翅有鳞（9–10）、不可吃的鸟（11–20）、自死的不可吃，也不可用山羊羔母的奶煮山羊羔（21）。后半章讲什一奉献：每年十分之一要带到所选的地方，在神面前吃喝快乐（22–26），三年的末一年留在城中供养利未人、寄居者、孤儿寡妇（27–29）。",
+    "en": "Israel are the LORD's children, a holy people, and must not gash themselves or shave the forehead for the dead (1–2). Then clean and unclean foods: land animals (3–8), water creatures with fins and scales (9–10), birds (11–20), no eating of carcasses, and no boiling a kid in its mother's milk (21). The second half covers the tithe: a yearly tenth eaten before the LORD at the chosen place (22–26), and every third year stored in the towns for Levites, sojourners, orphans and widows (27–29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么有洁净与不洁净的食物之分？",
+        "en": "Why clean and unclean foods?"
+      },
+      "answer": {
+        "zh": "学者们提出几种理解：一是卫生与健康；二是象征性的分类，使以色列在日常中记得自己是被分别的民（2、21 节）；三是与异教习俗区分；四是对「完整、符合类别」的秩序观念（如分蹄倒嚼）。经文本身给的理由是圣洁（2 节）。",
+        "en": "Scholars propose: hygiene; symbolic classification keeping Israel mindful of being set apart (vv. 2, 21); distinction from pagan practice; and a concept of wholeness and conformity to type (cloven hoof, cud). The text itself gives holiness as the reason (v. 2)."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "基督徒还要遵守这些吗？",
+        "en": "Do Christians still keep these?"
+      },
+      "answer": {
+        "zh": "基督教传统大多认为饮食的洁净规条已在基督里成全，不再对外邦信徒有约束。马可福音 7:19 记载「各样的食物都是洁净的」，使徒行传 10 章彼得的异象、15 章耶路撒冷会议也涉及这一点。也有少数基督徒群体选择遵守，这是一个仍有讨论的问题。",
+        "en": "Most Christian traditions hold the food laws are fulfilled in Christ and not binding on Gentile believers. Mark 7:19 says \"all foods clean,\" and Acts 10 (Peter's vision) and Acts 15 (the Jerusalem Council) address it. A minority of Christian groups keep them, and the matter is still discussed."
+      },
+      "relatedVerses": [
+        3,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「不可用山羊羔母的奶煮山羊羔」是什么意思？",
+        "en": "What does \"do not boil a kid in its mother's milk\" mean?"
+      },
+      "answer": {
+        "zh": "21 节在圣经中出现三次（出 23:19、34:26）。有人推测与迦南的某种宗教仪式有关，但这点并不确定。犹太传统由此发展出肉类与奶类分开的饮食规矩。另一种理解是这条命令表达对母子关系的尊重。",
+        "en": "This appears three times (Exodus 23:19; 34:26; here). Some guess it was a Canaanite ritual, though uncertain. Jewish tradition developed the separation of meat and dairy from it. Another reading sees respect for the mother-young bond."
+      },
+      "relatedVerses": [
+        21
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "十分之一奉献怎么用？",
+        "en": "How is the tithe used?"
+      },
+      "answer": {
+        "zh": "22–26 节要求把十分之一带到所选之处，在神面前吃喝欢乐。若路远，可换成银子到那里购买。27–29 节三年一次，十分之一留在本城，供养利未人、寄居者、孤儿寡妇。这与利未记 27 章和民数记 18 章的什一制有侧重上的不同，学者对如何调和有不同意见。",
+        "en": "Verses 22–26 have the tithe brought to the chosen place to eat and rejoice before God; if far, convert to silver and buy there. Verses 27–29 set aside every third year's tithe in the town for Levites, sojourners, orphans and widows. The emphasis differs from Leviticus 27 and Numbers 18, and scholars debate harmonizing them."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为死人划身为什么被禁止？",
+        "en": "Why is gashing for the dead forbidden?"
+      },
+      "answer": {
+        "zh": "1 节禁止迦南人常有的哀悼习俗（列王纪上 18:28 提到巴力先知划身）。以色列是神的儿女，所以不必采取绝望的方式。这并不是禁止悲伤，而是区别于异教的哀悼仪式。",
+        "en": "Verse 1 forbids a Canaanite mourning custom (1 Kings 18:28 shows Baal's prophets gashing themselves). As God's children, Israel need not mourn in despair. It does not forbid grief but distinguishes it from pagan rites."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "神的儿女",
+        "en": "Children of the LORD"
+      },
+      "note": {
+        "zh": "身份先于规矩。",
+        "en": "Identity comes before rules."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "洁净的牲畜",
+        "en": "Clean Animals"
+      },
+      "note": {
+        "zh": "记得自己是被分别的民。",
+        "en": "A daily reminder of being set apart."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22,
+        23,
+        26
+      ],
+      "title": {
+        "zh": "在神面前欢乐",
+        "en": "Rejoice Before the LORD"
+      },
+      "note": {
+        "zh": "十分之一不只是义务，也是庆祝。",
+        "en": "The tithe is celebration as well as duty."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        28,
+        29
+      ],
+      "title": {
+        "zh": "三年的什一",
+        "en": "The Third-Year Tithe"
+      },
+      "note": {
+        "zh": "供养利未人和弱者。",
+        "en": "It supports Levites and the vulnerable."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "圣洁",
+      "note": {
+        "zh": "「分别」之意。",
+        "en": "Meaning set apart."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "可憎的物",
+      "note": {
+        "zh": "指在礼仪上被禁止的食物。",
+        "en": "Refers to foods ritually forbidden."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "沙番",
+      "note": {
+        "zh": "一种小动物，译名不一。",
+        "en": "A small animal whose translation varies."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "寄居的",
+      "note": {
+        "zh": "可以吃自死的肉，说明洁净规定主要针对以色列人。",
+        "en": "Allowed to eat carcasses, indicating the purity laws bind Israel in particular."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "孤儿寡妇",
+      "note": {
+        "zh": "受供养的弱势者。",
+        "en": "Vulnerable people provided for."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "身份决定生活方式：因为是神的儿女，所以日常的吃喝也成为属神的表达，并且要分享给最需要的人。",
+    "en": "Identity shapes lifestyle: as God's children even daily eating becomes an expression of belonging, shared with those in need."
+  }
+}

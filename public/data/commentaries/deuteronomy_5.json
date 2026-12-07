@@ -1,0 +1,254 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 5 章：十诫的重述",
+    "en": "Deuteronomy 5: The Ten Commandments Restated"
+  },
+  "subtitle": {
+    "zh": "这约不是与我们列祖立的，乃是与我们今日在这里存活之人立的。",
+    "en": "This covenant was made not with our fathers, but with us, all of us alive here today."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "摩西召集以色列人，提醒他们神在何烈山与他们立约，这约是与「今日在这里存活之人」立的（1–5）。随后重述十诫：不可有别神、不可造偶像、不可妄称神名、守安息日、孝敬父母、不可杀人、奸淫、偷盗、作假见证、贪恋（6–21）。神把这些话写在两块石版上（22）。百姓因惧怕烈火，求摩西代为听神的话，神称赞他们说得对，但也盼望他们永远有这样的心（23–29）。摩西要继续领受一切诫命，再教导他们（30–33）。",
+    "en": "Moses gathers Israel and reminds them that God made the Horeb covenant not with their fathers but with \"all of us who are alive here today\" (1–5). He restates the Ten Commandments: no other gods, no idols, no misuse of God's name, Sabbath, honoring parents, and the prohibitions on murder, adultery, theft, false witness and coveting (6–21). God wrote them on two tablets (22). Terrified of the fire, the people ask Moses to hear God for them; God approves their words and longs that they would always have such a heart (23–29). Moses is to receive all the commandments and teach them (30–33)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「不是与我们列祖立的，乃是与我们今日立的」是什么意思？",
+        "en": "What does \"not with our fathers, but with us today\" mean?"
+      },
+      "answer": {
+        "zh": "摩西面对的多数是旷野中长大的新一代，真正站在何烈山的那一代已经去世。他这样说，是要让新一代把过去的约当作自己的约，每一代人都要重新「在场」。这种把历史「当下化」的说法，在犹太传统的逾越节仪式中也能看到。",
+        "en": "Most of his hearers grew up in the wilderness; the generation at Horeb had died. He wants each generation to receive the old covenant as its own and be \"present\" again. This making-present of history also shapes Jewish Passover practice."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这里的十诫与出埃及记 20 章有什么不同？",
+        "en": "How do these commandments differ from Exodus 20?"
+      },
+      "answer": {
+        "zh": "大体相同，但有几处差异：守安息日的原因，出埃及记是神创造之后第七日安息（出 20:11），申命记则是记念他们曾在埃及为奴，所以要让仆婢也得安息（14–15 节）；开头用「守」而非「记念」；贪恋的条目中，「邻舍之妻」被单独提出，与房屋分开。这说明十诫在摩西的讲道里被带有重点地重述，而不是被另造。",
+        "en": "Largely the same, with differences: the Sabbath reason in Exodus is God's rest after creation (Ex 20:11), while here it is remembering slavery in Egypt, so servants also rest (vv. 14–15); the verb is \"observe\" rather than \"remember\"; and in the coveting commandment the neighbor's wife is separated from his house. Moses preaches the Decalogue with emphasis rather than inventing a new one."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「追讨他的罪，自父及子，直到三、四代」是否不公义？",
+        "en": "Is \"visiting iniquity to the third and fourth generation\" unjust?"
+      },
+      "answer": {
+        "zh": "9–10 节常引起疑惑。一些读者强调它的范围：「恨我的」，指的是同样继续拜偶像的后代，罪的后果会沿着家庭延续；对比之下，慈爱可达千代（10 节）。另有申命记 24:16 明确说不可因子杀父、因父杀子，个人责任仍在。这段经文通常被理解为描述家族中罪的后果，而不是神把无辜者当作犯人。",
+        "en": "Verses 9–10 trouble many readers. Some stress the qualifier \"those who hate me,\" meaning descendants who keep the same idolatry, as consequences ripple down families, set against love to a thousand generations (v. 10). Deuteronomy 24:16 also forbids executing children for fathers' sins. It is usually read as the reach of sin's consequences within families, not God treating the innocent as guilty."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "百姓求摩西代为听神，神为什么说他们「说得都是」？",
+        "en": "Why does God say the people \"have spoken well\"?"
+      },
+      "answer": {
+        "zh": "23–27 节他们承认神的圣洁，也承认自己无法直接承受；神认同这种敬畏（28 节），却盼望这样的心可以持续（29 节）。这里为后来的先知角色铺路：摩西作为中保，后来在申命记 18:15–18 预言神要兴起一位像他的先知。",
+        "en": "In vv. 23–27 they admit God's holiness and their inability to bear it directly. God affirms the reverence (v. 28) and longs for it to last (v. 29). This lays groundwork for the mediator role, and Deuteronomy 18:15–18 later promises a prophet like Moses."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "安息日为什么要让仆婢也得安息？",
+        "en": "Why must servants rest on the Sabbath too?"
+      },
+      "answer": {
+        "zh": "14 节明确列出儿女、仆婢、牲畜和寄居的人，目的是「使你的仆婢可以和你一样安息」，15 节的理由是以色列自己曾是奴仆。安息日因此既是敬拜，也是社会公义：任何人都不能因身份而无休止地劳作。",
+        "en": "Verse 14 lists children, servants, animals and resident aliens so that servants may rest \"as you do,\" and v. 15 grounds it in Israel's own slavery. The Sabbath is therefore worship and social justice: no one is worked endlessly because of status."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "今日的约",
+        "en": "A Covenant for Today"
+      },
+      "note": {
+        "zh": "每一代人都要把约当作自己的。",
+        "en": "Each generation must take the covenant as its own."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "我是耶和华你的神",
+        "en": "I Am the LORD Your God"
+      },
+      "note": {
+        "zh": "诫命从拯救的宣告开始，先有恩典，再有要求。",
+        "en": "The commands begin with a statement of rescue: grace first, then demand."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "安息日与记念为奴",
+        "en": "Sabbath and Remembering Slavery"
+      },
+      "note": {
+        "zh": "安息使人从劳役中得释放。",
+        "en": "Sabbath frees people from endless labor."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        28,
+        29
+      ],
+      "title": {
+        "zh": "神的愿望",
+        "en": "God's Longing"
+      },
+      "note": {
+        "zh": "愿他们永远存这样敬畏的心。",
+        "en": "If only they would always have such a heart."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "面对面",
+      "note": {
+        "zh": "「面对面」说的是直接的交流，不是看见神的形象（4:12 说只听见声音）。",
+        "en": "It signals direct address, not seeing God's form (4:12 says only a voice was heard)."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "为奴之家",
+      "note": {
+        "zh": "诫命从救赎说起：神先拯救，再命令。",
+        "en": "The commands begin with redemption: God rescues, then commands."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "妄称",
+      "note": {
+        "zh": "原文有「举起」神名而无实意的意思，包括虚假的誓言和空洞的使用。",
+        "en": "The Hebrew idea of \"lifting\" the name emptily includes false oaths and hollow use."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "孝敬",
+      "note": {
+        "zh": "「孝敬」原有「看重」的意思，不只是年幼时的服从。",
+        "en": "\"Honor\" means to treat as weighty, not merely childhood obedience."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "贪恋",
+      "note": {
+        "zh": "这条诫命指向内心，不只是行动。",
+        "en": "This command addresses the heart, not just actions."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "诫命的前提是被拯救的关系。先知道神是谁、做了什么，顺服才不会变成负担。",
+    "en": "Commandments rest on a relationship of rescue. Knowing who God is and what he has done keeps obedience from becoming a burden."
+  }
+}

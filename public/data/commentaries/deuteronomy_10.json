@@ -1,0 +1,249 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 10 章：新的石版与神所要的",
+    "en": "Deuteronomy 10: New Tablets and What God Requires"
+  },
+  "subtitle": {
+    "zh": "耶和华你神向你所要的是什么呢？",
+    "en": "What does the LORD your God require of you?"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "神吩咐摩西再凿两块石版，并造一个木柜，把十诫重新写在版上，放入柜中（1–5）。接着记载亚伦在摩西拉去世、以利亚撒继位，利未支派被分别出来抬约柜、事奉神，以耶和华为产业（6–9）。摩西又提到他再次在山上四十昼夜，神应允了他的祷告（10–11）。然后是核心的呼召：敬畏、遵行、爱、事奉，除去心里的污秽（12–16）。神是万神之神，不以貌取人，为孤儿寡妇伸冤，爱寄居的，所以以色列也要爱寄居的（17–19）。",
+    "en": "God tells Moses to cut two new tablets and make an ark, writing the Ten Words again and placing them in the ark (1–5). A note records Aaron's death at Moserah, Eleazar succeeding, and the Levites set apart to carry the ark and serve, with the LORD as their inheritance (6–9). Moses recalls another forty days and God's willingness to listen (10–11). Then the central appeal: fear, walk, love and serve God, and circumcise the heart (12–16). God is God of gods, impartial, defends the fatherless and widow and loves the sojourner, so Israel must love the sojourner (17–19)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 6–9 节为什么插入亚伦之死？",
+        "en": "Why do vv. 6–9 interrupt with Aaron's death?"
+      },
+      "answer": {
+        "zh": "这几节像是插入的说明，解释利未人为什么担任抬约柜的职务。地名「摩西拉」与民数记 33:31–38 的「摩西录」和何珥山的位置记载不完全对应，读者对此有不同的解释：可能是同一地区的不同地名，或是行程叙述的不同侧面。",
+        "en": "These verses read as an inserted note explaining why the Levites carry the ark. \"Moserah\" does not map neatly onto Numbers 33:31–38's Moseroth and Mount Hor; some see different names for one region or different angles on the itinerary."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "神所要的是什么？",
+        "en": "What does God ask for?"
+      },
+      "answer": {
+        "zh": "12–13 节把整个律法的要求浓缩为：敬畏、遵行他的道、爱他、尽心尽性事奉、守诫命。这是为了「叫你得福」，不是为了神得到什么。先知弥迦书 6:8 的「行公义、好怜悯、存谦卑的心」与此相呼应。",
+        "en": "Verses 12–13 compress the law's demand into fearing, walking in his ways, loving, serving with all heart and soul, and keeping the commands, \"for your good.\" Micah 6:8 echoes it with justice, kindness and humility."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「心里的污秽」是什么？",
+        "en": "What is \"circumcising the heart\"?"
+      },
+      "answer": {
+        "zh": "16 节的原文是「割去你们心上的包皮」。外在的割礼若没有内在的改变，就没有意义。耶利米书 4:4、罗马书 2:29 都沿用这个意象，申命记 30:6 则应许神自己要做这件事。",
+        "en": "The Hebrew is \"circumcise the foreskin of your heart.\" External circumcision means nothing without inner change. Jeremiah 4:4 and Romans 2:29 use the image, and Deuteronomy 30:6 promises God himself will do it."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么特别提到孤儿、寡妇和寄居者？",
+        "en": "Why highlight orphans, widows and sojourners?"
+      },
+      "answer": {
+        "zh": "18–19 节说神爱他们，所以以色列也要爱他们，因为他们曾是埃及的寄居者。圣经常把这三类人视为最容易被忽略的人（申命记 14:29、24:17–22、27:19）。信仰在这里直接联系到社会关怀。",
+        "en": "Verses 18–19 say God loves them, so Israel must too, because they were sojourners in Egypt. These three groups appear repeatedly as the most vulnerable (Deut 14:29; 24:17–22; 27:19). Faith is directly tied to social care."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「天和天上的天」是什么意思？",
+        "en": "What does \"heaven and the heaven of heavens\" mean?"
+      },
+      "answer": {
+        "zh": "14 节用最高级的说法表示一切天都属于神，连神自己都不能被限制在任何空间（列王纪上 8:27）。这段话把神的至高与他对弱者的关怀并列：天地属他，却愿意亲近孤寡。",
+        "en": "Verse 14 is a superlative: all heavens belong to God, who cannot be contained by any space (1 Kings 8:27). The text pairs God's sovereignty with care for the weak: heaven and earth are his, yet he draws near to orphans and widows."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "新版与约柜",
+        "en": "New Tablets and Ark"
+      },
+      "note": {
+        "zh": "约被更新，十诫放在柜中。",
+        "en": "The covenant is renewed with the Ten Words in the ark."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "利未人",
+        "en": "The Levites"
+      },
+      "note": {
+        "zh": "以耶和华为产业。",
+        "en": "The LORD is their inheritance."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "神所要的",
+        "en": "What God Requires"
+      },
+      "note": {
+        "zh": "敬畏、爱、事奉。",
+        "en": "Fear, love, serve."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "爱寄居的",
+        "en": "Love the Sojourner"
+      },
+      "note": {
+        "zh": "神爱弱者，所以我们也要爱。",
+        "en": "God loves the weak, so we must too."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "凿",
+      "note": {
+        "zh": "再次凿版，象征约被更新。",
+        "en": "Cutting new tablets symbolizes covenant renewal."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "柜",
+      "note": {
+        "zh": "盛装约版的柜，后来成为神同在的象征。",
+        "en": "The chest holding the tablets later symbolizing God's presence."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "产业",
+      "note": {
+        "zh": "利未人没有土地，神自己就是他们的产业。",
+        "en": "The Levites have no land; God himself is their portion."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "污秽",
+      "note": {
+        "zh": "「心的包皮」是一个比喻，指心的封闭与顽固。",
+        "en": "\"Foreskin of the heart\" is a metaphor for closed, stubborn hearts."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "万神之神",
+      "note": {
+        "zh": "这并不是承认其他神的存在，而是表示他的至高。",
+        "en": "Not an admission other gods exist but a statement of supremacy."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的要求听来很多，核心却是一件事：整个人归向他，并因此善待最软弱的人。",
+    "en": "God's requirements seem many, but the core is one: turn wholly to him and, because of that, treat the weakest with care."
+  }
+}

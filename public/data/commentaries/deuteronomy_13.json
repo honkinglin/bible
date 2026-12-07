@@ -1,0 +1,253 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 13,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 13 章：引人拜别神的先知与亲人",
+    "en": "Deuteronomy 13: False Prophets and Those Who Lead Astray"
+  },
+  "subtitle": {
+    "zh": "这是耶和华你们的神试验你们，要知道你们是尽心尽性爱耶和华你们的神不是。",
+    "en": "The LORD your God is testing you, to know whether you love him with all your heart and soul."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "本章讨论三种引诱人去拜别神的情形：先知或做梦的人，即使神迹应验，也不可听从，因为这是神在试验百姓（1–5）；亲人如兄弟、儿女、妻子、朋友暗中引诱，也不可依从，要治死（6–11）；一座城的居民被引诱拜别神，要查究真假，若属实，要毁灭整座城（12–17；原文无第 13、18 节）。",
+    "en": "Three cases of enticement to worship other gods: a prophet or dreamer, even if a sign comes true, must not be heeded, as God is testing the people (1–5); a close relative or friend who secretly entices must not be followed and is to be put to death (6–11); a whole town led astray must be investigated and, if true, destroyed (12–17). (The CUV has no vv. 13 and 18.)"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "神迹应验了，为什么还不可信这先知？",
+        "en": "Why not trust a prophet whose sign comes true?"
+      },
+      "answer": {
+        "zh": "2–3 节说准确的预言并不证明他来自神。检验标准是他所教导的是否引人归向耶和华。这也与申命记 18:20–22 的检验结合，两者互补：说话不应验是假先知，应验却引人拜别神也是假先知。",
+        "en": "Verses 2–3 say a fulfilled sign does not prove divine origin. The test is whether he leads people to the LORD. Combined with Deuteronomy 18:20–22, the tests complement: unfulfilled prophecy marks a false prophet, and so does fulfilled prophecy that leads to other gods."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么对引诱者的刑罚这么严厉？",
+        "en": "Why is the penalty so severe?"
+      },
+      "answer": {
+        "zh": "这是约的叛逆罪，类似古代近东条约中对煽动背叛宗主的处罚；拜偶像在以色列神权体制中相当于政治背叛。读者面对这样的律法时，需要承认它的严厉，同时认识到它属于特定的神权制度，不是今日教会或国家的刑法。许多犹太拉比传统实际上把适用条件限制得极严，使其几乎不被执行。",
+        "en": "This is covenant treason, like penalties in ancient Near Eastern treaties for inciting rebellion against the suzerain; idolatry in Israel's theocracy was akin to political betrayal. Readers should acknowledge its severity while recognizing it belongs to a particular theocratic system, not modern church or state law. Rabbinic tradition restricted its application so tightly that it was practically never carried out."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这些经文可以用来对付异端吗？",
+        "en": "May these texts be used against heretics?"
+      },
+      "answer": {
+        "zh": "不能。新约教会的处理方式是劝诫、教导、纪律，直至逐出，而不是处死（马太福音 18:15–17、提多书 3:10）。历史上有人引用申命记 13 章为迫害异端辩护，这被广泛视为严重误用。",
+        "en": "No. The New Testament church responds with teaching, admonition, discipline and, at most, exclusion, not execution (Matthew 18:15–17; Titus 3:10). Some in history cited Deuteronomy 13 to justify persecuting heretics, widely seen as grievous misuse."
+      },
+      "relatedVerses": [
+        5,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "毁灭整个城邑是怎么回事？",
+        "en": "What of destroying an entire town?"
+      },
+      "answer": {
+        "zh": "14 节要求先「探听，查究，细细地访问」，要有确凿的证据才可行。15–16 节的结果是整座城像「全然烧祭」一样归神，不可再建。学者通常认为这是理论性的律法，圣经没有明确记载曾真正执行，士师记 20 章对便雅悯的战争是否对应则有争议。",
+        "en": "Verse 14 requires thorough inquiry and solid evidence first. Verses 15–16 treat the town as devoted wholly to God, never rebuilt. Scholars generally see it as a theoretical law; Scripture does not clearly record its execution, and whether Judges 20's war on Benjamin parallels it is disputed."
+      },
+      "relatedVerses": [
+        12,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "亲人的情感与忠诚冲突时怎么办？",
+        "en": "What when family love conflicts with loyalty?"
+      },
+      "answer": {
+        "zh": "6–8 节提醒不可因情面而庇护。这与耶稣说的「爱父母过于爱我的，不配作我的门徒」（马太福音 10:37）在精神上相通，指向对神的忠诚排在一切关系之前，但并不意味着今日可以伤害亲人。",
+        "en": "Verses 6–8 warn against shielding out of sentiment. In spirit it parallels Jesus' words about loving father or mother more than him (Matthew 10:37), pointing to loyalty to God above all relations, not harming family today."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "神迹不等于真理",
+        "en": "Signs Are Not Proof"
+      },
+      "note": {
+        "zh": "准确的神迹不能取代对神的忠诚。",
+        "en": "A true sign cannot replace loyalty to God."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "跟随耶和华",
+        "en": "Follow the LORD"
+      },
+      "note": {
+        "zh": "顺从、敬畏、专靠。",
+        "en": "Obey, fear, cling."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "亲情的试验",
+        "en": "The Test of Kinship"
+      },
+      "note": {
+        "zh": "连最亲的人也不可引你离开神。",
+        "en": "Even the nearest may not lead you from God."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "先查究",
+        "en": "Investigate First"
+      },
+      "note": {
+        "zh": "必须细细访问，确实有证据。",
+        "en": "Thorough inquiry and solid evidence first."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "做梦的",
+      "note": {
+        "zh": "古代以梦为神启的一种形式，需要检验。",
+        "en": "Dreams were a form of revelation requiring testing."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "试验",
+      "note": {
+        "zh": "神容许这些事，使人心得以显明。",
+        "en": "God allows these things so hearts are revealed."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "除掉那恶",
+      "note": {
+        "zh": "申命记反复使用，表明是对社群的洁净。",
+        "en": "A Deuteronomic refrain for purging the community."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "查究",
+      "note": {
+        "zh": "原文意思是仔细审讯，需要证据。",
+        "en": "Careful judicial inquiry requiring proof."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "荒堆",
+      "note": {
+        "zh": "「永为荒堆」，不可重建。",
+        "en": "A permanent ruin, not rebuilt."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "检验一个声音，不只看它是否灵验，更看它把人带向哪里：是更爱神，还是离开神。",
+    "en": "Test a voice not only by whether it proves accurate but by where it leads: toward loving God or away from him."
+  }
+}

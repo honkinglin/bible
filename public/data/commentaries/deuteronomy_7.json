@@ -1,0 +1,249 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 7 章：拣选、圣洁与赶出",
+    "en": "Deuteronomy 7: Chosen, Holy, and the Driving Out"
+  },
+  "subtitle": {
+    "zh": "耶和华专爱你们，拣选你们，并非因你们的人数多于别民。",
+    "en": "The LORD set his love on you not because you were more numerous than any other people."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "神要把七个比以色列强大的国民交给以色列，要将他们灭绝，不可与他们立约，也不可通婚，要拆毁他们的祭坛和偶像（1–5）。原因是以色列是圣洁的民（6）。神拣选他们不是因为人多，而是因为爱他们和守对列祖的誓言（7–11）。如果他们顺服，必得福，人口增多，无不孕，无疾病（12–16）。若惧怕强敌，要记念神如何对待埃及；神会渐渐赶出他们，不可贪图偶像上的金银（17–26）。",
+    "en": "God will give Israel seven nations stronger than they, who are to be devoted to destruction; no treaties, no intermarriage, and their altars and idols are to be torn down (1–5), because Israel is a holy people (6). God chose them not because of numbers but because of love and his oath to the fathers (7–11). If they obey, there will be blessing, increase and health (12–16). If they fear stronger nations, they should recall what God did to Egypt; God will drive them out gradually, and Israel must not covet the gold on idols (17–26)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「灭绝净尽」该怎么理解？",
+        "en": "How should we understand \"utterly destroy\"?"
+      },
+      "answer": {
+        "zh": "2 节用的是「禁绝」（cherem）。这是申命记中最令人不安的命令之一。对此有几种看法：一是针对迦南特定时期的审判，不是通则；二是古代战争修辞，范围可能夸张，因为之后的叙事仍多次提到这些民族（士师记 1–3 章）；三是神学上强调对偶像的彻底隔离。无论如何，5、25 节的重点都在拆毁偶像，而 3–4 节的理由是信仰上的引诱。基督徒也普遍认为这不是后世暴力的先例。",
+        "en": "Verse 2 uses herem, among Deuteronomy's most disturbing commands. Readings include: judgment on Canaan at a particular time, not a rule; conventional ancient war rhetoric, since later narratives still mention these peoples (Judges 1–3); and theological insistence on complete separation from idolatry. Verses 3–5 and 25 stress the danger of religious seduction and the destruction of idols. Christians widely agree this is no precedent for violence today."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么不可通婚？",
+        "en": "Why no intermarriage?"
+      },
+      "answer": {
+        "zh": "3–4 节的理由是信仰上的：外邦配偶会把以色列人的心引向别神。这不是出于种族，而是出于约的忠诚；后来摩押女子路得被接纳进以色列（路得记），说明关键在归向耶和华。",
+        "en": "Verses 3–4 give a religious reason: foreign spouses would turn hearts to other gods. It is about covenant loyalty, not race; Ruth the Moabite later joins Israel, showing the key is turning to the LORD."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神为什么拣选以色列？",
+        "en": "Why did God choose Israel?"
+      },
+      "answer": {
+        "zh": "7–8 节明说不是因为人多（反而是最少的），而是因为爱，又因要守誓言。拣选不是奖励，而是恩典。9–10 节接着强调神的信实，也强调背约的后果。",
+        "en": "Verses 7–8 say not because they were many (they were fewest) but because of love and oath. Choice is grace, not reward. Verses 9–10 stress God's faithfulness along with consequences for covenant-breaking."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么神说要「渐渐」赶出？",
+        "en": "Why does God drive them out gradually?"
+      },
+      "answer": {
+        "zh": "22 节解释说，若速速灭尽，野兽会增多为害。这一实际考量说明神的计划考虑到环境与以色列的能力，也与出埃及记 23:29–30 一致。",
+        "en": "Verse 22 explains that if the nations were removed too quickly, wild beasts would multiply. This practical note shows God's plan accounts for land and Israel's capacity, consistent with Exodus 23:29–30."
+      },
+      "relatedVerses": [
+        20,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「黄蜂」是什么意思？",
+        "en": "What are the \"hornets\"?"
+      },
+      "answer": {
+        "zh": "20 节说神会打发黄蜂。出埃及记 23:28 和约书亚记 24:12 也提到。有人理解为字面的黄蜂，有人理解为恐惧或埃及军队的象征，也有人认为是神使敌人惊慌的比喻。",
+        "en": "Verse 20 says God will send hornets, also mentioned in Exodus 23:28 and Joshua 24:12. Some take it literally; others as a figure for terror, or for Egyptian military pressure, or for God's causing panic."
+      },
+      "relatedVerses": [
+        20
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "被爱而不是被夸",
+        "en": "Chosen by Love"
+      },
+      "note": {
+        "zh": "人数最少，却被拣选。",
+        "en": "The smallest of peoples, yet chosen."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "信实的神",
+        "en": "The Faithful God"
+      },
+      "note": {
+        "zh": "向爱他的守约千代，也不放过恨他的人。",
+        "en": "He keeps covenant to a thousand generations and does not ignore those who hate him."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "不要惧怕",
+        "en": "Do Not Fear"
+      },
+      "note": {
+        "zh": "回想神对埃及所行的。",
+        "en": "Remember what God did to Egypt."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        25,
+        26
+      ],
+      "title": {
+        "zh": "不可贪图金银",
+        "en": "Do Not Covet the Gold"
+      },
+      "note": {
+        "zh": "偶像上的东西会成为网罗。",
+        "en": "Anything on an idol becomes a snare."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "灭绝",
+      "note": {
+        "zh": "原文 cherem，意思是归神、不可挪作私用。",
+        "en": "Hebrew herem means set apart to God, not for private use."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "柱像",
+      "note": {
+        "zh": "迦南宗教的石柱，常与祭坛并列。",
+        "en": "Standing stones of Canaanite religion beside altars."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "圣洁",
+      "note": {
+        "zh": "「分别」是圣洁的基本意思。",
+        "en": "\"Set apart\" is the basic sense of holy."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "慈爱",
+      "note": {
+        "zh": "原文 chesed，指约中的忠诚之爱。",
+        "en": "Hebrew chesed, covenant loyalty."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "黄蜂",
+      "note": {
+        "zh": "出埃及记 23:28 亦有；可能是比喻。",
+        "en": "Also in Exodus 23:28; perhaps figurative."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "选民的身份来自恩典，而不是实力。认识这点，就不会骄傲，也不会因为人少而惧怕。",
+    "en": "Chosen status comes from grace, not strength. Knowing this removes both pride and the fear of being few."
+  }
+}

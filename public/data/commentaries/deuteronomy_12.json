@@ -1,0 +1,254 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 12 章：敬拜的地点与洁净的饮食",
+    "en": "Deuteronomy 12: The Place of Worship and Lawful Eating"
+  },
+  "subtitle": {
+    "zh": "你们要在耶和华你们神面前欢乐。",
+    "en": "You shall rejoice before the LORD your God."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "进地后要毁坏迦南人的一切敬拜之处，不可用他们的方式事奉耶和华（1–4）。神要在各支派中选择一处立他名的居所，所有的祭物都要带到那里，并在神面前欢乐（5–14）。在各城里，可以随心所欲宰牲吃肉，只是不可吃血（15–25）。奉献之物要带到所选之处（26–28）。最后警告不可模仿迦南人的方式事奉他们的神，他们甚至把儿女用火焚烧献给神（29–32）。",
+    "en": "On entering the land Israel must destroy all Canaanite worship sites and not worship the LORD in their way (1–4). God will choose one place among the tribes for his name, where all offerings are brought and the people rejoice before him (5–14). In their towns they may slaughter and eat meat freely, only not the blood (15–25). Vowed and holy gifts must go to the chosen place (26–28). A final warning not to imitate how Canaanites worship, who even burn their children in fire (29–32)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么敬拜要集中在一处？",
+        "en": "Why centralize worship in one place?"
+      },
+      "answer": {
+        "zh": "5–14 节要求所有祭祀都在神所选择的地方，避免分散的邱坛与异教混合。这对保持信仰的纯正有意义，也为后来的耶路撒冷圣殿铺路。学者们对这项规定与出埃及记 20:24 的「在各处」是否有张力有不同看法。",
+        "en": "Verses 5–14 require all sacrifice at the chosen place, preventing scattered high places and syncretism. It protects purity and anticipates Jerusalem's temple. Scholars differ over whether it conflicts with Exodus 20:24's \"in every place.\""
+      },
+      "relatedVerses": [
+        5,
+        6,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "在各城里「随心所欲吃肉」是新规定吗？",
+        "en": "Is eating meat freely in towns a new rule?"
+      },
+      "answer": {
+        "zh": "15、20–22 节允许在各城里为吃肉而宰牲，不必献在祭坛上。利未记 17 章要求所有宰牲都当作平安祭，在旷野中的人数少且靠近会幕；进地之后距离远，这条规定才被调整。",
+        "en": "Verses 15 and 20–22 permit non-sacrificial slaughter for meat in towns. Leviticus 17 required all slaughter as peace offerings at the tent, workable near the camp; once spread over the land, the rule is adjusted."
+      },
+      "relatedVerses": [
+        15,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么不可吃血？",
+        "en": "Why no blood?"
+      },
+      "answer": {
+        "zh": "23 节说「血是生命」。血被保留给神的祭坛（利未记 17:11），人应当把血倒在地上（16、24 节）。这是尊重生命来自神的表达。",
+        "en": "Verse 23 says blood is the life. It is reserved for God's altar (Leviticus 17:11) and poured on the ground (vv. 16, 24), honoring that life belongs to God."
+      },
+      "relatedVerses": [
+        16,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "利未人在这一章扮演什么角色？",
+        "en": "What is the Levites' role here?"
+      },
+      "answer": {
+        "zh": "12、18、19 节反复提醒不可丢弃利未人，因为他们没有产业。他们属于社会需要被关怀的群体，与孤寡寄居者并列。",
+        "en": "Verses 12, 18 and 19 repeatedly say not to neglect the Levites, who have no inheritance. They are among those needing care, alongside orphans, widows and sojourners."
+      },
+      "relatedVerses": [
+        12,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「不可用他们的方式事奉耶和华」是什么意思？",
+        "en": "What does \"not worship the LORD in their way\" mean?"
+      },
+      "answer": {
+        "zh": "4 节反对把迦南的敬拜形式移植到耶和华的敬拜上。31 节举出最严重的例子：用火焚烧儿女。后来列王纪多次批评邱坛，说明这个混合是以色列长期的问题。",
+        "en": "Verse 4 opposes transplanting Canaanite forms into worship of the LORD. Verse 31 gives the gravest example, burning children. Kings repeatedly criticizes the high places, showing syncretism was a lasting problem."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "毁坏偶像之地",
+        "en": "Destroying Idol Sites"
+      },
+      "note": {
+        "zh": "清除迦南敬拜的痕迹。",
+        "en": "Remove traces of Canaanite worship."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "神所选择之地",
+        "en": "The Chosen Place"
+      },
+      "note": {
+        "zh": "在神面前欢乐地吃喝。",
+        "en": "Eating and rejoicing before God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16
+      ],
+      "title": {
+        "zh": "宰牲吃肉",
+        "en": "Eating Meat"
+      },
+      "note": {
+        "zh": "不是祭祀的宰牲，也要倒出血。",
+        "en": "Non-sacrificial slaughter still pours out the blood."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        30,
+        31
+      ],
+      "title": {
+        "zh": "不可效法",
+        "en": "Do Not Imitate"
+      },
+      "note": {
+        "zh": "他们的可憎之事包括焚烧儿女。",
+        "en": "Their abominations included burning children."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "高山、小山、青翠树下",
+      "note": {
+        "zh": "迦南敬拜常在高处与树下。",
+        "en": "Canaanite worship took place on heights and under trees."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "立他名的居所",
+      "note": {
+        "zh": "「名」神学：神的名住在那里。",
+        "en": "\"Name theology\": God's name dwells there."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "欢乐",
+      "note": {
+        "zh": "敬拜里的宴乐是申命记的特点。",
+        "en": "Festive joy in worship is a Deuteronomic note."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "血是生命",
+      "note": {
+        "zh": "生命属于神，所以不可吃血。",
+        "en": "Life belongs to God, so blood is not eaten."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "焚烧儿女",
+      "note": {
+        "zh": "指向以火献子，是极可憎之事。",
+        "en": "Child sacrifice by fire, a grave abomination."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "敬拜不是想怎样就怎样，而要按神所定的方式。但神所定的方式也包含喜乐，要在他面前欢庆。",
+    "en": "Worship is not on our own terms but as God ordains; and what he ordains includes joy, feasting before him."
+  }
+}
