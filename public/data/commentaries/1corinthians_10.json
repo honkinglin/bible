@@ -1,0 +1,268 @@
+{
+  "bookId": "1corinthians",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哥林多前书 第 10 章：以色列的鉴戒与主的筵席",
+    "en": "1 Corinthians 10: Israel's Warning and the Lord's Table"
+  },
+  "subtitle": {
+    "zh": "神是信实的，必不叫你们受试探过于所能受的。",
+    "en": "God is faithful and will not let you be tempted beyond your ability."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗以出埃及的以色列人为例：他们都经过海、吃灵食、喝灵水，大多数却在旷野倒毙（1–5）。这些事是鉴戒：不要贪恋、拜偶像、行奸淫、试探主、发怨言（6–11）。「自己以为站得稳的，须要谨慎」（12）；神是信实的，必给人开一条出路（13）。接着保罗要他们逃避拜偶像的事：主餐的杯与饼是同领基督的血和身体，祭偶像的筵席是与鬼相交，不能又喝主的杯又喝鬼的杯（14–22）。最后他给出实际的指引：市场上卖的肉可以吃，不必为良心问；若有人明说是献过祭的，就为他的良心不吃；无论做什么，都为荣耀神而行（23–33）。",
+    "en": "Paul takes Israel in the exodus as a warning: all passed through the sea, ate spiritual food and drank spiritual drink, yet most died in the wilderness (1–5). These are examples for us: do not crave evil, practice idolatry, commit sexual immorality, test the Lord, or grumble (6–11). \"Let anyone who thinks he stands take heed\" (12); God is faithful and will provide a way of escape (13). Then flee idolatry: the cup and bread of the Lord are a participation in Christ's blood and body, and sacrificial meals with idols involve demons, so one cannot drink the cup of the Lord and the cup of demons (14–22). Finally, practical guidance: eat what is sold in the market without raising questions; if told it was offered in sacrifice, abstain for the other's conscience; do all to the glory of God (23–33)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「那磐石就是基督」是什么意思？",
+        "en": "What does \"the Rock was Christ\" mean?"
+      },
+      "answer": {
+        "zh": "保罗把出埃及记 17 章和民数记 20 章里从磐石出水的故事，解释为基督的预表或同在：基督不是后来才与神的百姓同在。「随着他们的灵磐石」有的读作传说中磐石跟随以色列人（犹太传统中有类似说法），有的读作基督一直与他们同行。保罗的重点是：以色列人所经历的恩典与哥林多人相似，却仍然跌倒。",
+        "en": "Paul reads the water from the rock (Exodus 17, Numbers 20) as pointing to or involving Christ: Christ was not present with God's people only later. \"The rock that followed them\" may echo a Jewish tradition of a rock following Israel, or mean Christ accompanying them. The point is that Israel's experience of grace resembled the Corinthians', yet they fell."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 8 节的「二万三千人」与民数记的数字为什么不同？",
+        "en": "Why does \"23,000\" differ from the number in Numbers?"
+      },
+      "answer": {
+        "zh": "民数记 25:9 说有二万四千人死于瘟疫，保罗说是「一天就倒毙了二万三千人」。常见的解释有：保罗只数「一天内」死的人；或两个数字来自不同的统计方式（有些学者提出民数记 25:4–5 所记的审判官处死的人另算）；也有人认为是记忆或抄写上的差异。这里没有定论，不影响保罗的要点。",
+        "en": "Numbers 25:9 says 24,000 died in the plague, Paul says 23,000 fell \"in a single day.\" Common explanations: Paul counts only those who died on one day; the two numbers count differently (some scholars separate the leaders executed in Numbers 25:4–5); or a slip in memory or transmission. There is no settled answer and it does not affect Paul's point."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「必不叫你们受试探过于所能受的」是对苦难的保证吗？",
+        "en": "Is \"not tempted beyond your ability\" a promise about suffering?"
+      },
+      "answer": {
+        "zh": "这节的上下文是「试探」（peirasmos，也可译为「考验」），特别是诱使人陷入罪（偶像、淫乱）的试探。它保证神必给人出路，使人能够不犯罪地忍耐。它不是说神不会让人承受极大的苦难，也不是说人所遭遇的任何事都「在能力范围内」；它说的是神在试探中必有预备。",
+        "en": "In context the word is peirasmos (temptation or testing), especially enticement into sin (idols, immorality). It promises God provides a way out so one can endure without sinning. It does not say God never lets people suffer overwhelmingly, nor that everything is within one's strength; it says God provides in the testing."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "主餐为什么与偶像的筵席不能同时参加？",
+        "en": "Why can one not share both the Lord's Table and idol feasts?"
+      },
+      "answer": {
+        "zh": "保罗说祝福的杯是「同领基督的血」，擘开的饼是「同领基督的身体」，并且众人因同吃一个饼成为一个身体（16–17）。外邦人的祭祀虽然偶像本身算不得什么（8:4），但背后牵涉到鬼魔（20）。所以参加那样的筵席就是与鬼相交，与主的筵席冲突。对主餐的具体意义，各教会传统有不同的理解，这里的共识是：它是对基督的参与与彼此联合。",
+        "en": "The cup of blessing is \"a participation in the blood of Christ,\" the bread \"a participation in the body,\" and all become one body by sharing one loaf (16–17). Idols are nothing in themselves (8:4), yet behind pagan sacrifices lie demons (20), so joining such meals is fellowship with demons and conflicts with the Lord's table. Churches differ on the Supper's precise meaning; the shared point is that it is participation in Christ and union with one another."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "在市场上买的肉与别人请客，到底可以不可以吃？",
+        "en": "So may one eat market meat or food at a neighbor's meal?"
+      },
+      "answer": {
+        "zh": "可以：地和其中所充满的都属乎主（26），不必为良心的缘故查问（25、27）。但如果有人特地指出这是祭过偶像的，就为那人的良心不吃（28–29）。这与第 8 章和罗马书 14 章的原则一致：自由受爱的限制。结论是第 31 节：或吃或喝，无论做什么，都要为荣耀神而行。",
+        "en": "Yes: the earth and its fullness are the Lord's (26), and there is no need to ask questions for conscience's sake (25, 27). But if someone points out it was offered in sacrifice, abstain for that person's conscience (28–29). It matches chapter 8 and Romans 14: freedom limited by love. The conclusion is verse 31: whether you eat or drink, do all to the glory of God."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Question"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "同样的恩典",
+        "en": "Same grace"
+      },
+      "note": {
+        "zh": "以色列人也有洗礼与灵食。",
+        "en": "Israel too had baptism and spiritual food."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "鉴戒",
+        "en": "Warnings"
+      },
+      "note": {
+        "zh": "旧约的事是为警戒后来的人而写。",
+        "en": "Written down as warnings for those later."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "神是信实的",
+        "en": "God is faithful"
+      },
+      "note": {
+        "zh": "站得稳的要谨慎；神必开出路。",
+        "en": "Take heed; God provides a way out."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16,
+        17,
+        21,
+        31
+      ],
+      "title": {
+        "zh": "主的筵席",
+        "en": "The Lord's table"
+      },
+      "note": {
+        "zh": "分享一个饼，成为一个身体。",
+        "en": "One loaf, one body."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "受洗归了摩西",
+      "note": {
+        "zh": "「归了摩西」指借着过海而与摩西联合。",
+        "en": "\"Into Moses\" means united with Moses by passing through the sea."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "鉴戒",
+      "note": {
+        "zh": "「鉴戒」（typos）是榜样或预表。",
+        "en": "\"Example\" (typos) means pattern or type."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "出路",
+      "note": {
+        "zh": "「出路」原指山路的隘口。",
+        "en": "\"Way of escape\" originally meant a mountain pass."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "同领",
+      "note": {
+        "zh": "「同领」（koinonia）有交通、分享的意思。",
+        "en": "\"Participation\" (koinonia) means fellowship and sharing."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "属乎主",
+      "note": {
+        "zh": "这句引自诗篇 24:1。",
+        "en": "This quotes Psalm 24:1."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你觉得「自己站得稳」的地方是哪里？今天对神说：「求你在那里特别保守我。」",
+    "en": "Where do you feel most sure you are standing firm? Say to God today: \"Keep me especially there.\""
+  }
+}

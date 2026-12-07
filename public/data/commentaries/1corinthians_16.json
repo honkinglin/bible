@@ -1,0 +1,245 @@
+{
+  "bookId": "1corinthians",
+  "chapter": 16,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哥林多前书 第 16 章：捐项、行程与问安",
+    "en": "1 Corinthians 16: The Collection, Plans and Greetings"
+  },
+  "subtitle": {
+    "zh": "你们所做的都要凭爱心而做。",
+    "en": "Let all that you do be done in love."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "书信的结尾谈实际事务。第一，为耶路撒冷圣徒的捐项：每逢七日的第一日，各人照自己的进项抽出来留着，免得保罗来的时候现凑（1–4）。第二，保罗的行程：要经过马其顿，到哥林多同住，或过冬；现在仍住在以弗所，直到五旬节，因为有宽大又有功效的门，反对的人也多（5–9）。第三，提摩太与亚波罗：不可藐视提摩太；亚波罗这时不愿去，有机会必去（10–12）。然后是几句简短的劝勉：务要警醒，站立得稳，要刚强；凡所做的都凭爱心（13–14）。他称赞司提反一家，请他们顺服这样的人（15–18）。最后是问安、保罗亲笔的话：「若有人不爱主，这人可诅可咒。主必要来！」（19–24）",
+    "en": "The letter ends with practical matters. First, the collection for the saints in Jerusalem: on the first day of every week, each should set aside something in keeping with their income, so there need be no collections when Paul comes (1–4). Second, Paul's plans: he will pass through Macedonia and stay or winter in Corinth; for now he remains at Ephesus until Pentecost, because a wide door for effective work has opened and there are many adversaries (5–9). Third, Timothy and Apollos: no one should despise Timothy; Apollos is not willing to come now but will when there is opportunity (10–12). Then brief exhortations: be watchful, stand firm, be strong; let all you do be done in love (13–14). He commends the household of Stephanas (15–18). Finally greetings and Paul's own hand: \"If anyone has no love for the Lord, let him be accursed. Our Lord, come!\" (19–24)"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「七日的第一日」说明了什么？",
+        "en": "What does \"the first day of every week\" show?"
+      },
+      "answer": {
+        "zh": "这是新约中提到信徒在一周的第一天（主日）聚会的线索之一（也见使徒行传 20:7）。保罗在这里是说捐项要有规律地预备，各人按自己的进项抽出，而不是临时凑足。这里没有规定一个固定的比例，也没有直接说明聚会的详情，所以不宜过度推论。",
+        "en": "It is one of several hints that believers gathered on the first day of the week (also Acts 20:7). Here Paul asks for regular preparation of the collection, each according to income, rather than a last-minute scramble. No fixed proportion is stated, and it does not describe the gathering in detail, so it should not be over-read."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这笔捐项是为谁？",
+        "en": "Who was the collection for?"
+      },
+      "answer": {
+        "zh": "是为耶路撒冷的圣徒，也就是那里生活困难的信徒（罗马书 15:25–27；哥林多后书 8–9 章）。这笔捐项还有另一层意义：把外邦教会与犹太基督徒教会联结起来，是合一的具体表现。保罗在加拉太的众教会也有同样的安排（1）。",
+        "en": "For the saints in Jerusalem, the believers in need there (Romans 15:25–27; 2 Corinthians 8–9). It also carried another meaning: linking Gentile churches with the Jewish Christian church, a concrete sign of unity. Paul gave the same instructions to the churches of Galatia (1)."
+      },
+      "relatedVerses": [
+        1,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「宽大又有功效的门为我开了，反对的人也多」是什么意思？",
+        "en": "What does \"a wide door for effective work has opened, and there are many adversaries\" mean?"
+      },
+      "answer": {
+        "zh": "保罗说，在以弗所有很好的传福音机会，同时也有很多反对（9）。这是对宣教现实的坦率描写：开门与反对往往同时出现。使徒行传 19 章记载了以弗所的大复兴，也记载了银匠底米丢引发的骚动。",
+        "en": "Paul says Ephesus offers a great opportunity for the gospel along with many opponents (9). It is a frank picture of mission: an open door and opposition often come together. Acts 19 records both the great response in Ephesus and the riot stirred up by the silversmith Demetrius."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「主必要来」的原文「马拉拿他」是什么？",
+        "en": "What is the Aramaic \"Maranatha\" behind \"our Lord, come\"?"
+      },
+      "answer": {
+        "zh": "这里的「主必要来」在原文是亚兰文 marana tha，是早期教会用的话。它可以断成 marana tha（主啊，来吧）或 maran atha（主已经来了/主要来）。这个词在启示录 22:20 有对应的希腊文表达「主耶稣啊，我愿你来」。它显示早期基督徒对主再来的盼望，连不说亚兰文的外邦教会也用它。",
+        "en": "The original is Aramaic marana tha, a phrase of the early church. It can be divided marana tha (\"our Lord, come\") or maran atha (\"our Lord has come\" or \"is coming\"). Revelation 22:20 has a Greek counterpart, \"Come, Lord Jesus.\" It shows the early Christians' hope for the Lord's return, used even in Gentile churches that did not speak Aramaic."
+      },
+      "relatedVerses": [
+        22
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「若有人不爱主，这人可诅可咒」是什么意思？",
+        "en": "What does \"if anyone has no love for the Lord, let him be accursed\" mean?"
+      },
+      "answer": {
+        "zh": "「可诅可咒」（anathema）是被交给神的审判，在这里是严厉的结语，针对那些拒绝主的人。它与「主必要来」连在一起，表示：主的再来既是盼望，也是对不爱主的人的审判。保罗对哥林多人有许多责备，但最后以对基督的爱与「我在基督耶稣里的爱与你们众人同在」作结（24）。",
+        "en": "\"Accursed\" (anathema) means handed over to God's judgment, a stern closing for those who reject the Lord. Joined with \"Our Lord, come,\" it says the Lord's return is both hope and judgment on those who do not love Him. Paul has much to rebuke in Corinth, yet closes with love for Christ and \"my love be with you all in Christ Jesus\" (24)."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "有规律的奉献",
+        "en": "Regular giving"
+      },
+      "note": {
+        "zh": "按进项预备，免得现凑。",
+        "en": "Prepare by income, not on the spur of the moment."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "门与反对",
+        "en": "Door and opposition"
+      },
+      "note": {
+        "zh": "机会与阻力并存。",
+        "en": "Opportunity and resistance together."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "凭爱心",
+        "en": "In love"
+      },
+      "note": {
+        "zh": "警醒、站稳、刚强，都在爱里。",
+        "en": "Watch, stand, be strong, all in love."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23,
+        24
+      ],
+      "title": {
+        "zh": "主必要来",
+        "en": "Come, Lord"
+      },
+      "note": {
+        "zh": "结尾的盼望与恩典。",
+        "en": "The closing hope and grace."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "七日的第一日",
+      "note": {
+        "zh": "「七日的第一日」即一周的第一天。",
+        "en": "\"First day of the week\" is the first day of the seven."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "门",
+      "note": {
+        "zh": "「门」指传福音的机会。",
+        "en": "\"Door\" means an opportunity for the gospel."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "警醒",
+      "note": {
+        "zh": "「警醒」（gregoreo）是保持清醒。",
+        "en": "\"Watch\" (gregoreo) means stay awake."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "初结的果子",
+      "note": {
+        "zh": "「初结的果子」指亚该亚最早的信徒。",
+        "en": "\"Firstfruits\" means the earliest believers in Achaia."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "可咒",
+      "note": {
+        "zh": "「可咒」（anathema）是交给神审判。",
+        "en": "\"Accursed\" (anathema) is devoted to God's judgment."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你对教会、对需要帮助的人，有没有一个「有规律」的预备？今天定下一个可以长期坚持的小数目或小行动。",
+    "en": "Do you have a regular plan for the church and for people in need? Set a small amount or action today that you can keep up."
+  }
+}

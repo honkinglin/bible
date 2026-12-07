@@ -1,0 +1,255 @@
+{
+  "bookId": "2corinthians",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哥林多后书 第 1 章：患难中的安慰",
+    "en": "2 Corinthians 1: Comfort in Affliction"
+  },
+  "subtitle": {
+    "zh": "他在一切患难中安慰我们，叫我们能去安慰别人。",
+    "en": "He comforts us in all our affliction, so that we may comfort those in any affliction."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是哥林多后书的开头。保罗与提摩太问安后，先颂赞神是「发慈悲的父，赐各样安慰的神」（1–3）。神在一切患难中安慰我们，叫我们能用所得的安慰去安慰别人（4）。保罗说基督的苦楚加在他们身上有多少，所得的安慰也有多少，这样的苦与安慰也使哥林多人得益处（5–7）。他讲到在亚细亚遭遇的苦难，被压太重，连活命的指望都绝了，这是叫他们不靠自己，只靠叫死人复活的神（8–11）。接着他为自己的行程变更辩护：有人指责他反复不定，他说神的应许在基督都是「是」的（12–20）；神用印印了我们，赐圣灵作凭据（21–22）。他没有去哥林多，是为了宽容他们，并非要辖管他们的信心（23–24）。",
+    "en": "The opening of 2 Corinthians. After greeting from Paul and Timothy, Paul blesses \"the Father of mercies and God of all comfort\" (1–3), who comforts us in all affliction so that we may comfort others with the comfort we received (4). As Christ's sufferings overflow to them, so does comfort, and this affliction and comfort benefits the Corinthians (5–7). He speaks of hardship in Asia, so heavy that they despaired of life, to teach them not to rely on themselves but on God who raises the dead (8–11). Then he defends his change of travel plans, since some accused him of vacillating; God's promises find their \"Yes\" in Christ (12–20); God has sealed us and given the Spirit as a guarantee (21–22). He did not return to Corinth to spare them, not to lord it over their faith (23–24)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「安慰」在这里是什么意思？",
+        "en": "What does \"comfort\" mean here?"
+      },
+      "answer": {
+        "zh": "原文 paraklesis（动词 parakaleo）有「安慰、鼓励、劝勉」的多层意思，不只是情感上的抚慰，也包含使人有力量去承受。这一段中这个词出现了近十次，是保罗对神在苦难中同在的描述。它也与圣灵被称为「保惠师」（paraklētos）同源。",
+        "en": "The Greek paraklesis (verb parakaleo) has overlapping senses of comfort, encouragement and exhortation, not only emotional soothing but strengthening to endure. It appears about ten times in this passage, Paul's description of God's presence in suffering. It is related to the word for the Spirit as Paraclete."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「基督的苦楚」是什么意思？",
+        "en": "What are \"Christ's sufferings\"?"
+      },
+      "answer": {
+        "zh": "保罗说「我们既多受基督的苦楚，就靠基督多得安慰」（5）。这不是说信徒补足基督救赎的苦难，而是说跟随基督的人，会分担基督所受的那类苦难，比如因福音受的反对。这样的苦难同时带来基督的安慰。这也与腓立比书 3:10 的「晓得他的苦难」相呼应。",
+        "en": "Paul says \"as we share abundantly in Christ's sufferings, so through Christ we share abundantly in comfort\" (5). It does not mean believers complete Christ's redemptive suffering but that followers of Christ share the kind of suffering He endured, such as opposition for the gospel. Such suffering brings Christ's comfort. It echoes Philippians 3:10."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "在亚细亚遇到的苦难是什么？",
+        "en": "What was the affliction in Asia?"
+      },
+      "answer": {
+        "zh": "保罗没有说明。他只说被压太重，连活命的指望都绝了（8–9）。可能的推测有：以弗所的暴动（使徒行传 19 章）、一场重病、某次监禁，或严重的迫害（见哥林多前书 15:32「同野兽战斗」）。这些都只是推测。重点在于：这件事使他学会不靠自己，只靠叫死人复活的神（9）。",
+        "en": "Paul does not say. Only that he was so crushed that he despaired of life (8–9). Guesses include the riot in Ephesus (Acts 19), serious illness, imprisonment or severe persecution (compare \"fought with beasts at Ephesus,\" 1 Corinthians 15:32). All are speculation. The point is that it taught him to rely not on himself but on God who raises the dead (9)."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么保罗要为行程变更辩解？",
+        "en": "Why does Paul defend his change of plans?"
+      },
+      "answer": {
+        "zh": "他原计划先去哥林多再往马其顿，后来改变了（15–16）。有人指责他像个反复不定的人，说话不算数。保罗的回应是：他的行程是为了不再使他们忧愁（23；2:1），而他所传的福音「没有是而又非的」（18–19）。他把话题从自己的行程提高到神的信实：神的应许在基督都是「是」。",
+        "en": "He had planned to visit Corinth first and then Macedonia, then changed (15–16). Some accused him of vacillation and unreliability. His reply: the change was to spare them more grief (23; 2:1), and his message of Christ was not \"Yes and No\" (18–19). He raises the issue from his itinerary to God's faithfulness: all God's promises find their Yes in Christ."
+      },
+      "relatedVerses": [
+        12,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「印」和「凭据」是什么？",
+        "en": "What are the \"seal\" and the \"guarantee\"?"
+      },
+      "answer": {
+        "zh": "「印」表示所有权和保障，「凭据」（arrabon）是预付的定金，保证全款会到。保罗用来描述圣灵：圣灵住在信徒心里，是神已经属于我们、将来必完全成就的保证（22）。这个意象在以弗所书 1:13–14 也出现。",
+        "en": "A seal marks ownership and security; a \"guarantee\" (arrabon) is a down payment assuring full payment will follow. Paul applies it to the Spirit: the Spirit dwelling in believers is God's pledge that we belong to Him and the rest will be completed (22). The image also appears in Ephesians 1:13–14."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "赐安慰的神",
+        "en": "The God of all comfort"
+      },
+      "note": {
+        "zh": "安慰是为了再去安慰别人。",
+        "en": "Comfort received is for comforting others."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "不靠自己",
+        "en": "Not relying on ourselves"
+      },
+      "note": {
+        "zh": "苦难使人学会靠神。",
+        "en": "Hardship teaches reliance on God."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "在基督都是「是」",
+        "en": "Yes in Christ"
+      },
+      "note": {
+        "zh": "神的应许在基督里都成就。",
+        "en": "God's promises find their Yes in Christ."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22
+      ],
+      "title": {
+        "zh": "印与凭据",
+        "en": "Seal and guarantee"
+      },
+      "note": {
+        "zh": "圣灵是将来成就的保证。",
+        "en": "The Spirit is the pledge of the future."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "慈悲",
+      "note": {
+        "zh": "「慈悲」（oiktirmos）是深切的怜悯。",
+        "en": "\"Mercies\" (oiktirmos) means deep compassion."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "压",
+      "note": {
+        "zh": "「被压太重」指像负担超出能承受的。",
+        "en": "\"Burdened\" means like a load beyond strength."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "良心",
+      "note": {
+        "zh": "「良心」是保罗为自己见证的依据。",
+        "en": "\"Conscience\" is the basis of Paul's testimony."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "是",
+      "note": {
+        "zh": "「是」（nai）表示确定与应验。",
+        "en": "\"Yes\" (nai) means certain and fulfilled."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "凭据",
+      "note": {
+        "zh": "「凭据」（arrabon）是定金。",
+        "en": "\"Guarantee\" (arrabon) is a down payment."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你曾经从神那里得到什么安慰？今天用那份安慰去陪伴一位正在受苦的人，不必说很多话。",
+    "en": "What comfort have you received from God? Use it today to sit with someone who is suffering; you need not say much."
+  }
+}

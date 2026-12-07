@@ -1,0 +1,259 @@
+{
+  "bookId": "1corinthians",
+  "chapter": 9,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哥林多前书 第 9 章：为福音的缘故，凡事都做",
+    "en": "1 Corinthians 9: All Things for the Sake of the Gospel"
+  },
+  "subtitle": {
+    "zh": "我虽是自由的，却甘心作了众人的仆人。",
+    "en": "Though free from all, I have made myself a servant to all."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗在上一章说为了弟兄愿放弃自由，这一章他用自己作例子。他先为自己的使徒身分辩护（1–3），然后说明使徒本有权柄靠福音得供养：像兵士、农夫、牧人一样，律法说「牛踹谷的时候，不可笼住它的嘴」，主也命定传福音的靠福音养生（4–14）。但他没有使用这权柄，免得福音被阻隔（12、15–18）。他自己虽自由，却甘心作众人的仆人，向犹太人作犹太人，向软弱的人作软弱的人，为要多得人（19–23）。最后他用赛跑与拳击的比喻，说要节制、攻克己身，免得自己被弃绝（24–27）。",
+    "en": "Last chapter Paul said he would give up freedom for a brother's sake; here he uses himself as the example. He defends his apostleship (1–3), then argues that apostles have the right to be supported by the gospel, like soldiers, farmers and shepherds; the Law says do not muzzle an ox treading grain, and the Lord commanded that gospel preachers live by the gospel (4–14). Yet he did not use this right, lest he hinder the gospel (12, 15–18). Free from all, he made himself a servant to all: to Jews as a Jew, to the weak as weak, to win more (19–23). He closes with the images of running and boxing, exercising self-control lest he be disqualified (24–27)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "保罗为什么不用他应有的权柄？",
+        "en": "Why did Paul not use the rights he had?"
+      },
+      "answer": {
+        "zh": "保罗确信传福音的人应当得供养（14），但他自己选择不领哥林多教会的供给，一方面是免得福音被阻隔（12），一方面是要让人「不花钱得福音」（18）。他自己靠做帐棚维生（使徒行传 18:3）。这是他个人的做法，不是要所有传道人都这样；他明确说这是主的命定。",
+        "en": "Paul is sure gospel workers deserve support (14), yet he chose not to take it from Corinth, to avoid hindering the gospel (12) and to offer the gospel free of charge (18). He supported himself by tentmaking (Acts 18:3). It was his personal practice, not a rule for all preachers; he insists that the Lord ordained support."
+      },
+      "relatedVerses": [
+        4,
+        6,
+        12,
+        14,
+        15,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「牛踹谷」的律法为什么是为我们说的？",
+        "en": "Why is the law about the ox for us?"
+      },
+      "answer": {
+        "zh": "申命记 25:4 本是在讲动物，保罗问「难道神所挂念的是牛吗？」并不是说神不关心牛，而是说这条律法背后有一个原则：劳动的人应当分享所劳动的果实。他把它延伸到传福音的人。这是新约常见的一种用旧约原则的方式（也见提摩太前书 5:18）。",
+        "en": "Deuteronomy 25:4 was about animals. Paul's \"Is it for oxen that God is concerned?\" does not deny God's care for oxen but points to a principle behind the law: workers share in the fruit of their labor. He extends it to gospel workers, a common New Testament way of applying Old Testament principles (also 1 Timothy 5:18)."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「向什么样的人，我就作什么样的人」是随波逐流吗？",
+        "en": "Is \"all things to all people\" opportunism?"
+      },
+      "answer": {
+        "zh": "不是。保罗的目标是「得人」（19–22），他调整的是方式和习惯，不是福音的内容。他说自己「在神面前不是没有律法，在基督面前正在律法之下」（21），说明有基督的律作为底线。这句话是关于爱与灵活，不是为了讨好而让步。",
+        "en": "No. Paul aims to win people (19–22) and adjusts methods and customs, not the content of the gospel. He says he is not outside God's law but under Christ's law (21), so there is a bottom line. The phrase is about love and flexibility, not compromise to please."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「在律法以下」与「没有律法」是什么意思？",
+        "en": "What do \"under the law\" and \"outside the law\" mean?"
+      },
+      "answer": {
+        "zh": "「在律法以下的人」指犹太人及守摩西律法的人；「没有律法的人」指外邦人。保罗对犹太人可以守他们的习俗（如行割礼的提摩太，使徒行传 16:3），对外邦人则不强加犹太习俗。这与加拉太书说不可强加律法并不矛盾，因为这里讲的是传福音时的方式。",
+        "en": "\"Under the law\" are Jews and those keeping the Mosaic law; \"outside the law\" are Gentiles. With Jews Paul can keep their customs (for example circumcising Timothy, Acts 16:3), and with Gentiles he does not impose Jewish customs. This does not conflict with Galatians' insistence against imposing the law, since this is about method in preaching."
+      },
+      "relatedVerses": [
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 27 节的「被弃绝」是指失去救恩吗？",
+        "en": "Does \"disqualified\" in verse 27 mean losing salvation?"
+      },
+      "answer": {
+        "zh": "原文 adokimos 有「不合格、被淘汰」的意思，用赛跑的比喻来说，是失去参赛资格。对它的含义有不同的理解：有人认为是失去救恩的警告，有人认为是指失去赏赐或失去事奉的资格，也有人认为是指伪信徒。无论如何，保罗用它来强调自我节制的重要，而不是把自己的救恩看为不稳固。",
+        "en": "The Greek adokimos means unfit or disqualified, in the race image losing the right to compete. Readings differ: a warning of losing salvation; losing reward or ministry fitness; or the fate of false professors. In any case Paul uses it to stress self-discipline, not to treat his own salvation as insecure."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "使徒的印证",
+        "en": "Mark of an apostle"
+      },
+      "note": {
+        "zh": "哥林多教会本身就是他使徒身分的证明。",
+        "en": "The Corinthian church itself is the seal of his apostleship."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12,
+        15,
+        18
+      ],
+      "title": {
+        "zh": "放弃权柄",
+        "en": "Giving up rights"
+      },
+      "note": {
+        "zh": "为不阻隔福音，他宁愿不领供养。",
+        "en": "He would rather forgo support than hinder the gospel."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "作众人的仆人",
+        "en": "Servant of all"
+      },
+      "note": {
+        "zh": "为得人，保罗灵活调整，不改福音。",
+        "en": "To win people he adapted his ways, not the gospel."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "赛跑与节制",
+        "en": "Race and discipline"
+      },
+      "note": {
+        "zh": "目标清楚，生活有节制。",
+        "en": "Clear goal, disciplined life."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "自由",
+      "note": {
+        "zh": "「自由」是不被任何人辖管的身分。",
+        "en": "\"Free\" means not under any man's control."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "笼住",
+      "note": {
+        "zh": "「笼住」指用嘴套套住，使牛不能吃谷。",
+        "en": "\"Muzzle\" means to bind the mouth so the ox cannot eat."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "仆人",
+      "note": {
+        "zh": "「仆人」原文是奴隶。",
+        "en": "\"Servant\" is literally slave."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "冠冕",
+      "note": {
+        "zh": "「冠冕」是胜利者的花冠，会枯萎。",
+        "en": "The \"wreath\" is the winner's crown, which withers."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "弃绝",
+      "note": {
+        "zh": "「弃绝」（adokimos）是不合格。",
+        "en": "\"Disqualified\" (adokimos) means failing the test."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你有没有一项「正当的权利」，为了别人的益处可以放下？今天选一件，并且不要宣扬。",
+    "en": "Is there a legitimate right you could set aside for someone's good? Choose one today, and do it quietly."
+  }
+}
