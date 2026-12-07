@@ -1,0 +1,193 @@
+{
+  "bookId": "psalms",
+  "chapter": 46,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 46 篇：神是我们的避难所",
+    "en": "Psalm 46: God Is Our Refuge"
+  },
+  "subtitle": {
+    "zh": "大地震动、海水翻腾，我们也不害怕；「要休息，要知道我是神」。",
+    "en": "Though the earth gives way and waters roar, we do not fear; \"Be still, and know that I am God.\""
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "诗以宣告开始：神是我们的避难所，是我们的力量，是我们在患难中随时的帮助。所以，地虽改变，山虽摇动到海心，水虽翻腾，我们也不害怕。第二段转向神的城：有一道河使神的城欢喜，神在其中，城必不动摇，天一亮神必帮助。外邦喧嚷，列国动摇，神发声，地便熔化。第三段邀请人看神的作为：他止息刀兵，折弓断枪，焚烧战车。然后神自己说：你们要休息，要知道我是神！我必在外邦中被尊崇。叠句出现两次：万军之耶和华与我们同在，雅各的神是我们的避难所。",
+    "en": "The psalm begins: God is our refuge and strength, a very present help in trouble. Therefore we will not fear though the earth gives way, the mountains are moved into the heart of the sea, and the waters roar. The second part turns to God's city: a river makes glad the city of God; God is in the midst of her; she shall not be moved; God will help her when morning dawns. Nations rage, kingdoms totter; he utters his voice, the earth melts. The third part invites us to see God's works: he makes wars cease to the ends of the earth, breaks the bow, shatters the spear, burns the chariots. Then God himself says: \"Be still, and know that I am God. I will be exalted among the nations.\" The refrain appears twice: the LORD of hosts is with us; the God of Jacob is our fortress."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「要休息，要知道我是神」是对谁说的？",
+        "en": "To whom is \"Be still, and know that I am God\" said?"
+      },
+      "answer": {
+        "zh": "这句话常被单独引用，作为个人安静祷告的鼓励，但在诗中，它是神对喧嚷的列国和对自己子民说的话。「休息」原文 raphah，意思是「放松、停止」，也可以理解为「停止挣扎、放下」。对列国，是叫他们停止争战；对神的子民，是叫他们放下焦虑。两种应用都与上下文相合：在神的主权面前，停下来。",
+        "en": "This line is often quoted alone as encouragement for quiet prayer, but in the psalm God speaks it amid raging nations and to his own people. \"Be still\" is raphah, meaning relax, cease, let go; it can mean stop striving. To the nations it means stop fighting; to God's people, put down anxiety. Both fit the context: before God's sovereignty, stop."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「有一道河」是哪一条河？",
+        "en": "Which river is \"a river\"?"
+      },
+      "answer": {
+        "zh": "耶路撒冷没有大河，只有基训泉和西罗亚水道。有些解经家认为这条河是象征性的，与伊甸的河（创世记 2:10）、以西结书 47 章和启示录 22:1 的生命河相联。也有人认为是指耶路撒冷的水源。无论如何，与前面汹涌的海相比，这是一条使人欢喜的静静的河：神的临在带来的平静。",
+        "en": "Jerusalem has no great river, only the Gihon spring and Siloam waters. Some interpreters take the river as symbolic, tied to Eden's river (Genesis 2:10), Ezekiel 47 and the river of life in Revelation 22:1. Others think of Jerusalem's water supply. Either way, in contrast to the raging sea, it is a gentle river bringing gladness: the calm of God's presence."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这首诗的背景是什么？",
+        "en": "What is the background?"
+      },
+      "answer": {
+        "zh": "诗中没有说明具体事件。有人联想到亚述王西拿基立围攻耶路撒冷、神使耶路撒冷得救（以赛亚书 36-37 章），不过这只是推测。马丁路德的赞美诗《神是我们坚固保障》常被认为受这首诗启发，这是教会历史上的一个流传说法。",
+        "en": "The psalm names no event. Some think of Sennacherib's siege of Jerusalem and God's deliverance (Isaiah 36-37), but that is conjecture. Martin Luther's hymn \"A Mighty Fortress\" is commonly said to be inspired by this psalm, a well-known claim in church history."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「地虽改变」是在讲末世吗？",
+        "en": "Is \"though the earth should change\" about the end times?"
+      },
+      "answer": {
+        "zh": "第 2-3 节描绘的是自然的剧变，如地震、洪水。这是诗歌中常用的意象，表示最极端的混乱，也未必指某一件具体的事。许多读者把它看作指一切动摇的处境，包括自然灾难、政治动荡、个人的危机。重点是：即使如此，神是避难所。",
+        "en": "Verses 2-3 depict natural upheaval such as earthquake and flood, a common poetic image for utmost chaos, and not necessarily a specific event. Many take it for any shaking circumstance, including natural disasters, political turmoil and personal crisis. The point: even then, God is a refuge."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "神是我们的避难所，是我们的力量",
+        "en": "God is our refuge and strength"
+      },
+      "note": {
+        "zh": "整首诗的核心。",
+        "en": "The heart of the psalm."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "你们要休息，要知道我是神",
+        "en": "Be still, and know that I am God"
+      },
+      "note": {
+        "zh": "停下来，认识谁是主。",
+        "en": "Stop and recognize who is Lord."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        11
+      ],
+      "title": {
+        "zh": "万军之耶和华与我们同在",
+        "en": "The LORD of hosts is with us"
+      },
+      "note": {
+        "zh": "叠句，成为整首的锚。",
+        "en": "The refrain, anchoring the psalm."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "女音",
+      "note": {
+        "zh": "原文 alamoth，可能指高音或女声，具体含义不明。",
+        "en": "Hebrew alamoth, perhaps high or female voices; the exact sense is unclear."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "天一亮",
+      "note": {
+        "zh": "直译「在早晨来临时」，指神的帮助准时而来。",
+        "en": "Literally \"when morning dawns,\" God's help comes on time."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "焚烧战车",
+      "note": {
+        "zh": "战争武器被销毁，象征和平。",
+        "en": "War weapons burned, symbolizing peace."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "休息",
+      "note": {
+        "zh": "原文 raphah，放松、停止。",
+        "en": "Hebrew raphah, relax, cease."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天找五分钟，关掉所有声音，只对神说：我停下来，知道你是神。不必说别的。",
+    "en": "Today take five minutes, silence everything, and say only to God: I stop and know that you are God. Nothing else is needed."
+  }
+}

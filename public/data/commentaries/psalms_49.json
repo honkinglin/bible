@@ -1,0 +1,196 @@
+{
+  "bookId": "psalms",
+  "chapter": 49,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 49 篇：钱财赎不了生命",
+    "en": "Psalm 49: Wealth Cannot Redeem a Life"
+  },
+  "subtitle": {
+    "zh": "一首智慧诗：不要惧怕富人的亨通，因为谁也无法赎自己的弟兄；神必救赎我的灵魂脱离阴间。",
+    "en": "A wisdom poem: do not fear the prosperity of the rich, for none can redeem a brother; God will ransom my soul from Sheol."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "诗人向万民说话，上流下流、富足贫穷，都当留心听。他要说智慧的言语和比喻。他问：患难的日子，奸恶四面环绕，我何必惧怕？那些倚仗财货自夸的人，一个也无法赎自己的弟兄，赎生命的价值极贵。智慧人与愚顽人都要死，财货留给别人。他们以为家室必永存，以自己的名称自己的地。但人居尊贵中不能长久，如同死亡的畜类。他们如羊群被派定下阴间，死亡作他们的牧者。「只是神必救赎我的灵魂脱离阴间的权柄，因他必收纳我。」所以，见人发财时不要惧怕，因为他死的时候什么也带不去。",
+    "en": "The psalmist addresses all peoples, high and low, rich and poor. He will speak wisdom and a riddle. Why should I fear in times of trouble when the iniquity of my persecutors surrounds me? Those who trust in their wealth and boast of their riches cannot redeem a brother, for the ransom of a life is costly. Wise and foolish alike die, leaving their wealth to others. They think their houses will last forever and name lands after themselves. Yet man in his pomp will not remain; he is like the beasts that perish. Like sheep they are appointed for Sheol; death shall be their shepherd. \"But God will ransom my soul from the power of Sheol, for he will receive me.\" So do not be afraid when a man becomes rich, for when he dies he will carry nothing away."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「赎」是什么意思？",
+        "en": "What does \"redeem\" mean here?"
+      },
+      "answer": {
+        "zh": "「赎」在旧约是用代价买回人的自由或生命，如买回奴隶、亲属赎回产业。第 7-8 节说，没有一个人可以用钱赎回别人的生命，使他不死。对比第 15 节：只有神能「救赎我的灵魂脱离阴间的权柄」。这个对比很强烈：人不能，神能。基督徒读者常把它与耶稣「用自己的生命作多人的赎价」（马可福音 10:45）相联。",
+        "en": "In the Old Testament \"redeem\" means buying back a person's freedom or life, such as redeeming a slave or a relative's property. Verses 7-8 say no one can pay to ransom another's life from death. Verse 15 contrasts: only God can \"ransom my soul from the power of Sheol.\" The contrast is stark: man cannot, God can. Christian readers often link it with Jesus giving his life as \"a ransom for many\" (Mark 10:45)."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        15
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 15 节是否暗示死后的盼望？",
+        "en": "Does verse 15 imply hope beyond death?"
+      },
+      "answer": {
+        "zh": "「神必救赎我的灵魂脱离阴间的权柄，因他必收纳我」中的「收纳」，与创世记 5:24 以诺被神「接去」和诗篇 73:24「后必接我到荣耀里」用同一个字。许多解经家认为，这是旧约中对死后与神同在的盼望的一个线索。具体含义（是脱离早死，还是复活，还是死后与神同在），学者有不同意见。",
+        "en": "\"He will receive me\" uses the same verb as Enoch being \"taken\" by God (Genesis 5:24) and Psalm 73:24 \"afterward you will receive me to glory.\" Many interpreters see here a thread of Old Testament hope of being with God beyond death. Scholars differ on the exact sense: deliverance from premature death, resurrection, or being with God after death."
+      },
+      "relatedVerses": [
+        15
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "诗人说「人如同畜类」是否贬低人？",
+        "en": "Does saying people are \"like the beasts\" demean humanity?"
+      },
+      "answer": {
+        "zh": "第 12、20 节的叠句：「人居尊贵中不能长久，如同死亡的畜类一样。」意思是：无论财富多少，死亡对每个人都是一样的结局。诗人不是在说人没有价值，而是针对那些以财富自夸、不明白自己有限的人。「人在尊贵中而不醒悟」才是问题所在。",
+        "en": "The refrain in verses 12 and 20: \"Man in his pomp will not remain; he is like the beasts that perish.\" Whatever one's wealth, death ends everyone the same. The psalmist is not saying people lack worth but addresses those who boast in riches and do not grasp their limits. The problem is man in his honor who \"does not understand.\""
+      },
+      "relatedVerses": [
+        12,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这首诗与耶稣的教导有什么关联？",
+        "en": "How does this relate to Jesus' teaching?"
+      },
+      "answer": {
+        "zh": "耶稣在路加福音 12:16-21 讲了愚蠢富户的比喻：他囤积粮食，说「你可以安安逸逸地吃喝快乐」，神却说：「你这无知的人，今夜必要你的灵魂。」这与诗篇 49 篇的主题相合：财富不能延长生命。耶稣也说「人若赚得全世界，赔上自己的生命，有什么益处呢」（马可福音 8:36）。",
+        "en": "In Luke 12:16-21 Jesus tells of the rich fool who stored up grain and said \"relax, eat, drink, be merry,\" but God said \"Fool! This night your soul is required of you.\" It matches the psalm's theme: wealth cannot prolong life. Jesus also says, \"What does it profit a man to gain the whole world and forfeit his soul?\" (Mark 8:36)."
+      },
+      "relatedVerses": [
+        6,
+        10,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "谁也无法赎自己的弟兄",
+        "en": "None can ransom another"
+      },
+      "note": {
+        "zh": "人的有限。",
+        "en": "Human limits."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "神必救赎我的灵魂",
+        "en": "God will ransom my soul"
+      },
+      "note": {
+        "zh": "最重要的转折。",
+        "en": "The key turning point."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "他死的时候什么也不能带去",
+        "en": "He will carry nothing away when he dies"
+      },
+      "note": {
+        "zh": "对财富的清醒。",
+        "en": "Sobriety about wealth."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "比喻、谜语",
+      "note": {
+        "zh": "智慧文学的形式，含有需要思索的深意。",
+        "en": "Wisdom forms carrying depth that needs reflection."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "以自己的名称自己的地",
+      "note": {
+        "zh": "以名字留名，期待永存。",
+        "en": "Naming land after oneself, hoping to endure."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "死亡作他们的牧者",
+      "note": {
+        "zh": "反讽：他们的牧者不是神，而是死亡。",
+        "en": "Irony: their shepherd is not God but death."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "收纳",
+      "note": {
+        "zh": "原文 laqach，「接取、带走」，与以诺相同用字。",
+        "en": "Hebrew laqach, \"take,\" the same verb as for Enoch."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你最想留给后人的是什么？钱，还是一个可以被记念的品格？今天为这个问题写下一句话。",
+    "en": "Think: what do you most want to leave to those after you, money or a character worth remembering? Write one sentence on it today."
+  }
+}

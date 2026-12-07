@@ -1,0 +1,194 @@
+{
+  "bookId": "psalms",
+  "chapter": 48,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 48 篇：锡安，大君王的城",
+    "en": "Psalm 48: Zion, the City of the Great King"
+  },
+  "subtitle": {
+    "zh": "一首赞美耶路撒冷的诗：绕城走一走，数点城楼，告诉后代：这位神永永远远是我们的神。",
+    "en": "A song praising Jerusalem: walk around the city, count its towers, tell the next generation: this God is our God forever."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "诗开头宣告：耶和华本为大，在我们神的城中，该受大赞美。锡安山是大君王的城，高耸华美，为全地所喜悦。众王会合前来，一见此城就惊奇丧胆，急忙逃跑，如产难的妇人战兢。诗人说：我们在万军之耶和华的城中所看见的，正如我们所听见的，神必坚立这城，直到永远。会众在殿中想念神的慈爱。最后，诗人邀请人：你们当周游锡安，数点城楼，察看宫殿，好传说到后代，因为这神永永远远为我们的神，他必作我们引路的，直到死时。",
+    "en": "The psalm begins: great is the LORD and greatly to be praised in the city of our God. Mount Zion is the city of the great King, beautiful in elevation, the joy of all the earth. Kings assembled and advanced together; when they saw it they were astounded and fled in panic, seized by trembling like a woman in labor. The poet says: as we have heard, so have we seen in the city of the LORD of hosts; God will establish her forever. In the temple the people ponder God's steadfast love. At the end the poet invites: walk about Zion, go around her, number her towers, consider her ramparts and citadels, that you may tell the next generation that this is God, our God forever and ever; he will guide us even to death."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「北面」是什么意思？",
+        "en": "What does \"in the far north\" mean?"
+      },
+      "answer": {
+        "zh": "第 2 节说锡安「在北面居高华美」。「北面」原文是 zaphon，在古代迦南神话中，Zaphon 是巴力神居住的山，许多学者认为诗人有意把耶路撒冷的锡安山称为真正的「北方之山」，是大君王的居所，不是巴力。这是一种常见的推测。另一种理解是，zaphon 就是单纯指方位，因为圣殿在耶路撒冷城的北部。",
+        "en": "Verse 2 says Zion is in \"the far north\" (zaphon). In Canaanite myth Zaphon was the mountain of the god Baal, and many scholars think the poet deliberately calls Zion the true \"mountain of the north,\" the dwelling of the great King, not Baal. That is a common guess. Another reading takes zaphon as a simple direction, since the temple stood in the north of Jerusalem."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "众王「惊奇丧胆」是在说什么事？",
+        "en": "What event is the kings' panic?"
+      },
+      "answer": {
+        "zh": "第 4-7 节描述众王联合攻城，却因见到这城而惊慌逃跑，像产妇一样战兢。有解经家联想到诗篇 46 篇与以赛亚书 36-37 章亚述围城，但诗中没有明说，也可能是一般性的描述：神保护他的城。这个叙述的重点是神的临在，而不是城的坚固。",
+        "en": "Verses 4-7 describe kings advancing together, but panicking and fleeing at the sight of the city, trembling like a woman in labor. Some link it to Psalm 46 and the Assyrian siege in Isaiah 36-37, but the psalm does not say, and it may be a general description of God protecting his city. The point is God's presence, not the city's strength."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "锡安之城的安全是否保证了耶路撒冷永不被毁？",
+        "en": "Does Zion's security mean Jerusalem would never fall?"
+      },
+      "answer": {
+        "zh": "「神必坚立这城，直到永远」曾被一些人误读为耶路撒冷绝不会被毁。历史上，耶路撒冷在主前 586 年被巴比伦毁灭。先知耶利米批评人们依靠「这是耶和华的殿」的口号而不悔改（耶利米书 7:4）。诗篇的重点是神的同在，而不是砖石的坚固，所以这类话不应当被当作一种自动的保证。",
+        "en": "\"God will establish her forever\" has been misread as meaning Jerusalem could never be destroyed. Historically Babylon destroyed it in 586 BC. The prophet Jeremiah criticized people trusting the slogan \"the temple of the LORD\" without repentance (Jeremiah 7:4). The psalm's emphasis is God's presence, not the solidity of stones, so such words are not an automatic guarantee."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「引路的，直到死时」是什么意思？",
+        "en": "What does \"guide us even to death\" mean?"
+      },
+      "answer": {
+        "zh": "这句的原文有难处：「直到死时」的原文 'al-muth，有的古译本理解为另一个词，意思是「永远」或「引领我们」。不同译本有不同译法。无论如何，意思大致是：神一直带领，不会中途离开我们。",
+        "en": "The Hebrew 'al-muth is difficult; some ancient versions read a different word meaning \"forever\" or \"as our guide.\" Translations differ. In any case the sense is that God leads all the way and will not leave us midway."
+      },
+      "relatedVerses": [
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "耶和华本为大",
+        "en": "Great is the LORD"
+      },
+      "note": {
+        "zh": "全诗从赞美开始。",
+        "en": "The whole psalm begins with praise."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "我们在殿中想念你的慈爱",
+        "en": "We ponder your steadfast love in your temple"
+      },
+      "note": {
+        "zh": "敬拜的核心是慈爱。",
+        "en": "The core of worship is steadfast love."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "传说到后代",
+        "en": "Tell the next generation"
+      },
+      "note": {
+        "zh": "信仰要被传递。",
+        "en": "Faith is handed on."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "北面",
+      "note": {
+        "zh": "原文 zaphon，也是迦南神话中的圣山名。",
+        "en": "Hebrew zaphon, also the name of a sacred mountain in Canaanite myth."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "他施",
+      "note": {
+        "zh": "一个遥远的港口，具体位置不确定。",
+        "en": "A distant port; location uncertain."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "周游",
+      "note": {
+        "zh": "绕城而行，是一种亲眼观看的行动。",
+        "en": "Walking around, a way of seeing for oneself."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "外郭",
+      "note": {
+        "zh": "城墙外围的防御工事。",
+        "en": "Outer defensive works of the wall."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你准备把什么信仰的经历传给下一代？今天向一位年轻的人，说一件神在你生命中真实做过的事。",
+    "en": "Think about what faith experience you want to pass on. Today tell a younger person one thing God has truly done in your life."
+  }
+}
