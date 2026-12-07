@@ -1,0 +1,197 @@
+{
+  "bookId": "psalms",
+  "chapter": 24,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 24 篇：荣耀的王要进来",
+    "en": "Psalm 24: The King of Glory Enters"
+  },
+  "subtitle": {
+    "zh": "地属于耶和华，谁能登他的山？城门啊，抬起头来，荣耀的王要进来。",
+    "en": "The earth is the LORD's; who may ascend his hill? Gates, lift up your heads, the King of glory comes in."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "诗以宣告开头：地和其中所充满的，都属耶和华。然后问：谁能登耶和华的山？答案是手洁心清、不向虚妄、不怀诡诈的人，他必蒙耶和华赐福。接着场景一变，众城门被呼召抬起头来，让荣耀的王进来。问：荣耀的王是谁呢？答：有力有能的耶和华，在战场上有能的耶和华，万军之耶和华，他是荣耀的王。",
+    "en": "The psalm begins with a declaration: the earth and everything in it belongs to the LORD. Then a question: who may ascend the hill of the LORD? The answer: one with clean hands and a pure heart who does not lift up his soul to what is false, and he will receive blessing from the LORD. The scene then changes: the gates are called to lift up their heads for the King of glory to enter. Who is the King of glory? The LORD strong and mighty, mighty in battle; the LORD of hosts, he is the King of glory."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗是在什么场合用的？",
+        "en": "On what occasion was this used?"
+      },
+      "answer": {
+        "zh": "不少学者认为，这首诗可能与大卫把约柜迎入耶路撒冷（撒母耳记下 6 章）有关，也可能是节期游行时的礼仪诗，由问答的两组人唱和。这是一种常见的推测，经文本身没有明说。",
+        "en": "Many scholars think it may relate to David bringing the ark into Jerusalem (2 Samuel 6), or to a festival procession, sung in question-and-answer by two groups. This is a common guess; the text does not say so itself."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 1 节说「地属于耶和华」，和我们的生活有什么关系？",
+        "en": "What does \"the earth is the LORD's\" mean for daily life?"
+      },
+      "answer": {
+        "zh": "这句话是整首诗的基础：世界的拥有者是神，不是任何人。保罗在哥林多前书 10:26 引用了这句，用来说明吃东西时不必过度顾虑。更广的意思是：我们所有的、所管理的，都是神的，我们只是管家。",
+        "en": "This line is the psalm's foundation: the world's owner is God, not any human. Paul quotes it in 1 Corinthians 10:26 about eating without undue scruple. More broadly, all we have and manage is God's, and we are stewards."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「手洁心清」是说要完美才能接近神吗？",
+        "en": "Does \"clean hands and a pure heart\" require perfection?"
+      },
+      "answer": {
+        "zh": "诗篇 15 篇也有类似的问答。这里列出的是敬拜者应有的品格：行为洁净（手）与内心单纯（心），不信虚妄，不欺骗。第 5 节说他「蒙耶和华赐福，又蒙救他的神使他成义」，也就是义是神所给的。基督徒读这里，会想到我们是因基督才得以亲近神。",
+        "en": "Psalm 15 poses a similar question. Here the worshiper's character is listed: clean conduct (hands), singleness of heart, no trust in falsehood, no deceit. Verse 5 says he receives blessing and \"righteousness from the God of his salvation,\" righteousness that God gives. Christians read this thinking that access to God is through Christ."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么城门要「抬起头来」？",
+        "en": "Why must the gates \"lift up their heads\"?"
+      },
+      "answer": {
+        "zh": "这是诗歌的拟人手法：城门太低，装不下这位王，要把头抬高。「永久的门户」可能指古老的耶路撒冷城门，也可能指天上的门。基督教传统常在这首诗中看到基督的升天与得荣耀，也有教会在棕枝主日与升天节使用它。",
+        "en": "It is poetic personification: the gates are too low for this King and must lift their heads. The \"ancient doors\" may be Jerusalem's old gates or heavenly doors. Christian tradition often sees Christ's ascension and glorification here, and some churches use it on Palm Sunday and Ascension Day."
+      },
+      "relatedVerses": [
+        7,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "地和其中所充满的，都属耶和华",
+        "en": "The earth is the LORD's"
+      },
+      "note": {
+        "zh": "整首诗的起点。",
+        "en": "The psalm's starting point."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "手洁心清",
+        "en": "Clean hands and a pure heart"
+      },
+      "note": {
+        "zh": "外在行为与内在动机并重。",
+        "en": "Conduct and motive both matter."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "荣耀的王将要进来",
+        "en": "The King of glory will come in"
+      },
+      "note": {
+        "zh": "整首诗的高潮。",
+        "en": "The climax."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "建立在海上",
+      "note": {
+        "zh": "古人认为大地漂浮在水上，这是诗歌化的说法，不是科学陈述。",
+        "en": "The ancients pictured earth on waters; a poetic expression, not a scientific claim."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "向虚妄",
+      "note": {
+        "zh": "指偶像或谎言。",
+        "en": "Idols or falsehood."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "雅各",
+      "note": {
+        "zh": "指以色列，即寻求神的会众。",
+        "en": "Israel, the worshiping community."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "万军之耶和华",
+      "note": {
+        "zh": "神统领天上、地上一切军队的称号。",
+        "en": "A title for God as commander of all heavenly and earthly armies."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "这个星期留意一个你一直觉得「是我的」的东西，在心里把它交给神：这也属耶和华。",
+    "en": "This week notice something you have long thought of as \"mine\" and in your heart give it to God: this too is the LORD's."
+  }
+}

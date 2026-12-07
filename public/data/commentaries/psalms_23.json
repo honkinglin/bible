@@ -1,0 +1,190 @@
+{
+  "bookId": "psalms",
+  "chapter": 23,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 23 篇：耶和华是我的牧者",
+    "en": "Psalm 23: The LORD Is My Shepherd"
+  },
+  "subtitle": {
+    "zh": "最被熟悉的诗篇：青草地、可安歇的水边、死荫的幽谷和满溢的杯。",
+    "en": "The best-loved psalm: green pastures, still waters, the valley of deep darkness and an overflowing cup."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "诗的前半，神是牧者：我必不致缺乏，他使我躺卧在青草地上，领我在可安歇的水边，使我的灵魂苏醒，为自己的名引导我走义路。中间一转，说话对象从「他」变成「你」：我虽然行过死荫的幽谷，也不怕遭害，因为你与我同在；你的杖、你的竿，都安慰我。后半，神成为主人，在我敌人面前为我摆设筵席，用油膏我的头，使我的杯满溢。结尾说：一生一世必有恩惠慈爱随着我，我且要住在耶和华的殿中，直到永远。",
+    "en": "In the first half God is the shepherd: I shall not want; he makes me lie down in green pastures, leads me beside still waters, restores my soul and guides me in paths of righteousness for his name's sake. In the middle the speech turns from \"he\" to \"you\": even in the valley of deep darkness I fear no evil, for you are with me; your rod and staff comfort me. In the second half God is host: he prepares a table before me in the presence of my enemies, anoints my head with oil, my cup overflows. It ends: goodness and mercy shall follow me all the days of my life, and I shall dwell in the house of the LORD forever."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「死荫的幽谷」是指死亡吗？",
+        "en": "Does \"the valley of the shadow of death\" mean death?"
+      },
+      "answer": {
+        "zh": "希伯来文 tsalmavet 可以读作「死荫」，也可以读作「深黑暗」，所以不同译本有「死荫的幽谷」「最黑暗的山谷」等译法。这一节在葬礼上常被引用，但原意更广：一切黑暗、危险、孤独的境地，都包括在内。重点不是山谷的黑，而是「你与我同在」，这是全诗的转折点。",
+        "en": "The Hebrew tsalmavet can be read as \"shadow of death\" or \"deep darkness,\" hence \"valley of deepest darkness\" in some versions. It is often quoted at funerals, but the sense is wider: any dark, dangerous, lonely place. The point is not how dark the valley is but \"you are with me,\" the turning point of the psalm."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「杖」和「竿」有什么不同？",
+        "en": "What are the rod and the staff?"
+      },
+      "answer": {
+        "zh": "牧人的竿（rod）是用来击退野兽、点算羊群的短棒；杖（staff）是用来扶持和引导的长棍。两者合起来，表示牧人既保护、又引导。诗人说它们「安慰我」，意思是在牧人的看顾之下，羊可以安心。",
+        "en": "The shepherd's rod was a club to drive off predators and count the flock; the staff was a longer stick for support and guidance. Together they show a shepherd who both protects and guides. The psalmist says they \"comfort,\" meaning the sheep can rest under his care."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「在敌人面前摆设筵席」是什么意思？",
+        "en": "What does \"a table in the presence of my enemies\" mean?"
+      },
+      "answer": {
+        "zh": "在古代近东，与人同席吃饭意味着接纳与保护。神在敌人面前为我设席，意思是：我在神的保护之下，可以安然吃喝，敌人只能在一旁看着。「用油膏头」是款待尊贵客人的礼节，「杯满溢」表示丰盛。",
+        "en": "In the ancient Near East sharing a meal meant acceptance and protection. A table set before my enemies means I eat safely under God's protection while they can only watch. Anointing the head was hospitality for an honored guest, and an overflowing cup shows abundance."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「恩惠慈爱随着我」的「随着」是什么意思？",
+        "en": "What does \"follow me\" mean in verse 6?"
+      },
+      "answer": {
+        "zh": "希伯来文 radaf 通常是「追赶」的意思，多用于追赶仇敌。许多解经家认为，诗人用了这个有力的字：恩惠（goodness）和慈爱（hesed）不是跟在后面慢慢走，而是在积极地追赶我。这与前面敌人的追逼形成对比。不过，译本多半译为「随着」，两种理解都可以接受。",
+        "en": "The Hebrew radaf usually means \"pursue,\" often of chasing enemies. Many interpreters note the psalmist chooses a strong verb: goodness and steadfast love are not trailing behind but actively pursuing me, in contrast to the enemies' pursuit. Most translations say \"follow,\" and both readings are acceptable."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "我必不致缺乏",
+        "en": "I shall not want"
+      },
+      "note": {
+        "zh": "这不是说什么都有，而是有牧者就够了。",
+        "en": "Not that I have everything, but that having the shepherd is enough."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "因为你与我同在",
+        "en": "For you are with me"
+      },
+      "note": {
+        "zh": "诗从「他」转成「你」，在黑暗里更亲近。",
+        "en": "The psalm shifts from \"he\" to \"you,\" closer in the dark."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "住在耶和华的殿中",
+        "en": "Dwell in the house of the LORD"
+      },
+      "note": {
+        "zh": "最终的归宿是与神同住。",
+        "en": "The ultimate home is dwelling with God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "可安歇的水边",
+      "note": {
+        "zh": "原文是「平静的水」，羊不会喝湍急的水。",
+        "en": "Literally \"waters of rest,\" since sheep do not drink from rushing water."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "苏醒",
+      "note": {
+        "zh": "原文有「使之回转、恢复」的意思。",
+        "en": "The Hebrew means restore or bring back."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "油膏",
+      "note": {
+        "zh": "款待尊贵客人的礼节。",
+        "en": "Hospitality for an honored guest."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "恩惠慈爱",
+      "note": {
+        "zh": "tov 和 hesed，良善与立约之爱。",
+        "en": "Tov and hesed, goodness and covenant love."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "这首诗的难处，在于我们太熟悉了。今天试着不要背，而是慢慢读，选出一句，对神说：这一句，我现在需要。",
+    "en": "The difficulty with this psalm is that we know it too well. Today do not recite it; read it slowly, choose one line, and say to God: this one, I need it now."
+  }
+}
