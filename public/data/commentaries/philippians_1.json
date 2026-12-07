@@ -1,0 +1,258 @@
+{
+  "bookId": "philippians",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "腓立比书 第 1 章：活着就是基督",
+    "en": "Philippians 1: To Live Is Christ"
+  },
+  "subtitle": {
+    "zh": "因我活着就是基督，我死了就有益处。",
+    "en": "For to me to live is Christ, and to die is gain."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "腓立比书是保罗在监里写给腓立比教会的信，充满喜乐。他问安，称自己与提摩太是「基督耶稣的仆人」，并向「诸位监督，诸位执事」问安（1）。他感谢神，因腓立比人从头一天直到如今同心合意地兴旺福音（3–5），并深信「那在你们心里动了善工的，必成全这工，直到耶稣基督的日子」（6）。他祷告他们的爱心在知识与见识上多而又多（9–11）。他说自己所遭遇的事更叫福音兴旺：御营全军都知道他是为基督被捆锁，弟兄们越发放胆传道（12–14）。有人出于嫉妒传基督，也有人出于好意，保罗说：「无论怎样，基督究竟被传开了。为此，我就欢喜」（15–18）。他在生死之间说：「我活着就是基督，我死了就有益处」，情愿离世与基督同在，但仍要住在世间，为他们的缘故（21–26）。他劝他们行事为人与基督的福音相称，同有一个心志，为所信的福音齐心努力，不怕敌人；他们蒙恩，不但信服基督，并要为他受苦（27–30）。",
+    "en": "Philippians is Paul's joyful letter from prison to the church at Philippi. He greets as \"servants of Christ Jesus\" with \"the overseers and deacons\" (1). He thanks God for their partnership in the gospel from the first day until now (3–5) and is sure \"that he who began a good work in you will bring it to completion at the day of Jesus Christ\" (6). He prays their love may abound more and more in knowledge and discernment (9–11). He says what has happened to him has advanced the gospel: the whole imperial guard knows his chains are for Christ, and brothers are bolder (12–14). Some preach Christ from envy and rivalry, others from goodwill; Paul says: \"What then? Only that in every way, whether in pretense or in truth, Christ is proclaimed, and in that I rejoice\" (15–18). Between life and death: \"For to me to live is Christ, and to die is gain,\" desiring to depart and be with Christ, yet remaining for their sake (21–26). He urges them to live worthily of the gospel, standing firm in one spirit, not frightened by opponents; it has been granted to them not only to believe but to suffer for His sake (27–30)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "保罗在哪里写这封信？",
+        "en": "Where did Paul write this letter?"
+      },
+      "answer": {
+        "zh": "保罗在 7、13、14、17 节提到自己被捆锁，「御营全军」（praetorium）与「凯撒家里的人」（4:22）暗示是罗马。传统认为是他在罗马第一次被囚期间（约公元 60–62 年）所写。也有学者提出以弗所或该撒利亚是写作地点，因为这些地方也有监禁的记载；不过罗马说仍是主流看法。",
+        "en": "Paul mentions chains in verses 7, 13, 14, 17; the \"imperial guard\" (praetorium) and \"Caesar's household\" (4:22) point to Rome. Tradition places it in his first Roman imprisonment (about AD 60–62). Some scholars propose Ephesus or Caesarea since imprisonments are recorded there too, but Rome remains the mainstream view."
+      },
+      "relatedVerses": [
+        7,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「监督」和「执事」是什么？",
+        "en": "Who are the \"overseers and deacons\"?"
+      },
+      "answer": {
+        "zh": "保罗在书信的问安中特别提到这两种职分，说明腓立比教会已经有一定的组织。「监督」（episkopos）与「长老」（presbyteros）在新约中常是同一类人（见提多书 1:5–7），后世才发展出不同的等级。基督徒对这两种职分的具体职责与教会治理的方式有不同的看法。",
+        "en": "Paul names two offices in the greeting, showing the Philippian church had some organization. \"Overseer\" (episkopos) and \"elder\" (presbyteros) often refer to the same people in the New Testament (see Titus 1:5–7); later tradition developed distinct ranks. Christians differ on their precise duties and on church governance."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "保罗为什么能为「出于嫉妒」传基督的人欢喜？",
+        "en": "Why can Paul rejoice over those who preach from envy?"
+      },
+      "answer": {
+        "zh": "有人出于嫉妒与结党传基督，想增加他在监里的苦楚（15–17），保罗仍说：「无论怎样，基督究竟被传开了」（18）。这不是说动机不重要，而是说他把福音的传开看得比自己的名誉与处境更重要。这种态度出于对基督的看重。这也不是说教义不重要：他在加拉太书里对「另一个福音」非常严厉。这里的人传的是同一个基督，动机却有问题。",
+        "en": "Some preach Christ from envy and rivalry to add to his chains (15–17), yet Paul says Christ is proclaimed (18). It does not mean motives do not matter but that he values the spread of the gospel above his reputation and situation. It flows from valuing Christ. Nor does it mean doctrine is unimportant: in Galatians he is severe about \"another gospel.\" Here the same Christ is preached though motives are flawed."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「活着就是基督，死了就有益处」是什么意思？",
+        "en": "What does \"to live is Christ, and to die is gain\" mean?"
+      },
+      "answer": {
+        "zh": "保罗说他活着，生命的意义与目的就是基督；死亡不是损失，因为那将使他与基督同在，「好得无比」（23）。他在生死之间两难，但选择了为他人的缘故留下（24–25）。这节常被读作对死亡的态度，但上下文更是在说：生命的重心不在自己，而在基督与别人。关于死后与基督同在的状态，基督徒有不同的理解（比较哥林多后书 5:8）。",
+        "en": "Paul says the meaning and purpose of his life is Christ; death is not loss since it brings him to be with Christ, \"far better\" (23). He is torn but chooses to remain for others' sake (24–25). The verse is often read as an attitude toward death, but the context says more: life's center is not self but Christ and others. Christians understand the state of being with Christ after death differently (compare 2 Corinthians 5:8)."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「为他受苦」也是「恩」吗？",
+        "en": "Is suffering for Christ also a \"grace\"?"
+      },
+      "answer": {
+        "zh": "29 节说「你们蒙恩，不但得以信服基督，并要为他受苦」。原文「蒙恩」是 echaristhe，是被「恩赐」的意思：信与受苦都是被赐予的。这不是鼓励寻求苦难，而是说在受逼迫时，信徒是与基督、与保罗同走一条路（30）。腓立比人曾见保罗在腓立比被鞭打下监（使徒行传 16 章），也听说他现在被囚。",
+        "en": "Verse 29 says \"it has been granted to you that for the sake of Christ you should not only believe in him but also suffer for him.\" The Greek echaristhe means it has been graciously given: both faith and suffering are given. It does not encourage seeking suffering but says that under persecution believers walk the same road as Christ and Paul (30). The Philippians saw Paul beaten and jailed in Philippi (Acts 16) and hear of his present imprisonment."
+      },
+      "relatedVerses": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "感谢与确信",
+        "en": "Thanks and confidence"
+      },
+      "note": {
+        "zh": "神动的善工，必成全。",
+        "en": "What God began, He will complete."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "捆锁使福音兴旺",
+        "en": "Chains advance the gospel"
+      },
+      "note": {
+        "zh": "苦难成为传福音的机会。",
+        "en": "Hardship becomes a chance to preach."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18,
+        21
+      ],
+      "title": {
+        "zh": "活着就是基督",
+        "en": "To live is Christ"
+      },
+      "note": {
+        "zh": "生命的中心是基督，不是自己。",
+        "en": "Christ, not self, is life's center."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "title": {
+        "zh": "与福音相称",
+        "en": "Worthy of the gospel"
+      },
+      "note": {
+        "zh": "同一个心志，齐心努力。",
+        "en": "One spirit, striving together."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "仆人",
+      "note": {
+        "zh": "「仆人」（doulos）原指奴隶。",
+        "en": "\"Servant\" (doulos) literally means slave."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "同心合意",
+      "note": {
+        "zh": "「同心合意」（koinonia）有分享、合伙的意思。",
+        "en": "\"Partnership\" (koinonia) means sharing and joining together."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "御营",
+      "note": {
+        "zh": "「御营」（praitorion）指罗马皇家卫队。",
+        "en": "\"Imperial guard\" (praitorion) was the Roman palace guard."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "益处",
+      "note": {
+        "zh": "「益处」（kerdos）是收益、赚得。",
+        "en": "\"Gain\" (kerdos) means profit."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "行事为人",
+      "note": {
+        "zh": "「行事为人」（politeuomai）有作公民的意思。",
+        "en": "\"Conduct\" (politeuomai) carries the sense of living as a citizen."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：如果有人问「你活着是为了什么」，你会怎么回答？今天写下一句话，看它与「活着就是基督」有多近。",
+    "en": "If someone asked what you live for, what would you say? Write one sentence today and see how close it is to \"to live is Christ.\""
+  }
+}

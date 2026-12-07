@@ -1,0 +1,264 @@
+{
+  "bookId": "colossians",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "歌罗西书 第 1 章：万有之首",
+    "en": "Colossians 1: The Supremacy of Christ"
+  },
+  "subtitle": {
+    "zh": "他在凡事上居首位。",
+    "en": "That in everything he might be preeminent."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗从监里写信给歌罗西教会，感谢他们的信、爱、望，并祷告他们在属灵的智慧上认识神的旨意（1–14）。接着是一首著名的颂歌：基督是不能看见之神的像，是首生的，万有都靠他造、为他造，他是教会之首，是从死里首先复生的，使他在凡事上居首位（15–18）。神借着他十字架上的血，叫万有与自己和好（19–20）。保罗为教会受苦，要把奥秘传明：基督在你们心里，成了有荣耀的盼望（24–29）。",
+    "en": "Paul writes from prison to the church at Colossae, thanks God for their faith, love and hope, and prays they may know God's will in spiritual wisdom (1–14). Then a famous hymn: Christ is the image of the invisible God, the firstborn, through whom and for whom all things were made, head of the church and firstborn from the dead, preeminent in everything (15–18). Through the blood of His cross God reconciles all things to Himself (19–20). Paul rejoices in suffering for the church to make known the mystery: Christ in you, the hope of glory (24–29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 15–20 节是什么？",
+        "en": "What are verses 15–20?"
+      },
+      "answer": {
+        "zh": "这几节被很多学者看作是一首早期的基督赞歌（类似腓立比书 2:6–11），分两个部分：基督与创造（15–17），基督与新创造（18–20）。有人认为保罗引用已有的诗歌，有人认为是他自己写的。无论哪种，它是新约中对基督的至高地位最集中的描述之一。",
+        "en": "Many scholars see these verses as an early Christ hymn (like Philippians 2:6–11) in two parts: Christ and creation (15–17), Christ and new creation (18–20). Some think Paul quotes an existing hymn, others that he wrote it. Either way it is among the most concentrated descriptions of Christ's supremacy in the New Testament."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「首生的，在一切被造的以先」是说基督是被造的吗？",
+        "en": "Does \"firstborn of all creation\" say Christ was created?"
+      },
+      "answer": {
+        "zh": "「首生的」（prototokos）在旧约里常指拥有继承权与尊贵地位的长子（如诗篇 89:27），不一定指时间上最先出生。下一节的理由是：「因为万有都是靠他造的」，说明基督是造物主，而不是被造。早期教会曾对这节有过激烈争论（如亚流派以此说基督是被造的），主流教会的看法是：这是在说基督在创造中的优先与主权。",
+        "en": "\"Firstborn\" (prototokos) in the Old Testament often means the heir with preeminent status (Psalm 89:27), not necessarily first in time. The next verse gives the reason: \"for by him all things were created,\" showing Christ is Creator, not created. The early church debated this fiercely (Arians used it to say Christ was created); mainstream Christianity reads it as Christ's priority and sovereignty in creation."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「万有与自己和好」包括所有人吗？",
+        "en": "Does \"reconcile all things\" include everyone?"
+      },
+      "answer": {
+        "zh": "20 节说神借着基督叫万有（地上的、天上的）与自己和好。基督徒对这节的范围有不同理解：有的认为是宇宙性的和平（所有受造物最后都在基督的主权之下得到秩序），有的认为这包括所有人的得救（普救论），也有人认为「和好」在这里包含「平定」，不一定是救恩。紧接着的 21–23 节说，你们要「恒心」留在信中，说明和好的恩典对人是需要回应的。",
+        "en": "Verse 20 says God through Christ reconciles all things, on earth or in heaven, to Himself. Christians differ on its scope: cosmic peace (all creation ordered under Christ's lordship), universal salvation of all people, or \"reconcile\" including \"pacify,\" not necessarily salvation. Verses 21–23 that follow call the Colossians to continue in the faith, showing reconciliation calls for response."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「在我肉身上补满基督患难的缺欠」是什么意思？",
+        "en": "What does \"fill up what is lacking in Christ's afflictions\" mean?"
+      },
+      "answer": {
+        "zh": "这是新约中最难解的句子之一。显然不是说基督的受苦在救赎上不完全（保罗在第 20、22 节强调十字架的功效）。常见的理解有：（1）指基督身体（教会）要承受的苦难配额，保罗愿意承担他那一份；（2）指使徒与教会因着传福音必然受苦，这是「末世的患难」；（3）天主教传统中，有人用此说明信徒的苦难可以与基督的受苦联合。各种理解中，大多数认为基督的救赎本身是完全的。",
+        "en": "One of the hardest lines in the New Testament. It clearly does not mean Christ's suffering was redemptively incomplete (Paul stresses the cross's effect in 20, 22). Common readings: (1) Christ's body, the church, has a measure of affliction to bear and Paul takes his share; (2) apostles and the church inevitably suffer for the gospel, the \"messianic woes\"; (3) in Catholic tradition some use it to describe believers' sufferings united with Christ's. Most hold that Christ's redemption itself is complete."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "歌罗西教会面对什么问题？",
+        "en": "What problem did the Colossian church face?"
+      },
+      "answer": {
+        "zh": "这封信（特别是第 2 章）显示有人在教会里教导一种混合的教导，涉及饮食规条、节期、天使崇拜、苦待己身等（2:16–23）。学者对这种教导的来源有不同看法：犹太教的神秘主义、希腊哲学、地方的民间宗教，或这几样的混合。保罗的回应是集中在基督：他是万有之首，在他里面神的一切丰盛都有形有体地居住（1:19；2:9）。",
+        "en": "The letter (especially chapter 2) shows teachers promoting a mixed teaching involving food rules, festivals, angel worship and harsh treatment of the body (2:16–23). Scholars differ on its source: Jewish mysticism, Greek philosophy, local folk religion, or a blend. Paul's response centers on Christ: head of all things, in whom the fullness of deity dwells bodily (1:19; 2:9)."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        23
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "信、爱、望",
+        "en": "Faith, love, hope"
+      },
+      "note": {
+        "zh": "福音在歌罗西结果增长。",
+        "en": "The gospel bears fruit in Colossae."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "迁到爱子的国",
+        "en": "Transferred to His kingdom"
+      },
+      "note": {
+        "zh": "脱离黑暗的权势。",
+        "en": "Delivered from the domain of darkness."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "万有之首",
+        "en": "Supreme over all"
+      },
+      "note": {
+        "zh": "基督是创造者与教会之首。",
+        "en": "Christ is Creator and head of the church."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20,
+        27
+      ],
+      "title": {
+        "zh": "和好与盼望",
+        "en": "Reconciliation and hope"
+      },
+      "note": {
+        "zh": "基督在你们心里，成了有荣耀的盼望。",
+        "en": "Christ in you, the hope of glory."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 7,
+      "word": "以巴弗",
+      "note": {
+        "zh": "「以巴弗」是歌罗西教会的创建者，也是保罗的同工。",
+        "en": "Epaphras founded the Colossian church and was Paul's co-worker."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "像",
+      "note": {
+        "zh": "「像」（eikon）是形像，代表并显明所象征的。",
+        "en": "\"Image\" (eikon) represents and reveals what it depicts."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "首生的",
+      "note": {
+        "zh": "「首生的」（prototokos）含有优先、继承的意思。",
+        "en": "\"Firstborn\" (prototokos) implies priority and inheritance."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "和好",
+      "note": {
+        "zh": "「和好」（apokatallasso）是彻底的恢复关系。",
+        "en": "\"Reconcile\" (apokatallasso) is thorough restoration."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "奥秘",
+      "note": {
+        "zh": "「奥秘」（mysterion）是被启示的计划。",
+        "en": "\"Mystery\" (mysterion) is a revealed plan."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：如果基督真是「在凡事上居首位」，你生活里有哪一块还没有给他？今天把它写下来，并交给他。",
+    "en": "If Christ is truly \"preeminent in everything,\" which area of your life have you not yet given Him? Write it down today and hand it over."
+  }
+}

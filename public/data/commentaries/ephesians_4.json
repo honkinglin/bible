@@ -1,0 +1,259 @@
+{
+  "bookId": "ephesians",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以弗所书 第 4 章：合而为一的身体",
+    "en": "Ephesians 4: One Body, Growing Up"
+  },
+  "subtitle": {
+    "zh": "行事为人要与所蒙的召相称。",
+    "en": "Walk in a manner worthy of the calling to which you have been called."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章是书信从教义转向实践的开始。保罗劝他们「行事为人就当与蒙召的恩相称」，用谦虚、温柔、忍耐，用爱心彼此宽容，竭力保守圣灵所赐合而为一的心（1–3）。接着是七个「一」：一个身体，一位圣灵，一个指望，一主，一信，一洗，一神（4–6）。基督升上高天，把各样的恩赐赏给人，有使徒、先知、传福音的、牧师和教师，为要成全圣徒，建立基督的身体，直等到众人在真道上同归于一，长大成人（7–13）。我们不再作小孩子，被异端之风摇动；要用爱心说诚实话，凡事长进，连于元首基督（14–16）。第 17 节起讲新旧人的对比：要脱去旧人，心志改换一新，穿上新人（17–24）。随后是具体的教导：弃绝谎言；生气却不要犯罪；不可给魔鬼留地步；不要再偷，要劳力；污秽的话不可出口，只要说造就人的话；不要叫神的圣灵担忧；彼此饶恕，正如神在基督里饶恕了你们（25–32）。",
+    "en": "The letter turns here from doctrine to practice. Paul urges them to \"walk in a manner worthy of the calling\" with humility, gentleness, patience, bearing with one another in love, eager to maintain the unity of the Spirit (1–3). Then the sevenfold \"one\": one body, one Spirit, one hope, one Lord, one faith, one baptism, one God (4–6). Christ ascended on high and gave gifts to people: apostles, prophets, evangelists, shepherds and teachers, to equip the saints for building up the body until all attain the unity of the faith and mature manhood (7–13). We are no longer children tossed by winds of doctrine; speaking the truth in love we grow up into Christ, the head (14–16). From verse 17 the contrast of old and new self: put off the old, be renewed in the spirit of your minds, put on the new (17–24). Then specifics: put away falsehood; be angry and do not sin; give no opportunity to the devil; the thief must labor; no corrupting talk, only what builds up; do not grieve the Holy Spirit; forgive one another as God in Christ forgave you (25–32)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 8–10 节的「升上高天」引自哪里？",
+        "en": "Where does \"when he ascended on high\" in verses 8–10 come from?"
+      },
+      "answer": {
+        "zh": "引自诗篇 68:18，但与希伯来文和一些译本有差别：诗篇说神「接受」人的礼物，保罗说基督「赏赐」恩赐给人。学者对这点有不同解释：保罗可能是在根据当时的释经传统（亚兰文翻译中有「赐给」的读法）；也可能是在强调胜利者得胜后分发战利品。这里的「降在地下」有的读作基督的道成肉身，有的读作下到阴间，也有的读作圣灵降临，意见不一。",
+        "en": "It quotes Psalm 68:18 but differs from the Hebrew and some versions: the psalm says God \"received\" gifts among men, while Paul says Christ \"gave\" gifts. Scholars explain it differently: Paul may follow an interpretive tradition (some Aramaic renderings read \"gave\") or stress the victor distributing spoils. \"Descended into the lower regions\" has been read as the incarnation, a descent to the realm of the dead, or the coming of the Spirit."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「牧师和教师」是两种职分吗？",
+        "en": "Are \"pastors and teachers\" two offices?"
+      },
+      "answer": {
+        "zh": "原文「牧师和教师」只有一个冠词，因此有人认为是同一类人（牧养兼教导），有人认为是两种相关的恩赐。其他三个（使徒、先知、传福音的）在教会里的延续，基督徒也有不同看法：有人认为使徒与先知是基础性的、现在已经不再，有人认为所有恩赐至今仍在。这里的重点是：这些职分的目的是「成全圣徒，各尽其职，建立基督的身体」（12），而不是让少数人包办。",
+        "en": "In Greek \"pastors and teachers\" shares one article, so some take it as one group (shepherd-teachers), others as two related gifts. Christians also differ on whether apostles and prophets continue: some say they were foundational and have ceased, others say all gifts remain. The emphasis is the purpose: to equip the saints for the work of ministry and build up the body (12), not to let a few do everything."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「生气却不要犯罪」是什么意思？",
+        "en": "What does \"be angry and do not sin\" mean?"
+      },
+      "answer": {
+        "zh": "这句话引自诗篇 4:4。保罗并不是说愤怒本身有罪，而是说愤怒可能变成犯罪，所以要限制：「不可含怒到日落，也不可给魔鬼留地步」（26–27）。对不义的愤慨是合理的，但要及时处理，不让怒气积成苦毒（31）。这是对情绪的诚实态度：不压抑，也不放纵。",
+        "en": "It quotes Psalm 4:4. Paul does not say anger itself is sin but that it can become sin, so he sets limits: do not let the sun go down on your anger, and give no opportunity to the devil (26–27). Anger at injustice is legitimate but must be dealt with in time so it does not harden into bitterness (31). It is an honest view of emotion: neither suppress nor indulge."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「旧人」与「新人」是什么意思？",
+        "en": "What are the \"old self\" and the \"new self\"?"
+      },
+      "answer": {
+        "zh": "「旧人」不是指一个人里面的一部分，而是指在亚当里的旧的生存方式（比较罗马书 6:6）；「新人」是照神的形象所造、在基督里的新生命（24）。它们用穿衣的比喻：脱去、更新、穿上。信徒已经在基督里是新人，仍需要天天在生活中活出来，这是「已经」与「尚未」之间的张力。",
+        "en": "The \"old self\" is not part of a person but the old way of existence in Adam (compare Romans 6:6); the \"new self\" is life in Christ created after God's likeness (24). The image is of clothing: put off, be renewed, put on. Believers are already new in Christ yet must live it out daily, the tension of \"already\" and \"not yet.\""
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「叫神的圣灵担忧」是什么意思？",
+        "en": "What does \"do not grieve the Holy Spirit\" mean?"
+      },
+      "answer": {
+        "zh": "这句话说明圣灵是有位格的，能因信徒的言语行为而忧伤；上下文是针对前后提到的谎言、怒气、污秽话与苦毒（25–32）。紧接着说「你们原是受了他的印记，等候得赎的日子来到」（30），这提醒信徒：他们已属于神。这节不是说信徒的救恩会因某次的犯罪而失去，而是说关系上的忧伤。",
+        "en": "It shows the Spirit is personal and can be saddened by believers' words and actions; the context is the falsehood, anger, corrupt speech and bitterness around it (25–32). It adds \"by whom you were sealed for the day of redemption\" (30), reminding believers they belong to God. It does not say salvation is lost by a single sin but describes relational grief."
+      },
+      "relatedVerses": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "与蒙召相称",
+        "en": "Worthy of the calling"
+      },
+      "note": {
+        "zh": "谦虚、温柔、忍耐，竭力保守合一。",
+        "en": "Humility, gentleness, patience, keeping unity."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "七个「一」",
+        "en": "The sevenfold one"
+      },
+      "note": {
+        "zh": "一个身体，一位圣灵，一主，一神。",
+        "en": "One body, one Spirit, one Lord, one God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "建立身体",
+        "en": "Building the body"
+      },
+      "note": {
+        "zh": "每个肢体各尽其职，用爱心说诚实话。",
+        "en": "Each member does its part, speaking truth in love."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23,
+        24,
+        25,
+        32
+      ],
+      "title": {
+        "zh": "脱去旧人，穿上新人",
+        "en": "Put off, put on"
+      },
+      "note": {
+        "zh": "新生命在日常的话语与行为中。",
+        "en": "New life in everyday words and deeds."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "相称",
+      "note": {
+        "zh": "「相称」（axios）原指天平的重量相等。",
+        "en": "\"Worthy\" (axios) originally means balanced on the scales."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "竭力",
+      "note": {
+        "zh": "「竭力」（spoudazo）是殷勤努力。",
+        "en": "\"Eager\" (spoudazo) means to make every effort."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "身量",
+      "note": {
+        "zh": "「身量」指成熟的程度。",
+        "en": "\"Measure\" refers to the degree of maturity."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "诚实话",
+      "note": {
+        "zh": "「用爱心说诚实话」把真理和爱连在一起。",
+        "en": "\"Speaking the truth in love\" joins truth and love."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "担忧",
+      "note": {
+        "zh": "「担忧」（lupeo）是使人忧伤。",
+        "en": "\"Grieve\" (lupeo) means to cause sorrow."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：今天有没有一个怒气是你「含着」的？在日落前，向对方说一句诚实而不带刺的话。",
+    "en": "Is there anger you are holding today? Before sunset, say one honest, non-barbed word to the person."
+  }
+}

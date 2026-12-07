@@ -1,0 +1,266 @@
+{
+  "bookId": "colossians",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "歌罗西书 第 3 章：穿上新人",
+    "en": "Colossians 3: Put On the New Self"
+  },
+  "subtitle": {
+    "zh": "你们既是神的选民，圣洁蒙爱的人，就要存怜悯、恩慈、谦虚、温柔、忍耐的心。",
+    "en": "As God's chosen ones, holy and beloved, put on compassionate hearts, kindness, humility, meekness, and patience."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "既与基督一同复活，就当求在上面的事；生命与基督一同藏在神里面（1–4）。要治死淫乱、贪婪等属地的肢体，弃绝恼恨、毁谤和谎言，脱去旧人，穿上新人，在基督里不分希腊人、犹太人、为奴的、自主的（5–11）。信徒要存怜悯、恩慈、谦虚、温柔、忍耐，彼此饶恕，以爱心联络全德，让基督的平安作主（12–16）。凡事奉主的名而行；家庭中的妻子、丈夫、儿女、父亲与仆人，各有责任（17–25）。",
+    "en": "Raised with Christ, seek the things above; your life is hidden with Christ in God (1–4). Put to death immorality and covetousness, put away anger, slander and lies, put off the old self and put on the new, where Christ is all in all, Greek or Jew, slave or free (5–11). Put on compassion, kindness, humility, meekness and patience, forgive, and let love bind all together while Christ's peace rules (12–16). Do everything in the Lord's name; wives, husbands, children, fathers and slaves each have duties (17–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「求在上面的事」是要远离世界吗？",
+        "en": "Does \"seek the things that are above\" mean escaping the world?"
+      },
+      "answer": {
+        "zh": "不是。接下来的 5–25 节全是关于具体的生活：言语、家庭、工作。「在上面的事」是指以基督的统治与价值为方向，而不是逃离地上的责任。保罗没有让人冷漠于现实，而是说：因为与基督同死同活，就应该在现实中过一种与此相称的生活。",
+        "en": "No. Verses 5–25 are all about concrete life: speech, family, work. \"Things above\" means orienting life to Christ's rule and values, not escaping earthly responsibilities. Paul does not call for indifference but says that because we died and rose with Christ we should live accordingly in the real world."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「治死你们在地上的肢体」是什么意思？",
+        "en": "What does \"put to death what is earthly in you\" mean?"
+      },
+      "answer": {
+        "zh": "「肢体」在这里是比喻，指属于旧生命的行为与倾向：淫乱、污秽、邪情、恶欲、贪婪（5）。这与罗马书 8:13 的「靠着圣灵治死身体的恶行」意思相近。这不是对身体的苛待（比较 2:23），而是对罪的行为采取坚决的态度。「贪婪就与拜偶像一样」是因为它把别的东西放在神的位置上。",
+        "en": "\"Members\" is figurative for behaviors and tendencies belonging to the old life: immorality, impurity, passion, evil desire, covetousness (5). It resembles Romans 8:13, \"by the Spirit put to death the deeds of the body.\" It is not harsh treatment of the body (compare 2:23) but a firm stance against sinful behavior. Covetousness is idolatry because it puts something else in God's place."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 11 节的几对人有什么意义？",
+        "en": "What is the significance of the pairs in verse 11?"
+      },
+      "answer": {
+        "zh": "希腊人与犹太人、受割礼与未受割礼、化外人与西古提人（当时被视为极野蛮的人）、为奴的与自主的：这是当时社会中所有主要的分界。保罗说在基督里「惟有基督是包括一切，又住在各人之内」。这与加拉太书 3:28 相似，但这里加入了「化外人、西古提人」。这并不抹去身份的差异，而是说身份不再是教会里分隔的依据。",
+        "en": "Greek and Jew, circumcised and uncircumcised, barbarian and Scythian (regarded as extremely wild), slave and free: all the major social divisions of the day. Paul says in Christ \"Christ is all, and in all.\" It resembles Galatians 3:28 but adds \"barbarian, Scythian.\" It does not erase identity differences but says identity no longer divides the church."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「爱心就是联络全德的」是什么意思？",
+        "en": "What does \"love binds everything together\" mean?"
+      },
+      "answer": {
+        "zh": "「联络」（syndesmos）是连接、捆绑的带子。爱是使怜悯、恩慈、谦虚、温柔、忍耐这些品德合为一体的纽带（14）。有的译本译作「完全的联结」，意思是爱使所有的德行成为一个整体，使团体和睦。与哥林多前书 13 章的爱互相呼应。",
+        "en": "\"Binds\" (syndesmos) is a band that ties things together. Love is the bond uniting compassion, kindness, humility, meekness and patience (14). Some versions say \"perfect bond\": love makes all virtues one whole and keeps the community in harmony. It echoes 1 Corinthians 13."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "家庭规范与以弗所书有什么不同？",
+        "en": "How does the household code differ from Ephesians?"
+      },
+      "answer": {
+        "zh": "这段（18–25）与以弗所书 5:22–6:9 相似，但更简短，没有把婚姻与基督和教会的关系相连。每一对关系都以「在主里」为基础，并有相互的责任：妻子顺服，丈夫要爱，儿女听从，父亲不可惹气，仆人听从，主人要公平（4:1）。基督徒对「顺服」的范围与应用有不同看法（见以弗所书 5）。关于奴隶的教导同样应注意其背景，并与腓利门书合读。",
+        "en": "This passage (18–25) resembles Ephesians 5:22–6:9 but is shorter and does not link marriage with Christ and the church. Each relationship is based on \"in the Lord\" with mutual duties: wives submit, husbands love, children obey, fathers do not provoke, slaves obey, masters treat justly (4:1). Christians differ on the scope and application of \"submission\" (see Ephesians 5). The teaching to slaves must also be read in context and with Philemon."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "与基督同复活",
+        "en": "Raised with Christ"
+      },
+      "note": {
+        "zh": "求在上面的事，生命藏在基督里。",
+        "en": "Seek the things above; life hidden in Christ."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "治死与脱去",
+        "en": "Put to death, put off"
+      },
+      "note": {
+        "zh": "不再被旧生命的行为控制。",
+        "en": "No longer ruled by old-life behaviors."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "穿上新人",
+        "en": "Put on the new self"
+      },
+      "note": {
+        "zh": "怜悯、恩慈、谦虚、温柔、忍耐、爱。",
+        "en": "Compassion, kindness, humility, meekness, patience, love."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17,
+        23,
+        24
+      ],
+      "title": {
+        "zh": "为主而行",
+        "en": "Do it for the Lord"
+      },
+      "note": {
+        "zh": "基督的平安作主，凡事奉主的名。",
+        "en": "Christ's peace rules; do all in His name."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "求",
+      "note": {
+        "zh": "「求」（zeteo）是持续地寻求。",
+        "en": "\"Seek\" (zeteo) means to pursue continually."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "治死",
+      "note": {
+        "zh": "「治死」（nekroo）是使其无力、如同死去。",
+        "en": "\"Put to death\" (nekroo) means to deaden."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "西古提人",
+      "note": {
+        "zh": "「西古提人」是当时被视为最野蛮的民族。",
+        "en": "\"Scythians\" were regarded as the most barbaric people."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "联络",
+      "note": {
+        "zh": "「联络」（syndesmos）是捆绑的带子。",
+        "en": "\"Bond\" (syndesmos) is a binding band."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "作主",
+      "note": {
+        "zh": "「作主」（brabeuo）原指裁判，意思是主持裁决。",
+        "en": "\"Rule\" (brabeuo) is originally to umpire."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：今天挑一样要「穿上」的品德（怜悯、恩慈、谦虚、温柔、忍耐），在一次具体的对话中练习它。",
+    "en": "Pick one quality to \"put on\" today (compassion, kindness, humility, meekness, patience) and practice it in one concrete conversation."
+  }
+}
