@@ -1,0 +1,224 @@
+{
+  "bookId": "psalms",
+  "chapter": 141,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 141 篇：愿我的祷告如香",
+    "en": "Psalm 141: Let My Prayer Be Incense"
+  },
+  "subtitle": {
+    "zh": "愿我的祷告如香陈列在你面前！",
+    "en": "Let my prayer be counted as incense before You."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这是一首晚祷。诗人说：耶和华啊，我曾求告你，求你快快临到我这里；愿我的祷告如香陈列在你面前，愿我举手祈求，如献晚祭。然后他求神管住自己：求你禁止我的口，把守我的嘴，不叫我的心偏向邪恶，也不叫我吃恶人的美食。他甚至说：任凭义人击打我，算为仁慈；任凭他责备我，算为头上的膏油。第 5–7 节的原文很难，对象和细节有不同的理解。最后，诗人把眼目放在神身上：主耶和华啊，我的眼目仰望你，我投靠你；愿恶人落在自己的网里，我却得以逃脱。",
+    "en": "An evening prayer. The poet says: O LORD, I call upon You; hasten to me; let my prayer be counted as incense before You, the lifting up of my hands as the evening sacrifice. Then he asks God to restrain him: set a guard over my mouth, keep me from inclining my heart to any evil, and let me not eat of the delicacies of the wicked. He even says: let a righteous man strike me, it is a kindness; let him rebuke me, it is oil for my head. The Hebrew of verses 5–7 is hard and interpreters differ on its details. At the end the poet fixes his eyes on God: my eyes are toward You, O LORD God; in You I seek refuge; let the wicked fall into their own nets while I escape."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「祷告如香」是什么意思？",
+        "en": "What does \"prayer like incense\" mean?"
+      },
+      "answer": {
+        "zh": "在圣殿里，香坛上每天早晚焚香（出埃及记 30:7–8），烟气上升象征祷告上达神前。诗人愿意把祷告当作向神献上的香。启示录 5:8、8:3–4 也用香来形容圣徒的祷告，这是新约对这个意象的延续。",
+        "en": "In the temple incense was burned morning and evening on the altar (Exodus 30:7–8), the smoke rising as a symbol of prayer reaching God. The poet wants his prayer to be like incense. Revelation 5:8 and 8:3–4 also use incense for the saints' prayers, continuing the image."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么求神「把守我的嘴」？",
+        "en": "Why ask God to guard his mouth?"
+      },
+      "answer": {
+        "zh": "诗人知道自己在受压迫时容易说出怨恨或不当的话，所以求神帮助他节制。这与雅各书 3:1–12 关于舌头的教导相通。这是一个谦卑的祷告：不只求神对付敌人，也求神管住自己。",
+        "en": "He knows that under pressure he might speak bitterly or wrongly and asks God's help in restraint, as in James 3:1–12 on the tongue. A humble prayer: not only for God to deal with enemies but to govern himself."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「义人击打我，算为仁慈」是什么意思？",
+        "en": "What does \"let a righteous man strike me; it is a kindness\" mean?"
+      },
+      "answer": {
+        "zh": "诗人说，来自义人的责备是一种爱，像头上的膏油一样令人舒服（箴言 27:6、9:8）。他情愿被义人纠正，也不愿被恶人款待。这是对责备的谦卑态度。",
+        "en": "The poet says rebuke from the righteous is love, as welcome as oil on the head (Proverbs 27:6; 9:8). He would rather be corrected by the righteous than feasted by the wicked. A humble attitude toward correction."
+      },
+      "relatedVerses": [
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 6–7 节为什么难懂？",
+        "en": "Why are verses 6–7 hard?"
+      },
+      "answer": {
+        "zh": "这两节在原文中很不清楚，不同译本差异很大。和合本译作「他们的审判官被扔在岩下……我们的骨头散在墓旁」，大意是恶人的首领将被审判，而义人则面对死亡的威胁。因为意思不确定，读者不必勉强找出每个细节。",
+        "en": "The Hebrew is obscure and translations vary widely. The Chinese Union Version reads that their judges are thrown down from the cliff, and our bones are scattered at the mouth of Sheol, roughly: the wicked leaders will be judged while the righteous face death's threat. Since the meaning is uncertain, readers need not force each detail."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「晚祭」与这首诗有什么关系？",
+        "en": "How does the \"evening sacrifice\" connect?"
+      },
+      "answer": {
+        "zh": "晚祭是圣殿每天傍晚的祭礼（出埃及记 29:38–42）。诗人如果身在远处，不能参加圣殿的献祭，就把举手祷告当作自己的晚祭。这是旧约里一种重要的转向：祷告可以代替仪式。后来的被掳时期，这样的看法尤其重要。",
+        "en": "The evening sacrifice was the temple's daily offering at dusk (Exodus 29:38–42). If the poet cannot attend, he makes the lifting of his hands his own evening sacrifice, an important Old Testament shift: prayer can stand in for ritual, especially in exile."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "祷告如香",
+        "en": "Prayer as incense"
+      },
+      "note": {
+        "zh": "祷告也是献给神的祭。",
+        "en": "Prayer is also an offering to God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "把守我的嘴",
+        "en": "Guard my mouth"
+      },
+      "note": {
+        "zh": "求神对付的，也有自己。",
+        "en": "He asks God to deal with himself too."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "眼目仰望你",
+        "en": "Eyes toward You"
+      },
+      "note": {
+        "zh": "最后的信靠与求助。",
+        "en": "Final trust and plea."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "香",
+      "note": {
+        "zh": "「香」是圣殿每日所焚，象征祷告。",
+        "en": "\"Incense\" is burned daily in the temple, symbolizing prayer."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "晚祭",
+      "note": {
+        "zh": "「晚祭」是傍晚的祭礼。",
+        "en": "\"Evening sacrifice\" is the dusk offering."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "把守",
+      "note": {
+        "zh": "「把守」是设守卫看管。",
+        "en": "\"Guard\" means setting a watchman."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "膏油",
+      "note": {
+        "zh": "「膏油」指贵重的款待，比喻责备的善意。",
+        "en": "\"Oil\" is a costly hospitality, a figure for kind rebuke."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "眼目",
+      "note": {
+        "zh": "「眼目仰望」是倚靠的姿态。",
+        "en": "\"Eyes toward\" is the posture of reliance."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今晚睡前，点一支蜡烛或安静坐下，把「愿我的祷告如香」作为你的晚祷，念给神听。",
+    "en": "Tonight before sleep, light a candle or sit quietly and pray \"Let my prayer be like incense\" as your evening prayer."
+  }
+}

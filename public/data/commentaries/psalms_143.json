@@ -1,0 +1,224 @@
+{
+  "bookId": "psalms",
+  "chapter": 143,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 143 篇：在你面前，凡活着的人都不是义的",
+    "en": "Psalm 143: No One Living Is Righteous Before You"
+  },
+  "subtitle": {
+    "zh": "求你不要审问仆人，因为在你面前，凡活着的人没有一个是义的。",
+    "en": "Do not bring Your servant into judgment, for no one living is righteous before You."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是教会传统里的最后一首「悔罪诗」。诗人求神凭信实和公义应允他；他承认：求你不要审问仆人，因为在你面前，凡活着的人没有一个是义的。仇敌将他打倒，使他住在幽暗之处，像死了许久的人一样。可是他追想古时之日，默念神手的工作，又向神举手，心渴想神，如干旱之地盼雨。他祈求：求你使我清晨得听你慈爱之言；求你使我知道当行的路；求你指教我遵行你的旨意，你的灵本为善，求你引我到平坦之地。结尾他求神为他的名将他救活。",
+    "en": "The last of the traditional \"penitential psalms.\" The poet asks God to answer in faithfulness and righteousness, and confesses: do not enter into judgment with Your servant, for no one living is righteous before You. The enemy has crushed his life, made him dwell in darkness like those long dead. Yet he remembers the days of old, meditates on all God's works, stretches out his hands, his soul thirsting like a parched land. He prays: let me hear in the morning of Your steadfast love; make me know the way I should go; teach me to do Your will, for You are my God; let Your good Spirit lead me on level ground. At the end he asks God to revive him for His name's sake."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「凡活着的人没有一个是义的」是什么意思？",
+        "en": "What does \"no one living is righteous\" mean?"
+      },
+      "answer": {
+        "zh": "诗人承认，没有人能够靠自己的行为在神面前站得住。保罗在罗马书 3:20 和加拉太书 2:16 引用这句话的意思，说明人不能凭律法称义，而是凭信。所以诗人求神凭他的信实与公义（第 1 节），不是凭自己的义来应允。",
+        "en": "The poet admits that no one can stand before God on his own merit. Paul draws on this idea in Romans 3:20 and Galatians 2:16 to show no one is justified by works of the law but by faith. So he asks God to answer by His own faithfulness and righteousness (verse 1), not the poet's."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「追想古时之日」有什么用？",
+        "en": "What use is \"remembering days of old\"?"
+      },
+      "answer": {
+        "zh": "诗人在灵里发昏的时候，选择回想神过去的作为。这是诗篇常见的方式（诗篇 77:5–12）。回想不是怀旧，而是为现在的祷告提供根据：神过去信实，所以现在也可以求。",
+        "en": "When his spirit faints the poet chooses to recall God's past deeds, a common psalm method (Psalm 77:5–12). Recollection is not nostalgia but grounds present prayer: God was faithful then, so we can ask now."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「你的灵本为善」是指圣灵吗？",
+        "en": "Does \"Your good Spirit\" mean the Holy Spirit?"
+      },
+      "answer": {
+        "zh": "在旧约里，神的灵常常引导人（尼希米记 9:20；以赛亚书 63:10–14）。基督徒读者常把它与圣灵的引导联系起来。诗人的直接意思是：求神自己的灵引导他走平坦之路。",
+        "en": "In the Old Testament God's Spirit often guides people (Nehemiah 9:20; Isaiah 63:10–14). Christian readers often link it with the Holy Spirit's guidance. The poet's immediate sense: may God's own Spirit lead him on level ground."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「清晨」为什么重要？",
+        "en": "Why \"morning\"?"
+      },
+      "answer": {
+        "zh": "清晨是新的一天的开始，在诗篇里常常是盼望神行动的时刻（诗篇 5:3；30:5；46:5）。诗人求在清晨听到神的慈爱，是求新的一天里有神的话语作为方向。",
+        "en": "Morning is the start of a new day and in the Psalms often the time when God acts (Psalms 5:3; 30:5; 46:5). Asking to hear God's steadfast love in the morning is asking for His word as direction for the new day."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "诗的结尾为什么有对仇敌的祈求？",
+        "en": "Why the plea against enemies at the end?"
+      },
+      "answer": {
+        "zh": "最后两节「剪除我的仇敌」是咒诅诗的语言，诗人把审判交给神。他的理由是「因我是你的仆人」，意思是：他属于神，神的名与他相关。读者需记得这类祷告与耶稣爱仇敌的教导（马太福音 5:44）需要放在一起读。",
+        "en": "The last two verses, \"cut off my enemies,\" are imprecatory language handing judgment to God, with the reason \"for I am Your servant,\" that is, he belongs to God and God's name is involved. Read such prayers alongside Jesus' command to love enemies (Matthew 5:44)."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "求恩，不求功",
+        "en": "Plea for grace, not merit"
+      },
+      "note": {
+        "zh": "不凭我的义，凭你的信实。",
+        "en": "Not by my righteousness but Your faithfulness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "追想与渴想",
+        "en": "Remember and thirst"
+      },
+      "note": {
+        "zh": "回想神的工作，心渴想神。",
+        "en": "Remember God's work; heart thirsts for God."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        10
+      ],
+      "title": {
+        "zh": "指引",
+        "en": "Guidance"
+      },
+      "note": {
+        "zh": "求神指示当行的路。",
+        "en": "Asking God to show the way."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "信实",
+      "note": {
+        "zh": "「信实」与「公义」是神的品格，作为祈求的依据。",
+        "en": "\"Faithfulness\" and \"righteousness\" are God's character as the basis of plea."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "称义",
+      "note": {
+        "zh": "「义」原文有「称义」的意思，与保罗的论证相通。",
+        "en": "\"Righteous\" is close to \"justified,\" connecting with Paul's argument."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "干旱之地",
+      "note": {
+        "zh": "「干旱之地」盼雨，比喻灵魂渴慕神。",
+        "en": "A parched land awaiting rain is the soul's thirst for God."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "清晨",
+      "note": {
+        "zh": "「清晨」是开始行动的时间。",
+        "en": "\"Morning\" is the time for beginning."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "平坦之地",
+      "note": {
+        "zh": "「平坦之地」是平顺无阻的路。",
+        "en": "\"Level ground\" is a smooth, unobstructed path."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天早晨用第 8 节祷告：「求你使我清晨得听你慈爱之言。」然后用一分钟安静，听神对你说一句话。",
+    "en": "Pray verse 8 this morning: \"Let me hear in the morning of Your steadfast love.\" Then take a minute of quiet and listen for one word from God."
+  }
+}

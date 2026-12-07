@@ -1,0 +1,265 @@
+{
+  "bookId": "psalms",
+  "chapter": 136,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 136 篇：他的慈爱永远长存",
+    "en": "Psalm 136: His Steadfast Love Endures Forever"
+  },
+  "subtitle": {
+    "zh": "你们要称谢耶和华，因他本为善；他的慈爱永远长存。",
+    "en": "Give thanks to the LORD, for He is good, for His steadfast love endures forever."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这首诗最特别的地方是它的结构：二十六节里，每一节的后半句都是同一句话——「因他的慈爱永远长存」。这像是会众的回应，领唱的人唱前半句，会众接着唱后半句。诗人用这样的节奏回顾神的作为：他创造天地、日月星辰；他击杀埃及的长子，分裂红海，领以色列过红海；他引导百姓行走旷野，击杀强大的君王，赐地为业；最后他顾念我们在卑微的地步，赐粮食给凡有血气的。这首诗把创造、拯救和供应放在同一条线上，每一件事的原因都是同一个：他的慈爱。",
+    "en": "The distinctive feature is its structure: in all twenty-six verses the second half is the same line: \"for His steadfast love endures forever.\" It sounds like a congregation's response, a leader singing the first half and the people the second. The poet uses this rhythm to recount God's works: creating heaven, earth, sun, moon and stars; striking Egypt's firstborn, dividing the sea, leading Israel through; guiding the people in the wilderness, striking mighty kings, giving land as a heritage; and finally remembering us in our low estate and giving food to all flesh. The psalm puts creation, rescue and provision on one line, and gives one reason for all: His steadfast love."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么每节都重复同一句话？",
+        "en": "Why repeat the same line in every verse?"
+      },
+      "answer": {
+        "zh": "这种应答式的结构很可能是为敬拜设计的：领唱者唱第一半，会众唱第二半。重复不是单调，而是让整个会众用同一句话回应神的每一件作为。历代志下 7:3 记载以色列人在圣殿奉献时也唱过这句话。",
+        "en": "The responsorial structure was probably designed for worship: a leader sings the first half and the congregation the second. Repetition is not monotony but lets the whole congregation answer each deed with the same words. 2 Chronicles 7:3 records Israel singing this line at the temple dedication."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        26
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「慈爱」是什么意思？",
+        "en": "What does \"steadfast love\" mean?"
+      },
+      "answer": {
+        "zh": "原文是 hesed，指神立约的爱：忠诚、不改变、不放弃。这个词在诗篇里出现一百多次，是旧约对神品格的核心描述之一（出埃及记 34:6）。「永远长存」强调这种爱没有期限。",
+        "en": "The Hebrew hesed is God's covenant love: loyal, unchanging, never abandoning. It appears over a hundred times in the Psalms and is a core Old Testament description of God's character (Exodus 34:6). \"Endures forever\" stresses that it has no expiry."
+      },
+      "relatedVerses": [
+        1,
+        26
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么把创造和出埃及放在一起？",
+        "en": "Why put creation and the Exodus together?"
+      },
+      "answer": {
+        "zh": "诗人说创造天地和拯救以色列是同一位神出于同一种爱所行的事。神造日月（第 7–9 节），也击杀埃及长子（第 10 节）。这提醒读者：神不只是遥远的创造者，也是在历史里拯救人的神。",
+        "en": "The poet says creating heaven and earth and rescuing Israel are acts of the same God from the same love. God made sun and moon (verses 7–9) and struck Egypt's firstborn (verse 10). It reminds us He is not only a distant Creator but also the God who rescues in history."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "击杀长子和君王的这些经文怎么读？",
+        "en": "How should we read the verses about striking the firstborn and kings?"
+      },
+      "answer": {
+        "zh": "第 10、17–20 节提到击杀埃及长子、杀戮西宏和噩。这些战争的经文对现代读者是难题。诗篇用来赞美神的信实：拯救以色列离开奴役。读者可以带着这个问题读出埃及记和民数记，并承认这些经文有难处。",
+        "en": "Verses 10 and 17–20 mention striking Egypt's firstborn and killing Sihon and Og. These war texts are difficult for modern readers. The psalm uses them to praise God's faithfulness in delivering Israel from bondage. Readers can read Exodus and Numbers with that question and admit the difficulty."
+      },
+      "relatedVerses": [
+        10,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 23–25 节为什么又回到日常的供应？",
+        "en": "Why return to daily provision in verses 23–25?"
+      },
+      "answer": {
+        "zh": "诗从宏大的历史收回到「我们在卑微的地步」和「赐粮食给凡有血气的」。这表示神的慈爱既在大事上，也在日常的饮食中。这也使这首诗的结束有了一个温柔的收尾。",
+        "en": "From grand history the psalm returns to \"our low estate\" and \"food to all flesh.\" God's love is in great events and in daily meals, giving the psalm a gentle close."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "三次「称谢」",
+        "en": "Three calls to give thanks"
+      },
+      "note": {
+        "zh": "向神，向万神之神，向万主之主。",
+        "en": "To the LORD, God of gods, Lord of lords."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "创造",
+        "en": "Creation"
+      },
+      "note": {
+        "zh": "造天、铺地、造日月，同一首歌。",
+        "en": "Heavens, earth, sun and moon: one song."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "出埃及",
+        "en": "The Exodus"
+      },
+      "note": {
+        "zh": "神施展大能的手和伸出来的膀臂。",
+        "en": "God's mighty hand and outstretched arm."
+      },
+      "badge": {
+        "zh": "历史回顾",
+        "en": "History"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "卑微与供应",
+        "en": "Low estate and provision"
+      },
+      "note": {
+        "zh": "结尾回到日常的看顾。",
+        "en": "The ending returns to daily care."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "称谢",
+      "note": {
+        "zh": "「称谢」（yadah）有「承认」「颂赞」之意。",
+        "en": "\"Give thanks\" (yadah) means to acknowledge and praise."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "慈爱",
+      "note": {
+        "zh": "hesed，立约的爱。",
+        "en": "hesed: covenant love."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "万主之主",
+      "note": {
+        "zh": "「万主之主」是对神至高的称呼。",
+        "en": "\"Lord of lords\" is the highest title."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "膀臂",
+      "note": {
+        "zh": "「伸出来的膀臂」是出埃及的神的标记。",
+        "en": "\"Outstretched arm\" is the Exodus God's signature."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "凡有血气的",
+      "note": {
+        "zh": "「凡有血气的」指一切有生命的。",
+        "en": "\"All flesh\" means every living thing."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天试着用这首诗的方式感谢：说一件神做的事，然后加一句「因他的慈爱永远长存」。连说三次。",
+    "en": "Give thanks today in this psalm's way: say one thing God has done, then add \"for His steadfast love endures forever.\" Do it three times."
+  }
+}

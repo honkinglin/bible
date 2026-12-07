@@ -1,0 +1,243 @@
+{
+  "bookId": "psalms",
+  "chapter": 145,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 145 篇：我要天天称颂你",
+    "en": "Psalm 145: Every Day I Will Bless You"
+  },
+  "subtitle": {
+    "zh": "耶和华有恩惠，有怜悯，不轻易发怒，大有慈爱。",
+    "en": "The LORD is gracious and merciful, slow to anger and abounding in steadfast love."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是整个诗篇里唯一一首标题直接写为「赞美诗」的诗，也是一首字母诗，与诗篇 146–150 篇一起构成全书的终曲。诗人开头说：我的神我的王啊，我要尊崇你；我要天天称颂你。他赞美神的伟大，说一代要对一代传扬神的作为；他引用神的名号：有恩惠，有怜悯，不轻易发怒，大有慈爱；耶和华善待万民，他的慈悲覆庇他一切所造的。他的国是永远的国。凡跌倒的，他扶持；凡被压下的，他扶起。万民都举目仰望他，他张手，使有生气的都随愿饱足。最后一节：我的口要说出赞美耶和华的话；惟愿凡有血气的都永永远远称颂他的圣名。",
+    "en": "The only psalm whose heading calls it a \"Praise\" (tehillah), an acrostic, and the first of the closing group (145–150) that ends the Psalter. The poet begins: I will extol You, my God and King; every day I will bless You. He praises God's greatness, one generation commending His works to another; he cites God's name: gracious and merciful, slow to anger and abounding in steadfast love; the LORD is good to all and His mercy is over all He has made. His kingdom is everlasting. The LORD upholds all who fall and raises up all who are bowed down. The eyes of all look to You; You open Your hand and satisfy the desire of every living thing. The last verse: my mouth will speak the praise of the LORD, and let all flesh bless His holy name forever and ever."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗的字母诗有什么特别之处？",
+        "en": "What is special about this acrostic?"
+      },
+      "answer": {
+        "zh": "这首诗按希伯来字母顺序开头，但在传统的希伯来文本中缺了字母「nun」那一节（对应第 13 与 14 节之间）。死海古卷里的诗篇抄本和七十士译本补上了这一节，大意是「耶和华在他一切的话上是信实的，在他一切的作为上是慈爱的」。这是对抄本的学术观察，中文和合本按传统希伯来文本没有这一节。",
+        "en": "The psalm begins its lines with Hebrew letters in order, but the traditional Hebrew text lacks the line for the letter nun (between verses 13 and 14). A Dead Sea Scrolls copy of the Psalms and the Septuagint supply it, roughly \"The LORD is faithful in all His words and gracious in all His deeds.\" This is a textual observation; the Chinese Union Version follows the traditional Hebrew without it."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 8 节为什么重要？",
+        "en": "Why is verse 8 important?"
+      },
+      "answer": {
+        "zh": "这句是出埃及记 34:6 的重述，也在诗篇 86:15、103:8，约拿书 4:2 出现。它是旧约对神的品格最核心的宣告。这首诗把它放在赞美的中心：因为神是这样的神，所以值得天天称颂。",
+        "en": "A restatement of Exodus 34:6, appearing also in Psalms 86:15 and 103:8 and Jonah 4:2. It is the core Old Testament declaration of God's character. The psalm places it at the center of praise: because God is such a God, He deserves daily praise."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「你张手，使有生气的都随愿饱足」是什么意思？",
+        "en": "What does \"You open Your hand and satisfy every living thing\" mean?"
+      },
+      "answer": {
+        "zh": "这是对神日常供应的描写（也见诗篇 104:27–28）。犹太传统和许多基督徒用这节作为饭前的祷告。诗人说神供应的不只是以色列，而是「有生气的」，包括所有的生物。",
+        "en": "A picture of God's daily provision (also Psalm 104:27–28). Jewish tradition and many Christians use this verse as a table prayer. The poet says God provides not only for Israel but for all living things."
+      },
+      "relatedVerses": [
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「他的国是永远的国」与新约有什么关系？",
+        "en": "How does \"everlasting kingdom\" relate to the New Testament?"
+      },
+      "answer": {
+        "zh": "但以理书 4:3 也说「他的国是永远的国」。新约教导基督的国永远长存（路加福音 1:33；启示录 11:15）。这首诗里神的国的两个特点是：永远，并且关怀跌倒和被压下的人（第 14 节），这与耶稣的国度形象相通。",
+        "en": "Daniel 4:3 also says \"His kingdom is an everlasting kingdom.\" The New Testament says Christ's kingdom will never end (Luke 1:33; Revelation 11:15). This psalm's two traits of God's kingdom are being everlasting and caring for the fallen and bowed down (verse 14), resonating with Jesus' kingdom."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这首诗在犹太传统中怎么使用？",
+        "en": "How is this psalm used in Jewish tradition?"
+      },
+      "answer": {
+        "zh": "犹太传统称这首诗的前面（加上诗篇 84:5 和 144:15）为「Ashrei」，每天早晚都诵读，这是《塔木德》提倡的敬拜习惯（Berakhot 4b）。这是后来的传统，诗篇本身没有这样说。",
+        "en": "Jewish tradition calls this psalm (with Psalms 84:5 and 144:15) \"Ashrei\" and recites it daily, a worship habit the Talmud commends (Berakhot 4b). It is a later tradition not stated in the psalm itself."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        21
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "天天称颂",
+        "en": "Daily blessing"
+      },
+      "note": {
+        "zh": "赞美不是偶尔，而是每天。",
+        "en": "Praise is not occasional but daily."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "神的品格",
+        "en": "God's character"
+      },
+      "note": {
+        "zh": "恩惠、怜悯、不轻易发怒、大有慈爱。",
+        "en": "Gracious, merciful, slow to anger, abounding in love."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "扶持跌倒的",
+        "en": "Upholding the fallen"
+      },
+      "note": {
+        "zh": "神的国关怀跌倒与被压下的人。",
+        "en": "God's kingdom cares for the fallen and bowed down."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21
+      ],
+      "title": {
+        "zh": "凡有血气的",
+        "en": "All flesh"
+      },
+      "note": {
+        "zh": "结尾的邀请：一切受造物都称颂他。",
+        "en": "The closing invitation: all creation bless Him."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "赞美诗",
+      "note": {
+        "zh": "「赞美诗」（tehillah）是这首诗的标题，也是诗篇书名的字根。",
+        "en": "\"Praise\" (tehillah) is this heading and the root of the Psalter's Hebrew title."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "测度",
+      "note": {
+        "zh": "「无法测度」说明神的大超过人的理解。",
+        "en": "\"Unsearchable\" means God's greatness exceeds understanding."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "恩惠",
+      "note": {
+        "zh": "「恩惠」（channun）是神的恩典。",
+        "en": "\"Gracious\" (channun) is God's grace."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "扶持",
+      "note": {
+        "zh": "「扶持」是托住快跌倒的人。",
+        "en": "\"Upholds\" is supporting the falling."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "张手",
+      "note": {
+        "zh": "「张手」是慷慨供应的姿态。",
+        "en": "\"Open hand\" is the posture of generous provision."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天吃饭前，用第 15–16 节来感谢：「万民都举目仰望你，你随时给他们食物。」",
+    "en": "Before eating today, give thanks with verses 15–16: \"The eyes of all look to You, and You give them their food in due season.\""
+  }
+}

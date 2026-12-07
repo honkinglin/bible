@@ -1,0 +1,260 @@
+{
+  "bookId": "psalms",
+  "chapter": 139,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 139 篇：耶和华啊，你已经鉴察我",
+    "en": "Psalm 139: O LORD, You Have Searched Me"
+  },
+  "subtitle": {
+    "zh": "神啊，求你鉴察我，知道我的心思，引导我走永生的路。",
+    "en": "Search me, O God, and know my heart; lead me in the way everlasting."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "这是圣经里最亲密的诗之一。诗人说：耶和华啊，你已经鉴察我，认识我；我坐下、我起来，你都晓得；我舌头上的话，你没有一句不知道的。他想到自己无法躲避神：我往哪里去躲避你的灵？我若升到天上，你在那里；我若在阴间下榻，你也在那里；我若展开清晨的翅膀飞到海极，你的手也引导我。然后他想到自己的受造：我的肺腑是你所造的；我在母腹中，你已覆庇我；你所定的日子，你都写在册上了。中间一段对恶人的恨恶让诗人立刻自省：神啊，求你鉴察我，知道我的心思，看在我里面有什么恶行没有，引导我走永生的道路。",
+    "en": "One of the most intimate psalms. The poet says: O LORD, You have searched me and known me; You know when I sit down and rise up; even before a word is on my tongue You know it altogether. He cannot escape God: where shall I go from Your Spirit? If I ascend to heaven You are there; if I make my bed in Sheol You are there; if I take the wings of the morning and dwell in the uttermost parts of the sea, even there Your hand leads me. Then his own making: You formed my inward parts; You knitted me in my mother's womb; all the days ordained for me were written in Your book. A section hating the wicked prompts him to self-examination: search me, O God, and know my heart; see if there be any grievous way in me, and lead me in the way everlasting."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "神知道一切，这是令人安慰还是可怕？",
+        "en": "Is God's knowing everything comforting or frightening?"
+      },
+      "answer": {
+        "zh": "诗人先说「我不能测」「我不能及」，对神的全知既敬畏又感到安慰。因为被神完全认识，也意味着完全被接纳、被看顾，不需要隐藏。这首诗的重点不是监视，而是亲密：神知道我，也与我同在（第 5、10、18 节）。",
+        "en": "The poet says it is too wonderful to grasp, awed and comforted. Being fully known also means fully received and cared for, with nothing to hide. The psalm's focus is not surveillance but intimacy: God knows me and is with me (verses 5, 10, 18)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 13–16 节对「人在母腹中」有什么意义？",
+        "en": "What do verses 13–16 say about life in the womb?"
+      },
+      "answer": {
+        "zh": "诗人用「联络」「织成」的图画描述自己在母腹中被神塑造，说神早已看见他「未成形的体质」。基督徒常引用这段经文说明人的生命从母腹就在神的眼中有价值，也有人把它用在关于生命伦理的讨论中。这是一首诗，不是医学描述，而且信徒在如何把这段经文用于具体伦理问题上有不同的看法，读者可以向牧者请教。",
+        "en": "The poet uses \"woven\" and \"knit\" imagery for God shaping him in the womb and says God saw his \"unformed substance.\" Christians often cite it to show human life is valued by God from the womb, and some use it in bioethical discussion. It is a poem, not a medical description, and believers differ on how to apply it to specific ethical questions; readers can ask their pastor."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「清晨的翅膀」「海极」是什么意思？",
+        "en": "What are \"wings of the morning\" and \"the farthest limits of the sea\"?"
+      },
+      "answer": {
+        "zh": "「清晨的翅膀」是日出时光线迅速从东到西的比喻；「海极」是地中海最远的西边，当时人认为是世界的尽头。诗人说，就算飞到最远的地方，神的手也在那里。这与约拿书 1 章约拿逃往他施的故事形成对比。",
+        "en": "\"Wings of the dawn\" pictures light racing from east to west; \"the farthest limits of the sea\" is the far west of the Mediterranean, then thought the world's edge. Even at the farthest point God's hand is there. It contrasts with Jonah fleeing to Tarshish in Jonah 1."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么诗人突然恨恶恶人？",
+        "en": "Why does the poet suddenly hate the wicked?"
+      },
+      "answer": {
+        "zh": "第 19–22 节是诗人在神的鉴察下想到那些攻击神的人，并说「恨恶你的，我岂不恨恶他们吗」。这是咒诅诗的语言，表示他站在神一边，不是出于私怨。读者需要记得耶稣教导爱仇敌（马太福音 5:44）。有趣的是，诗人立刻转向自省：求神也鉴察他自己。",
+        "en": "In verses 19–22 the poet, under God's gaze, thinks of those who attack God and says he hates those who hate God. It is imprecatory language aligning him with God, not personal grudge. Remember Jesus teaches love for enemies (Matthew 5:44). Notably he immediately turns to self-examination: asks God to search him too."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "最后两节为什么是整首诗的高潮？",
+        "en": "Why are the last two verses the climax?"
+      },
+      "answer": {
+        "zh": "全诗一直讲神鉴察我，结尾诗人主动邀请：「求你鉴察我」。这不是被迫暴露，而是自愿敞开，求神发现自己里面的恶行，并引导他走永生的路。这是一个成熟的祷告：不只是知道神认识我，也愿意被神改变。",
+        "en": "The psalm has said God searches me; at the end the poet invites: \"search me.\" It is not forced exposure but willing openness, asking God to find any evil in him and lead him in the way everlasting. A mature prayer: not only knowing God knows me but being willing to be changed."
+      },
+      "relatedVerses": [
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "被神认识",
+        "en": "Known by God"
+      },
+      "note": {
+        "zh": "神知道我的坐、立、念头、话语。",
+        "en": "God knows my sitting, rising, thoughts and words."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "无处可逃，也无处孤单",
+        "en": "No escape, no loneliness"
+      },
+      "note": {
+        "zh": "神在天上、阴间、海极、黑暗中都在。",
+        "en": "God is in heaven, Sheol, sea's end and darkness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "被造之奇",
+        "en": "Wonderfully made"
+      },
+      "note": {
+        "zh": "诗人惊叹自己的受造。",
+        "en": "The poet marvels at his own making."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        23,
+        24
+      ],
+      "title": {
+        "zh": "求神鉴察",
+        "en": "Search me"
+      },
+      "note": {
+        "zh": "结尾的祷告：自愿敞开。",
+        "en": "The closing prayer: willing openness."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "鉴察",
+      "note": {
+        "zh": "「鉴察」是深入探查，不是表面观察。",
+        "en": "\"Searched\" means probing deeply, not surface glance."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "灵",
+      "note": {
+        "zh": "「你的灵」指神的同在。",
+        "en": "\"Your Spirit\" means God's presence."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "阴间",
+      "note": {
+        "zh": "「阴间」（Sheol）是死人之地，连这里神也在。",
+        "en": "Sheol is the realm of the dead; God is there too."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "奇妙可畏",
+      "note": {
+        "zh": "「奇妙可畏」是对被造的赞叹。",
+        "en": "\"Fearfully and wonderfully\" is awe at being made."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "永生的道路",
+      "note": {
+        "zh": "「永生的道路」原文是「永远的道路」。",
+        "en": "\"Everlasting way\" can also be \"the ancient way.\""
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今晚用第 23–24 节祷告：「神啊，求你鉴察我。」安静五分钟，让他指出一件你需要放下的事。",
+    "en": "Pray verses 23–24 tonight: \"Search me, O God.\" Sit quietly for five minutes and let Him show one thing you need to lay down."
+  }
+}
