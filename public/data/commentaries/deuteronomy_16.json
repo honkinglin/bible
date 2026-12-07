@@ -1,0 +1,250 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 16,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 16 章：三大节期与公义的审判",
+    "en": "Deuteronomy 16: The Three Feasts and Just Judges"
+  },
+  "subtitle": {
+    "zh": "你要追求至公至义。",
+    "en": "Justice, and only justice, you shall follow."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章讲三个节期：逾越节与无酵节（1–8）、七七节（9–12）、住棚节（13–15），一年三次，所有男丁要到神所选择的地方朝见，不可空手（16–17）。节期要和家人、仆婢、利未人、寄居者、孤儿寡妇一同欢乐。后半章转到审判：要在各城设立审判官和官长，按公义判断，不可屈枉正直、不可受贿赂（18–20）。最后禁止在祭坛旁栽木偶或立柱像（21–22）。",
+    "en": "Three feasts: Passover and Unleavened Bread (1–8), Weeks (9–12) and Booths (13–15), with all males appearing before the LORD three times a year at the chosen place, not empty-handed (16–17). Households, servants, Levites, sojourners, orphans and widows all rejoice together. The chapter then turns to judges: appoint judges and officers in every town to judge justly, show no partiality, and take no bribes (18–20). Finally, no Asherah pole or pillar beside the altar (21–22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "申命记的逾越节与出埃及记有什么不同？",
+        "en": "How does this Passover differ from Exodus?"
+      },
+      "answer": {
+        "zh": "最大的差异是地点：祭牲要在神所选择的地方献，不是在各家（5–6 节）。这与申命记 12 章的敬拜集中化一致。逾越节和无酵节在这里被合并叙述，「困苦饼」（3 节）强调记念出埃及时的急迫。",
+        "en": "The main difference is place: the offering is made at the chosen sanctuary, not in each home (vv. 5–6), consistent with Deuteronomy 12's centralization. Passover and Unleavened Bread are told together, and \"bread of affliction\" (v. 3) recalls the haste of the exodus."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "七七节后来叫什么？",
+        "en": "What did the Feast of Weeks become?"
+      },
+      "answer": {
+        "zh": "9–10 节说从开镰收割算起七七日，即五十日，故后来称为五旬节。新约五旬节圣灵降临的故事发生在这个节期（使徒行传 2 章）。犹太传统后来也把这一天与领受西奈律法相联系，这一点是后期的发展，不是本节的内容。",
+        "en": "Verses 9–10 count seven weeks from the start of the grain harvest, fifty days, hence Pentecost. The New Testament Pentecost falls on this festival (Acts 2). Jewish tradition later linked the day to receiving the law at Sinai, a later development not in this text."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "节期为什么强调要让弱者也一同欢乐？",
+        "en": "Why stress that the vulnerable rejoice too?"
+      },
+      "answer": {
+        "zh": "11、14 节明确点名：儿女、仆婢、利未人、寄居的、孤儿寡妇。节期不只是宗教活动，也是社会整合的时刻，让社会中最边缘的人也有位置。12 节的理由再次是「你也要记念你在埃及作过奴仆」。",
+        "en": "Verses 11 and 14 name children, servants, Levites, sojourners, orphans and widows. Festivals are social integration as well as worship, giving the most marginal a place. Verse 12 again grounds it in remembering slavery in Egypt."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「至公至义」的原文有什么特别？",
+        "en": "What is special about \"justice, only justice\"?"
+      },
+      "answer": {
+        "zh": "20 节原文重复「公义」（tsedeq, tsedeq），有强调之意：不只追求结果，也要用公义的方法。拉比传统常解读为强调手段也必须公义。19 节具体点出三点：不屈枉、不看外貌、不受贿赂。",
+        "en": "The Hebrew repeats \"justice, justice\" (tsedeq tsedeq) for emphasis, which rabbinic tradition reads as insisting that the means be just too. Verse 19 names three particulars: no perverting, no partiality, no bribes."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "祭坛旁为什么不可栽木偶（亚舍拉）？",
+        "en": "Why no Asherah beside the altar?"
+      },
+      "answer": {
+        "zh": "21–22 节禁止把迦南的亚舍拉木偶和柱像带入耶和华的敬拜。这是申命记一贯主题：不可把异教元素与耶和华的敬拜混合。",
+        "en": "Verses 21–22 forbid bringing Canaanite Asherah poles and pillars into worship of the LORD, a consistent theme: no mixing pagan elements with devotion to him."
+      },
+      "relatedVerses": [
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "逾越节",
+        "en": "Passover"
+      },
+      "note": {
+        "zh": "记念急忙出埃及的日子。",
+        "en": "Remember the day of hurried departure."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        11,
+        14
+      ],
+      "title": {
+        "zh": "一同欢乐",
+        "en": "Rejoicing Together"
+      },
+      "note": {
+        "zh": "弱者也在节期的欢乐之中。",
+        "en": "The vulnerable share the festival joy."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17
+      ],
+      "title": {
+        "zh": "不可空手",
+        "en": "Not Empty-Handed"
+      },
+      "note": {
+        "zh": "各人按神所赐的福分奉献。",
+        "en": "Give according to the blessing God has given."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "至公至义",
+        "en": "Justice, Only Justice"
+      },
+      "note": {
+        "zh": "审判官不可受贿赂，不可看外貌。",
+        "en": "Judges must not take bribes or show partiality."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "亚笔月",
+      "note": {
+        "zh": "后来称尼散月，春天麦收前后。",
+        "en": "Later called Nisan, in spring at barley harvest."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "困苦饼",
+      "note": {
+        "zh": "无酵饼象征匆忙离开的苦难。",
+        "en": "Unleavened bread symbolizing hurried suffering."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "甘心祭",
+      "note": {
+        "zh": "按神所赐之福的多少奉献。",
+        "en": "Offering in proportion to blessing received."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "棚节",
+      "note": {
+        "zh": "秋季收藏之后的节期。",
+        "en": "The autumn feast after the harvest is gathered."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "贿赂",
+      "note": {
+        "zh": "能使智慧人的眼变瞎。",
+        "en": "It blinds the eyes of the wise."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "节期使人在欢乐中记起自己被拯救，并让社群中最弱的人有位置。公义也是敬拜的一部分。",
+    "en": "Festivals help people remember rescue in joy and give the weakest a place. Justice is part of worship."
+  }
+}

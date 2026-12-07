@@ -1,0 +1,262 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 22,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 22 章：邻舍的责任与性的规范",
+    "en": "Deuteronomy 22: Neighbor Duties and Sexual Laws"
+  },
+  "subtitle": {
+    "zh": "总要把它牵回来交给你的弟兄。",
+    "en": "You shall take it back to your brother."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "本章先讲邻舍的责任：看见弟兄失迷的牛羊或跌倒的牲畜，不可佯为不见（1–4）。随后是各种规条：不可穿异性的衣服（5）、取鸟窝要放母（6–7）、房顶要安栏杆（8）、不可混杂种子、混合牛驴耕地、羊毛细麻混纺（9–11），衣服要做繸子（12）。后半章处理性和婚姻：诬告新妇不贞（13–21）、通奸（22）、已聘女子被诱或被强暴（23–27）、未聘处女被强暴（28–29）、继母（30）。",
+    "en": "First, neighbor duties: do not ignore a brother's lost ox or sheep or fallen animal (1–4). Then assorted rules: no cross-dressing (5), release the mother bird (6–7), parapets on roofs (8), no mixed seed, mixed team or mixed cloth (9–11), tassels (12). The rest concerns sex and marriage: slander of a bride's virginity (13–21), adultery (22), a betrothed woman seduced or raped (23–27), rape of an unbetrothed virgin (28–29), and a father's wife (30)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么男女衣着有规定？",
+        "en": "Why a rule on clothing of the sexes?"
+      },
+      "answer": {
+        "zh": "5 节的原文只有「男人的器物」和「女人的衣服」，具体指什么并不清楚。有人认为反对的是与异教仪式有关的异性装扮，有人认为是维护男女区分的秩序，也有人认为是反对欺骗性的伪装。今日如何应用，教会内意见不一，建议先搞清楚这里的语境，不要简单套用。",
+        "en": "The Hebrew has only \"man's gear\" and \"woman's clothing,\" and what is meant is unclear. Suggestions: opposition to cross-dressing in pagan ritual; preserving the order of the sexes; or opposition to deceptive disguise. Churches differ on modern application; first understand the context before applying simply."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "混杂的规条（种子、牛驴、羊毛细麻）为什么？",
+        "en": "Why the mixing prohibitions?"
+      },
+      "answer": {
+        "zh": "9–11 节禁止混杂，与利未记 19:19 相应。常见的解释有：象征以色列的分别；对创造秩序的尊重；与迦南宗教习俗相关；也有人认为纺织混纺与祭司衣服（出 28 章）有关，所以平民不可穿。经文自己没有给理由，读者应保持谦逊。",
+        "en": "Verses 9–11 forbid mixing, paralleling Leviticus 19:19. Explanations: symbolizing Israel's separateness; respecting created order; links to Canaanite practice; or the wool-linen blend belonging to priestly garments (Exodus 28), thus off limits to laypeople. The text gives no reason, so humility is in order."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "13–21 节的「贞洁凭据」怎么理解？",
+        "en": "How to understand the virginity-tokens case?"
+      },
+      "answer": {
+        "zh": "这条规定的主旨是保护女子免于诬告：丈夫若诬告妻子，要受鞭打、罚款一百舍客勒银子，并终身不可休她（18–19 节）。「凭据」的具体含义（可能是新婚之夜的布）有不同理解，现代医学也提醒这并不是可靠的证据。20–21 节若证据属实，则用石头打死，这是读者较难接受的部分。需要看到的是，整个程序高度强调证据，并对诬告者有严厉的惩罚。",
+        "en": "The main thrust protects the woman from slander: a husband who falsely accuses is flogged, fined a hundred shekels and may never divorce her (vv. 18–19). The \"tokens\" probably means a bloodied cloth, though modern medicine shows this is unreliable evidence. Verses 20–21 prescribe stoning if the charge is true, which modern readers find hard. Note how heavily the process presses evidence and how severely it punishes false accusers."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "23–29 节对强暴的规定该怎么看？",
+        "en": "How to read the rape laws in vv. 23–29?"
+      },
+      "answer": {
+        "zh": "这一段区分了场景：在城里没有喊叫（24 节），在田野喊叫无人救（25–27 节）。后者明确说女子「没有该死的罪」，强暴者治死。28–29 节处理未聘女子被强暴：男子要付五十舍客勒银子给父亲，并娶她，终身不可休她。现代读者常对最后这一条感到不安，因为这看起来让受害者嫁给施害者。常见的解释是：在古代社会，失去婚约机会的女子几乎没有生计，这条规定为她提供经济保障，并剥夺男子休弃的权利；但这并不等于今日的受害者保护标准。请谨慎使用这一段，勿以此为苛待受害者的理由。",
+        "en": "The passage distinguishes scenarios: in town without a cry (v. 24); in the open where cries went unheard (vv. 25–27). In the latter the woman \"has no offense worthy of death\" and the attacker dies. Verses 28–29 treat an unbetrothed virgin: the man pays fifty shekels to her father and marries her, never to divorce. Modern readers are troubled that a victim marries her attacker. A common explanation is that in that society she would have little means of support, so this gave security and removed his right to dismiss her; it is not today's standard of victim protection. Use this passage with care and never to justify mistreating victims."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "房顶栏杆有什么意义？",
+        "en": "What does the parapet teach?"
+      },
+      "answer": {
+        "zh": "8 节是以色列房屋平顶用作活动空间的实际安全规定，核心是「流血的罪」归于不预防的人。这一条常被引申为：预防性的安全责任也是道德责任。",
+        "en": "Verse 8 is a practical safety rule for flat roofs used as living space; bloodguilt falls on one who fails to prevent harm. It is often extended: preventive safety is a moral duty."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "不可佯为不见",
+        "en": "Do Not Pretend Not to See"
+      },
+      "note": {
+        "zh": "帮助弟兄的牲畜与财物。",
+        "en": "Help your brother's animals and goods."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "放母取雏",
+        "en": "Let the Mother Go"
+      },
+      "note": {
+        "zh": "对动物的体恤也被写进律法。",
+        "en": "Care for animals is written into law."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "保护妻子免受诬告",
+        "en": "Protection from Slander"
+      },
+      "note": {
+        "zh": "诬告者受罚，且终身不得休妻。",
+        "en": "The false accuser is punished and may never divorce her."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "受害者没有罪",
+        "en": "The Victim Is Not Guilty"
+      },
+      "note": {
+        "zh": "女子「没有该死的罪」。",
+        "en": "\"The girl has done nothing worthy of death.\""
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "佯为不见",
+      "note": {
+        "zh": "原文有「把自己隐藏起来」的意思。",
+        "en": "Hebrew means to hide oneself from it."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "憎恶",
+      "note": {
+        "zh": "用词与偶像崇拜相同，暗示与异教习俗相关。",
+        "en": "The same word as for idolatry, hinting at pagan links."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "栏杆",
+      "note": {
+        "zh": "平顶屋的安全设施。",
+        "en": "A safety rail for flat roofs."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "穗子",
+      "note": {
+        "zh": "民数记 15:38 说是提醒遵守诫命。",
+        "en": "Numbers 15:38 says they remind of the commandments."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "没有该死的罪",
+      "note": {
+        "zh": "明确免除受害者的罪。",
+        "en": "Explicitly absolves the victim."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "信仰落在日常：看见邻舍的损失不佯为不见，保护软弱者免受伤害，并对性与家庭的事保持郑重。对难读的经文也要诚实，不要用来伤害人。",
+    "en": "Faith lands in daily life: not ignoring a neighbor's loss, protecting the weak from harm, and treating sex and family seriously. Be honest with difficult texts and never use them to hurt people."
+  }
+}

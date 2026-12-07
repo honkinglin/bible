@@ -1,0 +1,257 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 18,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 18 章：祭司的分、禁止占卜与那位先知",
+    "en": "Deuteronomy 18: Priestly Portions, Forbidden Divination and the Prophet Like Moses"
+  },
+  "subtitle": {
+    "zh": "耶和华你的神要从你们弟兄中间给你兴起一位先知，像我。",
+    "en": "The LORD your God will raise up for you a prophet like me from among you."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "利未人没有产业，以耶和华为产业，靠祭物和初熟之物为生（1–8）。进地后，不可学迦南人的可憎之事：使儿女经火、占卜、观兆、行邪术、交鬼、过阴（9–13）。神应许要从弟兄中兴起一位像摩西的先知，百姓要听从他（14–19）。若先知擅自说神未吩咐的话，或奉别神的名说话，必治死（20）。检验标准：所说的若不成就，就不是神所说的（21–22）。",
+    "en": "The Levites have no inheritance but the LORD and live on the offerings and firstfruits (1–8). In the land Israel must not imitate Canaanite practices: child sacrifice, divination, omens, sorcery, spells, mediums and necromancy (9–13). God promises to raise up a prophet like Moses from among them, to be heeded (14–19). A prophet who speaks what God did not command, or in other gods' names, is to die (20). The test: if what he says does not come true, God did not speak it (21–22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「像我的那位先知」是指谁？",
+        "en": "Who is the prophet like Moses?"
+      },
+      "answer": {
+        "zh": "15–18 节的原文用单数，但也可以指一类先知（因为 20–22 节讨论的是一般的先知检验）。犹太传统一般理解为一系列先知，尤其是约书亚到后来的先知。新约把这段应用于耶稣（使徒行传 3:22、7:37；约翰福音 1:45、6:14），是教会对旧约的基督论读法。基督徒多同时接受两层：先知的接续，在基督身上达到最高点。",
+        "en": "The Hebrew in vv. 15–18 is singular but can denote a class (vv. 20–22 discuss prophets generally). Jewish tradition usually reads a succession of prophets. The New Testament applies it to Jesus (Acts 3:22; 7:37; John 1:45; 6:14), a Christological reading by the church. Many Christians accept both: a succession culminating in Christ."
+      },
+      "relatedVerses": [
+        15,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "怎样分辨真先知？",
+        "en": "How can a true prophet be recognized?"
+      },
+      "answer": {
+        "zh": "21–22 节给出的检验是预言是否应验。与 13 章合看，另有一项：不可引人去拜别神。两项互补：说的话要实现，教导也要符合耶和华的约。后来耶利米书 28 章讨论了这个标准的实际运用，并没有那么简单。",
+        "en": "Verses 21–22 give fulfillment as a test. With chapter 13 there is another: no leading to other gods. They complement: his words must come true and his teaching must fit the covenant. Jeremiah 28 shows applying it was not so simple."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么禁止占卜和交鬼？",
+        "en": "Why ban divination and necromancy?"
+      },
+      "answer": {
+        "zh": "10–11 节列了八种做法，核心是在神之外去寻求未来与隐秘知识的渠道。神已给了祭司、先知和律法作为启示渠道，所以不需要这些。「使儿女经火」（10 节）也被放在同一类，说明这些做法与偶像崇拜连在一起。",
+        "en": "Verses 10–11 list eight practices, all seeking the future or hidden knowledge outside God. God has already provided priests, prophets and law as channels, so these are unnecessary. \"Pass children through fire\" (v. 10) appears in the same list, showing the link with idolatry."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这些禁令是否适用于今日的占星或算命？",
+        "en": "Do these bans apply to modern astrology or fortune-telling?"
+      },
+      "answer": {
+        "zh": "基督教传统通常认为，精神是相通的：不要把对未来的依靠放在神之外的来源。但在具体应用上有不同看法，有些人严格禁止任何形式，有些人区分娱乐性与实质性的依赖。建议读者先看这里反对的是什么：对神的取代，而不是对知识的好奇。",
+        "en": "Christian tradition generally sees the same spirit: do not rest trust for the future in sources outside God. Applications differ: some forbid any form; others distinguish entertainment from real reliance. Start from what is opposed here: replacing God, not curiosity about knowledge."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "祭司的分是什么？",
+        "en": "What is the priests' share?"
+      },
+      "answer": {
+        "zh": "3–5 节列出：祭牲的前腿、两腮和脾胃，初收的五谷、新酒、油和初剪的羊毛。这与利未记和民数记的规定有细节差异，学者对此有不同的调和方式。核心是：服事神的人由神的百姓供养。",
+        "en": "Verses 3–5 list the foreleg, jaws and stomach of sacrifices, plus firstfruits of grain, wine, oil and fleece. Details differ somewhat from Leviticus and Numbers, and scholars harmonize them variously. The core: those who serve God are supported by his people."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "以耶和华为产业",
+        "en": "The LORD Is Their Inheritance"
+      },
+      "note": {
+        "zh": "利未人没有土地，神自己是他们的份。",
+        "en": "The Levites have no land; God is their portion."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "不可学可憎之事",
+        "en": "Do Not Imitate Their Abominations"
+      },
+      "note": {
+        "zh": "占卜、邪术、交鬼都被禁止。",
+        "en": "Divination, sorcery and necromancy are forbidden."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "像摩西的先知",
+        "en": "A Prophet Like Moses"
+      },
+      "note": {
+        "zh": "神要兴起先知，传他的话。",
+        "en": "God raises up a prophet to speak his words."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22
+      ],
+      "title": {
+        "zh": "先知的检验",
+        "en": "Testing a Prophet"
+      },
+      "note": {
+        "zh": "说的若不成就，就不是神所说的。",
+        "en": "If it does not come true, God has not spoken."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "产业",
+      "note": {
+        "zh": "神自己是利未人的份。",
+        "en": "God himself is the Levites' portion."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "经火",
+      "note": {
+        "zh": "指向以火献子之类的可憎仪式。",
+        "en": "A reference to child-sacrifice-type rites."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "完全人",
+      "note": {
+        "zh": "指对神的全然诚实、不二心，不是没有缺点。",
+        "en": "Whole-hearted integrity, not sinlessness."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "先知",
+      "note": {
+        "zh": "「兴起」是神主动设立的。",
+        "en": "\"Raise up\" means God takes initiative."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "讨罪",
+      "note": {
+        "zh": "不听神先知所传之话，神必亲自追讨。",
+        "en": "God himself will call to account those who reject his prophet."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神已经用话语引导我们。与其四处寻求隐秘的知识，不如专心听他已经说的话。",
+    "en": "God has already guided us by his word. Rather than seeking hidden knowledge, give attention to what he has said."
+  }
+}

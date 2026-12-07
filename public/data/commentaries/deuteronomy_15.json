@@ -1,0 +1,253 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 15,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 15 章：豁免年与对穷人松手",
+    "en": "Deuteronomy 15: The Year of Release and an Open Hand"
+  },
+  "subtitle": {
+    "zh": "总要向你地上困苦穷乏的弟兄松开手。",
+    "en": "Open wide your hand to your poor and needy brother in your land."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "每逢七年末一年，债主要豁免向同胞所借的债（1–3）。如果以色列人顺服，地上就不会有穷人（4–6）。若有穷人，不可忍心、攥手，要照所缺乏的借给他；也不可因豁免年快到就不肯借（7–11）。希伯来奴仆做满六年，第七年要释放，并要慷慨送他东西，因为以色列自己也曾是奴仆（12–15）。若奴仆爱主人不愿离开，可以刺耳作永远的仆人（16–18）。头生的牲畜要分别为圣，有残疾的不可献（19–23）。",
+    "en": "Every seventh year, creditors must release debts owed by fellow Israelites (1–3). If Israel obeys, there need be no poor among them (4–6). Yet if there is a poor person, they must not harden the heart or close the hand, but lend according to the need, even when the release year is near (7–11). A Hebrew bondservant is freed in the seventh year and sent out with generous gifts, remembering Israel's own slavery (12–15). A servant who loves his master may choose permanent service, marked by an awl through the ear (16–18). Firstborn animals are set apart for God, and blemished ones are not offered (19–23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 4 节说「没有穷人」，第 11 节又说「穷人永不断绝」，岂不矛盾？",
+        "en": "Verse 4 says there will be no poor, yet v. 11 says the poor will never cease. Contradiction?"
+      },
+      "answer": {
+        "zh": "这两节常被并列讨论。较常见的理解是：4 节是理想，只要全体顺服，制度本身就足以让人不致落入长期贫穷；11 节是现实，以色列不会完全顺服，所以仍要对穷人慷慨。也有人理解为 4 节讲「不应该有」，11 节讲「实际上会有」。耶稣说「穷人常与你们同在」（马太福音 26:11）时引的是同类语气，不是说不必帮助穷人。",
+        "en": "A common reading: v. 4 states the ideal, that if all obey, the system prevents lasting poverty; v. 11 states reality, that Israel will not fully obey, so generosity remains necessary. Some read v. 4 as \"there should be none\" and v. 11 as \"there will be some.\" Jesus' \"the poor you always have with you\" (Matthew 26:11) echoes this and does not excuse neglect."
+      },
+      "relatedVerses": [
+        4,
+        7,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "豁免年真的会免除所有债务吗？",
+        "en": "Did the release year really cancel all debts?"
+      },
+      "answer": {
+        "zh": "2–3 节说向邻舍和弟兄追讨的权利要「松手」，对外邦人则不受此限。学者对是「完全免除」还是「暂缓追讨一年」有不同看法。后来犹太传统中希列（Hillel）发明了 prosbul，让债主可以在法庭登记债务以避开豁免，说明人们为避免借贷人因豁免而受阻有过争议。这一点来自我对拉比传统的记忆，请核对。",
+        "en": "Verses 2–3 say creditors must release claims on fellow Israelites but not foreigners. Scholars debate whether this is outright cancellation or a one-year suspension of collection. Later Jewish tradition credits Hillel with the prosbul, a legal device letting creditors bypass the release, showing lenders balked at lending near the seventh year. (This is from my memory of rabbinic tradition; please verify.)"
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么说不要因豁免年快到就不肯借？",
+        "en": "Why warn against refusing loans because the release year is near?"
+      },
+      "answer": {
+        "zh": "9 节点出了制度的后果：豁免年可能让人在第六年不愿意借钱。摩西把这看成「恶念」，因为那等于用制度作借口去拒绝穷人。「他因你求告耶和华，罪便归于你了」说明对穷人的冷漠是神所看重的事。",
+        "en": "Verse 9 sees the unintended effect: lenders might refuse in year six. Moses calls it an evil thought, using the rule as an excuse to refuse the poor. \"He cry to the LORD against you\" shows God cares about indifference to the poor."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这里的「奴仆」制度该怎么理解？",
+        "en": "How should we understand this servitude law?"
+      },
+      "answer": {
+        "zh": "12–18 节处理的是因债务而卖身为仆的希伯来人，六年后必须释放，还要给予丰厚的资助，理由是「你在埃及作过奴仆」（15 节）。这与同时代许多社会相比有明显的保护，但仍然是奴役制度，不应当被美化。圣经内部也有不同声音：先知和后来的新约在不同方向上削弱奴役的合法性。这条法律也不能成为后世为奴隶制辩护的依据。",
+        "en": "Verses 12–18 deal with Hebrews who sold themselves for debt: freed after six years with generous provision, because \"you were slaves in Egypt\" (v. 15). It protects more than many contemporary systems, yet it remains servitude and should not be glamorized. Scripture itself has other voices, and prophets and the New Testament move in directions that undermine slavery. This law cannot be used to defend later slavery."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "刺耳是什么意思？",
+        "en": "What is the ear-piercing?"
+      },
+      "answer": {
+        "zh": "16–17 节是一个自愿的仪式：仆人因爱主人和他的家，选择留下。耳朵在门上刺透，象征「听从」这个家。重点是自愿，不是强迫；对「爱」的强调也说明主仆关系可以是真诚的。",
+        "en": "Verses 16–17 describe a voluntary rite: a servant who loves his master and household chooses to stay. The ear against the door symbolizes listening to this household. The point is choice, not compulsion."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "豁免年",
+        "en": "Year of Release"
+      },
+      "note": {
+        "zh": "七年一次松手，防止长期的债务奴役。",
+        "en": "A release every seven years guards against permanent debt bondage."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "不可忍心攥手",
+        "en": "Do Not Harden Your Heart"
+      },
+      "note": {
+        "zh": "慷慨借贷，给时不要愁烦。",
+        "en": "Lend generously and give without grudging."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "释放时不可空手",
+        "en": "Do Not Send Away Empty-Handed"
+      },
+      "note": {
+        "zh": "记念自己曾是奴仆，所以要慷慨。",
+        "en": "Remember your own slavery, so be generous."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "困苦人永不断绝",
+        "en": "The Poor Will Not Cease"
+      },
+      "note": {
+        "zh": "贫穷是长期的现实，所以对穷人的慷慨也是长期的义务。",
+        "en": "Poverty is persistent, so generosity is a continuing duty."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "豁免",
+      "note": {
+        "zh": "原文 shemittah，有「松手」「放下」之意。",
+        "en": "Hebrew shemittah means a letting go or letting drop."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "邻舍",
+      "note": {
+        "zh": "这里指同胞，与外邦人区别对待。",
+        "en": "Here a fellow Israelite, distinguished from foreigners."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "攥手",
+      "note": {
+        "zh": "「忍着心、攥着手」是对吝啬的生动描述。",
+        "en": "A vivid image of stinginess."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "多多地给",
+      "note": {
+        "zh": "原文有「用颈项挂满」之意，表示慷慨装备。",
+        "en": "The verb suggests loading him down generously."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "锥子",
+      "note": {
+        "zh": "用来刺耳的工具，象征永久归属。",
+        "en": "The tool for piercing the ear, symbolizing permanent belonging."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "对穷人的慷慨不是在有余时的善举，而是约中的责任。让自己记得曾被拯救，会让人愿意松手。",
+    "en": "Generosity to the poor is not a luxury but a covenant duty. Remembering being rescued makes the hand willing to open."
+  }
+}

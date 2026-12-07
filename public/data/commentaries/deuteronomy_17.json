@@ -1,0 +1,253 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 17,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 17 章：审判的制度与君王的规矩",
+    "en": "Deuteronomy 17: Courts, Witnesses and the Law of the King"
+  },
+  "subtitle": {
+    "zh": "他登了国位，就要为自己抄录一本律法书。",
+    "en": "When he sits on his throne, he shall write for himself a copy of this law."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "献给神的牛羊不可有残疾（1）。若有人拜别神，要细细查究，凭两三个见证人才可定罪，见证人先下手（2–7）。难断的案件要上到所选之地，求问祭司和审判官，并遵从判语（8–13）。以色列将来想立王时，必须是神拣选的、同胞中的人，不可多马匹、多妃嫔、多金银，要抄录律法书，平生诵读，免得心高气傲（14–20）。",
+    "en": "Sacrifices must be unblemished (1). Anyone who worships other gods must be investigated, and conviction requires two or three witnesses, who throw the first stones (2–7). Hard cases go to the chosen place for the priests and judge, whose decision is to be obeyed (8–13). If Israel later wants a king, he must be chosen by God, an Israelite, with no many horses, wives or silver and gold; he is to copy this law and read it daily so that his heart is not lifted above his brothers (14–20)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么至少要两三个见证人？",
+        "en": "Why at least two or three witnesses?"
+      },
+      "answer": {
+        "zh": "6 节确立一项原则：不可凭一个人的口定死罪。这保护被告免于诬陷（参 19:15）。这条原则后来被新约引用（马太福音 18:16、哥林多后书 13:1）。见证人要先动手（7 节），因为他们要为自己的证词负责。",
+        "en": "Verse 6 sets the principle that no one is put to death on one witness's word, protecting against false accusation (see 19:15). The New Testament cites it (Matthew 18:16; 2 Corinthians 13:1). Witnesses throw first (v. 7) because they bear responsibility for their testimony."
+      },
+      "relatedVerses": [
+        4,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这一段与申命记 13 章有何关系？",
+        "en": "How does this connect to Deuteronomy 13?"
+      },
+      "answer": {
+        "zh": "2–5 节再次处理拜别神的罪，但这次强调的是司法程序：要「细细地探听」（4 节），有证据才可处理。读者在对待这类律法时，应当注意其严格的证据要求，以及它只属于以色列的约的体制。",
+        "en": "Verses 2–5 again address worship of other gods but stress procedure: investigate thoroughly (v. 4) and require evidence. Readers should note the strict evidential demands and that the law belongs to Israel's covenant system."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「不可偏离左右」是否是对权威的绝对服从？",
+        "en": "Does \"do not turn aside to the right or left\" demand absolute obedience to authority?"
+      },
+      "answer": {
+        "zh": "8–13 节建立了一个上诉法庭，目的是让难案有统一的裁决。12 节对「擅敢」不听从的人很严厉，是对司法权威的保护。读者要留意前后文：权威受律法约束（18–20 节），而不是超越律法。",
+        "en": "Verses 8–13 create a court of appeal for hard cases to get a settled judgment. Verse 12 is stern toward the presumptuous, protecting judicial authority. Note the context: authority itself is bound by the law (vv. 18–20), not above it."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么对王有这么多限制？",
+        "en": "Why so many limits on the king?"
+      },
+      "answer": {
+        "zh": "16–17 节三项限制：马匹（军事与对外依赖，也与回埃及有关）、妃嫔（外交联姻与偶像）、金银（财富与压迫）。所罗门王恰好违背了这三项（列王纪上 10–11 章）。这是整个旧约对王权的一种警惕：王仍然在律法之下。",
+        "en": "Verses 16–17 limit horses (military might and ties to Egypt), wives (diplomatic marriages and idols) and wealth (greed and oppression). Solomon breaks all three (1 Kings 10–11). It reflects the Old Testament's wariness: the king remains under the law."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "王为什么要亲手抄录律法书？",
+        "en": "Why must the king copy the law himself?"
+      },
+      "answer": {
+        "zh": "18–20 节要求王亲手抄写，并终身诵读。抄写使内容进入内心，使王记得自己与「弟兄」平等，不至心高气傲。这是对权力的约束，用学习而不是外在监督。",
+        "en": "Verses 18–20 have the king copy the law himself and read it all his life. Copying brings it into the heart and reminds him he is a brother among brothers, not above them. It restrains power through formation, not just external oversight."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "两三个见证人",
+        "en": "Two or Three Witnesses"
+      },
+      "note": {
+        "zh": "保护被告，也让见证人负责。",
+        "en": "It protects the accused and makes witnesses accountable."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "上诉的法庭",
+        "en": "Court of Appeal"
+      },
+      "note": {
+        "zh": "难案交给祭司与审判官裁决。",
+        "en": "Hard cases go to priests and judge."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17
+      ],
+      "title": {
+        "zh": "王的限制",
+        "en": "Limits on the King"
+      },
+      "note": {
+        "zh": "不可多马匹、妃嫔、金银。",
+        "en": "No many horses, wives or silver."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "抄写律法",
+        "en": "Copying the Law"
+      },
+      "note": {
+        "zh": "王也在律法之下。",
+        "en": "The king too lives under the law."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 6,
+      "word": "凭两三个人的口",
+      "note": {
+        "zh": "多重见证是公义的基础。",
+        "en": "Multiple testimony underlies fair judgment."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "祭司利未人",
+      "note": {
+        "zh": "祭司也参与司法，与律法的教导相连。",
+        "en": "Priests share in judicial work, linked to teaching the law."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "立王",
+      "note": {
+        "zh": "这是预言式的规定，后来在撒母耳记上 8 章实现。",
+        "en": "A forward-looking provision, later seen in 1 Samuel 8."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "马匹",
+      "note": {
+        "zh": "军事力量与埃及贸易的象征。",
+        "en": "Symbols of military might and trade with Egypt."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "平生诵读",
+      "note": {
+        "zh": "学习敬畏神是持续的功课。",
+        "en": "Learning the fear of God is a lifelong task."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "权力越大，越需要被神的话约束。无论领袖或普通人，都应当把神的话读在心里。",
+    "en": "The greater the power, the greater the need to be bound by God's word. Leaders and ordinary people alike must keep it in the heart."
+  }
+}

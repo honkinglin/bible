@@ -1,0 +1,251 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 23,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 23 章：进入会众的资格与营的圣洁",
+    "en": "Deuteronomy 23: Admission to the Assembly and the Holy Camp"
+  },
+  "subtitle": {
+    "zh": "你们的营理当圣洁，免得他见你那里有污秽，就离开你。",
+    "en": "Your camp must be holy, that he may not see anything indecent among you and turn away."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "首先是进入「耶和华的会」的限制：外肾受伤或被阉割的、私生子、亚扪人、摩押人，不可入会，以东人和埃及人第三代可入会（1–8）。接着是营中的圣洁：夜间不洁要出营，要有便所并用铲子掩盖，因为神在营中行走（9–14）。逃亡的奴仆不可交还主人，要让他选择居所（15–16）。不可有庙妓，娼妓所得不可还愿（17–18）。借给同胞不可取利（19–20）。许愿要偿还（21–23）。进邻舍葡萄园和禾田可以吃，但不可带走（24–25）。",
+    "en": "Restrictions on entering the assembly of the LORD: the emasculated, the illegitimate, Ammonites and Moabites are excluded, while Edomites and Egyptians may enter in the third generation (1–8). Then camp holiness: unclean men go outside, a latrine and a trowel are required because God walks in the camp (9–14). A runaway slave is not to be returned and may choose where to live (15–16). No cult prostitutes, and their earnings may not pay vows (17–18). No interest on loans to fellow Israelites (19–20). Vows must be kept (21–23). A passer-by may eat from a neighbor's vineyard or grain but not carry away (24–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么有人不能进「耶和华的会」？",
+        "en": "Why are some excluded from the assembly?"
+      },
+      "answer": {
+        "zh": "「会」（qahal）可能指敬拜与法律的会众，具体范围学者有不同看法：是正式参与敬拜，还是公民身份。1–6 节的限制，部分与外邦宗教习俗或血统有关；摩押人和亚扪人的原因是他们在旷野没有迎接以色列，又雇巴兰咒诅（4–5 节）。这些限制并不是永远的最后定论，以赛亚书 56:3–5 应许太监和外邦人也要得入圣殿；路得是摩押人，却被接纳，成为大卫的祖先。",
+        "en": "The \"assembly\" (qahal) probably denotes the worshiping and legal community; scholars debate whether it means formal participation in worship or citizenship. Some exclusions relate to foreign religious practice or descent; Moab and Ammon are excluded for not meeting Israel and hiring Balaam (vv. 4–5). These are not the last word: Isaiah 56:3–5 promises eunuchs and foreigners a place in God's house, and Ruth the Moabite is received and becomes David's ancestor."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated Questions"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这与以赛亚书 56 章、使徒行传 8 章的关系？",
+        "en": "How does this relate to Isaiah 56 and Acts 8?"
+      },
+      "answer": {
+        "zh": "以赛亚书 56:3–5 直接回应这里的限制：太监不要说「我不过是枯树」，神要给他们比儿女更好的名。使徒行传 8 章记载一位埃塞俄比亚太监受洗。教会常读作神的国对被排除者的开放，是对申命记限制的后续发展。",
+        "en": "Isaiah 56:3–5 answers this restriction: the eunuch need not say \"I am a dry tree,\" for God gives a name better than sons and daughters. Acts 8 records an Ethiopian eunuch baptized. The church often reads this as God's kingdom opening to the excluded, developing beyond the Deuteronomy limits."
+      },
+      "relatedVerses": [
+        1,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "营中便所的规定为什么放在这里？",
+        "en": "Why the latrine rule here?"
+      },
+      "answer": {
+        "zh": "12–14 节是出征军营中的卫生规定，理由是「耶和华你的神常在你营中行走」（14 节）。神的同在要求日常生活也要整洁，圣洁不局限于祭坛上。",
+        "en": "Verses 12–14 are camp sanitation for a military camp, grounded in God walking in the camp (v. 14). His presence requires cleanliness in ordinary life; holiness is not limited to the altar."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "逃亡奴仆的规定指的是谁？",
+        "en": "Whom does the runaway-slave law cover?"
+      },
+      "answer": {
+        "zh": "15–16 节的主人通常被理解为外邦主人（逃入以色列的奴仆），也有人认为适用于一般的逃奴。无论如何，这与古代近东条约中常见的「交还逃奴」条款相反，是在保护弱者。「由他选择」「不可欺负他」强调其人身自由。",
+        "en": "The master is usually understood as foreign (a slave fleeing into Israel), though some apply it to slaves generally. It reverses the ancient Near Eastern treaty norm of returning fugitives and protects the vulnerable. \"Let him choose\" and \"do not oppress\" stress his liberty."
+      },
+      "relatedVerses": [
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "17–18 节说的「娈童」是什么？",
+        "en": "What is the term in v. 17–18 rendered \"male prostitute\"?"
+      },
+      "answer": {
+        "zh": "原文 qadesh（男）和 qedeshah（女）的字面意思是「被分别的」，通常理解为与异教崇拜有关的「圣妓」，也有人认为是一般的娼妓。和合本译「娈童」。无论哪种理解，这里的重点是禁止把性与敬拜混合，且所得不可带入神殿。这一点常被用于同性性行为的讨论，学者对词义的范围有不同看法，建议读者不要只凭单一词汇作结论。",
+        "en": "The Hebrew qadesh (male) and qedeshah (female) literally mean \"consecrated ones,\" usually understood as cult prostitutes tied to pagan worship, though some think ordinary prostitutes. The CUV renders \"boy prostitute.\" Either way, the point is banning sex mixed with worship and bringing such earnings to the temple. It is sometimes pulled into debates on same-sex relations, where scholars differ on the term's range; do not conclude from a single word."
+      },
+      "relatedVerses": [
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "摩押人与亚扪人",
+        "en": "Moabites and Ammonites"
+      },
+      "note": {
+        "zh": "因旷野中的敌意而受到限制。",
+        "en": "Excluded for hostility in the wilderness."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "以东人和埃及人",
+        "en": "Edomites and Egyptians"
+      },
+      "note": {
+        "zh": "因亲族与曾寄居而较宽容。",
+        "en": "More lenient because of kinship and sojourn."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "神在营中行走",
+        "en": "God Walks in the Camp"
+      },
+      "note": {
+        "zh": "同在要求圣洁。",
+        "en": "His presence calls for holiness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16
+      ],
+      "title": {
+        "zh": "不可交还奴仆",
+        "en": "Do Not Return the Slave"
+      },
+      "note": {
+        "zh": "逃奴可选择居所。",
+        "en": "The fugitive may choose where to live."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "耶和华的会",
+      "note": {
+        "zh": "约的群体，参与敬拜与审判。",
+        "en": "The covenant community in worship and judgment."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "私生子",
+      "note": {
+        "zh": "原文 mamzer，含义不确，传统理解为乱伦所生。",
+        "en": "Hebrew mamzer, of uncertain meaning, traditionally the child of forbidden unions."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "行走",
+      "note": {
+        "zh": "神的同在要求营的洁净。",
+        "en": "God's presence requires a clean camp."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "取利",
+      "note": {
+        "zh": "对同胞放债不可趁机牟利。",
+        "en": "No profiting from a fellow Israelite's need."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "随意吃饱",
+      "note": {
+        "zh": "对过路穷人的体恤，不许装入器皿。",
+        "en": "Care for passers-by, but no carrying away."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "圣洁既关乎敬拜，也关乎日常的卫生、借贷与诚信。对被排除者，神的故事最终向他们敞开。",
+    "en": "Holiness concerns worship and also daily hygiene, lending and integrity. For the excluded, God's story eventually opens the door."
+  }
+}

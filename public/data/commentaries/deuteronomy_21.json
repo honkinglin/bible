@@ -1,0 +1,259 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 21,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 21 章：无名的凶手、被掳的女子与各样律例",
+    "en": "Deuteronomy 21: The Unsolved Death and a Mix of Laws"
+  },
+  "subtitle": {
+    "zh": "免得无辜之人的血流在你们中间。",
+    "en": "Lest guilt for innocent blood be in your midst."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "若在田野发现被杀的人而不知凶手，最近城的长老要在山谷打折母牛犊的颈项，洗手祷告，求神赦免（1–9）。战争中若娶被掳的美貌女子，要让她哀哭父母一个月，若后来不喜悦，要让她自由，不可卖她（10–14）。长子的权利不可因偏爱而转移（15–17）。顽梗悖逆的儿子要被长老用石头打死（18–21）。被处死后挂在木头上的人，当日就要埋葬，因为被挂的人受咒诅（22–23）。",
+    "en": "When a body is found in the open and the killer is unknown, the elders of the nearest town break a heifer's neck in a valley, wash their hands and pray for forgiveness (1–9). A man who wants to marry a beautiful captive must let her mourn her parents for a month, and if he later is displeased he must free her, not sell her (10–14). The firstborn's rights may not be shifted because of favoritism (15–17). A stubborn and rebellious son is to be stoned by the elders (18–21). A man hanged on a tree must be buried the same day, for he is under God's curse (22–23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "打折母牛犊颈项的仪式有什么意义？",
+        "en": "What is the heifer ritual about?"
+      },
+      "answer": {
+        "zh": "这个仪式（1–9 节）让离现场最近的城承担象征性的责任：长老洗手宣告「我们的手未曾流这血」，并祈求神赦免。它表明流无辜人的血会玷污土地，即使凶手不明，群体仍需认真对待。母牛犊从未耕地，象征洁净，在未耕种的谷中被杀。",
+        "en": "The ritual (vv. 1–9) makes the nearest town carry symbolic responsibility: elders wash hands declaring \"our hands did not shed this blood\" and ask God's forgiveness. Innocent blood defiles the land, so even with an unknown killer the community takes it seriously. The heifer, never worked, symbolizes purity, and is killed in an uncultivated valley."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "对被掳女子的规定保护了她吗？",
+        "en": "Do the captive-woman rules protect her?"
+      },
+      "answer": {
+        "zh": "这是难读的经文。10–14 节在古代战争的背景下加了一些限制：让她有一个月哀哭，不可立刻强占；若不喜悦，要释放，不可卖。「你玷污了她」（14 节）承认这是对她的损害。但整体上，它仍然是在战争中承认对女性的占有，读者不应美化。也有人认为这条律例的作用是限制已有的战争习俗，而不是认可。",
+        "en": "This is a difficult text. Verses 10–14 add limits in the context of ancient war: a month of mourning, no immediate seizure, and if displeased she must be freed, not sold. \"You have humiliated her\" (v. 14) admits the harm. Overall it still accepts possession of women in war and should not be glamorized. Some see it as limiting an existing practice rather than approving it."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "顽梗悖逆的儿子为什么要被处死？",
+        "en": "Why the death penalty for a stubborn and rebellious son?"
+      },
+      "answer": {
+        "zh": "18–21 节的情景是一个已经被父母惩治、仍不改变、并且「贪食好酒」的成年儿子（根据传统），在长老前由父母共同控告。这是一条很严厉的律法，犹太拉比传统把适用条件限定得极严，使其几乎没有实际执行过（来自对拉比传统的记忆，请核对）。圣经叙事中也没有明确执行的案例。它不是今日父母可以使用的权利。",
+        "en": "Verses 18–21 describe a son who has resisted parental correction and is a glutton and drunkard (per tradition, an adult) accused by both parents before the elders. It is a severe law, and rabbinic tradition limited the conditions so tightly that it was almost never carried out (from my memory of rabbinic tradition; please verify). Scripture records no clear instance. It is no parental right today."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「被挂在木头上的是受咒诅的」后来被谁引用？",
+        "en": "Who later quotes \"cursed is everyone who hangs on a tree\"?"
+      },
+      "answer": {
+        "zh": "23 节被保罗在加拉太书 3:13 引用，用来解释基督为我们成了咒诅。这是新约对申命记这一节的神学运用。本节的原意是尸体不可过夜悬挂，以免玷污土地。",
+        "en": "Paul cites v. 23 in Galatians 3:13 to explain Christ becoming a curse for us. That is the New Testament's theological use. The original sense is that a corpse must not remain hanging overnight, defiling the land."
+      },
+      "relatedVerses": [
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "长子的权利保护了谁？",
+        "en": "Whom does the firstborn law protect?"
+      },
+      "answer": {
+        "zh": "15–17 节保护的是「所恶之妻」所生的长子，不可因偏爱而改立。这是在多妻现象存在时，对弱势一方的子女的保护。雅各偏爱约瑟和拉结的故事（创世记）也是这个问题的背景。",
+        "en": "Verses 15–17 protect the firstborn of the less-loved wife from being displaced by favoritism, protecting the weaker party in polygamous households. Jacob's favoritism of Rachel and Joseph (Genesis) lies behind it."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "洗手祷告",
+        "en": "Washing Hands and Praying"
+      },
+      "note": {
+        "zh": "承认群体对无辜之血的责任。",
+        "en": "Acknowledging communal responsibility for innocent blood."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "被掳女子",
+        "en": "The Captive Woman"
+      },
+      "note": {
+        "zh": "在战争中加了一些限制。",
+        "en": "Some limits added within a war setting."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "长子的权利",
+        "en": "Firstborn Rights"
+      },
+      "note": {
+        "zh": "不因偏爱而改立。",
+        "en": "Not to be transferred through favoritism."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23
+      ],
+      "title": {
+        "zh": "挂在木头上",
+        "en": "Hanged on a Tree"
+      },
+      "note": {
+        "zh": "当日埋葬；后来被保罗用于基督。",
+        "en": "Bury the same day; later used by Paul for Christ."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "母牛犊",
+      "note": {
+        "zh": "未负轭，象征纯洁。",
+        "en": "Never yoked, symbolizing purity."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "赦免",
+      "note": {
+        "zh": "原文是 kapper，意思是「遮盖」。",
+        "en": "Hebrew kapper: to cover or atone."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "玷污",
+      "note": {
+        "zh": "原文也可译为「羞辱」，表示对她的伤害。",
+        "en": "Can also be rendered \"humbled,\" acknowledging harm to her."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "双份",
+      "note": {
+        "zh": "长子可得双份产业。",
+        "en": "The firstborn receives a double share."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "咒诅",
+      "note": {
+        "zh": "挂尸是羞辱，不可留过夜。",
+        "en": "A hanged body is shamed and must not remain overnight."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "即使凶手不明，群体仍要为无辜者的血负责。公义不仅是惩罚罪犯，也是对生命的郑重对待。",
+    "en": "Even when the killer is unknown, the community owns responsibility for innocent blood. Justice is not only punishing culprits but treating life with gravity."
+  }
+}

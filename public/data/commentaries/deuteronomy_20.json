@@ -1,0 +1,261 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 20 章：战争的规矩",
+    "en": "Deuteronomy 20: Rules of War"
+  },
+  "subtitle": {
+    "zh": "不要怕他们，因为领你出埃及地的耶和华你的神与你同在。",
+    "en": "Do not be afraid, for the LORD your God is with you, who brought you up from Egypt."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "出战时，即使仇敌的马匹车辆和人数比以色列多也不要怕，祭司要宣告神与他们同去（1–4）。官长要让几类人回家：新房未奉献的、新葡萄园未用的、已聘定未迎娶的和胆怯的（5–9）。攻城前要先宣告和睦，若对方接受，就为他们服役；若拒绝，围城后杀男丁，妇孺和财物可作掠物（10–15）。但迦南七族的城不可存留一个有气息的，以免他们教导以色列行可憎的事（16–18）。围城时不可砍坏结果子的树（19–20）。",
+    "en": "Even when facing superior forces, Israel is not to fear, and the priest declares that God goes with them (1–4). Officers release those with an unfinished house, new vineyard, betrothed bride, or a fearful heart (5–9). Before attacking a distant city, offer peace; if accepted, the people become forced laborers; if refused, besiege it, kill the males, and take women, children and goods as plunder (10–15). But in the Canaanite cities nothing that breathes is to be left alive, lest Israel learn their abominable practices (16–18). Fruit trees are not to be cut down in a siege (19–20)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么让新婚、新房的人回家？",
+        "en": "Why release men with new houses, vineyards or brides?"
+      },
+      "answer": {
+        "zh": "5–7 节反映了一种对人生活的体恤：不让人在刚开始生活时就丧命。这不是军事效率的考虑，而是对家庭价值的尊重。申命记 24:5 再次提到新婚的人可休息一年。",
+        "en": "Verses 5–7 reflect compassion for ordinary life, not letting a man die just as he begins it. It is not about military efficiency but respect for family. Deuteronomy 24:5 again gives newlyweds a year at home."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么让胆怯的人回家？",
+        "en": "Why send home the fearful?"
+      },
+      "answer": {
+        "zh": "8 节说是恐怕他的心影响弟兄。这与基甸的故事（士师记 7:3）相应。更深一层是：战争的胜利在于神，而不是人数，所以人数不是关键。",
+        "en": "Verse 8 says lest his fear spread. It matches Gideon (Judges 7:3). Deeper: victory belongs to God, not numbers, so numbers are not the key."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "10–15 节与 16–18 节的区别是什么？",
+        "en": "What distinguishes vv. 10–15 from vv. 16–18?"
+      },
+      "answer": {
+        "zh": "远处的城先宣告和睦，条件较温和；迦南七族的城适用「禁绝」（cherem），不留一个有气息的。这个区分在历史上和神学上都令人不安。读者的理解不一：有人认为这是特定时期针对迦南偶像文化的审判；有人认为是古代战争修辞，范围不能字面推算（后来的叙事仍提到这些民族）；也有人指出 18 节的理由是信仰上的危险。无论如何，不可以用来为今日的战争或种族清洗辩护。",
+        "en": "Distant cities first receive an offer of peace, with milder terms; the cities of the seven Canaanite nations fall under herem, with nothing that breathes left alive. The distinction is troubling historically and theologically. Readers differ: judgment on Canaanite idol culture at a particular time; ancient war rhetoric not to be tallied literally (later narratives still mention these peoples); and verse 18's religious-danger rationale. In no case is it a warrant for modern war or ethnic cleansing."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "13–14 节「杀尽男丁、妇孺为掠物」怎么看？",
+        "en": "How to read killing the males and taking women and children as plunder?"
+      },
+      "answer": {
+        "zh": "这是古代战争中常见的规则，经文照实记载，没有美化。这也是此段中让现代读者最难接受的部分之一。读者可以承认这是古代世界的做法，并看到圣经内部的一些张力：同一卷书里也有保护弱者的诫命（如 21:10–14）。新约对战争和暴力有不同的伦理方向。",
+        "en": "This reflects ancient wartime norms and is recorded plainly, not glorified. It is one of the hardest parts for modern readers. One may acknowledge it as an ancient-world practice and note tensions within Scripture: the same book includes protections for the vulnerable (e.g. 21:10–14). The New Testament sets a different ethic for war and violence."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "不可砍坏果树是什么意思？",
+        "en": "What about not cutting fruit trees?"
+      },
+      "answer": {
+        "zh": "19–20 节是古代战争法中少见的环境保护条文：果树是人的食物来源，「田间的树木岂是人，叫你糟蹋吗？」（19 节，也可译「树木岂是人，能被你围困吗」，原文有争论）。这说明即使在战争中也要限制破坏。",
+        "en": "Verses 19–20 are a rare ancient environmental provision: fruit trees feed people. The rhetorical line in v. 19 is difficult in Hebrew (\"are the trees of the field people, that you should besiege them?\" or \"...that they should come before you in the siege?\"). It shows limits on destruction even in war."
+      },
+      "relatedVerses": [
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "神同去",
+        "en": "God Goes With You"
+      },
+      "note": {
+        "zh": "不要因对方人多而怕。",
+        "en": "Do not fear because the enemy is larger."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "免役的人",
+        "en": "Those Exempted"
+      },
+      "note": {
+        "zh": "新房、新葡萄园、新婚、胆怯。",
+        "en": "New house, vineyard, bride, fear."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "先宣告和睦",
+        "en": "Offer Peace First"
+      },
+      "note": {
+        "zh": "对远处城邑先求和睦。",
+        "en": "Offer peace first to distant cities."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "迦南七族",
+        "en": "The Seven Nations"
+      },
+      "note": {
+        "zh": "禁绝的律例，是本章最难读的部分。",
+        "en": "The herem rule, the hardest part of the chapter."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "同在",
+      "note": {
+        "zh": "出战的保证是神的同在，而非兵力。",
+        "en": "The assurance is God's presence, not troops."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "奉献",
+      "note": {
+        "zh": "新房要经过奉献才算完工。",
+        "en": "A new house is dedicated before use."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "和睦的话",
+      "note": {
+        "zh": "原文 shalom，先谈和平。",
+        "en": "Hebrew shalom: peace is offered first."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "灭绝净尽",
+      "note": {
+        "zh": "原文 cherem，归神的禁绝。",
+        "en": "Hebrew herem, devotion to God by destruction."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "果树",
+      "note": {
+        "zh": "战争中也限制对环境的破坏。",
+        "en": "Limits on environmental destruction even in war."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "即使是在最激烈的场合，神的话也要求体恤、限制与节制。力量的使用，需要被良知与神的话约束。",
+    "en": "Even in the most intense situations, God's word calls for compassion, limits and restraint. The use of power must be bound by conscience and Scripture."
+  }
+}

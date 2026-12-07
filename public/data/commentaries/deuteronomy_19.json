@@ -1,0 +1,252 @@
+{
+  "bookId": "deuteronomy",
+  "chapter": 19,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "申命记 第 19 章：逃城、地界与见证",
+    "en": "Deuteronomy 19: Cities of Refuge, Boundaries and Witnesses"
+  },
+  "subtitle": {
+    "zh": "不可凭一个人的口作见证，总要凭两三个人的口才可定案。",
+    "en": "A single witness shall not suffice; only on the evidence of two or three witnesses shall a charge be established."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "神吩咐在迦南地分定三座逃城，预备道路，使误杀人者可以逃到那里（1–7）。若神扩张境界，还要再加三座（8–10）。但故意杀人者不得在逃城得庇护，长老要把他交给报血仇的人（11–13）。接着禁止挪移邻舍的地界（14）。审判要凭两三个见证人（15）。若有人作假见证，要查究，并照他想对弟兄所做的施行：以命偿命，以眼还眼（16–21）。",
+    "en": "Three cities of refuge are to be set apart in Canaan, with roads prepared for unintentional killers (1–7); three more if God enlarges the territory (8–10). But murderers get no protection and are handed to the avenger (11–13). Do not move a neighbor's boundary marker (14). Cases require two or three witnesses (15). A malicious witness is investigated and receives what he intended for his brother: life for life, eye for eye (16–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "逃城与民数记 35 章有什么关系？",
+        "en": "How do these cities relate to Numbers 35?"
+      },
+      "answer": {
+        "zh": "民数记 35 章已规定了六座逃城（河东三座，河西三座）。这里是进地之后的实际操作：要「分定」三座、修筑道路（3 节），好让逃入者能及时到达。申命记 4:41–43 已经设立了河东三座。这里的重点是实际可行：路要通畅、距离要合理。",
+        "en": "Numbers 35 already designates six cities (three east, three west). Here is the practical implementation in the land: set apart three and prepare roads (v. 3) so refugees reach them in time. Deuteronomy 4:41–43 has already set the eastern three. The focus is practicality: clear roads, reasonable distance."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么用砍树的例子？",
+        "en": "Why the example of the axe head?"
+      },
+      "answer": {
+        "zh": "5 节的例子是砍树时斧头脱柄飞出而致死，说明「无心杀人」的典型情形。这是用日常生活的情景把法律概念讲清楚的例子。",
+        "en": "Verse 5 uses an axe head flying off the handle while chopping wood, a typical accident, making the legal idea concrete through everyday life."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「以眼还眼」是鼓励报复吗？",
+        "en": "Is \"eye for eye\" a call for revenge?"
+      },
+      "answer": {
+        "zh": "21 节的背景是对作假见证者的惩罚，原则是「他想怎样害人，就怎样待他」（19 节）。这种对等的原则（lex talionis）在古代近东的法律中常见，限制报复的范围，使刑罚与罪行相称，而不是无限升级。耶稣在马太福音 5:38–42 对这一原则作了进一步的教导，要求超越报复。",
+        "en": "Verse 21's context is penalty for false witness, on the principle of doing to him what he meant to do (v. 19). This proportionality principle (lex talionis) is common in ancient Near Eastern law, limiting retaliation so punishment fits the crime rather than escalating. Jesus teaches beyond retaliation in Matthew 5:38–42."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        21
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "地界为什么重要？",
+        "en": "Why do boundary markers matter?"
+      },
+      "answer": {
+        "zh": "14 节提到的地界是先人按神的分配所定的，挪移地界等于偷窃产业，也破坏神的分地。箴言 22:28、23:10 也有类似的告诫。对于以农为生的社会，这是对弱者最直接的保护。",
+        "en": "Boundary stones were set by the ancestors under God's allotment, so moving them steals inheritance and undoes God's distribution. Proverbs 22:28 and 23:10 echo it. For a farming society it is the most direct protection of the weak."
+      },
+      "relatedVerses": [
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "故意杀人者为什么不能得到庇护？",
+        "en": "Why no refuge for the deliberate murderer?"
+      },
+      "answer": {
+        "zh": "11–13 节区分了蓄意与误杀：恨恶、埋伏者不能借逃城逃避。13 节说「眼不可顾惜」，目的是除去流无辜血的罪。这与民数记 35 章一致。",
+        "en": "Verses 11–13 distinguish deliberate killing from accident: hatred and ambush cannot use the city to escape. Verse 13 says \"show no pity\" to purge innocent blood, consistent with Numbers 35."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "预备道路",
+        "en": "Prepare the Roads"
+      },
+      "note": {
+        "zh": "正义要有可行的出路。",
+        "en": "Justice needs a workable way."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "无心的与有意的",
+        "en": "Unintended and Intentional"
+      },
+      "note": {
+        "zh": "区分误杀与故意杀人。",
+        "en": "Distinguishing accident from murder."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "不可挪移地界",
+        "en": "Do Not Move Boundaries"
+      },
+      "note": {
+        "zh": "保护邻舍的产业。",
+        "en": "Protect the neighbor's inheritance."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "见证与假见证",
+        "en": "Witnesses and False Witness"
+      },
+      "note": {
+        "zh": "假见证要受同样的惩罚。",
+        "en": "The false witness suffers what he intended."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "预备道路",
+      "note": {
+        "zh": "逃城之路要保持通畅。",
+        "en": "The road to the city of refuge must be kept clear."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "报血仇的",
+      "note": {
+        "zh": "原文 go'el，近亲的复仇者。",
+        "en": "Hebrew go'el, the kinsman avenger."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "流无辜血",
+      "note": {
+        "zh": "无辜者的血玷污土地。",
+        "en": "Innocent blood defiles the land."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "地界",
+      "note": {
+        "zh": "先人所定，代表神的分配。",
+        "en": "Set by ancestors, representing God's allotment."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "以命偿命",
+      "note": {
+        "zh": "对等惩罚，限制过度报复。",
+        "en": "Equivalent penalty limiting excessive retaliation."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "公义既要保护无辜，也不放过蓄意作恶。好的制度要给人真实的出路，并为说谎的人付出代价。",
+    "en": "Justice protects the innocent and does not excuse deliberate wrong. Good systems give real recourse and make liars pay."
+  }
+}
