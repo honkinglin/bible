@@ -1,0 +1,246 @@
+{
+  "bookId": "psalms",
+  "chapter": 91,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 91 篇：住在至高者的荫下",
+    "en": "Psalm 91: Under the Shadow of the Almighty"
+  },
+  "subtitle": {
+    "zh": "住在至高者隐密处的，必住在全能者的荫下。",
+    "en": "He who dwells in the shelter of the Most High will abide in the shadow of the Almighty."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是诗篇中最受喜爱的安慰诗之一。诗人先宣告：住在至高者隐密处的，必住在全能者的荫下；耶和华是我的避难所、我的山寨。接着，说话的对象转为「你」：神要救你脱离捕鸟人的网罗和瘟疫，像鸟用翅膀遮蔽雏鸟；黑夜的惊骇、白日的箭、午间的毒病，你都不用怕。第 11–12 节说神要吩咐使者保护你，托着你的脚。最后第 14–16 节是神自己的话：因为他专心爱我，我就搭救他；他求告我，我就应允；我要使他足享长寿，将我的救恩显明给他。",
+    "en": "One of the best-loved psalms of comfort. It begins: he who dwells in the shelter of the Most High will abide in the shadow of the Almighty; the LORD is my refuge and fortress. Then the voice turns to \"you\": God will rescue you from the fowler's snare and deadly pestilence, covering you with His wings like a bird its young; you need not fear terror by night, arrow by day, or plague at noon. Verses 11–12 say He commands His angels to guard you and bear you up. The last three verses are God's own words: because he loves Me I will deliver him; he will call and I will answer; with long life I will satisfy him and show him My salvation."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这是不是说信神的人不会遇到灾难？",
+        "en": "Does this mean believers will not suffer?"
+      },
+      "answer": {
+        "zh": "许多解经家提醒，这首诗的重点是神与人同在，而不是保证人永不受苦。第 15 节说「他在急难中，我要与他同在」，也就是承认有急难。圣经里的义人也会遇到灾祸（约伯记；诗篇 34:19），所以这些话更适合被理解为对神保守的信靠，而不是一个可以机械套用的保险单。",
+        "en": "Many interpreters stress that the psalm's focus is God's presence, not a guarantee against suffering. Verse 15 says \"I will be with him in trouble,\" which admits trouble exists. Righteous people in Scripture also meet disaster (Job; Psalm 34:19), so these words are better read as trust in God's keeping than as a mechanical insurance policy."
+      },
+      "relatedVerses": [
+        7,
+        10,
+        15
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "魔鬼为什么引用第 11–12 节试探耶稣？",
+        "en": "Why did the devil quote verses 11–12 to Jesus?"
+      },
+      "answer": {
+        "zh": "马太福音 4:6 和路加福音 4:10–11 记载魔鬼引用这两节，叫耶稣从圣殿顶上跳下去，试探神是否真的保护他。耶稣回答说：「经上又记着说：不可试探主你的神」（马太福音 4:7，引自申命记 6:16）。这说明经文可以被断章取义；信靠神与试探神是两回事。",
+        "en": "Matthew 4:6 and Luke 4:10–11 record the devil quoting these verses to urge Jesus to jump from the temple, testing whether God would protect Him. Jesus answered, \"It is also written: Do not put the Lord your God to the test\" (Matthew 4:7, quoting Deuteronomy 6:16). It shows Scripture can be quoted out of context; trusting God is different from testing Him."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「捕鸟人的网罗」是什么？",
+        "en": "What is \"the fowler's snare\"?"
+      },
+      "answer": {
+        "zh": "捕鸟人设网捕鸟，是古代常见的画面，比喻隐藏的危险、阴谋和诱惑（诗篇 124:7；箴言 6:5）。诗人把神比作保护者，把一切暗中的危险比作捕鸟人。",
+        "en": "A fowler setting a net for birds was a common ancient image for hidden danger, plots and temptation (Psalm 124:7; Proverbs 6:5). The psalmist pictures God as protector and all hidden threats as the fowler."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「瘟疫」「千人仆倒」在说什么？",
+        "en": "What are the \"pestilence\" and \"thousands fall\"?"
+      },
+      "answer": {
+        "zh": "第 5–7 节用夜里的惊吓、白日的箭、黑夜的瘟疫和午间的毒病，把一天的各个时辰都包括进去，意思是：不论何时何种危险，神的保护都在。「千人仆倒」是夸张的描写，强调与周围人相比，神的保守何等特别。",
+        "en": "Verses 5–7 run through night terror, day arrows, night plague and noon destruction, covering every hour: whatever the danger or time, God's protection holds. \"A thousand fall\" is vivid exaggeration showing how remarkable God's keeping is beside what happens around."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "谁在说第 14–16 节？",
+        "en": "Who speaks in verses 14–16?"
+      },
+      "answer": {
+        "zh": "这三节是神亲自说话，与前面诗人的话形成对比。神的答应用「因为他专心爱我」开头，说明保守是与人的爱、与对神名的认识连在一起的。「长寿」在旧约指蒙福的一生，也指向神所赐的完满救恩。",
+        "en": "These three verses are God Himself speaking, contrasting with the psalmist's words. His promise begins \"because he loves Me,\" tying protection to love and knowledge of His name. \"Long life\" in the Old Testament means a blessed life, and points to the fullness of God's salvation."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "隐密处与荫下",
+        "en": "Shelter and shadow"
+      },
+      "note": {
+        "zh": "全诗的主题：把神当作居所，不只是求救的地方。",
+        "en": "The theme: make God your dwelling, not only a place to run in emergency."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "翅膀的遮蔽",
+        "en": "Under His wings"
+      },
+      "note": {
+        "zh": "鸟用翎毛遮蔽雏鸟，是神温柔保护的图画。",
+        "en": "A bird covering her young pictures God's tender protection."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "使者的保护",
+        "en": "Angels' care"
+      },
+      "note": {
+        "zh": "这两节被魔鬼误用，读时要连着上下文。",
+        "en": "Misused by the devil; read these in context."
+      },
+      "badge": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "神的应许",
+        "en": "God's promise"
+      },
+      "note": {
+        "zh": "神自己说话，应允、同在、搭救、显明救恩。",
+        "en": "God speaks: answer, presence, deliverance, salvation shown."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "隐密处",
+      "note": {
+        "zh": "「隐密处」是遮蔽的地方，指在神身边的安全。",
+        "en": "\"Shelter\" is a covered place, safety beside God."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "全能者",
+      "note": {
+        "zh": "「全能者」（Shaddai）是神的古老名号，强调他的大能，见创世记 17:1。",
+        "en": "\"Almighty\" (Shaddai) is an ancient name for God stressing power (Genesis 17:1)."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "翎毛",
+      "note": {
+        "zh": "「翎毛」「翅膀」是鸟保护雏鸟的形象，也见诗篇 17:8、36:7。",
+        "en": "\"Pinions\" and \"wings\" picture a bird sheltering young, as in Psalms 17:8 and 36:7."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "狮子和虺蛇",
+      "note": {
+        "zh": "「狮子」「虺蛇」代表凶猛与暗害的危险，路加福音 10:19 有类似的话。",
+        "en": "Lion and viper stand for fierce and hidden danger; Luke 10:19 has a similar phrase."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "知道我的名",
+      "note": {
+        "zh": "「知道」是亲密的认识，不只是知道名字。",
+        "en": "\"Knows My name\" means intimate knowledge, not just a label."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "不是等到出事才去「避难所」，而是每天先住进去。今天开始前，用一分钟读第 1–2 节，把这一天交给至高者。",
+    "en": "Don't wait for an emergency to run to the refuge; live in it daily. Before today begins, read verses 1–2 and hand the day to the Most High."
+  }
+}

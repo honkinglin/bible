@@ -1,0 +1,245 @@
+{
+  "bookId": "psalms",
+  "chapter": 95,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 95 篇：今天，你们若听他的话",
+    "en": "Psalm 95: Today, If You Hear His Voice"
+  },
+  "subtitle": {
+    "zh": "惟愿你们今天听他的话：你们不可硬着心。",
+    "en": "Today, if you hear His voice, do not harden your hearts."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这首诗有两个部分。前半（1–7）是邀请敬拜：来啊，我们要向耶和华歌唱，向拯救我们的磐石欢呼；他为大神，为大王，超乎万神之上；地的深处和山的高峰都在他手中；他是创造我们的主，我们是他草场的羊。后半（7b–11）却是严肃的警告：惟愿你们今天听他的话——不可硬着心，像当日在米利巴、在玛撒那样。以色列的祖宗试探神，神四十年之久厌烦那一代，说他们断不可进入他的安息。",
+    "en": "Two parts. The first (1–7a) is an invitation to worship: come, let us sing to the LORD, shout to the Rock of our salvation; He is a great God and great King above all gods; the depths of the earth and the peaks of the mountains are His; He is our Maker and we are the sheep of His pasture. The second (7b–11) is a sober warning: today, if you hear His voice, do not harden your hearts as at Meribah and Massah. Israel's fathers tested God; for forty years He loathed that generation and swore they would not enter His rest."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么前半是欢乐，后半却是警告？",
+        "en": "Why does joy turn to warning?"
+      },
+      "answer": {
+        "zh": "诗人指出：真正的敬拜不只是歌唱和跪拜，还包括听神的话。若只有外在的敬拜而心里刚硬，就像以色列在旷野。这样的转折，是为了让会众在欢呼之后检查自己的心。",
+        "en": "True worship is not only singing and kneeling but also listening to God's voice. External worship with a hard heart is like Israel in the wilderness. The turn invites the congregation to check their hearts after rejoicing."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "米利巴和玛撒是什么事？",
+        "en": "What were Meribah and Massah?"
+      },
+      "answer": {
+        "zh": "出埃及记 17:1–7 记载百姓在利非订没有水喝，向摩西争闹，说：「耶和华是否在我们中间？」那地方因此叫玛撒（试探）和米利巴（争闹）。民数记 20:1–13 另有一次类似的事。诗人借此警告：别重蹈覆辙。",
+        "en": "Exodus 17:1–7 records the people at Rephidim, thirsty, quarreling with Moses and asking \"Is the LORD among us or not?\" The place was named Massah (testing) and Meribah (quarrel). Numbers 20:1–13 has a similar event. The psalmist uses it as a warning."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「我的安息」是什么？",
+        "en": "What is \"My rest\"?"
+      },
+      "answer": {
+        "zh": "在旧约背景里，「安息」首先指进入应许之地，得享安稳（申命记 12:9–10）。那一代不信的人死在旷野，没有进去。希伯来书 3:7–4:11 大段引用这首诗，说明「今天」的呼召仍然有效，信徒要借着信心进入神所应许的安息，不要像他们那样因不信而失去。",
+        "en": "In the Old Testament setting, \"rest\" first means entering the promised land and its security (Deuteronomy 12:9–10). That unbelieving generation died in the wilderness. Hebrews 3:7–4:11 quotes this psalm at length, saying the call of \"today\" still stands and believers should enter God's promised rest by faith, not fall as they did through unbelief."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「超乎万神之上」是承认别的神存在吗？",
+        "en": "Does \"above all gods\" admit other gods exist?"
+      },
+      "answer": {
+        "zh": "圣经的作者常用这样的话，强调耶和华远超过一切被人敬拜的对象，并不是说那些神与他同等（诗篇 96:4–5 说列邦的神都是虚无）。这是一种颂赞的语言：没有任何东西可以与他相比。",
+        "en": "Biblical writers often use such language to stress the LORD far surpasses everything people worship, not that those gods are His equals (Psalm 96:4–5 calls the nations' gods idols). It is the language of praise: nothing compares to Him."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「草场的羊」说明什么？",
+        "en": "What does \"sheep of His pasture\" show?"
+      },
+      "answer": {
+        "zh": "这是诗篇中常见的比喻，也见诗篇 23、79、100 篇。羊依赖牧人，这里与第 7 节后半「听他的话」相连：羊听牧人的声音（约翰福音 10:27）。敬拜与顺服，是羊对牧人的回应。",
+        "en": "A common image in the Psalms (23, 79, 100). Sheep depend on the shepherd, linked with \"hear His voice\" in verse 7: sheep listen to the shepherd's voice (John 10:27). Worship and obedience are the sheep's response."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "来，向他欢呼",
+        "en": "Come, sing to Him"
+      },
+      "note": {
+        "zh": "诗以邀请开始，把敬拜写成喜乐的事。",
+        "en": "The psalm opens with an invitation, making worship a joy."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "创造主与牧人",
+        "en": "Maker and Shepherd"
+      },
+      "note": {
+        "zh": "神拥有深处与高峰，也像牧人一样引导我们。",
+        "en": "He owns depths and peaks, and leads like a shepherd."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "今天，不要硬着心",
+        "en": "Today, do not harden"
+      },
+      "note": {
+        "zh": "「今天」是整首诗的转折，也被希伯来书反复引用。",
+        "en": "\"Today\" is the pivot, repeatedly quoted in Hebrews."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        10,
+        11
+      ],
+      "title": {
+        "zh": "没有进入安息",
+        "en": "Not entering rest"
+      },
+      "note": {
+        "zh": "那一代的失败是不信的警告。",
+        "en": "That generation's failure is a warning against unbelief."
+      },
+      "badge": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "磐石",
+      "note": {
+        "zh": "「磐石」象征稳固与保护，是神的称号。",
+        "en": "\"Rock\" symbolizes stability and protection, a title of God."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "屈身敬拜",
+      "note": {
+        "zh": "「屈身」「跪下」是敬拜的身体姿势。",
+        "en": "Bowing and kneeling are the bodily postures of worship."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "今天",
+      "note": {
+        "zh": "「今天」强调现在就要回应，不可拖延。",
+        "en": "\"Today\" stresses responding now."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "硬着心",
+      "note": {
+        "zh": "「硬着心」是拒绝听从，见出埃及记 8 章法老的例子。",
+        "en": "A hard heart refuses to listen, as Pharaoh in Exodus 8."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "安息",
+      "note": {
+        "zh": "「安息」指应许之地的安稳，也指神所赐的完满平安。",
+        "en": "\"Rest\" is the security of the promised land and the fullness of peace God gives."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天有没有一件事，是你已经听见神在说、却一直在拖延的？读第 7–8 节，然后今天就迈出一小步。",
+    "en": "Is there something you have heard God say and keep putting off? Read verses 7–8 and take one small step today."
+  }
+}

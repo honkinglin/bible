@@ -1,0 +1,228 @@
+{
+  "bookId": "psalms",
+  "chapter": 92,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 92 篇：安息日的诗歌",
+    "en": "Psalm 92: A Song for the Sabbath"
+  },
+  "subtitle": {
+    "zh": "义人要发旺如棕树，生长如黎巴嫩的香柏树。",
+    "en": "The righteous will flourish like a palm tree; they will grow like a cedar of Lebanon."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这是诗篇中唯一明确题为「安息日的诗歌」的诗。诗人开头说：称谢耶和华是美事，早晨传扬你的慈爱，每夜传扬你的信实。接着他讲到神的作为何等大，神的心思何等深，却是畜类人不晓得、愚顽人不明白的。诗人看到恶人茂盛如草，却终必灭亡，而神高举了他的角。最后一段是一幅美丽的图画：义人像棕树和香柏树，栽在耶和华的殿里，年老仍要结果子，满了汁浆而常发青，好显明耶和华是正直的。",
+    "en": "The only psalm explicitly headed \"A Song for the Sabbath.\" It opens: it is good to give thanks to the LORD, to declare His steadfast love in the morning and His faithfulness at night. Then the psalmist marvels at God's deeds and deep thoughts, which a senseless man does not know and a fool does not understand. He sees the wicked sprout like grass yet be destroyed, while God lifts up his own horn. The closing picture is lovely: the righteous flourish like palm and cedar, planted in the LORD's house, still bearing fruit in old age, full of sap and green, to declare that the LORD is upright."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么是「安息日的诗歌」？",
+        "en": "Why a Sabbath song?"
+      },
+      "answer": {
+        "zh": "安息日是停下工作、思想神的作为的日子（出埃及记 20:8–11）。这首诗的主题正是：神的工作何其大，他的心思何其深。诗人没有在安息日求什么，而是称谢、歌颂。后来犹太人的礼仪里，这首诗确实是安息日使用的。",
+        "en": "The Sabbath is a day to stop working and ponder God's work (Exodus 20:8–11). The psalm's theme matches: God's works are great and His thoughts deep. The psalmist asks for nothing on the Sabbath but gives thanks and sings. Jewish liturgy later did use it on the Sabbath."
+      },
+      "relatedVerses": [
+        1,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么恶人「茂盛如草」，却会灭亡？",
+        "en": "Why do the wicked flourish like grass yet perish?"
+      },
+      "answer": {
+        "zh": "草在雨后一下子长得很快，却很快枯干。诗人看到恶人暂时兴旺，但不被迷惑，因为神是「至高」的（第 8 节）。这是诗篇 37、73 等篇也处理的老问题。诗人的回答是：看长远，不看一时。",
+        "en": "Grass shoots up fast after rain and soon withers. The psalmist sees the wicked prosper for a time but is not fooled, since God is Most High (verse 8). It is the old problem also treated in Psalms 37 and 73. His answer is to look at the long term, not the moment."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「角」和「新油」是什么意思？",
+        "en": "What do \"horn\" and \"fresh oil\" mean?"
+      },
+      "answer": {
+        "zh": "「角」象征力量，「野牛的角」更有力。「新油」是受膏、蒙神恩待的象征，也可能指节日的喜庆。诗人说神高举了他，并给他新的力量，不是靠自己得来的。",
+        "en": "\"Horn\" symbolizes strength, and a wild ox's horn even more so. \"Fresh oil\" is a sign of anointing and favor, possibly also festive joy. He says God lifted him and renewed his strength; he did not earn it."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "棕树和香柏树为什么用来形容义人？",
+        "en": "Why palm and cedar for the righteous?"
+      },
+      "answer": {
+        "zh": "棕树常青、长寿、结果子，沙漠里有水源的地方才能生长；黎巴嫩的香柏树高大耐久，是古代著名的木材。两种树都象征稳固与长寿。诗人强调它们是「栽于耶和华的殿中」，是因为他们的力量来自与神的联系。",
+        "en": "The date palm is evergreen, long-lived and fruitful, growing where there is water; Lebanon's cedar is tall, enduring timber famous in the ancient world. Both symbolize stability and longevity. Being planted in the LORD's house stresses that their strength comes from connection to God."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "年老还能结果子是什么意思？",
+        "en": "What does bearing fruit in old age mean?"
+      },
+      "answer": {
+        "zh": "诗人的盼望是：信仰不会随着年纪变老而枯萎，人生最后阶段仍然可以为神结果子，例如见证、祷告和智慧。这也是对所有年长者的鼓励。「显明耶和华是正直的」是结果子的最终目的。",
+        "en": "The hope is that faith does not wither with age; the last stage of life can still bear fruit such as witness, prayer and wisdom. It encourages the elderly. The fruit's final purpose is to show that the LORD is upright."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "称谢是美事",
+        "en": "Giving thanks is good"
+      },
+      "note": {
+        "zh": "安息日不是只休息，也是称谢与歌颂。",
+        "en": "The Sabbath is not only rest but thanks and song."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "神的心思极其深",
+        "en": "God's thoughts are deep"
+      },
+      "note": {
+        "zh": "愚顽人看不明白恶人的兴旺，智慧人信靠神的计划。",
+        "en": "The foolish cannot grasp the wicked's prosperity; the wise trust God's plan."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "年老仍结果子",
+        "en": "Fruit in old age"
+      },
+      "note": {
+        "zh": "棕树与香柏树的图画给年长者盼望。",
+        "en": "The palm and cedar give hope to the aged."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "安息日",
+      "note": {
+        "zh": "标题说明这首诗是为安息日而作，诗篇中仅此一篇。",
+        "en": "The heading marks it for the Sabbath, the only psalm so titled."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "十弦",
+      "note": {
+        "zh": "「十弦」是十根弦的乐器，使赞美更丰富。",
+        "en": "A ten-stringed instrument, enriching the praise."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "畜类人",
+      "note": {
+        "zh": "「畜类人」指无知、不会思考的人，见诗篇 73:22。",
+        "en": "\"Senseless\" means a person who does not think, as in Psalm 73:22."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "角",
+      "note": {
+        "zh": "「角」象征力量，「野牛」是强悍的动物。",
+        "en": "\"Horn\" symbolizes strength; the wild ox is a mighty animal."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "汁浆",
+      "note": {
+        "zh": "「汁浆」指充满生命力，老了仍然不枯干。",
+        "en": "\"Sap\" means vitality that does not dry up in age."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想你这一周有没有一个「安息日」的空档，不做事，只是称谢。今天写下三件值得称谢的事，大声读出来。",
+    "en": "Is there a Sabbath-like pause in your week where you do nothing but give thanks? Write down three things to thank God for today and read them aloud."
+  }
+}

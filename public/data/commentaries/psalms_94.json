@@ -1,0 +1,229 @@
+{
+  "bookId": "psalms",
+  "chapter": 94,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 94 篇：伸冤的神",
+    "en": "Psalm 94: God of Vengeance"
+  },
+  "subtitle": {
+    "zh": "耶和华啊，你是伸冤的神；伸冤的神啊，求你发出光来！",
+    "en": "O LORD, God of vengeance, God of vengeance, shine forth!"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这首诗以一个让现代读者不太舒服的称呼开头：伸冤的神。诗人看见恶人夸胜、压迫寡妇、寄居的和孤儿，还说「耶和华必不看见」。他呼求神起来审判。诗人先责备愚顽人：造耳朵的难道不听见吗？造眼睛的难道不看见吗？接着他说，被神管教、用律法教训的人是有福的。诗人个人也有经历：若不是耶和华帮助，我就住在寂静之中了；我心里多忧多疑，你安慰我，就使我欢乐。结尾说神要使恶人的罪孽归到他们身上。",
+    "en": "The psalm opens with a title that unsettles modern readers: God of vengeance. The psalmist sees the wicked boasting, crushing the widow, the sojourner and the fatherless, saying \"the LORD does not see.\" He cries for God to rise and judge. He rebukes the foolish: He who planted the ear, does He not hear? He who formed the eye, does He not see? Then: blessed is the man whom You discipline and teach from Your law. He adds his own testimony: unless the LORD had been my help, my soul would soon have dwelt in silence; when my cares are many, Your comfort delights my soul. It ends with God repaying the wicked for their sin."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「伸冤的神」是报复心重的神吗？",
+        "en": "Is the \"God of vengeance\" a vindictive God?"
+      },
+      "answer": {
+        "zh": "原文「伸冤」（naqam）更接近「主持公道、为受害者辩护」，而不是个人泄愤。诗人没有自己报仇，而是求神行公义。申命记 32:35 说「伸冤在我」，保罗在罗马书 12:19 引用这句话，劝信徒不要自己报仇，把审判交给神。这是一个让受害者有出口的信仰：人间的不公不会是最后的话。",
+        "en": "The Hebrew behind \"vengeance\" (naqam) is closer to \"justice that defends the victim\" than personal spite. The psalmist does not take revenge himself but asks God to do justice. Deuteronomy 32:35 says \"vengeance is Mine,\" which Paul quotes in Romans 12:19 to urge believers not to avenge themselves but leave judgment to God. It gives victims an outlet: injustice is not the final word."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        23
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「造耳朵的难道不听见吗」是什么论证？",
+        "en": "What is the argument \"does He who planted the ear not hear?\""
+      },
+      "answer": {
+        "zh": "这是一个从受造物推向造物主的论证：人有耳朵、眼睛，能听、能看，那么创造人的神怎会听不见、看不见？恶人说「耶和华必不看见」，诗人用这个简单的问题回应。这是圣经里常见的反问方式。",
+        "en": "An argument from the creature to the Creator: humans have ears and eyes; surely the One who made them hears and sees. To the wicked who say \"the LORD does not see,\" the psalmist answers with a simple question, a common biblical rhetorical form."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神的管教为什么是福气？",
+        "en": "Why is God's discipline a blessing?"
+      },
+      "answer": {
+        "zh": "第 12–13 节说被神管教、被律法教训的人有福，因为这使他在遭难的日子里得享平安。管教让人在不公义中不至于失去方向。希伯来书 12:5–11 也说神管教所爱的人。",
+        "en": "Verses 12–13 call blessed the one God disciplines and teaches by His law, because it gives him rest in days of trouble. Discipline keeps one oriented amid injustice. Hebrews 12:5–11 also says God disciplines those He loves."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 20 节「借着律例架弄残害」是什么？",
+        "en": "What is the \"throne of destruction\" or injustice by law in verse 20?"
+      },
+      "answer": {
+        "zh": "原文大意是「以律例制造祸患的败坏宝座」，指掌权者借着制定、执行不公义的法律来伤害人。第 21 节说他们聚集攻击义人，将无辜的人定为死罪。这是旧约先知也谴责的现象（以赛亚书 10:1–2）。",
+        "en": "The Hebrew means roughly \"a throne of destruction that frames mischief by statute,\" referring to rulers who harm people through unjust laws. Verse 21 says they conspire against the righteous and condemn the innocent. The prophets also condemned this (Isaiah 10:1–2)."
+      },
+      "relatedVerses": [
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "保罗引用了这首诗吗？",
+        "en": "Does Paul quote this psalm?"
+      },
+      "answer": {
+        "zh": "哥林多前书 3:20 说「主知道智慧人的意念是虚妄的」，这与第 11 节「耶和华知道人的意念是虚妄的」相近，保罗用来说明人的智慧在神面前站不住。",
+        "en": "1 Corinthians 3:20 says \"The Lord knows that the thoughts of the wise are futile,\" close to verse 11, \"The LORD knows the thoughts of man, that they are but a breath.\" Paul uses it to show human wisdom cannot stand before God."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "求神起来",
+        "en": "Rise up, O Judge"
+      },
+      "note": {
+        "zh": "诗人的第一反应是呼求，而不是自己动手。",
+        "en": "His first response is to cry out, not to act himself."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        9
+      ],
+      "title": {
+        "zh": "恶人说神不看见",
+        "en": "The wicked say God does not see"
+      },
+      "note": {
+        "zh": "诗人用造耳朵和造眼睛的问句反驳。",
+        "en": "The psalmist answers with the ear-and-eye question."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "在忧虑中被安慰",
+        "en": "Comfort in anxiety"
+      },
+      "note": {
+        "zh": "「你的慈爱扶助我」是诗人个人的见证。",
+        "en": "\"Your steadfast love held me up\" is his personal testimony."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "伸冤",
+      "note": {
+        "zh": "naqam，指伸张公道，为受害者辩护。",
+        "en": "naqam: executing justice and defending the victim."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "挺身而立",
+      "note": {
+        "zh": "「挺身而立」是法官起来宣判的形象。",
+        "en": "\"Rise up\" is the image of a judge standing to pronounce."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "畜类人",
+      "note": {
+        "zh": "「畜类人」指愚昧不思想的人。",
+        "en": "\"Senseless\" means thoughtless fools."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "寂静",
+      "note": {
+        "zh": "「寂静」指死亡之地，见诗篇 115:17。",
+        "en": "\"Silence\" is the realm of death, as in Psalm 115:17."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "高台",
+      "note": {
+        "zh": "「高台」是安全的堡垒，神是诗人的避难处。",
+        "en": "\"Stronghold\" is a high refuge; God is the psalmist's shelter."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当你看到不公义却无力改变时，学诗人先说出来：把一件让你愤怒的不公，写成祷告交给神，然后问问自己：我可以做的一小步是什么？",
+    "en": "When you see injustice you cannot change, say it to God as the psalmist did. Write one injustice as a prayer, then ask: what is one small step I can take?"
+  }
+}
