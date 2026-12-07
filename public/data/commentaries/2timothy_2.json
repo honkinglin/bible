@@ -1,0 +1,257 @@
+{
+  "bookId": "2timothy",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "提摩太后书 第 2 章：基督的精兵",
+    "en": "2 Timothy 2: A Good Soldier of Christ Jesus"
+  },
+  "subtitle": {
+    "zh": "要按着正意分解真理的道。",
+    "en": "Rightly handle the word of truth."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗劝提摩太在基督的恩典上刚强起来，把所听见的教训交托给「忠心能教导别人的人」（1–2）。他用三个比喻来说明忠心的服事：精兵不让世务缠身，运动员要按规矩比赛，农夫劳力后先得粮食（3–6）。他叫提摩太记念耶稣基督是大卫的后裔，从死里复活（8）；他自己为福音受苦，甚至被捆绑，「然而神的道却不被捆绑」（9）。第 11–13 节是一首可信的话：同死同活、忍耐同作王、不认他他也不认我们、我们失信他仍是可信的。接着他劝提摩太不可为言语争辩，要作「按着正意分解真理的道」的工人（14–15），并警告许米乃和腓理徒说复活已过（16–18）。他以大户人家的器皿为喻（20–21），劝提摩太逃避少年的私欲，追求公义、信德、仁爱、和平，并以温柔劝戒抵挡的人（22–26）。",
+    "en": "Paul urges Timothy to be strengthened by grace in Christ Jesus and to entrust what he has heard to \"faithful men, who will be able to teach others\" (1–2). Three pictures illustrate faithful service: the soldier avoids civilian entanglements, the athlete competes by the rules, the farmer who labors gets the first share of the crops (3–6). Remember Jesus Christ, risen from the dead, descended from David (8); Paul suffers even to the point of chains, \"but the word of God is not bound\" (9). Verses 11–13 are a trustworthy saying: if we die with Him we will live with Him; if we endure we will reign with Him; if we deny Him He will deny us; if we are faithless He remains faithful. Timothy must not quarrel about words but be a worker \"rightly handling the word of truth\" (14–15), avoiding Hymenaeus and Philetus who say the resurrection has already happened (16–18). Using the image of vessels in a great house (20–21), Paul urges him to flee youthful passions, pursue righteousness, faith, love and peace, and correct opponents with gentleness (22–26)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「交托那忠心能教导别人的人」是什么意思？",
+        "en": "What does \"entrust to faithful men\" mean?"
+      },
+      "answer": {
+        "zh": "这节经文描述了四代的传递：保罗、提摩太、「忠心的人」、「别人」（2）。教导的传承不只是知识，而是由忠心的人承接并继续教导别人。「男人」（anthropois）在原文是泛称「人」，所以并不一定限于男性，学者对此有不同的读法。重点是：福音不是个人的财产，而是要传承下去的。",
+        "en": "The verse describes four generations: Paul, Timothy, \"faithful people,\" \"others\" (2). Transmission is not only knowledge but faithful people receiving it and teaching others. The Greek anthropois is a general word for \"people,\" so need not be limited to men, though scholars read it differently. The point: the gospel is not private property but to be passed on."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「我们若不认他，他也必不认我们」与「他仍是可信的」如何并存？",
+        "en": "How do \"if we deny Him, He will deny us\" and \"He remains faithful\" fit together?"
+      },
+      "answer": {
+        "zh": "这首诗歌有四句：同死同活（11）、忍耐同作王（12）、不认他他也不认我们（12）、失信他仍是可信（13）。学者对最后两句的关系有不同理解：（1）「失信」指软弱、跌倒的信徒，神仍然信实；而「不认」指公然背弃，神也不会认他们（比较马太福音 10:33）；（2）两者是警告与应许的对比，不必强行调和；（3）神的信实既包括应许，也包括警告的实现。",
+        "en": "The hymn has four lines: die with Him, live with Him (11); endure, reign with Him (12); deny Him, He will deny us (12); are faithless, He remains faithful (13). Readings differ on the last two: (1) \"faithless\" means weak, stumbling believers whom God still keeps, while \"deny\" means open renunciation, which He will not acknowledge (compare Matthew 10:33); (2) warning and promise stand side by side without forced reconciliation; (3) God's faithfulness includes both promises and carrying out warnings."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「按着正意分解真理的道」是什么意思？",
+        "en": "What does \"rightly handling the word of truth\" mean?"
+      },
+      "answer": {
+        "zh": "「分解」（orthotomeo）原意是「直直地切开」，可能用来指木匠或石匠的精确工作，也可能指开辟直路。多数学者认为这是指正确地解释和传讲神的话，不歪曲、不拼凑。保罗没有说明具体的方法，但上下文是要避免「争辩言语」（14）与「世俗的虚谈」（16）。",
+        "en": "\"Rightly handling\" (orthotomeo) literally means \"cutting straight,\" perhaps the exact work of a carpenter or mason, or cutting a straight road. Most scholars take it as interpreting and preaching God's word correctly, without distortion or patchwork. Paul gives no method, but the context is avoiding \"quarreling about words\" (14) and \"irreverent babble\" (16)."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「复活的事已过」是什么意思？",
+        "en": "What does \"the resurrection has already happened\" mean?"
+      },
+      "answer": {
+        "zh": "许米乃和腓理徒可能教导复活已经是属灵的经历（如受洗、重生），而不是将来身体的复活。这类教导后来在某些诺斯底的思想里出现。保罗在哥林多前书 15 章强调身体的复活，这里则称这种教导「败坏好些人的信心」（18）。",
+        "en": "Hymenaeus and Philetus may have taught resurrection as a spiritual experience already enjoyed (baptism, new birth) rather than a future bodily one. Such ideas later appear in some Gnostic thought. Paul stresses bodily resurrection in 1 Corinthians 15, and here says this teaching \"upsets the faith of some\" (18)."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「大户人家的器皿」比喻什么？",
+        "en": "What do the vessels in a great house represent?"
+      },
+      "answer": {
+        "zh": "保罗说大户人家有金银器，也有木瓦器，有贵重的也有卑贱的（20）。「人若自洁，脱离卑贱的事，就必作贵重的器皿」（21）。学者对「大户人家」有不同读法：（1）指教会，里面有真信徒也有假信徒（19 节的背景）；（2）指世界。重点是：个人要自洁，才合乎主用。",
+        "en": "Paul says a great house has vessels of gold and silver and of wood and clay, some for honorable use, some for dishonorable (20). \"If anyone cleanses himself from what is dishonorable, he will be a vessel for honorable use\" (21). The \"great house\" is read as (1) the church, with true and false members (context of verse 19), or (2) the world. The point: personal cleansing makes one fit for the Master's use."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "传承",
+        "en": "Passing it on"
+      },
+      "note": {
+        "zh": "四代的传承。",
+        "en": "Four generations."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "三个比喻",
+        "en": "Three pictures"
+      },
+      "note": {
+        "zh": "精兵、运动员、农夫。",
+        "en": "Soldier, athlete, farmer."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "神的道不被捆绑",
+        "en": "God's word is not bound"
+      },
+      "note": {
+        "zh": "一首可信的话。",
+        "en": "A trustworthy saying."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "分解真理",
+        "en": "Handling truth"
+      },
+      "note": {
+        "zh": "避免争辩，竭力得蒙喜悦。",
+        "en": "Avoid quarrels; strive for approval."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "精兵",
+      "note": {
+        "zh": "「精兵」（stratiotes）是士兵。",
+        "en": "\"Soldier\" (stratiotes) is a soldier."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "比武",
+      "note": {
+        "zh": "「比武」（athleo）是参加竞技。",
+        "en": "\"Compete\" (athleo) is to take part in games."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "捆绑",
+      "note": {
+        "zh": "「捆绑」（deo）与保罗的锁链形成对比。",
+        "en": "\"Bound\" (deo) contrasts with Paul's chains."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "分解",
+      "note": {
+        "zh": "「分解」（orthotomeo）原意是直直地切开。",
+        "en": "\"Rightly handling\" (orthotomeo) literally means cutting straight."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "毒疮",
+      "note": {
+        "zh": "「毒疮」（gangraina）是坏疽，会扩散。",
+        "en": "\"Gangrene\" (gangraina) spreads."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你有没有一个可以把所学的传给他的人？今天想一个人，约他聊聊你正在学的一件信仰的事。",
+    "en": "Is there someone you can pass what you have learned to? Think of one person and plan to talk with them about something you are learning."
+  }
+}

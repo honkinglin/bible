@@ -1,0 +1,235 @@
+{
+  "bookId": "1timothy",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "提摩太前书 第 3 章：监督与执事",
+    "en": "1 Timothy 3: Overseers and Deacons"
+  },
+  "subtitle": {
+    "zh": "神的家就是永生神的教会，是真理的柱石和根基。",
+    "en": "The church of the living God is the pillar and foundation of the truth."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗说：「人若想要得监督的职分，就是羡慕善工」（1）。他列出监督的条件：无可指责，只作一个妇人的丈夫，有节制、自守、端正、乐意接待远人、善于教导，不因酒滋事，不打人，温和，不争竞，不贪财，好好管理自己的家，不是初入教的，在教外也有好名声（2–7）。执事也要端庄、不一口两舌、不贪不义之财、存清洁的良心，先受试验（8–10）。接着说到「女执事」或「他们的妻子」（11），执事也要只作一个妇人的丈夫（12）。保罗写这封信，是要使提摩太知道在神的家中当怎样行；这家是「真理的柱石和根基」（14–15）。最后一段是一首赞美诗：「神在肉身显现，被圣灵称义，被天使看见，被传于外邦，被世人信服，被接在荣耀里」（16）。",
+    "en": "Paul says, \"If anyone aspires to the office of overseer, he desires a noble task\" (1). He lists qualifications: above reproach, the husband of one wife, sober-minded, self-controlled, respectable, hospitable, able to teach; not a drunkard or violent but gentle, not quarrelsome, not a lover of money; managing his own household well; not a recent convert; well thought of by outsiders (2–7). Deacons likewise are to be dignified, not double-tongued, not greedy for dishonest gain, holding the mystery of the faith with a clear conscience, and tested first (8–10). Then \"the women\" (or \"their wives\") are to be dignified (11), and deacons the husband of one wife (12). Paul writes so Timothy may know how to behave in God's household, the church of the living God, \"a pillar and buttress of the truth\" (14–15). The chapter ends with a hymn: \"He was manifested in the flesh, vindicated by the Spirit, seen by angels, proclaimed among the nations, believed on in the world, taken up in glory\" (16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「只作一个妇人的丈夫」是什么意思？",
+        "en": "What does \"husband of one wife\" mean?"
+      },
+      "answer": {
+        "zh": "这句话（literally「一个妇人的男人」）有多种读法：（1）禁止一夫多妻；（2）禁止离婚后再婚；（3）禁止丧偶后再婚；（4）要求忠于配偶，无不忠行为（「一妻之夫」是指品行，而不是婚姻状况）；（5）有些人据此认为监督必须已婚。教会历史上各传统对此处理不同，也有人指出，这些条件的重点是品格，而不是死板的资格表。",
+        "en": "The phrase (literally \"one-woman man\") is read in several ways: (1) no polygamy; (2) no remarriage after divorce; (3) no remarriage after a spouse's death; (4) faithfulness to one's spouse, a matter of conduct rather than marital status; (5) some infer an overseer must be married. Church traditions have handled it differently, and some stress these are marks of character rather than a rigid checklist."
+      },
+      "relatedVerses": [
+        2,
+        12
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "监督、长老、执事有什么分别？",
+        "en": "How do overseers, elders and deacons differ?"
+      },
+      "answer": {
+        "zh": "「监督」（episkopos）与「长老」（presbyteros）在新约中常是指同一类职分（见提多书 1:5–7；使徒行传 20:17、28）。「执事」（diakonos）原意是「仆役」，是协助教会的职务（见使徒行传 6 章）。后来教会历史发展出监督（主教）高于长老的制度，各传统对此有不同的理解：有的认为这是新约原有的，有的认为是后来发展的。",
+        "en": "\"Overseer\" (episkopos) and \"elder\" (presbyteros) often refer to the same office in the New Testament (see Titus 1:5–7; Acts 20:17, 28). \"Deacon\" (diakonos) originally means \"servant,\" an assisting ministry (see Acts 6). Church history later developed bishops above presbyters, and traditions differ on whether this was original or a later development."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 11 节的「女执事」是谁？",
+        "en": "Who are \"the women\" of verse 11?"
+      },
+      "answer": {
+        "zh": "原文只说「女人」（gynaikas），可以指：（1）女执事（如罗马书 16:1 的非比）；（2）执事的妻子；（3）一般女信徒。和合本译作「女执事」，有些译本作「他们的妻子」。保罗在这里的重点是她们也要端庄、不说谗言、有节制、忠心。各传统对女性能否担任执事有不同的结论。",
+        "en": "The Greek says only \"women\" (gynaikas), which may mean: (1) women deacons (as Phoebe in Romans 16:1); (2) deacons' wives; (3) women in general. The Chinese Union Version has \"women deacons\"; some translations have \"their wives.\" Paul's point is that they too be dignified, not slanderers, sober, faithful. Traditions differ on whether women may serve as deacons."
+      },
+      "relatedVerses": [
+        8,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 16 节是一首早期的诗歌吗？",
+        "en": "Is verse 16 an early hymn?"
+      },
+      "answer": {
+        "zh": "多数学者认为这是一首早期的基督教诗歌或信条，由六个简短的句子组成，可能是两句一组。有一个经文的问题：和合本作「神在肉身显现」，有些古抄本读作「他」（hos）而不是「神」（theos），所以某些译本作「他在肉身显现」。无论哪种，句子的主题是基督，从道成肉身到升天得荣耀。",
+        "en": "Most scholars see an early Christian hymn or creed of six short lines, perhaps in pairs. There is a textual question: the Chinese Union Version has \"God was manifested in the flesh,\" but some early manuscripts read \"who\" (hos) rather than \"God\" (theos), so some translations have \"He was manifested.\" Either way the subject is Christ, from incarnation to ascension in glory."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "监督的品格",
+        "en": "Character of overseers"
+      },
+      "note": {
+        "zh": "重品格，也重家中的见证。",
+        "en": "Character and household witness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "执事的条件",
+        "en": "Deacons"
+      },
+      "note": {
+        "zh": "端庄、诚实、先受试验。",
+        "en": "Dignified, honest, tested first."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15
+      ],
+      "title": {
+        "zh": "神的家",
+        "en": "God's household"
+      },
+      "note": {
+        "zh": "教会是真理的柱石和根基。",
+        "en": "The church is the pillar and foundation of truth."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "敬虔的奥秘",
+        "en": "The mystery of godliness"
+      },
+      "note": {
+        "zh": "一首关于基督的早期诗歌。",
+        "en": "An early hymn about Christ."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "监督",
+      "note": {
+        "zh": "「监督」（episkopos）原意是看守、照管的人。",
+        "en": "\"Overseer\" (episkopos) is one who watches over."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "无可指责",
+      "note": {
+        "zh": "「无可指责」是指在公共生活中没有污点。",
+        "en": "\"Above reproach\" means no public stain."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "自高自大",
+      "note": {
+        "zh": "「自高自大」（typhoo）原意是被烟熏昏。",
+        "en": "\"Puffed up\" (typhoo) literally means clouded with smoke."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "执事",
+      "note": {
+        "zh": "「执事」（diakonos）原意是仆役。",
+        "en": "\"Deacon\" (diakonos) means servant."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "柱石",
+      "note": {
+        "zh": "「柱石」是支撑建筑的柱子。",
+        "en": "\"Pillar\" supports a building."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你认识的教会领袖，让你信服的是他的才干，还是他的品格？今天为一位领袖的家庭与品格祷告。",
+    "en": "For the leaders you know, is it their ability or their character that earns your trust? Pray today for the family and character of one leader."
+  }
+}

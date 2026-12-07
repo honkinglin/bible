@@ -1,0 +1,239 @@
+{
+  "bookId": "1timothy",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "提摩太前书 第 6 章：知足与美好的仗",
+    "en": "1 Timothy 6: Contentment and the Good Fight"
+  },
+  "subtitle": {
+    "zh": "敬虔加上知足的心便是大利了。",
+    "en": "Godliness with contentment is great gain."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗先对为奴的人说：要以主人配受恭敬，免得神的名和道理被人亵渎；主人若是信徒，不可因为是弟兄就轻看他（1–2）。他再回到假教师的问题：这些人自高自大，一无所知，专好争辩，生出嫉妒、纷争、毁谤，「以敬虔为得利的门路」（3–5）。「然而，敬虔加上知足的心便是大利了」；我们没有带什么到世上来，也不能带什么去，有衣有食，就当知足（6–8）。「贪财是万恶之根」，有人贪恋钱财，就被引诱离了真道（9–10）。提摩太是「属神的人」，要逃避这些事，追求公义、敬虔、信心、爱心、忍耐、温柔，为真道打那美好的仗，持定永生（11–12）。保罗以一首颂赞结束（13–16），再嘱咐那些富足的人不要自高，要在好事上富足，甘心施舍（17–19）。最后说：保守所托付你的，躲避「似是而非的学问」（20–21）。",
+    "en": "Paul first speaks to slaves: regard their masters as worthy of honor so God's name and the teaching may not be blasphemed; those with believing masters should not be disrespectful because they are brothers (1–2). He returns to false teachers: conceited, understanding nothing, with a morbid craving for controversy, producing envy, strife and slander, \"imagining that godliness is a means of gain\" (3–5). \"But godliness with contentment is great gain\"; we brought nothing into the world and cannot take anything out; with food and clothing we will be content (6–8). \"The love of money is a root of all kinds of evils,\" and some have wandered from the faith in their eagerness for it (9–10). Timothy, \"man of God,\" is to flee these things, pursue righteousness, godliness, faith, love, steadfastness and gentleness, fight the good fight, and take hold of eternal life (11–12). A doxology follows (13–16), then a charge to the rich not to be haughty but rich in good works and generous (17–19). Finally: guard what has been entrusted, avoiding \"what is falsely called knowledge\" (20–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "保罗为什么没有反对奴隶制度？",
+        "en": "Why does Paul not oppose slavery here?"
+      },
+      "answer": {
+        "zh": "这是一个沉重的问题。保罗在这里对奴隶与主人的指示，是在罗马社会已有奴隶制度的情况下，提出基督徒该怎样生活，目的是不使福音受到攻击（1）。他没有明确提出废除奴隶制度，但新约有些原则后来成为反对奴隶制度的根据，如「在基督里没有为奴的、自主的」（加拉太书 3:28），腓利门书中要腓利门以弟兄接待阿尼西母，提摩太前书 1:10 把拐带人口的人列入罪人名单。历史上奴隶制度的支持者也曾误用这类经文，这是应当警惕的。",
+        "en": "A weighty question. Paul instructs slaves and masters within a Roman society that already practiced slavery, aiming that the gospel not be attacked (1). He does not explicitly call for abolition, but New Testament principles later grounded opposition: \"there is neither slave nor free\" (Galatians 3:28), Philemon receiving Onesimus as a brother, and 1 Timothy 1:10 listing kidnappers among sinners. Supporters of slavery in history misused such texts, which is a caution."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「贪财是万恶之根」是说钱是恶的吗？",
+        "en": "Does \"love of money is the root of evil\" mean money is evil?"
+      },
+      "answer": {
+        "zh": "重点是「贪」，不是钱本身。「万恶之根」（原文没有定冠词，也可译作「各样恶事的一个根」）说明贪财是许多恶事的来源之一，并不是唯一的来源。保罗并没有说富足是罪；他在 17–19 节劝富人行善、慷慨。他的警告是：想要发财的人会陷在网罗里（9）。",
+        "en": "The point is love of money, not money itself. \"A root of all kinds of evils\" (the Greek has no definite article before \"root\") means it is one source of many evils, not the only one. Paul does not call wealth sin; verses 17–19 urge the rich to do good and be generous. His warning is that those who desire to be rich fall into a snare (9)."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misunderstanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「美好的见证」与「彼拉多」是什么意思？",
+        "en": "What are \"the good confession\" and Pilate?"
+      },
+      "answer": {
+        "zh": "第 12 节说提摩太「已经作了那美好的见证」，可能指他受洗或被按手时的公开认信。第 13 节说耶稣「在本丢·彼拉多面前作过那美好的见证」，指耶稣在受审时承认自己是王（约翰福音 18:36–37）。彼拉多的名字出现在早期信经里，说明基督的受难是历史上的事件。",
+        "en": "Verse 12 says Timothy made \"the good confession,\" probably a public confession at baptism or ordination. Verse 13 says Jesus made \"the good confession\" before Pontius Pilate, His trial confession of kingship (John 18:36–37). Pilate's name appearing in early creeds anchors Christ's passion as a historical event."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "富人应当怎样对待财富？",
+        "en": "How should the rich treat wealth?"
+      },
+      "answer": {
+        "zh": "保罗对富人的吩咐有四点：不要自高、不要倚靠无定的钱财、倚靠神、在好事上富足并甘心施舍（17–18）。他并不要求所有人变穷，而是要求他们把财富看作神所赐的恩惠（神「厚赐百物给我们享受」），并用来行善。「积成美好的根基」是说施舍是积蓄属天的财宝（比较马太福音 6:19–20）。",
+        "en": "Paul gives the rich four charges: do not be haughty, do not set hope on uncertain riches, set hope on God, and be rich in good works and generous (17–18). He does not require everyone to become poor, but to see wealth as God's gift (\"who richly provides us with everything to enjoy\") and use it for good. \"Storing up a good foundation\" means giving lays up heavenly treasure (compare Matthew 6:19–20)."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "以敬虔为得利",
+        "en": "Godliness as gain"
+      },
+      "note": {
+        "zh": "假教师把信仰当作生意。",
+        "en": "False teachers treat faith as business."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "知足",
+        "en": "Contentment"
+      },
+      "note": {
+        "zh": "有衣有食，就当知足。",
+        "en": "With food and clothing, be content."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "属神的人",
+        "en": "Man of God"
+      },
+      "note": {
+        "zh": "逃避、追求、打仗、持定。",
+        "en": "Flee, pursue, fight, take hold."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "万王之王与富人的责任",
+        "en": "King of kings and the rich"
+      },
+      "note": {
+        "zh": "颂赞之后嘱咐富足的人。",
+        "en": "A doxology, then a charge to the rich."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "得利的门路",
+      "note": {
+        "zh": "「得利的门路」（porismos）指赚钱的手段。",
+        "en": "\"Means of gain\" (porismos) is a way to make money."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "知足",
+      "note": {
+        "zh": "「知足」（autarkeia）是自给自足、内心满足。",
+        "en": "\"Contentment\" (autarkeia) is self-sufficiency, inner satisfaction."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "万恶之根",
+      "note": {
+        "zh": "原文没有定冠词，可译作「各样恶事的一个根」。",
+        "en": "The Greek has no article: \"a root of all kinds of evils.\""
+      }
+    },
+    {
+      "verse": 12,
+      "word": "打那美好的仗",
+      "note": {
+        "zh": "「仗」（agon）是竞赛、斗争。",
+        "en": "\"Fight\" (agon) is contest or struggle."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "托付",
+      "note": {
+        "zh": "「所托付的」（parathēkē）是存放的东西，指福音的教导。",
+        "en": "\"What has been entrusted\" (parathēkē) is a deposit, the gospel teaching."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你的「够了」在哪里？今天写下一件你已拥有、本来已经足够的东西，为它感谢神，并问问自己有没有可以施舍的部分。",
+    "en": "Where is your \"enough\"? Write down one thing you already have that is sufficient, thank God for it, and ask whether part of it can be given away."
+  }
+}
