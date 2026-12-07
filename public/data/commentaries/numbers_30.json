@@ -1,0 +1,263 @@
+{
+  "bookId": "numbers",
+  "chapter": 30,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 30 章：许愿的条例",
+    "en": "Numbers 30: The Law of Vows"
+  },
+  "subtitle": {
+    "zh": "人若向耶和华许愿或起誓……就不可食言。",
+    "en": "If a man vows a vow to the LORD… he shall not break his word."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章讲许愿与起誓。总原则：人若向耶和华许愿或起誓，「就不可食言，必要按口中所出的一切话行」（1–2）。接着讲几类女子的愿：年幼还在父家的女子，若父亲听见却默然不言，愿就为定；若不应承，就不为定，神也必赦免她（3–5）。出嫁的妇人，丈夫听见默然就为定，丈夫当天不应承，就废了她的愿（6–8）。寡妇或被休的妇人，所许的愿都要为定（9）。已嫁妇人的愿，丈夫可以坚定，也可以废去；若他听见后才废，就要担当她的罪孽（10–15）。",
+    "en": "The chapter concerns vows and oaths. The general rule: when a man vows or swears to the LORD, \"he shall not break his word; he shall do according to all that proceeds out of his mouth\" (1–2). Then vows by women: a young woman in her father's house, if her father hears and says nothing, her vows stand; if he forbids, they do not stand and the LORD forgives her (3–5). A married woman's vow stands if her husband hears and says nothing; if he forbids on the day he hears, her vow is void (6–8). A widow's or divorced woman's vows stand (9). A wife's vows the husband may confirm or annul; if he annuls after hearing, he bears her guilt (10–15)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么父亲和丈夫可以废去女子的愿？",
+        "en": "Why may a father or husband annul a woman's vow?"
+      },
+      "answer": {
+        "zh": "这一章反映古代家庭里父亲与丈夫对家庭经济与责任的权柄：女子的愿可能牵涉到家产或家庭义务。学者对这条规定有不同的评价：有人认为它是对女子的保护（使她不致因冒失的愿而陷入困境，神也赦免她），有人认为它显示了古代的男权结构。注意：寡妇与被休的妇人没有这个限制（9 节），她们的愿完全为定。读者应把它放在古代近东的背景里理解，不是把它当作对所有时代的家庭模式。",
+        "en": "This chapter reflects the father's and husband's authority over household finances and obligations in the ancient family: a woman's vow might affect property or duties. Scholars evaluate it differently: protection, so that a rash vow does not trap her and God forgives her, or evidence of ancient patriarchal structure. Note widows and divorced women have no such limit (9); their vows fully stand. Read it in its ancient Near Eastern setting, not as a template for all times."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「不可食言」有多严格？",
+        "en": "How strict is \"do not break his word\"?"
+      },
+      "answer": {
+        "zh": "2 节对男子没有例外，必须按口中所说的行。传道书 5:4–5 说「你向神许愿，偿还不可迟延……不许愿强如许愿不还」。申命记 23:21–23 同样。信守承诺是品格与敬畏神的表现。",
+        "en": "Verse 2 gives men no exceptions: they must do what proceeds from their mouth. Ecclesiastes 5:4–5 says do not delay paying a vow, and better not to vow than to vow and not pay. Deuteronomy 23:21–23 agrees. Keeping promises reflects character and fear of God."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣怎样谈许愿与起誓？",
+        "en": "What does Jesus say about vows and oaths?"
+      },
+      "answer": {
+        "zh": "马太福音 5:33–37 耶稣说：「什么誓都不可起……你们的话，是，就说是；不是，就说不是」。这并不是否定这条律法，而是指向它的核心：言语应当诚实，不需要用誓言来保证。雅各书 5:12 也有类似。耶稣谴责法利赛人用誓言的漏洞逃避责任（马太福音 23:16–22）。",
+        "en": "In Matthew 5:33–37 Jesus says, \"Do not take an oath at all… Let your word be 'Yes' or 'No.'\" It does not deny this law but points to its core: speech should be honest without needing oaths. James 5:12 is similar. Jesus condemns Pharisees using oath loopholes to avoid obligations (Matthew 23:16–22)."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「神也必赦免她」是什么意思？",
+        "en": "What does \"the LORD will forgive her\" mean?"
+      },
+      "answer": {
+        "zh": "5、8、12 节说，若父亲或丈夫废了她的愿，「耶和华也必赦免她」，也就是她没有因未能履行而有罪。这一点显示神的体恤：并不是女子随意违约，而是在家庭权柄下无法实现。",
+        "en": "In 5, 8, 12, if father or husband annuls her vow, \"the LORD will forgive her,\" meaning she is not guilty for not fulfilling it. It shows God's care: she did not break faith at will but was unable under household authority."
+      },
+      "relatedVerses": [
+        5,
+        8,
+        12
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「担当她的罪孽」是什么意思？",
+        "en": "What does \"bear her iniquity\" mean?"
+      },
+      "answer": {
+        "zh": "15 节说，若丈夫听见后才废去，他「要担当妇人的罪孽」，因为那时愿已经成立。这是对丈夫权柄的限制：他不能在拖延之后再随意废去，否则要负责任。",
+        "en": "Verse 15 says if the husband annuls after hearing and delaying, he \"bears her iniquity,\" since the vow had been confirmed. It limits his authority: he cannot annul later at will without responsibility."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "总原则",
+        "en": "The general rule"
+      },
+      "note": {
+        "zh": "不可食言。",
+        "en": "Do not break your word."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "年幼女子的愿",
+        "en": "A young woman's vow"
+      },
+      "note": {
+        "zh": "父亲默然则为定。",
+        "en": "Stands if father is silent."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "出嫁的妇人与寡妇",
+        "en": "Married women and widows"
+      },
+      "note": {
+        "zh": "丈夫可废；寡妇为定。",
+        "en": "Husband may annul; widows' vows stand."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "迟延的后果",
+        "en": "The cost of delay"
+      },
+      "note": {
+        "zh": "担当她的罪孽。",
+        "en": "Bears her iniquity."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "许愿",
+      "note": {
+        "zh": "「许愿」（neder）是向神的承诺。",
+        "en": "\"Vow\" (neder) is a promise to God."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "食言",
+      "note": {
+        "zh": "「食言」（chalal）原意是亵渎、毁坏。",
+        "en": "\"Break\" (chalal) means to profane."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "默默不言",
+      "note": {
+        "zh": "「默默不言」（hecherish）是沉默同意。",
+        "en": "\"Remain silent\" (hecherish) is silent consent."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "废",
+      "note": {
+        "zh": "「废」（hefer）是取消。",
+        "en": "\"Annul\" (hefer) is to cancel."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "罪孽",
+      "note": {
+        "zh": "「担当罪孽」是承担责任。",
+        "en": "\"Bear iniquity\" is to take responsibility."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你对别人、对神，有没有一个还没兑现的话？今天选一件，立刻去兑现，或坦白说明。",
+    "en": "Is there something you promised others or God that is not yet fulfilled? Pick one today and fulfill it, or plainly explain."
+  }
+}

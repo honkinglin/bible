@@ -1,0 +1,279 @@
+{
+  "bookId": "numbers",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 26 章：第二次数点",
+    "en": "Numbers 26: The Second Census"
+  },
+  "subtitle": {
+    "zh": "被数的人中，没有一个是……从前在西奈的旷野所数的。",
+    "en": "Among these there was not one of those listed by Moses and Aaron in the wilderness of Sinai."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "瘟疫之后，神吩咐摩西和以利亚撒再次数点二十岁以上能打仗的人（1–4）。各支派的数目列出：吕便四万三千七百三十（7）、西缅二万二千二百（14）、迦得四万零五百（18）、犹大七万六千五百（22）、以萨迦六万四千三百（25）、西布伦六万零五百（27）、玛拿西五万二千七百（34）、以法莲三万二千五百（37）、便雅悯四万五千六百（41）、但六万四千四百（43）、亚设五万三千四百（47）、拿弗他利四万五千四百（50）；总数是六十万零一千七百三十名（51）。其间提到大坍、亚比兰随可拉死了，「然而可拉的众子没有死亡」（9–11），又提到西罗非哈只有女儿（33）。神吩咐按人数多寡、拈阄分地（52–56）。利未人数得二万三千（57–62）。「被数的人中，没有一个是……从前在西奈的旷野所数的」，除了迦勒和约书亚（63–65）。",
+    "en": "After the plague God has Moses and Eleazar number again those twenty and older able to fight (1–4). The tribes: Reuben 43,730 (7), Simeon 22,200 (14), Gad 40,500 (18), Judah 76,500 (22), Issachar 64,300 (25), Zebulun 60,500 (27), Manasseh 52,700 (34), Ephraim 32,500 (37), Benjamin 45,600 (41), Dan 64,400 (43), Asher 53,400 (47), Naphtali 45,400 (50); total 601,730 (51). Along the way: Dathan and Abiram died with Korah, \"but the sons of Korah did not die\" (9–11), and Zelophehad had only daughters (33). God says to divide the land by lot according to numbers (52–56). The Levites number 23,000 (57–62). Of those numbered, no one was among those counted at Sinai except Caleb and Joshua (63–65)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第二次数点为什么？",
+        "en": "Why a second census?"
+      },
+      "answer": {
+        "zh": "2 节与 1 章一样是为了军队的预备，但这次是在摩押平原，新一代人已长大，将要进入应许地。4 节「是照耶和华吩咐出埃及地的摩西和以色列人的话」，把这次与出埃及的一代连在一起。总数与第一次（603,550）相差不大（601,730），表示虽然一代人死在旷野，神的应许仍在，新一代人数相当。",
+        "en": "As in ch. 1, the purpose is military preparation, but now on the plains of Moab with a new generation about to enter the land. The total (601,730) is close to the first (603,550), showing though a generation died in the wilderness God's promise stands and the new generation is similar in number."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        51
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "哪些支派增加，哪些减少？",
+        "en": "Which tribes grew and which shrank?"
+      },
+      "answer": {
+        "zh": "与 1 章相比：西缅从 59,300 减到 22,200（可能与 25 章的事有关，因为被杀的心利是西缅族首领），玛拿西从 32,200 增到 52,700，以法莲从 40,500 减到 32,500，便雅悯从 35,400 增到 45,600。学者对这些变化的原因没有确定的解释，有人把西缅的减少与毗珥事件联系起来，是推测。",
+        "en": "Compared with ch. 1: Simeon dropped from 59,300 to 22,200 (perhaps related to ch. 25, since Zimri was a Simeonite chief), Manasseh rose from 32,200 to 52,700, Ephraim fell from 40,500 to 32,500, Benjamin rose from 35,400 to 45,600. Scholars have no firm explanation; linking Simeon's drop to Peor is a conjecture."
+      },
+      "relatedVerses": [
+        7,
+        14,
+        18,
+        22,
+        25,
+        27,
+        34,
+        37,
+        41,
+        43,
+        47,
+        50
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么提到可拉的儿子没有死？",
+        "en": "Why mention that Korah's sons did not die?"
+      },
+      "answer": {
+        "zh": "11 节一句话：「然而可拉的众子没有死亡」。后来可拉的子孙在诗篇里成为敬拜的诗班（诗篇 42、44–49、84、85、87、88 的标题），并在历代志上 6、9 章有记载。这句话显示神的审判之中也有保存。",
+        "en": "One line in 11: \"But the sons of Korah did not die.\" Later Korah's descendants become worship singers (titles of Psalms 42, 44–49, 84, 85, 87, 88) and appear in 1 Chronicles 6 and 9. It shows preservation within judgment."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么要「拈阄」分地？",
+        "en": "Why divide by lot?"
+      },
+      "answer": {
+        "zh": "52–56 节土地按支派的人数多少分配，但具体位置要拈阄，由神决定。这一方面兼顾公平（人多的分多），另一方面避免人的偏袒与争竞。箴言 16:33 说「签放在怀里，定事由耶和华」。",
+        "en": "Verses 52–56 divide the land by tribe size but locations by lot, God's decision. It balances fairness (larger tribes receive more) and avoids favoritism and rivalry. Proverbs 16:33 says \"the lot is cast into the lap, but its every decision is from the LORD.\""
+      },
+      "relatedVerses": [
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「没有一个是从前所数的」说明了什么？",
+        "en": "What does \"not one of those numbered earlier\" show?"
+      },
+      "answer": {
+        "zh": "63–65 节总结：被数的人中，除了迦勒和约书亚，没有一个是在西奈数过的。这呼应 14:29–30 的宣判，是神的话一字不差地应验。同时，西罗非哈的女儿（33 节）与利未人的家谱（57–62）为下一章铺垫。",
+        "en": "Verses 63–65 sum up: apart from Caleb and Joshua, none counted was counted at Sinai. It matches the sentence of 14:29–30, God's word fulfilled exactly. The Zelophehad daughters (33) and Levite genealogy (57–62) prepare the next chapter."
+      },
+      "relatedVerses": [
+        63,
+        64,
+        65
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "瘟疫之后再数点",
+        "en": "Numbering after the plague"
+      },
+      "note": {
+        "zh": "新一代人的数点。",
+        "en": "The new generation counted."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "吕便与可拉的儿子",
+        "en": "Reuben and Korah's sons"
+      },
+      "note": {
+        "zh": "可拉的众子没有死亡。",
+        "en": "Korah's sons did not die."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "title": {
+        "zh": "总数与分地",
+        "en": "Total and the land"
+      },
+      "note": {
+        "zh": "按人数、拈阄。",
+        "en": "By numbers and lot."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "title": {
+        "zh": "利未人与旧一代的终结",
+        "en": "The Levites; the old generation gone"
+      },
+      "note": {
+        "zh": "惟有迦勒和约书亚。",
+        "en": "Only Caleb and Joshua."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "计算总数",
+      "note": {
+        "zh": "「计算总数」是再次数点。",
+        "en": "\"Take a census\" is a second counting."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "可拉的众子",
+      "note": {
+        "zh": "「可拉的众子」后来成为诗班。",
+        "en": "\"Sons of Korah\" later become a choir."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "西罗非哈",
+      "note": {
+        "zh": "「西罗非哈」只有女儿。",
+        "en": "\"Zelophehad\" had only daughters."
+      }
+    },
+    {
+      "verse": 55,
+      "word": "拈阄",
+      "note": {
+        "zh": "「拈阄」（goral）是抽签。",
+        "en": "\"Lot\" (goral) is drawing lots."
+      }
+    },
+    {
+      "verse": 65,
+      "word": "存留",
+      "note": {
+        "zh": "「存留」说明神的话全然应验。",
+        "en": "\"Left\" shows God's word fulfilled completely."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：一代人过去，神的计划仍在继续。你准备把信仰传给下一代吗？今天为一个年轻的人祷告。",
+    "en": "A generation passed, yet God's plan continues. Are you preparing to pass faith on? Pray today for a young person."
+  }
+}

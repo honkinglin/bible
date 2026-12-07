@@ -1,0 +1,271 @@
+{
+  "bookId": "numbers",
+  "chapter": 27,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 27 章：西罗非哈的女儿与约书亚接任",
+    "en": "Numbers 27: Zelophehad's Daughters and Joshua's Succession"
+  },
+  "subtitle": {
+    "zh": "西罗非哈的女儿说得有理。",
+    "en": "The daughters of Zelophehad are right."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "玛拿西支派的西罗非哈有五个女儿，他死在旷野，没有儿子。她们来到会幕门口，向摩西、以利亚撒和众首领陈情：「为什么因我们的父亲没有儿子就把他的名从他族中除掉呢？求你们……分给我们产业」（1–4）。摩西将案件呈到神面前，神说：「西罗非哈的女儿说得有理」，并立下继承条例：无子则传女，无女则传兄弟，以此类推（5–11）。然后神对摩西说：你可以上亚巴琳山观看那地，但你要归到列祖那里，像亚伦一样，因为你在米利巴没有尊我为圣（12–14）。摩西为会众求一位牧人，神指定约书亚，吩咐摩西按手在他头上，将尊荣分给他几分（15–23）。",
+    "en": "Zelophehad of Manasseh had five daughters and no sons. They stand at the tent's door before Moses, Eleazar and the leaders: \"Why should the name of our father be taken away from his clan because he had no son? Give to us a possession\" (1–4). Moses brings the case before the LORD, who says, \"The daughters of Zelophehad are right,\" and sets the law of inheritance: to daughters if no son, then brothers, and so on (5–11). Then God tells Moses to go up Mount Abarim and see the land but he will be gathered to his people like Aaron, because at Meribah he did not uphold God as holy (12–14). Moses asks for a shepherd for the congregation, and God appoints Joshua, telling Moses to lay hands on him and give him some of his authority (15–23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这个案例为什么重要？",
+        "en": "Why is this case important?"
+      },
+      "answer": {
+        "zh": "这是圣经中妇女直接向领袖提出法律诉求、且得到神认可的少有例子。「说得有理」（7 节）显示神的律法能被修正以顾及公义：原来的规定（继承只传给儿子）没有考虑到只有女儿的情形。这五位女儿（玛拉、挪阿、曷拉、密迦、得撒）的名字被记下，在 36 章与约书亚记 17:3–6 也有后续。",
+        "en": "A rare Scripture example of women bringing a legal claim to leaders and God endorsing it. \"Are right\" (7) shows God's law can be clarified to serve justice: the original rule (inheritance to sons) did not address daughters only. The five daughters' names are recorded, with follow-ups in ch. 36 and Joshua 17:3–6."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "她们说父亲「在自己罪中死的」是什么意思？",
+        "en": "What does \"died for his own sin\" mean?"
+      },
+      "answer": {
+        "zh": "3 节说她们的父亲「不与可拉同党聚集攻击耶和华，是在自己罪中死的」。意思是他死不是因为参与可拉的叛乱（这样他会被取消产业），而是因旷野一代的普遍罪。这是为了说明他的名字不应因叛乱被除去。",
+        "en": "Verse 3 says their father \"did not join Korah's company but died for his own sin.\" He did not die as a participant in the rebellion (which would forfeit inheritance) but in the general judgment on the wilderness generation. They argue his name should not be erased as a rebel's would."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "摩西为什么不能进应许地？",
+        "en": "Why can't Moses enter?"
+      },
+      "answer": {
+        "zh": "12–14 节再次重申，摩西与亚伦在米利巴没有尊神为圣（20:12），所以只能在山上观看。摩西的反应不是抗辩，而是立刻为百姓求一位继任者（15–17）。申命记 3:23–27；34:1–4 记载他后来在尼波山上看到那地。",
+        "en": "Verses 12–14 restate that Moses and Aaron did not uphold God as holy at Meribah (20:12) and so only view the land. Moses does not protest but immediately asks for a successor (15–17). Deuteronomy 3:23–27 and 34:1–4 record his later view from Nebo."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "约书亚「心中有圣灵」是什么意思？",
+        "en": "What does \"in whom is the Spirit\" mean?"
+      },
+      "answer": {
+        "zh": "18 节神说约书亚是「心中有灵」的人（和合本加了「圣」字）。他在 11:28 是摩西的帮手，13–14 章与迦勒一同相信神的应许。「按手」（18、23）是任命与权柄的交接，申命记 34:9 说约书亚「被智慧的灵充满」。",
+        "en": "Verse 18 calls Joshua a man \"in whom is the Spirit\" (the CUV adds \"holy\"). He served as Moses' assistant (11:28) and with Caleb believed God's promise in chs. 13–14. Laying on hands (18, 23) transfers appointment and authority; Deuteronomy 34:9 says Joshua was \"full of the spirit of wisdom.\""
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「如同没有牧人的羊群」后来怎样引用？",
+        "en": "How is \"sheep without a shepherd\" used later?"
+      },
+      "answer": {
+        "zh": "17 节摩西求立一位领袖，「免得耶和华的会众如同没有牧人的羊群一般」。马可福音 6:34 说耶稣看见许多人，就怜悯他们，「因他们如同羊没有牧人」。耶稣的名字与约书亚相同（见 13 章），所以有学者把约书亚的接任与耶稣联系，这是后来的联想。",
+        "en": "In 17 Moses asks for a leader \"that the congregation may not be as sheep that have no shepherd.\" Mark 6:34 says Jesus had compassion on the crowd \"because they were like sheep without a shepherd.\" Jesus shares Joshua's name (see ch. 13), so some link Joshua's succession with Jesus, a later association."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "女儿们的陈情",
+        "en": "The daughters' petition"
+      },
+      "note": {
+        "zh": "不要把父亲的名除掉。",
+        "en": "Do not erase our father's name."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "神的回答",
+        "en": "God's answer"
+      },
+      "note": {
+        "zh": "她们说得有理。",
+        "en": "They are right."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "摩西只能观看",
+        "en": "Moses may only see"
+      },
+      "note": {
+        "zh": "因米利巴的事。",
+        "en": "Because of Meribah."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "约书亚接任",
+        "en": "Joshua succeeds"
+      },
+      "note": {
+        "zh": "按手，分给尊荣。",
+        "en": "Hands laid; authority shared."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "西罗非哈",
+      "note": {
+        "zh": "「西罗非哈」只有女儿。",
+        "en": "\"Zelophehad\" had only daughters."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "产业",
+      "note": {
+        "zh": "「产业」（achuzzah）是承受的土地。",
+        "en": "\"Possession\" (achuzzah) is inherited land."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "有理",
+      "note": {
+        "zh": "「说得有理」（ken dovrot）是说得正确。",
+        "en": "\"Right\" (ken dovrot) is speak rightly."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "万人之灵",
+      "note": {
+        "zh": "「万人之灵的神」指神是一切生命之源。",
+        "en": "\"God of the spirits of all flesh\" is source of all life."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "按手",
+      "note": {
+        "zh": "「按手」是任命与交接。",
+        "en": "\"Lay hands\" is appointment and transfer."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你有没有勇气为不公平的事站出来陈情？今天为一件你看到的不公，用适当的方式说话。",
+    "en": "Do you have courage to speak up for what is unjust? Speak appropriately today about one injustice you see."
+  }
+}

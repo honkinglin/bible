@@ -1,0 +1,271 @@
+{
+  "bookId": "numbers",
+  "chapter": 23,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 23 章：巴兰的头两首诗歌",
+    "en": "Numbers 23: Balaam's First Two Oracles"
+  },
+  "subtitle": {
+    "zh": "神没有咒诅的，我焉能咒诅？",
+    "en": "How can I curse whom God has not cursed?"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "巴兰要巴勒筑七座坛，各献一只公牛、一只公羊，然后上到高处求神（1–6）。他题起诗歌：「神没有咒诅的，我焉能咒诅？耶和华没有怒骂的，我焉能怒骂？」又说以色列是「独居的民，不列在万民中」，并愿「如义人之死而死」（7–10）。巴勒生气，领他到琐腓田的毗斯迦山顶，再筑七座坛（11–14）。第二首诗：「神非人，必不致说谎，也非人子，必不致后悔……我奉命祝福；神也曾赐福，此事我不能翻转」（15–24），又说「断没有法术可以害雅各」，「神为他行了何等的大事」。巴勒说：「你一点不要咒诅他们，也不要为他们祝福。」他再领他到毗珥山顶（25–30）。",
+    "en": "Balaam has Balak build seven altars with a bull and ram each, then goes to a bare height to meet God (1–6). His first oracle: \"How can I curse whom God has not cursed? How can I denounce whom the LORD has not denounced?\" Israel is \"a people dwelling alone, and not reckoning itself among the nations,\" and he wishes \"let me die the death of the upright\" (7–10). Angry, Balak takes him to the field of Zophim on Pisgah and seven more altars (11–14). The second oracle: \"God is not man, that he should lie, or a son of man, that he should change his mind… I received a command to bless; he has blessed, and I cannot revoke it\" (15–24), and \"there is no enchantment against Jacob, no divination against Israel; what God has wrought!\" Balak says, \"Do not curse them at all, and do not bless them at all.\" He takes him to the top of Peor (25–30)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「神非人，必不致后悔」与神的「后悔」矛盾吗？",
+        "en": "Does \"God is not man that he should change his mind\" conflict with God relenting?"
+      },
+      "answer": {
+        "zh": "19 节说神不后悔（nacham）。但圣经别处说神「后悔」（创 6:6；出 32:14；约拿书 3:10）。学者通常这样解释：这里的「后悔」指收回自己的应许或言语（撒母耳记上 15:29 同样说神不后悔，却在 15:11 说神后悔立扫罗为王）。神的话在承诺上不变，但他对人的回应有真实的反应。这里的重点是：神已经赐福以色列，没有人能翻转。",
+        "en": "Verse 19 says God does not change His mind (nacham). Yet elsewhere God \"relents\" (Genesis 6:6; Exodus 32:14; Jonah 3:10). Scholars usually explain that here it means going back on His promised word (1 Samuel 15:29 says God does not relent, yet 15:11 says He regretted making Saul king). God is steadfast in His promises while genuinely responsive to people. The point here: God has blessed Israel and no one can reverse it."
+      },
+      "relatedVerses": [
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「独居的民，不列在万民中」是什么意思？",
+        "en": "What does \"dwelling alone\" mean?"
+      },
+      "answer": {
+        "zh": "9 节说以色列是独居的民，「不列在万民中」。这是神使以色列与列国分别的结果（出 33:16；利 20:26）。可能带有双重意思：他们是蒙拣选的，也是孤独的。后来的历史里，这句话常被用来描述犹太民族的独特处境。",
+        "en": "Verse 9 says Israel is a people \"dwelling alone,\" not reckoned among the nations, the result of God's setting them apart (Exodus 33:16; Leviticus 20:26). It may have double sense: chosen and solitary. Later history often applies it to the Jewish people's unique position."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "巴兰「愿如义人之死而死」是真心吗？",
+        "en": "Is Balaam's wish to die like the upright sincere?"
+      },
+      "answer": {
+        "zh": "10 节这句话流露出巴兰对以色列的羡慕，但他后来的行为（31:16 说他向巴勒献计，使以色列人在毗珥犯罪；启示录 2:14）与这个愿望不符。学者认为他是被神的灵感动而说话，他自己的心并没有改变。有些学者看到的是：说出真理的人，不一定自己活在真理里。",
+        "en": "Verse 10 shows Balaam's admiration, yet his later conduct (31:16 says he advised Balak and Israel sinned at Peor; Revelation 2:14) contradicts the wish. Scholars see him as speaking under God's Spirit while his heart is unchanged. One may speak truth without living it."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么巴勒还要换地方再咒？",
+        "en": "Why does Balak keep changing places?"
+      },
+      "answer": {
+        "zh": "13、27 节巴勒认为换一个看不到整个营地的地方，或「或者神喜欢你在那里」，咒诅就可能有效。这显示他把神当作可被操纵的力量，以为换地方、加祭物就能改变神的心。神却一次又一次说同样的话。",
+        "en": "In 13 and 27 Balak thinks a different vantage or \"perhaps God will be pleased\" might make the curse work. He treats God as a power to manipulate, thinking location and offerings might change His mind. God says the same thing again and again."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "诗里的「狮子」形象是什么意思？",
+        "en": "What does the lion imagery mean?"
+      },
+      "answer": {
+        "zh": "24 节以色列「仿佛母狮，挺身，好像公狮」，表示强大与得胜。这个形象与创世记 49:9 雅各对犹大的祝福相呼应，也在民数记 24:9 再出现。",
+        "en": "In 24 Israel rises \"like a lioness… like a lion,\" strength and victory. It echoes Jacob's blessing of Judah (Genesis 49:9) and reappears in Numbers 24:9."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "七座坛",
+        "en": "Seven altars"
+      },
+      "note": {
+        "zh": "巴兰求问神。",
+        "en": "Balaam seeks God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "第一首诗",
+        "en": "First oracle"
+      },
+      "note": {
+        "zh": "神没有咒诅的，我焉能咒诅。",
+        "en": "Whom God has not cursed."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "第二首诗",
+        "en": "Second oracle"
+      },
+      "note": {
+        "zh": "神非人，必不致说谎。",
+        "en": "God is not man that he should lie."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "title": {
+        "zh": "狮子与再换地方",
+        "en": "Lion and a new place"
+      },
+      "note": {
+        "zh": "没有法术可以害雅各。",
+        "en": "No enchantment against Jacob."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "七座坛",
+      "note": {
+        "zh": "「七」是完全之数。",
+        "en": "\"Seven\" is the number of completeness."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "咒诅",
+      "note": {
+        "zh": "「咒诅」（qavav）是诅咒。",
+        "en": "\"Curse\" (qavav) is to execrate."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "独居",
+      "note": {
+        "zh": "「独居」（badad）是分别居住。",
+        "en": "\"Dwell alone\" (badad) is to live apart."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "后悔",
+      "note": {
+        "zh": "「后悔」（nacham）是改变心意。",
+        "en": "\"Change his mind\" (nacham) is to relent."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "法术",
+      "note": {
+        "zh": "「法术」（nachash）是占卜、咒术。",
+        "en": "\"Enchantment\" (nachash) is divination."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：神的祝福，没有人能翻转。你有没有被别人的话「咒」住？今天对自己说一句神对你的话。",
+    "en": "No one can reverse God's blessing. Have you been held by someone's words? Say to yourself one thing God says about you."
+  }
+}

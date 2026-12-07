@@ -1,0 +1,265 @@
+{
+  "bookId": "numbers",
+  "chapter": 29,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 29 章：七月的节期之祭",
+    "en": "Numbers 29: The Offerings of the Seventh Month"
+  },
+  "subtitle": {
+    "zh": "这些祭要在你们的节期献给耶和华。",
+    "en": "These you shall offer to the LORD at your appointed feasts."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章列出七月的节期之祭。七月初一吹角日，献一只公牛犊、一只公绵羊、七只羊羔作燔祭，另加一只公山羊作赎罪祭（1–6）。七月初十赎罪日，要刻苦己心，什么工都不可做，献同样数目的祭（7–11）。七月十五日起是住棚节，要守七日，每日所献的公牛逐日递减：第一日十三只，然后十二、十一、十、九、八、七只，每日都有两只公羊、十四只羊羔和一只公山羊（12–34）。第八日是严肃会，献一只公牛、一只公羊、七只羊羔和公山羊（35–38）。最后摩西把这些话告诉百姓（39–40）。",
+    "en": "The chapter lists the seventh month's offerings. On the first day, the day of trumpets, a bull, a ram, seven lambs as burnt offerings and a goat as a sin offering (1–6). On the tenth, the Day of Atonement, afflicting oneself and no work, the same offerings (7–11). From the fifteenth is the Feast of Booths, seven days, the bulls decreasing each day: thirteen on the first, then twelve, eleven, ten, nine, eight, seven, with two rams, fourteen lambs and a goat each day (12–34). The eighth day is a solemn assembly with one bull, one ram, seven lambs and a goat (35–38). Moses tells the people all this (39–40)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "住棚节的公牛为什么逐日递减？",
+        "en": "Why do the bulls decrease each day?"
+      },
+      "answer": {
+        "zh": "13+12+11+10+9+8+7 = 70 只。学者对递减的意义没有定论：有人认为是表示节期逐渐接近结束；有人（据拉比传统，我凭记忆写）把七十只与世界七十个国家联系起来，表示为万国献祭；也有人认为只是仪式性的安排。经文本身没有解释。",
+        "en": "13+12+11+10+9+8+7 = 70 bulls. Scholars have no consensus on the decrease's meaning: the festival winding down; or (in rabbinic tradition, from memory) the seventy bulls corresponding to seventy nations, offering for all peoples; or simply a ritual arrangement. The text does not explain."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        17,
+        20,
+        23,
+        26,
+        29,
+        32
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "七月为什么特别重要？",
+        "en": "Why is the seventh month special?"
+      },
+      "answer": {
+        "zh": "七月有吹角日、赎罪日和住棚节，是一年中最重要的节期月份。七是完全之数，七月从悔改与洁净（赎罪日）到欢庆（住棚节）。这一章把利未记 23 章的节期（吹角、赎罪、住棚）与具体的祭物配合。",
+        "en": "The seventh month contains Trumpets, Atonement and Booths, the year's most important festival month. Seven is the number of completeness, moving from repentance and cleansing (Atonement) to celebration (Booths). This chapter pairs Leviticus 23's feasts with specific offerings."
+      },
+      "relatedVerses": [
+        1,
+        7,
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第八日有什么特别？",
+        "en": "What is special about the eighth day?"
+      },
+      "answer": {
+        "zh": "35 节住棚节之后的第八日是「严肃会」，祭物少了（一只公牛），表示一个结束的聚会。约翰福音 7:37 说耶稣在节期「最大之日」站着喊，有学者认为指这一日。",
+        "en": "On the eighth day after Booths (35) is a solemn assembly with fewer offerings (one bull), a concluding gathering. John 7:37 says Jesus stood and cried out \"on the last day of the feast, the great day,\" which some scholars take to mean this day."
+      },
+      "relatedVerses": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么这些与前一章的清单重复？",
+        "en": "Why repeat the previous list?"
+      },
+      "answer": {
+        "zh": "28–29 章合起来，是全年日程的完整列表：每日、每周、每月、每年节期。这是对下一代的整体教导。这也说明敬拜要有规律，并且要有节制，不是随意。",
+        "en": "Chapters 28–29 together give the full calendar: daily, weekly, monthly and yearly feasts. It is comprehensive teaching for the next generation, showing worship is regular and ordered, not casual."
+      },
+      "relatedVerses": [
+        39,
+        40
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "吹角日",
+        "en": "The day of trumpets"
+      },
+      "note": {
+        "zh": "七月初一。",
+        "en": "First of the seventh month."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "赎罪日",
+        "en": "The Day of Atonement"
+      },
+      "note": {
+        "zh": "刻苦己心。",
+        "en": "Afflicting oneself."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "title": {
+        "zh": "住棚节七日",
+        "en": "Booths, seven days"
+      },
+      "note": {
+        "zh": "公牛逐日递减。",
+        "en": "Bulls decreasing daily."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "title": {
+        "zh": "第八日严肃会",
+        "en": "The eighth day assembly"
+      },
+      "note": {
+        "zh": "结束的聚会。",
+        "en": "The closing assembly."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "吹角",
+      "note": {
+        "zh": "「吹角」（teru'ah）是吹号呼喊。",
+        "en": "\"Blowing\" (teru'ah) is the trumpet blast."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "刻苦己心",
+      "note": {
+        "zh": "「刻苦己心」通常指禁食。",
+        "en": "\"Afflict yourselves\" usually means fasting."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "守节",
+      "note": {
+        "zh": "「守节」（chagag）是欢庆朝圣。",
+        "en": "\"Keep the feast\" (chagag) is to celebrate on pilgrimage."
+      }
+    },
+    {
+      "verse": 35,
+      "word": "严肃会",
+      "note": {
+        "zh": "「严肃会」（atseret）是结束的聚会。",
+        "en": "\"Solemn assembly\" (atseret) is a closing gathering."
+      }
+    },
+    {
+      "verse": 39,
+      "word": "愿",
+      "note": {
+        "zh": "「所许的愿」是另外的自愿祭。",
+        "en": "\"Vows\" are separate voluntary offerings."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你一年中有没有「从悔改到欢庆」的节奏？今天为一件需要悔改的事与神和好，然后为一件喜乐的事感谢。",
+    "en": "Does your year have a rhythm from repentance to celebration? Make peace with God today over one matter, then thank Him for a joy."
+  }
+}
