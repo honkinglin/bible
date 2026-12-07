@@ -1,0 +1,228 @@
+{
+  "bookId": "psalms",
+  "chapter": 77,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 77 篇：在夜里想起神的作为",
+    "en": "Psalm 77: Remembering God's Deeds in the Night"
+  },
+  "subtitle": {
+    "zh": "难道主要永远丢弃我，不再施恩吗？",
+    "en": "Will the Lord reject forever and never show favor again?"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这首诗前半是一个失眠之人的哀叹：在患难之日，他夜里举手祷告，心却不肯受安慰；他想念神反而更烦乱，甚至问出最沉重的问题——主要永远丢弃我吗？他的慈爱穷尽了吗？转折在第 10 节：诗人决定不再盯着自己的痛苦，而是追念神古时的作为。于是他想到出埃及：红海在神面前战抖，神借摩西和亚伦引导百姓像羊群。诗没有说他的难处解决了，但他的眼光从自己的夜晚，移到了神走过的海路。",
+    "en": "The first half is the lament of a sleepless man: in distress he lifts his hands all night, yet his soul refuses comfort; thinking of God only troubles him more, and he asks the heaviest questions: will the Lord reject forever? Has His love ceased? The turn comes at verse 10: he decides to stop staring at his pain and recall what God has done. He remembers the Exodus: the waters saw God and trembled, and He led His people like a flock by Moses and Aaron. The psalm never says the trouble was solved, but his gaze moves from his night to God's path through the sea."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "诗人怀疑神，这样可以吗？",
+        "en": "Is it acceptable for the psalmist to doubt God?"
+      },
+      "answer": {
+        "zh": "圣经里有许多这样的诗，说明向神倾诉疑惑、甚至质问，本身就是信心的一种形式。诗人没有离开神，而是把这些问题带到神面前。第 7–9 节的「难道……」是真实的挣扎，也是诚实的祷告。",
+        "en": "The Bible contains many such psalms, showing that bringing doubts and even accusations to God can itself be an act of faith. The psalmist does not leave God; he brings the questions to Him. The \"Will the Lord...?\" questions of verses 7–9 are real struggle and honest prayer."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 10 节在说什么？",
+        "en": "What does verse 10 mean?"
+      },
+      "answer": {
+        "zh": "这节的原文很难，和合本译为「这是我的懦弱，但我要追念至高者显出右手之年代」，另一些译本译成「我的痛苦是：至高者的右手改变了」。两种译法差别很大：一种是诗人承认自己软弱，决定追念神；另一种是他为神的右手似乎不再作为而痛苦。无论取哪一种，下一节开始的「我要追念」都是转折的关键。",
+        "en": "This verse is hard. The Chinese Union Version reads \"This is my weakness, but I will remember the years of the right hand of the Most High\"; some other translations read it as \"my grief is that the right hand of the Most High has changed.\" One has the psalmist admit weakness and decide to remember; the other has him grieve that God's right hand seems no longer to act. Either way, the \"I will remember\" that follows is the turning point."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么回忆能带来安慰？",
+        "en": "Why does remembering bring comfort?"
+      },
+      "answer": {
+        "zh": "圣经反复把「记念」当作信心的操练，例如申命记 8:2 提醒以色列人记得神在旷野带领他们的路。回忆不是怀旧，而是把「神曾经信实」当作证据，用它来回答「神会不会永远不再施恩」这个问题。",
+        "en": "Scripture repeatedly treats remembering as a discipline of faith, for example Deuteronomy 8:2 tells Israel to remember how God led them in the wilderness. Remembering here is not nostalgia; it uses \"God was faithful\" as evidence to answer the question \"will He never show favor again?\""
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 16–19 节为什么这样描写海？",
+        "en": "Why does verses 16–19 describe the sea this way?"
+      },
+      "answer": {
+        "zh": "这些经文用风暴、雷电和大水的画面写神在红海的作为，是诗歌的描绘，不一定是出埃及记里的每个细节（出埃及记 14 章没有提到雷电）。诗人想说：连最可怕的大水也要在神面前战抖。「脚踪无人知道」说明神的路超过人的理解。",
+        "en": "These verses use storm, lightning and deep waters to paint God at the sea. It is poetic imagery and may go beyond the details of Exodus 14, which does not mention thunder. The point is that even the most terrifying waters tremble before God. \"Your footprints were unseen\" says God's ways exceed human tracing."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "诗为什么以「摩西和亚伦」结尾？",
+        "en": "Why does the psalm end with Moses and Aaron?"
+      },
+      "answer": {
+        "zh": "诗没有给出诗人难处的答案，却用一幅牧人带领羊群的画面结束：神借着人的手，一步一步把百姓领出来。这暗示：即使看不见神的脚踪，他仍在引导。",
+        "en": "The psalm gives no solution to the psalmist's trouble but ends on the image of a shepherd leading his flock: God, through human hands, led His people out step by step. It suggests that even when God's footprints are not seen, He is still leading."
+      },
+      "relatedVerses": [
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "夜里的挣扎",
+        "en": "The night struggle"
+      },
+      "note": {
+        "zh": "举手祷告，心却不得安慰，说明祷告不等于立刻有平安。",
+        "en": "Praying all night yet finding no comfort shows prayer does not always bring instant peace."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "三个沉重的问题",
+        "en": "Three heavy questions"
+      },
+      "note": {
+        "zh": "诗人问出了信徒最深的恐惧：神会不会永远不再施恩？",
+        "en": "He voices the believer's deepest fear: will God never show favor again?"
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "转向追念",
+        "en": "Turning to remember"
+      },
+      "note": {
+        "zh": "从「我」转向「你的作为」，是诗的转折点。",
+        "en": "The turn from \"me\" to \"Your works\" is the psalm's pivot."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "耶杜顿",
+      "note": {
+        "zh": "耶杜顿是大卫时代的乐长之一，标题提到他是为了说明曲调或乐队。",
+        "en": "Jeduthun was one of David's music leaders; the heading likely indicates tune or choir."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "细拉",
+      "note": {
+        "zh": "「细拉」常被理解为乐曲中的停顿，使人想一想前面的话，具体含义不确定。",
+        "en": "\"Selah\" is often taken as a pause to reflect, though its exact meaning is uncertain."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "慈爱",
+      "note": {
+        "zh": "「慈爱」对应希伯来文 hesed（立约的爱），诗人怀疑的正是神的立约之爱。",
+        "en": "\"Love\" renders hesed (covenant love); what the psalmist doubts is God's covenant faithfulness."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "洁净",
+      "note": {
+        "zh": "第 13 节的「洁净」也可以译作「在圣所中」，指神的作为是圣洁的，不同于人的行为。",
+        "en": "\"Holy\" here can also mean \"in the sanctuary\": God's way is holy, unlike human ways."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "脚踪",
+      "note": {
+        "zh": "脚踪无人知道，意思是神行事的方式超过人的追踪。",
+        "en": "\"Footprints unseen\" means God's ways cannot be traced by humans."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你正在一个没有答案的夜里，不妨学诗人做一件小事：写下三件神过去曾帮助你的事，大声读出来。这不会立刻解决难处，却能让你想起那位带你走过「海」的神。",
+    "en": "If you are in a night without answers, try the psalmist's small step: write down three times God has helped you and read them aloud. It will not fix the trouble at once, but it reminds you of the God who led you through the sea."
+  }
+}

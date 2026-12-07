@@ -1,0 +1,233 @@
+{
+  "bookId": "psalms",
+  "chapter": 80,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 80 篇：求你使我们回转",
+    "en": "Psalm 80: Restore Us, O God"
+  },
+  "subtitle": {
+    "zh": "神啊，求你使我们回转，使你的脸发光，我们便要得救！",
+    "en": "Restore us, O God; make Your face shine upon us, that we may be saved."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是以色列的牧人与葡萄树之歌。诗人呼求「领约瑟如领羊群的牧者」留心听，并三次重复同一句祷告：求你使我们回转，使你的脸发光（第 3、7、19 节，一次比一次更完整地称呼神，从「神」到「万军之神」再到「耶和华万军之神」）。中间的葡萄树意象很动人：神从埃及挪出一棵葡萄树，栽在迦南，枝叶爬满山地；如今篱笆被拆，野猪糟踏。诗人请神回转、眷顾这树，也提到神「右边的人」和「人子」，传统上被理解为指向将来的弥赛亚，不过学者对这个人物的身份有不同看法。",
+    "en": "A song of the Shepherd of Israel and the vine. The psalmist calls on the One who leads Joseph like a flock, and three times repeats the same prayer: Restore us, make Your face shine (verses 3, 7, 19), each time with a fuller name for God: \"God,\" \"God of Hosts,\" \"LORD God of Hosts.\" In the middle is the moving vine image: God brought a vine out of Egypt, planted it in Canaan, and it filled the land; now its walls are broken and wild boars ravage it. The psalmist asks God to return and care for the vine, and mentions the man at God's right hand, \"the son of man,\" whom tradition has often read as pointing to the Messiah, though scholars differ on his identity."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「约瑟、以法莲、便雅悯、玛拿西」为什么特别提到？",
+        "en": "Why mention Joseph, Ephraim, Benjamin and Manasseh?"
+      },
+      "answer": {
+        "zh": "这些都是北方支派（约瑟的后裔和便雅悯），所以有解经家认为这首诗是在北国以色列被亚述攻陷（公元前 722 年）前后写成。也有人认为是泛指整个以色列。诗人关心的是分散受苦的百姓能够被重新聚集。",
+        "en": "These are northern tribes (descended from Joseph, plus Benjamin), so some commentators place the psalm around the fall of the northern kingdom to Assyria (722 BC). Others take it as a general reference to all Israel. Either way, the psalmist longs for scattered, suffering people to be gathered again."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「坐在二基路伯上」是什么意思？",
+        "en": "What does \"enthroned between the cherubim\" mean?"
+      },
+      "answer": {
+        "zh": "基路伯是天使般的受造者，约柜上的施恩座两侧各有一个（出埃及记 25:18–22）。「坐在基路伯之上」形容神的宝座与同在。诗人呼求这位君王同时是牧者：宝座上的神，也是引导羊群的神。",
+        "en": "Cherubim are angelic beings; two were placed over the mercy seat of the ark (Exodus 25:18–22). \"Enthroned above the cherubim\" speaks of God's throne and presence. The psalmist calls on the King who is also the Shepherd: the God on the throne is the God who leads the flock."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「使我们回转」是谁的工作？",
+        "en": "Whose work is \"restore us\"?"
+      },
+      "answer": {
+        "zh": "这个动词可以译为「使我们回转」或「使我们复兴」，诗人把主动权交给神：不是我们自己回头，而是求神使我们回转。这与耶利米哀歌 5:21 的祷告相似。这不是说人没有责任，而是承认人需要神的恩典才能转向。",
+        "en": "The verb can mean \"turn us back\" or \"restore us.\" The psalmist hands the initiative to God: not \"we will turn,\" but \"turn us.\" Lamentations 5:21 has a similar prayer. It does not deny human responsibility but acknowledges that we need God's grace to turn."
+      },
+      "relatedVerses": [
+        3,
+        7,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "葡萄树的比喻想说什么？",
+        "en": "What does the vine image say?"
+      },
+      "answer": {
+        "zh": "以赛亚书 5 章也把以色列比作葡萄园。这里的重点是：这棵树是神亲手栽的，也是神亲手保护的。诗人没有问「我们为什么这样」，而是问「你为何拆毁篱笆」，把希望放在栽种者身上。耶稣在约翰福音 15 章说「我是真葡萄树」，新约读者常看到这个比喻在基督身上的成全。",
+        "en": "Isaiah 5 also compares Israel to a vineyard. The emphasis here is that God planted this vine and God alone can protect it. The psalmist asks \"why have You broken down its walls?\" and rests hope on the Planter. Jesus says in John 15 \"I am the true vine,\" and New Testament readers often see this image fulfilled in Him."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「你右边的人」「人子」是谁？",
+        "en": "Who is \"the man at Your right hand,\" \"the son of man\"?"
+      },
+      "answer": {
+        "zh": "解经家有几种看法：一是以色列民族整体（葡萄树的枝子，第 15 节和第 17 节平行）；二是当时的王；三是将来的弥赛亚。基督徒读者常从第三种角度读，因为「人子」在新约里是耶稣常用的称号（马可福音 14:62），但这首诗的原意首先是指神所拣选、所坚固的一位代表。",
+        "en": "Interpreters differ: some say it is Israel as a whole (the \"branch\" in verses 15 and 17 are parallel), others the reigning king, others the coming Messiah. Christian readers often read it in the third sense because \"Son of Man\" is a title Jesus uses (Mark 14:62), but the original sense is first of all a representative whom God chose and strengthened."
+      },
+      "relatedVerses": [
+        15,
+        17
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        7,
+        19
+      ],
+      "title": {
+        "zh": "三次同样的祷告",
+        "en": "The same prayer three times"
+      },
+      "note": {
+        "zh": "「求你使我们回转，使你的脸发光」三次出现，对神的称呼一次比一次更完整。",
+        "en": "The refrain returns three times, with a fuller name for God each time."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "神栽的葡萄树",
+        "en": "The vine God planted"
+      },
+      "note": {
+        "zh": "从埃及挪出，栽在应许之地，枝叶遮满山地，是神恩典的写照。",
+        "en": "Brought from Egypt, planted in the promised land, spreading over the mountains: a picture of grace."
+      },
+      "badge": {
+        "zh": "历史回顾",
+        "en": "History"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "为何拆毁篱笆",
+        "en": "Why break down the wall?"
+      },
+      "note": {
+        "zh": "诗人用问句把痛苦带给神：是你栽的，求你眷顾。",
+        "en": "Through questions he brings the pain to God: You planted it, now care for it."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "为证的百合花",
+      "note": {
+        "zh": "标题的曲调，原文意思不确定，可能指一种乐曲或歌曲的名字。",
+        "en": "A tune title; the Hebrew is uncertain and probably names a melody."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "使你的脸发光",
+      "note": {
+        "zh": "这是祭司祝福的用语（民数记 6:25），意思是蒙神喜悦与恩待。",
+        "en": "\"Make Your face shine\" echoes the priestly blessing (Numbers 6:25), meaning God's favor."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "眼泪当食物",
+      "note": {
+        "zh": "泪水如日常食物，说明痛苦的持续。",
+        "en": "Tears as food signals constant sorrow."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "葡萄树",
+      "note": {
+        "zh": "葡萄树是以色列的象征，也见以赛亚书 5:1–7、何西阿书 10:1。",
+        "en": "The vine symbolizes Israel, also in Isaiah 5:1–7 and Hosea 10:1."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "人子",
+      "note": {
+        "zh": "「人子」在此可能指代表以色列的人；但新约中常被联系到耶稣。",
+        "en": "\"Son of man\" here may mean a representative of Israel, though the New Testament often links it with Jesus."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你觉得生命像一棵被拆了篱笆的葡萄树，不妨像诗人一样，把这句话当作祷告：求你使我回转，使你的脸向我发光。读三遍，每一遍加一点点你的真实感受。",
+    "en": "If your life feels like a vine with its walls torn down, pray the psalmist's line: restore me, make Your face shine on me. Read it three times, adding a little more of your real feelings each time."
+  }
+}

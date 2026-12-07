@@ -1,0 +1,261 @@
+{
+  "bookId": "psalms",
+  "chapter": 78,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 78 篇：不要忘记神的作为",
+    "en": "Psalm 78: Do Not Forget What God Has Done"
+  },
+  "subtitle": {
+    "zh": "我们不将这些事向他们的子孙隐瞒，要将耶和华的美德述说给后代听。",
+    "en": "We will not hide them from their children, but tell the next generation the praises of the LORD."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "这是诗篇里最长的历史诗之一（72 节），像一堂用诗歌讲的以色列史。开头诗人宣布：我要说古时的谜语，这些是祖宗告诉我们的，我们要传给后代。然后他回顾两个循环：神行神迹——分开红海、旷野出水、降吗哪和鹌鹑、埃及的灾——百姓却一再试探、悖逆；神惩治，他们便回头求告，之后又背弃。诗人最后讲到示罗被弃、约柜被掳，神拣选犹大和锡安，并从羊圈中召出大卫牧养百姓。这首诗是一面镜子：不记念，就重复。",
+    "en": "At 72 verses this is one of the longest history psalms, a lesson in Israel's story set to song. The psalmist opens: I will utter riddles from of old, what our fathers told us; we will tell the next generation. He then retells cycles: God works wonders (the sea, water from rock, manna and quail, the plagues in Egypt), the people test and rebel; God disciplines, they turn back for a moment, then fall away again. Near the end he recalls Shiloh abandoned and the ark captured, then God choosing Judah and Zion and calling David from the sheepfolds to shepherd the people. The psalm is a mirror: forget, and you repeat."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「谜语」是什么意思？",
+        "en": "What are the \"riddles\" of verse 2?"
+      },
+      "answer": {
+        "zh": "原文的「谜语」或「隐晦的话」不是猜谜，而是指需要用心领会的智慧话语。诗人把以色列的历史当作需要用心读的教训，不只是故事。马太福音 13:35 引用第 2 节的话来解释耶稣为什么用比喻讲道。",
+        "en": "The Hebrew word for \"riddles\" does not mean puzzles but wise sayings that require thoughtful attention. The psalmist treats Israel's history as a lesson to be pondered, not just a story. Matthew 13:35 quotes verse 2 to explain why Jesus taught in parables."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "以法莲子孙「临阵转身」是指什么？",
+        "en": "What is the \"Ephraimites turning back in battle\" in verse 9?"
+      },
+      "answer": {
+        "zh": "诗中没有说明具体是哪次战事。有解经家认为这是在写以法莲支派在某次战争中的失败，也可能是泛指北方支派不忠心。重点在第 10 节：他们不守约，忘了神的作为。",
+        "en": "The psalm does not identify the battle. Some commentators see a specific defeat of Ephraim; others see a general reference to the northern tribes' unfaithfulness. The point is verse 10: they did not keep God's covenant and forgot His works."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神降鹌鹑后又击杀人，这公平吗？",
+        "en": "Is it fair that God sent quail and then struck people down?"
+      },
+      "answer": {
+        "zh": "这回顾的是民数记 11 章：以色列人不满足吗哪，贪求肉食，神就给他们鹌鹑，同时降灾。诗人的重点不在食物本身，而在心：他们「试探神」，说神在旷野「岂能摆设筵席」（第 19 节），是怀疑神的能力和良善。神的赐予有时是审判——给他们所贪求的，也让他们承担后果。这段经文确实难读，读者可以带着问题继续读民数记 11 章。",
+        "en": "This recalls Numbers 11: Israel was dissatisfied with manna and craved meat; God gave quail and also sent a plague. The psalmist's focus is the heart: they \"tested God,\" asking whether He could \"spread a table in the wilderness\" (verse 19), doubting His power and goodness. God's giving can sometimes be judgment, granting what is craved along with its consequences. This is a hard passage; readers can keep the question open and read Numbers 11 alongside."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        29,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 34–37 节的悔改是真的吗？",
+        "en": "Was the repentance in verses 34–37 genuine?"
+      },
+      "answer": {
+        "zh": "诗人说，神击杀他们的时候，他们才求问神、追念神是磐石，但接着「用口谄媚他」，「心向他不正」。这说明危机中的悔改可能只是情绪，没有真正的心意更新。第 38 节紧接着写神的怜悯：他知道人不过是血气，一阵去而不返的风。",
+        "en": "The psalmist says that when God struck them down, they sought Him and remembered Him as their Rock, yet they \"flattered Him with their mouths\" and their hearts were not loyal. Repentance in crisis can be only emotion, without real change of heart. Verse 38 follows with God's compassion: He remembered they were but flesh, a wind that passes and does not return."
+      },
+      "relatedVerses": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么神弃掉示罗，又拣选犹大和大卫？",
+        "en": "Why did God reject Shiloh and choose Judah and David?"
+      },
+      "answer": {
+        "zh": "示罗曾是约柜所在的地方（撒母耳记上 4 章记载约柜被非利士人掳去）。诗人用这件事说明：神的同在不是以色列的保障，若百姓背约，圣所也会被弃。随后他写神拣选犹大和锡安，并从羊圈中召出大卫，既是历史的新阶段，也是盼望：神亲自选一个牧人来牧养他的百姓。基督徒读者常把这位「牧人」与耶稣联系起来（约翰福音 10:11），不过诗中的直接对象是大卫。",
+        "en": "Shiloh once housed the ark (1 Samuel 4 records its capture by the Philistines). The psalmist shows that God's presence is not a guarantee for a covenant-breaking people; even the sanctuary can be abandoned. He then tells of God choosing Judah and Zion and calling David from the sheepfold, both a new chapter and a hope: God Himself picks a shepherd. Christian readers often link this shepherd with Jesus (John 10:11), though the psalm's direct subject is David."
+      },
+      "relatedVerses": [
+        60,
+        61,
+        67,
+        68,
+        70,
+        71,
+        72
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "代代相传",
+        "en": "Passing it on"
+      },
+      "note": {
+        "zh": "诗人的目标是让后代记得神的作为，好叫他们仰望神，守他的命令。",
+        "en": "The goal is that the next generation remember God's works, trust Him and keep His commands."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "试探神",
+        "en": "Testing God"
+      },
+      "note": {
+        "zh": "百姓亲眼见过神迹，仍怀疑神能否在旷野摆设筵席。",
+        "en": "Having seen miracles, the people still doubted God could spread a table in the wilderness."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        38,
+        39
+      ],
+      "title": {
+        "zh": "他有怜悯",
+        "en": "He is compassionate"
+      },
+      "note": {
+        "zh": "在审判之后，诗人特别提到神记得人不过是血气。",
+        "en": "After the judgment, the psalmist stresses that God remembers we are but flesh."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        70,
+        71,
+        72
+      ],
+      "title": {
+        "zh": "从羊圈召来的牧者",
+        "en": "A shepherd from the sheepfold"
+      },
+      "note": {
+        "zh": "诗以大卫「按心中的纯正牧养」作结，指向对好牧人的盼望。",
+        "en": "The psalm ends with David shepherding with integrity of heart, pointing to hope for a good shepherd."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "训诲诗",
+      "note": {
+        "zh": "「训诲诗」（maskil）常被理解为教导或智慧的诗，具体意思不确定。",
+        "en": "\"Maskil\" is often understood as a teaching or wisdom psalm; its exact sense is uncertain."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "琐安田",
+      "note": {
+        "zh": "琐安是埃及东北的一座城（民数记 13:22），指神迹发生的地方。",
+        "en": "Zoan was a city in northeastern Egypt (Numbers 13:22), the setting of God's wonders."
+      }
+    },
+    {
+      "verse": 38,
+      "word": "赦免",
+      "note": {
+        "zh": "诗人说神「赦免他们的罪孽」，说明审判之外仍有怜悯。",
+        "en": "God \"atoned\" for their iniquity, showing mercy alongside judgment."
+      }
+    },
+    {
+      "verse": 57,
+      "word": "翻背的弓",
+      "note": {
+        "zh": "「翻背的弓」是射不准的弓，比喻靠不住、不可信赖的人。",
+        "en": "A \"treacherous bow\" shoots wide, a picture of unreliability."
+      }
+    },
+    {
+      "verse": 60,
+      "word": "示罗",
+      "note": {
+        "zh": "示罗是约柜长期停放的地方，后来被弃（撒母耳记上 4 章；耶利米书 7:12）。",
+        "en": "Shiloh long housed the ark and was later abandoned (1 Samuel 4; Jeremiah 7:12)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你会怎样把你得到的恩典传给身边的年轻人？今天可以找一个机会，给孩子或朋友讲一件神曾经帮助你的故事。",
+    "en": "Think: how will you pass on the grace you have received? Today, tell a child or friend one story of how God helped you."
+  }
+}

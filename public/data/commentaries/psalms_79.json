@@ -1,0 +1,226 @@
+{
+  "bookId": "psalms",
+  "chapter": 79,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 79 篇：圣殿被污秽之后的祷告",
+    "en": "Psalm 79: A Prayer After the Temple Is Defiled"
+  },
+  "subtitle": {
+    "zh": "外邦人进入你的产业，污秽你的圣殿，使耶路撒冷变成荒堆。",
+    "en": "The nations have invaded Your inheritance; they have defiled Your holy temple and reduced Jerusalem to rubble."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是一首国难中的哀歌：耶路撒冷成了荒堆，圣殿被污秽，尸首无人埋葬，邻国讥笑。许多解经家认为它反映公元前 586 年巴比伦攻陷耶路撒冷的情景，但诗中没有写明年代。诗人的祷告有四个步骤：述说灾难（1–4）、问神到几时（5）、求神审判列国（6–7）、求神赦免自己的罪、为神名的荣耀拯救（8–10）。最后他求神听被囚者的叹息，并承诺：这样，你的民要称谢你，直到永远。",
+    "en": "A lament in national disaster: Jerusalem is rubble, the temple defiled, bodies lie unburied, neighbors mock. Many interpreters link it to the Babylonian destruction of Jerusalem in 586 BC, though the psalm names no date. The prayer moves in steps: describe the disaster (1–4), ask how long (5), ask God to judge the nations (6–7), ask forgiveness for Israel's own sin and rescue for the sake of His name (8–10), and finally ask Him to hear the groans of prisoners, promising that His people will give thanks forever."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「求神倒出忿怒」是不是在报复？",
+        "en": "Is \"pour out Your wrath\" a call for revenge?"
+      },
+      "answer": {
+        "zh": "这是诗篇中常见的「咒诅诗」语言（也见诗篇 69、109 篇）。诗人没有自己动手报仇，而是把审判交给神。罗马书 12:19 说「不要自己伸冤，宁可让步，听凭主怒」，也引用了申命记 32:35，可见把报应交给神是圣经的一贯教导。耶稣同时教导要爱仇敌（马太福音 5:44），所以读这类诗，既要看见受害者真实的痛苦，也要在基督里学习如何回应。",
+        "en": "This is the language of imprecatory psalms (see also Psalms 69 and 109). The psalmist does not take revenge himself but hands judgment to God. Romans 12:19 says \"Do not avenge yourselves... leave room for God's wrath,\" quoting Deuteronomy 32:35, so leaving vengeance to God is a consistent biblical teaching. Jesus also commands love for enemies (Matthew 5:44), so we read such psalms both as honest cries of the wronged and as a call to learn, in Christ, how to respond."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 8 节「先祖的罪孽」是什么意思？",
+        "en": "What does \"the iniquities of our forefathers\" mean in verse 8?"
+      },
+      "answer": {
+        "zh": "诗人承认这场灾难与以色列历代的罪有关，同时也说「赦免我们的罪」（第 9 节）。有解经家指出，旧约既有「后代承担前辈恶果」的看法，也强调每个人为自己负责（以西结书 18 章）。诗人不是推卸责任，而是求神怜悯。",
+        "en": "The psalmist admits that the disaster is tied to Israel's long history of sin, and in verse 9 he also asks for forgiveness of \"our sins.\" The Old Testament speaks of descendants bearing the consequences of earlier generations, while also stressing personal responsibility (Ezekiel 18). He is not shifting blame but pleading for mercy."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「为你名的缘故」是什么意思？",
+        "en": "What does \"for the glory of Your name\" mean?"
+      },
+      "answer": {
+        "zh": "在旧约里，神的名代表他的品格与名声。以色列被毁，外邦人会说「他们的神在哪里？」（第 10 节），所以诗人求神为自己的名拯救。这不是自私的理由，而是把希望建立在神的信实上，而不是在人的功劳上。",
+        "en": "In the Old Testament, God's name stands for His character and reputation. If Israel is destroyed, the nations say \"Where is their God?\" (verse 10), so the psalmist asks God to act for His own name. This is not selfish; it rests hope on God's faithfulness rather than human merit."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 3 节「无人葬埋」为什么特别严重？",
+        "en": "Why is \"no one to bury them\" in verse 3 so serious?"
+      },
+      "answer": {
+        "zh": "在古代近东，不被埋葬是极大的耻辱，也是申命记 28:26 所警告的咒诅之一。诗人用这幅画面表达灾难的极致，也表明哀歌不是冷静的叙述，而是撕心裂肺的呼喊。",
+        "en": "In the ancient Near East, going unburied was a profound disgrace, and Deuteronomy 28:26 lists it among the covenant curses. The image shows the extremity of the disaster, and that a lament is not calm narration but a heart-torn cry."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "诗人为什么说「你草场的羊」？",
+        "en": "Why \"the sheep of Your pasture\"?"
+      },
+      "answer": {
+        "zh": "最后一节从毁灭转向感恩，称百姓为神草场的羊。羊没有能力自救，完全仰赖牧人。这也与诗篇 23、78、80 篇的牧人意象相呼应。",
+        "en": "The last verse turns from ruin to thanksgiving, calling the people sheep of God's pasture. Sheep cannot save themselves and depend entirely on the shepherd. It echoes the shepherd imagery of Psalms 23, 78 and 80."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "圣地被污秽",
+        "en": "The holy land defiled"
+      },
+      "note": {
+        "zh": "三节经文描绘出圣殿、城市和人民的破碎。",
+        "en": "Three verses sketch the ruin of temple, city and people."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "到几时？",
+        "en": "How long?"
+      },
+      "note": {
+        "zh": "哀歌的核心问题，既向神问，也带着对公义的渴望。",
+        "en": "The lament's central question, asked of God and longing for justice."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "先承认，再求恩",
+        "en": "Confess, then plead"
+      },
+      "note": {
+        "zh": "诗人没有只怪敌人，也承认自己的罪，为神名求怜悯。",
+        "en": "He does not blame only the enemy; he confesses sin and pleads mercy for God's name."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "产业",
+      "note": {
+        "zh": "「产业」指神分给以色列的土地，也包括圣殿所在的山。",
+        "en": "\"Inheritance\" is the land God gave Israel, including the temple mount."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "嗤笑讥刺",
+      "note": {
+        "zh": "「嗤笑」说明灾难的羞辱不止于死伤，也包括被邻国讥笑。",
+        "en": "\"Scorn and derision\" shows the shame goes beyond death to mockery by neighbors."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "到几时",
+      "note": {
+        "zh": "「到几时」是哀歌中常见的呼求，也见诗篇 13:1、74:10、80:4。",
+        "en": "\"How long?\" is a common cry in laments, also in Psalms 13:1, 74:10 and 80:4."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "赦免",
+      "note": {
+        "zh": "「赦免」原文有「遮盖」的意思，求神涂去他们的罪。",
+        "en": "\"Atone\" carries the sense of covering, asking God to wipe out sin."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "七倍",
+      "note": {
+        "zh": "「七倍」在圣经里常表示完全与充足，是强烈的求偿之词（比较箴言 6:31）。",
+        "en": "\"Sevenfold\" often signals fullness in Scripture and is a strong plea for repayment (compare Proverbs 6:31)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "这首诗教我们：当灾难来临，可以诚实地哭诉，也可以诚实地认罪。今天你有没有什么不敢向神说出口的怨言或愧疚？试着像诗人一样，把它写成一句祷告。",
+    "en": "This psalm teaches that in disaster we may honestly weep and honestly confess. Is there a complaint or guilt you have not dared bring to God? Try writing it as one sentence of prayer."
+  }
+}
