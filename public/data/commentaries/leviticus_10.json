@@ -1,0 +1,251 @@
+{
+  "bookId": "leviticus",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 10 章：凡火与分别为圣",
+    "en": "Leviticus 10: Strange Fire and the Holy"
+  },
+  "subtitle": {
+    "zh": "我在亲近我的人中要显为圣。",
+    "en": "Among those who are near me I will be sanctified."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "亚伦的儿子拿答、亚比户各拿自己的香炉，盛上火，加上香，在耶和华面前献上「凡火」，是耶和华没有吩咐的，「就有火从耶和华面前出来，把他们烧灭」（1–2）。摩西对亚伦说：「我在亲近我的人中要显为圣；在众民面前，我要得荣耀」，亚伦「就默默不言」（3）。尸体被抬出营外，亚伦和剩下的儿子不可哀哭（4–7）。接着是祭司进会幕不可喝酒的禁令，使他们能分别圣俗、教导百姓（8–11）。最后是祭肉的分配：摩西发现赎罪祭的山羊已经烧了，向亚伦的儿子发怒，亚伦解释，摩西「便以为美」（12–20）。",
+    "en": "Aaron's sons Nadab and Abihu each take a censer, put fire and incense in it, and offer \"unauthorized fire\" before the LORD, which He had not commanded, and \"fire came out from before the LORD and consumed them\" (1–2). Moses says, \"Among those who are near me I will be sanctified, and before all the people I will be glorified,\" and Aaron \"held his peace\" (3). The bodies are carried outside the camp, and Aaron and his remaining sons must not mourn openly (4–7). Then a ban on wine and strong drink when entering the tent, so they can distinguish holy from common and teach Israel (8–11). Last, the priests' portions: Moses finds the sin-offering goat burned, is angry with Aaron's sons, Aaron explains, and Moses is satisfied (12–20)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「凡火」到底错在哪里？",
+        "en": "What exactly was wrong with the \"strange fire\"?"
+      },
+      "answer": {
+        "zh": "经文只说是「耶和华没有吩咐」的火（1），没有说明具体的错。常见看法有：火不是从坛上取的（比较 16:12）；时间不对；他们不是被授权的人；他们可能喝了酒（因 8–9 节紧接着禁酒令）。学者没有定论。经文强调的是：敬拜要照神所吩咐的，不是照自己的意思。",
+        "en": "The text says only that it was fire the LORD \"had not commanded\" (1) and does not say what was wrong. Suggestions: the fire was not taken from the altar (compare 16:12); wrong time; they were not authorized; they may have been drunk, since the wine ban follows at once (8–9). Scholars have no consensus. The text stresses worship on God's terms, not our own."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "神为什么这样严厉？",
+        "en": "Why is God so severe?"
+      },
+      "answer": {
+        "zh": "这件事的严厉令很多读者不安。经文给出的原因是：「我在亲近我的人中要显为圣」（3）。越是亲近神的人，越要尊他为圣。也有人指出这是会幕启用的头一天，像亚干（书 7）、乌撒（撒下 6:6–7）、亚拿尼亚（徒 5）一样，在一个新阶段树立标准。经文不要求我们完全理解，也没有回避这段的沉重。",
+        "en": "Many readers find this disturbing. The text's reason: \"Among those who are near me I will be sanctified\" (3). The nearer to God, the more His holiness must be honored. Others note it falls at the start of the tabernacle's service, like Achan (Joshua 7), Uzzah (2 Samuel 6:6–7) and Ananias (Acts 5), setting a standard at a new stage. The text does not demand we fully understand and does not hide the weight."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「亚伦就默默不言」是什么意思？",
+        "en": "What does \"Aaron held his peace\" mean?"
+      },
+      "answer": {
+        "zh": "亚伦失去两个儿子，却「默默不言」。这可以理解为顺服、悲痛中的静默，也可以是无话可说。经文没有说他的心情。后面 19 节他还对摩西说话，说明这不是完全的沉默。这也提醒我们，经文对悲痛的记述极其克制。",
+        "en": "Aaron lost two sons and \"held his peace.\" It can be read as submission, silence in grief, or having nothing to say. The text gives no inner state. In verse 19 he does speak to Moses, so the silence is not total. The narrative is very restrained about grief."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么祭司进会幕不可喝酒？",
+        "en": "Why no wine when entering the tent?"
+      },
+      "answer": {
+        "zh": "9–11 节禁止祭司进会幕时喝酒，理由是要能「分别圣的、俗的，洁净的、不洁净的」，并教导百姓。有人把这与拿答、亚比户的事联系起来，但经文没有明说他们喝了酒。以赛亚书 28:7 也批评祭司醉酒误事。",
+        "en": "Verses 9–11 forbid priests wine on entering the tent so they can distinguish holy from common, clean from unclean, and teach the people. Some link this to Nadab and Abihu, but the text does not say they were drunk. Isaiah 28:7 also rebukes priests who err in drink."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "摩西为什么听了亚伦的话「以为美」？",
+        "en": "Why was Moses satisfied with Aaron's answer?"
+      },
+      "answer": {
+        "zh": "16–20 节摩西发现赎罪祭的山羊已经烧了，没有按规定吃。亚伦说他在这样的灾后，若吃赎罪祭，耶和华岂能看为美呢？摩西听了就接受。这说明律法的执行也有对处境的体恤，但学者对亚伦的理由有多种读法，经文没有细说。",
+        "en": "In 16–20 Moses finds the sin-offering goat burned rather than eaten as required. Aaron says, after such a disaster, would the LORD be pleased if he ate it? Moses accepts. It shows law applied with sensitivity to circumstance, though scholars read Aaron's reasoning in several ways and the text does not elaborate."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "凡火与审判",
+        "en": "Strange fire and judgment"
+      },
+      "note": {
+        "zh": "拿答、亚比户死在神面前。",
+        "en": "Nadab and Abihu die before the LORD."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "在亲近我的人中显为圣",
+        "en": "Holy among those near"
+      },
+      "note": {
+        "zh": "亚伦默默不言。",
+        "en": "Aaron held his peace."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "不可哀哭",
+        "en": "No open mourning"
+      },
+      "note": {
+        "zh": "圣职在身，要继续服事。",
+        "en": "Anointed, they must stay at their post."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "分别圣俗",
+        "en": "Distinguish holy and common"
+      },
+      "note": {
+        "zh": "进会幕不可喝酒。",
+        "en": "No wine in the tent."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "凡火",
+      "note": {
+        "zh": "「凡火」（esh zarah）直译「陌生的火」。",
+        "en": "\"Strange fire\" (esh zarah) literally means \"alien fire.\""
+      }
+    },
+    {
+      "verse": 3,
+      "word": "显为圣",
+      "note": {
+        "zh": "「显为圣」（qadash）是被尊为圣。",
+        "en": "\"Be sanctified\" (qadash) is to be honored as holy."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "默默不言",
+      "note": {
+        "zh": "「默默不言」（vayyidom）是静默。",
+        "en": "\"Held his peace\" (vayyidom) is falling silent."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "定例",
+      "note": {
+        "zh": "「定例」（chuqqat olam）是永远的规矩。",
+        "en": "\"Statute\" (chuqqat olam) is a lasting ordinance."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "分别",
+      "note": {
+        "zh": "「分别」（badal）是区分、隔开。",
+        "en": "\"Distinguish\" (badal) is to separate."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你敬拜神的时候，是照神的方式，还是照自己的喜好？今天想一件你对神可能太随便的事。",
+    "en": "When you worship, is it God's way or your preference? Think today of one thing you may treat too casually with God."
+  }
+}

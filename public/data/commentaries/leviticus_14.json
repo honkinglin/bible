@@ -1,0 +1,315 @@
+{
+  "bookId": "leviticus",
+  "chapter": 14,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 14 章：洁净礼与房屋的察验",
+    "en": "Leviticus 14: Cleansing Rites and Houses"
+  },
+  "subtitle": {
+    "zh": "祭司要为他赎罪，他就洁净了。",
+    "en": "The priest shall make atonement for him, and he shall be clean."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "病好了的人要带到营外给祭司察看，用两只洁净的鸟、香柏木、朱红色线和牛膝草行洁净礼：宰一只鸟在活水上，把活鸟和其余物蘸血，洒在那人身上七次，活鸟放飞田野（1–7）。他洗衣、剃毛发、洗澡，进营后在帐棚外住七天，第七天再剃一次（8–9）。第八天献赎愆祭、赎罪祭、燔祭和素祭，血和油抹在他的右耳垂、右手和右脚大拇指上（10–20）。贫穷者可以减数（21–32）。后半章讲房屋的灾病：祭司察验，挖石头、刮灰泥，不行就拆毁；好了要用两只鸟洁净房子（33–53）。",
+    "en": "The healed person is brought outside the camp for the priest's examination. For cleansing: two clean birds, cedar wood, scarlet yarn and hyssop; one bird is killed over fresh water, the live bird and the other items are dipped in the blood, the person is sprinkled seven times, and the live bird released into the open field (1–7). He washes his clothes, shaves, bathes, and stays outside his tent seven days, shaving again on the seventh (8–9). On the eighth day he brings guilt, sin, burnt and grain offerings, with blood and oil put on his right ear, thumb and big toe (10–20). The poor may bring reduced offerings (21–32). The second half concerns houses: priestly examination, removing stones and scraping plaster, tearing down if it recurs; a healed house is cleansed with two birds (33–53)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "两只鸟的礼仪象征什么？",
+        "en": "What do the two birds symbolize?"
+      },
+      "answer": {
+        "zh": "一只鸟被宰，另一只活鸟蘸了血后放飞。学者常见的理解是：死的鸟承担洁净的代价，活的鸟带走不洁，象征病者从死亡的状态回到生命。这个礼仪有点像赎罪日的两只山羊（16 章）。经文没有解释象征，这是推论。",
+        "en": "One bird is killed, the other dipped in blood and released. A common reading: the dead bird bears the cost of cleansing, the living bird carries uncleanness away, picturing movement from death to life. It resembles the two goats of the Day of Atonement (ch. 16). The text does not explain the symbolism."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么洁净了还要献赎愆祭？",
+        "en": "Why a guilt offering after being healed?"
+      },
+      "answer": {
+        "zh": "12–18 节洁净礼中有赎愆祭，和赎罪祭、燔祭同献。学者对赎愆祭（asham）在这里的意义没有定论：有人认为与社群中被隔离的时间所「亏欠」的有关；有人认为是重新进入圣所的赎价。这再次说明洁净礼不单是健康的事，也是回到神与社群之间。",
+        "en": "Verses 12–18 include a guilt offering with sin and burnt offerings. Scholars do not agree on the guilt offering (asham)'s meaning here: some link it with the time lost from community and sanctuary; others with the price of re-entry. It shows cleansing is not merely health but returning to God and community."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "血与油为什么抹在耳垂、拇指和脚趾上？",
+        "en": "Why blood and oil on ear, thumb and toe?"
+      },
+      "answer": {
+        "zh": "14–18 节与利未记 8:23–24 祭司承接圣职时相同：血抹在右耳垂、右手和右脚大拇指，再加油。这表示这个人被重新归给神，回到社群。有人指出，这使一位被隔离的患者重新得到祭司般的尊荣，但经文没有这样说。",
+        "en": "Verses 14–18 parallel the priests' ordination in 8:23–24: blood on the right ear, thumb and toe, then oil. It shows the person restored to God and community. Some note this gives the formerly isolated patient a priest-like dignity, but the text does not say so."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "贫穷的人怎样处理？",
+        "en": "How are the poor handled?"
+      },
+      "answer": {
+        "zh": "21–32 节规定穷人可以用一只羊羔作赎愆祭，两只鸟代替其余。这与 5:7–13 的原则相同：洁净与敬拜的门不对贫穷的人关闭。",
+        "en": "Verses 21–32 let the poor bring one lamb as a guilt offering and two birds for the rest, like 5:7–13: the door of cleansing and worship is not closed to the poor."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        30,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "房屋的「大麻风」是什么？",
+        "en": "What is \"leprosy\" of a house?"
+      },
+      "answer": {
+        "zh": "34–53 节说迦南地的房屋墙上发绿或发红的斑，祭司察验，先腾空，再封锁七天，挖石头、刮灰泥，不行则拆毁。学者多认为这是霉菌或盐渍。这些规定是预先对进入迦南之后的指示（34 节），不适用于旷野的帐棚。",
+        "en": "Verses 34–53 describe green or reddish spots on the walls of Canaan houses; the priest examines, the house is emptied and shut seven days, stones removed and plaster scraped, or demolished if it persists. Scholars usually see mold or salt damage. These are instructions for after entering Canaan (34), not for wilderness tents."
+      },
+      "relatedVerses": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "两只鸟的洁净礼",
+        "en": "The two-bird rite"
+      },
+      "note": {
+        "zh": "一死一生，洒七次。",
+        "en": "One dies, one lives; sprinkled seven times."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "第八天的献祭",
+        "en": "Eighth-day offerings"
+      },
+      "note": {
+        "zh": "赎愆、赎罪、燔祭、素祭。",
+        "en": "Guilt, sin, burnt and grain."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "title": {
+        "zh": "贫穷者的减数",
+        "en": "Reduced offerings for the poor"
+      },
+      "note": {
+        "zh": "按能力所及。",
+        "en": "According to ability."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "title": {
+        "zh": "房屋的洁净",
+        "en": "Cleansing the house"
+      },
+      "note": {
+        "zh": "察验、挖石、洁净。",
+        "en": "Examine, remove stones, cleanse."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "牛膝草",
+      "note": {
+        "zh": "「牛膝草」（ezov）用于洒血与洁净。",
+        "en": "\"Hyssop\" (ezov) is used to sprinkle blood and cleanse."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "放",
+      "note": {
+        "zh": "「放」活鸟，象征不洁被带走。",
+        "en": "\"Release\" the live bird, perhaps carrying uncleanness away."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "赎愆祭",
+      "note": {
+        "zh": "「赎愆祭」（asham）与亏欠相关。",
+        "en": "\"Guilt offering\" (asham) relates to debt."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "右耳垂",
+      "note": {
+        "zh": "「右耳垂」「右手拇指」「右脚拇指」与祭司承接圣职相同。",
+        "en": "Right ear, thumb and toe match the priests' ordination."
+      }
+    },
+    {
+      "verse": 44,
+      "word": "蚕食",
+      "note": {
+        "zh": "「蚕食的大麻风」指不断扩散的灾病。",
+        "en": "\"Eating\" leprosy is a spreading affliction."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：神的洁净是把人带回群体。你有没有一位需要被欢迎回来的人？今天为他做一个接纳的动作。",
+    "en": "God's cleansing returns people to the community. Is there someone who needs welcoming back? Make one gesture of welcome today."
+  }
+}

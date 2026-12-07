@@ -1,0 +1,283 @@
+{
+  "bookId": "leviticus",
+  "chapter": 13,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 13 章：皮肤病与衣物的察验",
+    "en": "Leviticus 13: Examination of Skin Diseases and Garments"
+  },
+  "subtitle": {
+    "zh": "他便是不洁净；他既是不洁净，就要独居营外。",
+    "en": "He is unclean. He shall live alone; his dwelling shall be outside the camp."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章教祭司怎样察验皮肤的病症：皮上长疖子、癣或火斑，祭司要看毛是否变白、现象是否深于皮；不确定的，关锁七天再察看（1–8）。旧的皮肤病（9–17）、疮疖愈后的变化（18–23）、火毒（24–28）、头上和胡须的疥（29–37）、白癣（38–39）、头秃（40–44）各有判断办法。确定不洁净的人要撕裂衣服，蓬头散发，蒙着上唇，喊叫「不洁净了！不洁净了！」，独居营外（45–46）。后半章论及衣服和皮子上的霉斑，也要察验、洗涤，甚至焚烧（47–59）。",
+    "en": "The chapter teaches priests how to examine skin conditions: a swelling, scab or bright spot on the skin, checking whether the hair has turned white and whether it is deeper than the skin; doubtful cases are shut up seven days and re-examined (1–8). Chronic skin disease (9–17), changes after boils (18–23), burns (24–28), scalp or beard itch (29–37), white spots (38–39) and baldness (40–44) each have criteria. One declared unclean must tear his clothes, let his hair hang loose, cover his upper lip and cry \"Unclean, unclean,\" and live alone outside the camp (45–46). The second half deals with mildew in clothing and leather, to be examined, washed, or burned (47–59)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「大麻风」就是现代的麻风病吗？",
+        "en": "Is \"leprosy\" the modern leprosy?"
+      },
+      "answer": {
+        "zh": "不一定。和合本的「大麻风」译自希伯来文 tzara'at，涵盖多种皮肤病，甚至衣服与房屋上的霉斑（47–59；14:34–53），所以不太可能全是现代的汉森氏病（麻风）。许多现代译本改译为「皮肤病」或「恶疮」。经文的重点是祭司对仪式洁净的判断，不是医学诊断。",
+        "en": "Not necessarily. The Chinese Union Version's \"great leprosy\" translates Hebrew tzara'at, which covers various skin conditions and even mildew on clothes and houses (47–59; 14:34–53), so it is unlikely to be exclusively modern Hansen's disease. Many modern translations say \"skin disease.\" The focus is the priest's ritual judgment, not medical diagnosis."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        47,
+        59
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要由祭司而不是医生来察验？",
+        "en": "Why a priest rather than a physician?"
+      },
+      "answer": {
+        "zh": "因为问题是洁净与否，关系到能否参与敬拜与社群生活，这是祭司的职责。祭司并不治病，只作判断，医治是神的事（见 14 章洁净礼与列王记下 5 章乃缦）。这也使社群有一个公正的判断者，而不是由患者自己或邻居决定。",
+        "en": "The issue is cleanness, determining participation in worship and community, which is the priest's task. The priest does not heal; he judges, and healing is God's (see ch. 14 and Naaman in 2 Kings 5). It also gives the community an impartial judge, not the patient or neighbors."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么全身都变白反而是洁净？",
+        "en": "Why is a fully white body clean?"
+      },
+      "answer": {
+        "zh": "12–13 节说，病从头到脚满了全身变白，反而定为洁净；红肉出现才不洁净（14–15）。学者对此有不同解释：有人认为是病已经走完过程，没有活跃的溃烂；有人认为这是一种仪式上的规定，理由没有说明。这是本章最难解的一段。",
+        "en": "Verses 12–13 declare a body entirely white clean, while raw flesh renders one unclean (14–15). Scholars explain differently: the condition has run its course with no active sores; or it is a ritual rule with no stated reason. It is the chapter's hardest passage."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "患病者「独居营外」有什么意义？",
+        "en": "What does living outside the camp mean?"
+      },
+      "answer": {
+        "zh": "45–46 节要求患病者撕裂衣服、蒙着上唇，并喊「不洁净了」，独居营外。这既是保护圣所与社群，也使患者承受孤立之苦。它提醒我们：旧约对待疾病有对社群圣洁的关切，也显出被隔离者的痛苦。耶稣摸麻风病人使他洁净（马可福音 1:40–42），打破了这个隔离。",
+        "en": "Verses 45–46 require the afflicted to tear clothes, cover the lip, cry \"unclean\" and live outside the camp. It protects the sanctuary and community, and imposes isolation. It shows concern for communal holiness and the pain of the isolated. Jesus touching and cleansing a leper (Mark 1:40–42) breaks that isolation."
+      },
+      "relatedVerses": [
+        45,
+        46
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "衣服上的「大麻风」是什么？",
+        "en": "What is \"leprosy\" in garments?"
+      },
+      "answer": {
+        "zh": "47–59 节说的衣服或皮子上发绿发红的斑点，现代学者多认为是霉菌之类。经文用同一个词（tzara'at），说明这个词指的是一类「侵蚀」的现象，不限于人的皮肤。处理方式是关锁、洗涤，不行才烧掉。",
+        "en": "The green or red spots on garments or leather in 47–59 are generally taken by scholars as mildew or the like. The same word (tzara'at) shows it denotes a class of \"spreading\" phenomena, not limited to human skin. The remedy is isolation, washing, and burning if it persists."
+      },
+      "relatedVerses": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "察验与关锁",
+        "en": "Examination and quarantine"
+      },
+      "note": {
+        "zh": "七天后再看。",
+        "en": "Look again after seven days."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "旧病与全白",
+        "en": "Chronic and fully white"
+      },
+      "note": {
+        "zh": "最难解的判断。",
+        "en": "The hardest judgment."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "title": {
+        "zh": "头与胡须",
+        "en": "Head and beard"
+      },
+      "note": {
+        "zh": "剃去须发，不可剃患处。",
+        "en": "Shave, but not the affected area."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        45,
+        46
+      ],
+      "title": {
+        "zh": "不洁净者的生活",
+        "en": "Life of the unclean"
+      },
+      "note": {
+        "zh": "撕衣、蒙唇、独居营外。",
+        "en": "Tear clothes, cover lip, live outside."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "大麻风",
+      "note": {
+        "zh": "「大麻风」（tzara'at）是多种皮肤病的总称。",
+        "en": "\"Leprosy\" (tzara'at) is a wide term for skin conditions."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "关锁",
+      "note": {
+        "zh": "「关锁」是隔离观察。",
+        "en": "\"Shut up\" is isolation for observation."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "旧",
+      "note": {
+        "zh": "「旧」说明病已经长久。",
+        "en": "\"Old\" means it has been there a long time."
+      }
+    },
+    {
+      "verse": 45,
+      "word": "蒙着上唇",
+      "note": {
+        "zh": "「蒙着上唇」是哀痛与警示的姿态。",
+        "en": "\"Covering the upper lip\" is a sign of mourning and warning."
+      }
+    },
+    {
+      "verse": 51,
+      "word": "蚕食",
+      "note": {
+        "zh": "「蚕食」指不断扩散。",
+        "en": "\"Eating away\" means spreading."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你身边有没有被「隔在营外」的人，因为病或某种标签？今天主动问候一位，让他知道没有被忘记。",
+    "en": "Is there someone \"outside the camp\" near you, by illness or a label? Reach out to one today so he knows he is not forgotten."
+  }
+}

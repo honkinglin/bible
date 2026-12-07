@@ -1,0 +1,249 @@
+{
+  "bookId": "leviticus",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 8 章：祭司的承接圣职",
+    "en": "Leviticus 8: The Ordination of the Priests"
+  },
+  "subtitle": {
+    "zh": "摩西……使他们成圣，都是照耶和华所吩咐的。",
+    "en": "Moses consecrated them, all as the LORD commanded."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "摩西招聚会众到会幕门口，用水洗亚伦和他儿子，给亚伦穿上圣衣、戴上冠冕和金牌（1–9），用膏油抹帐幕、坛和器皿，又把膏油倒在亚伦头上（10–13）。接着献三样祭：赎罪祭的公牛，为坛洁净（14–17）；燔祭的公绵羊（18–21）；承接圣职的公绵羊，摩西把血抹在亚伦和他儿子的右耳垂、右手大拇指和右脚大拇指上，又把脂油、右腿和饼放在他们手上作摇祭（22–29）。摩西又把膏油和血弹在他们和衣服上（30）。他们要在会幕门口守七天，「免得你们死亡」（31–36）。",
+    "en": "Moses gathers the congregation at the tent's entrance, washes Aaron and his sons, clothes Aaron in the holy garments with the turban and gold plate (1–9), and anoints the tabernacle, altar and vessels, pouring oil on Aaron's head (10–13). Three offerings follow: a bull as sin offering, cleansing the altar (14–17); a ram as burnt offering (18–21); and the ram of ordination, whose blood Moses puts on the right ear, right thumb and right big toe of Aaron and his sons, with fat, right thigh and bread placed in their hands as a wave offering (22–29). Oil and blood are sprinkled on them and their garments (30). They must stay at the tent's entrance seven days \"so that you do not die\" (31–36)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "血抹在耳垂、拇指和脚趾上是什么意思？",
+        "en": "Why blood on the ear, thumb and toe?"
+      },
+      "answer": {
+        "zh": "23–24 节把血抹在右耳垂、右手大拇指和右脚大拇指上。常见解释是：整个人，从听、做到行走，都归给神、被洁净。利未记 14:14 洁净麻风的人时有同样的做法，可见这是把人带回神面前的礼仪。经文自己没有解释象征，这是学者的推论。",
+        "en": "Verses 23–24 put blood on the right ear, thumb and big toe. A common reading: the whole person, hearing, doing and walking, is given to God and cleansed. The same rite appears at the cleansing of the skin-diseased person (14:14), so it is a rite of bringing someone before God. The text gives no explanation; this is scholarly inference."
+      },
+      "relatedVerses": [
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「承接圣职」原文是什么意思？",
+        "en": "What does \"ordination\" mean in Hebrew?"
+      },
+      "answer": {
+        "zh": "「承接圣职」的原文（millu'im）字面是「填满」，指把礼物放在祭司手中，所以 27 节才有把祭物放在他们手上的动作。这个词也被译为「就任」。七天的礼仪，使他们从普通人成为在神面前服事的人。",
+        "en": "The Hebrew (millu'im) literally means \"filling,\" as the gifts are placed in the priests' hands, hence the offerings put in their hands in verse 27. It can also be rendered \"installation.\" The seven days move them from ordinary men to servants before God."
+      },
+      "relatedVerses": [
+        22,
+        27,
+        33
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "摩西为什么先为祭坛洁净？",
+        "en": "Why cleanse the altar first?"
+      },
+      "answer": {
+        "zh": "15 节说摩西用血使坛「洁净」「成圣」。连祭坛也要先洁净才能用于赎罪，说明即使献祭的地方也不是自动成圣的。这个次序与利未记 16:18–19 赎罪日洁净坛相呼应。",
+        "en": "Verse 15 says Moses uses the blood to cleanse and consecrate the altar. Even the place of atonement must itself be cleansed first, not automatically holy. The order echoes the cleansing of the altar on the Day of Atonement (16:18–19)."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么要在会幕门口守七天？",
+        "en": "Why seven days at the tent's door?"
+      },
+      "answer": {
+        "zh": "33–35 节说他们七天不可出会幕门，「免得你们死亡」。七是完全之数，七天的隔离让承接圣职的过程完整。「免得死亡」预告下一章之后的事：靠近圣者是危险的，必须照神的方式。这里对「死亡」的理由，经文没有细说。",
+        "en": "Verses 33–35 say they may not leave for seven days \"lest you die.\" Seven is the number of completeness, so the ordination is full. \"Lest you die\" anticipates what follows: drawing near the Holy One is dangerous unless done God's way. The text does not detail the cause."
+      },
+      "relatedVerses": [
+        33,
+        34,
+        35
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "会众与洗礼",
+        "en": "Congregation and washing"
+      },
+      "note": {
+        "zh": "在众人面前，用水洗净。",
+        "en": "Before all, washed with water."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "圣衣与膏油",
+        "en": "Garments and anointing"
+      },
+      "note": {
+        "zh": "衣服、冠冕、膏油。",
+        "en": "Garments, turban, oil."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "赎罪祭与燔祭",
+        "en": "Sin and burnt offerings"
+      },
+      "note": {
+        "zh": "先洁净，再奉献。",
+        "en": "Cleansed first, then dedicated."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "title": {
+        "zh": "承接圣职的血",
+        "en": "Ordination blood"
+      },
+      "note": {
+        "zh": "耳、手、脚。",
+        "en": "Ear, hand, foot."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 6,
+      "word": "洗",
+      "note": {
+        "zh": "「洗」是洁净礼，先于穿圣衣。",
+        "en": "\"Wash\" is a cleansing rite before the holy garments."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "乌陵和土明",
+      "note": {
+        "zh": "「乌陵和土明」是求问神旨意的器具，详情不明。",
+        "en": "\"Urim and Thummim\" are tools for seeking God's will, details unclear."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "膏",
+      "note": {
+        "zh": "「膏」（mashach）是倒油，「弥赛亚」同字根。",
+        "en": "\"Anoint\" (mashach) is the root of \"Messiah.\""
+      }
+    },
+    {
+      "verse": 22,
+      "word": "承接圣职",
+      "note": {
+        "zh": "「承接圣职」（millu'im）是「填满」。",
+        "en": "\"Ordination\" (millu'im) means \"filling.\""
+      }
+    },
+    {
+      "verse": 29,
+      "word": "摇祭",
+      "note": {
+        "zh": "「摇祭」（tenufah）是在神面前摇动。",
+        "en": "\"Wave offering\" (tenufah) is waved before God."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你的服事是不是先被神洁净、再被差遣？今天先安静片刻，向神交托你的耳朵、双手和脚步。",
+    "en": "Is your service first cleansed by God, then sent? Spend a quiet moment today giving God your ears, hands and feet."
+  }
+}

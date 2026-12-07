@@ -1,0 +1,286 @@
+{
+  "bookId": "leviticus",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 11 章：洁净与不洁净的动物",
+    "en": "Leviticus 11: Clean and Unclean Animals"
+  },
+  "subtitle": {
+    "zh": "你们要圣洁，因为我是圣洁的。",
+    "en": "You shall be holy, for I am holy."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章分别说明哪些动物可吃、哪些不可吃。走兽：蹄分两瓣并且倒嚼的可吃，骆驼、沙番、兔子和猪不可吃（1–8）。水中的：有翅有鳞的可吃，其余「以为可憎」（9–12）。飞鸟：列出雕、乌鸦、鸮鸟等不可吃的种类（13–19）。有翅膀的爬物不可吃，但蝗虫、蚂蚱等有腿能跳的可吃（20–23）。接着讲摸了死的动物如何不洁，要洗衣服，不洁到晚上（24–40）。最后说地上的爬物都可憎（41–43），全章的理由在 44–45 节：「我是耶和华你们的神；所以你们要成为圣洁，因为我是圣洁的……要把洁净的和不洁净的，可吃的与不可吃的活物，都分别出来」（44–47）。",
+    "en": "The chapter sets out which animals may be eaten. Land animals: those with a split hoof that chew the cud are food; camel, hyrax, hare and pig are not (1–8). Water creatures: those with fins and scales may be eaten, the rest are \"detestable\" (9–12). Birds: a list of forbidden eagles, ravens, owls and others (13–19). Winged insects that walk on four legs are forbidden, but locusts and grasshoppers with jointed legs may be eaten (20–23). Then how contact with carcasses makes one unclean until evening, with washing (24–40). Swarming creatures are detestable (41–43). The reason is in 44–47: \"I am the LORD your God. Consecrate yourselves, and be holy, for I am holy… to make a distinction between the unclean and the clean, and between the living creature that may be eaten and the living creature that may not be eaten.\""
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这些饮食规定的原因是什么？",
+        "en": "What is the reason for these dietary laws?"
+      },
+      "answer": {
+        "zh": "学者提出几种解释：（1）卫生与健康；（2）与周围民族的宗教习俗区别；（3）分类与象征：以符合「各从其类」的典型动物为洁净，不合的为不洁（比较创世记 1）；（4）学习分别为圣的训练。经文自己给的理由是 44–45 节：要分别为圣，因为神是圣洁的。学者对哪种解释最主要没有定论。",
+        "en": "Scholars propose: (1) hygiene and health; (2) distinction from neighboring peoples' religious practices; (3) classification and symbolism, clean animals being typical of their kind (compare Genesis 1); (4) training in being set apart. The text's own reason is 44–45: be holy because God is holy. Scholars have no consensus on which is primary."
+      },
+      "relatedVerses": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么新约信徒不再守这些规定？",
+        "en": "Why don't New Testament believers keep these laws?"
+      },
+      "answer": {
+        "zh": "马可福音 7:19 说耶稣「洁净了一切的食物」；使徒行传 10:9–16 彼得的异象，以及 15 章耶路撒冷会议，都说明外邦信徒不受这些食物规定的约束。罗马书 14:14、提摩太前书 4:4 也有相关教导。基督徒大体认为，这些规定是为了以色列民在当时的分别，现在这个分别已经在基督里改变。也有少数基督徒仍然遵守。",
+        "en": "Mark 7:19 says Jesus \"declared all foods clean,\" Peter's vision (Acts 10:9–16) and the Jerusalem council (Acts 15) show Gentile believers are not bound by food laws, and Romans 14:14 and 1 Timothy 4:4 speak similarly. Most Christians hold the laws marked Israel's distinction then, which has changed in Christ. A minority of Christians still observe them."
+      },
+      "relatedVerses": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Faith question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "有些动物的名称为什么难确定？",
+        "en": "Why are some animal names uncertain?"
+      },
+      "answer": {
+        "zh": "13–19 节的鸟类和 29–30 节的爬物名称，古今译本差别很大，有些词只在这里出现，学者对具体对应哪种动物没有把握。比如「沙番」可能是蹄兔，个别鸟名译法不一。读经时应把重点放在分类原则，而不是每个名称的细节。",
+        "en": "Names of birds in 13–19 and swarming things in 29–30 vary widely among translations; some words occur only here and scholars are unsure of the species. The \"hyrax\" (shaphan) is likely, but other names are disputed. Focus on the principle of classification rather than every name."
+      },
+      "relatedVerses": [
+        5,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「不洁净」与「罪」一样吗？",
+        "en": "Is \"unclean\" the same as \"sinful\"?"
+      },
+      "answer": {
+        "zh": "不一样。吃不洁净的动物或摸死尸，导致的是仪式上的不洁，使人暂时不能进入圣所或参与敬拜，通常洗衣、等到晚上就可以洁净（25、28 节）。这与道德上的罪不同，虽然两者在利未记里有联系。理解这个区别，可以避免把「不洁净」读成「被神厌恶」。",
+        "en": "No. Eating unclean animals or touching carcasses causes ritual uncleanness, temporarily barring someone from the sanctuary or worship, usually remedied by washing and waiting until evening (25, 28). It differs from moral sin though the two are linked in Leviticus. Seeing the difference avoids reading \"unclean\" as \"abhorrent to God.\""
+      },
+      "relatedVerses": [
+        24,
+        25,
+        28,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「我是把你们从埃及地领出来的耶和华」放在这里有什么意义？",
+        "en": "Why \"who brought you up out of Egypt\" here?"
+      },
+      "answer": {
+        "zh": "45 节把饮食规定与出埃及联系起来：神救了他们，所以他们属于神，饮食的分别也成为身份的标记。这与出埃及记 19:5–6「圣洁的国民」相呼应。彼得前书 1:15–16 引用「你们要圣洁，因为我是圣洁的」，把它用于基督徒的生活。",
+        "en": "Verse 45 ties the food laws to the exodus: God rescued them, so they belong to Him, and food distinctions mark identity. It echoes Exodus 19:5–6, \"a holy nation.\" 1 Peter 1:15–16 quotes \"Be holy, for I am holy\" for Christian living."
+      },
+      "relatedVerses": [
+        44,
+        45
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "走兽",
+        "en": "Land animals"
+      },
+      "note": {
+        "zh": "蹄分瓣、倒嚼可吃。",
+        "en": "Split hoof and cud: edible."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "水中与飞鸟",
+        "en": "Water and birds"
+      },
+      "note": {
+        "zh": "有翅有鳞可吃；鸟类有清单。",
+        "en": "Fins and scales; a list of birds."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "title": {
+        "zh": "摸死物的不洁",
+        "en": "Contact with carcasses"
+      },
+      "note": {
+        "zh": "洗衣、等到晚上。",
+        "en": "Wash and wait till evening."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "title": {
+        "zh": "要圣洁，因为我是圣洁的",
+        "en": "Be holy, for I am holy"
+      },
+      "note": {
+        "zh": "全章的理由。",
+        "en": "The reason for the chapter."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "倒嚼",
+      "note": {
+        "zh": "「倒嚼」是反刍。",
+        "en": "\"Chew the cud\" is rumination."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "可憎",
+      "note": {
+        "zh": "「可憎」（sheqetz）是当作可厌之物。",
+        "en": "\"Detestable\" (sheqetz) is something to be shunned."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "不洁净",
+      "note": {
+        "zh": "「不洁净」（tame）是仪式上不可接近圣物。",
+        "en": "\"Unclean\" (tame) means barred from holy things."
+      }
+    },
+    {
+      "verse": 44,
+      "word": "圣洁",
+      "note": {
+        "zh": "「圣洁」（qadosh）是分别出来归神。",
+        "en": "\"Holy\" (qadosh) means set apart for God."
+      }
+    },
+    {
+      "verse": 47,
+      "word": "分别",
+      "note": {
+        "zh": "「分别」（badal）是区分。",
+        "en": "\"Distinguish\" (badal) is to separate."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你生活里有哪些具体的「分别」，让人看出你属于神？今天想一个你愿意坚持的小习惯。",
+    "en": "What concrete \"distinctions\" show you belong to God? Think of one small habit you would keep today."
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "bookId": "leviticus",
+  "chapter": 15,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 15 章：身体分泌物的不洁",
+    "en": "Leviticus 15: Bodily Discharges"
+  },
+  "subtitle": {
+    "zh": "免得他们玷污我的帐幕，就因自己的污秽死亡。",
+    "en": "So that they do not die by defiling my tabernacle that is in their midst."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章讲身体分泌物所带来的仪式性不洁。男人患漏症，他所躺所坐的、他所触摸的都不洁净，摸的人要洗衣、洗澡，不洁净到晚上（1–12）。痊愈后算七天，用活水洗身，第八天献两只鸟，一只赎罪祭，一只燔祭（13–15）。梦遗和性交使人不洁净到晚上，要洗澡（16–18）。女人月经污秽七天，她所躺所坐的和接触她的人都有不洁（19–24）。经期外血漏，不洁与月经时一样，好了计算七天，第八天献两只鸟（25–30）。结尾说：要使以色列人与污秽隔绝，免得玷污神的帐幕（31–33）。",
+    "en": "The chapter deals with ritual uncleanness from bodily discharges. A man with a discharge is unclean, as is whatever he lies on, sits on or touches, and anyone touching them must wash and is unclean until evening (1–12). After healing he counts seven days, washes in running water, and on the eighth day brings two birds, one as a sin offering, one as a burnt offering (13–15). Seminal emission and intercourse make unclean until evening, with bathing (16–18). A woman's monthly period brings seven days of uncleanness, affecting what she lies on or sits on and those who touch her (19–24). A discharge outside her period is treated the same, with seven days after healing and two birds on the eighth (25–30). The close: keep Israel separate from uncleanness, so they do not defile the tabernacle (31–33)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这些规定是在贬低身体或女性吗？",
+        "en": "Do these laws demean the body or women?"
+      },
+      "answer": {
+        "zh": "这些「不洁净」是仪式性的，不是道德上的罪。男性与女性的分泌物都被规定，梦遗、性交也在其中（16–18），说明它们牵涉的是生命与死亡的边界，而不是对性别或身体的轻视。同一个阶段的夫妻关系，在利未记里被视为正常（18 节只是暂时的不洁）。读者应分辨：不洁是隔离圣所，而不是定罪。",
+        "en": "This uncleanness is ritual, not moral sin. Both male and female discharges are regulated, and emission and intercourse are included (16–18), showing the concern is the boundary of life and death, not contempt for the body or a sex. Marital relations are treated as normal (18 is only temporary uncleanness). Uncleanness protects the sanctuary; it is not condemnation."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        31
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「不洁净」为什么与死亡和生命有关？",
+        "en": "Why is uncleanness tied to life and death?"
+      },
+      "answer": {
+        "zh": "学者常见的看法是：流血、分泌和生育，都涉及生命的流失或来源，与死亡的象征相近；神是生命的神，圣所不能与死亡和失序混在一起。31 节说如果不隔离，就会「玷污我的帐幕」而「死亡」。不过经文没有直接解释，这是学者的推论。",
+        "en": "A common scholarly view: blood, discharge and generation involve the loss or source of life and so resemble death symbolically; God is the God of life, and the sanctuary must not mix with death and disorder. Verse 31 says that otherwise they would \"defile my tabernacle\" and \"die.\" The text does not explain directly."
+      },
+      "relatedVerses": [
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么痊愈后还要献赎罪祭和燔祭？",
+        "en": "Why offerings after recovery?"
+      },
+      "answer": {
+        "zh": "13–15、28–30 节在漏症痊愈、计算七天以后，第八天献两只鸟。献祭使人回到圣所前，也有人称之为「重新进入社群」的仪式。这与第 12 章产后的赎罪祭一样，说明「赎罪祭」在这里是处理不洁的，不是对道德之罪的惩罚。",
+        "en": "In 13–15 and 28–30, after recovery and seven days, two birds are offered on the eighth. The offering returns the person to the sanctuary, a rite of re-entry. As with childbirth in ch. 12, the sin offering here deals with uncleanness, not punishment for moral sin."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣与血漏的妇人怎样与这一章相关？",
+        "en": "How do Jesus and the woman with the discharge relate?"
+      },
+      "answer": {
+        "zh": "马可福音 5:25–34 记载一个患了十二年血漏的妇人摸耶稣的衣裳。按这一章（25–27 节），她是不洁的，摸她的人也变得不洁。但耶稣没有变得不洁，反而她得了医治。福音书这样描写，说明耶稣的洁净能力比不洁的传染更大。",
+        "en": "Mark 5:25–34 tells of a woman with a twelve-year discharge touching Jesus' garment. Under this chapter (25–27) she is unclean and would make others unclean. Yet Jesus is not defiled; she is healed. The Gospel shows his cleansing power overcomes the contagion of uncleanness."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "男人的漏症",
+        "en": "A man's discharge"
+      },
+      "note": {
+        "zh": "床、座位与接触都带来不洁。",
+        "en": "Bed, seat and touch spread uncleanness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "洁净后的献祭",
+        "en": "Offering after cleansing"
+      },
+      "note": {
+        "zh": "七天后，第八天献两只鸟。",
+        "en": "Seven days, then two birds."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "title": {
+        "zh": "遗精与月经",
+        "en": "Emission and menstruation"
+      },
+      "note": {
+        "zh": "不洁净到晚上，洗澡。",
+        "en": "Unclean until evening, bathe."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        31,
+        32,
+        33
+      ],
+      "title": {
+        "zh": "与污秽隔绝",
+        "en": "Separated from uncleanness"
+      },
+      "note": {
+        "zh": "免得玷污神的帐幕。",
+        "en": "So as not to defile the tabernacle."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "漏症",
+      "note": {
+        "zh": "「漏症」（zov）是不正常的流出。",
+        "en": "\"Discharge\" (zov) is an abnormal flow."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "洗澡",
+      "note": {
+        "zh": "「洗澡」是用水洗净全身。",
+        "en": "\"Bathe\" is washing the whole body."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "活水",
+      "note": {
+        "zh": "「活水」是流动的水。",
+        "en": "\"Living water\" is running water."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "污秽",
+      "note": {
+        "zh": "「污秽」（niddah）指经期的不洁。",
+        "en": "\"Impurity\" (niddah) is menstrual uncleanness."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "玷污",
+      "note": {
+        "zh": "「玷污」（tame）是使圣所受不洁影响。",
+        "en": "\"Defile\" (tame) is to pollute the sanctuary."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：神连身体上最私密的事也在乎。你有没有把身体里的羞愧、疾病交给神？今天对他说出来。",
+    "en": "God cares even for the most private bodily matters. Have you given Him bodily shame or illness? Tell Him today."
+  }
+}

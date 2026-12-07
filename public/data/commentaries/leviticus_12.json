@@ -1,0 +1,226 @@
+{
+  "bookId": "leviticus",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 12 章：产后的洁净",
+    "en": "Leviticus 12: Purification After Childbirth"
+  },
+  "subtitle": {
+    "zh": "祭司要为她赎罪，她就洁净了。",
+    "en": "The priest shall make atonement for her, and she shall be clean."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "妇人生男孩，不洁净七天，第八天给婴孩行割礼，之后家居三十三天，不可摸圣物，也不可进圣所（1–4）。若生女孩，不洁净两个七天，再家居六十六天（5）。洁净的日子满了，她要带一只一岁的羊羔作燔祭，一只雏鸽或斑鸠作赎罪祭，祭司为她赎罪（6–7）。力量不够的，可以献两只斑鸠或雏鸽，一只作燔祭，一只作赎罪祭（8）。",
+    "en": "A woman who bears a son is unclean seven days; on the eighth the boy is circumcised, and she stays thirty-three more days in blood purification, not touching holy things or entering the sanctuary (1–4). If she bears a daughter, she is unclean two weeks and stays sixty-six days (5). When the days are completed she brings a one-year-old lamb as a burnt offering and a pigeon or turtledove as a sin offering, and the priest makes atonement (6–7). If she cannot afford a lamb, two turtledoves or pigeons, one for the burnt offering and one for the sin offering (8)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "生孩子是罪吗？为什么要献赎罪祭？",
+        "en": "Is childbirth sin? Why a sin offering?"
+      },
+      "answer": {
+        "zh": "不是。生育是神的祝福（创世记 1:28）。这里的「不洁净」是仪式性的，因为流血和分泌物与生命的边界相关，使人暂时不能进圣所。「赎罪祭」（chatta't）在利未记里也用于处理不洁，不限于道德上的罪（比较 14:19）。学者对此有不同解释，有人认为是为洁净仪式的完成，有人认为反映生死边缘的危险。",
+        "en": "No. Childbearing is God's blessing (Genesis 1:28). The \"uncleanness\" here is ritual, linked to blood and discharge at the boundary of life, temporarily barring entry to the sanctuary. The sin offering (chatta't) in Leviticus also deals with uncleanness, not only moral sin (compare 14:19). Scholars explain differently: completing purification, or reflecting danger on the edge of life and death."
+      },
+      "relatedVerses": [
+        2,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Misreading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么生女孩的日子加倍？",
+        "en": "Why double the days for a daughter?"
+      },
+      "answer": {
+        "zh": "5 节生女孩，不洁净期是生男孩的两倍。经文没有解释原因。有人推测与女婴将来的生育能力有关，也有人认为是文化背景所致，学者没有定论。读者应注意，这是仪式上的规定，并不表示女孩的价值较低。",
+        "en": "Verse 5 doubles the period for a daughter. The text gives no reason. Some guess it relates to the girl's later childbearing, others to cultural background; scholars have no consensus. Note this is ritual regulation and does not imply lesser value for girls."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第八天行割礼与这里有什么关系？",
+        "en": "How does circumcision on the eighth day relate?"
+      },
+      "answer": {
+        "zh": "3 节重申创世记 17:12 亚伯拉罕之约的割礼要在第八天行。这里把它放在产后洁净的规定里，说明婴孩被纳入约，与母亲的洁净同时发生。",
+        "en": "Verse 3 restates the Abrahamic covenant sign of circumcision on the eighth day (Genesis 17:12). Placing it among the postpartum rules shows the infant being brought into the covenant alongside the mother's purification."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣家庭怎样应用这条例？",
+        "en": "How did Jesus' family apply this?"
+      },
+      "answer": {
+        "zh": "路加福音 2:22–24 记载马利亚按律法的规定，在洁净的日子满了，献上「一对斑鸠或是两只雏鸽」，这是 8 节穷人的献法。它既说明他们遵行律法，也说明他们的家境并不宽裕。",
+        "en": "Luke 2:22–24 records Mary offering \"a pair of turtledoves or two young pigeons\" when her days of purification were completed, the poor's offering of verse 8. It shows they kept the law and that the family was not well off."
+      },
+      "relatedVerses": [
+        6,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "生男孩",
+        "en": "Birth of a son"
+      },
+      "note": {
+        "zh": "七天加三十三天。",
+        "en": "Seven days plus thirty-three."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "生女孩",
+        "en": "Birth of a daughter"
+      },
+      "note": {
+        "zh": "加倍的日子。",
+        "en": "Doubled days."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "洁净之礼",
+        "en": "The rite of cleansing"
+      },
+      "note": {
+        "zh": "燔祭与赎罪祭。",
+        "en": "Burnt and sin offering."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "贫穷者的献法",
+        "en": "Offering of the poor"
+      },
+      "note": {
+        "zh": "两只鸟。",
+        "en": "Two birds."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "不洁净",
+      "note": {
+        "zh": "「不洁净」是仪式性的。",
+        "en": "\"Unclean\" here is ritual."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "割礼",
+      "note": {
+        "zh": "「割礼」是约的记号。",
+        "en": "\"Circumcision\" is the covenant sign."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "产血",
+      "note": {
+        "zh": "「产血」指生产后的出血。",
+        "en": "\"Blood of purifying\" refers to postpartum bleeding."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "赎罪祭",
+      "note": {
+        "zh": "「赎罪祭」（chatta't）也用于洁净。",
+        "en": "\"Sin offering\" (chatta't) also serves cleansing."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "力量",
+      "note": {
+        "zh": "「力量」指经济能力。",
+        "en": "\"Means\" refers to financial ability."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：神对一位新妈妈的洁净与体恤有细致的安排。你身边有没有刚经历生产或艰难的人？今天给她一点实际的帮助。",
+    "en": "God made careful provision for a new mother. Is someone near you recovering from birth or hardship? Give her practical help today."
+  }
+}

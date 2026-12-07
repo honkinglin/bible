@@ -1,0 +1,256 @@
+{
+  "bookId": "leviticus",
+  "chapter": 17,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "利未记 第 17 章：血与生命",
+    "en": "Leviticus 17: Blood and Life"
+  },
+  "subtitle": {
+    "zh": "因为活物的生命是在血中。",
+    "en": "For the life of the flesh is in the blood."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章命令以色列人宰牛、羊、山羊必须带到会幕门口献给耶和华，不可在营内营外随意宰杀，否则「流血的罪必归到那人身上……要从民中剪除」（1–5）。目的是使他们不再献祭给「鬼魔」（7）。燔祭或平安祭也必须带到会幕门口（8–9）。吃血的人，神要「向他变脸」，把他剪除；理由是：「因为活物的生命是在血中。我把这血赐给你们，可以在坛上为你们的生命赎罪；因血里有生命，所以能赎罪」（10–12）。打猎得到的禽兽，要放出血来用土掩盖（13–14）。吃自死的或被野兽撕裂的，要洗衣洗身，不洁净到晚上（15–16）。",
+    "en": "All Israelites who slaughter an ox, lamb or goat must bring it to the tent's entrance as an offering to the LORD, not slaughter it at will in or outside the camp, or \"bloodguilt shall be imputed to that man… he shall be cut off\" (1–5). The aim is that they no longer sacrifice to \"goat demons\" (7). Burnt or other sacrifices must also be brought to the entrance (8–9). Whoever eats blood, God will \"set my face against\" and cut off. The reason: \"For the life of the flesh is in the blood, and I have given it for you on the altar to make atonement for your souls, for it is the blood that makes atonement by the life\" (10–12). Game hunted must have its blood poured out and covered with earth (13–14). One who eats what dies naturally or is torn by beasts must wash and is unclean till evening (15–16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「生命是在血中」是什么意思？",
+        "en": "What does \"the life is in the blood\" mean?"
+      },
+      "answer": {
+        "zh": "11、14 节说血就是生命。血被看为神所赐的生命，所以归给神，用在坛上赎罪，不可当作食物。这是旧约对血的神学：血代表生命，赎罪靠生命的付出。注意 11 节的重点是「血里有生命，所以能赎罪」，而不是血本身有魔力。",
+        "en": "Verses 11 and 14 say blood is life. Blood is life given by God and so belongs to Him, used on the altar for atonement, not as food. Old Testament blood theology: blood represents life, and atonement comes by life given. Note the emphasis in 11: because life is in the blood, it atones, not that blood has magic."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        14
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「鬼魔」是什么？",
+        "en": "What are the \"goat demons\"?"
+      },
+      "answer": {
+        "zh": "7 节的「鬼魔」（se'irim）字面意思是「山羊」或「毛茸茸的」，指旷野里被民间拜的邪灵或神像，与代下 11:15、以赛亚书 13:21 同词。经文说禁止在田野私下宰杀的原因之一，是防止他们把祭献给这类东西。这说明集中到会幕献祭，是为了保持单一的敬拜。",
+        "en": "The \"goat demons\" (se'irim) of verse 7 literally means \"goats\" or \"hairy ones,\" wilderness spirits or idols worshiped in popular religion (same word in 2 Chronicles 11:15 and Isaiah 13:21). Part of the reason for banning private slaughter in the field is to prevent offering to such things. Centralizing sacrifice at the tent kept worship single."
+      },
+      "relatedVerses": [
+        5,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么所有宰杀都要带到会幕？",
+        "en": "Why must all slaughter be brought to the tent?"
+      },
+      "answer": {
+        "zh": "3–5 节规定，凡宰牛、羊、山羊，都要献给耶和华作平安祭。这条在申命记 12:15–16、20–21 有放宽：进迦南地后，离圣所远的人可以在家中宰杀吃肉，只要不吃血。学者认为利未记 17 章是旷野期间的规定，申命记是考虑到定居后的变化。",
+        "en": "Verses 3–5 require slaughter of ox, lamb or goat to be offered as peace offerings. Deuteronomy 12:15–16, 20–21 relaxes this: after entering Canaan, those far from the sanctuary may slaughter at home, only not eating blood. Scholars see Leviticus 17 as for the wilderness period, Deuteronomy adjusting for settled life."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么也适用于「寄居的外人」？",
+        "en": "Why also for the \"sojourner\"?"
+      },
+      "answer": {
+        "zh": "8、10、12、13 节多次提到「寄居在你们中间的外人」。他们要遵守同样的血规，这说明这些规定关系到社群的圣洁，不分出身。同样，徒 15:20、29 对外邦信徒的要求包含「禁戒血」，学者认为与此有关，但对如何应用有分歧。",
+        "en": "Verses 8, 10, 12, 13 repeatedly mention the sojourner \"who sojourns among them.\" They keep the same blood rules, showing these laws concern communal holiness regardless of origin. Acts 15:20, 29 includes \"abstain from blood\" for Gentile believers, which scholars connect to this, though application is debated."
+      },
+      "relatedVerses": [
+        8,
+        10,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「向他变脸」是什么意思？",
+        "en": "What does \"set my face against\" mean?"
+      },
+      "answer": {
+        "zh": "10 节神说要「向那吃血的人变脸」。这是神亲自对付的严重表达，也出现在 20:3、5、6 与 26:17。「剪除」的意思，见第 7 章的讨论。这个措辞表示神把这条规定看得极其重要。",
+        "en": "In verse 10 God says He will \"set my face against\" the one who eats blood. It signals personal divine dealing, also in 20:3, 5, 6 and 26:17. For \"cut off,\" see ch. 7. The wording shows how seriously God takes the rule."
+      },
+      "relatedVerses": [
+        10,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "宰杀要带到会幕",
+        "en": "Slaughter at the tent"
+      },
+      "note": {
+        "zh": "流血的罪归到那人身上。",
+        "en": "Bloodguilt on the one who does not."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "不可再献给鬼魔",
+        "en": "No more to goat demons"
+      },
+      "note": {
+        "zh": "单一的敬拜。",
+        "en": "Undivided worship."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "血里有生命，所以能赎罪",
+        "en": "Life in the blood makes atonement"
+      },
+      "note": {
+        "zh": "全章的中心。",
+        "en": "The center of the chapter."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "放血与自死的",
+        "en": "Draining blood; carcasses"
+      },
+      "note": {
+        "zh": "用土掩盖；洗衣洗身。",
+        "en": "Cover with earth; wash."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "流血的罪",
+      "note": {
+        "zh": "「流血的罪」指杀生没有献给耶和华的罪责。",
+        "en": "\"Bloodguilt\" is guilt for killing without offering to the LORD."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "鬼魔",
+      "note": {
+        "zh": "「鬼魔」（se'irim）字面是「山羊」。",
+        "en": "\"Goat demons\" (se'irim) literally \"goats.\""
+      }
+    },
+    {
+      "verse": 10,
+      "word": "变脸",
+      "note": {
+        "zh": "「变脸」（natan panim）是神亲自对付。",
+        "en": "\"Set my face\" (natan panim) means God deals with it personally."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "赎罪",
+      "note": {
+        "zh": "「赎罪」（kaphar）是遮盖、赎回。",
+        "en": "\"Atone\" (kaphar) is to cover or ransom."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "掩盖",
+      "note": {
+        "zh": "「用土掩盖」是尊重生命。",
+        "en": "\"Cover with earth\" is respect for life."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你怎样看待生命？今天对一件被你当作平常的事（食物、时间、人），多一分敬重与感恩。",
+    "en": "How do you regard life? Today give one thing you take for granted, whether food, time or a person, more respect and thanks."
+  }
+}
