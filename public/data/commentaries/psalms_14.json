@@ -1,0 +1,195 @@
+{
+  "bookId": "psalms",
+  "chapter": 14,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 14 篇：愚顽人",
+    "en": "Psalm 14: The Fool"
+  },
+  "subtitle": {
+    "zh": "「没有神」的人活出了什么？保罗在罗马书里借这首诗说出一个沉重的结论。",
+    "en": "What does \"no God\" look like in life? Paul uses this psalm in Romans for a sobering conclusion."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "诗开头就说：愚顽人心里说，没有神。他们都是邪恶，行了可憎恶的事。耶和华从天上垂看世人，要看有没有明白的、寻求神的。结果是：他们都偏离正路，一同变为污秽，没有行善的，连一个也没有。这些作孽的人吞吃神的百姓如吃饭，却不求告耶和华。他们大大害怕，因为神在义人中间。诗人盼望救恩从锡安而出，救回被掳的子民。",
+    "en": "The psalm begins: the fool says in his heart, \"There is no God.\" They are corrupt and do abominable deeds. The LORD looks down from heaven to see if any understand and seek God. The result: all have turned aside, together become corrupt; there is none who does good, not even one. These evildoers devour God's people as they eat bread and do not call on the LORD. They are in great terror, for God is with the generation of the righteous. The psalmist longs for salvation to come out of Zion and for God to restore his people."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「愚顽人」是指没有学问的人吗？",
+        "en": "Does \"fool\" mean someone uneducated?"
+      },
+      "answer": {
+        "zh": "不是。圣经中的「愚顽」（nabal）是道德上的概念，指不顾神、活得好像没有神的人，而不是智商低。第 1 节说「心里说」，不一定是公开的理论上的否认，而是实际上的生活态度。参考诗篇 10:4。",
+        "en": "No. The biblical \"fool\" (nabal) is a moral category: one who disregards God and lives as if he does not exist, not one of low intelligence. \"Says in his heart\" need not be a public theoretical denial but a practical attitude toward life. Compare Psalm 10:4."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「没有一个人行善」是说人都是恶人吗？",
+        "en": "Does \"no one does good\" mean all people are monsters?"
+      },
+      "answer": {
+        "zh": "这里的「善」是指在神面前真正的公义与寻求神。保罗在罗马书 3:10-12 引用了诗篇 14（和诗篇 53），论证没有人靠自己在神面前称义。这是在讨论人与神的关系，不是否认人在日常生活中有善行。诗篇 14 的上下文也说「神在义人的族类中」（14:5），可见诗人认为世上仍有义人，所以这里是一个概括性的、强调的说法。",
+        "en": "\"Good\" here means real righteousness before God and seeking him. Paul quotes Psalm 14 (and 53) in Romans 3:10-12 to argue that no one is justified before God by themselves. It is about humanity's standing before God, not a denial of everyday good deeds. The psalm itself says \"God is with the generation of the righteous\" (14:5), so the statement is a sweeping, emphatic generalization."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么诗篇 14 和 53 几乎一样？",
+        "en": "Why are Psalms 14 and 53 nearly identical?"
+      },
+      "answer": {
+        "zh": "这两篇内容大体相同，主要差别在神的名称：诗篇 14 用「耶和华」，诗篇 53 用「神」（Elohim），第 5 节也有差异。学者推测它们来自不同的诗集编辑传统，被分别收入。这说明诗篇是经过编辑整理的合集。",
+        "en": "The two are largely the same, differing mainly in divine names: Psalm 14 uses \"LORD\" and Psalm 53 \"God\" (Elohim), with differences in verse 5. Scholars infer they come from different editorial collections, each preserved. It shows the Psalter is an edited collection."
+      },
+      "relatedVerses": [
+        1,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "最后一节的「被掳」指什么？",
+        "en": "What does \"captivity\" in the last verse mean?"
+      },
+      "answer": {
+        "zh": "「救回被掳的子民」这个短语在原文可以指「恢复他们的境况」，不一定限于巴比伦被掳。许多解经家认为，这一节可能是后来编辑时加上的，用来把这首诗放进整个民族的盼望。我们不必断定，意思是清楚的：诗人盼望神亲自来拯救。",
+        "en": "The phrase translated \"restores the fortunes\" or \"brings back captives\" in Hebrew can mean restoring their condition, not necessarily the Babylonian exile alone. Some interpreters think the verse may have been added in editing to set the psalm within the nation's hope. We need not settle that; the meaning is clear: the psalmist longs for God himself to save."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "心里说：没有神",
+        "en": "Says in his heart: no God"
+      },
+      "note": {
+        "zh": "真正的问题在心，不只在头脑。",
+        "en": "The real issue is in the heart, not just the mind."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "耶和华垂看世人",
+        "en": "The LORD looks down"
+      },
+      "note": {
+        "zh": "神主动察看，也在寻找。",
+        "en": "God actively looks, searching."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "愿救恩从锡安而出",
+        "en": "Salvation out of Zion"
+      },
+      "note": {
+        "zh": "整首诗最终的盼望是神的拯救。",
+        "en": "The ultimate hope is God's rescue."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "愚顽人",
+      "note": {
+        "zh": "原文 nabal，是道德上的愚蠢。",
+        "en": "Hebrew nabal, moral foolishness."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "偏离正路",
+      "note": {
+        "zh": "指离开神所指引的道路。",
+        "en": "Turning aside from the path God marks."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "害怕",
+      "note": {
+        "zh": "原文是「恐惧大大临到」，指突然的惊吓。",
+        "en": "The Hebrew speaks of terror coming suddenly."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "避难所",
+      "note": {
+        "zh": "神是困苦人可以逃往的安全之地。",
+        "en": "God is the safe place for the afflicted."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "读这首诗时，不要只想「那些人」。每一个人都需要这首诗里那句祈求：愿救恩从锡安而出。",
+    "en": "When reading this psalm do not think only of \"those people.\" All of us need the prayer in it: may salvation come out of Zion."
+  }
+}

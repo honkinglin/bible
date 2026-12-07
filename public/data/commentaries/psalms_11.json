@@ -1,0 +1,193 @@
+{
+  "bookId": "psalms",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 11 篇：不逃，因为有避难所",
+    "en": "Psalm 11: Why Not Flee? I Have a Refuge"
+  },
+  "subtitle": {
+    "zh": "朋友劝他像鸟一样逃走，诗人却说：我已经投靠耶和华。",
+    "en": "Friends tell him to fly like a bird to the mountains; he answers, I have already taken refuge in the LORD."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "诗人说：我是投靠耶和华。可是身边的人劝他：你当像鸟飞往你的山去。因为恶人弯弓搭箭，要在暗中射正直的人，社会的根基似乎都毁坏了，义人还能做什么呢？诗人的回答是抬头看：耶和华在他的圣殿里，他的宝座在天上，他的慧眼察看世人。神试验义人，恨恶喜爱强暴的人，也要审判恶人。因为耶和华是公义的，正直人必得见他的面。",
+    "en": "The psalmist says: in the LORD I take refuge. Yet people urge him: flee like a bird to your mountain. The wicked bend the bow to shoot the upright in the dark, and when foundations are destroyed, what can the righteous do? His answer is to look up: the LORD is in his holy temple, his throne is in heaven, his eyes see all humanity. God tests the righteous, hates those who love violence, and will judge the wicked. For the LORD is righteous, he loves righteous deeds, and the upright will see his face."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "朋友劝他逃走，是错的吗？",
+        "en": "Is the friends' advice to flee wrong?"
+      },
+      "answer": {
+        "zh": "经文没有说逃走一定是错，圣经里大卫自己就有逃避扫罗和押沙龙的时候。这里的问题在于逃走背后的假设：如果「根基毁坏」，就没有什么可以做了。诗人的回应是：根基并非只在人间的秩序，神仍然坐在宝座上。他不是在鼓励冒险，而是在问：我们的安全感究竟建立在什么上。",
+        "en": "The text does not say fleeing is always wrong, and David himself fled Saul and Absalom. The issue is the assumption behind the advice: if foundations are destroyed, nothing can be done. The psalmist replies that the foundation is not only human order, for God still sits on his throne. He is not encouraging recklessness but asking where our security finally rests."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「根基若毁坏」指什么？",
+        "en": "What are the \"foundations\"?"
+      },
+      "answer": {
+        "zh": "这个词指社会的基本秩序，如公义、法律、信任。当这些都瓦解时，信徒确实会感到无力。诗人没有否认这种感受，反而诚实地写了出来，然后用第 4 节转向神的主权作回应。",
+        "en": "The word refers to society's basic order such as justice, law and trust. When these collapse, believers do feel powerless. The psalmist does not deny that feeling but writes it honestly, then answers in verse 4 by turning to God's sovereignty."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「火、硫磺、热风」是什么？",
+        "en": "What are \"fire and sulfur and a scorching wind\"?"
+      },
+      "answer": {
+        "zh": "「火与硫磺」令人想起所多玛和蛾摩拉的毁灭（创世记 19:24），在圣经中常用来象征神的审判。这里的「杯」是旧约常见的比喻，表示神所分给人的命运（参诗篇 75:8）。这是诗歌中的形象语言，意思是恶人最终难逃神的审判。",
+        "en": "\"Fire and sulfur\" recalls the destruction of Sodom and Gomorrah (Genesis 19:24) and is a common biblical sign of divine judgment. The \"cup\" is an Old Testament figure for the lot God assigns (compare Psalm 75:8). It is figurative poetry saying the wicked will not escape God's judgment."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「得见他的面」是什么意思？",
+        "en": "What does it mean to \"see his face\"?"
+      },
+      "answer": {
+        "zh": "这是与神亲近的象征，在圣经中常指蒙悦纳、与神相交。诗篇 17:15 也有类似的说法。新约在这里加添了更完整的盼望：「现在是对着镜子观看，模糊不清，到那时就要面对面了」（哥林多前书 13:12）。",
+        "en": "It is a symbol of nearness to God, often meaning acceptance and fellowship. Psalm 17:15 speaks similarly. The New Testament deepens the hope: \"now we see in a mirror dimly, but then face to face\" (1 Corinthians 13:12)."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "我是投靠耶和华",
+        "en": "In the LORD I take refuge"
+      },
+      "note": {
+        "zh": "整首诗的立场，先于所有的论证。",
+        "en": "The psalm's stance, before any argument."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "耶和华在他的圣殿里",
+        "en": "The LORD is in his holy temple"
+      },
+      "note": {
+        "zh": "当地上的根基动摇时，天上的宝座没有动。",
+        "en": "When earth's foundations shake, heaven's throne does not."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "正直人必得见他的面",
+        "en": "The upright will see his face"
+      },
+      "note": {
+        "zh": "整首诗的盼望。",
+        "en": "The hope of the whole psalm."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "你的山",
+      "note": {
+        "zh": "逃往山中是古代躲避追兵的常见做法。",
+        "en": "Fleeing to the hills was a common way to escape pursuers."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "暗中射",
+      "note": {
+        "zh": "形容恶人不光明正大，而是暗算。",
+        "en": "The wicked strike by stealth rather than openly."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "慧眼",
+      "note": {
+        "zh": "直译是「眼睛」，指神看清一切。",
+        "en": "Literally \"eyes,\" meaning God sees everything clearly."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "试验",
+      "note": {
+        "zh": "像试炼金属那样，神检验人的心。",
+        "en": "As metal is refined, God examines the heart."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当「别人都说该逃」的时候，先问自己：我的安全感建立在什么上？花一分钟，念一遍第 4 节。",
+    "en": "When \"everyone says run,\" first ask what your sense of security is built on. Take one minute to read verse 4 aloud."
+  }
+}

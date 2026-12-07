@@ -1,0 +1,192 @@
+{
+  "bookId": "psalms",
+  "chapter": 13,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 13 篇：还要多久？",
+    "en": "Psalm 13: How Long?"
+  },
+  "subtitle": {
+    "zh": "四个「到几时」，一个转折，短短六节，从哀叹走到歌唱。",
+    "en": "Four \"how longs,\" one turn, six short verses from sighing to singing."
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "诗人连问四个「到几时」：你忘记我要到几时？你掩面不顾我要到几时？我心里筹算、终日愁苦要到几时？我的仇敌升高压制我要到几时？然后他求神看顾、应允，使他眼目光明，免得沉睡至死，也免得仇敌说「我胜了他」。到了最后两节，他说：但我倚靠你的慈爱，我的心因你的救恩快乐，我要向耶和华歌唱，因为他用厚恩待我。",
+    "en": "The psalmist asks four times, \"How long?\" How long will you forget me? Hide your face? How long must I wrestle with my thoughts and have sorrow in my heart all day? How long will my enemy be exalted over me? Then he asks God to consider and answer, to light up his eyes lest he sleep in death, and lest his enemy say, \"I have prevailed.\" In the last two verses he says: but I trust in your steadfast love; my heart will rejoice in your salvation; I will sing to the LORD, because he has dealt bountifully with me."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么一连用四个「到几时」？",
+        "en": "Why four \"how longs\" in a row?"
+      },
+      "answer": {
+        "zh": "重复在希伯来诗歌中有强调的作用。四个问题分别指向神（忘记我、掩面）、诗人自己（心里筹算、愁苦），和仇敌（升高压制）。这样，诗人把自己的整个处境，从三个方向，摆在神面前。",
+        "en": "Repetition in Hebrew poetry stresses. The four questions point to God (forgetting, hiding), to himself (anxious thoughts, sorrow) and to the enemy (exalted over him). He lays his whole situation before God from three angles."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "神真的「忘记」了吗？",
+        "en": "Has God really \"forgotten\"?"
+      },
+      "answer": {
+        "zh": "诗人的感受是被忘记，但他并不是在说神真的忘了。这是哀歌的诚实：说出感受，不等于否定神的信实。诗篇 13 篇的结构表明，这些感受并没有被压抑，也没有被当作最后的结论。",
+        "en": "The psalmist feels forgotten but is not asserting that God actually forgot. This is lament's honesty: stating the feeling is not denying God's faithfulness. The structure shows these feelings are neither suppressed nor treated as the last word."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「使我眼目光明」是什么意思？",
+        "en": "What does \"light up my eyes\" mean?"
+      },
+      "answer": {
+        "zh": "在希伯来思维里，眼睛的明亮代表生命力和活力，眼目昏花则代表衰弱将死（参诗篇 6:7，38:10）。诗人求神使他重新有力，免得「沉睡至死」，这里的「睡」是死亡的婉称。",
+        "en": "In Hebrew thought bright eyes indicate vitality and dim eyes weakness near death (compare Psalm 6:7, 38:10). The psalmist asks God to renew him lest he \"sleep the sleep of death,\" a euphemism for dying."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "处境没变，为什么诗人突然歌唱？",
+        "en": "Nothing has changed, so why does he suddenly sing?"
+      },
+      "answer": {
+        "zh": "第 5 节以「但」开头，是整首诗的转折点。经文没有说苦难已经结束。诗人的歌唱建立在两件事上：神的慈爱（hesed）和他对救恩的确信。有人称这是信心的选择：在尚未看见之前，先决定倚靠。",
+        "en": "Verse 5 begins with \"But,\" the psalm's pivot. Nothing says the trouble has ended. His singing rests on two things: God's steadfast love (hesed) and certainty of salvation. Some call it a choice of faith: before seeing, deciding to trust."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "你忘记我要到几时呢",
+        "en": "How long will you forget me?"
+      },
+      "note": {
+        "zh": "这样的问题是被允许的。",
+        "en": "Such a question is permitted."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "但我倚靠你的慈爱",
+        "en": "But I trust in your steadfast love"
+      },
+      "note": {
+        "zh": "一个「但」字，把整首诗转向。",
+        "en": "A single \"but\" turns the whole psalm."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "他用厚恩待我",
+        "en": "He has dealt bountifully with me"
+      },
+      "note": {
+        "zh": "在困境中也能数算恩典。",
+        "en": "Counting grace even in trouble."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "掩面",
+      "note": {
+        "zh": "在圣经中，神「掩面」意味着他似乎不再施恩。",
+        "en": "In Scripture God \"hiding his face\" means he seems to withhold favor."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "筹算",
+      "note": {
+        "zh": "指在心里翻来覆去地想办法，无济于事。",
+        "en": "Turning over plans in the heart, to no avail."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "摇动",
+      "note": {
+        "zh": "指跌倒、失败。",
+        "en": "Stumbling or falling."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "慈爱",
+      "note": {
+        "zh": "hesed，立约之爱。",
+        "en": "Hesed, covenant love."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你正在问「到几时」，不妨照着这首诗的顺序祷告：先说出你的问题，再提出请求，最后只说一句「但我倚靠你」。",
+    "en": "If you are asking \"how long,\" you might pray in this order: state your question, make your request, then say just one line, \"But I trust you.\""
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "bookId": "psalms",
+  "chapter": 15,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 15 篇：谁能住在你的圣山？",
+    "en": "Psalm 15: Who May Dwell on Your Holy Hill?"
+  },
+  "subtitle": {
+    "zh": "一首简短的入场守则，列出敬拜者的品格：话语诚实，待人公义，对钱财有节制。",
+    "en": "A short entrance liturgy listing the worshiper's character: honest speech, just dealing, restraint with money."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "诗人问：耶和华啊，谁能寄居你的帐幕？谁能住在你的圣山？答案不是一个仪式，而是一串生活的样子：行为正直、做事公义、心里说实话；不谗谤人、不恶待朋友、不毁谤邻里；藐视匪类，尊重敬畏耶和华的人；发了誓，即使吃亏也不更改；不放债取利、不受贿赂以害无辜。行这些事的人必永不动摇。",
+    "en": "The psalmist asks: LORD, who may sojourn in your tent? Who may dwell on your holy hill? The answer is not a ritual but a way of life: walking blamelessly, doing what is right, speaking truth from the heart; no slander, no wrong to a friend, no reproach against a neighbor; despising the vile but honoring those who fear the LORD; keeping an oath even to his hurt; not lending at interest or taking a bribe against the innocent. He who does these things shall never be moved."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这是在教导「靠行为得救」吗？",
+        "en": "Does this teach salvation by works?"
+      },
+      "answer": {
+        "zh": "诗篇 15 篇不是在讨论如何得救，而是在描述什么样的生命适合来到神面前敬拜。以色列人是在神已经拯救他们、与他们立约之后，才被呼召过这样的生活。新约强调，我们得以亲近神，是因基督，而不是自己的品行；同时，真实的信仰一定会结出这样的果子（雅各书 2:17-18）。",
+        "en": "Psalm 15 is not about how to be saved but what life fits coming into God's presence in worship. Israel was called to this life after God had already redeemed them and made a covenant. The New Testament says our access to God is through Christ, not our conduct; yet real faith will bear this kind of fruit (James 2:17-18)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        5
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么「说话」占了这么大比重？",
+        "en": "Why so much about speech?"
+      },
+      "answer": {
+        "zh": "在这首短诗里，「心里说实话」「不谗谤」「不毁谤」「发誓不改」都与话语有关。可见在古代以色列，诚信的言语是社会与信仰生活的基础。这与诗篇 12 篇的主题也相呼应。",
+        "en": "In this short psalm, speaking truth in the heart, no slander, no reproach, keeping oaths all concern speech. Truthful words were the foundation of social and religious life in ancient Israel. It echoes the theme of Psalm 12."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「不放债取利」是禁止一切利息吗？",
+        "en": "Does \"does not lend at interest\" forbid all interest?"
+      },
+      "answer": {
+        "zh": "在摩西律法中，对贫穷的同胞借钱不可取利（出埃及记 22:25，利未记 25:35-37）。这条规定的出发点是保护贫困者，不让人趁别人的困境牟利，并不是在规范现代金融体系。理解这一节时，要注意它背后保护弱者的原则。",
+        "en": "Mosaic law forbade charging interest on loans to poor fellow Israelites (Exodus 22:25, Leviticus 25:35-37). The aim was protecting the poor from being exploited, not regulating modern finance. In reading this verse, notice the underlying principle of protecting the weak."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这首诗和别的经文有什么关系？",
+        "en": "How does this relate to other passages?"
+      },
+      "answer": {
+        "zh": "诗篇 24:3-6、以赛亚书 33:14-16 和弥迦书 6:6-8 都有类似的问答：谁能到神面前？这种体裁常被称为「入门礼仪」（entrance liturgy），可能是敬拜者上圣殿时唱的。许多基督徒读这首诗时，也会想到耶稣是那位完全符合这些条件的人。",
+        "en": "Psalm 24:3-6, Isaiah 33:14-16 and Micah 6:6-8 pose similar questions: who may come before God? The genre is often called an entrance liturgy, possibly sung as worshipers approached the temple. Many Christians reading it also think of Jesus as the one who perfectly fits these conditions."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "谁能住在你的圣山",
+        "en": "Who may dwell on your holy hill?"
+      },
+      "note": {
+        "zh": "问题本身就是敬畏。",
+        "en": "The question itself is reverence."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "心里说实话",
+        "en": "Speaks truth in his heart"
+      },
+      "note": {
+        "zh": "诚实从内心开始。",
+        "en": "Honesty begins in the heart."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "虽然自己吃亏也不更改",
+        "en": "Keeps his oath even to his hurt"
+      },
+      "note": {
+        "zh": "承诺的价值，在付出代价时才显明。",
+        "en": "The worth of a promise shows when it costs."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "寄居",
+      "note": {
+        "zh": "指暂住的客人，被邀请的客人，有被款待的含义。",
+        "en": "A guest-sojourner, an invited guest enjoying hospitality."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "圣山",
+      "note": {
+        "zh": "指锡安，神所选的居所。",
+        "en": "Zion, God's chosen dwelling."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "匪类",
+      "note": {
+        "zh": "指品格卑劣、被神弃绝的人。",
+        "en": "The vile, those rejected by God."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "永不动摇",
+      "note": {
+        "zh": "形容生命稳固，与诗篇 1 篇的树呼应。",
+        "en": "Describes a secure life, echoing the tree of Psalm 1."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "读一遍这首诗，挑一句最让你不舒服的，这个星期只做一件与它有关的小事，例如兑现一个被你拖延的承诺。",
+    "en": "Read the psalm and pick the line that makes you most uncomfortable. This week do one small thing about it, such as keeping a promise you have put off."
+  }
+}
