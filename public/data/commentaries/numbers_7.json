@@ -1,0 +1,252 @@
+{
+  "bookId": "numbers",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 7 章：众首领的奉献",
+    "en": "Numbers 7: The Offerings of the Tribal Leaders"
+  },
+  "subtitle": {
+    "zh": "摩西进会幕要与耶和华说话的时候，听见……有与他说话的声音。",
+    "en": "When Moses went into the tent of meeting to speak with the LORD, he heard the voice speaking to him."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "帐幕立完、用膏抹了之后，十二个支派的首领来奉献：六辆篷子车和十二只公牛，交给利未人使用，革顺得两辆车四只牛，米拉利得四辆车八只牛，哥辖没有，因为他们要肩抬圣物（1–9）。接着十二位首领每天一位，连续十二天为坛行奉献之礼（10–83）。每人的供物完全相同：一个银盘子（一百三十舍客勒）、一个银碗（七十舍客勒），盛满素祭的细面；一个金盂（十舍客勒）盛满香；燔祭、赎罪祭和平安祭的牲畜。总数列在 84–88 节。最后一节是 89 节：摩西进会幕，听见从施恩座上、二基路伯中间有声音与他说话。",
+    "en": "After the tabernacle is finished and anointed, the twelve tribal leaders bring offerings: six wagons and twelve oxen for the Levites' use, two wagons and four oxen to Gershon, four and eight to Merari, none to Kohath who carry holy things on their shoulders (1–9). Then each leader brings his offering on a successive day for twelve days at the altar's dedication (10–83). Each offering is identical: a silver plate (130 shekels), a silver bowl (70), both full of fine flour for grain offering; a gold dish (10) full of incense; animals for burnt, sin and peace offerings. Totals are in 84–88. The last verse (89): Moses enters the tent and hears the voice speaking to him from above the mercy seat between the cherubim."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么十二次完全相同的供物都要记下来？",
+        "en": "Why record twelve identical offerings?"
+      },
+      "answer": {
+        "zh": "这是圣经里最长的一章之一（89 节），内容却重复十二次。学者认为这样写，是要表示每个支派在神面前同等重要，没有一个比别人多，也没有一个被遗忘。神看重每一份供物。这也像一份公开的记录，使人知道大家献得一样。",
+        "en": "It is one of the longest chapters (89 verses), repeating twelve times. Scholars see it as showing every tribe equally important before God, none giving more, none forgotten. God values each offering. It also serves as a public record that all gave alike."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么哥辖人没有分到车和牛？",
+        "en": "Why no wagons for the Kohathites?"
+      },
+      "answer": {
+        "zh": "9 节说，哥辖人办的是圣所的事，「在肩头上抬圣物」。圣物要由人亲自用杠抬，不能放在车上。撒母耳记下 6:3–7 里大卫用新车运约柜，乌撒因此死亡，常被用来对照这条规定。",
+        "en": "Verse 9 says the Kohathites do the sanctuary's work and \"carry on the shoulder.\" Holy things must be carried by poles, not on wagons. In 2 Samuel 6:3–7 David moves the ark on a new cart and Uzzah dies, often set against this rule."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这些总数对得上吗？",
+        "en": "Do the totals match?"
+      },
+      "answer": {
+        "zh": "84–88 节的总数可核对：银盘子十二个（每个一百三十舍客勒）与银碗十二个（每个七十舍客勒），合计 1,560 + 840 = 2,400 舍客勒；十二个金盂每个十舍客勒，共一百二十。作燔祭的牲畜各十二只，平安祭的公牛二十四只、公绵羊和公山羊和羊羔各六十只。这些数字是各人供物的整数倍。",
+        "en": "The totals in 84–88 check out: twelve silver plates (130 each) and twelve bowls (70 each) total 1,560 + 840 = 2,400 shekels; twelve gold dishes at ten each total 120. Burnt-offering animals are twelve each, peace-offering oxen 24, rams, goats and lambs sixty each. All are exact multiples of one leader's gift."
+      },
+      "relatedVerses": [
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "89 节为什么放在最后？",
+        "en": "Why does verse 89 come last?"
+      },
+      "answer": {
+        "zh": "这节说，摩西进会幕，听见神从施恩座上与他说话。这显示：奉献的目的是神的同在与对话。出埃及记 25:22 神曾应许「我要在那里与你相会」，这里是应验。这也与 1:1 神在会幕中晓谕摩西相呼应。",
+        "en": "This verse says Moses enters the tent and hears God speak from the mercy seat. The offerings aim at God's presence and speech. Exodus 25:22 promised \"I will meet with you there,\" fulfilled here. It also echoes 1:1, where God speaks to Moses in the tent."
+      },
+      "relatedVerses": [
+        89
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "车与牛",
+        "en": "Wagons and oxen"
+      },
+      "note": {
+        "zh": "交给利未人使用。",
+        "en": "Given for the Levites' use."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "第一天的供物",
+        "en": "The first day's offering"
+      },
+      "note": {
+        "zh": "犹大的拿顺。",
+        "en": "Nahshon of Judah."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "title": {
+        "zh": "总数",
+        "en": "The totals"
+      },
+      "note": {
+        "zh": "十二份供物的总和。",
+        "en": "The sum of twelve gifts."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        89
+      ],
+      "title": {
+        "zh": "神的声音",
+        "en": "The voice of God"
+      },
+      "note": {
+        "zh": "从施恩座上说话。",
+        "en": "Speaking from the mercy seat."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "成圣",
+      "note": {
+        "zh": "「成圣」（qadash）是分别为圣。",
+        "en": "\"Consecrate\" (qadash) is to set apart."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "篷子车",
+      "note": {
+        "zh": "「篷子车」（agalot tsav）是有盖的车。",
+        "en": "\"Covered wagons\" (agalot tsav) have a canopy."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "奉献坛",
+      "note": {
+        "zh": "「奉献坛」（chanukkat hamizbeach）与「献殿」同字。",
+        "en": "\"Dedication\" (chanukkah) is the root of Hanukkah."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "银盘子",
+      "note": {
+        "zh": "「银盘子」重一百三十舍客勒。",
+        "en": "\"Silver plate\" weighs 130 shekels."
+      }
+    },
+    {
+      "verse": 89,
+      "word": "施恩座",
+      "note": {
+        "zh": "「施恩座」（kapporet）是法柜的盖。",
+        "en": "\"Mercy seat\" (kapporet) is the ark's cover."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你的奉献，有没有因为与人比较而动摇？今天默想：神看重每一份心意，不看大小。",
+    "en": "Does comparison sway your giving? Reflect today that God values every gift of the heart, regardless of size."
+  }
+}

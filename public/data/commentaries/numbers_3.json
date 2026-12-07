@@ -1,0 +1,293 @@
+{
+  "bookId": "numbers",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 3 章：利未人代替头生的",
+    "en": "Numbers 3: The Levites for the Firstborn"
+  },
+  "subtitle": {
+    "zh": "我从以色列人中拣选了利未人，代替以色列人一切头生的。",
+    "en": "I have taken the Levites from among the people of Israel instead of every firstborn."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章先列亚伦的儿子，并提到拿答、亚比户因献凡火而死，没有儿子（1–4）。神吩咐把利未支派给亚伦服事，作帐幕的看守（5–10），因为神「拣选了利未人，代替以色列人一切头生的」，因为头生的在出埃及那夜已分别为圣归神（11–13）。摩西数点一个月以上的利未男子：革顺七千五百、哥辖八千六百、米拉利六千二百，总数二万二千（14–39），并列出各族的职责与安营方位。然后数点以色列的头生男子，共二万二千二百七十三名，比利未人多二百七十三个，要每人交赎银五舍客勒，共一千三百六十五舍客勒交给亚伦（40–51）。",
+    "en": "The chapter first lists Aaron's sons and notes Nadab and Abihu died offering unauthorized fire without sons (1–4). God has the Levites given to Aaron to guard the tabernacle (5–10) because He has \"taken the Levites… instead of every firstborn,\" since the firstborn were consecrated to God the night of the exodus (11–13). Moses numbers male Levites a month old and up: Gershon 7,500, Kohath 8,600, Merari 6,200, total 22,000 (14–39), with each clan's duties and camp position. Then the firstborn males of Israel are numbered, 22,273, 273 more than the Levites, to be redeemed at five shekels each, 1,365 shekels given to Aaron (40–51)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么利未人代替头生的？",
+        "en": "Why do the Levites replace the firstborn?"
+      },
+      "answer": {
+        "zh": "出埃及记 13:2、12–15 说所有头生的都属神，是因为逾越节那夜神救了以色列人的头生。这里神改为拣选利未人代替他们专职服事（12–13、41、45）。这说明服事神是救恩的回应，而且是以代替的方式：一个支派代表全体。民数记 8:16–18 重复了这个原则。",
+        "en": "Exodus 13:2, 12–15 says all firstborn belong to God because He spared Israel's firstborn at Passover. Here God takes the Levites in their place for service (12–13, 41, 45). Service to God is a response to salvation and done by substitution: one tribe represents the whole. Numbers 8:16–18 repeats the principle."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        40,
+        41,
+        45
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么利未人数字加起来对不上？",
+        "en": "Why don't the Levite numbers add up?"
+      },
+      "answer": {
+        "zh": "革顺 7,500 + 哥辖 8,600 + 米拉利 6,200 = 22,300，但 39 节的总数是 22,000，差 300。学者有几种解释：（1）总数是约数；（2）抄写的流传中有差错，或哥辖的数目原来是 8,300；（3）总数排除了某些人（如各族的头生者，因为他们不能代替自己）。经文没有说明，学者没有定论。",
+        "en": "Gershon 7,500 + Kohath 8,600 + Merari 6,200 = 22,300, but verse 39 gives 22,000, a gap of 300. Explanations: (1) a rounded total; (2) a copying error, or Kohath was originally 8,300; (3) the total excludes some, such as Levite firstborn who cannot substitute for themselves. The text does not explain and scholars have no consensus."
+      },
+      "relatedVerses": [
+        22,
+        28,
+        34,
+        39
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "赎银五舍客勒是怎么回事？",
+        "en": "What is the five-shekel redemption?"
+      },
+      "answer": {
+        "zh": "头生的比利未人多出二百七十三个，要每人交五舍客勒赎银（46–48），共 1,365 舍客勒（273 × 5）。这提供了一个具体的赎回价格，也说明「赎」是有代价的。后来的犹太传统用同样的价银赎头生儿子。路加福音 2:22–24 的婴孩耶稣被带到耶路撒冷「献与主」，有人联系到这一规定，但经文没有明说。",
+        "en": "The 273 firstborn beyond the Levites are redeemed at five shekels each (46–48), 1,365 shekels (273 × 5). It gives a concrete redemption price and shows redemption costs something. Later Jewish tradition redeems firstborn sons at that price. Luke 2:22–24, presenting the baby Jesus to the Lord, is sometimes connected, though the text does not say so."
+      },
+      "relatedVerses": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "三个家族各有什么职责？",
+        "en": "What are the three clans' duties?"
+      },
+      "answer": {
+        "zh": "革顺管帐幕的幔子、盖、门帘和院子的帷子，在西边安营（21–26）；哥辖管圣所内的柜、桌子、灯台、坛和器皿，在南边安营（27–32）；米拉利管板、闩、柱子和座，在北边安营（33–37）。摩西、亚伦和他儿子在东边安营（38）。这是为了在行军时，各人都有明确的分工。",
+        "en": "Gershon handles the curtains, coverings and hangings, camping west (21–26); Kohath the ark, table, lampstand, altars and vessels, camping south (27–32); Merari the boards, bars, pillars and sockets, camping north (33–37). Moses, Aaron and his sons camp east (38). Each has a clear role in marching."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "亚伦的儿子",
+        "en": "Aaron's sons"
+      },
+      "note": {
+        "zh": "拿答、亚比户已死。",
+        "en": "Nadab and Abihu died."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "利未人代替头生的",
+        "en": "Levites for the firstborn"
+      },
+      "note": {
+        "zh": "头生的归神，利未人代替。",
+        "en": "The firstborn are God's; Levites substitute."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "title": {
+        "zh": "三族的职责",
+        "en": "The three clans"
+      },
+      "note": {
+        "zh": "革顺、哥辖、米拉利。",
+        "en": "Gershon, Kohath, Merari."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "title": {
+        "zh": "多出的赎银",
+        "en": "Redemption of the surplus"
+      },
+      "note": {
+        "zh": "每人五舍客勒。",
+        "en": "Five shekels each."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "凡火",
+      "note": {
+        "zh": "「凡火」指神没有吩咐的火（利 10:1）。",
+        "en": "\"Strange fire\" is what God had not commanded (Lev 10:1)."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "守",
+      "note": {
+        "zh": "「守所吩咐的」是尽看守的职责。",
+        "en": "\"Keep charge\" is to fulfill the duty of guarding."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "代替",
+      "note": {
+        "zh": "「代替」（tachat）是顶替。",
+        "en": "\"Instead of\" (tachat) is substitution."
+      }
+    },
+    {
+      "verse": 46,
+      "word": "赎出来",
+      "note": {
+        "zh": "「赎出来」（padah）是付价赎回。",
+        "en": "\"Redeem\" (padah) is to ransom by payment."
+      }
+    },
+    {
+      "verse": 47,
+      "word": "五舍客勒",
+      "note": {
+        "zh": "「五舍客勒」是每人的赎价。",
+        "en": "\"Five shekels\" is the ransom per person."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你是否把自己的服事看作救恩的回应？今天为你所得的救恩感谢神，并问：我能怎样回应？",
+    "en": "Do you see your service as a response to salvation? Thank God today for your redemption and ask how you may respond."
+  }
+}

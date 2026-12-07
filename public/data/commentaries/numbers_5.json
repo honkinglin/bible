@@ -1,0 +1,295 @@
+{
+  "bookId": "numbers",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 5 章：营的洁净与疑恨的条例",
+    "en": "Numbers 5: Purity of the Camp and the Jealousy Ordeal"
+  },
+  "subtitle": {
+    "zh": "这营是我所住的。",
+    "en": "The camp is where I dwell."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章有三件事。第一，长大麻风、患漏症和因死尸不洁净的人，要出到营外，「免得污秽他们的营；这营是我所住的」（1–4）。第二，人若亏负人，要承认所犯的罪，如数赔还，另外加上五分之一，若没有亲属，就归祭司（5–10）。第三是「疑恨的条例」：丈夫疑心妻子行淫却没有证据，要带她到祭司面前，让她喝「致咒诅的苦水」；若她有罪，肚腹发胀、大腿消瘦；若清白，就免受灾，并要怀孕（11–31）。",
+    "en": "Three matters. First, those with skin disease, discharge or corpse uncleanness are sent outside the camp \"that they may not defile their camp, in the midst of which I dwell\" (1–4). Second, whoever wrongs another must confess, restore in full and add a fifth, to the priest if there is no kin (5–10). Third, the law of jealousy: if a husband suspects his wife of adultery without evidence, she is brought to the priest to drink \"the water of bitterness that brings the curse\"; if guilty, her belly swells and thigh wastes; if innocent, she is free and will conceive (11–31)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「疑恨的条例」是什么？",
+        "en": "What is the jealousy ordeal?"
+      },
+      "answer": {
+        "zh": "这是圣经中唯一一个「神判」（ordeal）的条例。丈夫疑心而没有证人，妇人要站在耶和华面前，起誓，喝混了圣所尘土和写有咒诅文字的水。结果由神决定：有罪则肚腹发胀、大腿消瘦（22、27 节，也可能指生殖方面的病症）；无罪则无事，还要怀孕（28）。学者对这些身体症状的确切含义没有定论。重要的是，神把这事交给圣所，不是交给丈夫的私下处置。",
+        "en": "The only ordeal law in Scripture. With no witnesses, the woman stands before the LORD, swears, and drinks water mixed with sanctuary dust and written curses. God decides the outcome: if guilty, belly swells and thigh wastes (22, 27, perhaps reproductive affliction); if innocent, nothing, and she will conceive (28). Scholars have no consensus on the exact symptoms. Importantly the matter goes to the sanctuary, not the husband's private action."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这条例对妇女公平吗？",
+        "en": "Is the ordeal fair to women?"
+      },
+      "answer": {
+        "zh": "读者常有这个疑问：只有丈夫疑妻有这个程序，反之没有；又只靠妇人自己喝水。学者的看法有分歧：有人认为它在当时有保护作用，使妇人不至于在没有证据时被丈夫私下处罚或处死（比较申 22:22 通奸者要被处死），清白的话还有保障；也有人认为它显示了古代的男权倾向。经文说「男人就为无罪，妇人必担当自己的罪孽」（31），也强调男人无论如何不会受罚。这条例在后来的以色列历史中几乎没有执行的记载。",
+        "en": "Readers ask: why only a husband's suspicion, never the reverse, and only the woman drinks? Scholars differ: some see protection, since she is not punished privately without evidence (compare Deuteronomy 22:22 where adulterers are executed) and an innocent woman is vindicated; others see ancient patriarchal bias. Verse 31 says \"the man shall be free from iniquity,\" stressing he bears no penalty. There is almost no record of its use later in Israel."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        29,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「苦水」真的有魔力吗？",
+        "en": "Is the water magical?"
+      },
+      "answer": {
+        "zh": "水只是圣水加上帐幕地上的尘土和涂在其中的咒诅文字（17、23 节），本身没有药效。结果全凭神的作为：「愿耶和华叫你……」（21）。这和异教的神判不同，因为神自己是审判者，也有对清白者的保护（19、28）。",
+        "en": "The water is holy water with dust from the tabernacle floor and ink of the curses (17, 23), without medicinal effect. The result depends on God's act: \"may the LORD make you…\" (21). Unlike pagan ordeals, God Himself is judge, and the innocent are protected (19, 28)."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么要把不洁的人送出营外？",
+        "en": "Why send the unclean out of the camp?"
+      },
+      "answer": {
+        "zh": "3 节的理由是「免得污秽他们的营；这营是我所住的」。神的同在在营中，所以要保持洁净（利未记 13–15）。这是仪式上的隔离，不是对患者的定罪；民数记 12:14–15 米利暗被关锁七天，百姓等她回来才拔营，表明对她的关怀。",
+        "en": "Verse 3 gives the reason: \"that they may not defile their camp, in the midst of which I dwell.\" God's presence in the camp requires cleanness (Leviticus 13–15). It is ritual separation, not condemnation; in Numbers 12:14–15 Miriam is shut out seven days and the people wait for her, showing care."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「承认所犯的罪」与偿还有什么关系？",
+        "en": "How do confession and restitution relate?"
+      },
+      "answer": {
+        "zh": "6–8 节说亏负人的，要承认罪、如数赔还、再加五分之一。这与利未记 5:16、6:5 的原则一致。注意 6 节「干犯耶和华」：对人的亏欠也是对神的得罪。",
+        "en": "Verses 6–8 require the wrongdoer to confess, restore in full and add a fifth, consistent with Leviticus 5:16 and 6:5. Note \"breaks faith with the LORD\" in 6: wronging a person is also wronging God."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "洁净营地",
+        "en": "Cleansing the camp"
+      },
+      "note": {
+        "zh": "这营是我所住的。",
+        "en": "The camp is where I dwell."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "认罪与偿还",
+        "en": "Confession and restitution"
+      },
+      "note": {
+        "zh": "加上五分之一。",
+        "en": "Plus a fifth."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "title": {
+        "zh": "疑恨的条例",
+        "en": "The jealousy ordeal"
+      },
+      "note": {
+        "zh": "没有证据时交给神。",
+        "en": "Without evidence, entrusted to God."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "title": {
+        "zh": "结果",
+        "en": "The outcome"
+      },
+      "note": {
+        "zh": "有罪被咒，无罪怀孕。",
+        "en": "Cursed if guilty; conceive if innocent."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "我所住的",
+      "note": {
+        "zh": "「我所住的」表明神的同在在营中。",
+        "en": "\"Where I dwell\" shows God's presence is in the camp."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "干犯",
+      "note": {
+        "zh": "「干犯」（ma'al）是背信。",
+        "en": "\"Break faith\" (ma'al) is treachery."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "思念的素祭",
+      "note": {
+        "zh": "「思念」（zikkaron）指使罪孽被记念。",
+        "en": "\"Remembrance\" (zikkaron) brings iniquity to mind."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "蓬头散发",
+      "note": {
+        "zh": "「蓬头散发」是失去体面或受审的样子。",
+        "en": "\"Unbind hair\" signals loss of dignity or judgment."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "阿们",
+      "note": {
+        "zh": "「阿们」（amen）是同意所发的誓。",
+        "en": "\"Amen\" assents to the oath."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你有没有对某人有「疑恨」的心，却没有对他说清楚？今天向神交托这个猜疑，再以诚实的话与对方沟通。",
+    "en": "Do you harbor suspicion toward someone without speaking plainly? Give it to God today, then speak honestly with the person."
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "bookId": "numbers",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 4 章：哥辖、革顺、米拉利的职任",
+    "en": "Numbers 4: Duties of Kohath, Gershon and Merari"
+  },
+  "subtitle": {
+    "zh": "只是不可摸圣物，免得他们死亡。",
+    "en": "But they must not touch the holy things, lest they die."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "神吩咐数点三十岁到五十岁、能在会幕任职的利未人。哥辖子孙搬运至圣之物：起营时，亚伦和他儿子先进去用幔子、海狗皮和各色毯子遮盖法柜、桌子、灯台、金坛、圣所器具和铜坛，把杠穿上，哥辖人再来抬，「只是不可摸圣物，免得他们死亡」（1–20）。革顺人抬帐幕的幔子、会幕和各种帘子，在以他玛手下（21–28）；米拉利人抬板、闩、柱子和座，也在以他玛手下（29–33）。被数点的：哥辖二千七百五十，革顺二千六百三十，米拉利三千二百，共八千五百八十名（34–49）。",
+    "en": "God commands numbering the Levites aged thirty to fifty fit for service in the tent. The Kohathites carry the most holy things: at setting out, Aaron and his sons first go in and cover the ark, table, lampstand, golden altar, sanctuary vessels and bronze altar with veil, sea-cow skins and colored cloths, put in the poles, and then the Kohathites come to carry, \"but they must not touch the holy things, lest they die\" (1–20). The Gershonites carry the curtains, tent and coverings under Ithamar (21–28); the Merarites carry boards, bars, pillars and sockets, also under Ithamar (29–33). Those numbered: Kohath 2,750, Gershon 2,630, Merari 3,200, total 8,580 (34–49)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么哥辖人不可「观看」圣所？",
+        "en": "Why may the Kohathites not even look?"
+      },
+      "answer": {
+        "zh": "20 节说他们「连片时不可进去观看圣所，免得他们死亡」。圣物必须先由祭司遮盖，才能被搬运。这表示圣者的同在是危险的，没有中保不能接近。后来撒母耳记下 6:6–7 的乌撒因伸手扶约柜而死，与这条规定相呼应。",
+        "en": "Verse 20 says they must not \"go in to look at the holy things even for a moment, lest they die.\" The holy things must first be covered by priests before being carried. It shows the Holy One's presence is dangerous without mediation. Uzzah's death for steadying the ark (2 Samuel 6:6–7) echoes this rule."
+      },
+      "relatedVerses": [
+        15,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「海狗皮」是什么？",
+        "en": "What is the \"sea cow\" skin?"
+      },
+      "answer": {
+        "zh": "6、8、10、11、12、14 节的「海狗皮」（tachash）究竟是什么，学者没有把握：有人认为是海豚或儒艮，有人认为是一种皮革的颜色或加工，也有译作「精制皮革」。出埃及记 25:5 已提过同一个词。不影响读经的重点：圣物被层层遮盖。",
+        "en": "The \"sea cow\" skin (tachash) in 6, 8, 10, 11, 12, 14 is uncertain: dolphin or dugong, a kind of leather's color or finish, or \"fine leather\" in some versions. Exodus 25:5 mentions it too. The point is unaffected: the holy things are covered in layers."
+      },
+      "relatedVerses": [
+        6,
+        8,
+        10,
+        11,
+        12,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么这里是三十到五十岁，8:24 却是二十五岁？",
+        "en": "Why thirty to fifty here, but twenty-five in 8:24?"
+      },
+      "answer": {
+        "zh": "4:3 说三十岁到五十岁任职，8:24 却说二十五岁以外。学者的常见解释：（1）二十五岁开始见习，三十岁正式任职；（2）两段针对不同工作，搬运需要体力，所以从三十岁；（3）后来标准有变化（比较历代志上 23:24–27 大卫降到二十岁）。经文没有说明。",
+        "en": "Numbers 4:3 says thirty to fifty, while 8:24 says twenty-five and up. Common explanations: (1) apprenticeship from twenty-five, full service at thirty; (2) different tasks, with carrying demanding strength; (3) later changes (compare David lowering it to twenty in 1 Chronicles 23:24–27). The text does not explain."
+      },
+      "relatedVerses": [
+        3,
+        23,
+        30,
+        35,
+        39,
+        43,
+        47
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么要这样详细地记载抬物的事？",
+        "en": "Why such detail about carrying?"
+      },
+      "answer": {
+        "zh": "这些细节显示神的同在需要敬畏和秩序，也显示每个服事者的位置都不可或缺：抬一块板与抬约柜，都是神所吩咐的任务。新约中保罗以身体各肢体的比喻（哥林多前书 12）表达类似的思想。",
+        "en": "The detail shows God's presence calls for reverence and order, and every servant's place is indispensable: carrying a board and carrying the ark are both commanded tasks. Paul's body-members image (1 Corinthians 12) expresses a similar thought."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        31,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "遮盖圣物",
+        "en": "Covering the holy things"
+      },
+      "note": {
+        "zh": "蓝色毯子与海狗皮。",
+        "en": "Blue cloth and skins."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "不可摸，不可看",
+        "en": "Not to touch or see"
+      },
+      "note": {
+        "zh": "免得死亡。",
+        "en": "Lest they die."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "title": {
+        "zh": "革顺与米拉利",
+        "en": "Gershon and Merari"
+      },
+      "note": {
+        "zh": "帐幕与板柱。",
+        "en": "Curtains; boards and pillars."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        45,
+        46,
+        47,
+        49
+      ],
+      "title": {
+        "zh": "被数点的总数",
+        "en": "The numbered total"
+      },
+      "note": {
+        "zh": "共八千五百八十名。",
+        "en": "8,580 in all."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "任职",
+      "note": {
+        "zh": "「任职」（tsava）与「当兵」同字，指有职责的服事。",
+        "en": "\"Serve\" (tsava) is the word for military service."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "海狗皮",
+      "note": {
+        "zh": "「海狗皮」（tachash）含义不确定。",
+        "en": "\"Sea cow skin\" (tachash) is uncertain."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "摸",
+      "note": {
+        "zh": "「不可摸圣物」是对圣物的敬畏。",
+        "en": "\"Not touch\" is reverence for the holy."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "活着",
+      "note": {
+        "zh": "「好使他们活着」表示规定是为保护。",
+        "en": "\"That they may live\" shows the rule protects."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "片时",
+      "note": {
+        "zh": "「片时」（kebala）是极短的一瞬。",
+        "en": "\"Even for a moment\" is the briefest instant."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你对神的事有没有「太随便」？今天对一件你看作理所当然的属灵事物，多一点敬畏。",
+    "en": "Are you casual about the things of God? Show more reverence today toward one spiritual thing you take for granted."
+  }
+}

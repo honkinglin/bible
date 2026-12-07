@@ -1,0 +1,274 @@
+{
+  "bookId": "numbers",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 1 章：数点以色列人",
+    "en": "Numbers 1: Numbering Israel"
+  },
+  "subtitle": {
+    "zh": "耶和华怎样吩咐摩西，他就怎样在西奈的旷野数点他们。",
+    "en": "As the LORD commanded Moses, so he numbered them in the wilderness of Sinai."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "出埃及后第二年二月初一日，神在西奈旷野的会幕中吩咐摩西，数点以色列中二十岁以上、能出去打仗的男丁，每支派有一位族长帮助（1–16）。摩西和亚伦招聚会众，照家谱登记（17–19）。各支派的数目逐一列出（20、22、24、26、28、30、32、34、36、38、40、42），总共是「六十万零三千五百五十名」（45）。惟独利未支派不在其内，神另派他们管理、搬运和看守帐幕，「近前来的外人必被治死」，并在帐幕四围安营，「免得忿怒临到以色列会众」（47–53）。",
+    "en": "On the first day of the second month of the second year, God tells Moses in the tent of meeting to number the men twenty and older able to go to war, with a chief from each tribe to assist (1–16). Moses and Aaron assemble the congregation and register them by genealogy (17–19). The tribal totals are listed one by one (20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42), totaling \"603,550\" (45). The Levites alone are not counted; they are appointed over the tabernacle to carry and guard it, \"any outsider who comes near shall be put to death,\" and camp around it \"that there may be no wrath on the congregation\" (47–53)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "六十万零三千五百五十人这个数字怎样理解？",
+        "en": "How should the figure 603,550 be understood?"
+      },
+      "answer": {
+        "zh": "这个数字与出埃及记 12:37 的「步行的男人约有六十万」和 38:26 的半舍客勒总数一致。若加上妇女儿童，总人口会有两百万以上，学者对于旷野能否供养这样的人群有疑问。常见的解释有几种：（1）按字面理解，是神迹性的供应；（2）「千」（elep）也可以指「家族」或「军事单位」，数字是较小的；（3）数字有象征或夸张性。学者没有定论，经文本身只是如实列出这些数字。",
+        "en": "The figure matches \"about 600,000 men on foot\" (Exodus 12:37) and the half-shekel total (Exodus 38:26). With women and children the population would be over two million, which raises questions about sustaining it in the wilderness. Common explanations: (1) literal, with miraculous provision; (2) \"thousand\" (elep) may mean a clan or military unit, giving smaller numbers; (3) symbolic or hyperbolic figures. Scholars have no consensus; the text simply lists the numbers."
+      },
+      "relatedVerses": [
+        44,
+        45
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要数点人数？",
+        "en": "Why take a census?"
+      },
+      "answer": {
+        "zh": "2–3 节的目的是「能出去打仗的」，也就是为进入应许之地作军事上的预备。书名在希伯来圣经里是 Bemidbar（「在旷野」），七十士译本称为 Arithmoi（「数目」），中文「民数记」也是由此而来。神要百姓成为一个有秩序的队伍，而不是一群漂泊的人。",
+        "en": "Verses 2–3 give the purpose: those \"able to go to war,\" a military preparation for the promised land. The Hebrew title is Bemidbar (\"in the wilderness\"), the Septuagint's Arithmoi (\"Numbers\"), hence the Chinese title. God forms the people into an ordered host rather than a drifting crowd."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么利未人不数在其中？",
+        "en": "Why are the Levites not counted?"
+      },
+      "answer": {
+        "zh": "47–53 节说利未人专管帐幕，不在军队的数目内。他们在帐幕四围安营，作为百姓与圣所之间的缓冲，「免得忿怒临到以色列会众」（53）。这与 3 章利未人代替头生的安排相连。「近前来的外人必被治死」（51）说明圣所不可随意接近。",
+        "en": "Verses 47–53 say the Levites serve the tabernacle and are outside the military count. They camp around it as a buffer between people and sanctuary, \"that there may be no wrath on the congregation\" (53). This links to ch. 3, where Levites replace the firstborn. \"Any outsider who comes near shall be put to death\" (51) shows the sanctuary may not be approached casually."
+      },
+      "relatedVerses": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "各支派的人数有什么特点？",
+        "en": "What stands out in the tribal numbers?"
+      },
+      "answer": {
+        "zh": "犹大最多（七万四千六百），玛拿西最少（三万二千二百）。这些数字与雅各的预言有关系，也为后来的位置、行军顺序提供依据（2 章）。创世记 49 章里犹大的地位，在这里已有预示。另外，和合本这一章的节号有空缺（如 21、23、25 等节标注「和合本无此节」），是版本编号的不同，内容没有遗漏。",
+        "en": "Judah is largest (74,600) and Manasseh smallest (32,200). The figures relate to later positioning and marching order (ch. 2); Judah's prominence in Genesis 49 is hinted. Note that this chapter's CUV verse numbers have gaps (21, 23, 25, etc. marked \"not in the CUV\"), a numbering difference, not missing content."
+      },
+      "relatedVerses": [
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        45
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "数点与族长",
+        "en": "Census and chiefs"
+      },
+      "note": {
+        "zh": "按家室宗族登记。",
+        "en": "Registered by clans."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42
+      ],
+      "title": {
+        "zh": "各支派的数目",
+        "en": "Tribal totals"
+      },
+      "note": {
+        "zh": "逐一列出。",
+        "en": "Listed one by one."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        44,
+        45
+      ],
+      "title": {
+        "zh": "总数",
+        "en": "The total"
+      },
+      "note": {
+        "zh": "六十万零三千五百五十名。",
+        "en": "603,550."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "title": {
+        "zh": "利未人的职任",
+        "en": "The Levites' charge"
+      },
+      "note": {
+        "zh": "看守帐幕，免得忿怒。",
+        "en": "Guard the tabernacle."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "数点",
+      "note": {
+        "zh": "「数点」（se'u rosh）字面是「举起头」。",
+        "en": "\"Take a census\" (se'u rosh) literally \"lift the head.\""
+      }
+    },
+    {
+      "verse": 3,
+      "word": "军队",
+      "note": {
+        "zh": "「军队」（tsava）指有组织的队伍。",
+        "en": "\"Army\" (tsava) means an organized host."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "首领",
+      "note": {
+        "zh": "「首领」是从会中选召的。",
+        "en": "\"Chiefs\" are called from the congregation."
+      }
+    },
+    {
+      "verse": 50,
+      "word": "看守",
+      "note": {
+        "zh": "「看守」（shamar）是守护。",
+        "en": "\"Guard\" (shamar) is to keep watch."
+      }
+    },
+    {
+      "verse": 53,
+      "word": "忿怒",
+      "note": {
+        "zh": "「忿怒」（qetsef）指神的审判。",
+        "en": "\"Wrath\" (qetsef) refers to divine judgment."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：神在乎每个人的名字与位置。你在你所属的群体里，是否知道自己的位置？今天为你的团契或家人，念出几个名字祷告。",
+    "en": "God cares about each name and place. Do you know your place in your community? Pray today by name for a few in your fellowship or family."
+  }
+}

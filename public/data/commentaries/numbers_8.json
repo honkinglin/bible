@@ -1,0 +1,248 @@
+{
+  "bookId": "numbers",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "民数记 第 8 章：灯台与利未人的洁净",
+    "en": "Numbers 8: The Lampstand and Cleansing the Levites"
+  },
+  "subtitle": {
+    "zh": "我从以色列人中将利未人当作赏赐给亚伦和他的儿子。",
+    "en": "I have given the Levites as a gift to Aaron and his sons."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章先交代点灯：点灯的时候，七盏灯都要向灯台前面发光（1–4）。接着是利未人的洁净礼：用除罪水弹在他们身上，用剃头刀刮全身，洗衣服，献一只公牛犊作燔祭连素祭，另一只作赎罪祭，以色列人要按手在利未人头上，亚伦把他们当作摇祭奉给耶和华（5–13）。神说他们是「全然给我的」，代替以色列中一切头生的（14–19）。他们就这样被洁净，进去在会幕中办事（20–22）。最后说明任职年龄：从二十五岁起，到五十岁退任，退任后可以在会幕协助，不再办事（23–26）。",
+    "en": "The chapter begins with the lamps: the seven lamps are to give light in front of the lampstand (1–4). Then the Levites' cleansing: purifying water sprinkled on them, shaving the whole body, washing clothes, a bull with grain offering and another as sin offering, the people laying hands on the Levites, and Aaron presenting them as a wave offering (5–13). God says they are \"wholly given\" to Him in place of all the firstborn (14–19). So they are cleansed and go in to serve (20–22). Finally the service age: from twenty-five to fifty, then retirement from work though they may assist (23–26)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以色列人为什么要按手在利未人头上？",
+        "en": "Why do the Israelites lay hands on the Levites?"
+      },
+      "answer": {
+        "zh": "10 节说以色列人要按手在利未人头上。这里的按手通常解释为「代表」：百姓借着利未人去服事神，利未人是全体的代表。这与献祭牲畜的按手（利 1:4）意义相近，但对象是人。11 节「摇祭」（tenufah）是在神面前摇动，表示将他们献给神。",
+        "en": "Verse 10 has the people lay hands on the Levites. This is usually taken as representation: the people serve God through them, the Levites standing for all. It parallels hand-laying on sacrificial animals (Leviticus 1:4), here on persons. The \"wave offering\" (tenufah) in 11 is waving before God, presenting them to Him."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要洁净利未人？",
+        "en": "Why cleanse the Levites?"
+      },
+      "answer": {
+        "zh": "6–7 节说要洁净他们：弹除罪水、刮全身、洗衣服。比较利未记 14:8–9 洁净麻风的人也剃毛发。这个仪式表示他们要从日常生活中被分别出来，才可以靠近圣所。利未人没有祭司那样的膏抹，也没有大祭司的衣服，但仍需要洁净。",
+        "en": "Verses 6–7 specify cleansing: sprinkling with purifying water, shaving the whole body, washing clothes. Leviticus 14:8–9 similarly shaves the cleansed leper. The rite sets them apart from ordinary life to approach the sanctuary. The Levites have no priestly anointing or garments yet still need cleansing."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「免得挨近圣所，有灾殃」是什么意思？",
+        "en": "What does \"no plague when they come near\" mean?"
+      },
+      "answer": {
+        "zh": "19 节说利未人要「为以色列人赎罪，免得他们挨近圣所，有灾殃临到他们中间」。利未人在百姓与圣所之间，保护百姓不致因冒失靠近而受害（参 1:53；18:5）。这里的「赎罪」是保护性的，不是为他们的罪赎罪。",
+        "en": "Verse 19 says the Levites make atonement for Israel \"that there may be no plague among the people of Israel when they come near the sanctuary.\" Levites stand between people and sanctuary, protecting them from harm by careless approach (compare 1:53; 18:5). The \"atonement\" here is protective, not for specific sins."
+      },
+      "relatedVerses": [
+        19
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "二十五岁与五十岁的年龄是怎样的？",
+        "en": "What about the ages twenty-five and fifty?"
+      },
+      "answer": {
+        "zh": "24–26 节说二十五岁起任职，五十岁退任，可以协助但不再办事。这与 4:3 的三十到五十岁有出入，见 4 章的讨论。退任后仍留在会幕，说明服事的人老了仍有位置。",
+        "en": "Verses 24–26 say service begins at twenty-five and ends at fifty, after which they may assist but not work. It differs from 4:3's thirty to fifty; see ch. 4. Staying on after retirement shows the aged still have a place."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "七盏灯",
+        "en": "The seven lamps"
+      },
+      "note": {
+        "zh": "向灯台前面发光。",
+        "en": "Giving light to the front."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "利未人的洁净礼",
+        "en": "The cleansing rite"
+      },
+      "note": {
+        "zh": "弹水、刮全身、按手、摇祭。",
+        "en": "Water, shaving, hands, wave."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "全然给我的",
+        "en": "Wholly given"
+      },
+      "note": {
+        "zh": "代替头生的。",
+        "en": "Instead of the firstborn."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "进去办事与退任",
+        "en": "Service and retirement"
+      },
+      "note": {
+        "zh": "二十五到五十岁。",
+        "en": "Twenty-five to fifty."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "向前",
+      "note": {
+        "zh": "「向前发光」是使灯台前面明亮。",
+        "en": "\"Forward\" means lighting the front of the lampstand."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "除罪水",
+      "note": {
+        "zh": "「除罪水」（mei chatta't）是洁净用的水。",
+        "en": "\"Water of purification\" (mei chatta't) cleanses."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "摇祭",
+      "note": {
+        "zh": "「摇祭」（tenufah）是在神面前摇动的奉献。",
+        "en": "\"Wave offering\" (tenufah) is waved before God."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "全然",
+      "note": {
+        "zh": "「全然给我」表示完全奉献。",
+        "en": "\"Wholly\" means totally given."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "退任",
+      "note": {
+        "zh": "「退任」是停止办事。",
+        "en": "\"Retire\" is to cease work."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你的角色可能会随着年岁改变。你是否准备好在不同阶段，以不同方式继续服事？今天为一位年长的服事者感谢神。",
+    "en": "Your role may change with the years. Are you ready to keep serving differently in each season? Thank God today for an older servant."
+  }
+}
