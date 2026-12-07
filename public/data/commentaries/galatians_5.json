@@ -1,0 +1,259 @@
+{
+  "bookId": "galatians",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "加拉太书 第 5 章：自由与圣灵的果子",
+    "en": "Galatians 5: Freedom and the Fruit of the Spirit"
+  },
+  "subtitle": {
+    "zh": "圣灵所结的果子，就是仁爱、喜乐、和平。",
+    "en": "The fruit of the Spirit is love, joy, peace."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗说：「基督释放了我们，叫我们得以自由。所以要站立得稳，不要再被奴仆的轭挟制」（1）。若受割礼，基督就与你们无益了（2）；要靠律法称义的，就是从恩典中坠落了（4）。「在基督耶稣里，受割礼不受割礼全无功效，惟独使人生发仁爱的信心才有功效」（6）。「一点面酵能使全团都发起来」（9）。接着保罗说自由不可当作放纵情欲的机会，总要用爱心互相服事，因为全律法都包在「爱人如己」这一句话里（13–14）。「你们当顺着圣灵而行，就不放纵肉体的情欲了」（16）。肉体与圣灵彼此相争（17）。他列出肉体的事：奸淫、污秽、拜偶像、仇恨、争竞、结党、醉酒等（19–21）；圣灵所结的果子是：仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制，「这样的事没有律法禁止」（22–23）。属基督的人已经把肉体连邪情私欲同钉在十字架上（24）。",
+    "en": "Paul says: \"For freedom Christ has set us free; stand firm therefore, and do not submit again to a yoke of slavery\" (1). If you accept circumcision, Christ will be of no advantage to you (2); you who seek to be justified by the law have fallen away from grace (4). \"In Christ Jesus neither circumcision nor uncircumcision counts for anything, but only faith working through love\" (6). \"A little leaven leavens the whole lump\" (9). Freedom is not an opportunity for the flesh, but through love serve one another, for the whole law is fulfilled in one word: \"You shall love your neighbor as yourself\" (13–14). \"Walk by the Spirit, and you will not gratify the desires of the flesh\" (16). The flesh and the Spirit are opposed (17). The works of the flesh: sexual immorality, impurity, idolatry, enmity, strife, factions, drunkenness and the like (19–21); the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; \"against such things there is no law\" (22–23). Those who belong to Christ Jesus have crucified the flesh with its passions and desires (24)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「基督与你们无益了」是什么意思？",
+        "en": "What does \"Christ will be of no advantage to you\" mean?"
+      },
+      "answer": {
+        "zh": "保罗说，若加拉太人为了得救或完全而受割礼，就是把自己放在「行全律法」的责任下（3），而不再仰赖基督的恩典（4）。他不是在说割礼作为习俗是错的（见 6 节），而是说把它作为称义的条件，就是否定基督的足够。「从恩典中坠落」历来有不同理解：是指失去救恩，还是指离开恩典这个原则？基督徒传统有不同的看法。",
+        "en": "Paul says that if the Galatians accept circumcision to be saved or made complete, they place themselves under the obligation to keep the whole law (3) and no longer rely on Christ's grace (4). He is not saying circumcision as a custom is wrong (see 6) but that making it a condition of justification denies Christ's sufficiency. \"Fallen away from grace\" has been read differently: loss of salvation, or abandoning the principle of grace. Christian traditions differ."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "肉体与圣灵「相争」是什么意思？",
+        "en": "What does it mean that the flesh and the Spirit \"oppose\" each other?"
+      },
+      "answer": {
+        "zh": "第 17 节说二者相争，「使你们不能做所愿意做的」。对这句话有两种常见理解：（1）它描述信徒内心的挣扎，圣灵与肉体都在其中作用；（2）它说明肉体阻碍人行善，而圣灵也阻碍肉体行恶。无论如何，保罗给出的出路不是靠更努力遵守规条，而是「顺着圣灵而行」（16、25）。这与罗马书 7–8 章相通。",
+        "en": "Verse 17 says the two oppose each other \"to keep you from doing the things you want to do.\" Two readings: (1) it describes the believer's inner struggle, with both Spirit and flesh at work; (2) the flesh hinders doing good while the Spirit hinders the flesh from doing evil. Paul's remedy is not harder rule-keeping but to \"walk by the Spirit\" (16, 25). It parallels Romans 7–8."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「肉体的事」只是性方面的罪吗？",
+        "en": "Are the \"works of the flesh\" only sexual sins?"
+      },
+      "answer": {
+        "zh": "不是。清单分成四类：性的罪（奸淫、污秽、邪荡）、宗教的罪（拜偶像、邪术）、关系的罪（仇恨、争竞、忌恨、恼怒、结党、纷争、异端、嫉妒）、放纵的罪（醉酒、荒宴）。其中关系的罪占最多，说明肉体的作为不仅是个人的欲望，更包括破坏团体的表现。这与加拉太教会正在内部彼此「相咬相吞」（15）有关。",
+        "en": "No. The list falls into four types: sexual (immorality, impurity, sensuality), religious (idolatry, sorcery), relational (enmity, strife, jealousy, fits of anger, rivalries, dissensions, divisions, envy) and excess (drunkenness, orgies). The relational group is the largest, showing the flesh includes not only personal desire but also what destroys community. It fits the Galatians' \"biting and devouring\" one another (15)."
+      },
+      "relatedVerses": [
+        15,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「果子」为什么是单数？",
+        "en": "Why is \"fruit\" singular?"
+      },
+      "answer": {
+        "zh": "保罗说「圣灵所结的果子」（单数），而不是「果子们」，后面列出九种特质。有人认为这表示这些是一个整体，是圣灵在人心里工作的一个面貌；有人则认为它们是圣灵所生出的各个层面。这与「肉体的事」（复数）对比，暗示肉体的行为是零散、互相冲突的，而圣灵的果子是统一的。这九项不是要求人靠自己做到，而是圣灵在人里面所结。",
+        "en": "Paul says \"the fruit of the Spirit\" (singular), not fruits, then lists nine qualities. Some take this as one whole, a single portrait of the Spirit at work; others as aspects of what the Spirit produces. Contrasted with the plural \"works of the flesh,\" it hints that fleshly deeds are scattered and conflicting, while the Spirit's fruit is unified. The nine are not self-made demands but what the Spirit bears in a person."
+      },
+      "relatedVerses": [
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 12 节「把自己割绝了」是什么意思？",
+        "en": "What does verse 12, \"emasculate themselves,\" mean?"
+      },
+      "answer": {
+        "zh": "这是保罗尖锐的讽刺：那些主张受割礼的人，何不干脆把自己「割绝」。原文意思是「切除」，有人认为是指阉割（古代某些异教祭司如此），保罗的意思是：既然割礼那么重要，那就彻底一点。和合本译为「割绝」较委婉，也有译本译作「阉割」。这是保罗少有的激烈用语，反映他对此事的愤怒。",
+        "en": "A sharp irony: let those who insist on circumcision go all the way and \"cut it off.\" The Greek means to cut off or mutilate, and many take it as castration (as some pagan priests did): if circumcision is so important, why not go further. The Chinese Union Version's \"cut themselves off\" is milder; other versions say \"emasculate.\" It is one of Paul's most heated lines, reflecting his anger."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "站立得稳",
+        "en": "Stand firm"
+      },
+      "note": {
+        "zh": "不要再被奴仆的轭挟制。",
+        "en": "Do not submit again to a yoke of slavery."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "生发仁爱的信心",
+        "en": "Faith working through love"
+      },
+      "note": {
+        "zh": "自由用来用爱心互相服事。",
+        "en": "Freedom used to serve one another in love."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "顺着圣灵而行",
+        "en": "Walk by the Spirit"
+      },
+      "note": {
+        "zh": "肉体与圣灵相争，要选圣灵。",
+        "en": "Flesh and Spirit conflict; choose the Spirit."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "圣灵的果子",
+        "en": "Fruit of the Spirit"
+      },
+      "note": {
+        "zh": "九样特质，没有律法禁止。",
+        "en": "Nine qualities; against these there is no law."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "轭",
+      "note": {
+        "zh": "「轭」是挟制人的比喻。",
+        "en": "\"Yoke\" is an image of burden and control."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "生发",
+      "note": {
+        "zh": "「生发」（energeo）是发挥作用。",
+        "en": "\"Working\" (energeo) means to be active."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "爱人如己",
+      "note": {
+        "zh": "「爱人如己」引自利未记 19:18。",
+        "en": "\"Love your neighbor\" quotes Leviticus 19:18."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "顺着",
+      "note": {
+        "zh": "「顺着圣灵而行」是持续的行动。",
+        "en": "\"Walk\" is a continuous action."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "果子",
+      "note": {
+        "zh": "「果子」是单数，指圣灵所结的整体品格。",
+        "en": "\"Fruit\" is singular: the Spirit's whole character."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：九样果子中，哪一样你最缺乏？今天不要硬撑，向圣灵求一次：请在这方面结果。",
+    "en": "Which of the nine fruit do you lack most? Do not force it today; ask the Spirit once: bear fruit in me here."
+  }
+}

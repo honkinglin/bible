@@ -1,0 +1,247 @@
+{
+  "bookId": "2corinthians",
+  "chapter": 13,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哥林多后书 第 13 章：自己省察，同心合意",
+    "en": "2 Corinthians 13: Examine Yourselves; Be of One Mind"
+  },
+  "subtitle": {
+    "zh": "你们总要自己省察有信心没有，也要自己试验。",
+    "en": "Examine yourselves, to see whether you are in the faith; test yourselves."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是哥林多后书的最后一章。保罗说这是他第三次要到哥林多，并引用申命记 19:15：「凭两三个人的口作见证，句句都要定准」（1）。他对犯了罪的人和其余的人说：我若再来，必不宽容（2）。你们既然寻求基督在我里面说话的凭据，要知道「他因软弱被钉在十字架上，却因神的大能仍然活着。我们也是这样同他软弱，但因神向你们所显的大能，也必与他同活」（3–4）。他反过来要他们自己省察：你们有信心没有？岂不知耶稣基督在你们心里吗？（5）他求神叫他们一件恶事都不做（7），他们「不能敌挡真理，只能扶助真理」（8）。他写这些，是为了不必严厉地使用主所给的权柄；这权柄是为造就人，不是为败坏人（10）。最后是劝勉与祝福：愿弟兄们喜乐，作完全人，同心合意，彼此和睦（11）；愿主耶稣基督的恩惠、神的慈爱、圣灵的感动，与你们众人同在（14）。",
+    "en": "The final chapter. Paul says this will be his third visit and cites Deuteronomy 19:15: \"every charge must be established by the evidence of two or three witnesses\" (1). He warns those who sinned and everyone else: if I come again I will not spare them (2). Since you seek proof that Christ speaks in me, know that \"he was crucified in weakness, but lives by the power of God. For we also are weak in him, but in dealing with you we will live with him by the power of God\" (3–4). Then he turns it around: examine yourselves, to see whether you are in the faith; do you not realize Jesus Christ is in you? (5) He prays that they may do no wrong (7); \"we cannot do anything against the truth, but only for the truth\" (8). He writes this so that when present he need not use his authority severely, an authority given for building up, not tearing down (10). Finally: rejoice, aim for restoration, comfort one another, agree with one another, live in peace (11); \"the grace of the Lord Jesus Christ and the love of God and the fellowship of the Holy Spirit be with you all\" (14)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「自己省察有信心没有」是在怀疑他们得救吗？",
+        "en": "Does \"examine yourselves to see whether you are in the faith\" doubt their salvation?"
+      },
+      "answer": {
+        "zh": "保罗反问：「岂不知你们若不是可弃绝的，就有耶稣基督在你们心里吗？」（5）。他的论证是：哥林多人要求保罗证明他是基督的使徒，但他们自己就是基督的作为的证据（参考 3:2–3）。「省察」既不是叫人陷入不安，也不是否定他们的信，而是请他们正视自己的生命是否显出基督的工作。基督徒对「信徒能否有把握」有不同的神学立场，但这节的上下文是针对哥林多人对保罗的怀疑。",
+        "en": "Paul asks in return: \"Do you not realize that Jesus Christ is in you?—unless indeed you fail to meet the test\" (5). His argument: the Corinthians demand proof that he is Christ's apostle, but they themselves are evidence of Christ's work (compare 3:2–3). The examination is neither a call to anxiety nor a denial of their faith, but a request to look at whether their lives show Christ at work. Christians differ on assurance, but the context here is the Corinthians' doubts about Paul."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「因软弱被钉十字架，却因神的大能仍然活着」是什么意思？",
+        "en": "What does \"crucified in weakness, but lives by the power of God\" mean?"
+      },
+      "answer": {
+        "zh": "这是整卷书信的核心模式：基督的十字架看起来是软弱，神却借复活显出大能。保罗说使徒也是如此（4）：他们的软弱不是缺陷，而是与基督同行的标记；神的大能也会借着他们向哥林多人显出。这回应了他们对保罗「气貌不扬」的批评（10:10）。",
+        "en": "It is the letter's core pattern: the cross looks like weakness, but God shows His power in the resurrection. Paul says the apostles share in it (4): their weakness is not a defect but a mark of walking with Christ, and God's power will also appear through them toward the Corinthians. It answers the charge that he was unimpressive in person (10:10)."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「凭两三个人的口作见证」是什么意思？",
+        "en": "What does \"two or three witnesses\" mean?"
+      },
+      "answer": {
+        "zh": "这是申命记 19:15 的原则，也被耶稣引用（马太福音 18:16）。保罗用它来说明他要处理问题时，会按照公平的程序，需要有见证。有些学者认为「第三次来」本身就是第三次见证，也有人认为他是指教会按这个原则处理纠纷。无论哪种，重点是：保罗并非凭个人好恶，而是遵循圣经的公正原则。",
+        "en": "It is the principle of Deuteronomy 19:15, also cited by Jesus (Matthew 18:16). Paul uses it to say he will handle matters by a fair process with witnesses. Some scholars take the \"third visit\" as itself the third witness; others read it as the church handling disputes by this principle. Either way, Paul follows the biblical principle of fairness, not personal preference."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 14 节的祝福有什么特别？",
+        "en": "What is notable about the benediction in verse 14?"
+      },
+      "answer": {
+        "zh": "这节同时提到主耶稣基督、神、圣灵，被后世看为新约中最清楚的三一式祝福之一。用语是「恩惠、慈爱、感动（交通）」，分别与三位相连。这并不是一个完整的三一论教义，但显示早期基督徒的敬拜中已经同时提到父、子、圣灵。「感动」的原文是 koinonia（交通、同在、分享），也可译作「圣灵的交通」。",
+        "en": "The verse names the Lord Jesus Christ, God and the Holy Spirit together, and is seen as one of the clearest triadic blessings in the New Testament. The terms are grace, love, fellowship, linked respectively with the three. It is not a full doctrine of the Trinity but shows early Christian worship mentioned Father, Son and Spirit together. \"Fellowship\" is koinonia (communion, sharing, participation)."
+      },
+      "relatedVerses": [
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「要作完全人」是什么意思？",
+        "en": "What does \"aim for restoration\" or \"be perfect\" mean?"
+      },
+      "answer": {
+        "zh": "原文 katartizo 有「修补、装备、使完整」的意思（也用于补网，马太福音 4:21）。和合本译作「作完全人」，有的译本译作「要追求完全」或「要改正」。保罗的意思不是说立刻没有缺点，而是要被修补、被装备好，教会能同心合意（11）。这也是整封信的愿望：和好与成长。",
+        "en": "The Greek katartizo means to mend, equip, make complete (also used of mending nets, Matthew 4:21). The Chinese Union Version has \"be perfect\"; other versions say \"aim for restoration\" or \"mend your ways.\" Paul does not mean immediate flawlessness but being mended and equipped so the church can be of one mind (11). It is also the aim of the whole letter: reconciliation and growth."
+      },
+      "relatedVerses": [
+        9,
+        11
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "第三次到来",
+        "en": "Third visit"
+      },
+      "note": {
+        "zh": "按公正程序处理问题。",
+        "en": "Handle problems by fair process."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "软弱与大能",
+        "en": "Weakness and power"
+      },
+      "note": {
+        "zh": "基督与使徒的模式。",
+        "en": "The pattern of Christ and the apostles."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "自己省察",
+        "en": "Self-examination"
+      },
+      "note": {
+        "zh": "你们若不是可弃绝的，耶稣基督就在你们心里。",
+        "en": "Jesus Christ is in you unless you fail the test."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        11,
+        14
+      ],
+      "title": {
+        "zh": "祝福",
+        "en": "Blessing"
+      },
+      "note": {
+        "zh": "喜乐、和睦，与三一神同在。",
+        "en": "Joy, peace, and the triune God with you."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "见证",
+      "note": {
+        "zh": "「见证」引自申命记 19:15。",
+        "en": "\"Witnesses\" is from Deuteronomy 19:15."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "省察",
+      "note": {
+        "zh": "「省察」（peirazo）有试验、检验的意思。",
+        "en": "\"Examine\" (peirazo) means test or put to proof."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "完全",
+      "note": {
+        "zh": "「完全」（katartisis）是装备齐全、修复。",
+        "en": "\"Perfection\" (katartisis) is restoration and equipping."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "和睦",
+      "note": {
+        "zh": "「和睦」指同心合一的平安。",
+        "en": "\"Peace\" means unity and harmony."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "感动",
+      "note": {
+        "zh": "「感动」原文是 koinonia，即交通、分享。",
+        "en": "\"Fellowship\" is koinonia, communion and sharing."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你最近一次诚实地「省察自己」，是什么时候？今天花五分钟，安静地问：我的生活里有基督的工作吗？",
+    "en": "When did you last examine yourself honestly? Spend five quiet minutes today asking: does my life show Christ at work?"
+  }
+}

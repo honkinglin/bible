@@ -1,0 +1,253 @@
+{
+  "bookId": "ephesians",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以弗所书 第 1 章：在基督里的福气",
+    "en": "Ephesians 1: Blessings in Christ"
+  },
+  "subtitle": {
+    "zh": "愿颂赞归与我们主耶稣基督的父神！",
+    "en": "Blessed be the God and Father of our Lord Jesus Christ."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "以弗所书开头是保罗的问安，他称收信人为「在以弗所的圣徒，就是在基督耶稣里有忠心的人」（1）。从第 3 节到 14 节，原文是一个很长的句子，是一首颂赞：神在基督里赐给我们天上各样属灵的福气（3）；他从创立世界以前，在基督里拣选了我们，使我们在他面前成为圣洁，无有瑕疵（4）；又因爱我们，预定我们借着耶稣基督得儿子的名分（5）；我们借着爱子的血得蒙救赎，过犯得以赦免（7）；神的美意是要使天上、地上一切所有的都在基督里面同归于一（9–10）；你们听见真理的道，信了基督，就受了所应许的圣灵为印记，这圣灵是我们得基业的凭据（13–14）。接着是保罗的感恩与祷告：求神赐人智慧和启示的灵，使他们真知道他，心中的眼睛被照明，知道恩召的指望、基业的荣耀与能力的浩大（15–19）；这能力就是使基督从死里复活、坐在天上的大能（20–23），他是教会的头，教会是他的身体。",
+    "en": "Paul greets \"the saints who are in Ephesus, and are faithful in Christ Jesus\" (1). Verses 3–14 are one long sentence in Greek, a hymn of praise: God has blessed us in Christ with every spiritual blessing in the heavenly places (3); chose us in Him before the foundation of the world, to be holy and blameless before Him (4); in love predestined us for adoption as sons through Jesus Christ (5); in Him we have redemption through His blood, the forgiveness of our trespasses (7); God's plan is to unite all things in Christ, things in heaven and on earth (9–10); having heard the word of truth and believed, you were sealed with the promised Holy Spirit, the guarantee of our inheritance (13–14). Then Paul's thanksgiving and prayer: that God would give a spirit of wisdom and revelation in the knowledge of Him, that the eyes of their hearts be enlightened to know the hope of His calling, the riches of His inheritance and the greatness of His power (15–19); the power that raised Christ from the dead and seated Him in heaven (20–23); He is head over the church, which is His body."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「在以弗所」这几个字有什么问题？",
+        "en": "What is the issue with \"in Ephesus\"?"
+      },
+      "answer": {
+        "zh": "一些最古老的抄本（如西奈抄本、梵蒂冈抄本）没有「在以弗所」这几个字，因此有学者认为这封信原是一封传阅的书信，写给小亚细亚多处教会，不是专给以弗所。这也解释了为什么这封信缺少保罗书信常有的个人问候。也有学者认为是原本就写给以弗所，另有其他说法，学者没有一致意见。",
+        "en": "Some of the oldest manuscripts (such as Sinaiticus and Vaticanus) lack \"in Ephesus,\" so some scholars think the letter was circulated to several churches in Asia Minor and not meant only for Ephesus. It would also explain the lack of personal greetings usual in Paul's letters. Others think it was always addressed to Ephesus; scholars do not agree."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "保罗是这封信的作者吗？",
+        "en": "Did Paul write this letter?"
+      },
+      "answer": {
+        "zh": "传统认为作者是保罗，信的开头也这样说（1）。不少学者质疑，理由是文体（句子很长）、一些词汇和与歌罗西书的相似，认为它可能是保罗的门徒所写；另一些学者则认为，这些差异可由抄写员的参与、主题或晚年写作等因素解释。早期教会普遍接受是保罗所写。这是学界尚有争议的问题，不影响它被基督徒接受为圣经的一部分。",
+        "en": "Tradition names Paul and the letter says so (1). Many scholars question this on grounds of style (very long sentences), some vocabulary and its similarity to Colossians, and suggest a disciple of Paul; others explain the differences by a secretary, subject matter or late date. The early church broadly accepted Pauline authorship. It remains debated among scholars and does not affect its place in Christian Scripture."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「拣选」与「预定」是怎么回事？",
+        "en": "What are \"chose\" and \"predestined\"?"
+      },
+      "answer": {
+        "zh": "第 4–5 节说神「从创立世界以前，在基督里拣选了我们」，又「预定」我们得儿子的名分。基督徒对这些词的理解不同：改革宗传统认为神无条件地拣选个人得救；阿米念传统认为神预知人的信而拣选，或拣选的是「在基督里」的群体；天主教与东正教也有各自的解释。这段经文的重点是：救恩从神的爱与主动开始，目的是「使我们在他面前成为圣洁」和「使他荣耀的恩典得着称赞」（6）。",
+        "en": "Verses 4–5 say God \"chose us in him before the foundation of the world\" and \"predestined\" us for adoption. Christians understand these differently: Reformed tradition holds God unconditionally elects individuals; Arminian tradition holds He chooses in foreknowledge of faith, or chooses a group \"in Christ\"; Catholic and Orthodox traditions have their own readings. The passage's emphasis: salvation begins in God's love and initiative, to make us holy before Him and \"to the praise of his glorious grace\" (6)."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        11
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「使万有同归于一」是什么意思？",
+        "en": "What does \"unite all things in Christ\" mean?"
+      },
+      "answer": {
+        "zh": "原文 anakephalaioo 有「总括、重新集合在一个头之下」的意思（10）。神的计划是使天上、地上的一切在基督里得到整合，包括犹太人与外邦人（第 2–3 章详谈），也包括整个受造界（参考歌罗西书 1:20）。它是否意味着普救，基督徒中有不同看法；多数传统认为这是指神使万物在基督的主权之下归于和谐，而不是说所有人都得救。",
+        "en": "The Greek anakephalaioo means to sum up or gather under one head (10). God's plan is to bring all things in heaven and on earth into unity in Christ, including Jew and Gentile (chapters 2–3) and the whole creation (compare Colossians 1:20). Whether it implies universal salvation is debated; most traditions read it as bringing all things into harmony under Christ's lordship, not saying all people are saved."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「圣灵为印记」与「凭据」是什么？",
+        "en": "What are the \"seal\" and \"guarantee\" of the Spirit?"
+      },
+      "answer": {
+        "zh": "印记表示拥有与保护，凭据（arrabon）是预付的定金（也见哥林多后书 1:22）。信了基督的人得着圣灵，作为神已经开始、将来必成就的保证，直到神的子民完全得赎（13–14）。对「受了印记」的时间（信的时候，还是信之后），基督徒有不同的看法；这里的文法倾向于「信的时候」。",
+        "en": "A seal marks ownership and protection, and the \"guarantee\" (arrabon) is a down payment (also 2 Corinthians 1:22). Believers receive the Spirit as assurance that God has begun and will complete redemption of His people (13–14). Christians differ on when sealing occurs (at belief or afterward); the grammar here leans toward at belief."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "天上各样属灵的福气",
+        "en": "Every spiritual blessing"
+      },
+      "note": {
+        "zh": "从创世以前就在基督里被拣选。",
+        "en": "Chosen in Christ before the world's foundation."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "救赎与计划",
+        "en": "Redemption and plan"
+      },
+      "note": {
+        "zh": "借着血得救赎，万有同归于一。",
+        "en": "Redemption through blood; all things united."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "圣灵为印记",
+        "en": "The sealing Spirit"
+      },
+      "note": {
+        "zh": "得基业的凭据。",
+        "en": "Guarantee of our inheritance."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "祷告与基督作头",
+        "en": "Prayer; Christ as head"
+      },
+      "note": {
+        "zh": "求智慧与启示，认识基督的大能。",
+        "en": "Pray for wisdom to know Christ's power."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "福气",
+      "note": {
+        "zh": "「福气」（eulogia）是称颂与祝福。",
+        "en": "\"Blessing\" (eulogia) means praise and benediction."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "名分",
+      "note": {
+        "zh": "「儿子的名分」是被领养的地位。",
+        "en": "\"Adoption\" is the status of being taken in as sons."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "同归于一",
+      "note": {
+        "zh": "「同归于一」（anakephalaioo）是总括在一个头之下。",
+        "en": "\"Unite\" (anakephalaioo) means to gather under one head."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "凭据",
+      "note": {
+        "zh": "「凭据」（arrabon）是定金。",
+        "en": "\"Guarantee\" (arrabon) is a down payment."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "身体",
+      "note": {
+        "zh": "教会是基督的身体，基督是头。",
+        "en": "The church is Christ's body, and He is the head."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你是否用「我做了什么」来衡量自己的价值？今天读一遍第 3–6 节，在「在基督里」几个字上停一停。",
+    "en": "Do you measure your worth by what you have done? Read verses 3–6 today and pause on the words \"in Christ.\""
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "bookId": "galatians",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "加拉太书 第 2 章：我已经与基督同钉十字架",
+    "en": "Galatians 2: Crucified with Christ"
+  },
+  "subtitle": {
+    "zh": "我已经与基督同钉十字架，现在活着的不再是我，乃是基督在我里面活着。",
+    "en": "I have been crucified with Christ; it is no longer I who live, but Christ who lives in me."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗接着讲他十四年后与巴拿巴、提多上耶路撒冷，把他所传的福音对有名望的人陈说（1–2）。提多是希腊人，也没有被勉强受割礼，因为有「偷着引进来的假弟兄」要窥探他们的自由，要叫他们作奴仆（3–5）。雅各、矶法、约翰承认保罗被托付向外邦人传福音，向他和巴拿巴伸出右手行相交之礼（6–10）。后来矶法到了安提阿，起先与外邦人一同吃饭，及至雅各那里来的人到了，他因怕他们就退去，其余的犹太人甚至巴拿巴也随着装假；保罗当面抵挡他（11–14）。保罗说：人称义不是因行律法，乃是因信耶稣基督（16）。他以一句有名的话作结：「我已经与基督同钉十字架，现在活着的不再是我，乃是基督在我里面活着」；他说，义若是借着律法得的，基督就是徒然死了（19–21）。",
+    "en": "Paul tells of going up to Jerusalem fourteen years later with Barnabas and Titus, to lay before those of repute the gospel he preached among the Gentiles (1–2). Titus, a Greek, was not compelled to be circumcised, because of \"false brothers secretly brought in\" to spy on their freedom and bring them into slavery (3–5). James, Cephas and John acknowledged his charge to the Gentiles and gave Paul and Barnabas the right hand of fellowship (6–10). Later Cephas came to Antioch, at first ate with Gentiles, but when certain men from James came he drew back for fear; the other Jews, even Barnabas, joined the hypocrisy, and Paul opposed him to his face (11–14). Paul says a person is not justified by works of the law but through faith in Jesus Christ (16). He ends with a famous line: \"I have been crucified with Christ. It is no longer I who live, but Christ who lives in me\"; if righteousness were through the law, then Christ died for no purpose (19–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 1–10 节的耶路撒冷访问是使徒行传的哪一次？",
+        "en": "Which Acts visit is the Jerusalem visit of verses 1–10?"
+      },
+      "answer": {
+        "zh": "学者有不同看法：（1）与使徒行传 15 章的耶路撒冷会议相同（最常见的看法）；（2）与使徒行传 11:30 的饥荒救济访问相同（常与南加拉太说连用，认为加拉太书写于会议之前）。两种说法各有难处，例如会议上有公开决议，而保罗在这里没有提到这决议。无论哪种，保罗这里的要点不变：使徒们没有给他的福音加添什么（6）。",
+        "en": "Scholars differ: (1) the Jerusalem council of Acts 15 (the most common view); (2) the famine relief visit of Acts 11:30 (often paired with the South Galatian theory, with Galatians written before the council). Each has difficulties, for example the council issued a public decision that Paul does not mention here. His point is the same either way: the apostles added nothing to his gospel (6)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        6,
+        9
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么保罗不让提多受割礼？",
+        "en": "Why did Paul refuse to have Titus circumcised?"
+      },
+      "answer": {
+        "zh": "提多是希腊人（外邦人）。保罗说，在这件事上如果让步，是对「福音的真理」让步，因为那些假弟兄要求外邦人受割礼才算完全，这等于说基督还不够（3–5）。对照使徒行传 16:3，保罗为提摩太行割礼，是因为提摩太母亲是犹太人，且是为了在犹太人中传福音，不是作为得救的条件。区别在于动机和原则：割礼本身不是问题，把它当作救恩的必要条件才是。",
+        "en": "Titus was a Greek (Gentile). Paul says yielding would concede the \"truth of the gospel,\" since the false brothers demanded circumcision for Gentiles, implying Christ is not enough (3–5). In Acts 16:3 Paul circumcised Timothy, whose mother was Jewish, for the sake of ministering among Jews, not as a condition of salvation. The difference is motive and principle: circumcision itself is not the issue; making it necessary for salvation is."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "保罗为什么当面抵挡彼得？",
+        "en": "Why did Paul oppose Peter to his face?"
+      },
+      "answer": {
+        "zh": "在安提阿，彼得原先与外邦信徒一起吃饭，后来因怕「奉割礼的人」就退去（12）。保罗看到这样的行为「与福音的真理不合」（14）：它在无意中表示外邦信徒在教会里是二等的，必须先成为犹太人才能同席。这不是教义的分歧（彼得的教义是对的，见使徒行传 10–11 章），而是行为与福音不一致。加拉太书没有记载彼得的反应，而之后的新约（彼得后书 3:15）仍称保罗为「亲爱的兄弟」。",
+        "en": "In Antioch Peter had eaten with Gentile believers but withdrew for fear of \"the circumcision party\" (12). Paul saw this as \"not in step with the truth of the gospel\" (14): it implied Gentile believers were second-class who had to become Jews to share the table. It was not a doctrinal disagreement (Peter's doctrine was right, Acts 10–11) but conduct inconsistent with the gospel. Galatians does not record Peter's reaction, and 2 Peter 3:15 still calls Paul \"our beloved brother.\""
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「因信耶稣基督」还是「因耶稣基督的信」？",
+        "en": "\"Faith in Jesus Christ\" or \"the faithfulness of Jesus Christ\"?"
+      },
+      "answer": {
+        "zh": "第 16 节的希腊文 pistis Christou 可译为「对基督的信」（宾语属格），也可译为「基督的信实」（主语属格）。和合本取前者。近几十年学者之间有很大争论：支持后者的人认为它强调基督自己的忠信顺服，使人得救；支持前者的人认为保罗一贯强调人的信靠。两者的神学结论都是：称义是借着基督，不是借着行律法。这里没有定论，但大多数传统译本仍采用「信基督」。",
+        "en": "The Greek pistis Christou in verse 16 can be \"faith in Christ\" (objective genitive) or \"the faithfulness of Christ\" (subjective genitive). The Chinese Union Version takes the former. Scholars have debated it vigorously in recent decades: those favoring the latter stress Christ's own faithful obedience; those favoring the former note Paul's consistent emphasis on human trust. Both conclude that justification is through Christ, not works of the law. There is no consensus, though most traditional translations keep \"faith in Christ.\""
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「与基督同钉十字架」是什么意思？",
+        "en": "What does \"crucified with Christ\" mean?"
+      },
+      "answer": {
+        "zh": "保罗用第一人称说，他因信已经与基督联合，基督的死也算是他的死，所以「活着的不再是我，乃是基督在我里面活着」（20）。这不是说他失去了个性，而是说他的生命中心已经转移：他靠信神的儿子活着，因为「他是爱我，为我舍己」。这节也包含「因律法向律法死了」（19），即律法不再是他得生命的途径。",
+        "en": "Paul says in the first person that by faith he is united with Christ and Christ's death counts as his, so \"it is no longer I who live, but Christ who lives in me\" (20). It does not mean losing personality but a shift in the center of life: he lives by faith in the Son of God, \"who loved me and gave himself for me.\" It also includes \"through the law I died to the law\" (19): the law is no longer his way to life."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "福音的真理",
+        "en": "Truth of the gospel"
+      },
+      "note": {
+        "zh": "不让步，使福音真理常存。",
+        "en": "No yielding, so the gospel's truth remains."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "相交之礼",
+        "en": "Right hand of fellowship"
+      },
+      "note": {
+        "zh": "使徒们承认保罗向外邦人传福音。",
+        "en": "The apostles recognized Paul's mission to Gentiles."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "安提阿的冲突",
+        "en": "Conflict in Antioch"
+      },
+      "note": {
+        "zh": "行为与福音必须一致。",
+        "en": "Conduct must match the gospel."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "因信称义",
+        "en": "Justified by faith"
+      },
+      "note": {
+        "zh": "与基督同钉十字架，基督在我里面活。",
+        "en": "Crucified with Christ, Christ lives in me."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "假弟兄",
+      "note": {
+        "zh": "「假弟兄」指自称信徒却反对福音的人。",
+        "en": "\"False brothers\" claim to be believers but oppose the gospel."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "柱石",
+      "note": {
+        "zh": "「柱石」是教会中受尊重的领袖。",
+        "en": "\"Pillars\" are respected church leaders."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "抵挡",
+      "note": {
+        "zh": "「抵挡」（anthistemi）是公开反对。",
+        "en": "\"Oppose\" (anthistemi) is to resist openly."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "称义",
+      "note": {
+        "zh": "「称义」（dikaioo）是被宣告为义。",
+        "en": "\"Justified\" (dikaioo) means declared righteous."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "同钉",
+      "note": {
+        "zh": "「同钉十字架」是完成式，指已完成的联合。",
+        "en": "\"Crucified with\" is perfect tense, a completed union."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：有没有一些场合，你的行为与你所信的福音不一致？今天选一个具体的场合，调整一下。",
+    "en": "Is there a setting where your behavior contradicts the gospel you believe? Choose one today and adjust."
+  }
+}

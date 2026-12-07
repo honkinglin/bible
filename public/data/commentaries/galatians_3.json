@@ -1,0 +1,259 @@
+{
+  "bookId": "galatians",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "加拉太书 第 3 章：律法与应许",
+    "en": "Galatians 3: The Law and the Promise"
+  },
+  "subtitle": {
+    "zh": "你们受洗归入基督的都是披戴基督了。",
+    "en": "As many of you as were baptized into Christ have put on Christ."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "保罗直接责备：「无知的加拉太人哪，耶稣基督钉十字架，已经活画在你们眼前，谁又迷惑了你们呢？」（1）他问：你们受了圣灵，是因行律法呢，还是因听信福音呢？（2）他用亚伯拉罕的例子：「亚伯拉罕信神，这就算为他的义」；以信为本的人才是亚伯拉罕的子孙（6–9）。凡以行律法为本的都是被咒诅的，但「义人必因信得生」（10–12）。基督既为我们受了咒诅，就赎出我们脱离律法的咒诅，使亚伯拉罕的福临到外邦人（13–14）。神对亚伯拉罕的应许在律法之前四百三十年，律法不能废掉它（15–18）。律法是为过犯添上的，是我们「训蒙的师傅」，引我们到基督那里（19–25）。「你们因信基督耶稣都是神的儿子……并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了」（26–28）。",
+    "en": "Paul rebukes directly: \"O foolish Galatians! Who has bewitched you? It was before your eyes that Jesus Christ was publicly portrayed as crucified\" (1). Did you receive the Spirit by works of the law or by hearing with faith? (2) He cites Abraham: \"Abraham believed God, and it was counted to him as righteousness\"; those of faith are children of Abraham (6–9). All who rely on works of the law are under a curse, but \"the righteous shall live by faith\" (10–12). Christ redeemed us from the curse of the law by becoming a curse for us, so that Abraham's blessing might come to the Gentiles (13–14). The promise to Abraham came 430 years before the law, which cannot annul it (15–18). The law was added because of transgressions and served as our \"guardian\" until Christ came (19–25). \"In Christ Jesus you are all sons of God, through faith...There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus\" (26–28)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「行律法」与「听信福音」是什么对比？",
+        "en": "What is the contrast of \"works of the law\" and \"hearing with faith\"?"
+      },
+      "answer": {
+        "zh": "保罗用加拉太人自己的经历来论证：他们接受圣灵是在信福音的时候，而不是在遵守律法之后（2–5）。「律法的行为」（works of the law）在保罗书信里的含义，学者有不同看法：传统看法是指靠遵守律法功德得救；「新观点」学者认为主要指区分犹太人与外邦人的身份记号（割礼、饮食、安息日）。两种看法都承认保罗的结论：加入神的子民，不是靠这些。",
+        "en": "Paul argues from the Galatians' own experience: they received the Spirit when they believed the gospel, not after keeping the law (2–5). The meaning of \"works of the law\" is debated: the traditional view is earning salvation by merit; \"new perspective\" scholars say it chiefly means identity markers separating Jews from Gentiles (circumcision, food laws, Sabbath). Both agree on Paul's conclusion: belonging to God's people is not by these things."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么「凡挂在木头上的都是被咒诅的」？",
+        "en": "Why is \"cursed is everyone who hangs on a tree\"?"
+      },
+      "answer": {
+        "zh": "保罗引用申命记 21:23，说基督为我们受了咒诅（13）。在申命记里，这句话是说被处死后挂在树上的人，是受神咒诅的。保罗把它用在十字架上：基督在十字架上承担了律法对违犯者的咒诅，使信他的人脱离这咒诅。这也解释了为什么对犹太人来说，钉十字架的弥赛亚是「绊脚石」（哥林多前书 1:23）。",
+        "en": "Paul cites Deuteronomy 21:23 and says Christ became a curse for us (13). In Deuteronomy it means one executed and hung on a tree is under God's curse. Paul applies it to the cross: Christ bore the law's curse on transgressors so those who trust Him are freed. It also explains why a crucified Messiah was a \"stumbling block\" to Jews (1 Corinthians 1:23)."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「子孙」是单数还是复数？",
+        "en": "Is \"offspring\" singular or plural?"
+      },
+      "answer": {
+        "zh": "保罗说神对亚伯拉罕说的是「你那一个子孙」，不是「众子孙」，所以是指基督（16）。有人觉得这是对希伯来字义的细节论证；学者指出「子孙」在希伯来文是集体名词，既可指一个人也可指许多人，保罗的读法是基督论的：基督是亚伯拉罕子孙的代表，凡属基督的人也是亚伯拉罕的后裔（29）。所以这不仅是文字游戏，而是把基督看作应许的集中点。",
+        "en": "Paul says God said \"to your offspring,\" singular, not \"offsprings,\" so it refers to Christ (16). Some find this a fine point of wording; scholars note the Hebrew \"seed\" is a collective that can mean one or many, and Paul's reading is christological: Christ represents Abraham's seed, and all who belong to Christ are Abraham's offspring (29). So it is more than wordplay: Christ is the focus of the promise."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        29
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "律法为什么「是为过犯添上的」？",
+        "en": "Why was the law \"added because of transgressions\"?"
+      },
+      "answer": {
+        "zh": "第 19–20 节是新约中最难解的几节之一，据说有几百种解释。常见读法有：（1）律法使罪显明、定罪，使人知道自己需要救主；（2）律法限制罪，作为临时的保护；（3）律法使罪行变为明确的违犯。「借天使经中保之手」是犹太传统中律法由天使传授的看法（也见使徒行传 7:53）。「中保本不是为一面作的」可能是说律法有摩西作中保，但应许是神直接立下的。保罗的结论是：律法并不反对应许（21）。",
+        "en": "Verses 19–20 are among the hardest in the New Testament, with reportedly hundreds of interpretations. Common readings: (1) the law exposes and condemns sin, showing need for a Savior; (2) the law restrains sin as temporary protection; (3) it turns sin into explicit transgression. \"Through angels by an intermediary\" reflects Jewish tradition that angels mediated the law (also Acts 7:53). \"A mediator implies more than one\" may mean the law had Moses as mediator while the promise came from God directly. Paul concludes that the law is not opposed to the promises (21)."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「训蒙的师傅」是什么？",
+        "en": "What is the \"guardian\" (paidagogos)?"
+      },
+      "answer": {
+        "zh": "原文 paidagogos 是希腊罗马家庭里负责看管、带领孩子去上学的奴隶，不是教师。它的任务是监管，直到孩子长大。保罗用它来说明：律法在基督来之前看守、约束神的子民，直到信来到（23–25）。和合本译作「训蒙的师傅」，有的译本译作「监护人」或「保姆」，以免与「老师」混淆。这个比喻是说律法的角色是暂时的，不是说律法不好。",
+        "en": "The Greek paidagogos was a slave in Greco-Roman households who supervised a child and escorted him to school, not a teacher. His task was custody until the child grew up. Paul uses it to say the law guarded and restrained God's people until Christ came (23–25). The Chinese Union Version has \"tutor\"; some translations say \"guardian\" or \"custodian\" to avoid confusion with teacher. The image says the law's role is temporary, not that the law is bad."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "圣灵是因信得着",
+        "en": "Spirit by faith"
+      },
+      "note": {
+        "zh": "经历本身是论据。",
+        "en": "Their own experience is the argument."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "亚伯拉罕的子孙",
+        "en": "Children of Abraham"
+      },
+      "note": {
+        "zh": "以信为本的人才是。",
+        "en": "Those of faith are."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "基督替我们受咒诅",
+        "en": "Christ became a curse"
+      },
+      "note": {
+        "zh": "赎出我们，使福临到外邦人。",
+        "en": "Redeemed us so the blessing reaches Gentiles."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "title": {
+        "zh": "在基督里都成为一",
+        "en": "All one in Christ"
+      },
+      "note": {
+        "zh": "身份的界限不再分隔神的子民。",
+        "en": "Identity boundaries no longer divide God's people."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "迷惑",
+      "note": {
+        "zh": "「迷惑」（baskaino）有施邪术、迷住的意思。",
+        "en": "\"Bewitched\" (baskaino) carries the sense of casting a spell."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "算为义",
+      "note": {
+        "zh": "「算」是记在账上的用语。",
+        "en": "\"Counted\" is an accounting term."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "赎出",
+      "note": {
+        "zh": "「赎出」是付代价买回。",
+        "en": "\"Redeemed\" means bought back at a cost."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "师傅",
+      "note": {
+        "zh": "「师傅」（paidagogos）是看管孩子的奴隶。",
+        "en": "\"Guardian\" (paidagogos) is the slave who supervised a child."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "披戴",
+      "note": {
+        "zh": "「披戴」是穿上衣服的比喻。",
+        "en": "\"Put on\" is the image of clothing oneself."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你有没有用身份、背景、表现，把人分成「里面」与「外面」？今天主动欢迎一位与你不同的人。",
+    "en": "Do you sort people into \"inside\" and \"outside\" by identity, background or performance? Welcome someone different from you today."
+  }
+}

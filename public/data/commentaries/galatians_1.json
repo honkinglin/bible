@@ -1,0 +1,253 @@
+{
+  "bookId": "galatians",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "加拉太书 第 1 章：没有别的福音",
+    "en": "Galatians 1: There Is No Other Gospel"
+  },
+  "subtitle": {
+    "zh": "我们所传给你们的福音，若有不同，他就应当被咒诅。",
+    "en": "If anyone preaches to you a gospel contrary to the one you received, let him be accursed."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "加拉太书是保罗写给加拉太各教会的一封短而激烈的信。他在问安中说自己作使徒「不是由于人，也不是借着人，乃是借着耶稣基督与叫他从死里复活的父神」（1），并说基督为我们的罪舍己，要救我们脱离这罪恶的世代（4）。不像别的信，他没有感谢，直接说：「我希奇你们这么快离开那借着基督之恩召你们的，去从别的福音」（6）。那并不是福音，而是有人搅扰你们，要更改基督的福音（7）。无论是我们或天上的使者，若传的与你们所领受的不同，他就应当被咒诅（8–9）。保罗接着讲述自己：他的福音不是从人领受的，乃是从耶稣基督启示来的（11–12）。他讲到自己从前逼迫教会、热心犹太教的经历（13–14），然后神乐意把他儿子启示在他心里（15–16）。他没有立刻去见使徒，往阿拉伯去，三年后才上耶路撒冷见彼得与雅各（17–20），之后到叙利亚和基利家（21–24）。",
+    "en": "Galatians is a short, intense letter to the churches of Galatia. In his greeting Paul says he is an apostle \"not from men nor through man, but through Jesus Christ and God the Father, who raised him from the dead\" (1), and that Christ gave Himself for our sins to deliver us from the present evil age (4). Unlike other letters, there is no thanksgiving; he says at once: \"I am astonished that you are so quickly deserting him who called you in the grace of Christ and are turning to a different gospel\" (6). It is not another gospel; some trouble you and want to distort the gospel of Christ (7). Even we or an angel from heaven, if preaching a different gospel, let him be accursed (8–9). Paul then recounts his own story: the gospel he preached was received not from man but through a revelation of Jesus Christ (11–12). He tells of persecuting the church and zeal for Judaism (13–14), and then of God being pleased to reveal His Son in him (15–16). He did not at once consult apostles but went to Arabia, and after three years went up to Jerusalem to see Cephas and James (17–20), then to Syria and Cilicia (21–24)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "加拉太人是谁？写在什么时候？",
+        "en": "Who were the Galatians and when was it written?"
+      },
+      "answer": {
+        "zh": "「加拉太」有两种理解：（1）北部加拉太，指小亚细亚中部的加拉太族人居住的区域；（2）南部加拉太，指罗马的加拉太省，包括保罗第一次宣教旅程所到的城市（如彼西底的安提阿、以哥念、路司得、特庇；使徒行传 13–14 章）。学者对这个问题没有一致看法，写作时间也因此有不同推测：约公元 48–49 年（南加拉太说，较早）或 50 年代（北加拉太说，较晚）。这会影响到第 2 章的访问与使徒行传的哪一次相对应。",
+        "en": "\"Galatia\" can mean (1) North Galatia, the region in central Asia Minor settled by Galatians, or (2) South Galatia, the Roman province including cities of Paul's first journey (Pisidian Antioch, Iconium, Lystra, Derbe; Acts 13–14). Scholars have not agreed, and dates differ accordingly: about AD 48–49 (South, earlier) or the 50s (North, later). It affects which Acts visit corresponds to the visit in chapter 2."
+      },
+      "relatedVerses": [
+        2,
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「被咒诅」是什么意思？",
+        "en": "What does \"accursed\" mean?"
+      },
+      "answer": {
+        "zh": "原文 anathema 是「被交给神审判」的意思（也见哥林多前书 16:22）。保罗在这里说的是传另一个福音的人，不论是他自己、天使，还是任何人，都要受神的审判（8–9）。他连续说了两次，显示事态严重。这不是保罗对不同意见的人的一般态度，而是针对更改福音核心的人。他在别处对软弱的、有疑惑的人要求温柔。",
+        "en": "The Greek anathema means handed over to God's judgment (also 1 Corinthians 16:22). Paul says anyone who preaches another gospel, himself, an angel or anyone, falls under God's judgment (8–9). He says it twice, showing how serious it is. It is not his general stance toward those who disagree but toward those altering the gospel's core. Elsewhere he asks gentleness toward the weak and doubting."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "保罗为什么讲述自己的历史？",
+        "en": "Why does Paul tell his own story?"
+      },
+      "answer": {
+        "zh": "那些搅扰加拉太人的人似乎在质疑保罗的使徒身分与他的福音，说他是从耶路撒冷的使徒那里得来的二手信息。保罗的回应是：他的福音不是从人来的，而是借着启示（11–12）；他在大马士革路上的经历之后，三年内没有去见别的使徒，之后也只见了彼得和雅各（17–19）。这样说，是要显明他所传的福音有神自己的权威，也与使徒们所传的一致。",
+        "en": "Those troubling the Galatians seem to question Paul's apostleship and gospel, as secondhand from the Jerusalem apostles. Paul replies: his gospel came by revelation, not from man (11–12); after the Damascus experience he did not meet other apostles for three years, and then saw only Peter and James (17–19). It shows his gospel carries God's own authority and agrees with the apostles' message."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「往阿拉伯去」是去做什么？",
+        "en": "What did Paul do in Arabia?"
+      },
+      "answer": {
+        "zh": "保罗只说了一句（17）。有人推测他在那里思考与领受启示，有人认为他也在传福音（当时阿拉伯指纳巴泰王国一带；比较哥林多后书 11:32）。经文没有明说，所以只是推测。重点是：这段时间他与耶路撒冷的使徒没有往来，他的福音不是从他们那里来的。",
+        "en": "He mentions it in one line (17). Some guess he reflected and received revelation there; others that he also preached (Arabia then meant the Nabatean kingdom area; compare 2 Corinthians 11:32). The text does not say. The point is that during this time he had no contact with the Jerusalem apostles, so his gospel did not come from them."
+      },
+      "relatedVerses": [
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「主的兄弟雅各」是谁？",
+        "en": "Who is \"James the Lord's brother\"?"
+      },
+      "answer": {
+        "zh": "保罗这里区分了雅各和使徒，他指的是耶稣的兄弟雅各，后来成为耶路撒冷教会的领袖（使徒行传 15:13；加拉太书 2:9）。基督徒对「兄弟」的含义有不同理解：有的认为是马利亚后来所生的亲弟弟，有的认为是约瑟前妻所生的儿子，有的（天主教传统）认为是表亲或亲属。经文本身没有给出结论。",
+        "en": "Paul distinguishes this James from the apostles; he is James the brother of Jesus, later leader of the Jerusalem church (Acts 15:13; Galatians 2:9). Christians understand \"brother\" differently: a younger half-brother born to Mary and Joseph, a son of Joseph by an earlier marriage, or (in Catholic tradition) a cousin or relative. The text itself does not decide."
+      },
+      "relatedVerses": [
+        19
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        4
+      ],
+      "title": {
+        "zh": "使徒与福音的根源",
+        "en": "Source of apostle and gospel"
+      },
+      "note": {
+        "zh": "来自耶稣基督与父神，而不是人。",
+        "en": "From Jesus Christ and the Father, not men."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "没有别的福音",
+        "en": "No other gospel"
+      },
+      "note": {
+        "zh": "更改福音的人受审判。",
+        "en": "Those altering the gospel face judgment."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "启示而来",
+        "en": "By revelation"
+      },
+      "note": {
+        "zh": "保罗的福音不是人的传授。",
+        "en": "Paul's gospel was not human tradition."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16
+      ],
+      "title": {
+        "zh": "神乐意启示",
+        "en": "God was pleased to reveal"
+      },
+      "note": {
+        "zh": "从母腹分别、施恩召我。",
+        "en": "Set apart from the womb, called by grace."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "使徒",
+      "note": {
+        "zh": "「使徒」是被差遣的人。",
+        "en": "\"Apostle\" means one sent."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "希奇",
+      "note": {
+        "zh": "「希奇」（thaumazo）是惊讶，带有责备。",
+        "en": "\"Astonished\" (thaumazo) carries rebuke."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "咒诅",
+      "note": {
+        "zh": "「咒诅」（anathema）是被交给神审判。",
+        "en": "\"Accursed\" (anathema) is handed over to judgment."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "分别",
+      "note": {
+        "zh": "「分别出来」与耶利米书 1:5 的用语相近。",
+        "en": "\"Set apart\" echoes Jeremiah 1:5."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "矶法",
+      "note": {
+        "zh": "「矶法」是亚兰文，意为「磐石」，即彼得。",
+        "en": "\"Cephas\" is Aramaic for rock, i.e., Peter."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你所相信的福音，有没有被加上了什么条件？今天用一句话写出：我得救是凭着什么？",
+    "en": "Has any condition been added to the gospel you believe? Write one sentence today: on what basis am I saved?"
+  }
+}
