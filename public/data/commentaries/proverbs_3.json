@@ -1,0 +1,251 @@
+{
+  "bookId": "proverbs",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 3 章：专心仰赖耶和华",
+    "en": "Proverbs 3: Trust in the LORD With All Your Heart"
+  },
+  "subtitle": {
+    "zh": "你要专心仰赖耶和华，不可倚靠自己的聪明。",
+    "en": "Trust in the LORD with all your heart, and do not lean on your own understanding."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这一章有一些箴言里最广为人知的句子。父亲先劝儿子：不要忘记我的法则，不可使慈爱、诚实离开你，要系在你颈项上，刻在你心版上。接着是著名的第 5–6 节：你要专心仰赖耶和华，不可倚靠自己的聪明，在你一切所行的事上都要认定他，他必指引你的路。后面几节涉及财物、管教（耶和华所爱的，他必责备）、智慧的价值（比银子、珍珠更宝贵，是生命树），神用智慧创造天地。最后一部分是一连串日常的劝勉：行善不要推辞，不可设计害邻舍，不可嫉妒强暴的人，因为神讥诮好讥诮的，赐恩给谦卑的人。",
+    "en": "Some of the best-known sentences of Proverbs. The father first urges: do not forget my teaching; let steadfast love and faithfulness not forsake you; bind them on your neck, write them on the tablet of your heart. Then the famous verses 5–6: trust in the LORD with all your heart and do not lean on your own understanding; in all your ways acknowledge Him, and He will make straight your paths. Later: honoring the LORD with wealth, God's discipline (whom the LORD loves He reproves), wisdom's value (better than silver and jewels, a tree of life), and God founding the earth by wisdom. The last part is a series of everyday exhortations: do not withhold good, do not plot harm against a neighbor, do not envy the violent, for God scorns the scorners but gives favor to the humble."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 5–6 节是说不用动脑筋吗？",
+        "en": "Do verses 5–6 mean do not use your mind?"
+      },
+      "answer": {
+        "zh": "不是。圣经没有叫人不用思想，箴言本身就在鼓励人求智慧。这里是说不要把自己的聪明当作最终的依靠，而要让神成为一切决定的最终参照。「认定他」意思是在各样事上承认他、让他参与。「指引你的路」是应许神会带领，而不是应许每个决定都不会遇到困难。",
+        "en": "No. Scripture does not tell people not to think; Proverbs itself urges seeking wisdom. It means not making your own understanding the final reliance but letting God be the ultimate reference for all decisions. \"Acknowledge Him\" means including Him in every matter. \"Make straight your paths\" promises His guidance, not that every decision will be easy."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「以财物尊荣耶和华，仓房就充满」是应许吗？",
+        "en": "Is \"honor the LORD with wealth and your barns will be full\" a promise?"
+      },
+      "answer": {
+        "zh": "第 9–10 节是智慧文学的一般原则：慷慨敬神的人通常蒙福。这并不是「奉献就必致富」的保证；箴言 11:24–25 也说施舍的人更增添，可是约伯记、传道书提醒义人也会遇到贫穷与患难。许多基督徒对「繁荣神学」有不同看法，读者可以向牧者请教，并留意这段是智慧的格言，不是合约。",
+        "en": "Verses 9–10 are a general wisdom principle: generous worshipers are usually blessed. It is not a guarantee that giving makes one rich; Proverbs 11:24–25 also says the generous gain more, but Job and Ecclesiastes remind us the righteous can know poverty and trouble. Christians differ on prosperity teaching; readers can ask a pastor, and note this is a wise saying, not a contract."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「耶和华所爱的，他必责备」在新约怎样被引用？",
+        "en": "How is \"whom the LORD loves He reproves\" used in the New Testament?"
+      },
+      "answer": {
+        "zh": "希伯来书 12:5–6 完整引用第 11–12 节，说明信徒受苦也可以被理解为父亲的管教，是爱的表现。这不是说一切苦难都是惩罚，而是说神如父亲，会使用困难来造就人。",
+        "en": "Hebrews 12:5–6 quotes verses 11–12 in full to say believers' suffering can be understood as a father's discipline, an expression of love. It does not say all suffering is punishment but that God as Father can use hardship to shape us."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「智慧是生命树」是什么意思？",
+        "en": "What does \"wisdom is a tree of life\" mean?"
+      },
+      "answer": {
+        "zh": "「生命树」让人想到创世记 2–3 章的伊甸园。箴言说智慧给持守的人生命与福分（也见 11:30；13:12；15:4）。第 19–20 节则说神用智慧立地、定天，把智慧与创造联系起来：智慧是神创造的原则，所以按智慧生活也是按照世界被造的方式生活。",
+        "en": "\"Tree of life\" recalls Eden in Genesis 2–3. Proverbs says wisdom gives life and blessing to those who hold it (also 11:30; 13:12; 15:4). Verses 19–20 say God founded earth and heavens by wisdom, tying wisdom to creation: living wisely is living with the grain of how the world was made."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 34 节在新约里怎样被引用？",
+        "en": "How does the New Testament use verse 34?"
+      },
+      "answer": {
+        "zh": "雅各书 4:6 和彼得前书 5:5 都引用这节（按七十士译本的读法）：「神阻挡骄傲的人，赐恩给谦卑的人」。这说明箴言的智慧也成为新约伦理的基础。",
+        "en": "James 4:6 and 1 Peter 5:5 both quote this verse (following the Septuagint wording): \"God opposes the proud but gives grace to the humble.\" Proverbs' wisdom thus underlies New Testament ethics."
+      },
+      "relatedVerses": [
+        34
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "慈爱与诚实",
+        "en": "Love and faithfulness"
+      },
+      "note": {
+        "zh": "「系在颈项上，刻在心版上」，是内在的品格。",
+        "en": "\"Bind on your neck, write on your heart\": inner character."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "专心仰赖",
+        "en": "Trust with all your heart"
+      },
+      "note": {
+        "zh": "全书最广为人知的劝勉之一。",
+        "en": "One of the best-known exhortations in the book."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "管教是爱",
+        "en": "Discipline is love"
+      },
+      "note": {
+        "zh": "神的责备像父亲对儿子。",
+        "en": "God's reproof is like a father's to a son."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28,
+        29
+      ],
+      "title": {
+        "zh": "日常的善",
+        "en": "Everyday kindness"
+      },
+      "note": {
+        "zh": "当行的善，今天就行，不要推辞。",
+        "en": "Do good now; don't put it off."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "慈爱、诚实",
+      "note": {
+        "zh": "「慈爱」（hesed）与「诚实」（emet）是立约的品格。",
+        "en": "\"Love\" (hesed) and \"faithfulness\" (emet) are covenant character."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "专心",
+      "note": {
+        "zh": "「专心」是全心全意。",
+        "en": "\"With all your heart\" is wholehearted."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "认定",
+      "note": {
+        "zh": "「认定」原文是「认识」，意思是在各样事上承认他。",
+        "en": "\"Acknowledge\" is literally \"know,\" recognizing Him in everything."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "生命树",
+      "note": {
+        "zh": "「生命树」让人想到伊甸园的树。",
+        "en": "\"Tree of life\" recalls Eden."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "谦卑人",
+      "note": {
+        "zh": "「谦卑人」是蒙神赐恩的人。",
+        "en": "\"The humble\" are those who receive God's favor."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天遇到一个需要作决定的事时，先停下来对神说一句：「我要在这件事上认定你。」然后再动手。",
+    "en": "When you face a decision today pause and tell God: \"I acknowledge You in this.\" Then act."
+  }
+}

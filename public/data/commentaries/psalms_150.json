@@ -1,0 +1,204 @@
+{
+  "bookId": "psalms",
+  "chapter": 150,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 150 篇：凡有气息的都要赞美耶和华",
+    "en": "Psalm 150: Let Everything That Has Breath Praise the LORD"
+  },
+  "subtitle": {
+    "zh": "凡有气息的都要赞美耶和华！你们要赞美耶和华！",
+    "en": "Let everything that has breath praise the LORD! Praise the LORD!"
+  },
+  "readingTime": "2 min",
+  "funOverview": {
+    "zh": "这是整本诗篇的结束，只有六节，却把「赞美」这个词说了十三次。诗人先问：在哪里赞美？在神的圣所，在他显能力的穹苍。为什么赞美？因他大能的作为，按着他极美的大德。用什么赞美？用角声、琴瑟、鼓、舞、丝弦、箫、大响的钹、高声的钹。谁来赞美？凡有气息的。这首诗没有再给出别的理由，因为前面一百四十九篇已经给了：创造、拯救、慈爱、信实、公义。全书以赞美收尾，说明哀歌与疑问最终会归向敬拜。",
+    "en": "The close of the whole Psalter, six verses with the word \"praise\" thirteen times. Where? In His sanctuary and His mighty heavens. Why? For His mighty deeds and surpassing greatness. With what? Trumpet, harp and lyre, tambourine and dance, strings and pipe, clashing and resounding cymbals. Who? Everything that has breath. The psalm gives no further reasons because the previous 149 have given them: creation, rescue, steadfast love, faithfulness, justice. The book ends in praise, showing that laments and questions finally turn to worship."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗为什么是诗篇的结尾？",
+        "en": "Why is this the Psalter's ending?"
+      },
+      "answer": {
+        "zh": "诗篇分为五卷，每一卷结尾都有颂赞（41:13、72:19、89:52、106:48），而这首诗是整个第五卷、也是整本书的结束颂赞。诗篇从诗篇 1 的「有福」开头，经过哀歌与疑问，最终以全然的赞美结束。有解经家指出，诗篇的希伯来文书名「Tehillim」（赞美）正好对应这样的结尾。",
+        "en": "The Psalms have five books, each ending with a doxology (41:13; 72:19; 89:52; 106:48), and this psalm is the doxology of Book Five and the whole. The Psalter begins with \"Blessed\" in Psalm 1, moves through laments and questions, and ends in full praise. Some note that its Hebrew title \"Tehillim\" (Praises) fits the ending."
+      },
+      "relatedVerses": [
+        1,
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么列这么多乐器？",
+        "en": "Why list so many instruments?"
+      },
+      "answer": {
+        "zh": "角（羊角号）、琴瑟、鼓、弦乐、箫、钹……几乎包括当时所有的乐器类型：吹的、弹的、打的。意思是：任何形式的音乐，都可以用来赞美神。这与诗篇 149 的跳舞呼应。",
+        "en": "Ram's horn, harp, lyre, tambourine, strings, pipe, cymbals: nearly every kind of instrument of the time: blown, plucked, struck. Any music may praise God, echoing Psalm 149's dance."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「在神的圣所」「在他显能力的穹苍」是什么意思？",
+        "en": "What are \"His sanctuary\" and \"His mighty heavens\"?"
+      },
+      "answer": {
+        "zh": "这是两个范围：地上的圣所（耶路撒冷的殿）和天上的穹苍，合起来是神的整个居所。赞美不只是圣殿里的事，也是整个宇宙的事。",
+        "en": "Two realms: the earthly sanctuary (Jerusalem's temple) and the heavens: God's whole dwelling. Praise is not only a temple matter but a cosmic one."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「凡有气息的」包括谁？",
+        "en": "Who is included in \"everything that has breath\"?"
+      },
+      "answer": {
+        "zh": "原文说「一切有气息的」，包括人和动物（创世记 7:22）。诗篇 148 篇也呼召万物，这里的邀请延伸到所有有生命的。气息本是神所赐（创世记 2:7），所以用神所赐的气息去赞美神，是最自然的事。",
+        "en": "The Hebrew says \"all that breathes,\" including humans and animals (Genesis 7:22). Psalm 148 also calls everything; here the invitation extends to all living things. Breath is God's gift (Genesis 2:7), so using it to praise Him is most natural."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "在哪里，为什么",
+        "en": "Where and why"
+      },
+      "note": {
+        "zh": "地上、天上；为他的作为和他的大德。",
+        "en": "On earth and in heaven; for His deeds and greatness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "用什么",
+        "en": "With what"
+      },
+      "note": {
+        "zh": "各样乐器，各样方式。",
+        "en": "Every instrument, every way."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "谁来",
+        "en": "Who"
+      },
+      "note": {
+        "zh": "一切有气息的。",
+        "en": "Everything that has breath."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "圣所",
+      "note": {
+        "zh": "「圣所」指耶路撒冷的殿。",
+        "en": "\"Sanctuary\" means Jerusalem's temple."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "大能的作为",
+      "note": {
+        "zh": "「大能的作为」指神的创造与拯救。",
+        "en": "\"Mighty deeds\" are God's creation and rescue."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "角声",
+      "note": {
+        "zh": "「角」是公羊角做的号角。",
+        "en": "The \"horn\" is a ram's horn trumpet."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "钹",
+      "note": {
+        "zh": "「钹」是金属的打击乐器。",
+        "en": "\"Cymbals\" are metal percussion."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "气息",
+      "note": {
+        "zh": "「气息」（neshamah）是神所赐的生命气息。",
+        "en": "\"Breath\" (neshamah) is God-given life breath."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天说一次最简单的赞美：每呼吸一次，对神说「赞美耶和华」。从起床到睡前，数一数你说了多少次。",
+    "en": "Say the simplest praise today: with each breath whisper \"Praise the LORD.\" From waking to bedtime count how many times you do."
+  }
+}

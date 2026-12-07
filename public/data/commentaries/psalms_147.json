@@ -1,0 +1,246 @@
+{
+  "bookId": "psalms",
+  "chapter": 147,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 147 篇：他数点星宿，也医好伤心的人",
+    "en": "Psalm 147: He Counts the Stars and Heals the Brokenhearted"
+  },
+  "subtitle": {
+    "zh": "他医好伤心的人，裹好他们的伤处。",
+    "en": "He heals the brokenhearted and binds up their wounds."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "这首诗把宇宙与个人放在一起。诗人开头说：歌颂我们的神为善为美，赞美的话是合宜的。耶和华建造耶路撒冷，聚集以色列中被赶散的人；他医好伤心的人，裹好他们的伤处。紧接着：他数点星宿的数目，一一称它的名。神的智慧无法测度，却扶持谦卑人。后半讲他用云遮天、为地降雨、赐食给走兽和小乌鸦；他不喜悦马的力大、人的腿快，只喜爱敬畏他的人。诗人叫耶路撒冷颂赞，因为他坚固了你的门闩；他降雪如羊毛，一发命令，冰就消化；他把他的道指示雅各。",
+    "en": "The poem puts the cosmos and the individual side by side. The poet begins: it is good to sing praises to our God; it is pleasant and fitting. The LORD builds up Jerusalem and gathers the outcasts of Israel; He heals the brokenhearted and binds up their wounds. Next: He determines the number of the stars; He gives all of them their names. His understanding is beyond measure, and He lifts up the humble. The second half: He covers the heavens with clouds, prepares rain, gives food to beasts and to the young ravens; He takes no pleasure in the strength of the horse or the legs of a man, but in those who fear Him. He calls Jerusalem to praise because He strengthens the bars of your gates; He gives snow like wool; at His word the ice melts; He declares His word to Jacob."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么把星宿和伤心人放在一起？",
+        "en": "Why put stars and the brokenhearted together?"
+      },
+      "answer": {
+        "zh": "第 3–4 节并列：神医好伤心的人，也数点星宿。诗人想说：同一位神既管理最大的宇宙，也关心最小的心灵。以赛亚书 40:26–29 也有类似的结合：神称星宿的名，也使软弱的人有力量。",
+        "en": "Verses 3–4 set them side by side: God heals the brokenhearted and counts the stars. The same God who governs the vast cosmos cares for the smallest heart. Isaiah 40:26–29 has a similar link: He calls the stars by name and strengthens the weak."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「建造耶路撒冷」指什么？",
+        "en": "What does \"builds up Jerusalem\" mean?"
+      },
+      "answer": {
+        "zh": "许多解经家认为这首诗反映被掳回归后重建耶路撒冷的时期（尼希米记 3 章，城墙重修）。「聚集被赶散的人」也与回归联系。诗中没有写明，所以也可以读作对神多次建造与恢复的颂赞。",
+        "en": "Many interpreters think the psalm reflects the time of rebuilding Jerusalem after exile (Nehemiah 3, rebuilding the walls). \"Gathers the outcasts\" connects with the return. The text does not say so, so it can also be read as praise of God's repeated building and restoring."
+      },
+      "relatedVerses": [
+        2,
+        13
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神为什么不喜悦「马的力大」？",
+        "en": "Why does God take no pleasure in the horse's strength?"
+      },
+      "answer": {
+        "zh": "马是古代战争的象征（诗篇 20:7、33:16–17），人的腿快指战士的勇力。诗人说，神喜悦的不是军事力量，而是敬畏他、盼望他慈爱的人。这是对「倚靠力量」的反思。",
+        "en": "The horse symbolized ancient warfare (Psalms 20:7; 33:16–17), and swift legs a warrior's prowess. God is pleased not with military strength but with those who fear Him and hope in His steadfast love. A reflection against relying on power."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「小乌鸦」为什么提到？",
+        "en": "Why mention \"young ravens\"?"
+      },
+      "answer": {
+        "zh": "乌鸦在古代被看作不洁的鸟，而小乌鸦的啼叫是向神求食（约伯记 38:41）。诗人说神也赐给它们食物，表明神的供应连最不被看重的受造物都包括在内。耶稣在路加福音 12:24 也说神养活乌鸦，何况人。",
+        "en": "Ravens were ritually unclean birds, and young ravens' cry is a call to God for food (Job 38:41). God feeds even the most overlooked creatures. Jesus says God feeds the ravens in Luke 12:24, how much more people."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 20 节「别国他都没有这样待过」是什么意思？",
+        "en": "What does verse 20 mean, \"He has not dealt thus with any other nation\"?"
+      },
+      "answer": {
+        "zh": "这是诗人对以色列的感恩：神把他的律例典章指示他们（第 19 节）。这不是说神不关心别国，旧约里也有对万国的盼望（诗篇 96、117）。这里的重点是：被神的话语所托付，是一种特别的恩典。",
+        "en": "This is Israel's gratitude: God declared His statutes and rules to them (verse 19). It does not mean God ignores other nations; the Old Testament also hopes for all nations (Psalms 96, 117). The point: being entrusted with God's word is a special grace."
+      },
+      "relatedVerses": [
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "医好伤心的人",
+        "en": "Healing the brokenhearted"
+      },
+      "note": {
+        "zh": "神的重建与医治同时进行。",
+        "en": "God's rebuilding and healing go together."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "数点星宿",
+        "en": "Counting the stars"
+      },
+      "note": {
+        "zh": "神的智慧无法测度，却顾念谦卑人。",
+        "en": "His wisdom is beyond measure, yet He lifts the humble."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11
+      ],
+      "title": {
+        "zh": "喜悦敬畏的人",
+        "en": "Delight in those who fear"
+      },
+      "note": {
+        "zh": "神喜爱的不是力量，而是敬畏与盼望。",
+        "en": "God delights not in strength but in fear and hope."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "他的话",
+        "en": "His word"
+      },
+      "note": {
+        "zh": "他的话使雪降、冰融，也使律例指示以色列。",
+        "en": "His word sends snow, melts ice and gives Israel His rules."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "医好",
+      "note": {
+        "zh": "「医好」（rapha）是治愈，也包括心灵的创伤。",
+        "en": "\"Heals\" (rapha) includes healing of inner wounds."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "称它的名",
+      "note": {
+        "zh": "「称名」是认识每一颗星，意味着掌管。",
+        "en": "\"Names\" them means knowing and governing each star."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "小乌鸦",
+      "note": {
+        "zh": "「小乌鸦」是求食的雏鸟。",
+        "en": "\"Young ravens\" are chicks calling for food."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "腿快",
+      "note": {
+        "zh": "「腿快」指战士的脚力。",
+        "en": "\"Legs\" refers to a warrior's swiftness."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "话",
+      "note": {
+        "zh": "「他发命在地」说明神的话有行动的力量。",
+        "en": "\"Sends His command\" shows God's word has acting power."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当你觉得自己的难处太小、不值得向神说时，想想这首诗：他数星星，也医好伤心的人。今天向他说一件你觉得太小的事。",
+    "en": "When your trouble feels too small to bring to God, remember this psalm: He counts stars and heals the brokenhearted. Tell Him one thing today that seems too small."
+  }
+}

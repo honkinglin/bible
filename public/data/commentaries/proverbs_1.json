@@ -1,0 +1,252 @@
+{
+  "bookId": "proverbs",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "箴言 第 1 章：智慧的开端",
+    "en": "Proverbs 1: The Beginning of Wisdom"
+  },
+  "subtitle": {
+    "zh": "敬畏耶和华是知识的开端；愚妄人藐视智慧和训诲。",
+    "en": "The fear of the LORD is the beginning of knowledge; fools despise wisdom and instruction."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这是整卷箴言的序言。作者先说明这卷书的目的：使人晓得智慧和训诲，分辨通达的言语，使愚人灵明，使少年人有知识和谋略。第 7 节是全书的主题：敬畏耶和华是知识的开端。接着是父亲对儿子的教导：要听父亲的训诲，不可离弃母亲的法则；若有恶人引诱你与他们同去埋伏害人、分赃，不可跟随，因为他们埋伏的，其实是自己的性命。第二部分，「智慧」像一位妇人，在街市、城门口呼喊，责备那些喜爱愚昧的人。她说：你们遭灾难，我就发笑；那时你们呼求我，我却不答应。惟有听从的，必安然居住。",
+    "en": "The preface to the whole book. The author states its purpose: to know wisdom and instruction, to understand words of insight, to give prudence to the simple, knowledge and discretion to the young. Verse 7 is the book's theme: the fear of the LORD is the beginning of knowledge. Then a father's teaching: listen to your father's instruction and do not forsake your mother's teaching; if sinners entice you to join an ambush and share the loot, do not go, for those they lie in wait for are their own lives. Then \"Wisdom\" like a woman calls aloud in the street and city gates, rebuking those who love simplicity. She says: I will laugh at your calamity; then they will call on me but I will not answer. But whoever listens will dwell secure."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "箴言是谁写的？",
+        "en": "Who wrote Proverbs?"
+      },
+      "answer": {
+        "zh": "书的开头说是「以色列王大卫儿子所罗门的箴言」，所罗门以智慧闻名（列王纪上 4:29–34）。但书里也有别的作者：亚古珥（30 章）、利慕伊勒（31 章）、希西家的臣子抄录的所罗门箴言（25:1），所以整本书是经过编辑汇集而成的，其中许多内容归于所罗门传统。",
+        "en": "The opening says \"The proverbs of Solomon, son of David, king of Israel,\" and Solomon was known for wisdom (1 Kings 4:29–34). But other contributors appear: Agur (ch. 30), Lemuel (ch. 31), and Hezekiah's men copying Solomon's proverbs (25:1). The book is an edited collection with much in the Solomonic tradition."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「敬畏耶和华」是什么意思？",
+        "en": "What does \"fear of the LORD\" mean?"
+      },
+      "answer": {
+        "zh": "「敬畏」不是惧怕，而是承认神是神，并以敬重、顺服的态度生活。这是箴言的核心（也见 9:10；约伯记 28:28；诗篇 111:10）。「开端」既指起点，也指首要部分：没有对神的敬畏，知识就没有根基。",
+        "en": "\"Fear\" is not terror but acknowledging God as God and living with reverent obedience. It is the heart of Proverbs (also 9:10; Job 28:28; Psalm 111:10). \"Beginning\" means both starting point and chief part: without fear of God knowledge has no foundation."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "箴言是绝对的应许吗？",
+        "en": "Are proverbs absolute promises?"
+      },
+      "answer": {
+        "zh": "箴言是对生活的一般性观察：智慧、勤劳、诚实通常带来好结果，愚昧、懒惰、欺骗通常带来恶果。它们不是对每个人每次必然应验的保证；约伯记和传道书就处理了例外的情形。读箴言时要按其文体来读：像是智慧的格言，而不是法律条文。",
+        "en": "Proverbs are general observations: wisdom, diligence and honesty usually bring good results; folly, laziness and deceit usually bring bad. They are not guarantees that always happen to everyone; Job and Ecclesiastes address the exceptions. Read them according to genre: as wise sayings, not statutes."
+      },
+      "relatedVerses": [
+        7,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common misreading"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「智慧」为什么像一位妇人在呼喊？",
+        "en": "Why is Wisdom pictured as a woman crying out?"
+      },
+      "answer": {
+        "zh": "在箴言中，智慧被人格化（拟人），像一位在街头公开呼喊的妇人，与后面第 9 章中「愚昧的妇人」形成对比。这是文学上的手法：智慧不是隐秘的，而是公开地向人发出邀请。有解经家认为，这个形象也预示了新约对基督作为「神的智慧」的说法（哥林多前书 1:24），但这是后来的联想。",
+        "en": "In Proverbs Wisdom is personified as a woman crying out publicly, contrasted later with \"Folly\" in chapter 9. It is a literary device: wisdom is not hidden but openly invites. Some think the figure foreshadows the New Testament naming Christ as \"the wisdom of God\" (1 Corinthians 1:24), a later association."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "第 26–28 节智慧「发笑」「不答应」是什么意思？",
+        "en": "What do Wisdom's \"laughing\" and \"not answering\" in verses 26–28 mean?"
+      },
+      "answer": {
+        "zh": "这几节读起来很严厉：智慧在你们遭灾难时发笑。这是文学上的夸张，也是警告：一直拒绝智慧的人，在灾祸来临时才呼求，却已经太晚。需要注意，这里说的是长期拒绝的人；圣经其他地方也清楚说，神向悔改的人是怜悯的（以赛亚书 55:6–7）。这几节不应被理解为神对真心悔改的人关上门。",
+        "en": "These verses read harshly: Wisdom laughs at your calamity. It is literary hyperbole and a warning: those who keep refusing wisdom and only call when disaster comes may find it too late. Note this concerns long-term refusal; elsewhere the Bible is clear that God is merciful to the repentant (Isaiah 55:6–7). These verses should not be taken as God shutting the door on the genuinely repentant."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard passage"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "这卷书的目的",
+        "en": "The book's purpose"
+      },
+      "note": {
+        "zh": "使愚人灵明，使少年人有知识和谋略。",
+        "en": "To give prudence to the simple and knowledge to the young."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "敬畏耶和华",
+        "en": "The fear of the LORD"
+      },
+      "note": {
+        "zh": "全书的主题句。",
+        "en": "The book's theme verse."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "恶人的引诱",
+        "en": "The lure of sinners"
+      },
+      "note": {
+        "zh": "不要被「大家一起发财」所诱惑。",
+        "en": "Do not be lured by \"let's all get rich together.\""
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "智慧的呼喊",
+        "en": "Wisdom's cry"
+      },
+      "note": {
+        "zh": "智慧不躲藏，在街头公开邀请。",
+        "en": "Wisdom does not hide but invites openly in the streets."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "箴言",
+      "note": {
+        "zh": "「箴言」（mashal）是格言、比喻。",
+        "en": "\"Proverbs\" (mashal) means sayings and parables."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "开端",
+      "note": {
+        "zh": "「开端」也有「首要部分」的意思。",
+        "en": "\"Beginning\" also means \"chief part.\""
+      }
+    },
+    {
+      "verse": 8,
+      "word": "我儿",
+      "note": {
+        "zh": "「我儿」是父亲（或师傅）对学生的称呼，全书反复出现。",
+        "en": "\"My son\" is how a father or teacher addresses a pupil, recurring throughout."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "智慧",
+      "note": {
+        "zh": "「智慧」在这里是拟人的妇人。",
+        "en": "\"Wisdom\" here is personified as a woman."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "安然居住",
+      "note": {
+        "zh": "「安然居住」是听从智慧的结果。",
+        "en": "\"Dwell secure\" is the result of listening to wisdom."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天选一个你要做的决定，先问自己：这是在敬畏神里面的做法吗？不是为了赢，而是为了真实。",
+    "en": "Choose one decision you face today and ask: is this done in the fear of the LORD? Not to win, but to be true."
+  }
+}
