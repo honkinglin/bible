@@ -1,0 +1,267 @@
+{
+  "bookId": "exodus",
+  "chapter": 22,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "出埃及记 第 22 章：典章：财产与社会",
+    "en": "Exodus 22: Laws on Property and Society"
+  },
+  "subtitle": {
+    "zh": "不可亏负寄居的，也不可欺压他。",
+    "en": "You shall not wrong a sojourner or oppress him."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章继续约书的典章。偷牛羊要以五牛赔一牛、四羊赔一羊；贼若被拿而无力赔，要被卖（1–4）；夜间打死挖窟窿的贼无罪，白天则不然（2–3）。牲畜吃了别人的田、点火烧了别人的禾稼，都要赔还（5–6）。交付看守物件、牲畜的案件和借物受损如何赔偿（7–15）。引诱未受聘的处女，要交聘礼娶她，若父亲不肯，就按聘礼交钱（16–17）。接着是几条死罪：行邪术的女人、与兽淫合的、祭祀别神的（18–20）。然后是对弱势者的保护：不可亏负寄居的，不可苦待寡妇孤儿，借钱给穷人不可取利，拿衣服作当头必在日落前归还（21–27）。最后是不可毁谤神和官长，初熟的与头生的要归神，不可吃被野兽撕裂的肉（28–31）。",
+    "en": "The chapter continues the Book of the Covenant. A thief who steals an ox or sheep repays five oxen or four sheep; if he cannot pay, he is sold (1–4). Killing a thief breaking in at night is not bloodguilt, but by day it is (2–3). Damage by grazing animals and fires must be repaid (5–6). Rules for goods and animals entrusted to a neighbor and for loans (7–15). A man who seduces an unbetrothed virgin must pay the bride-price and marry her, or pay the bride-price if her father refuses (16–17). Then capital offenses: a sorceress, bestiality, sacrificing to other gods (18–20). Protection of the vulnerable: do not wrong a sojourner, do not afflict widow or fatherless, do not charge interest to the poor, return a cloak taken in pledge by sunset (21–27). Do not revile God or the ruler, give the firstfruits and firstborn, do not eat flesh torn by beasts (28–31)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么偷牛要赔五倍？",
+        "en": "Why five-fold for stealing an ox?"
+      },
+      "answer": {
+        "zh": "偷牛赔五倍，偷羊赔四倍（1），因为牛是耕田的重要劳力，损失更大。如果偷来的活物还在手中，加倍赔还（4）。这些赔偿的规定显示：旧约律法重视受害者的补偿，而不仅是对罪犯的惩罚。比较路加福音 19:8，撒该说：「我若讹诈了谁，就还他四倍。」",
+        "en": "Five-fold for an ox and four-fold for a sheep (1), because the ox is a vital working animal and loss is greater. If the stolen animal is still alive in his hand, double (4). These rules show the Old Testament law emphasizing compensation for the victim, not only punishment. Compare Zacchaeus, \"If I have defrauded anyone, I restore it fourfold\" (Luke 19:8)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「行邪术的女人，不可容她存活」怎样理解？",
+        "en": "How is \"you shall not permit a sorceress to live\" understood?"
+      },
+      "answer": {
+        "zh": "这节经文被后世引用来为迫害所谓「女巫」的做法辩护，需要谨慎。希伯来文 mekashephah（邪术者）指的是与异教、占卜、咒术有关的行为（参申命记 18:10–12），在古代近东属于叛离耶和华的行为。学者对这个词的确切含义和法律上的适用范围有不同看法。把它扩大成对女性的普遍迫害，是对经文的误用。",
+        "en": "This verse has been cited to defend persecution of so-called witches, which calls for caution. Hebrew mekashephah refers to practices tied to pagan magic, divination and spells (see Deuteronomy 18:10–12), seen as apostasy from the LORD in the ancient Near East. Scholars differ on the exact sense and legal scope. Extending it to general persecution of women is a misuse."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么特别保护寄居的、寡妇、孤儿？",
+        "en": "Why protect sojourners, widows and orphans?"
+      },
+      "answer": {
+        "zh": "21–24 节指出这些人没有人保护，神自己作他们的辩护人：「他们向我一哀求，我总要听他们的哀声」。理由是：「因为你们在埃及地也作过寄居的」（21）。这个主题在圣经里反复出现（申命记 10:18–19；诗篇 68:5；雅各书 1:27）。这也是以色列道德伦理的基础：以自己曾被拯救的经验来对待弱者。",
+        "en": "Verses 21–24 note these have no protector so God Himself is their defender: \"if they cry out to me, I will surely hear their cry.\" The reason: \"for you were sojourners in the land of Egypt\" (21). The theme recurs (Deuteronomy 10:18–19; Psalm 68:5; James 1:27). It grounds Israel's ethics: treat the weak by remembering your own rescue."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么不可取利？",
+        "en": "Why no interest?"
+      },
+      "answer": {
+        "zh": "25 节禁止向「我民中有贫穷人」的同胞放债取利。这是针对以救济为目的的借贷，不是商业投资。其他律法书（利未记 25:35–37；申命记 23:19–20）有类似的规定，向外人可以取利。历史上基督教会对「利息」有过长期的争论。对当代金融的适用，各传统的看法不同。",
+        "en": "Verse 25 forbids charging interest to a poor fellow Israelite. It addresses relief lending, not commercial investment. Other laws (Leviticus 25:35–37; Deuteronomy 23:19–20) are similar, with interest allowed from foreigners. The church debated interest at length historically. Traditions differ on application to modern finance."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「不可毁谤神」的「神」是谁？",
+        "en": "Who is \"God\" in \"you shall not revile God\"?"
+      },
+      "answer": {
+        "zh": "28 节的「神」（elohim）可以指神自己，也可以指审判官或权力者（如 21:6 的「审判官」，同字）。因为与「官长」并列，有的译本作「不可咒诅审判官」（如七十士译本），有的译作「神」。保罗在使徒行传 23:5 引用这节来回应对大祭司的无礼。",
+        "en": "\"God\" (elohim) in verse 28 may mean God Himself or judges and authorities (the same word as \"judges\" in 21:6). Since it is paired with \"ruler,\" some translations (including the Septuagint) read \"judges\" and others \"God.\" Paul quotes it in Acts 23:5 when rebuked for insulting the high priest."
+      },
+      "relatedVerses": [
+        28
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "赔偿",
+        "en": "Restitution"
+      },
+      "note": {
+        "zh": "偷窃与损害要赔还。",
+        "en": "Theft and damage must be repaid."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "托管与借用",
+        "en": "Entrusted goods"
+      },
+      "note": {
+        "zh": "看守者的责任。",
+        "en": "The custodian's responsibility."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "道德与信仰的死罪",
+        "en": "Moral and religious capital crimes"
+      },
+      "note": {
+        "zh": "邪术、兽交、拜别神。",
+        "en": "Sorcery, bestiality, idolatry."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "保护弱者",
+        "en": "Protect the weak"
+      },
+      "note": {
+        "zh": "寄居的、寡妇孤儿、穷人。",
+        "en": "Sojourners, widows, orphans, the poor."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "五牛赔一牛",
+      "note": {
+        "zh": "这是十分重的赔偿。",
+        "en": "A heavy restitution."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "聘礼",
+      "note": {
+        "zh": "「聘礼」（mohar）是给新娘家的钱。",
+        "en": "\"Bride-price\" (mohar) is money given to the bride's family."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "寄居的",
+      "note": {
+        "zh": "「寄居的」（ger）是住在以色列中的外人。",
+        "en": "\"Sojourner\" (ger) is a foreigner living among Israel."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "取利",
+      "note": {
+        "zh": "「取利」（neshek）是利息。",
+        "en": "\"Interest\" (neshek) is a charge on a loan."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "恩惠",
+      "note": {
+        "zh": "「我是有恩惠的」说明神的性情。",
+        "en": "\"I am compassionate\" states God's character."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你对身边的弱者（外来的、孤独的、贫穷的）是怎样的态度？今天做一件具体的事帮助一个人。",
+    "en": "How do you treat the weak around you (foreigners, the lonely, the poor)? Do one concrete thing today to help someone."
+  }
+}

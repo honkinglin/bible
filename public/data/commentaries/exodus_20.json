@@ -1,0 +1,258 @@
+{
+  "bookId": "exodus",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "出埃及记 第 20 章：十诫",
+    "en": "Exodus 20: The Ten Commandments"
+  },
+  "subtitle": {
+    "zh": "我是耶和华你的神，曾将你从埃及地为奴之家领出来。",
+    "en": "I am the LORD your God, who brought you out of the land of Egypt."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "神吩咐这一切的话，开头说：「我是耶和华—你的神，曾将你从埃及地为奴之家领出来」（1–2）。接着是十条诫命：除了我以外，不可有别的神（3）；不可雕刻偶像，不可跪拜事奉（4–6）；不可妄称耶和华的名（7）；当记念安息日，守为圣日（8–11）；当孝敬父母（12）；不可杀人（13）；不可奸淫（14）；不可偷盗（15）；不可作假见证陷害人（16）；不可贪恋人的房屋、妻子、仆婢、牛驴（17）。百姓见雷轰、闪电、角声，就发颤，远远地站着，请摩西代他们听神说话（18–21）。神又吩咐不可做神像与他相配，要筑土坛或石坛献祭，不可用台阶（22–26）。",
+    "en": "God spoke all these words, beginning, \"I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery\" (1–2). Then ten commands: no other gods before Me (3); no carved image, no bowing down or serving (4–6); do not take the LORD's name in vain (7); remember the Sabbath day (8–11); honor father and mother (12); do not murder (13); do not commit adultery (14); do not steal (15); do not bear false witness (16); do not covet your neighbor's house, wife, servants, ox, donkey (17). When the people see thunder, lightning, the trumpet and smoke, they tremble and stand far off, asking Moses to speak to them in God's place (18–21). God also forbids making gods of silver or gold alongside Him and gives rules for altars of earth or uncut stone, not by steps (22–26)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "十诫怎么分条？",
+        "en": "How are the Ten Commandments numbered?"
+      },
+      "answer": {
+        "zh": "不同传统的分法不同：（1）犹太教：把第 2 节（「我是耶和华你的神」）算为第一条，第 3–6 节合为第二条；（2）天主教和路德宗：第 3–6 节合为第一条，把第 17 节「贪恋」分为两条（贪恋邻人的妻子、贪恋邻人的财物）；（3）改革宗、东正教、圣公会：第 3 节为第一条，第 4–6 节为第二条（不可雕刻偶像），第 17 节合为第十条。这是编号的差异，内容没有改变。",
+        "en": "Traditions number them differently: (1) Judaism counts verse 2 (\"I am the LORD your God\") as the first, with 3–6 as the second; (2) Catholic and Lutheran: 3–6 as the first, splitting the coveting of verse 17 into two (neighbor's wife, neighbor's goods); (3) Reformed, Orthodox and Anglican: verse 3 first, 4–6 second (no images), verse 17 one tenth. It is numbering, not content."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        17
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「追讨他的罪，自父及子，直到三四代」是说神惩罚无辜的子孙吗？",
+        "en": "Does punishing \"children for the iniquity of parents to the third and fourth generation\" mean God punishes the innocent?"
+      },
+      "answer": {
+        "zh": "这节经文有几种读法：（1）指罪的后果在家庭中延续（如酗酒、暴力的影响）；（2）「恨我的」是限定语，指继续犯同样罪的后代，因此子孙是在父辈的罪里同行；（3）与「发慈爱，直到千代」的对比说明神的慈爱远多于惩罚（6）。以西结书 18:1–20 明确说每人要为自己的罪负责，儿子不担当父亲的罪孽。",
+        "en": "Readings: (1) the consequences of sin continue within families (e.g. effects of drunkenness, violence); (2) \"those who hate Me\" qualifies it, children who continue in the same sin; (3) the contrast with \"steadfast love to thousands\" (6) shows love far exceeds punishment. Ezekiel 18:1–20 states each person bears responsibility for their own sin and a son does not bear a father's iniquity."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「不可杀人」是禁止一切杀戮吗？",
+        "en": "Does \"You shall not kill\" forbid all killing?"
+      },
+      "answer": {
+        "zh": "希伯来文 ratsach 多用于非法的杀人（谋杀、过失致死）。旧约同一律法书里还有死刑（21:12）、战争和自卫（22:2）的规定，所以这条诫命通常被理解为「不可谋杀」，而不是禁止一切形式的杀戮。基督徒对战争、死刑、和平主义的看法不一。耶稣在山上宝训中进一步指出愤怒和轻蔑也是同一类的罪（马太福音 5:21–22）。",
+        "en": "Hebrew ratsach is mostly used of unlawful killing (murder, manslaughter). The same law code allows capital punishment (21:12), war and self-defense (22:2), so the command is generally read as \"do not murder,\" not forbidding all killing. Christians differ on war, capital punishment and pacifism. Jesus extends it to anger and contempt (Matthew 5:21–22)."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第二诫是否禁止一切图像？",
+        "en": "Does the second commandment forbid all images?"
+      },
+      "answer": {
+        "zh": "4–5 节禁止做偶像来敬拜。对于「图像」的范围，有不同的看法：（1）严格的读法，禁止任何宗教性图像（一些改革宗和犹太传统）；（2）禁止的是崇拜与神相配的形象，并不包括艺术或教会内的画像（天主教、东正教，对圣像的理解不同，如尼西亚第二次大公会议）；（3）圣经里神自己也吩咐做基路伯（25:18–22）与铜蛇（民数记 21:8），所以禁令的重点在崇拜。",
+        "en": "Verses 4–5 forbid making idols to worship. Views on the scope: (1) a strict reading forbidding any religious images (some Reformed and Jewish traditions); (2) it forbids worshiping images in God's place, not art or church images (Catholic and Orthodox, understanding icons differently, as at the Second Council of Nicaea); (3) Scripture itself has God command cherubim (25:18–22) and the bronze serpent (Numbers 21:8), so the focus is worship."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        23
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "安息日在新约中怎样理解？",
+        "en": "How is the Sabbath understood in the New Testament?"
+      },
+      "answer": {
+        "zh": "十诫里的安息日根据是创造（11）；申命记 5:15 则根据是出埃及。基督徒对安息日有不同的理解：（1）仍然适用，只是转到主日（常见于改革宗，如威斯敏斯特信条）；（2）安息日的原则（休息与敬拜）适用，但具体的日子不再必须（如歌罗西书 2:16–17 所说）；（3）基督是真正的安息（马太福音 11:28；希伯来书 4）。犹太人和安息日会信徒仍守第七日。",
+        "en": "The Sabbath here is grounded in creation (11); Deuteronomy 5:15 grounds it in the exodus. Christians differ: (1) it still applies, transferred to the Lord's Day (common in Reformed circles, as in the Westminster Confession); (2) the principle (rest and worship) applies but not a specific day (as Colossians 2:16–17 suggests); (3) Christ is the true rest (Matthew 11:28; Hebrews 4). Jews and Sabbatarians keep the seventh day."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "恩典在先",
+        "en": "Grace first"
+      },
+      "note": {
+        "zh": "先说「我领你出来」，再有诫命。",
+        "en": "\"I brought you out\" precedes the commands."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "对神的诫命",
+        "en": "Commands toward God"
+      },
+      "note": {
+        "zh": "独一的神，不立偶像，不妄称名。",
+        "en": "One God, no idols, no misuse of the name."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "安息日与孝敬父母",
+        "en": "Sabbath and parents"
+      },
+      "note": {
+        "zh": "时间与家庭的秩序。",
+        "en": "Order of time and family."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "对人的诫命",
+        "en": "Commands toward people"
+      },
+      "note": {
+        "zh": "生命、婚姻、财产、诚实、内心。",
+        "en": "Life, marriage, property, truth, the heart."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "为奴之家",
+      "note": {
+        "zh": "「为奴之家」是对埃及的称呼。",
+        "en": "\"House of slavery\" is a name for Egypt."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "忌邪",
+      "note": {
+        "zh": "「忌邪」（qanna）是不容别神的专一之爱。",
+        "en": "\"Jealous\" (qanna) is exclusive, protective love."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "妄称",
+      "note": {
+        "zh": "「妄称」（nasa lashav）是用在空虚、无意义的事上。",
+        "en": "\"Take in vain\" (nasa lashav) is use for emptiness."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "杀人",
+      "note": {
+        "zh": "「杀人」（ratsach）指谋杀。",
+        "en": "\"Kill\" (ratsach) means murder."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "贪恋",
+      "note": {
+        "zh": "「贪恋」（chamad）是强烈地想要。",
+        "en": "\"Covet\" (chamad) is intense desire."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：十诫以「我领你出来」开头。今天不是把它当作负担，而是把它读为从奴役中被救的人该有的自由。",
+    "en": "The Ten Commandments begin with \"I brought you out.\" Read them today not as a burden but as the freedom of the rescued."
+  }
+}

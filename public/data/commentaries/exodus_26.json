@@ -1,0 +1,260 @@
+{
+  "bookId": "exodus",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "出埃及记 第 26 章：帐幕的构造",
+    "en": "Exodus 26: The Structure of the Tabernacle"
+  },
+  "subtitle": {
+    "zh": "要照着在山上指示你的样式立起帐幕。",
+    "en": "Erect the tabernacle according to the plan shown you on the mountain."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章描述帐幕本身的结构。第一层是十幅幔子，用细麻和蓝、紫、朱红线织成，绣上基路伯，用金钩相连（1–6）。其上是山羊毛织的十一幅罩棚，用铜钩相连（7–13）；再加染红的公羊皮和海狗皮的顶盖（14）。帐幕的骨架是皂荚木的竖板，包金，立在银座上，南北各二十块，西面六块，用闩连接（15–30）。内部用幔子隔开：「这幔子要将圣所和至圣所隔开」，法柜放在至圣所，桌子与灯台在圣所内（31–35）。帐幕的门有门帘，用五根柱子（36–37）。",
+    "en": "This chapter describes the tabernacle itself. First ten curtains of fine linen and blue, purple and scarlet yarn with cherubim embroidered, joined with gold clasps (1–6). Over them a tent of eleven goat-hair curtains joined with bronze clasps (7–13), and coverings of rams' skins dyed red and goatskins above (14). The frame is acacia boards overlaid with gold, set in silver sockets, twenty on the south and north sides, six at the west, held by bars (15–30). Inside a veil separates \"the Holy Place from the Most Holy,\" the ark in the Most Holy Place, the table and lampstand in the Holy Place (31–35). The entrance has a screen on five pillars (36–37)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "帐幕的结构有什么象征意义？",
+        "en": "What does the tabernacle's structure symbolize?"
+      },
+      "answer": {
+        "zh": "帐幕从外到内由院子、圣所、至圣所三部分组成，越往里越神圣。材料的价值也由铜（院子）到金（圣所）逐渐增加。许多学者指出，帐幕是一个小宇宙或伊甸园的缩影：基路伯（创世记 3:24）、灯台（生命树）、东向的入口等。这些解释是学者的联想，经文没有明说，但有助于理解圣所的神学。",
+        "en": "The tabernacle's three parts (court, Holy Place, Most Holy Place) become more sacred inward, with materials rising from bronze (court) to gold (sanctuary). Many scholars see it as a miniature cosmos or Eden: cherubim (Genesis 3:24), lampstand (tree of life), east-facing entrance. These are scholars' associations the text does not state, but they help in understanding the sanctuary's theology."
+      },
+      "relatedVerses": [
+        1,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「幔子」在新约里有什么意义？",
+        "en": "What is the veil's significance in the New Testament?"
+      },
+      "answer": {
+        "zh": "33 节的幔子把圣所与至圣所隔开，大祭司一年一次在赎罪日进入至圣所。耶稣死时，殿里的幔子从上到下裂为两半（马太福音 27:51）。希伯来书 10:19–20 说，信徒因耶稣的血，可以「从幔子经过」，坦然进入至圣所。这是新约对这件事的解读。",
+        "en": "The veil of verse 33 separates the Holy Place from the Most Holy, which the high priest entered once a year on the Day of Atonement. When Jesus died the temple veil was torn in two from top to bottom (Matthew 27:51). Hebrews 10:19–20 says believers may enter the Holy Places \"through the curtain, that is, through his flesh.\" This is the New Testament's reading."
+      },
+      "relatedVerses": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "基路伯绣在幔子上有什么意思？",
+        "en": "Why embroidered cherubim?"
+      },
+      "answer": {
+        "zh": "基路伯在圣经里是神宝座的守卫者（创世记 3:24；诗篇 80:1）。把它们绣在幔子上（1、31），使整个帐幕成为神的宫殿，也提醒人：圣洁之地有守卫，不可擅入。",
+        "en": "Cherubim in Scripture guard God's throne (Genesis 3:24; Psalm 80:1). Embroidering them on the curtains (1, 31) makes the tabernacle God's palace and reminds that holy ground is guarded and not to be entered casually."
+      },
+      "relatedVerses": [
+        1,
+        31
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么说得这样详细？",
+        "en": "Why such detail?"
+      },
+      "answer": {
+        "zh": "出埃及记用了 25–31 和 35–40 章（共 13 章）说会幕，比创造还长。学者提出：（1）会幕的细节显示神对敬拜的重视，不是人可以随意设计；（2）它是神与百姓同住的方式，是出埃及的目标；（3）细节的重复（神吩咐，人照做）强调顺服。对现代读者来说，细节可能显得枯燥，可以读为：神对「同在」的认真。",
+        "en": "Exodus spends chapters 25–31 and 35–40 (thirteen chapters) on the tabernacle, more than on creation. Proposals: (1) the detail shows God's seriousness about worship, which people may not design freely; (2) it is the means of God dwelling with the people, the exodus's goal; (3) repetition (God commands, people do) stresses obedience. For modern readers the detail may seem dry; it can be read as God's earnestness about presence."
+      },
+      "relatedVerses": [
+        1,
+        15,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "十幅幔子",
+        "en": "Ten curtains"
+      },
+      "note": {
+        "zh": "蓝、紫、朱红线，绣基路伯。",
+        "en": "Blue, purple, scarlet; cherubim embroidered."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "罩棚与顶盖",
+        "en": "Tent and coverings"
+      },
+      "note": {
+        "zh": "山羊毛、公羊皮、海狗皮。",
+        "en": "Goat hair, ram skins, goatskins."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "title": {
+        "zh": "竖板与座",
+        "en": "Boards and sockets"
+      },
+      "note": {
+        "zh": "皂荚木包金。",
+        "en": "Acacia overlaid with gold."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "title": {
+        "zh": "幔子与门帘",
+        "en": "Veil and screen"
+      },
+      "note": {
+        "zh": "隔开圣所与至圣所。",
+        "en": "Separating Holy Place and Most Holy."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "巧匠",
+      "note": {
+        "zh": "「巧匠」（chosheb）是有技艺的工匠。",
+        "en": "\"Skilled worker\" (chosheb) is a craftsman."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "金钩",
+      "note": {
+        "zh": "「金钩」使幔子连成一个帐幕。",
+        "en": "\"Gold clasps\" join the curtains into one tabernacle."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "竖板",
+      "note": {
+        "zh": "「竖板」（qerashim）是框架。",
+        "en": "\"Boards\" (qerashim) are the frame."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "幔子",
+      "note": {
+        "zh": "「幔子」（paroket）是至圣所的帘。",
+        "en": "\"Veil\" (paroket) is the curtain of the Most Holy Place."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "至圣所",
+      "note": {
+        "zh": "「至圣所」是最神圣的地方。",
+        "en": "\"Most Holy\" is the holiest place."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：神愿意住在你们中间，你对「同在」有多认真？今天为你的教会或家庭，设一个安静的时间留给神。",
+    "en": "God desires to dwell among you; how seriously do you take His presence? Set aside a quiet time today for your church or family to be with God."
+  }
+}

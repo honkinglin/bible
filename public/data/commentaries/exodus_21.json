@@ -1,0 +1,276 @@
+{
+  "bookId": "exodus",
+  "chapter": 21,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "出埃及记 第 21 章：典章：奴仆与伤害",
+    "en": "Exodus 21: Laws on Slaves and Injuries"
+  },
+  "subtitle": {
+    "zh": "以眼还眼，以牙还牙。",
+    "en": "Eye for eye, tooth for tooth."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章是「约书」的开头，是神为百姓所立的典章。头一项是希伯来奴仆：服事六年，第七年白白自由；若有妻同来，她同他出去；若他爱主人愿意留下，就用锥子穿耳（1–6）。接着是卖女儿作婢女的条例（7–11）。然后是伤人的律例：打死人的必治死，但过失杀人的可逃到神所设的地方（12–14）；打父母、拐带人口、咒骂父母，必要治死（15–17）。打伤人，要赔补误工并医好（18–19）。用棍子打奴仆，立时死在手下，必受刑（20–21）。争斗伤害有孕的妇人，若有别害，「就要以命偿命，以眼还眼，以牙还牙」（22–25）。打坏奴仆的眼或牙，要放他自由（26–27）。最后是牛触人的案例（28–36）。",
+    "en": "This chapter opens the \"Book of the Covenant,\" the rules God sets before the people. First, Hebrew slaves: serve six years, go free the seventh; if married on entry, his wife goes out with him; if he loves his master and wishes to stay, his ear is pierced with an awl (1–6). Rules for a daughter sold as a servant (7–11). Then laws on bodily harm: whoever strikes a man so he dies shall be put to death, but accidental killers may flee to a place God will designate (12–14); striking or cursing parents and kidnapping are capital (15–17). A man who injures another must compensate for lost time and see him healed (18–19). A master who beats a slave dead is punished (20–21). When men fight and hurt a pregnant woman, if there is harm, \"you shall pay life for life, eye for eye, tooth for tooth\" (22–25). If a master destroys a slave's eye or tooth, the slave goes free (26–27). Finally, goring ox cases (28–36)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "圣经为什么有奴隶的条例？",
+        "en": "Why does the Bible regulate slavery?"
+      },
+      "answer": {
+        "zh": "这些条例处理的是古代社会已存在的奴役，其中许多是债务奴役（人因欠债卖身），与后来的种族奴隶制度不同。条例限制了主人的权力：六年期满自由（2）、打坏眼或牙要放自由（26–27）、打死奴仆要受刑（20）。但这些条文仍然允许奴役，并且有一些令现代读者不安的地方，如第 21 节「因为是用钱买的」，第 4 节妻儿归主人。学者对这些条文的看法不同：有人视为在当时背景中的限制与保护，有人认为它们反映了那个时代的局限，圣经的救赎方向是指向更完全的自由（如腓利门书、加拉太书 3:28）。",
+        "en": "These laws deal with slavery already present in the ancient world, much of it debt-servitude, unlike later race-based chattel slavery. They limit masters' power: release after six years (2), freedom for a destroyed eye or tooth (26–27), punishment for killing a slave (20). Yet they still permit servitude and have points disturbing to modern readers, such as \"for the slave is his money\" (21) and wife and children staying with the master (4). Scholars differ: some see limits and protection within that setting; others see them reflecting the period's limits with Scripture's redemptive trajectory pointing to fuller freedom (Philemon, Galatians 3:28)."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        20,
+        21,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「以眼还眼」是鼓励报复吗？",
+        "en": "Does \"eye for eye\" encourage revenge?"
+      },
+      "answer": {
+        "zh": "这条原则（拉丁文 lex talionis）的作用是限制报复，使惩罚与伤害相当，不能过度。在古代，报复往往无限升级。犹太传统一般认为这指的是按价赔偿，而不是字面上的伤残。耶稣在马太福音 5:38–42 对这条律例作了新的应用：不要以恶报恶。",
+        "en": "This principle (lex talionis) limits retaliation so that punishment matches injury and does not escalate, as revenge often did in antiquity. Jewish tradition generally takes it as monetary compensation, not literal maiming. Jesus gives it a new application in Matthew 5:38–42: do not resist an evil person with evil."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 22–25 节怎样理解伤害孕妇？",
+        "en": "How are verses 22–25 on harming a pregnant woman understood?"
+      },
+      "answer": {
+        "zh": "这段经文有两种读法：（1）「甚至坠胎」可译作「早产」（希伯来文是「孩子出来」）。若孩子平安，只罚款；若母亲或孩子「有别害」，就以命偿命。这样孩子与母亲同等对待（常见于主张胎儿生命的读者）；（2）「坠胎」指流产，若只有胎儿死亡，罚款；若母亲死亡，才以命偿命。这种读法认为胎儿的价值与成人不同（有一些读者采用）。七十士译本又有不同的读法（区分「成形」与「未成形」的胎儿）。这是一个有争议的经文，基督徒在堕胎的伦理上有不同的立场，此处的解释也不是唯一的依据。",
+        "en": "Two readings: (1) \"so that she has a miscarriage\" may be translated \"gives birth prematurely\" (Hebrew \"her children come out\"). If child survives, only a fine; if harm to mother or child, life for life, treating child and mother alike (common among those stressing fetal life); (2) \"miscarriage\" means loss of the pregnancy: if only the fetus dies, a fine; if the mother dies, life for life, implying the fetus is valued differently (adopted by some). The Septuagint differs, distinguishing formed and unformed fetuses. It is a disputed text and Christians hold varied views on abortion, with this passage not the only ground."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「三十舍客勒」是什么价格？",
+        "en": "What is the significance of thirty shekels?"
+      },
+      "answer": {
+        "zh": "牛触死奴仆或婢女，牛主要赔主人三十舍客勒银子（32）。这是奴仆的赔偿价。马太福音 26:15 犹大卖耶稣得三十块银钱，27:9 引用撒迦利亚书 11:12–13，所以有基督徒读者在这里联想到耶稣被估价的意义（后来的联想，不是本文的原意）。",
+        "en": "If an ox gores a male or female slave, the owner pays the slave's master thirty shekels of silver (32). It is the compensation value. In Matthew 26:15 Judas sells Jesus for thirty pieces of silver, and 27:9 cites Zechariah 11:12–13, so some Christians connect them here (a later association, not the text's meaning)."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「逃城」的预备是什么意思？",
+        "en": "What does the provision for the place of refuge mean?"
+      },
+      "answer": {
+        "zh": "13 节说，人若不是埋伏杀人，乃是「神交在他手中」（意外），神要设一个地方让他逃跑。这是后来「逃城」（民数记 35 章；申命记 19 章）的起源，保护误杀者不被血亲报仇。14 节说「任意用诡计杀人」的，连祭坛也不能庇护。",
+        "en": "Verse 13 says if a man did not lie in wait but \"God let it happen\" (accident), God will appoint a place to flee, the origin of the cities of refuge (Numbers 35; Deuteronomy 19), protecting accidental killers from avengers of blood. Verse 14 says a willful killer will find no shelter even at the altar."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "希伯来奴仆",
+        "en": "The Hebrew slave"
+      },
+      "note": {
+        "zh": "六年之后自由。",
+        "en": "Freedom after six years."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "婢女的权利",
+        "en": "The female servant's rights"
+      },
+      "note": {
+        "zh": "吃食、衣服、好合。",
+        "en": "Food, clothing, marital rights."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "死罪的案例",
+        "en": "Capital cases"
+      },
+      "note": {
+        "zh": "谋杀、打父母、拐带人口。",
+        "en": "Murder, striking parents, kidnapping."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "伤害的赔偿",
+        "en": "Compensation for injury"
+      },
+      "note": {
+        "zh": "赔偿与报复的限制。",
+        "en": "Compensation and limits on retaliation."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "自由",
+      "note": {
+        "zh": "「自由」（chofshi）指脱离奴役。",
+        "en": "\"Free\" (chofshi) means released from servitude."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "审判官",
+      "note": {
+        "zh": "「审判官」（elohim）也可译作「神」。",
+        "en": "\"Judges\" (elohim) may also be rendered \"God.\""
+      }
+    },
+    {
+      "verse": 13,
+      "word": "交在他手中",
+      "note": {
+        "zh": "「交在他手中」是意外发生的说法。",
+        "en": "\"Delivered into his hand\" describes an accident."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "以眼还眼",
+      "note": {
+        "zh": "「以眼还眼」是限制报复的原则。",
+        "en": "\"Eye for eye\" is a principle limiting retaliation."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "舍客勒",
+      "note": {
+        "zh": "「舍客勒」是重量单位，也是银子的价值。",
+        "en": "\"Shekel\" is a weight and silver value."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：这些古代律例有没有帮你重新思考你对「公平」「报复」的看法？今天想一次你想报复的情形，用耶稣的话来对照。",
+    "en": "Do these ancient laws reshape your sense of fairness and revenge? Think of a time you wanted payback and compare it with Jesus' words."
+  }
+}
