@@ -1,0 +1,283 @@
+{
+  "bookId": "exodus",
+  "chapter": 33,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "出埃及记 第 33 章：求看神的荣耀",
+    "en": "Exodus 33: Show Me Your Glory"
+  },
+  "subtitle": {
+    "zh": "你若不亲自和我同去，就不要把我们从这里领上去。",
+    "en": "If your presence will not go with me, do not bring us up from here."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "神吩咐百姓往应许之地去，却说：「我自己不同你们上去；因为你们是硬着颈项的百姓，恐怕我在路上把你们灭绝」（1–3）。百姓悲哀，摘下妆饰（4–6）。摩西将帐棚支搭在营外，称为会幕；他进去时云柱降下，「耶和华与摩西面对面说话，好像人与朋友说话一般」（7–11）。摩西求神：「你若不亲自和我同去，就不要把我们从这里领上去」；神回答：「我必亲自和你同去，使你得安息」（12–17）。摩西又求：「求你显出你的荣耀给我看」。神说要使他的一切恩慈在他面前经过，宣告他的名，「我要恩待谁就恩待谁」；「你不能看见我的面，因为人见我的面不能存活」，要把他放在磐石穴中，用手遮掩他，只让他得见神的背（18–23）。",
+    "en": "God tells the people to go to the promised land but says, \"I will not go up among you, lest I consume you on the way, for you are a stiff-necked people\" (1–3). The people mourn and strip off their ornaments (4–6). Moses pitches a tent outside the camp, called the tent of meeting; when he enters, the pillar of cloud descends, and \"the LORD used to speak to Moses face to face, as a man speaks to his friend\" (7–11). Moses prays: \"If your presence will not go with me, do not bring us up from here\"; God answers, \"My presence will go with you, and I will give you rest\" (12–17). Moses asks, \"Please show me your glory.\" God says He will make all His goodness pass before him and proclaim His name, \"I will be gracious to whom I will be gracious\"; \"you cannot see my face, for man shall not see me and live,\" so He puts Moses in a cleft of the rock and covers him with His hand, letting him see His back (18–23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「面对面」与「不能看见我的面」如何并存？",
+        "en": "How do \"face to face\" and \"you cannot see my face\" fit together?"
+      },
+      "answer": {
+        "zh": "11 节说耶和华与摩西「面对面说话，好像人与朋友说话一般」，20 节却说「你不能看见我的面」。常见的解释有：（1）「面对面」是比喻，指亲密直接的交流（民数记 12:6–8 说神对摩西是「嘴对嘴」「明明说话，不用谜语」）；（2）「面」指神的完全显现，是人无法承受的，摩西所见的是荣耀的一部分（「背」）；（3）这两处描述的是不同的层面：关系的亲密与神本体的超越。约翰福音 1:18 说「从来没有人见过神，只有……独生子将他表明出来」。",
+        "en": "Verse 11 says the LORD spoke to Moses \"face to face, as a man speaks to his friend,\" while verse 20 says \"you cannot see my face.\" Explanations: (1) \"face to face\" is figurative for intimate, direct communication (Numbers 12:6–8, \"mouth to mouth... clearly, and not in riddles\"); (2) \"face\" means God's full presence, which no one can bear, Moses seeing a part (\"back\"); (3) they describe different levels: relational intimacy and divine transcendence. John 1:18: \"No one has ever seen God; the only God... has made him known.\""
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Hard text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "神为什么说「我自己不同你们上去」？",
+        "en": "Why does God say \"I will not go up among you\"?"
+      },
+      "answer": {
+        "zh": "3 节是金牛犊事件后的审判性宣告：神仍履行应许，派使者带路，但自己不同行，因为恐怕「在路上把你们灭绝」。这对百姓是「凶信」（4）。摩西的回应（12–16）是整章的关键：他不要没有神同在的应许之地。「人在何事上得以知道我和你的百姓在你眼前蒙恩呢？岂不是因你与我们同去，使我和你的百姓与地上的万民有分别吗？」（16）。神同在是以色列独特的标志。",
+        "en": "Verse 3 is a judicial announcement after the calf: God keeps His promise and sends an angel but will not go Himself, lest He consume them on the way, \"disastrous word\" to the people (4). Moses' response (12–16) is the chapter's key: he does not want the promised land without God's presence. \"Is it not in your going with us, so that we are distinct, I and your people, from every other people?\" (16). God's presence is Israel's distinguishing mark."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "会幕为什么设在营外？",
+        "en": "Why was the tent of meeting outside the camp?"
+      },
+      "answer": {
+        "zh": "7 节的「会幕」是摩西的临时帐棚，在帐幕（25–31 章）建成之前，用来求问耶和华。设在营外，可能表示神因百姓的罪暂时与营隔开（比较 3 节）。约书亚「不离开会幕」（11）。后来的帐幕（35–40 章）则设在营中。希伯来书 13:13 说「我们当出到营外，就了他去」，是引用类似的意象。",
+        "en": "The \"tent of meeting\" in verse 7 is Moses' provisional tent used to inquire of the LORD before the tabernacle (chs. 25–31) is built. Outside the camp, it may show God's temporary separation because of the sin (compare verse 3). Joshua \"would not depart from the tent\" (11). The later tabernacle (chs. 35–40) is in the midst of the camp. Hebrews 13:13, \"let us go to him outside the camp,\" uses similar imagery."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「我要恩待谁就恩待谁」是什么意思？",
+        "en": "What does \"I will be gracious to whom I will be gracious\" mean?"
+      },
+      "answer": {
+        "zh": "19 节强调神的恩典是出于他自己的主权，不是人所能挣得的。保罗在罗马书 9:15 引用这一节，谈神的拣选。基督徒对这样的主权与人的回应有不同的理解，如 4:21 的讨论。在出埃及记的上下文里，这句话是针对摩西求神同在：神可以赦免、可以同在，是因为他的恩典，不是因为百姓配得。",
+        "en": "Verse 19 stresses God's grace is by His sovereign choice, not earned. Paul quotes it in Romans 9:15 on election. Christians read sovereignty and human response differently, as at 4:21. In Exodus' context it answers Moses' plea for presence: God can forgive and be present because of His grace, not Israel's worth."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Debated"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "摩西为什么说「你的荣耀」？",
+        "en": "What is \"your glory\" that Moses asks to see?"
+      },
+      "answer": {
+        "zh": "荣耀（kavod）是神的临在与权能的显现，在旧约中常以云、火、光的形式出现（24:16–17）。神的回应（19）是：「我要显我一切的恩慈」，并宣告名（34:6–7）。这说明神的荣耀的核心是他的品格：恩慈、怜悯。基督徒读者常把这与约翰福音 1:14「我们也见过他的荣光」相联系。",
+        "en": "\"Glory\" (kavod) is the manifestation of God's presence and power, in the Old Testament often as cloud, fire and light (24:16–17). God's answer (19) is \"I will make all my goodness pass before you,\" and proclaim the name (34:6–7). The core of God's glory is His character: goodness and mercy. Christians often link it to John 1:14, \"we have seen his glory.\""
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "神不同行的宣告",
+        "en": "God will not go"
+      },
+      "note": {
+        "zh": "百姓悲哀，摘下妆饰。",
+        "en": "The people mourn and strip their ornaments."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "会幕与朋友",
+        "en": "Tent and friend"
+      },
+      "note": {
+        "zh": "耶和华与摩西面对面。",
+        "en": "The LORD speaks with Moses face to face."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "你若不同去",
+        "en": "If your presence does not go"
+      },
+      "note": {
+        "zh": "没有同在，就不要上去。",
+        "en": "Without presence, do not go."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "显出你的荣耀",
+        "en": "Show me your glory"
+      },
+      "note": {
+        "zh": "神的恩慈经过。",
+        "en": "God's goodness passes by."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "硬着颈项",
+      "note": {
+        "zh": "「硬着颈项」是顽梗不听。",
+        "en": "\"Stiff-necked\" means stubborn."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "朋友",
+      "note": {
+        "zh": "「朋友」（rea）是亲近的同伴。",
+        "en": "\"Friend\" (rea) is a close companion."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "安息",
+      "note": {
+        "zh": "「安息」（nuach）是安稳、得安息。",
+        "en": "\"Rest\" (nuach) is settledness."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "恩慈",
+      "note": {
+        "zh": "「恩慈」（tuv）是良善。",
+        "en": "\"Goodness\" (tuv) is kindness."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "磐石穴",
+      "note": {
+        "zh": "「磐石穴」是神所预备的遮蔽。",
+        "en": "\"Cleft of the rock\" is a covering God provides."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：如果神说「我派使者，我自己不去」，你会满足吗？今天问自己：我是更爱神的赐予，还是更爱神自己？",
+    "en": "If God said \"I will send an angel but not go Myself,\" would you be content? Ask yourself today: do I love God's gifts more than God Himself?"
+  }
+}

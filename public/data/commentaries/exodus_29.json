@@ -1,0 +1,258 @@
+{
+  "bookId": "exodus",
+  "chapter": 29,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "出埃及记 第 29 章：祭司的分别为圣",
+    "en": "Exodus 29: Consecrating the Priests"
+  },
+  "subtitle": {
+    "zh": "我要住在以色列人中间，作他们的神。",
+    "en": "I will dwell among the people of Israel and be their God."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章是祭司承接圣职的礼仪。首先，亚伦和他的儿子要在会幕门口用水洗身，穿上圣衣，用膏油倒在亚伦头上膏他（1–9）。然后要献三样祭：一只公牛作赎罪祭，亚伦和他儿子按手在牛头上，血抹在坛角上，其余的烧在营外（10–14）；一只公绵羊作燔祭，全烧在坛上（15–18）；第二只公绵羊作承接圣职的羊，血抹在他们右耳垂、右手大拇指和右脚大拇指上，并弹在他们和他们的衣服上（19–21）。他们要吃祭肉和饼（31–34）。礼仪要行七天（35–37）。每天早晚各献一只一岁的羊羔，作常献的燔祭（38–42）。神说：「我要在那里与以色列人相会……我要住在以色列人中间，作他们的神」（43–46）。",
+    "en": "This chapter gives the rite for ordaining priests. Aaron and his sons are washed with water at the tent door, clothed, and Aaron is anointed with oil poured on his head (1–9). Three sacrifices follow: a bull as a sin offering with hands laid on its head, blood put on the altar's horns, the rest burned outside the camp (10–14); a ram as a burnt offering wholly burned (15–18); a second ram of ordination, its blood put on the right earlobe, right thumb and right big toe, and sprinkled on them and their garments (19–21). They eat the flesh and bread (31–34). The ordination lasts seven days (35–37). Each day two year-old lambs are offered, morning and evening, as a continual burnt offering (38–42). God says, \"There I will meet with the people of Israel... I will dwell among the people of Israel and will be their God\" (43–46)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "血抹在耳垂和拇指上是什么意思？",
+        "en": "What does blood on the ear, thumb and toe mean?"
+      },
+      "answer": {
+        "zh": "血抹在右耳垂、右手拇指、右脚拇指上（20），象征祭司的听（耳）、行（手）和走（脚），全人都被血洁净、分别出来。这是承接圣职的特别礼仪。利未记 8:23–24 有类似的记载，利未记 14:14 洁净麻风时也有类似的做法。这是对礼仪的解释，经文没有逐项说明象征意义。",
+        "en": "Blood on the right ear, thumb and big toe (20) signifies the priest's hearing, doing and walking, the whole person cleansed and set apart by blood. It is a special ordination rite. Leviticus 8:23–24 is similar, as is the cleansing of the leper in Leviticus 14:14. This is an interpretation; the text does not explain each element."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么祭司要先献赎罪祭？",
+        "en": "Why must priests first offer a sin offering?"
+      },
+      "answer": {
+        "zh": "祭司自己也是罪人，要先为自己的罪献赎罪祭，才可以为别人服事（10–14；希伯来书 5:3；7:27）。这与新约对基督的描述形成对比：希伯来书 7:26–28 说耶稣这位大祭司「圣洁、无邪恶、无玷污」，不必先为自己献祭。",
+        "en": "Priests are sinners themselves and must first offer a sin offering for themselves before serving others (10–14; Hebrews 5:3; 7:27). It contrasts with the New Testament description of Christ: Hebrews 7:26–28 says Jesus the high priest is \"holy, innocent, unstained\" and has no need to offer first for himself."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「摇祭」和「举祭」是什么？",
+        "en": "What are the wave and heave offerings?"
+      },
+      "answer": {
+        "zh": "「摇祭」（tenufah）是把祭物在耶和华面前左右或前后摇一摇，表示奉献给神，然后再归给祭司（24–26）。「举祭」（terumah）是把祭物举起，是归给祭司的分（27–28）。学者对动作的具体做法（水平摇动或上下举起）有不同看法。这些礼仪表示祭物先属于神，再由神赐给祭司。",
+        "en": "The \"wave offering\" (tenufah) is the offering moved before the LORD, signifying presentation to God and then given back to the priest (24–26). The \"heave offering\" (terumah) is lifted up and is the priests' portion (27–28). Scholars differ on the exact motions (horizontal waving or lifting). The rites show offerings first belong to God and are then given by Him to the priests."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "每天早晚的羊羔有什么意义？",
+        "en": "What is the meaning of the daily morning and evening lambs?"
+      },
+      "answer": {
+        "zh": "38–42 节的「常献的燔祭」（tamid）使敬拜成为每天不断的事。神说「我要在那里与你们相会，和你们说话」（42）。这个每日的献祭后来在但以理书 8:11–13 被提到，当它停止时是大灾难的象征。基督徒读者常把「羊羔」联想到基督（约翰福音 1:29）。",
+        "en": "The \"regular burnt offering\" (tamid) of 38–42 makes worship a daily continuity. God says \"There I will meet with you, to speak to you\" (42). It is mentioned in Daniel 8:11–13 where its cessation is a sign of disaster. Christians often link the \"lamb\" to Christ (John 1:29)."
+      },
+      "relatedVerses": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Reading"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "洗身、穿衣、膏油",
+        "en": "Wash, clothe, anoint"
+      },
+      "note": {
+        "zh": "祭司的分别为圣。",
+        "en": "The priests set apart."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "赎罪祭与燔祭",
+        "en": "Sin offering and burnt offering"
+      },
+      "note": {
+        "zh": "祭司先为自己赎罪。",
+        "en": "Priests atone for themselves first."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "血抹在耳、手、脚",
+        "en": "Blood on ear, hand, foot"
+      },
+      "note": {
+        "zh": "全人分别为圣。",
+        "en": "The whole person set apart."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "title": {
+        "zh": "我要住在你们中间",
+        "en": "I will dwell among you"
+      },
+      "note": {
+        "zh": "常献的燔祭与神的同在。",
+        "en": "The daily offering and God's presence."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "成圣",
+      "note": {
+        "zh": "「成圣」（qadash）是分别为圣。",
+        "en": "\"Consecrate\" (qadash) is set apart."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "膏",
+      "note": {
+        "zh": "「膏」（mashach）是弥赛亚（mashiach）的字根。",
+        "en": "\"Anoint\" (mashach) is the root of \"Messiah.\""
+      }
+    },
+    {
+      "verse": 14,
+      "word": "赎罪祭",
+      "note": {
+        "zh": "「赎罪祭」（chatta't）也是「罪」的字。",
+        "en": "\"Sin offering\" (chatta't) is also the word for \"sin.\""
+      }
+    },
+    {
+      "verse": 24,
+      "word": "摇祭",
+      "note": {
+        "zh": "「摇祭」（tenufah）是向神摇动的奉献。",
+        "en": "\"Wave offering\" (tenufah) is presented by waving before God."
+      }
+    },
+    {
+      "verse": 45,
+      "word": "住",
+      "note": {
+        "zh": "「住」（shakan）与「会幕」「荣耀」同源。",
+        "en": "\"Dwell\" (shakan) relates to \"tabernacle\" and \"glory.\""
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "想一想：你每天与神相会的「早晚」是怎样的？今天为早晨和晚上各定一个短短的祷告。",
+    "en": "What are your \"morning and evening\" meetings with God? Set a short prayer for each today."
+  }
+}
