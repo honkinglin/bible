@@ -1,0 +1,197 @@
+{
+  "bookId": "psalms",
+  "chapter": 67,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 67 篇：愿万国都称赞你",
+    "en": "Psalm 67: May All the Peoples Praise You"
+  },
+  "subtitle": {
+    "zh": "一首短小的祝福诗，也是一首宣教的诗：神赐福给我们，是为了让地的四极都认识他。",
+    "en": "A brief blessing psalm that is also a missions psalm: God blesses us so that the ends of the earth may know him."
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "诗人说：愿神怜悯我们，赐福与我们，用脸光照我们，好叫世界得知你的道路，万国得知你的救恩。叠句出现两次：神啊，愿列邦称赞你，愿万民都称赞你。愿万国都快乐欢呼，因为神必按公正审判万民，引导世上的万国。地已经出了土产，神要赐福与我们，地的四极都要敬畏他。",
+    "en": "The psalmist says: may God be gracious to us and bless us and make his face to shine upon us, that your way may be known on earth, your saving power among all nations. The refrain appears twice: let the peoples praise you, O God; let all the peoples praise you. Let the nations be glad and sing for joy, for you judge the peoples with equity and guide the nations upon earth. The earth has yielded its increase; God, our God, shall bless us; let all the ends of the earth fear him."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "开头与民数记 6 章有什么关系？",
+        "en": "How does the opening relate to Numbers 6?"
+      },
+      "answer": {
+        "zh": "第 1 节明显取自民数记 6:24-26 的祭司祝福：「愿耶和华赐福给你，保护你；愿耶和华使他的脸光照你，赐恩给你。」诗人在这个祝福的基础上，加上了一个目的：「好叫世界得知你的道路」。祝福不只是为了我们自己，而是为了让万国认识神。",
+        "en": "Verse 1 clearly draws on the priestly blessing of Numbers 6:24-26: \"The LORD bless you and keep you; the LORD make his face to shine upon you and be gracious to you.\" The psalmist adds a purpose: \"that your way may be known on earth.\" Blessing is not only for ourselves but so the nations may know God."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这首诗为什么常被称为宣教诗？",
+        "en": "Why is it called a missions psalm?"
+      },
+      "answer": {
+        "zh": "诗中「万国」「万民」「地的四极」出现了多次，诗人祈求神的祝福，是为了让列邦认识神的救恩。这与神对亚伯拉罕的应许「地上的万族都要因你得福」（创世记 12:3）相连。许多教会把这首诗作为差遣宣教士时的祷告。",
+        "en": "\"All nations,\" \"all peoples\" and \"the ends of the earth\" occur repeatedly; the psalmist asks God's blessing so the nations may know his salvation. It connects with the promise to Abraham that \"all families of the earth shall be blessed\" (Genesis 12:3). Many churches pray this psalm when sending missionaries."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「地已经出了土产」是什么意思？",
+        "en": "What does \"the earth has yielded its increase\" mean?"
+      },
+      "answer": {
+        "zh": "这一句可能指一次丰收，也可能是在宣告将来的丰收，表示神的祝福是具体的。有学者联想到收割的节期（如七七节、住棚节），但经文没有明说。无论如何，土地的出产被看作神祝福的证据。",
+        "en": "It may refer to a harvest or announce harvest to come, indicating God's blessing is concrete. Some scholars link it to harvest festivals (Weeks, Tabernacles), though the text does not say. Either way, the land's produce is seen as evidence of his blessing."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么诗这么短却被广泛使用？",
+        "en": "Why is such a short psalm widely used?"
+      },
+      "answer": {
+        "zh": "诗篇 67 篇只有七节，结构清楚（叠句在中间），易于诵唱，很多教会在崇拜的结束时用它作祝福。短小的篇幅，却包含了祝福、宣教、审判、收成几个主题。",
+        "en": "Psalm 67 has only seven verses, with a clear structure (refrain in the middle), easy to sing, and many churches use it as a blessing at the end of worship. Though brief, it contains blessing, mission, judgment and harvest."
+      },
+      "relatedVerses": [
+        3,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "愿神怜悯我们，赐福与我们",
+        "en": "May God be gracious to us and bless us"
+      },
+      "note": {
+        "zh": "祝福的开始。",
+        "en": "The start of blessing."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "好叫世界得知你的道路",
+        "en": "That your way may be known on earth"
+      },
+      "note": {
+        "zh": "祝福的目的。",
+        "en": "The purpose of blessing."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        3,
+        5
+      ],
+      "title": {
+        "zh": "愿万民都称赞你",
+        "en": "Let all the peoples praise you"
+      },
+      "note": {
+        "zh": "叠句。",
+        "en": "The refrain."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "脸光照",
+      "note": {
+        "zh": "指神带着恩惠的面容。",
+        "en": "God's favorable face."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "道路",
+      "note": {
+        "zh": "指神的作为与旨意。",
+        "en": "God's ways and purposes."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "引导",
+      "note": {
+        "zh": "像牧人引导羊群。",
+        "en": "As a shepherd leads sheep."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "地的四极",
+      "note": {
+        "zh": "整个世界。",
+        "en": "The whole world."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "今天为一位你认识的宣教士、或一个你不认识的国家祷告，用这首诗的第 2 节：好叫他们得知你的道路。",
+    "en": "Today pray for a missionary you know, or a nation you do not, using verse 2: that they may know your way."
+  }
+}

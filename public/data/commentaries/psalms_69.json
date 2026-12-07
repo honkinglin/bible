@@ -1,0 +1,203 @@
+{
+  "bookId": "psalms",
+  "chapter": 69,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 69 篇：深水中的呼求",
+    "en": "Psalm 69: A Cry from the Deep Waters"
+  },
+  "subtitle": {
+    "zh": "新约引用最多的诗篇之一：为你的殿心里焦急，无故被恨，渴了拿醋给我喝。",
+    "en": "One of the most quoted psalms in the New Testament: zeal for your house, hated without cause, and given vinegar for thirst."
+  },
+  "readingTime": "11 min",
+  "funOverview": {
+    "zh": "诗人呼求：神啊，求你救我，因为众水要淹没我，我陷在深淤泥中，没有立脚之地。他呼求困乏，喉咙发干，眼睛失明。无故恨他的比头发还多。他说：神啊，我的愚昧，你原知道，我的罪愆不能隐瞒。他为神的缘故受了辱骂，弟兄视他为外路人；为神的殿心里焦急如火烧，辱骂神的人的辱骂都落在他身上。他禁食哭泣，被人嗤笑。他求神回转眷顾他，不要让他陷在淤泥中。他盼人体恤，却没有一个；他们拿苦胆给他当食物，他渴了，他们拿醋给他喝。第 22-28 节是强烈的求神审判。结尾转为赞美：我是困苦忧伤的，愿你的救恩将我安置在高处；我要以诗歌赞美神，这便叫耶和华喜悦，胜似献牛。",
+    "en": "The psalmist cries: save me, O God, for the waters have come up to my neck; I sink in deep mire where there is no foothold. He is weary with crying, his throat parched, his eyes failing. Those who hate him without cause are more than the hairs of his head. He says: O God, you know my folly; my guilt is not hidden from you. For God's sake he has borne reproach; he has become a stranger to his brothers; zeal for God's house has consumed him, and the reproaches of those who reproach God have fallen on him. He fasts and weeps and is mocked. He asks God to answer him and not let him sink in the mire. He looked for pity but there was none; they gave him gall for food, and for his thirst they gave him vinegar. Verses 22-28 are a fierce plea for judgment. The psalm ends turning to praise: I am afflicted and in pain; let your salvation set me on high. I will praise God's name with song; this will please the LORD more than an ox."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "新约怎样引用这首诗？",
+        "en": "How does the New Testament use this psalm?"
+      },
+      "answer": {
+        "zh": "这首诗在新约中被多次引用：约翰福音 2:17 引用第 9 节「为你的殿心里焦急」，用在耶稣洁净圣殿时；约翰福音 15:25 引用「无故恨我」（可能是第 4 节）；罗马书 15:3 引用「辱骂你人的辱骂都落在我身上」（第 9 节），用在基督身上；马太福音 27:34、48 与约翰福音 19:28-29 描述耶稣被给苦胆与醋，与第 21 节相合；使徒行传 1:20 引用第 25 节谈犹大；罗马书 11:9-10 引用第 22-23 节。这显示早期教会是通过这首诗来理解耶稣的受苦的。",
+        "en": "The New Testament quotes this psalm often: John 2:17 quotes verse 9, \"zeal for your house,\" at Jesus' cleansing of the temple; John 15:25 quotes \"hated without cause\" (possibly verse 4); Romans 15:3 quotes \"the reproaches of those who reproach you fell on me\" (verse 9) of Christ; Matthew 27:34, 48 and John 19:28-29 describe Jesus given gall and vinegar, matching verse 21; Acts 1:20 quotes verse 25 about Judas; Romans 11:9-10 quotes verses 22-23. The early church understood Jesus' suffering through this psalm."
+      },
+      "relatedVerses": [
+        4,
+        9,
+        21,
+        22,
+        23,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "既然诗人说「我的愚昧」，他算是无辜的受害者吗？",
+        "en": "If he says \"my folly,\" is he an innocent victim?"
+      },
+      "answer": {
+        "zh": "第 4 节说他被「无故」恨恶，第 5 节又说「我的愚昧，你原知道」。这两处并不矛盾：他对这些具体的攻击来说是无辜的，但他同时承认自己并非无过。这表明诗人在向神诚实：不夸大自己的清白，也不因承认缺点而放弃向神求公义。这与耶稣的关系有一个值得注意的地方：新约把这首诗用在耶稣身上时，并没有逐节套用，尤其第 5 节。",
+        "en": "Verse 4 says he is hated \"without cause\" and verse 5 says \"you know my folly.\" They do not conflict: he is innocent of these specific attacks yet admits he is not faultless. The psalmist is honest before God: not exaggerating innocence, nor abandoning his plea for justice because of admitted faults. Note that when the New Testament applies the psalm to Jesus it does not apply every verse, especially verse 5."
+      },
+      "relatedVerses": [
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 22-28 节的咒诅怎么读？",
+        "en": "How do we read the curses in verses 22-28?"
+      },
+      "answer": {
+        "zh": "这一段是诗篇中最强烈的求审判。使徒行传 1:20 把第 25 节用在犹大身上，罗马书 11:9-10 把第 22-23 节用在以色列的一部分人拒绝信息的情况上。这些引用是用来说明神的审判，不是鼓励信徒咒诅别人。耶稣在十字架上说「父啊，赦免他们」（路加福音 23:34，有的抄本无此句，见该章的说明），可见基督徒的态度是：把审判交给神，把怜悯留给人。",
+        "en": "This is one of the Psalter's fiercest pleas for judgment. Acts 1:20 applies verse 25 to Judas, and Romans 11:9-10 applies verses 22-23 to part of Israel rejecting the message. These citations explain God's judgment; they do not encourage believers to curse. Jesus on the cross says \"Father, forgive them\" (Luke 23:34, absent from some manuscripts; see that chapter), showing the Christian posture: hand judgment to God, keep mercy for people."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Hard question"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "第 31 节「胜似献牛」是什么意思？",
+        "en": "What does \"better than an ox\" mean?"
+      },
+      "answer": {
+        "zh": "诗人说，以诗歌赞美、以感谢称神为大，比献牛更叫神喜悦。这与诗篇 50:14、51:16-17 的主题相同：神要的不是仪式的数量，而是诚实的心。在一首充满苦难与咒诅的诗的结尾，这样的赞美显得特别深刻。",
+        "en": "The psalmist says praising God in song and glorifying him with thanksgiving pleases the LORD more than an ox. It shares the theme of Psalms 50:14 and 51:16-17: God wants not ritual quantity but a sincere heart. At the end of a psalm full of suffering and imprecation, such praise is especially deep."
+      },
+      "relatedVerses": [
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "我为你的殿心里焦急，如同火烧",
+        "en": "Zeal for your house consumes me"
+      },
+      "note": {
+        "zh": "耶稣洁净圣殿时，门徒想起这节。",
+        "en": "The disciples recalled this verse when Jesus cleansed the temple."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        20
+      ],
+      "title": {
+        "zh": "我指望有人体恤，却没有一个",
+        "en": "I looked for pity but there was none"
+      },
+      "note": {
+        "zh": "孤独的痛苦。",
+        "en": "The pain of loneliness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        30
+      ],
+      "title": {
+        "zh": "我要以诗歌赞美神的名",
+        "en": "I will praise God's name with song"
+      },
+      "note": {
+        "zh": "诗的转折与结局。",
+        "en": "The psalm's turn and ending."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "众水",
+      "note": {
+        "zh": "指死亡与危险的比喻。",
+        "en": "A figure for death and danger."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "比头发还多",
+      "note": {
+        "zh": "形容多到数不清。",
+        "en": "Picturing countless numbers."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "苦胆",
+      "note": {
+        "zh": "一种苦的东西，在古代用来比喻苦难。",
+        "en": "A bitter substance, ancient figure for suffering."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "生命册",
+      "note": {
+        "zh": "神记录属于他的人的册子（参出埃及记 32:32）。",
+        "en": "God's book of those who are his (compare Exodus 32:32)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当你受委屈、孤立时，不妨读第 13 节：但我在悦纳的时候向你祷告。把受委屈的事，变成一个祷告。",
+    "en": "When wronged or isolated, read verse 13: but as for me, my prayer is to you at an acceptable time. Turn the wrong into a prayer."
+  }
+}

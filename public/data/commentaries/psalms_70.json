@@ -1,0 +1,194 @@
+{
+  "bookId": "psalms",
+  "chapter": 70,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-06",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "诗篇 第 70 篇：求你速速帮助我",
+    "en": "Psalm 70: Make Haste to Help Me"
+  },
+  "subtitle": {
+    "zh": "一篇五节的紧急祷告，与诗篇 40 篇的后半几乎相同。",
+    "en": "A five-verse emergency prayer, nearly the same as the second half of Psalm 40."
+  },
+  "readingTime": "3 min",
+  "funOverview": {
+    "zh": "这是一篇简短、急迫的祷告。诗人求：神啊，求你快快搭救我，耶和华啊，求你速速帮助我！他求那些寻索他命的人抱愧蒙羞，那些说「阿哈、阿哈」的人因羞愧退后。又求一切寻求神的人，因神高兴欢喜，那些爱慕神救恩的人，常说：当尊神为大！最后说：但我是困苦穷乏的，神啊，求你速速到我这里来！你是帮助我的，搭救我的，耶和华啊，求你不要耽延！",
+    "en": "A short, urgent prayer. The psalmist asks: be pleased, O God, to deliver me; O LORD, make haste to help me! May those who seek my life be put to shame and confusion; may those who delight in my hurt be turned back; may those who say \"Aha, Aha!\" turn back because of their shame. May all who seek you rejoice and be glad in you; may those who love your salvation say continually, \"God is great!\" Finally: but I am poor and needy; hasten to me, O God! You are my help and my deliverer; O LORD, do not delay!"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗与诗篇 40 篇是什么关系？",
+        "en": "How does it relate to Psalm 40?"
+      },
+      "answer": {
+        "zh": "诗篇 70 篇几乎就是诗篇 40:13-17，只有少数字句不同，主要是神的名称：诗篇 40 用「耶和华」，诗篇 70 开头用「神」，并且词序略有调整。学者认为，这是一段被单独抽出来使用的祷告，也说明诗篇是经过编辑整理的合集。",
+        "en": "Psalm 70 is nearly Psalm 40:13-17, with minor differences, mainly the divine names: Psalm 40 uses \"LORD\" while Psalm 70 begins with \"God\" and slightly rearranges. Scholars think it is a prayer extracted for separate use, showing the Psalter is an edited collection."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么一首短诗值得单独读？",
+        "en": "Why read a short psalm on its own?"
+      },
+      "answer": {
+        "zh": "这是在紧急时刻最适合的祷告：不需要铺垫，直接说「快快搭救我」。它也提醒我们，祷告可以很短。在教会传统中，诗篇 70:1「神啊，求你快快搭救我，耶和华啊，求你速速帮助我」，常被用在礼拜的开头。",
+        "en": "It is the right prayer for emergencies: no preamble, straight to \"hasten to help me.\" It also reminds us that prayer can be short. In church tradition Psalm 70:1 has often been used at the opening of worship."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「阿哈、阿哈」是什么意思？",
+        "en": "What is \"Aha, Aha!\"?"
+      },
+      "answer": {
+        "zh": "这是一个嘲笑、幸灾乐祸的叹词（参诗篇 35:21、25；40:15）。诗人求神使这些嘲笑的人因羞愧退后。读者可以看到：被嘲笑的痛苦，在诗篇里不是小事。",
+        "en": "It is an exclamation of mockery and gloating (compare Psalms 35:21, 25; 40:15). The psalmist asks God that those who mock be turned back in shame. Readers see that the pain of being mocked is no small thing in the Psalms."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Insight"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「困苦穷乏」是自称贫穷吗？",
+        "en": "Is \"poor and needy\" a literal claim?"
+      },
+      "answer": {
+        "zh": "这个说法在诗篇中常见（如 40:17、86:1、109:22），既可以指经济上的贫穷，也可以指在神面前的谦卑与依赖。诗人在最后一节说，即使他有一定的地位（若是大卫，则是王），在神面前他仍是困苦穷乏的人。",
+        "en": "The phrase is common in the Psalms (40:17, 86:1, 109:22) and can mean economic poverty or humble dependence on God. In the last verse the psalmist says even with some standing (if David, a king), before God he is poor and needy."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "求你快快搭救我",
+        "en": "Hasten to deliver me"
+      },
+      "note": {
+        "zh": "紧急的祷告。",
+        "en": "An urgent prayer."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "当尊神为大",
+        "en": "God is great"
+      },
+      "note": {
+        "zh": "求助之中仍然赞美。",
+        "en": "Praise even in asking for help."
+      },
+      "badge": {
+        "zh": "转折点",
+        "en": "Turning point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "耶和华啊，求你不要耽延",
+        "en": "O LORD, do not delay"
+      },
+      "note": {
+        "zh": "最后的呼求。",
+        "en": "The closing plea."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key verse"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "纪念诗",
+      "note": {
+        "zh": "原文 lehazkir，见诗篇 38 篇。",
+        "en": "Hebrew lehazkir, see Psalm 38."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "寻索我命",
+      "note": {
+        "zh": "指想要杀死他的人。",
+        "en": "Those seeking to kill him."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "阿哈",
+      "note": {
+        "zh": "嘲笑的叹词。",
+        "en": "An exclamation of mockery."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "不要耽延",
+      "note": {
+        "zh": "原文有「不要迟延、拖延」的意思。",
+        "en": "The Hebrew means do not tarry."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "把第 1 节写在便条上，放在你最常急的地方（办公桌、手机后面）。急的时候，只念这一句。",
+    "en": "Write verse 1 on a note and put it where you most feel pressed (desk, back of your phone). When rushed, read only that line."
+  }
+}
