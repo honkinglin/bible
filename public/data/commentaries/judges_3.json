@@ -1,0 +1,255 @@
+{
+  "bookId": "judges",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "士师记 第 3 章：俄陀聂、以笏与珊迦",
+    "en": "Judges 3: Othniel, Ehud and Shamgar"
+  },
+  "subtitle": {
+    "zh": "耶和华的灵降在他身上，他就作了以色列的士师。",
+    "en": "The Spirit of the LORD was upon him, and he judged Israel."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "神留下几族国民试验以色列，也让新一代学习战事（1–4）。以色列人与迦南人同住、通婚、事奉他们的神（5–7）。神把他们交在美索不达米亚王古珊·利萨田手中八年，他们呼求，神兴起俄陀聂，得胜后太平四十年（8–11）。以色列再次作恶，摩押王伊矶伦攻击他们十八年（12–14）。神兴起便雅悯人以笏，他是左手便利的，带着两刃剑去献礼，趁机刺死伊矶伦，召集以色列人击败摩押，太平八十年（15–30）。之后亚拿的儿子珊迦用赶牛的棍子打死六百非利士人（31）。",
+    "en": "God leaves some nations to test Israel and train a new generation in war (1–4). Israel lives among the Canaanites, intermarries and serves their gods (5–7). God sells them to Cushan-rishathaim of Mesopotamia for eight years; when they cry out, he raises Othniel, who wins, and the land rests forty years (8–11). Israel does evil again and Eglon of Moab oppresses them eighteen years (12–14). God raises Ehud of Benjamin, left-handed, who brings tribute with a two-edged sword and kills Eglon, rallies Israel and defeats Moab, with eighty years of rest (15–30). Afterward Shamgar son of Anath kills six hundred Philistines with an oxgoad (31)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "俄陀聂为什么被称为第一个士师？",
+        "en": "Why is Othniel the first judge?"
+      },
+      "answer": {
+        "zh": "9–11 节俄陀聂是迦勒的侄子，也是迦勒女婿（约书亚记 15:17）。他的故事最简短，也是最理想：呼求、被兴起、「耶和华的灵降在他身上」、得胜、太平。这是士师记里「标准」的拯救者，后面的士师逐渐变得复杂，越来越缺少这样的纯粹。",
+        "en": "Othniel (vv. 9–11) is Caleb's nephew and son-in-law (Joshua 15:17). His story is briefest and ideal: cry out, raised up, \"the Spirit of the LORD came upon him,\" victory, rest. He is the standard deliverer; later judges grow more complicated and less pure."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "以笏的做法该怎么评价？",
+        "en": "How to evaluate Ehud's act?"
+      },
+      "answer": {
+        "zh": "这是一个出人意料的故事：左手、暗藏的剑、「我有一件机密事奏告你」（19 节）、刺杀。经文以叙事方式呈现，没有直接评论他的欺骗。读者有不同看法：有人把它看作神兴起的拯救者与压迫者之间的战争行为；也有人指出这里的手段令人不安，不能当作榜样。故事的幽默和讽刺（如伊矶伦极其肥胖，仆人以为他在方便）也表明作者对暴君的讽刺。",
+        "en": "A surprising story: left-handed, hidden sword, \"I have a secret message\" (v. 19), assassination. The text narrates without direct comment on the deception. Some see an act of war by a God-raised deliverer against an oppressor; others note the means are disturbing and not a model. The humor and irony (the very fat Eglon, servants assuming he is relieving himself) show the author mocking the tyrant."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「左手便利」有什么特别？",
+        "en": "What is special about \"left-handed\"?"
+      },
+      "answer": {
+        "zh": "15 节原文「右手受限」，在便雅悯支派（「右手之子」）里有讽刺意味。他的剑藏在右腿，大多数人搜身时不会注意（16 节）。这也说明神使用不被看重的特点来完成拯救。",
+        "en": "Verse 15's Hebrew \"restricted in his right hand\" is ironic in Benjamin (\"son of the right hand\"). The sword on the right thigh is overlooked by most searchers (v. 16). God uses an unprized trait to bring deliverance."
+      },
+      "relatedVerses": [
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "珊迦为什么只有一节？",
+        "en": "Why does Shamgar get only one verse?"
+      },
+      "answer": {
+        "zh": "31 节很简短：赶牛的棍子，六百非利士人。这表明士师记里有些拯救者只留下少量记载。珊迦也在 5:6 的底波拉之歌里被提到，那里暗示他的时代仍有压迫。",
+        "en": "Verse 31 is terse: an oxgoad, six hundred Philistines. Some deliverers leave only a brief record. Shamgar appears again in Deborah's song (5:6), hinting oppression continued in his day."
+      },
+      "relatedVerses": [
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「国中太平」为什么总是有数字？",
+        "en": "Why do the \"rest\" periods have numbers?"
+      },
+      "answer": {
+        "zh": "11 节四十年，30 节八十年。这些数字（40、80）是圣经里常见的整数，可能是约数或象征，表示一代或两代。有学者用它们建构时间线，但对如何叠加（有些士师可能同时在不同地区）有不同看法。",
+        "en": "Forty (v. 11) and eighty (v. 30) are typical biblical round numbers, perhaps approximate or symbolic for one or two generations. Scholars use them for chronologies but differ on how to add them, since judges may have overlapped in different regions."
+      },
+      "relatedVerses": [
+        11,
+        30
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "神留下国民",
+        "en": "God Leaves Nations"
+      },
+      "note": {
+        "zh": "为试验以色列。",
+        "en": "To test Israel."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "混居与通婚",
+        "en": "Mixing and Intermarriage"
+      },
+      "note": {
+        "zh": "事奉别神的原因。",
+        "en": "The cause of serving other gods."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "俄陀聂",
+        "en": "Othniel"
+      },
+      "note": {
+        "zh": "圣灵降临，得胜太平。",
+        "en": "The Spirit comes; victory and rest."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "以笏的计谋",
+        "en": "Ehud's Stratagem"
+      },
+      "note": {
+        "zh": "左手便利者击杀伊矶伦。",
+        "en": "The left-handed man kills Eglon."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 8,
+      "word": "古珊·利萨田",
+      "note": {
+        "zh": "名字意为「双重恶行的古珊」。",
+        "en": "The name means \"Cushan of double wickedness.\""
+      }
+    },
+    {
+      "verse": 10,
+      "word": "耶和华的灵",
+      "note": {
+        "zh": "士师因神的灵得能力。",
+        "en": "Judges receive power through the Spirit."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "左手便利",
+      "note": {
+        "zh": "字面是「右手受限」。",
+        "en": "Literally \"restricted in the right hand.\""
+      }
+    },
+    {
+      "verse": 22,
+      "word": "肥胖",
+      "note": {
+        "zh": "伊矶伦被描写得讽刺。",
+        "en": "Eglon is described ironically."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "赶牛的棍子",
+      "note": {
+        "zh": "日常农具成为武器。",
+        "en": "A farm tool turned weapon."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神会使用不被看重的人和平常的工具。要紧的不是出身，而是神的灵与对他呼召的回应。",
+    "en": "God uses unlikely people and ordinary tools. What matters is not pedigree but God's Spirit and response to his call."
+  }
+}

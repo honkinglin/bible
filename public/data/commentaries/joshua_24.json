@@ -1,0 +1,252 @@
+{
+  "bookId": "joshua",
+  "chapter": 24,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约书亚记 第 24 章：示剑的立约",
+    "en": "Joshua 24: The Covenant at Shechem"
+  },
+  "subtitle": {
+    "zh": "至于我和我家，我们必定事奉耶和华。",
+    "en": "But as for me and my house, we will serve the LORD."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "约书亚在示剑召集以色列众支派，站在神面前（1）。他以神的名回顾历史：从亚伯拉罕、以撒、雅各，到出埃及、旷野、约旦河东的得胜、巴兰的祝福、过约旦河、占领迦南，神赐下非他们所修治的地和建造的城（2–13）。他呼召百姓敬畏耶和华，除掉别神（14），并宣告：「若是你们以事奉耶和华为不好，今日就可以选择……至于我和我家，我们必定事奉耶和华」（15）。百姓三次回答要事奉耶和华（16–18、21、24）。约书亚说他们不能事奉，因为神是圣洁的、忌邪的（19–20）。他们立约，约书亚立一块大石为证（25–27）。随后记载约书亚死，享年一百一十岁，葬在亭拿·西拉，约瑟的骸骨葬在示剑，以利亚撒也死了（29–33）。",
+    "en": "Joshua gathers all the tribes at Shechem before God (1). In God's name he recounts history: Abraham, Isaac, Jacob, the exodus, wilderness, victories east of the Jordan, Balaam's blessing, crossing and taking Canaan, a land and cities Israel did not build (2–13). He calls them to fear the LORD and put away other gods (14) and declares, \"If it is evil in your eyes to serve the LORD, choose this day... but as for me and my house, we will serve the LORD\" (15). The people three times answer they will serve the LORD (16–18, 21, 24). Joshua warns they cannot, since God is holy and jealous (19–20). They make a covenant and a great stone is set up as witness (25–27). Then Joshua dies at 110 and is buried at Timnath-serah, Joseph's bones are buried at Shechem and Eleazar dies (29–33)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约书亚为什么说「你们不能事奉耶和华」？",
+        "en": "Why does Joshua say \"You are not able to serve the LORD\"?"
+      },
+      "answer": {
+        "zh": "19–20 节他不是在劝阻，而是在测试他们是否明白事奉神意味着什么：神是圣洁和忌邪的，不容许与别神并列。这是要让他们的承诺不是一时的热情。百姓的回答「不然，我们定要事奉耶和华」（21 节）显示他们愿意承担，但士师记显示他们很快就违背。",
+        "en": "Verses 19–20 are not dissuading but testing whether they understand: God is holy and jealous and tolerates no rival. It is to keep their pledge from being momentary enthusiasm. They insist \"No, we will serve the LORD\" (v. 21), but Judges shows how quickly they broke it."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「选择你们所要事奉的」是不是说信仰是个人的选择？",
+        "en": "Does \"choose whom you will serve\" make faith a personal choice?"
+      },
+      "answer": {
+        "zh": "15 节的选择有两面：一是邀请，让百姓不被强迫；二是警告，因为不事奉耶和华就必事奉别的。约书亚自己作了选择，并代表他的家：「我和我家」。这节常被个人化地引用，但原来的语境是一个群体在约里的立约。",
+        "en": "The choice in v. 15 has two sides: invitation, so the people are not coerced, and warning, since not serving the LORD means serving others. Joshua chooses and speaks for his household. The verse is often personalized, but its setting is a community covenant."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第 2 节说他拉事奉别神，有什么意义？",
+        "en": "What does v. 2 mean that Terah served other gods?"
+      },
+      "answer": {
+        "zh": "2 节坦率说亚伯拉罕的父亲他拉在大河那边事奉别神。以色列的故事从一个拜偶像的家庭开始，选择来自神，而不是先人的功德。这与申命记 9 章「不是因你的义」一致。",
+        "en": "Verse 2 candidly says Abraham's father Terah served other gods beyond the River. Israel's story begins with idolaters; the choice came from God, not ancestral merit, as in Deuteronomy 9."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么在示剑立约？",
+        "en": "Why Shechem?"
+      },
+      "answer": {
+        "zh": "示剑是亚伯拉罕首次在迦南筑坛的地方（创世记 12:6–7），雅各买地、埋偶像之处（创世记 33、35 章），也是以巴路山和基利心山之间，约书亚在 8:30–35 已在此更新约。选择示剑，是把以色列的历史集中在一个地点。",
+        "en": "Shechem is where Abraham first built an altar in Canaan (Genesis 12:6–7), where Jacob bought land and buried idols (Genesis 33, 35), and between Ebal and Gerizim where the covenant was renewed in 8:30–35. It gathers Israel's history in one place."
+      },
+      "relatedVerses": [
+        1,
+        25,
+        26,
+        32
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "约瑟的骸骨为什么葬在示剑？",
+        "en": "Why was Joseph buried at Shechem?"
+      },
+      "answer": {
+        "zh": "32 节记载他们从埃及带来的约瑟骸骨，葬在雅各以一百块银子买的地里。这实现了约瑟的遗愿（创世记 50:25）和出埃及时摩西带着他的骸骨（出埃及记 13:19）。整本书以一个应许的完成结束。",
+        "en": "Verse 32 buries the bones Israel brought from Egypt in the plot Jacob bought for a hundred pieces of silver, fulfilling Joseph's wish (Genesis 50:25) and Moses carrying them (Exodus 13:19). The book closes with a promise completed."
+      },
+      "relatedVerses": [
+        32
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "回顾历史",
+        "en": "Recalling History"
+      },
+      "note": {
+        "zh": "从亚伯拉罕到约旦河。",
+        "en": "From Abraham to the Jordan."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        14,
+        15
+      ],
+      "title": {
+        "zh": "选择事奉",
+        "en": "Choose Whom to Serve"
+      },
+      "note": {
+        "zh": "「我和我家，必定事奉耶和华」。",
+        "en": "\"I and my house will serve the LORD.\""
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "你们不能事奉",
+        "en": "You Cannot Serve"
+      },
+      "note": {
+        "zh": "神是圣洁的，要认真承诺。",
+        "en": "God is holy; make the pledge seriously."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "立约与石头",
+        "en": "Covenant and Stone"
+      },
+      "note": {
+        "zh": "一块大石为证。",
+        "en": "A great stone as witness."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "站在神面前",
+      "note": {
+        "zh": "示剑成为一场庄重的聚会。",
+        "en": "Shechem becomes a solemn assembly."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "大河那边",
+      "note": {
+        "zh": "指幼发拉底河那边的美索不达米亚。",
+        "en": "Beyond the Euphrates, i.e. Mesopotamia."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "选择",
+      "note": {
+        "zh": "原文 bachar，「拣选」。",
+        "en": "Hebrew bachar, \"to choose.\""
+      }
+    },
+    {
+      "verse": 19,
+      "word": "忌邪",
+      "note": {
+        "zh": "指神要求约内的专一。",
+        "en": "God's demand for exclusive covenant loyalty."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "事奉耶和华",
+      "note": {
+        "zh": "约书亚和长老在世时，以色列保持忠心。",
+        "en": "Israel stayed faithful while Joshua and the elders lived."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "信仰不能只靠上一代的热心。每一代人都要自己站在神面前，说：「至于我和我家，我们必定事奉耶和华」。",
+    "en": "Faith cannot ride on a previous generation's zeal. Each generation must stand before God and say, \"As for me and my house, we will serve the LORD.\""
+  }
+}

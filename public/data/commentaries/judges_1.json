@@ -1,0 +1,260 @@
+{
+  "bookId": "judges",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "士师记 第 1 章：未竟之功",
+    "en": "Judges 1: Unfinished Conquest"
+  },
+  "subtitle": {
+    "zh": "耶和华与犹大同在，只是不能赶出平原的居民。",
+    "en": "The LORD was with Judah, but they could not drive out the plain's inhabitants."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "约书亚死后，以色列人求问耶和华谁先上去攻击迦南人，神说犹大（1–2）。犹大与西缅合作，击杀比色的一万人，擒获亚多尼·比色，砍断他手脚的大拇指，他承认这是报应（3–7）。他们攻取耶路撒冷、希伯仑、底璧，重复迦勒与押撒的故事（8–15）。犹大得山地，却因铁车不能赶出平原居民（19）。接着是各支派的失败清单：便雅悯、玛拿西、以法莲、西布伦、亚设、拿弗他利、但都没有赶出迦南人（21–36）。",
+    "en": "After Joshua's death Israel asks who should first attack the Canaanites; the LORD says Judah (1–2). Judah joins Simeon, strikes 10,000 at Bezek, captures Adoni-bezek and cuts off his thumbs and big toes, and he admits it repays him (3–7). They take Jerusalem, Hebron and Debir, repeating the Caleb and Achsah story (8–15). Judah takes the hill country but cannot drive out plain-dwellers because of iron chariots (19). A list of failures follows: Benjamin, Manasseh, Ephraim, Zebulun, Asher, Naphtali and Dan did not drive out the Canaanites (21–36)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "士师记与约书亚记的开头如何衔接？",
+        "en": "How does Judges connect to Joshua?"
+      },
+      "answer": {
+        "zh": "1 节「约书亚死后」衔接约书亚记 24 章，但许多地区尚未征服，这既是约书亚记 13 章的延续，也是士师记的背景。读者可注意这一章先写成功（犹大），再写逐渐的失败，整体是一路下滑。",
+        "en": "\"After the death of Joshua\" (v. 1) joins Joshua 24, with much land unconquered, continuing Joshua 13 and setting Judges' stage. Note the chapter moves from success (Judah) to growing failure, a downward trajectory."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        19,
+        21,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "亚多尼·比色的故事怎么看？",
+        "en": "How should we read the story of Adoni-bezek?"
+      },
+      "answer": {
+        "zh": "6–7 节他的手脚大拇指被砍断，他承认自己曾对七十个王这样做。读者可以看到「照所行的报应」的主题，但也应注意这是古代战争中的残暴做法，不应当作为今日对待俘虏的榜样。",
+        "en": "In vv. 6–7 his thumbs and big toes are cut off; he admits he did the same to seventy kings. It shows a measure-for-measure theme, but the cruelty belongs to ancient warfare and is no model for treating captives today."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "犹大攻取耶路撒冷（8 节）与 21 节便雅悯没有赶出耶布斯人矛盾吗？",
+        "en": "Does Judah taking Jerusalem (v. 8) conflict with Benjamin not driving out the Jebusites (v. 21)?"
+      },
+      "answer": {
+        "zh": "8 节说犹大人攻取耶路撒冷并放火烧城，21 节说便雅悯没有赶出耶布斯人，约书亚记 15:63 也说犹大不能赶出。读者的解释有几种：一是攻取和占据不同，击败后耶布斯人又回来；二是城的不同部分归不同支派；三是这是不同的记载来源。大卫后来才真正攻取（撒母耳记下 5 章）。",
+        "en": "Verse 8 has Judah capturing and burning Jerusalem; v. 21 has Benjamin not driving out the Jebusites, and Joshua 15:63 says Judah could not. Explanations: capturing differs from holding, with the Jebusites returning; different parts of the city fell to different tribes; or different sources. David truly took it later (2 Samuel 5)."
+      },
+      "relatedVerses": [
+        8,
+        21
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "铁车为什么使犹大不能赶出平原居民？",
+        "en": "Why did iron chariots stop Judah?"
+      },
+      "answer": {
+        "zh": "19 节说耶和华与犹大同在，但他们赶不出有铁车的平原居民。有人觉得这有点矛盾：神同在，却不能胜。常见的理解是：经文并不是说神无力，而是人因恐惧或缺乏信心没有前进（参约书亚记 17:16–18）。",
+        "en": "Verse 19 says the LORD was with Judah yet they could not drive out chariot-equipped plain-dwellers. It seems paradoxical; commonly read, the text does not say God lacked power but that people did not advance in faith (cf. Joshua 17:16–18)."
+      },
+      "relatedVerses": [
+        19
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "路斯的人为什么被放走？",
+        "en": "Why was the man of Luz spared?"
+      },
+      "answer": {
+        "zh": "24–26 节约瑟家攻打伯特利（原名路斯），一人指出入城的路，被放走，后来在赫人地另建了一座路斯。这与喇合的故事相似，但这里没有任何信仰的认信，只是交换。读者可注意这是士师记里以色列逐渐妥协的一个表现。",
+        "en": "In vv. 24–26 Joseph's house attacks Bethel (Luz); a man shows the way in, is spared, and builds another Luz. It parallels Rahab, yet without any confession of faith, just a bargain. It can be seen as one sign of gradual compromise in Judges."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "犹大当先",
+        "en": "Judah First"
+      },
+      "note": {
+        "zh": "以色列求问耶和华，神指定犹大。",
+        "en": "Israel inquires and God names Judah."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "亚多尼·比色",
+        "en": "Adoni-bezek"
+      },
+      "note": {
+        "zh": "报应的故事，也是古代战争的残酷。",
+        "en": "A story of retribution and ancient war's cruelty."
+      },
+      "badge": {
+        "zh": "难读经文",
+        "en": "Difficult Passage"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "铁车",
+        "en": "Iron Chariots"
+      },
+      "note": {
+        "zh": "神同在，人却止步。",
+        "en": "God is present, yet the people stop."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "title": {
+        "zh": "各支派的失败",
+        "en": "The Tribes' Failures"
+      },
+      "note": {
+        "zh": "没有赶出，或使他们作苦工。",
+        "en": "Not driven out, or made forced laborers."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "求问",
+      "note": {
+        "zh": "约书亚死后，以色列仍先求问耶和华。",
+        "en": "After Joshua's death Israel still inquires of the LORD first."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "比色",
+      "note": {
+        "zh": "亚多尼·比色的地方，意为「比色之主」。",
+        "en": "Adoni-bezek means \"lord of Bezek.\""
+      }
+    },
+    {
+      "verse": 16,
+      "word": "基尼人",
+      "note": {
+        "zh": "摩西内兄的后代，与犹大同住。",
+        "en": "Descendants of Moses' brother-in-law, living with Judah."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "何珥玛",
+      "note": {
+        "zh": "「毁灭」之意，对应民数记 21 章。",
+        "en": "\"Destruction,\" echoing Numbers 21."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "做苦工",
+      "note": {
+        "zh": "迦南人被役使，没有赶出。",
+        "en": "Canaanites made laborers rather than expelled."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "不彻底的顺服，往往为将来的试探留下余地。留一点「方便」，常会变成日后的网罗。",
+    "en": "Incomplete obedience leaves room for later temptation. The \"convenient\" thing kept often becomes tomorrow's snare."
+  }
+}

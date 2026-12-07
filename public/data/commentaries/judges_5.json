@@ -1,0 +1,254 @@
+{
+  "bookId": "judges",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "士师记 第 5 章：底波拉之歌",
+    "en": "Judges 5: The Song of Deborah"
+  },
+  "subtitle": {
+    "zh": "愿你的仇敌都这样灭亡，愿爱你的人如日头出现。",
+    "en": "So may all your enemies perish, O LORD! But your friends be like the sun as it rises in its might."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "底波拉和巴拉作歌（1）。开头颂赞耶和华，因为军长率领，百姓甘心牺牲（2–3）。神从西珥、以东而来，地震天漏（4–5）。在珊迦和雅亿的日子，大道无人行走，以色列的官长停职，直到底波拉兴起作以色列的母（6–7）。歌赞美甘心出战的支派（14–15、18），责备吕便、基列、但、亚设没有来（15–17），并咒诅米罗斯（23）。星宿从天上争战，基顺河水冲没敌人（19–21）。雅亿被称为比众妇人更蒙福（24–27）。歌的末尾描写西西拉母亲在窗口等待儿子（28–30），然后以祈愿结束（31）。",
+    "en": "Deborah and Barak sing (1). The opening praises the LORD for leaders who lead and a people who volunteer (2–3). God marches from Seir and Edom, the earth quakes (4–5). In the days of Shamgar and Jael roads were deserted and Israel's villagers ceased until Deborah arose as a mother in Israel (6–7). The song praises tribes that came (14–15, 18), rebukes Reuben, Gilead, Dan and Asher for staying away (15–17), and curses Meroz (23). Stars fight from heaven and the Kishon sweeps the enemy away (19–21). Jael is blessed above women (24–27). The song ends with Sisera's mother waiting at the window (28–30), then a closing wish (31)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首歌为什么被认为很古老？",
+        "en": "Why is the song considered very old?"
+      },
+      "answer": {
+        "zh": "许多学者认为底波拉之歌是圣经里最古老的文本之一，因为语言古奥、语法特别，而且有些词难以理解。歌与 4 章的散文叙事在细节上有些不同（例如参战的支派：歌提到更多的支派，4 章只提拿弗他利和西布伦）。这些对应与差异是学者讨论的话题。",
+        "en": "Many scholars regard it as among the oldest biblical texts for its archaic language, unusual grammar and obscure words. It differs in details from the prose in chapter 4 (e.g. the song lists more participating tribes while ch. 4 names only Naphtali and Zebulun), a topic of scholarly discussion."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        14,
+        15,
+        18
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "歌为什么责备没有来的支派？",
+        "en": "Why does the song rebuke the tribes that did not come?"
+      },
+      "answer": {
+        "zh": "15–17 节点名吕便、基列、但、亚设，因他们留在羊圈、船上、海口，不愿参战。这反映以色列各支派的松散联盟，也说明神的呼召需要众人响应。23 节咒诅米罗斯，是因为「他们不来帮助耶和华」。",
+        "en": "Verses 15–17 name Reuben, Gilead, Dan and Asher for staying with sheepfolds, ships and the coast. It reflects Israel's loose tribal league and that God's call needs a response. Verse 23 curses Meroz for not helping the LORD."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「星宿从天上争战」是什么意思？",
+        "en": "What does \"the stars fought from heaven\" mean?"
+      },
+      "answer": {
+        "zh": "20 节是诗歌语言，描述神在天上的力量助战。有读者联系基顺河水暴涨（21 节）理解为暴风雨。古代近东常把天体看作神明，这里的说法是：连天上的星宿也服从耶和华，而不是帮助西西拉。",
+        "en": "Verse 20 is poetry: heavenly power aids the battle. Some link it to the flooded Kishon (v. 21) as a storm. In the ancient Near East heavenly bodies were deities; here even the stars obey the LORD and do not help Sisera."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么歌里的雅亿不同于叙事中的雅亿？",
+        "en": "Why does Jael differ in the song and the narrative?"
+      },
+      "answer": {
+        "zh": "歌 24–27 节称雅亿「比众妇人多得福气」，并描写更直接、更暴力的画面：「打破穿通」「曲身倒卧」。叙事里则强调她的欺骗和冷静。读者可以注意：胜利之歌的语言是庆典性的，不是道德评价；今日读者不必把歌里的称赞当作对所有行为的认可。",
+        "en": "The song (vv. 24–27) calls Jael blessed above women with a more direct, violent picture. The narrative stresses deception and calm. The victory song's language is celebratory, not an ethical verdict; readers need not take its praise as approval of every act."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "西西拉母亲的画面有什么意义？",
+        "en": "What is the point of Sisera's mother's scene?"
+      },
+      "answer": {
+        "zh": "28–30 节笔锋一转，描写母亲在窗口等待，宫女安慰她说他们必是在分掳物，包括「每人得了一两个女子」。这是对敌人想象的讽刺，也带有对战争的暧昧同情：母亲的等待终究落空。",
+        "en": "Verses 28–30 shift to a mother at a window; court ladies reassure her he is dividing spoils, including \"a girl or two for every man.\" It mocks the enemy's assumptions and carries an ambivalent sympathy: the mother's waiting will end in vain."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "颂赞耶和华",
+        "en": "Praise the LORD"
+      },
+      "note": {
+        "zh": "因领袖率领、百姓甘心。",
+        "en": "For leaders leading and the people willing."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "神的降临",
+        "en": "God Marches"
+      },
+      "note": {
+        "zh": "西珥而来，地震天漏。",
+        "en": "He comes from Seir; earth shakes and skies pour."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "以色列的母",
+        "en": "A Mother in Israel"
+      },
+      "note": {
+        "zh": "底波拉兴起，结束了无人行走的大道。",
+        "en": "Deborah arises, ending the deserted highways."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17,
+        23
+      ],
+      "title": {
+        "zh": "没有来的人",
+        "en": "Those Who Did Not Come"
+      },
+      "note": {
+        "zh": "吕便、基列、但、亚设、米罗斯。",
+        "en": "Reuben, Gilead, Dan, Asher, Meroz."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "军长率领",
+      "note": {
+        "zh": "原文 pera'ot，有「蓬松长发」之意，也被理解为「领袖」。",
+        "en": "Hebrew pera'ot, \"loose hair,\" also taken as \"leaders.\""
+      }
+    },
+    {
+      "verse": 7,
+      "word": "母",
+      "note": {
+        "zh": "对底波拉的称号，指她对国民的看顾。",
+        "en": "A title for Deborah, nurturing the nation."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "公义的作为",
+      "note": {
+        "zh": "原文 tsidqot，神的拯救之举。",
+        "en": "Hebrew tsidqot, God's saving deeds."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "星宿",
+      "note": {
+        "zh": "天体被说成站在耶和华一边。",
+        "en": "Heavenly bodies portrayed as on the LORD's side."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "日头出现",
+      "note": {
+        "zh": "以光辉作为对爱神者的祝愿。",
+        "en": "Radiance as a wish for those who love God."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "这首歌教我们：胜利要用赞美来记念，也要诚实地提醒那些没有参与的人。被呼召的事，需要更多人回应。",
+    "en": "The song teaches that victory is remembered in praise and honest reminder to those who did not take part. What is called for needs more responders."
+  }
+}
