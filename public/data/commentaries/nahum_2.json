@@ -1,0 +1,255 @@
+{
+  "bookId": "nahum",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "那鸿书 第 2 章：尼尼微的陷落",
+    "en": "Nahum 2: The Fall of Nineveh"
+  },
+  "subtitle": {
+    "zh": "我与你为敌，必将你的车辆焚烧成烟",
+    "en": "I will reduce your chariots to cinders"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "尼尼微啊，打碎邦国的上来攻击你，你要看守保障（1）。耶和华复兴雅各的荣华，因为毁坏者已经使雅各空虚（2）。勇士的盾牌是红的，战车的钢铁如火，车辆在街上急行如闪电（3–4）。尼尼微王招聚贵胄，速上城墙（5）。河闸开放，宫殿冲没，王后蒙羞被掳，宫女捶胸哀鸣如鸽（6–7）。城如聚水的池子，居民都逃，无人回顾（8）。抢掠金银（9）。尼尼微空虚荒凉，人心消化，脸都变色（10）。狮子的洞在哪里呢（11–12）？万军之耶和华说：「我与你为敌，必将你的车辆焚烧成烟」（13）。",
+    "en": "The shatterer advances against Nineveh: guard the fortress (1). The LORD restores Jacob's splendor, for destroyers had emptied Jacob (2). Shields of warriors are red, chariots flash like fire and race through the streets like torches and lightning (3–4). The king summons his nobles who stumble to the wall (5). The river gates open and the palace collapses; the queen is stripped and carried off and her maids moan like doves (6–7). The city is like a pool whose water drains; none turns back (8). Plunder silver and gold (9). Nineveh is empty and ruined; hearts melt and faces grow pale (10). Where is the lions' den (11–12)? 'I am against you, declares the LORD of hosts; I will burn your chariots in smoke' (13)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这章描写的战争是怎样的？",
+        "en": "What war does the chapter describe?"
+      },
+      "answer": {
+        "zh": "这是对攻城战的生动描写：红色的盾牌、闪光的战车、河闸被冲开。许多学者认为与主前 612 年巴比伦与玛代联军攻陷尼尼微相符（凭记忆，需核对）。「河闸开放」可能与城墙因水患崩塌的传统记载相关（凭记忆，需核对）。",
+        "en": "A vivid siege description: red shields, flashing chariots, river gates swept open. Many scholars link it to Nineveh's fall in 612 BC to Babylon and Media (from memory; to be checked). The 'river gates opened' may relate to traditions of walls collapsing in flood (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "7 节王后蒙羞被掳怎么读？",
+        "en": "How should the queen's disgrace in v. 7 be read?"
+      },
+      "answer": {
+        "zh": "这是战败后宫廷妇女被俘、被羞辱的描写，是战争中常见的情景。经文是在叙述帝国的终结，并不赞同对妇女的暴力。读者不应将战争中对妇女的伤害视为公义，若这类描写勾起创伤，可以暂时放下，或寻求专业支持。",
+        "en": "It depicts court women captured and humiliated after defeat, common in war. The text narrates an empire's end; it does not approve violence against women. Harm to women in war must not be seen as justice; if such passages trigger trauma, set them aside or seek professional support."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「狮子的洞」是什么意思？",
+        "en": "What is the 'lions' den'?"
+      },
+      "answer": {
+        "zh": "11–12 节用狮子比喻亚述的残暴：捕食、撕碎、把猎物塞满洞穴。这是对帝国掠夺的描绘。13 节神宣告对狮子的审判。",
+        "en": "Verses 11–12 use lions for Assyria's brutality: hunting, tearing, filling dens with prey, picturing imperial plunder. Verse 13 announces judgment on the lions."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "1–2 节为什么要括号？",
+        "en": "Why are vv. 1–2 set apart?"
+      },
+      "answer": {
+        "zh": "中文和合本把 1 节末与 2 节用括号包起，因为 2 节谈的是神复兴雅各，与前后的战争描写在语气上不同。这是对犹大的一句安慰，插在对尼尼微的描写之中。",
+        "en": "The Chinese Union Version bracket-marks the end of verse 1 and verse 2, since verse 2's note of God restoring Jacob differs in tone from the war description around it, a word of comfort for Judah set in the midst of the description of Nineveh."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "读者对尼尼微的陷落应有什么态度？",
+        "en": "What attitude should readers have toward Nineveh's fall?"
+      },
+      "answer": {
+        "zh": "原文的语气像是被压迫者的欢呼。但约拿书提醒我们，神怜悯尼尼微（约拿书 4:11，凭记忆，需核对）。我们可以为压迫的结束感到宽慰，同时也记得战争中的无辜者，不应幸灾乐祸。",
+        "en": "The tone sounds like the oppressed rejoicing. But Jonah reminds us God had compassion on Nineveh (Jonah 4:11; from memory; to be checked). We may feel relief that oppression ends while remembering war's innocents and not gloating."
+      },
+      "relatedVerses": [
+        8,
+        10,
+        13
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "进攻与复兴",
+        "en": "Attack and Restoration"
+      },
+      "note": {
+        "zh": "毁灭者来攻，神复兴雅各的荣华。",
+        "en": "The destroyer attacks; God restores Jacob's splendor."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "军队的光景",
+        "en": "The Army"
+      },
+      "note": {
+        "zh": "红盾牌、闪光战车，王急召贵胄。",
+        "en": "Red shields, flashing chariots, the king summons his nobles."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "城的崩溃",
+        "en": "The City Collapses"
+      },
+      "note": {
+        "zh": "河闸开放，王后被掳，居民逃跑。",
+        "en": "Gates open; the queen is carried off; residents flee."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "狮子的洞",
+        "en": "The Lions' Den"
+      },
+      "note": {
+        "zh": "神与你为敌，车辆焚烧成烟。",
+        "en": "God is against you; chariots burn."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "打碎邦国的",
+      "note": {
+        "zh": "指攻击尼尼微的力量。",
+        "en": "The force attacking Nineveh."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "红的",
+      "note": {
+        "zh": "盾牌与军服的颜色。",
+        "en": "The color of shields and uniforms."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "河闸",
+      "note": {
+        "zh": "可能与水有关的城门或水闸。",
+        "en": "Gates linked to water or sluices."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "狮子的洞",
+      "note": {
+        "zh": "亚述的形象。",
+        "en": "Image of Assyria."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "与你为敌",
+      "note": {
+        "zh": "神对帝国的宣告。",
+        "en": "God's declaration against the empire."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "强权终会倒下，但不要把它变成对人的恨。可以为不义的终结感谢，也为其中的无辜者默默祷告。",
+    "en": "Power eventually falls, but do not turn that into hating persons. You may give thanks that injustice ends and quietly pray for the innocent within it."
+  }
+}

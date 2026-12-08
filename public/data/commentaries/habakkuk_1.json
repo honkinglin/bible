@@ -1,0 +1,262 @@
+{
+  "bookId": "habakkuk",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哈巴谷书 第 1 章：要到几时呢",
+    "en": "Habakkuk 1: How Long, O LORD"
+  },
+  "subtitle": {
+    "zh": "耶和华啊！我呼求你， 你不应允，要到几时呢？",
+    "en": "How long, O LORD, must I call for help but You do not hear"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "先知哈巴谷向耶和华发出控诉：我呼求你，你不应允，要到几时呢？我因强暴哀求你，你还不拯救；你为何使我看见罪孽，看着奸恶而不理（1–3）？律法放松，公理颠倒，恶人围困义人（4）。耶和华回答：你们要向列国观看，大大惊奇，我要兴起迦勒底人，就是残忍暴躁之民（5–6）。他们威武可畏，马比豹快，以自己的势力为神（7–11）。先知再追问：你眼目清洁，不看邪僻，为何看着奸恶的人吞灭比自己公义的而静默不语（12–13）？人如海中的鱼，他们拿网捕获，向网献祭，岂可屡次倒空网罗、杀戮列国毫不顾惜呢（14–17）？",
+    "en": "The prophet Habakkuk complains to the LORD: how long must I call and you not hear, cry 'violence' and you not save; why do you make me see injustice and look on wrongdoing (1–3)? The law is paralyzed, justice never prevails, the wicked surround the righteous (4). The LORD answers: look at the nations and be astounded; I am raising up the Chaldeans, a ruthless and impetuous people (5–6). They are dreaded, faster than leopards, their own might their god (7–11). The prophet presses: your eyes are too pure to look on evil, so why do you stay silent when the wicked swallow the more righteous (12–13)? People are like fish in the sea; the Chaldean nets them, sacrifices to his net, and keeps emptying it killing nations without mercy (14–17)?"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "对神发出抱怨可以吗？",
+        "en": "Is it acceptable to complain to God?"
+      },
+      "answer": {
+        "zh": "哈巴谷书一开头就是对神的质问，经文没有谴责他。许多诗篇也有类似的哀诉（如诗篇 13、22，凭记忆，需核对）。信仰不排斥提出真实的问题；诚实的控诉本身就是一种与神的关系。如果你因不公或痛苦感到愤怒，可以带到神面前，也可以向信任的人倾诉。",
+        "en": "The book opens with a challenge to God and the text does not rebuke him. Many psalms voice similar complaint (such as Psalms 13 and 22; from memory; to be checked). Faith does not exclude real questions; honest protest is itself relationship with God. If injustice or pain angers you, bring it to God and to people you trust."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "神回答说要兴起迦勒底人，这是答案吗？",
+        "en": "Is God's raising up the Chaldeans an answer?"
+      },
+      "answer": {
+        "zh": "6 节神说要用残忍的迦勒底人（巴比伦）来惩治犹大的不义。这似乎使问题更严重：用恶人惩罚不如自己恶的人？哈巴谷在 12–13 节正是这样追问。这卷书的力量在于它允许这种张力存在。",
+        "en": "Verse 6 says God will use the ruthless Chaldeans (Babylon) to discipline Judah's injustice, which seems to worsen the problem: using the wicked against those less wicked? Habakkuk presses exactly this in verses 12–13. The book's strength is leaving the tension standing."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "迦勒底人是谁？",
+        "en": "Who are the Chaldeans?"
+      },
+      "answer": {
+        "zh": "他们是新巴比伦帝国的统治者，主前 605 年前后在迦基米施击败埃及而崛起（凭记忆，需核对）。经文对他们残暴的描写针对的是那个具体的帝国，不应用来对现代的某个国家或族群作负面评判。",
+        "en": "They are rulers of the Neo-Babylonian empire, rising after defeating Egypt around 605 BC (from memory; to be checked). The text's description of cruelty concerns that specific empire and must not be used to judge any modern nation or people."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "11 节「以自己的势力为神」是什么意思？",
+        "en": "What does 'his own might is his god' (v. 11) mean?"
+      },
+      "answer": {
+        "zh": "这是把力量当作终极价值：成功、征服被当作神圣。16 节说他向自己的网献祭，是同样的自我崇拜。这是对任何把权力当作信仰的人的警戒。",
+        "en": "Making power the ultimate value: success and conquest treated as divine. Verse 16 has him sacrificing to his own net, the same self-worship. A warning to anyone who makes power an object of faith."
+      },
+      "relatedVerses": [
+        11,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "14 节「人如海中的鱼」的比喻想说什么？",
+        "en": "What does 'people like fish of the sea' (v. 14) say?"
+      },
+      "answer": {
+        "zh": "人被当作没有管辖者的鱼，任人捕捞，说明在暴力者眼中，人只是资源。这是对人命轻贱的控诉，也是对神静默的追问。",
+        "en": "People are treated as fish with no ruler, to be netted at will: to the violent, people are resources. It is an indictment of the cheapness of life and a question about God's silence."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "到几时呢",
+        "en": "How Long?"
+      },
+      "note": {
+        "zh": "哈巴谷控诉强暴与不公，律法放松，公理颠倒。",
+        "en": "Habakkuk complains of violence and injustice; law slackens."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "神的回答",
+        "en": "God's Answer"
+      },
+      "note": {
+        "zh": "神要兴起迦勒底人，残忍而威武。",
+        "en": "God raises up the Chaldeans, ruthless and mighty."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "眼目清洁的神",
+        "en": "The God of Pure Eyes"
+      },
+      "note": {
+        "zh": "神不看邪僻，为何静默？",
+        "en": "God cannot look on evil; why the silence?"
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "人如鱼",
+        "en": "People Like Fish"
+      },
+      "note": {
+        "zh": "把人当鱼捕获，向网献祭。",
+        "en": "Netting people like fish and sacrificing to the net."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "强暴",
+      "note": {
+        "zh": "哈巴谷呼求的核心。",
+        "en": "The core of Habakkuk's cry."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "公理",
+      "note": {
+        "zh": "原文 mishpat，被颠倒。",
+        "en": "Hebrew mishpat, perverted."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "迦勒底人",
+      "note": {
+        "zh": "新巴比伦的统治者。",
+        "en": "Rulers of Neo-Babylon."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "以自己的势力为神",
+      "note": {
+        "zh": "权力崇拜。",
+        "en": "Power-worship."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "磐石",
+      "note": {
+        "zh": "对神的称呼，稳固的保护者。",
+        "en": "A title for God as steady protector."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你对神的问题不必先包装。哈巴谷的第一章就是一连串的「为什么」，神听见了。今天可以直接把你的问题说出来。",
+    "en": "Your questions to God need no packaging. Habakkuk opens with a string of 'why', and God hears. Today you may simply say yours aloud."
+  }
+}
