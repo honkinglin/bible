@@ -1,0 +1,257 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 2 章：以色列的儿子与犹大的后裔",
+    "en": "1 Chronicles 2: Israel's Sons and Judah's Line"
+  },
+  "subtitle": {
+    "zh": "波阿斯生俄备得；俄备得生耶西。",
+    "en": "Boaz was the father of Obed, and Obed was the father of Jesse."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "本章列出以色列十二个儿子（1–2），然后重点写犹大的后裔：法勒斯与谢拉（3–6）、亚干（7）、从希斯伦到大卫的一支（9–15）、大卫的姊妹和外甥（16–17），再是迦勒的后代（18–24、42–55）与耶拉篾的后代（25–41）。犹大被放在最前，是因为君王从他而出（参 5:2）。",
+    "en": "The chapter lists Israel's twelve sons (1–2), then dwells on Judah's descendants: Perez and Zerah (3–6), Achar (7), the line from Hezron to David (9–15), David's sisters and nephews (16–17), then the descendants of Caleb (18–24, 42–55) and Jerahmeel (25–41). Judah comes first because kings come from him (cf. 5:2)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么犹大的名单这么长？",
+        "en": "Why is Judah's list so long?"
+      },
+      "answer": {
+        "zh": "本章 55 节里，犹大一支占了几乎全部篇幅。这是因为大卫家来自犹大（11–15），而作者的兴趣在于大卫的王朝。5:2 说「犹大胜过一切弟兄，君王也是从他而出」。这样的编排显示了历代志的重点：以犹大、大卫、耶路撒冷、圣殿为中心。",
+        "en": "Judah's line takes nearly the whole of this 55-verse chapter. David's house comes from Judah (vv. 11–15), and the author's interest is the Davidic dynasty. 1 Chronicles 5:2 says Judah 'prevailed over his brothers and a leader came from him'. The arrangement shows Chronicles' focus on Judah, David, Jerusalem and the temple."
+      },
+      "relatedVerses": [
+        1,
+        3,
+        4,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "犹大与她玛的事怎么出现在这里？",
+        "en": "How do Judah and Tamar appear here?"
+      },
+      "answer": {
+        "zh": "3–4 节提到犹大有五个儿子，长子珥「在耶和华眼中看为恶」，耶和华使他死了；「犹大的儿妇她玛」给他生了法勒斯和谢拉。这些事在创世记 38 章有详细记载（凭记忆，需核对）。这里只用一句话带过，没有评价她玛，只是把她的名字放进王系的源头。",
+        "en": "Verses 3–4 note Judah's five sons, the firstborn Er who was evil in the LORD's sight and whom the LORD killed, and that 'his daughter-in-law Tamar' bore Perez and Zerah. The story is told in Genesis 38 (from memory; to be checked). Here it is passed in a line, with no judgment on Tamar, but her name stands at the source of the royal line."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「亚干」的名字有什么不同？",
+        "en": "What is different about the name 'Achar'?"
+      },
+      "answer": {
+        "zh": "7 节说迦米的儿子「亚干」在当灭的物上犯了罪，连累了以色列人。这就是约书亚记 7 章的亚干。这里希伯来文拼作 Achar，与约书亚记的 Achan 略有不同，Achar 的音与「连累、扰乱」同源（凭记忆，需核对），像是作者有意用语带出他的角色。这也是一个例子：历代志的名字有时会随用语而微调。",
+        "en": "Verse 7 says Carmi's son 'Achar' sinned in the matter of the devoted things and troubled Israel, the Achan of Joshua 7. Hebrew here has Achar, slightly different from Achan, and Achar sounds like the root for 'trouble' (from memory; to be checked), as if the author lets the name tell his role. It is an example of names being adjusted with wordplay in Chronicles."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "大卫是耶西的第七个儿子吗？",
+        "en": "Is David Jesse's seventh son?"
+      },
+      "answer": {
+        "zh": "13–15 节列出耶西有七个儿子，大卫是第七。但撒母耳记上 16 章与 17 章提到耶西有八个儿子（凭记忆，需核对）。常见解释有：其中一个儿子早死没有后代，所以名单省略；或者作者采用不同来源。经文没有解释，读者可以保留这个差异，不必强行调和。",
+        "en": "Verses 13–15 list seven sons of Jesse with David seventh, but 1 Samuel 16–17 speaks of eight (from memory; to be checked). Common explanations: one son died childless and is omitted, or the author used a different source. The text does not explain, and readers may leave the difference as it is."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "洗鲁雅和亚比该是谁？",
+        "en": "Who are Zeruiah and Abigail?"
+      },
+      "answer": {
+        "zh": "16–17 节说大卫的姊妹是洗鲁雅和亚比该，洗鲁雅的三个儿子是亚比筛、约押、亚撒黑，亚比该的儿子是亚玛撒，亚玛撒的父亲是以实玛利人益帖。这与撒母耳记下 17:25 的记载对应，只是那里写的是「以色列人」益帖（凭记忆，需核对，不同抄本有差异）。这反映出大卫身边的将领大多是他的亲戚。",
+        "en": "Verses 16–17 say David's sisters are Zeruiah and Abigail; Zeruiah's sons are Abishai, Joab and Asahel; Abigail's son is Amasa, whose father was Jether the Ishmaelite. This corresponds to 2 Samuel 17:25, which has 'Israelite' (from memory; to be checked; manuscripts differ). It shows that David's commanders were largely his relatives."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "以色列的十二子",
+        "en": "Israel's Twelve Sons"
+      },
+      "note": {
+        "zh": "名单的起点。",
+        "en": "The starting point."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "连累以色列的人",
+        "en": "The Troubler of Israel"
+      },
+      "note": {
+        "zh": "亚干的名字与罪。",
+        "en": "Achar's name and sin."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "从拿顺到大卫",
+        "en": "From Nahshon to David"
+      },
+      "note": {
+        "zh": "犹大首领一路到王。",
+        "en": "From Judah's leader to the king."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        34,
+        35
+      ],
+      "title": {
+        "zh": "埃及仆人与女儿",
+        "en": "The Egyptian Servant and the Daughter"
+      },
+      "note": {
+        "zh": "族谱容纳外人。",
+        "en": "The genealogy includes an outsider."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "珥",
+      "note": {
+        "zh": "犹大的长子，被耶和华除掉。",
+        "en": "Judah's firstborn, put to death by the LORD."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "亚干",
+      "note": {
+        "zh": "与「连累」同音，与约书亚记的 Achan 对应。",
+        "en": "Sounds like 'trouble'; corresponds to Achan in Joshua."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "拿顺",
+      "note": {
+        "zh": "犹大支派的首领（民数记 1–2）。",
+        "en": "A leader of Judah (Numbers 1–2)."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "波阿斯",
+      "note": {
+        "zh": "路得记中的人物。",
+        "en": "The figure in the book of Ruth."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "埃及人",
+      "note": {
+        "zh": "这里的族谱没有排除外族人的名字。",
+        "en": "The genealogy does not exclude a foreigner."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的故事被写进家谱，包括那些不光彩的名字。我们的过去，也可以被放在神的故事之中，不必被抹去。",
+    "en": "God's story is written into genealogies, even with the unflattering names. Our past too can be placed within God's story rather than erased."
+  }
+}

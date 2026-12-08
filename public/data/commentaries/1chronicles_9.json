@@ -1,0 +1,252 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 9,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 9 章：归回的居民",
+    "en": "1 Chronicles 9: The Resettlement"
+  },
+  "subtitle": {
+    "zh": "以色列人都按家谱计算……犹大人因犯罪就被掳到巴比伦。",
+    "en": "So all Israel was recorded in the genealogies written in the Book of the Kings of Israel. But Judah was exiled to Babylon because of their unfaithfulness."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "本章以被掳归回的人作结（1–2）：先说明以色列人都记在家谱上，犹大人因犯罪被掳到巴比伦；再列出归回后住在耶路撒冷的犹大、便雅悯、以法莲、玛拿西各族（3–9），祭司（10–13）、利未人（14–16）、守门的（17–27）、管理殿器的和歌唱的（28–34）。35–44 节重复基遍一带的便雅悯家谱，导向扫罗，为下一章扫罗之死作铺垫。",
+    "en": "The chapter closes the genealogies with the returned exiles (1–2): all Israel was recorded, and Judah was exiled to Babylon for unfaithfulness. It lists the families who settled in Jerusalem from Judah, Benjamin, Ephraim and Manasseh (3–9), the priests (10–13), Levites (14–16), gatekeepers (17–27), those over the temple vessels and the singers (28–34). Verses 35–44 repeat the Benjamite genealogy of Gibeon leading to Saul, preparing for his death in the next chapter."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "9:1 的「被掳是因为犯罪」是什么意思？",
+        "en": "What does 9:1 mean by exile 'because of unfaithfulness'?"
+      },
+      "answer": {
+        "zh": "1 节说犹大人「因犯罪就被掳到巴比伦」。「犯罪」一词原文 ma'al，是历代志常用的「不忠」，指违背对神的忠诚。作者把家谱的第一部分放在这一句下收结，把被掳解释为神的百姓对神不忠的后果。这一点也是整卷书的神学线索，贯穿后文（如 10:13，凭记忆，需核对）。",
+        "en": "Verse 1 says Judah was exiled 'because of their unfaithfulness'. The Hebrew ma'al, a key term in Chronicles, means breach of faith toward God. The author closes this first section of genealogies with this line, interpreting exile as the consequence of unfaithfulness. It is a theological thread of the whole book, resurfacing later (e.g., 10:13; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "谁先回到耶路撒冷？",
+        "en": "Who resettled first?"
+      },
+      "answer": {
+        "zh": "2 节说先回来住在自己地业城邑中的有以色列人、祭司、利未人、尼提宁（殿役）。3 节说住在耶路撒冷的有犹大人、便雅悯人、以法莲人、玛拿西人。这个名单与尼希米记 11 章的名单相近，但有出入（凭记忆，需核对）。「以法莲和玛拿西」在这里出现，可能是表示北部支派的人也有一部分加入了归回的群体。",
+        "en": "Verse 2 says the first to resettle on their own property were Israelites, priests, Levites and temple servants. Verse 3 says those living in Jerusalem included people from Judah, Benjamin, Ephraim and Manasseh. The list resembles Nehemiah 11 with differences (from memory; to be checked). Ephraim and Manasseh here may indicate that some from the northern tribes joined the returning community."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么守门的这么重要？",
+        "en": "Why do gatekeepers matter so much?"
+      },
+      "answer": {
+        "zh": "17–27 节写守门人的职责，他们有门领，共二百一十二人（22 节），「是大卫和先见撒母耳所派」。他们住在殿的四围，每日早晨开门（27）。26 节说四个门领「各有紧要的职任，看守神殿的仓库」。把守门这样看似平凡的事写得如此详细，说明圣殿的秩序依靠这些日复一日的忠心。",
+        "en": "Verses 17–27 describe the gatekeepers, with chief gatekeepers and 212 in all (v. 22), 'appointed by David and Samuel the seer'. They lived around the house of God and opened its gates every morning (v. 27). Verse 26 says the four chief gatekeepers had a trusted office over the chambers and treasuries. Such a seemingly ordinary role is described at length because the temple's order depends on this daily faithfulness."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        22,
+        23,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "歌唱的人为什么「昼夜供职」？",
+        "en": "Why do the singers serve 'day and night'?"
+      },
+      "answer": {
+        "zh": "33 节说歌唱的利未人族长住在殿的房屋，「昼夜供职，不做别样的工」。这说明他们是被专门分派的，他们的使命就是在敬拜里歌唱。「昼夜」可能是概括的说法，表示持续的事奉（凭记忆，需核对）。",
+        "en": "Verse 33 says the singers, heads of Levite families, lived in the temple chambers and were 'on duty day and night', free from other work. They were set apart for the task of singing in worship. 'Day and night' may be a general expression for ongoing service (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "35–44 节为什么重复 8 章的内容？",
+        "en": "Why do verses 35–44 repeat chapter 8?"
+      },
+      "answer": {
+        "zh": "这几节再次列出基遍的便雅悯家谱，一直到扫罗和他的儿子们。重复的目的很清楚：它直接连到下一章，那里开始讲述扫罗的死亡（10 章）。这是一种过渡的写法：家谱的结尾，也是历史叙事的开始。",
+        "en": "These verses list the Benjamite genealogy of Gibeon again, down to Saul and his sons. The purpose is plain: it leads straight into the next chapter, which begins the account of Saul's death (chapter 10). It is a transition: the end of the genealogies is the start of the narrative history."
+      },
+      "relatedVerses": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "因不忠被掳",
+        "en": "Exiled for Unfaithfulness"
+      },
+      "note": {
+        "zh": "被掳的原因。",
+        "en": "The cause of exile."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "归回者的名册",
+        "en": "The Returnees' Roll"
+      },
+      "note": {
+        "zh": "重新住在耶路撒冷。",
+        "en": "Dwelling in Jerusalem again."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22,
+        27
+      ],
+      "title": {
+        "zh": "守门的人",
+        "en": "The Gatekeepers"
+      },
+      "note": {
+        "zh": "看守殿门的忠心。",
+        "en": "Faithful keepers of the temple gates."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        33
+      ],
+      "title": {
+        "zh": "昼夜供职",
+        "en": "Day and Night"
+      },
+      "note": {
+        "zh": "歌唱的人专心事奉。",
+        "en": "Singers devoted to service."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "犯罪",
+      "note": {
+        "zh": "原文 ma'al，「不忠」。",
+        "en": "Hebrew ma'al, 'breach of faith'."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "尼提宁",
+      "note": {
+        "zh": "原文 netinim，「被给予的人」，殿里的服役者。",
+        "en": "Hebrew netinim, 'those given', temple servants."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "先见撒母耳",
+      "note": {
+        "zh": "「先见」原文 ro'eh，意思是「看见的人」。",
+        "en": "'Seer', Hebrew ro'eh, 'one who sees'."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "开门",
+      "note": {
+        "zh": "每日早晨开门是守门的任务。",
+        "en": "Opening the gates each morning was their task."
+      }
+    },
+    {
+      "verse": 35,
+      "word": "基遍",
+      "note": {
+        "zh": "便雅悯境内的城。",
+        "en": "A city in Benjamin's territory."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "忠心常常体现在每天开门这样的小事上。圣殿的秩序，靠的是日复一日、不被看见的人。",
+    "en": "Faithfulness often shows in small acts like opening the gate each morning. The temple's order rested on people unseen, day after day."
+  }
+}

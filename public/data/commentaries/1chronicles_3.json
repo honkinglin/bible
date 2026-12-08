@@ -1,0 +1,265 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 3 章：大卫的家",
+    "en": "1 Chronicles 3: The House of David"
+  },
+  "subtitle": {
+    "zh": "大卫在耶路撒冷所生的儿子是示米亚、朔罢、拿单、所罗门。这四人是亚米利的女儿拔·书亚生的。",
+    "en": "and these sons were born to him in Jerusalem: Shimea, Shobab, Nathan, and Solomon. These four were born to him by Bathsheba daughter of Ammiel."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章列出大卫在希伯仑所生的六个儿子（1–4）、在耶路撒冷所生的儿子（5–9），再从所罗门起按世代列出犹大诸王，直到约西亚的儿子们（10–16）。17 节起写耶哥尼雅（约雅斤）被掳之后的后裔，包括所罗巴伯（19），一直延到被掳之后的几代（17–24）。这是一份贯穿王朝兴衰、直到被掳之后仍未中断的名单。",
+    "en": "The chapter lists David's six sons born in Hebron (1–4), those born in Jerusalem (5–9), then the kings of Judah from Solomon down to Josiah's sons (10–16). From verse 17 it follows Jeconiah (Jehoiachin) after the exile, including Zerubbabel (19), and continues several generations beyond the exile (17–24). It is a list that runs through the monarchy's rise and fall and does not stop at the exile."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么拔·示巴被写成「拔·书亚」？",
+        "en": "Why is Bathsheba written 'Bath-shua'?"
+      },
+      "answer": {
+        "zh": "5 节写大卫在耶路撒冷的四个儿子是「亚米利的女儿拔·书亚生的」，也就是拔示巴（撒母耳记下 11–12 章，凭记忆，需核对：撒下作「以连的女儿」）。名字和父亲的名字都有拼写差异，可能是同一人的不同拼法，两个名字的字母次序对调。历代志没有记载大卫与拔示巴的丑事，这是作者对材料的选择。",
+        "en": "Verse 5 says Solomon and three brothers were born to 'Bath-shua daughter of Ammiel', i.e. Bathsheba (2 Samuel 11–12; from memory; to be checked, where she is 'daughter of Eliam'). Both her name and her father's differ in spelling, likely the same person with variant forms, the elements of the name reversed. Chronicles omits the scandal of David and Bathsheba, an authorial choice about material."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "大卫的儿子为什么这么多？",
+        "en": "Why so many sons of David?"
+      },
+      "answer": {
+        "zh": "1–9 节列出十九个以上的儿子（含他玛是女儿，嫔妃所生的不在其内，9 节）。这与古代近东君王的多妻惯例相关，也是撒母耳记下后半部家庭悲剧的背景（暗嫩、押沙龙、亚多尼雅，在 1–2 节出现）。历代志只列名字，不写这些儿子之间的冲突，这是它与撒母耳记的不同取材。",
+        "en": "Verses 1–9 list nineteen or so sons (Tamar is a daughter, and sons of concubines are not included, v. 9). This reflects the ancient Near Eastern royal custom of many wives and underlies the family tragedies of 2 Samuel (Amnon, Absalom, Adonijah, all in vv. 1–2). Chronicles lists only the names, not the conflicts, a different choice of material from Samuel."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "10–16 节的王表有什么特点？",
+        "en": "What marks the royal list in verses 10–16?"
+      },
+      "answer": {
+        "zh": "这份表只列父子相承，没有评论各王的善恶。它从所罗门到约西亚，连续十七代左右，包含了亚哈谢、约阿施、亚玛谢等人（与列王纪的名字对应，11–12 节）。它省略了亚他利雅这位篡位的太后，因为她不属于大卫家的正统继承。这样的列表强调延续：大卫的家系没有断。",
+        "en": "The list simply gives father-son succession without moral comment. It runs from Solomon to Josiah, some seventeen generations, with names matching Kings (vv. 11–12). It omits Athaliah, the usurping queen mother, who is not part of the proper Davidic succession. The emphasis is continuity: David's line has not been cut off."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "所罗巴伯的父亲是谁？",
+        "en": "Who is Zerubbabel's father?"
+      },
+      "answer": {
+        "zh": "19 节说所罗巴伯是毗大雅的儿子。以斯拉记 3:2、哈该书 1:1 却称他是撒拉铁的儿子（凭记忆，需核对）。常见解释有两个：一是「兄终弟及」式的收继婚（毗大雅可能是撒拉铁的弟弟），二是不同来源对父系的称法有差异。经文没有解释，读者可保持开放。",
+        "en": "Verse 19 says Zerubbabel is Pedaiah's son, yet Ezra 3:2 and Haggai 1:1 call him son of Shealtiel (from memory; to be checked). Two common explanations: a levirate-type arrangement (Pedaiah perhaps Shealtiel's brother), or different sources naming the line differently. The text does not explain and readers may keep it open."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "名单为什么延到被掳之后？",
+        "en": "Why does the list extend past the exile?"
+      },
+      "answer": {
+        "zh": "17–24 节从耶哥尼雅（约雅斤）写到所罗巴伯，再延续好几代。这表明作者写作的时候，大卫家的血脉仍被记载着，被掳没有使这条线终止。至于这一份名单的具体年代以及最后一位的位置，学者有不同估计（凭记忆，需核对）。对读者来说，要点是：在国破之后，大卫家依然被记录。",
+        "en": "Verses 17–24 run from Jeconiah (Jehoiachin) to Zerubbabel and several generations beyond. It shows that when the author wrote, the Davidic line was still recorded, not ended by exile. Scholars differ on the date and the final name (from memory; to be checked). The point: after the kingdom's fall, David's house is still on record."
+      },
+      "relatedVerses": [
+        17,
+        19,
+        21,
+        24
+      ],
+      "tag": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "希伯仑的儿子",
+        "en": "Sons Born in Hebron"
+      },
+      "note": {
+        "zh": "暗嫩、押沙龙、亚多尼雅都在内。",
+        "en": "Amnon, Absalom and Adonijah are among them."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "耶路撒冷的儿子",
+        "en": "Sons Born in Jerusalem"
+      },
+      "note": {
+        "zh": "所罗门在其中。",
+        "en": "Solomon among them."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "从所罗门到约西亚",
+        "en": "From Solomon to Josiah"
+      },
+      "note": {
+        "zh": "王位的延续。",
+        "en": "The line of the throne."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        19
+      ],
+      "title": {
+        "zh": "耶哥尼雅与所罗巴伯",
+        "en": "Jeconiah and Zerubbabel"
+      },
+      "note": {
+        "zh": "被掳后仍被记录。",
+        "en": "Still recorded after exile."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "希伯仑",
+      "note": {
+        "zh": "大卫最初作王的地方。",
+        "en": "Where David first reigned."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "拔·书亚",
+      "note": {
+        "zh": "即拔示巴，名字拼法不同。",
+        "en": "Bathsheba, with variant spelling."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "她玛",
+      "note": {
+        "zh": "大卫的女儿（撒母耳记下 13 章）。",
+        "en": "David's daughter (2 Samuel 13)."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "耶哥尼雅",
+      "note": {
+        "zh": "约雅斤的另一写法。",
+        "en": "Another form of Jehoiachin."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "所罗巴伯",
+      "note": {
+        "zh": "被掳回归后的犹大领袖。",
+        "en": "Leader of Judah after the return."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一个家的故事，有荣耀也有伤痕。把整个家谱放进经文，是神不删减我们历史的象征。",
+    "en": "A family's story holds glory and scars. Setting the whole genealogy into Scripture is a sign that God does not edit away our history."
+  }
+}

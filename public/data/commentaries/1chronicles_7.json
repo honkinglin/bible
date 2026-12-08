@@ -1,0 +1,250 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 7 章：其余支派",
+    "en": "1 Chronicles 7: The Remaining Tribes"
+  },
+  "subtitle": {
+    "zh": "他们的父亲以法莲为他们悲哀了多日，他的弟兄都来安慰他。",
+    "en": "Their father Ephraim mourned for many days, and his relatives came to comfort him."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "本章简要记录以萨迦（1–5）、便雅悯（6–12）、拿弗他利（13）、玛拿西（14–19）、以法莲（20–29）和亚设（30–40）的家谱。以萨迦、便雅悯、亚设的名单特别强调「大能的勇士」与出战的人数。以法莲这一段包含一个插曲：他的几个儿子在袭击迦特人的牲畜时被杀，父亲悲哀多日，弟兄来安慰他（20–22）；之后又生一子比利阿，意思是「因家里遭祸」（23）。",
+    "en": "The chapter briefly lists Issachar (1–5), Benjamin (6–12), Naphtali (13), Manasseh (14–19), Ephraim (20–29) and Asher (30–40). The lists for Issachar, Benjamin and Asher stress mighty men of valor and numbers fit for war. The Ephraim section includes an interlude: sons killed while raiding cattle from Gath, the father mourns many days and his relatives comfort him (20–22); a son is born and named Beriah, 'because of misfortune in the house' (23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以法莲的悲哀说明什么？",
+        "en": "What does Ephraim's mourning show?"
+      },
+      "answer": {
+        "zh": "21–22 节说以法莲的几个儿子（以谢、以列）下去夺迦特人的牲畜，被杀了。他们的父亲「悲哀了多日」，弟兄来安慰他。这是一个很人性的插曲：在军队与人数的统计里，作者停下来记下一个父亲的哀恸和家人的安慰。23 节他再生一子，起名比利阿，因为「家里遭祸」。",
+        "en": "Verses 21–22 say that Ephraim's sons (Ezer and Elead) went down to take cattle from the men of Gath and were killed. Their father mourned many days and his brothers came to comfort him. It is a very human interlude: amid army counts, the author pauses to record a father's grief and a family's consolation. In verse 23 he has another son and names him Beriah, 'because of misfortune in his house'."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这些兵数是怎么来的？",
+        "en": "How should the numbers be understood?"
+      },
+      "answer": {
+        "zh": "2 节说陀拉的后裔大能的勇士有两万二千六百人，4 节说以萨迦的出战人数三万六千，5 节说全支派八万七千，40 节说亚设二万六千。这些数字在古代常引发讨论，因为「千」（原文 eleph）有时被理解为「家族」或「军队单位」而非精确的一千（凭记忆，需核对）。学者对此看法不一，读者可以把重点放在「军事力量被记录」这个事实上。",
+        "en": "Verse 2 gives 22,600 for Tola's mighty men, verse 4 says 36,000 for Issachar's war units, verse 5 gives 87,000 for the whole tribe, and verse 40 says 26,000 for Asher. These numbers often prompt discussion, since 'thousand' (Hebrew eleph) may mean a clan or military unit rather than exactly one thousand (from memory; to be checked). Scholars differ; readers may focus on the fact that military strength is being recorded."
+      },
+      "relatedVerses": [
+        2,
+        4,
+        5,
+        9,
+        11,
+        40
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么没有但和西布伦？",
+        "en": "Why are Dan and Zebulun missing?"
+      },
+      "answer": {
+        "zh": "在本章的名单里没有提到但和西布伦（凭记忆，需核对：但在 12:35 和另一处出现，约翰福音和启示录的名单中也有差异）。经文没有解释原因。有人认为是抄写时遗漏，有人认为是作者选择，也有人注意到 12 节的「户伸」可能与但有关（凭记忆，需核对）。这些都是推测，经文本身没有交代。",
+        "en": "Neither Dan nor Zebulun appears in this chapter's lists (from memory; to be checked: Dan appears elsewhere in 12:35). The text gives no reason. Some think of scribal omission, others authorial selection, and some note that 'Hushim' in verse 12 may relate to Dan (from memory; to be checked). All of this is conjecture; the text itself says nothing."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "舍伊拉是谁？",
+        "en": "Who is Sheerah?"
+      },
+      "answer": {
+        "zh": "24 节说以法莲的女儿舍伊拉建筑了上伯·和仑、下伯·和仑与乌羡·舍伊拉。她是整个历代志家谱中少数被记载建造城镇的女性。经文没有交代细节，这样的记载提醒读者：历代志的名册中也有女性在社会中的作为。",
+        "en": "Verse 24 says Ephraim's daughter Sheerah built Lower and Upper Beth-horon and Uzzen-sheerah. She is one of the few women in Chronicles credited with building towns. The text gives no details, but the note reminds us that women also appear acting in society within these lists."
+      },
+      "relatedVerses": [
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "约书亚为什么出现在以法莲的家谱里？",
+        "en": "Why does Joshua appear in Ephraim's line?"
+      },
+      "answer": {
+        "zh": "27 节列出「嫩的儿子约书亚」。这是摩西的继承人，来自以法莲支派（民数记 13:8，凭记忆，需核对）。这是旧约里少数把约书亚放在谱系末端的位置，也说明以法莲的家谱走到了拿下迦南的那一代。",
+        "en": "Verse 27 lists 'Nun his son, Joshua his son', the successor of Moses, from the tribe of Ephraim (Numbers 13:8; from memory; to be checked). It places Joshua at the end of a line and shows Ephraim's genealogy reaching the generation that took Canaan."
+      },
+      "relatedVerses": [
+        20,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "以萨迦的勇士",
+        "en": "Issachar's Mighty Men"
+      },
+      "note": {
+        "zh": "人数被记载。",
+        "en": "Their numbers recorded."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "以法莲的哀悼",
+        "en": "Ephraim's Mourning"
+      },
+      "note": {
+        "zh": "父亲的悲哀与弟兄的安慰。",
+        "en": "A father's grief and his family's comfort."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        24
+      ],
+      "title": {
+        "zh": "舍伊拉建城",
+        "en": "Sheerah Builds Cities"
+      },
+      "note": {
+        "zh": "女性的作为被记载。",
+        "en": "A woman's work recorded."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        40
+      ],
+      "title": {
+        "zh": "亚设的族长",
+        "en": "Asher's Heads"
+      },
+      "note": {
+        "zh": "勇士与首领。",
+        "en": "Warriors and chiefs."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "三万六千人",
+      "note": {
+        "zh": "「千」可能是军事单位（凭记忆，需核对）。",
+        "en": "'Thousand' may be a unit (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "悲哀",
+      "note": {
+        "zh": "原文 'avel，是哀悼的专用字。",
+        "en": "Hebrew 'avel, a word for mourning."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "比利阿",
+      "note": {
+        "zh": "与「祸」（ra'ah）谐音。",
+        "en": "Sounds like 'misfortune' (ra'ah)."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "舍伊拉",
+      "note": {
+        "zh": "以法莲的女儿，建城者。",
+        "en": "Ephraim's daughter and a town-builder."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "约书亚",
+      "note": {
+        "zh": "摩西的继承人。",
+        "en": "Moses' successor."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "哀伤不必被统计掉。在忙碌的名册里，仍然有人需要被安慰。",
+    "en": "Grief need not be counted away. Even in a busy register, someone needs comforting."
+  }
+}

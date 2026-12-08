@@ -1,0 +1,257 @@
+{
+  "bookId": "2kings",
+  "chapter": 25,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪下 第 25 章：耶路撒冷陷落",
+    "en": "2 Kings 25: The Fall of Jerusalem"
+  },
+  "subtitle": {
+    "zh": "犹大王约雅斤被掳后三十七年……使犹大王约雅斤抬头，提他出监。",
+    "en": "On the twenty-seventh day of the twelfth month of the thirty-seventh year of the exile of Judah's King Jehoiachin... he released King Jehoiachin of Judah from prison."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "西底家背叛后，尼布甲尼撒围攻耶路撒冷，城里发生大饥荒（1–3）。城被攻破，西底家逃到耶利哥平原被擒，在利比拉眼见众子被杀，随后被剜眼、锁链带到巴比伦（4–7）。护卫长尼布撒拉旦焚烧殿宇、王宫和大户的房屋，拆毁城墙，掳去所剩的民，只留最穷的人耕种（8–12）。殿里的铜柱、铜海和器皿被打碎运走（13–17），祭司长等人在利比拉被杀（18–21）。巴比伦立基大利为省长，却被以实玛利所杀，余民惧怕，逃往埃及（22–26）。全书末了，约雅斤在被掳三十七年后被放出监牢，在巴比伦王面前得了位分和日常供给（27–30）。",
+    "en": "After Zedekiah's rebellion, Nebuchadnezzar besieges Jerusalem and famine grips the city (1–3). The wall is breached; Zedekiah flees, is caught on the plains of Jericho, sees his sons killed at Riblah, is blinded and taken to Babylon in chains (4–7). Nebuzaradan burns the temple, the palace and the great houses, breaks the walls, deports the rest and leaves only the poorest to work the land (8–12). The temple's bronze pillars, Sea and vessels are broken up and carried off (13–17), and the chief priest and others are executed at Riblah (18–21). Gedaliah is appointed governor but is murdered by Ishmael, and the survivors flee to Egypt in fear (22–26). The book ends with Jehoiachin released from prison in the thirty-seventh year of his exile and given a place and daily provision before the king of Babylon (27–30)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章写的是哪一次陷落？",
+        "en": "Which fall of Jerusalem is this?"
+      },
+      "answer": {
+        "zh": "这是主前 586 年左右耶路撒冷的最终陷落（凭记忆，需核对年份；有学者计为 587 年）。围城从西底家第九年十月开始，到第十一年四月城破（1–3），历时约两年半。上一章（王下 24 章）写的是约雅斤时期的第一次被掳（约主前 597 年），这里则是城与殿的毁灭。",
+        "en": "This is the final fall of Jerusalem around 586 BC (from memory; to be checked, some scholars count 587). The siege begins in Zedekiah's ninth year and the city is breached in the fourth month of his eleventh year (vv. 1–3), about two and a half years. The previous chapter covered the first deportation under Jehoiachin (about 597 BC); this chapter is the destruction of city and temple."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "西底家的结局为什么这样残酷？",
+        "en": "Why is Zedekiah's end so brutal?"
+      },
+      "answer": {
+        "zh": "6–7 节写他被带到利比拉受审，众子在他眼前被杀，之后被剜眼、锁铜链带到巴比伦。这是古代近东对背叛的宗主国的家臣所用的惩罚，目的是使他一生最后看到的是儿子的死。经文只是平实记录，没有评论其残酷。这一幕也使 24:17–20 他背叛的情节有了结果：他是以自己的誓言为代价（凭记忆，需核对，参以西结书 17 章对他背约的责备）。",
+        "en": "Verses 6–7 record that he is tried at Riblah, his sons slain before his eyes, then blinded and taken to Babylon in bronze chains. This was a known punishment of a vassal who broke faith, leaving the last sight of his life as his sons' death. The text records it plainly without comment on the cruelty. It also gives 24:17–20's rebellion its outcome: he pays for breaking his oath (from memory; to be checked; compare Ezekiel 17's rebuke of his covenant-breaking)."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "殿和铜器被毁，意味着什么？",
+        "en": "What does the destruction of the temple and its bronze mean?"
+      },
+      "answer": {
+        "zh": "9 节说耶和华的殿被火焚烧，13–17 节详细列出铜柱、铜海、盆座被打碎，铜被运走，而且这些都是所罗门所造的（16）。对当时的读者来说，这是一个巨大的信仰冲击：神立名的殿也被毁了（王下 21:4、7 曾有预告）。作者没有把它写成神的失败，而是把它放在先前的警告之下（王下 21:10–15、22:16–17）。",
+        "en": "Verse 9 says the LORD's house is burned, and verses 13–17 itemize the bronze pillars, Sea and stands broken and carried off, all made by Solomon (v. 16). For readers it was a profound shock: the house where God set his name was destroyed (2 Kings 21:4, 7). The author does not present it as God's defeat but places it under earlier warnings (2 Kings 21:10–15; 22:16–17)."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "基大利的故事说明什么？",
+        "en": "What does the story of Gedaliah show?"
+      },
+      "answer": {
+        "zh": "22–26 节写巴比伦立基大利为省长，他对军长们说不必惧怕，服事巴比伦王就可得福（24）。他是亚希甘的儿子，亚希甘曾在约西亚时期帮助耶利米（凭记忆，需核对）。但七月间以实玛利杀了他和身边的人（25），众民因惧怕就逃往埃及（26）。这是一个盼望很快被暴力打断的故事。耶利米书 40–43 章有更详细的记载（凭记忆，需核对）。",
+        "en": "Verses 22–26 say Babylon appoints Gedaliah governor, and he tells the officers not to fear, to serve Babylon and it will go well (v. 24). He is son of Ahikam, who had protected Jeremiah (from memory; to be checked). Yet in the seventh month Ishmael kills him and those with him (v. 25), and the people flee to Egypt in fear (v. 26). A hope for stability is quickly cut off by violence. Jeremiah 40–43 gives fuller detail (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "约雅斤被释放是希望还是只是一笔？",
+        "en": "Is Jehoiachin's release hope or just a footnote?"
+      },
+      "answer": {
+        "zh": "27–30 节很短，没有解释。有人读为希望的微光：大卫的后裔仍然活着，且得到王的待遇，神对大卫的应许（撒母耳记下 7 章）没有断。也有人认为它很克制：约雅斤仍在巴比伦，仍是被掳者，没有回归应许。两者都有根据，经文没有给出结论。这样的结尾让读者带着开放的心情进入后续的先知书和历代志。",
+        "en": "Verses 27–30 are brief and give no explanation. Some read a glimmer of hope: a descendant of David lives and is honored, so the promise of 2 Samuel 7 has not ended. Others stress its restraint: Jehoiachin is still in Babylon, still an exile, with no return. Both have grounds and the text offers no conclusion. The ending leaves readers open as they move on to the prophets and Chronicles."
+      },
+      "relatedVerses": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "围城与饥荒",
+        "en": "Siege and Famine"
+      },
+      "note": {
+        "zh": "城里的百姓没有粮食。",
+        "en": "The people had no food."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "眼见众子被杀",
+        "en": "Sons Killed Before His Eyes"
+      },
+      "note": {
+        "zh": "背约者的下场。",
+        "en": "The end of the covenant-breaker."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        13
+      ],
+      "title": {
+        "zh": "殿被焚毁",
+        "en": "The Temple Burned"
+      },
+      "note": {
+        "zh": "所罗门所造的器物被打碎。",
+        "en": "Solomon's furnishings broken."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28,
+        30
+      ],
+      "title": {
+        "zh": "约雅斤被提出监",
+        "en": "Jehoiachin Released"
+      },
+      "note": {
+        "zh": "大卫的家仍然存留。",
+        "en": "David's house still stands."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "尼布甲尼撒",
+      "note": {
+        "zh": "巴比伦王。",
+        "en": "King of Babylon."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "护卫长",
+      "note": {
+        "zh": "原文 rav tabbachim，也可译「御厨长」，指王的护卫统领（凭记忆，需核对）。",
+        "en": "Hebrew rav tabbachim, 'chief of the royal guard' (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "最穷的",
+      "note": {
+        "zh": "被留下耕种。",
+        "en": "Left to work the vineyards and fields."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "基大利",
+      "note": {
+        "zh": "巴比伦所立的省长，亚希甘的儿子。",
+        "en": "The governor Babylon appointed, son of Ahikam."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "抬头",
+      "note": {
+        "zh": "原文惯用语，意思是给予恩惠、释放。",
+        "en": "A Hebrew idiom for granting favor or release."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "列王纪以废墟开始收尾，却留了一个小小的开口。再深的失败，也未必是故事的终点。",
+    "en": "Kings ends in ruins yet leaves a small opening. Even deep failure need not be the end of the story."
+  }
+}

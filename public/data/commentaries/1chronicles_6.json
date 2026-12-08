@@ -1,0 +1,265 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 6 章：利未人与祭司",
+    "en": "1 Chronicles 6: The Levites and Priests"
+  },
+  "subtitle": {
+    "zh": "约柜安设之后，大卫派人在耶和华殿中管理歌唱的事。",
+    "en": "These are the men David put in charge of the music in the house of the LORD after the ark rested there."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "本章记载利未的三个儿子革顺、哥辖、米拉利（1），随后是祭司亚伦这一系的世代（3–15），其中提到被掳时的约萨答（15）。16–30 节再列利未三族的后裔。31–48 节写大卫所派管理歌唱的人：希幔（哥辖族）、亚萨（革顺族）、以探（米拉利族）。49–53 节写亚伦的子孙负责献祭和至圣所的事。54–81 节是分给利未人的城邑和郊野。",
+    "en": "The chapter lists Levi's three sons, Gershon, Kohath and Merari (1), then the line of Aaron the priest (3–15), including Jehozadak at the exile (15). Verses 16–30 give the Levitical clans. Verses 31–48 name those David set over the music: Heman (Kohath), Asaph (Gershon), Ethan (Merari). Verses 49–53 give Aaron's descendants' duties in sacrifice and the most holy place. Verses 54–81 list the cities and pasturelands given to the Levites."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "祭司的世系为什么重要？",
+        "en": "Why does the priestly line matter?"
+      },
+      "answer": {
+        "zh": "3–15 节列出从亚伦到约萨答（被掳时的祭司）的世系，包括撒督（8）、在所罗门殿中供祭司职分的亚撒利雅（10）等。这份表可能是为了使被掳归回的社群确认祭司职分的合法性，因为后来能否在殿中供职，取决于家谱（以斯拉记 2:62，凭记忆，需核对）。它并不是完整的列表，有些世代被省略（比较以斯拉记 7 章，凭记忆，需核对）。",
+        "en": "Verses 3–15 list the line from Aaron to Jehozadak (priest at the exile), including Zadok (v. 8) and Azariah who served in Solomon's temple (v. 10). It likely served the returned community in confirming priestly legitimacy, since serving in the temple depended on genealogy (Ezra 2:62; from memory; to be checked). It is not complete, and some generations are skipped (compare Ezra 7; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "歌唱的人为什么被写进家谱？",
+        "en": "Why are the singers put into the genealogy?"
+      },
+      "answer": {
+        "zh": "31–32 节说大卫在约柜安置之后派人管理歌唱，他们在会幕前服事，直到所罗门建殿，之后按班次供职。希幔、亚萨、以探三人的世系被列出（33–47）。这表明敬拜中的音乐不是附带的，而是被神的百姓看作正式的事奉，有传承、有班次。诗篇里有许多篇的标题与亚萨、以探、可拉后裔有关（凭记忆，需核对）。",
+        "en": "Verses 31–32 say David set singers after the ark rested; they ministered at the tabernacle until Solomon built the temple and then by their orders. The lines of Heman, Asaph and Ethan are listed (33–47). Music in worship is not incidental but formal service with lineage and rotation. Many psalm titles mention Asaph, Ethan and the sons of Korah (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        31,
+        32,
+        33,
+        39,
+        44
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "希幔、亚萨、以探各来自哪一族？",
+        "en": "Which clans do Heman, Asaph and Ethan come from?"
+      },
+      "answer": {
+        "zh": "希幔是哥辖族的后裔，也是先知撒母耳的孙子（33 节「约珥的儿子」，凭记忆，需核对）；亚萨是革顺族，站在希幔右边（39）；以探是米拉利族，站在左边（44）。三人对应利未的三个儿子，意味着三族都在敬拜中有份。",
+        "en": "Heman descends from Kohath and is Samuel's grandson (v. 33; from memory; to be checked); Asaph is of Gershon and stands at Heman's right (v. 39); Ethan is of Merari and stands at his left (v. 44). The three correspond to Levi's three sons, so all three clans share in worship."
+      },
+      "relatedVerses": [
+        33,
+        39,
+        44
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "49 节「亚伦的子孙」的职责是什么？",
+        "en": "What is the duty of Aaron's sons in verse 49?"
+      },
+      "answer": {
+        "zh": "49 节说亚伦和他的子孙在燔祭坛和香坛上献祭烧香，并办至圣所的一切事，为以色列人赎罪，是照神的仆人摩西所吩咐的。这与利未人的其他事奉（48）区分开：祭司专办献祭与赎罪，利未人则办殿中的其他事。",
+        "en": "Verse 49 says Aaron and his sons offered on the altar of burnt offering and the altar of incense and carried out all the work of the most holy place, to make atonement for Israel as Moses commanded. This is distinguished from the Levites' other duties (v. 48): priests handle sacrifice and atonement, while Levites handle other tasks of the house."
+      },
+      "relatedVerses": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "54–81 节的城邑为什么列出来？",
+        "en": "Why list the cities in verses 54–81?"
+      },
+      "answer": {
+        "zh": "这些城邑与约书亚记 21 章相对应（凭记忆，需核对，名字略有差异）：利未人没有分得支派地业，而是分散居住在各支派之中。这表明他们的服事是分布在整个以色列，而不是集中在一个地方。对于被掳归回的读者，这是对土地与身份的记忆。",
+        "en": "These cities correspond to Joshua 21 (from memory; to be checked; names differ slightly): Levites received no tribal inheritance but lived scattered among the tribes. Their service was spread through all Israel rather than concentrated in one place. For returnees it preserves memory of land and identity."
+      },
+      "relatedVerses": [
+        54,
+        55,
+        56,
+        57,
+        64,
+        65,
+        66
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        16
+      ],
+      "title": {
+        "zh": "利未的三个儿子",
+        "en": "Levi's Three Sons"
+      },
+      "note": {
+        "zh": "革顺、哥辖、米拉利。",
+        "en": "Gershon, Kohath, Merari."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "约萨答被掳",
+        "en": "Jehozadak Exiled"
+      },
+      "note": {
+        "zh": "祭司世系延到被掳。",
+        "en": "The priestly line reaches the exile."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        31,
+        32
+      ],
+      "title": {
+        "zh": "歌唱的班次",
+        "en": "The Singers' Order"
+      },
+      "note": {
+        "zh": "音乐也是事奉。",
+        "en": "Music too is service."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        49
+      ],
+      "title": {
+        "zh": "赎罪的事奉",
+        "en": "Service of Atonement"
+      },
+      "note": {
+        "zh": "祭司的职分。",
+        "en": "The priests' duty."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "革顺",
+      "note": {
+        "zh": "利未的长子。",
+        "en": "Levi's firstborn."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "约萨答",
+      "note": {
+        "zh": "被掳时的大祭司（凭记忆，需核对）。",
+        "en": "The high priest at the exile (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "歌唱",
+      "note": {
+        "zh": "原文 shir，歌与乐。",
+        "en": "Hebrew shir, song and music."
+      }
+    },
+    {
+      "verse": 39,
+      "word": "亚萨",
+      "note": {
+        "zh": "诗篇 50、73–83 篇的作者标题（凭记忆，需核对）。",
+        "en": "Named in psalm titles 50 and 73–83 (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 49,
+      "word": "赎罪",
+      "note": {
+        "zh": "原文 kapar。",
+        "en": "Hebrew kapar."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "敬拜需要被预备、被安排、被传承。你所在的群体，是否也有人为那些「看不见的服事」付出？",
+    "en": "Worship needs preparation, order and handing on. In your community, who gives themselves to the 'unseen service'?"
+  }
+}

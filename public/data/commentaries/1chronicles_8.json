@@ -1,0 +1,246 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 8 章：便雅悯与扫罗的家",
+    "en": "1 Chronicles 8: Benjamin and Saul's House"
+  },
+  "subtitle": {
+    "zh": "乌兰的儿子都是大能的勇士，是弓箭手，他们有许多的子孙，共一百五十名，都是便雅悯人。",
+    "en": "The sons of Ulam were mighty men of valor, archers, and they had many sons and grandsons— 150 in all. All these were the descendants of Benjamin."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章是便雅悯支派的家谱。1–32 节列出便雅悯的各支与他们的住处，其中有被掳到玛拿辖的以忽的后裔（6–7），有在耶路撒冷居住的族长（28、32）。33–40 节记扫罗的家：基士生扫罗，扫罗生约拿单、麦基舒亚、亚比拿达、伊施·巴力（33），约拿单的儿子是米利·巴力（34），一直传到乌兰的后裔，他们是勇士和弓箭手。",
+    "en": "This is the genealogy of Benjamin. Verses 1–32 list its branches and dwellings, including Ehud's descendants carried captive to Manahath (6–7) and heads living in Jerusalem (28, 32). Verses 33–40 record Saul's house: Kish fathered Saul, Saul fathered Jonathan, Malchi-shua, Abinadab and Esh-baal (33); Jonathan's son is Merib-baal (34); the line continues to Ulam's sons, warriors and archers."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "历代志为什么把扫罗的家放在这里？",
+        "en": "Why does Chronicles include Saul's house here?"
+      },
+      "answer": {
+        "zh": "33–40 节详细列出扫罗的后裔，延伸到约拿单和乌兰的子孙。这里没有提扫罗的失败，因为那在下一章（第十章）才展开。作者先交代他的家谱，也说明便雅悯支派在以色列历史中有一个王的位置。",
+        "en": "Verses 33–40 carefully list Saul's descendants through Jonathan to Ulam's sons. Saul's failure is not mentioned here; it comes in chapter 10. The author first sets out his genealogy, showing that Benjamin had a place in Israel's history through a king."
+      },
+      "relatedVerses": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「伊施·巴力」和「米利·巴力」有什么奇怪？",
+        "en": "What is odd about 'Esh-baal' and 'Merib-baal'?"
+      },
+      "answer": {
+        "zh": "33–34 节里扫罗的一个儿子叫伊施·巴力，约拿单的儿子叫米利·巴力。「巴力」在这里原意是「主」，不一定指迦南的巴力神。在撒母耳记里这两个名字被改为伊施波设和米非波设（「波设」意思是「羞耻」，凭记忆，需核对）。这是古代文本中常见的名字调整，因为「巴力」后来被联想到偶像。",
+        "en": "In verses 33–34 one of Saul's sons is Esh-baal and Jonathan's son is Merib-baal. 'Baal' here originally means 'lord', not necessarily the Canaanite god. In Samuel the names appear as Ish-bosheth and Mephibosheth ('bosheth' meaning 'shame'; from memory; to be checked). This kind of name change is common in ancient texts because 'Baal' later became associated with idolatry."
+      },
+      "relatedVerses": [
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "以忽被掳是怎么回事？",
+        "en": "What is the exile of Ehud's family?"
+      },
+      "answer": {
+        "zh": "6–7 节简短提到以忽的子孙作迦巴居民的族长，被掳到玛拿辖。这件事的背景在经文里没有交代，学者有不同的推测（凭记忆，需核对），只能确定这是一次家族被迫迁移。这类短短的备注在历代志家谱里不少，提醒读者名单背后有许多没有被说出的故事。",
+        "en": "Verses 6–7 briefly say Ehud's descendants, heads of Geba's inhabitants, were carried captive to Manahath. The background is not given, and scholars conjecture differently (from memory; to be checked); we can only say it was a forced relocation. Such short notes are common in Chronicles' genealogies, reminding us of untold stories behind the names."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么特别提到住在耶路撒冷的人？",
+        "en": "Why mention those living in Jerusalem?"
+      },
+      "answer": {
+        "zh": "28、32 节说这些人是著名的族长，住在耶路撒冷。便雅悯和犹大是后来留在南国的两个支派，耶路撒冷位于两者的边界附近。这个记载与下一章（9:3）呼应，那里说归回的人中也有便雅悯人住在耶路撒冷。",
+        "en": "Verses 28 and 32 say these famous heads lived in Jerusalem. Benjamin and Judah were the two tribes that remained in the south, with Jerusalem near their border. The note echoes the next chapter (9:3), where returnees include Benjaminites living in Jerusalem."
+      },
+      "relatedVerses": [
+        28,
+        32
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "勇士与弓箭手有什么意义？",
+        "en": "What is the significance of warriors and archers?"
+      },
+      "answer": {
+        "zh": "40 节说乌兰的儿子是大能的勇士，是弓箭手，子孙共一百五十名。便雅悯人以善用弓箭、左手使用投石闻名（士师记 20:16、历代志上 12:2，凭记忆，需核对）。这段家谱以勇士的名册结尾，说明被称为「最小的支派」（撒母耳记上 9:21）的便雅悯，在军事上并不弱。",
+        "en": "Verse 40 says Ulam's sons were mighty men, archers, with 150 sons and grandsons. Benjaminites were known for archery and slingstones (Judges 20:16; 1 Chronicles 12:2; from memory; to be checked). The genealogy ends with a register of warriors, showing that Benjamin, called the smallest tribe (1 Samuel 9:21), was not weak in arms."
+      },
+      "relatedVerses": [
+        40
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        28,
+        32
+      ],
+      "title": {
+        "zh": "住在耶路撒冷",
+        "en": "Living in Jerusalem"
+      },
+      "note": {
+        "zh": "便雅悯与耶路撒冷。",
+        "en": "Benjamin and Jerusalem."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        33
+      ],
+      "title": {
+        "zh": "扫罗的家",
+        "en": "Saul's House"
+      },
+      "note": {
+        "zh": "基士生扫罗。",
+        "en": "Kish fathered Saul."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        34
+      ],
+      "title": {
+        "zh": "约拿单的后裔",
+        "en": "Jonathan's Descendants"
+      },
+      "note": {
+        "zh": "米利·巴力。",
+        "en": "Merib-baal."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        40
+      ],
+      "title": {
+        "zh": "勇士与弓箭手",
+        "en": "Warriors and Archers"
+      },
+      "note": {
+        "zh": "便雅悯的名册。",
+        "en": "Benjamin's roll."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 6,
+      "word": "玛拿辖",
+      "note": {
+        "zh": "以忽后裔被迫迁移的地方。",
+        "en": "Where Ehud's descendants were relocated."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "伊施·巴力",
+      "note": {
+        "zh": "「巴力」在此意为「主」，撒母耳记作伊施波设。",
+        "en": "'Baal' here means 'lord'; Samuel has Ish-bosheth."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "米利·巴力",
+      "note": {
+        "zh": "撒母耳记作米非波设。",
+        "en": "Mephibosheth in Samuel."
+      }
+    },
+    {
+      "verse": 38,
+      "word": "亚泽",
+      "note": {
+        "zh": "后裔延伸多代。",
+        "en": "Descendants run many generations."
+      }
+    },
+    {
+      "verse": 40,
+      "word": "弓箭手",
+      "note": {
+        "zh": "便雅悯人以射箭闻名。",
+        "en": "Benjaminites were known for archery."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一个王朝失败了，它的家人仍然在名册里。失败不会抹去一个人的名字。",
+    "en": "A dynasty failed, yet its family remains on the roll. Failure does not erase a person's name."
+  }
+}

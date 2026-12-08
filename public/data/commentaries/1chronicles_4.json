@@ -1,0 +1,248 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 4 章：犹大的其他家族与雅比斯",
+    "en": "1 Chronicles 4: Other Families of Judah and Jabez"
+  },
+  "subtitle": {
+    "zh": "雅比斯求告以色列的神说：「甚愿你赐福与我，扩张我的境界，常与我同在，保佑我不遭患难，不受艰苦。」神就应允他所求的。",
+    "en": "And Jabez called out to the God of Israel, \"If only You would bless me and enlarge my territory! May Your hand be with me and keep me from harm, so that I will be free from pain.\" And God granted the request of Jabez."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "本章继续写犹大的后裔（1–23），其中穿插雅比斯的祷告（9–10）。接着记载西缅的后裔（24–43）：他们的人丁不如犹大族增多（27），后来在希西家年间向外扩展，寻找草场（39–41），并上西珥山击杀逃脱的亚玛力人（42–43）。本章里有许多职业名称，如窑匠、织细麻布的、为王做工的人（21–23）。",
+    "en": "The chapter continues Judah's descendants (1–23), inserting Jabez's prayer (9–10). It then records Simeon's descendants (24–43): they did not multiply like Judah (v. 27), later expanded in Hezekiah's days to find pasture (39–41), and struck down the remaining Amalekites on Mount Seir (42–43). Many occupations appear, such as potters, linen workers and those working for the king (21–23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "雅比斯是什么人？",
+        "en": "Who is Jabez?"
+      },
+      "answer": {
+        "zh": "9 节说他比弟兄们更尊贵，母亲给他起名叫雅比斯，意思是「我生他甚是痛苦」。10 节记他向以色列的神祷告。经文没有说他的父亲、家世，也没有解释他作了什么。这样一个简短的插叙在长长的家谱中特别醒目，似乎是作者想让读者在名单里看到一个具体的人。",
+        "en": "Verse 9 says he was more honorable than his brothers, and his mother named him Jabez, 'I bore him in pain'. Verse 10 records his prayer to the God of Israel. The text gives no father, lineage or deeds. Such a short aside stands out in a long genealogy, as if the author wants readers to see one concrete person in the lists."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "雅比斯的祷告是不是祷告的「公式」？",
+        "en": "Is Jabez's prayer a formula?"
+      },
+      "answer": {
+        "zh": "10 节有四个请求：赐福、扩张境界、手与他同在、保守不遭患难。这是一个单独个人的祷告，不是对所有人的应许。有人把它当成可以反复念的祷词，认为必得到物质上的扩张，这样的读法并不来自经文。经文只说「神就应允他所求的」，这是对雅比斯本人的记述。合理的读法是：他的名字带着痛苦，他在祷告里把自己交给神。",
+        "en": "Verse 10 has four requests: bless me, enlarge my territory, let your hand be with me, keep me from harm. It is one person's prayer, not a promise to all. Treating it as a repeatable formula guaranteeing material expansion does not come from the text. It says only that God granted his request, a report about Jabez himself. A fitting reading: his name carried pain, and in prayer he entrusts himself to God."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「扩张我的境界」是什么意思？",
+        "en": "What does 'enlarge my territory' mean?"
+      },
+      "answer": {
+        "zh": "「境界」原文 gevul，指边界和土地。在当时，土地是生计的基础，扩张境界首先是生活的需要，而不是单纯的野心。把它转用到今天，要小心：这是在以色列进入应许地的背景下说的。但神回应一个人的祈求，这一点不变。",
+        "en": "The Hebrew gevul means border and land. In that setting land was the basis of livelihood, so enlarging territory was first a need of life rather than mere ambition. Applying it today needs care: it is said within the context of Israel in the promised land. That God answers a person's request does not change."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "21–23 节的工匠有什么意义？",
+        "en": "What is the point of the craftsmen in verses 21–23?"
+      },
+      "answer": {
+        "zh": "这几节列出织细麻布的、窑匠、「与王同处，为王做工」的人。这说明家谱不只列血统，也记录职业与社群。这样的记载提醒读者，神的百姓里有各种平凡的工作，他们也被记在名册上。「他们是窑匠」（23）这样的简单描述，本身就是一种肯定。",
+        "en": "These verses list linen weavers, potters and those who lived with the king and worked for him. The genealogy records not only descent but trades and community. It reminds readers that God's people include many ordinary workers, also entered on the roll. A simple note like 'they were potters' (v. 23) is itself a kind of affirmation."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "西缅人为什么向外扩展？",
+        "en": "Why do the Simeonites expand outward?"
+      },
+      "answer": {
+        "zh": "39–41 节说他们为了寻找牧放羊群的草场，在希西家年间往东去，击杀了含族人的帐棚和米乌尼人，并住在那里。42–43 节记五百人上西珥山，杀了逃脱的亚玛力人。这些记载没有出现在其他经卷，只在这里。读者需要知道：这是古代的领土征服，用的是那个时代的战争用语（40–41 节「灭绝」），不是今天可以仿效的行为。",
+        "en": "Verses 39–41 say that in Hezekiah's days they went east seeking pasture, struck the tents of Hamites and the Meunites, and settled there. Verses 42–43 record five hundred going to Mount Seir and killing the remaining Amalekites. These events appear in no other book. It is ancient territorial conquest in that era's war language (the 'destroyed' of vv. 40–41), not behavior to imitate today."
+      },
+      "relatedVerses": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "雅比斯的名字",
+        "en": "Jabez's Name"
+      },
+      "note": {
+        "zh": "名字里有痛苦。",
+        "en": "A name with pain in it."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "雅比斯的祷告",
+        "en": "Jabez's Prayer"
+      },
+      "note": {
+        "zh": "祷告与回应。",
+        "en": "Prayer and answer."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "匠人的名册",
+        "en": "Workers on the Roll"
+      },
+      "note": {
+        "zh": "平凡的工作也被记载。",
+        "en": "Ordinary work also recorded."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "title": {
+        "zh": "西缅人的扩张",
+        "en": "Simeon's Expansion"
+      },
+      "note": {
+        "zh": "为草场而动。",
+        "en": "Moving for pasture."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 9,
+      "word": "雅比斯",
+      "note": {
+        "zh": "与「痛苦」（原文 otsev）谐音。",
+        "en": "Wordplay with Hebrew 'pain' (otsev)."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "境界",
+      "note": {
+        "zh": "原文 gevul，边界与土地。",
+        "en": "Hebrew gevul, border and land."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "窑匠",
+      "note": {
+        "zh": "为王做工的陶工。",
+        "en": "Potters in the king's service."
+      }
+    },
+    {
+      "verse": 41,
+      "word": "米乌尼人",
+      "note": {
+        "zh": "可能与以东东南的一个族群有关（凭记忆，需核对）。",
+        "en": "Possibly a people of southeastern Edom (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 43,
+      "word": "亚玛力人",
+      "note": {
+        "zh": "古老的仇敌，曾攻击出埃及的以色列人。",
+        "en": "An ancient enemy who attacked Israel after the Exodus."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在一长串名字中停下来为一个人祷告，这本身是一种温柔。你的祷告也可以简短、真实、不带公式。",
+    "en": "Pausing in a long list to pray for one person is itself a tenderness. Your prayer too can be short, honest and without formula."
+  }
+}
