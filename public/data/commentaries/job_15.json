@@ -1,0 +1,265 @@
+{
+  "bookId": "job",
+  "chapter": 15,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 15 章：以利法的第二次发言",
+    "en": "Job 15: Eliphaz's Second Speech"
+  },
+  "subtitle": {
+    "zh": "人是什么，竟算为洁净呢？妇人所生的是什么，竟算为义呢？",
+    "en": "What is man, that he should be pure, or one born of woman, that he should be righteous?"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "以利法回答：智慧人岂可用虚空的知识回答，用东风充满肚腹呢？（1–2）。你废弃敬畏，你自己的口定你有罪（4–6）。你岂是头一个被生的人吗？你曾听见神的密旨吗？我们这里有白发的，比你父亲还老（7–10）。神用温和的话安慰你，你以为太小吗？你的心为何将你逼去，使你的灵反对神？（11–13）。人是什么，竟算为洁净呢？神不信靠他的众圣者，何况污秽可憎、喝罪孽如水的世人（14–16）。我指示你，是智慧人从列祖所受的：恶人一生之日劬劳痛苦，惊吓常在耳中（17–24）。因他伸手攻击神，以骄傲直闯全能者（25–26）。他不得富足，财物不得常存，火焰要将他的枝子烧干（29–30）。他们所怀的是毒害，所生的是罪孽（35）。",
+    "en": "Eliphaz answers: should a wise man answer with windy knowledge and fill his belly with the east wind (1–2)? You do away with fear of God; your own mouth condemns you (4–6). Were you the first man born? Have you listened in God's council? Among us are the gray-haired, older than your father (7–10). Are God's consolations too small for you? Why does your heart carry you away so your spirit turns against God (11–13)? What is man that he should be pure? God puts no trust in his holy ones, how much less one abominable and corrupt who drinks iniquity like water (14–16). I will tell you what wise men have declared from their fathers: the wicked man writhes in pain all his days and terrors sound in his ears (17–24), for he stretches out his hand against God and defies the Almighty (25–26). He will not be rich, his wealth will not endure, flame will dry up his shoots (29–30). They conceive trouble and give birth to evil (35)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以利法的语气为什么变了？",
+        "en": "Why does Eliphaz's tone change?"
+      },
+      "answer": {
+        "zh": "第四章他的开场温和，这里直接说约伯的话是「东风」，口是「诡诈」，且「废弃敬畏」。约伯的抗议让他感到，约伯正在危及整个信仰体系。读者可以看到：当朋友的神学受到挑战，他们的同情心也随之减弱。",
+        "en": "In chapter 4 his opening was gentle; here he calls Job's words east wind, his tongue crafty, and says he undermines fear of God. Job's protest seems to threaten the whole belief system. When friends' theology is challenged, their sympathy wanes."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「我们这里有白发的」是什么意思？",
+        "en": "What does 'gray-haired among us' mean?"
+      },
+      "answer": {
+        "zh": "9–10 节以利法诉诸年长者的权威：我们这里有比你父亲还老的人。这是诉诸传统与年资，并不能证明一个说法是对的。后来第 32 章年轻的以利户会指出：智慧不一定随年纪而来（32:9，凭记忆，需核对）。",
+        "en": "In verses 9–10 Eliphaz appeals to age: among us are those older than your father. It is appeal to tradition and seniority and does not prove a claim. Later Elihu will say wisdom does not necessarily come with age (32:9; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "14–16 节与第 4 章有何异同？",
+        "en": "How do vv. 14–16 relate to chapter 4?"
+      },
+      "answer": {
+        "zh": "14–16 节几乎重复 4:17–19 的意思：人在神面前不可能洁净。这是对人类有限与罪性的一般陈述。区别在于，这里他加重了对约伯的指控，称人为「污秽可憎、喝罪孽如水」。这类话在讲到人类共有的软弱时是真理，在直指某个受苦的人时就成了伤害。",
+        "en": "Verses 14–16 nearly repeat 4:17–19: no human is pure before God. It is a general statement of finitude and sinfulness. The difference is that here he intensifies the charge, calling man abominable and corrupt, drinking iniquity like water. True of shared human frailty, harmful when aimed at a particular sufferer."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "恶人的描述（20–35 节）怎么读？",
+        "en": "How to read the portrait of the wicked (vv. 20–35)?"
+      },
+      "answer": {
+        "zh": "这段描绘恶人一生痛苦、惊吓、终归败亡。这是传统智慧的一种观察，但与现实不完全符合：约伯在 12:6 刚指出强盗兴旺。以利法的描述是为了让约伯认出自己是「恶人」，而约伯和读者都知道（1:1）他不是。",
+        "en": "The passage depicts the wicked as in pain, terror and finally ruin. It reflects one strand of traditional wisdom but does not match reality fully: Job just noted robbers prosper (12:6). Eliphaz describes it so Job will see himself as 'the wicked', which Job and the reader know he is not (1:1)."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这一章如何帮助我们读朋友的话？",
+        "en": "How does this chapter help us read the friends?"
+      },
+      "answer": {
+        "zh": "朋友的话常有部分真理，但被用来评判约伯。读者在引用约伯记时应小心：若引用朋友的话，要意识到神最终说他们没有说得对（42:7）。把朋友的话当作「圣经教导」引用，是常见的误用。",
+        "en": "The friends' words often contain partial truth but are used to judge Job. When quoting Job, be careful: if quoting the friends, remember God ultimately says they spoke wrongly (42:7). Citing the friends' speeches as 'biblical teaching' is a common misuse."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "虚空的知识",
+        "en": "Windy Knowledge"
+      },
+      "note": {
+        "zh": "对约伯的指责。",
+        "en": "A charge against Job."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "诉诸年长",
+        "en": "Appeal to Age"
+      },
+      "note": {
+        "zh": "传统的权威。",
+        "en": "The authority of tradition."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "人岂能洁净？",
+        "en": "Can Man Be Pure?"
+      },
+      "note": {
+        "zh": "一般真理被用于指控。",
+        "en": "A general truth used as accusation."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "title": {
+        "zh": "恶人的痛苦",
+        "en": "The Wicked in Torment"
+      },
+      "note": {
+        "zh": "与现实不符的描述。",
+        "en": "A description not matching reality."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "东风",
+      "note": {
+        "zh": "象征空虚而有害。",
+        "en": "Symbolizes emptiness and harm."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "密旨",
+      "note": {
+        "zh": "原文 sod。",
+        "en": "Hebrew sod."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "安慰",
+      "note": {
+        "zh": "原文 tanchumot。",
+        "en": "Hebrew tanchumot."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "洁净",
+      "note": {
+        "zh": "原文 zakkah。",
+        "en": "Hebrew zakkah."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "伸手攻击",
+      "note": {
+        "zh": "象征反叛。",
+        "en": "A symbol of rebellion."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "引用圣经里某人的话之前，先问：这是谁说的？神后来如何评价？",
+    "en": "Before quoting someone's words in Scripture, ask: who said it, and how does God later judge it?"
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "bookId": "job",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 12 章：约伯的反驳",
+    "en": "Job 12: Job Replies"
+  },
+  "subtitle": {
+    "zh": "你且问走兽，走兽必指教你；又问空中的飞鸟，飞鸟必告诉你。",
+    "en": "But ask the animals, and they will instruct you; ask the birds of the air, and they will tell you."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "约伯讽刺：你们真是子民哪，你们死亡，智慧也就灭没了（1–2）。我的聪明并不亚于你们，这些事谁不知道（3）。我这求告神的人竟成了朋友所讥笑的（4）。安逸的人藐视灾祸；强盗的帐棚兴旺（5–6）。你且问走兽、飞鸟、地与鱼，谁不知道是耶和华的手做成的（7–9）。神有智慧和能力；他拆毁的不能再建造，他夺去谋士、君王、祭司、审判官的聪明，使邦国兴旺又毁灭（13–25）。",
+    "en": "Job replies with sarcasm: surely you are the people and wisdom will die with you (1–2). I have understanding as well as you; who does not know such things (3)? I, who called on God and was answered, am a laughingstock to my friends (4). The at-ease despise misfortune; the tents of robbers are secure (5–6). Ask the animals, the birds, the earth and the fish: who does not know the hand of the LORD has done this (7–9)? With God are wisdom and power; what he tears down cannot be rebuilt; he strips counselors, kings, priests and judges, and makes nations great and destroys them (13–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约伯为什么讽刺朋友？",
+        "en": "Why does Job use sarcasm?"
+      },
+      "answer": {
+        "zh": "2 节「你们真是子民哪，你们死亡，智慧也就灭没了」是讽刺。他不接受朋友的优越姿态：3 节说他的聪明并不亚于他们，他们所说的「这样的事谁不知道」。他的抗议是：你们的话是常识，却不能解释我的处境。",
+        "en": "Verse 2, you are the people and wisdom will die with you, is sarcasm. He rejects the friends' superior stance: in verse 3 he says he has understanding as they do and who does not know such things. His protest: your words are common knowledge and cannot explain my situation."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "6 节说强盗兴旺是什么意思？",
+        "en": "What does verse 6 mean by robbers prospering?"
+      },
+      "answer": {
+        "zh": "6 节约伯指出现实：强盗的帐棚兴旺，惹神的人稳固。这是对朋友「恶人必受罚」说法的直接反例。约伯的观察并不是说神喜悦恶人，而是指出简单的报应公式与现实不符。圣经里别处（如诗篇 73）也有类似的困惑。",
+        "en": "In verse 6 Job points to reality: robbers' tents prosper and those who provoke God are secure. It is a direct counterexample to the friends' 'the wicked are punished'. He is not saying God favors the wicked but that the simple retribution formula does not match reality. Elsewhere (e.g., Psalm 73) similar puzzlement appears."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "7–9 节为什么提到动物？",
+        "en": "Why mention animals in vv. 7–9?"
+      },
+      "answer": {
+        "zh": "约伯说连走兽、飞鸟、地和鱼都知道是耶和华的手做成这一切。这里的「这一切」，指的是前面提到的现实：义人受苦、恶人兴旺，以及神的主权。他的意思是：这并不是什么隐秘的知识，神掌权，连动物都明白。9 节是全书少数出现「耶和华」这一名称的地方之一（凭记忆，需核对）。",
+        "en": "Job says even animals, birds, earth and fish know the hand of the LORD did this. 'All this' refers to the realities just mentioned: the righteous suffering, the wicked prospering, and God's sovereignty. His point: this is no hidden knowledge; God rules and even animals grasp it. Verse 9 is one of the few places in the dialogues using the name 'the LORD' (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "13–25 节的神是怎样的神？",
+        "en": "What kind of God is described in vv. 13–25?"
+      },
+      "answer": {
+        "zh": "这段描述神使谋士、君王、祭司、审判官失去聪明，使邦国兴衰。它强调神的至高主权，但语气有些阴郁：神的能力表现为拆毁与夺去。读者要分辨：这是约伯在痛苦中对神的描述，与诗篇中对神作为的赞美有所不同。",
+        "en": "The passage has God strip counselors, kings, priests and judges of understanding and make and unmake nations. It stresses God's sovereignty with a somber tone: his power shown in tearing down and removing. This is Job's description of God in pain, different from the psalms' praise of his works."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "约伯被「讥笑」意味着什么？",
+        "en": "What does being a 'laughingstock' mean?"
+      },
+      "answer": {
+        "zh": "4 节约伯说他这求告神、蒙应允的人竟成了朋友所讥笑的。他回顾过去与神亲近的经历，对比现在被朋友当作笑料。这是一种双重的孤独：既觉得神远了，也觉得人远了。读者可以体会到，被朋友质疑，对受苦者是额外的伤害。",
+        "en": "In verse 4 Job says he who called on God and was answered is now a laughingstock to his friends. He contrasts past closeness to God with being mocked by friends. It is a double loneliness: God seems distant and so do people. Being doubted by friends is added injury for the sufferer."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "智慧将与你们同亡",
+        "en": "Wisdom Will Die With You"
+      },
+      "note": {
+        "zh": "讽刺的开场。",
+        "en": "A sarcastic opening."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "强盗的帐棚兴旺",
+        "en": "Robbers Prosper"
+      },
+      "note": {
+        "zh": "公式的反例。",
+        "en": "A counterexample."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "问走兽飞鸟",
+        "en": "Ask the Animals"
+      },
+      "note": {
+        "zh": "神的主权。",
+        "en": "God's sovereignty."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13
+      ],
+      "title": {
+        "zh": "智慧和能力",
+        "en": "Wisdom and Power"
+      },
+      "note": {
+        "zh": "全书的主题之一。",
+        "en": "A theme of the book."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "子民",
+      "note": {
+        "zh": "原文 am，指有权威的一群人，带讽刺。",
+        "en": "Hebrew am, here sarcastic."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "讥笑",
+      "note": {
+        "zh": "原文 sechoq。",
+        "en": "Hebrew sechoq."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "稳固",
+      "note": {
+        "zh": "原文 batuchot。",
+        "en": "Hebrew batuchot."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "气息",
+      "note": {
+        "zh": "原文 ruach。",
+        "en": "Hebrew ruach."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "智慧和能力",
+      "note": {
+        "zh": "原文 chokmah u-gevurah。",
+        "en": "Hebrew chokmah u-gevurah."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "简单的公式解释不了复杂的现实。承认「我不明白」，往往比给出一个整齐的答案更诚实。",
+    "en": "Simple formulas cannot explain complex reality. Admitting 'I do not understand' is often more honest than a tidy answer."
+  }
+}

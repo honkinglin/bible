@@ -1,0 +1,247 @@
+{
+  "bookId": "job",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 20 章：琐法的第二次发言",
+    "en": "Job 20: Zophar's Second Speech"
+  },
+  "subtitle": {
+    "zh": "恶人夸胜是暂时的，不敬虔人的喜乐不过转眼之间吗？",
+    "en": "the triumph of the wicked has been brief and the joy of the godless momentary?"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "拿玛人琐法回答：我心中急躁，所以我的思念叫我回答（1–2）。你岂不知亘古以来，恶人夸胜是暂时的，不敬虔人的喜乐不过转眼之间（4–5）。他的尊荣虽达到天上，他终必灭亡，像自己的粪一样，飞去如梦（6–8）。他的儿女要求穷人的恩（10）。他口内以恶为甘甜，在肚里却化为虺蛇的毒（12–14）。他吞了财宝，还要吐出，因他欺压穷人，强取非自己所盖的房屋（15、19）。他劳碌得来的要赔还，不得享用（18）。天要显明他的罪孽，地要兴起攻击他（27）。这是恶人从神所得的分（29）。",
+    "en": "Zophar the Naamathite answers: my troubled thoughts prompt me to answer (1–2). Do you not know from of old that the triumph of the wicked is brief and the joy of the godless momentary (4–5)? Though his height mounts to the heavens he will perish forever like his own dung and fly away like a dream (6–8). His children seek favor from the poor (10). Evil is sweet in his mouth but turns in his stomach to the venom of asps (12–14). He swallows wealth and vomits it up, for he crushed the poor and seized houses he did not build (15, 19). He cannot enjoy what he toiled for (18). Heaven will reveal his guilt and earth rise up against him (27). This is the wicked man's portion from God (29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "琐法的论点是什么？",
+        "en": "What is Zophar's argument?"
+      },
+      "answer": {
+        "zh": "4–5 节「恶人夸胜是暂时的」是核心。他把整章都用来描述恶人的财富如何终将失去。表面上是一般性的智慧，实际是在暗示：约伯的失去，证明他曾「欺压穷人」（19 节）。这是一个没有证据的指控。",
+        "en": "Verses 4–5, the triumph of the wicked is brief, are the core. The whole chapter describes how the wicked's wealth is lost. On the surface it is general wisdom, in effect implying: Job's loss proves he 'oppressed the poor' (v. 19). It is an accusation without evidence."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "琐法的指控有根据吗？",
+        "en": "Is there a basis for Zophar's accusation?"
+      },
+      "answer": {
+        "zh": "没有。在第 1 章叙述者与神都称约伯「完全正直」，31 章约伯还会详述自己对穷人的善待。琐法的指控是从「失去」推出「必有罪」，是全书所批评的推理方式。",
+        "en": "No. In chapter 1 the narrator and God call Job blameless, and in chapter 31 Job details his kindness to the poor. Zophar infers 'must be guilty' from 'loss', the very reasoning the book criticizes."
+      },
+      "relatedVerses": [
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "12–16 节的比喻是什么？",
+        "en": "What is the imagery in vv. 12–16?"
+      },
+      "answer": {
+        "zh": "恶人口内以恶为甘甜，但肚里却化为毒。这是一个关于不义之财的形象：起初甘美，后来使人中毒。这样的观察在箴言中也出现（如箴言 20:17，凭记忆，需核对）。这是智慧文学常见的警告，但被琐法用在约伯身上，就失去了对象。",
+        "en": "The wicked finds evil sweet in the mouth but it turns to poison within. It pictures ill-gotten gain: sweet at first, then poisonous. Proverbs has similar observations (e.g., Proverbs 20:17; from memory; to be checked). A common wisdom warning, but applied by Zophar to Job it loses its target."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "26–28 节的审判是什么？",
+        "en": "What is the judgment in vv. 26–28?"
+      },
+      "answer": {
+        "zh": "26 节「人所不吹的火要把他烧灭」，27 节「天要显明他的罪孽」，描写了神亲自的审判。这些话听起来严厉，但琐法并没有指出任何具体的证据，而是用「必然」来断言。读者要注意区分「一般性的警告」与「对某人的断言」。",
+        "en": "Verse 26, a fire not blown will consume him, and verse 27, heaven will reveal his guilt, depict God's own judgment. Though severe, Zophar cites no specific evidence and asserts by 'inevitability'. Distinguish 'general warning' from 'verdict on a person'."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么约伯记要记录这些发言？",
+        "en": "Why does the book record these speeches?"
+      },
+      "answer": {
+        "zh": "朋友的发言不是为了给读者答案，而是为了展示一种「常见的答案」，并让读者看到它的不足。这提醒我们：圣经里的某些话是被呈现出来被检验的，而不是被推荐的。",
+        "en": "The friends' speeches are not meant to give readers answers but to display a 'common answer' and show its inadequacy. Some words in Scripture are presented to be tested, not recommended."
+      },
+      "relatedVerses": [
+        29
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "恶人夸胜是暂时的",
+        "en": "The Triumph of the Wicked Is Brief"
+      },
+      "note": {
+        "zh": "琐法的核心论点。",
+        "en": "Zophar's core argument."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "口中甘甜肚里成毒",
+        "en": "Sweet in the Mouth, Poison Within"
+      },
+      "note": {
+        "zh": "不义之财的形象。",
+        "en": "Image of ill-gotten gain."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "欺压穷人",
+        "en": "Crushed the Poor"
+      },
+      "note": {
+        "zh": "没有根据的指控。",
+        "en": "An unfounded charge."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28
+      ],
+      "title": {
+        "zh": "天要显明他的罪孽",
+        "en": "Heaven Will Reveal His Guilt"
+      },
+      "note": {
+        "zh": "断言式的审判。",
+        "en": "A pronouncement of judgment."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "急躁",
+      "note": {
+        "zh": "原文 sarappay，「纷扰的思想」。",
+        "en": "Hebrew sarappay, 'disquieting thoughts'."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "转眼之间",
+      "note": {
+        "zh": "原文 adei raga。",
+        "en": "Hebrew adei raga."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "粪",
+      "note": {
+        "zh": "强调其毫无价值。",
+        "en": "Stresses worthlessness."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "虺蛇",
+      "note": {
+        "zh": "原文 pethen。",
+        "en": "Hebrew pethen."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "分",
+      "note": {
+        "zh": "原文 chelek。",
+        "en": "Hebrew chelek."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一般性的警告不是对某个人的判决。对受苦者说「你必有罪」，不但没有证据，也越过了神。",
+    "en": "A general warning is not a verdict on a person. Telling a sufferer 'you must have sinned' lacks evidence and oversteps God."
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "bookId": "job",
+  "chapter": 16,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 16 章：在天有我的见证",
+    "en": "Job 16: My Witness Is in Heaven"
+  },
+  "subtitle": {
+    "zh": "现今，在天有我的见证，在上有我的中保。",
+    "en": "Even now my witness is in heaven, and my advocate is on high."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "约伯说：这样的话我听了许多，你们安慰人，反叫人愁烦（1–3）。我若处在你们的境遇，我也能说那样的话，但我必用口坚固你们（4–5）。但现在神使我困倦，抓住我，主发怒撕裂我，向我切齿（7–9）。人向我开口，打我的脸（10）。神把我交给恶人，折断我，如同勇士向我直闯（11–14）。我缝麻布在皮肤上，脸因哭泣发紫，我的手中却无强暴，祈祷也是清洁（15–17）。地啊，不要遮盖我的血（18）。现今在天有我的见证，在上有我的中保（19）。我的朋友讥诮我，我却向神眼泪汪汪；愿人得与神辩白，如同人与朋友辩白（20–21）。",
+    "en": "Job says: I have heard many such things; miserable comforters are you all (1–3). If you were in my place I could speak as you do, but I would strengthen you with my mouth (4–5). But now God has worn me out, seized me; his wrath tears me and he gnashes his teeth at me (7–9). They open their mouths against me and strike my cheek (10). God gives me up to the ungodly and breaks me, charging like a warrior (11–14). I have sewn sackcloth on my skin, my face is red with weeping, yet there is no violence in my hands and my prayer is pure (15–17). O earth, do not cover my blood (18). Even now my witness is in heaven and my advocate on high (19). My friends scorn me but my eyes pour out tears to God; that he would argue for a man with God as a man with his neighbor (20–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「愁烦的安慰者」是什么意思？",
+        "en": "What does 'miserable comforters' mean?"
+      },
+      "answer": {
+        "zh": "2 节约伯说朋友是「叫人愁烦的安慰者」。他们本来来安慰，却用论断加重了痛苦。4–5 节他说，若处境对调，他会用口坚固他们，而不是责备。这对读者是一个提醒：安慰的标准是对方是否被安慰，而不是自己是否说得有理。",
+        "en": "In verse 2 Job calls the friends miserable comforters: they came to comfort but added pain by judging. In verses 4–5 he says if roles were reversed he would strengthen them rather than rebuke. The measure of comfort is whether the other is comforted, not whether one speaks correctly."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "约伯为什么说神像敌人？",
+        "en": "Why does Job speak of God as an enemy?"
+      },
+      "answer": {
+        "zh": "7–14 节他用战争与野兽的意象：神抓住、撕裂、切齿、折断、直闯。这是约伯在痛苦中对神的感受，不是对神的准确描述。全书结尾，神并没有就此惩罚他，说明这种诚实的表达可以被接纳；但神也没有认同这些描述，反而在 38 章以另一种方式回应。",
+        "en": "In verses 7–14 he uses war and beast imagery: God seizes, tears, gnashes, breaks, charges. It is Job's feeling in pain, not an accurate description of God. At the end God does not punish him for it, showing such honest expression can be received; yet God does not endorse the descriptions but responds differently in chapter 38."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「在天有我的见证」是谁？",
+        "en": "Who is 'my witness in heaven'?"
+      },
+      "answer": {
+        "zh": "19 节约伯说在天有他的见证与中保。这里的人物没有明说，可能是神自己（他向神上诉，反对神），也可能是某个设想的仲裁者。这与 9:33「没有中保」形成对比：那里他说没有，这里他却说有。基督教传统常联想到基督（约翰一书 2:1），但那是读者的联想，不是约伯所知。",
+        "en": "In verse 19 Job says he has a witness and advocate in heaven. The figure is unspecified: possibly God himself (appealing from God to God) or an imagined arbiter. It contrasts with 9:33 where he said there is none. Christian tradition often thinks of Christ (1 John 2:1), but that is the reader's association, not Job's knowledge."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "18 节「不要遮盖我的血」是什么意思？",
+        "en": "What does 'do not cover my blood' mean?"
+      },
+      "answer": {
+        "zh": "18 节与创世记 4:10 的亚伯之血呼求相呼应：流出的血若被地遮盖，就无人申冤。约伯把自己看作被不公杀害的人，求不要被忘记。这表明他把自己的案件看得极重，也表明他对「公义必被听见」的信念。",
+        "en": "Verse 18 echoes Abel's blood crying out (Genesis 4:10): if blood is covered by earth no one will avenge. Job sees himself as unjustly killed and asks not to be forgotten. It shows how seriously he takes his case and his belief that justice must be heard."
+      },
+      "relatedVerses": [
+        18
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么约伯强调「手中无强暴」？",
+        "en": "Why does Job stress 'no violence in my hands'?"
+      },
+      "answer": {
+        "zh": "17 节他说手中没有强暴，祈祷是清洁。这是对自己无罪的再次声明，但不应被读为自义的宣告：他的重点是，自己的苦难没有与某个具体的罪对应。后来神也承认他是「完全正直」（1:8，2:3）。",
+        "en": "In verse 17 he says no violence in his hands and his prayer is pure. It is another declaration of innocence, not necessarily self-righteousness: his point is that his suffering does not correspond to a specific sin. God also affirms him as blameless (1:8; 2:3)."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "愁烦的安慰者",
+        "en": "Miserable Comforters"
+      },
+      "note": {
+        "zh": "安慰的失败。",
+        "en": "A failure of comfort."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "撕裂与折断",
+        "en": "Torn and Broken"
+      },
+      "note": {
+        "zh": "痛苦中对神的感受。",
+        "en": "Feelings about God in pain."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "不要遮盖我的血",
+        "en": "Do Not Cover My Blood"
+      },
+      "note": {
+        "zh": "求申冤。",
+        "en": "A plea for justice."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "在天有我的见证",
+        "en": "My Witness in Heaven"
+      },
+      "note": {
+        "zh": "一线盼望。",
+        "en": "A glimmer of hope."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "愁烦",
+      "note": {
+        "zh": "原文 amal，「劳苦」。",
+        "en": "Hebrew amal, 'trouble'."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "麻布",
+      "note": {
+        "zh": "哀悼的衣服。",
+        "en": "Mourning garment."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "血",
+      "note": {
+        "zh": "对照创世记 4:10。",
+        "en": "Compare Genesis 4:10."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "见证",
+      "note": {
+        "zh": "原文 ed。",
+        "en": "Hebrew ed."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "辩白",
+      "note": {
+        "zh": "原文 yakach。",
+        "en": "Hebrew yakach."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "安慰的标准是对方是否被安慰。有时最好的话是「我在这里」，而不是「我明白原因」。",
+    "en": "The measure of comfort is whether the other is comforted. Sometimes the best words are 'I am here', not 'I understand why'."
+  }
+}

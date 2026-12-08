@@ -1,0 +1,250 @@
+{
+  "bookId": "job",
+  "chapter": 18,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 18 章：比勒达的第二次发言",
+    "en": "Job 18: Bildad's Second Speech"
+  },
+  "subtitle": {
+    "zh": "恶人的亮光必要熄灭；他的火焰必不照耀。",
+    "en": "Indeed, the lamp of the wicked is extinguished; the flame of his fire does not glow."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "比勒达回答：你寻索言语要到几时？我们为何算为畜生？（1–3）。你这恼怒将自己撕裂的，难道大地为你见弃吗？（4）。恶人的亮光必要熄灭，帐棚中的亮光变为黑暗（5–6）。他被自己的脚陷入网中，圈套必抓住他（7–10）。四面的惊吓追赶他，他的力量因饥饿衰败（11–12）。他要从所倚靠的帐棚被拔出，带到惊吓的王那里（14）。他的根本枯干，记念在地上灭亡，无子无孙（16–19）。不义之人的住处总是这样，此乃不认识神之人的地步（21）。",
+    "en": "Bildad answers: how long will you hunt for words? Why are we regarded as cattle (1–3)? You who tear yourself in anger, is the earth to be forsaken for you (4)? The lamp of the wicked is put out and the light in his tent is dark (5–6). His own feet cast him into a net; a snare seizes his heel (7–10). Terrors frighten him and his strength is famished (11–12). He is torn from his tent and marched to the king of terrors (14). His roots dry up, his memory perishes from the earth, he has no offspring or descendants (16–19). Such are the dwellings of the unrighteous, the place of one who does not know God (21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "比勒达在这一章里做了什么？",
+        "en": "What does Bildad do in this chapter?"
+      },
+      "answer": {
+        "zh": "他用了一连串的意象——熄灭的灯、网罗、饥饿、死亡的长子——描述恶人的结局。他没有直接说「你是恶人」，但整段话都在向约伯暗示：你的遭遇与这些很像。这是一种间接指控。",
+        "en": "He uses a series of images: extinguished lamp, nets, hunger, death's firstborn, to describe the wicked's end. He never says 'you are wicked' but the whole speech implies: what happens to you resembles these. It is indirect accusation."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「死亡的长子」和「惊吓的王」是什么？",
+        "en": "What are 'death's firstborn' and 'king of terrors'?"
+      },
+      "answer": {
+        "zh": "13 节的「死亡的长子」可能指一种致命的疾病，14 节的「惊吓的王」是对死亡的人格化称呼（凭记忆，需核对）。这些源自古代近东的死亡意象，是诗歌语言，不是教义陈述。",
+        "en": "'Death's firstborn' in verse 13 may be a deadly disease, and 'king of terrors' in verse 14 is a personification of death (from memory; to be checked). These derive from ancient Near Eastern death imagery and are poetic, not doctrinal statements."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "19 节「无子无孙」对约伯意味着什么？",
+        "en": "What does 'no offspring' mean to Job?"
+      },
+      "answer": {
+        "zh": "19 节说恶人必无子无孙，这对已经失去所有儿女的约伯，是极其残忍的话。比勒达在第 8 章已经暗示过（8:4）。读者应该看到：在不顾对方处境时，即使「一般真理」也会成为刀子。",
+        "en": "Verse 19 says the wicked have no offspring, cruel for Job who has lost all his children. Bildad hinted at it in chapter 8 (8:4). A 'general truth' becomes a knife when regardless of the hearer's situation."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "比勒达的报应神学有什么问题？",
+        "en": "What is wrong with Bildad's retribution theology?"
+      },
+      "answer": {
+        "zh": "他说的每一个「恶人的结局」在圣经其他地方也有类似的话，如箴言与诗篇。问题在于：他把「一般规律」当作「必然定律」，并用它来推论眼前的人。约伯记整本书就是对这种推论的反驳。",
+        "en": "Every 'fate of the wicked' he lists has parallels in Proverbs and Psalms. The problem is turning 'general pattern' into 'inevitable law' and inferring about the person before him. The entire book is a rebuttal of that inference."
+      },
+      "relatedVerses": [
+        5,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么比勒达觉得被冒犯？",
+        "en": "Why is Bildad offended?"
+      },
+      "answer": {
+        "zh": "3 节「我们为何算为畜生」，说明约伯的讽刺（12:2）刺痛了他们。他们的反应更多是自尊受伤，而不是关心约伯。读者可以看到：当对话变成争辩，同理心往往先消失。",
+        "en": "Verse 3, why are we regarded as cattle, shows Job's sarcasm (12:2) stung them. Their reaction is injured pride more than concern for Job. When dialogue becomes debate, empathy is first to go."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "我们为何算为畜生",
+        "en": "Why Are We Regarded as Cattle"
+      },
+      "note": {
+        "zh": "自尊受伤。",
+        "en": "Wounded pride."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "恶人的亮光熄灭",
+        "en": "The Lamp Goes Out"
+      },
+      "note": {
+        "zh": "报应的意象。",
+        "en": "Retribution imagery."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "惊吓的王",
+        "en": "King of Terrors"
+      },
+      "note": {
+        "zh": "死亡的人格化。",
+        "en": "Death personified."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "无子无孙",
+        "en": "No Offspring"
+      },
+      "note": {
+        "zh": "对约伯最残忍的一句。",
+        "en": "Cruelest line for Job."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "寻索",
+      "note": {
+        "zh": "原文 qinzey。",
+        "en": "Hebrew qinzey."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "灯",
+      "note": {
+        "zh": "象征生命与家业。",
+        "en": "Symbol of life and household."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "长子",
+      "note": {
+        "zh": "原文 bekor，形容最强的。",
+        "en": "Hebrew bekor, 'the strongest'."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "惊吓的王",
+      "note": {
+        "zh": "指死亡。",
+        "en": "Refers to death."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "不认识神",
+      "note": {
+        "zh": "原文 lo yada el。",
+        "en": "Hebrew lo yada el."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当对话变成争辩，同理心常最先消失。能先听，就是对受苦者最实际的尊重。",
+    "en": "In debate empathy is the first thing lost. Listening first is the most practical respect for the suffering."
+  }
+}

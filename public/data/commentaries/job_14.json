@@ -1,0 +1,247 @@
+{
+  "bookId": "job",
+  "chapter": 14,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 14 章：人的日子与树",
+    "en": "Job 14: A Man and a Tree"
+  },
+  "subtitle": {
+    "zh": "人若死了岂能再活呢？我只要在我一切争战的日子，等我被释放的时候来到。",
+    "en": "When a man dies, will he live again? All the days of my hard service I will wait, until my renewal comes."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "约伯说：人为妇人所生，日子短少，多有患难；出来如花，又被割下，飞去如影（1–2）。人的日子既然限定，求你转眼不看他，使他得歇息（5–6）。树若被砍下，还可指望发芽；但人死亡而消灭（7–10）。人躺下不再起来，等到天没有了仍不得复醒（12）。惟愿你把我藏在阴间，等你的忿怒过去；人若死了岂能再活呢？我只要等我被释放的时候来到（13–14）。你呼叫，我便回答（15）。但如今你数点我的脚步（16）。山崩变为无有，水流消磨石头，你也消灭人的指望（18–19）。他儿子得尊荣，他也不知道；但知身上疼痛，心中悲哀（21–22）。",
+    "en": "Job says: man born of woman is short of days and full of trouble; he comes up like a flower and withers, flees like a shadow (1–2). His days are determined; look away from him that he may rest (5–6). There is hope for a tree: if cut down it sprouts again; but man dies and is laid low (7–10). Man lies down and does not rise until the heavens are no more (12). Oh that you would hide me in Sheol until your wrath passes; if a man dies, will he live again? I will wait until my renewal comes (13–14). You will call and I will answer (15). But now you number my steps (16). Mountains fall, water wears away stones, and you destroy man's hope (18–19). His sons come to honor and he does not know it; he feels only the pain of his body and mourns (21–22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章是在说复活吗？",
+        "en": "Is this chapter about resurrection?"
+      },
+      "answer": {
+        "zh": "14 节「人若死了岂能再活呢？」是一个问题，不是一个宣告。上下文中他刚说人死了就不再起来（12 节）。14 节的后半「等我被释放的时候来到」，被一些人读为对来生的盼望，被另一些人读为对短暂安息的期望。读者宜把它看成一个瞬间的、试探性的盼望，不要当作一个完整的复活教义。",
+        "en": "Verse 14, if a man dies will he live again?, is a question, not an assertion. Just before, he says man lies down and does not rise (v. 12). The second half, until my renewal comes, is read by some as hope of afterlife, by others as hope for a temporary respite. Take it as a fleeting, tentative hope, not a full doctrine of resurrection."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "树的比喻是什么意思？",
+        "en": "What does the tree image mean?"
+      },
+      "answer": {
+        "zh": "7–9 节树被砍下仍可发芽，而人死后就消灭了。约伯用这个对比表达人的脆弱：连树都比人有指望。这是痛苦中的绝望式观察，也隐含对更好可能的向往。",
+        "en": "In verses 7–9 a cut tree can sprout again while man dies and is gone. Job contrasts them to express human fragility: even a tree has more hope than man. It is a despairing observation in pain, with an implied longing for something better."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「求你转眼不看他」是什么意思？",
+        "en": "What does 'look away from him' mean?"
+      },
+      "answer": {
+        "zh": "6 节约伯求神转眼不看人，使他得歇息。这是一种反向的祷告：不是求神看顾，而是求神暂时不要盯着他。在苦难中，神的注视可能被感觉为压迫而不是照顾。这是诚实的表达，也与 7:17–19 相呼应。",
+        "en": "In verse 6 Job asks God to look away so man may rest. It is a reversed prayer: not for God's care but for God to stop fixing his gaze. In suffering God's attention can feel like pressure, not care. It is honest and echoes 7:17–19."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "4 节「谁能使洁净之物出于污秽之中」是什么意思？",
+        "en": "What does verse 4 mean?"
+      },
+      "answer": {
+        "zh": "4 节说洁净不能从污秽中出来，指人性的普遍软弱。有人读为原罪的暗示，有人读为对人的有限性的一般陈述。这里的重点是约伯说明：人的本性既然如此，神何必对他如此严格？",
+        "en": "Verse 4 says clean cannot come from unclean, pointing to universal human frailty. Some read it as hinting at original sin, others as a general statement of finitude. Job's point: given human nature, why is God so strict?"
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "21–22 节的结尾有什么意味？",
+        "en": "What does the ending of vv. 21–22 suggest?"
+      },
+      "answer": {
+        "zh": "21–22 节说死人不知道儿子的尊荣或卑微，只觉身上疼痛、心中悲哀。这是旧约对阴间状态的朴素描写，也流露出约伯对孩子的牵挂（他的儿女已死）。这一章以沉重的哀伤结束，没有盼望的解答。",
+        "en": "Verses 21–22 say the dead do not know their sons' honor or disgrace, feeling only pain and grief. It is the Old Testament's plain portrayal of Sheol and shows Job's concern for children (his own have died). The chapter ends in heavy grief without a hopeful resolution."
+      },
+      "relatedVerses": [
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "如花被割下",
+        "en": "Like a Flower Cut Down"
+      },
+      "note": {
+        "zh": "人生的短暂。",
+        "en": "Life's brevity."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "树还有指望",
+        "en": "There Is Hope for a Tree"
+      },
+      "note": {
+        "zh": "对比人的境况。",
+        "en": "A contrast with man's lot."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "人死了岂能再活？",
+        "en": "If a Man Dies, Will He Live?"
+      },
+      "note": {
+        "zh": "试探性的盼望。",
+        "en": "A tentative hope."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19
+      ],
+      "title": {
+        "zh": "山崩与水磨石",
+        "en": "Mountains Fall"
+      },
+      "note": {
+        "zh": "盼望被消磨。",
+        "en": "Hope worn away."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "花",
+      "note": {
+        "zh": "原文 tsits。",
+        "en": "Hebrew tsits."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "指望",
+      "note": {
+        "zh": "原文 tiqvah。",
+        "en": "Hebrew tiqvah."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "阴间",
+      "note": {
+        "zh": "原文 sheol。",
+        "en": "Hebrew sheol."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "被释放",
+      "note": {
+        "zh": "原文 chaliphah，「更换」「接替」（凭记忆，需核对）。",
+        "en": "Hebrew chaliphah, 'change' (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "数点",
+      "note": {
+        "zh": "原文 saphar。",
+        "en": "Hebrew saphar."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "诚实的盼望可以是微弱、试探性的。圣经容许在黑暗中只有一个问句的信仰。",
+    "en": "Honest hope may be faint and tentative. Scripture allows faith that holds only a question in the dark."
+  }
+}
