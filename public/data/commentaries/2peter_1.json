@@ -1,0 +1,251 @@
+{
+  "bookId": "2peter",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "彼得后书 第 1 章：神的神能与信心的长进",
+    "en": "2 Peter 1: Divine Power and Growth in Faith"
+  },
+  "subtitle": {
+    "zh": "神的神能已将一切关乎生命和虔敬的事赐给我们，皆因我们认识那用自己荣耀和美德召我们的主。",
+    "en": "His divine power has given us everything we need for life and godliness through the knowledge of Him who called us by His own glory and excellence."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "彼得向同得宝贵信心的人问安（1–2）。神的神能已赐下一切所需，并有宝贵应许，使人得与神的性情有分（3–4）。因此要殷勤，在信心上加添德行、知识、节制、忍耐、虔敬、爱弟兄、爱众人（5–7），使人不闲懒不结果子（8–11）。彼得知道自己将离世，要提醒他们（12–15）。他曾亲眼见基督的威荣，亲耳听见圣山上的声音（16–18），先知的话更确（19–21）。",
+    "en": "Peter greets those who share a precious faith (1–2). God's divine power has given all that is needed and great promises, so that believers share in the divine nature (3–4). Add to faith virtue, knowledge, self-control, perseverance, godliness, brotherly love and love (5–7), so as not to be unfruitful (8–11). Peter knows his departure is near and will remind them (12–15). He was an eyewitness of Christ's majesty on the holy mountain (16–18), and the prophetic word is made more certain (19–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "4 节「得与神的性情有分」是说人会变成神吗？",
+        "en": "Does 'partakers of the divine nature' (v. 4) mean people become God?"
+      },
+      "answer": {
+        "zh": "不是。多数解释认为这指在品格与生命上与神相连、被更新，而不是取得神的本体或身份。创造者与受造者的区别始终存在。后世教会对这词有不同的表述，各传统的强调略有差异。",
+        "en": "No. Most readings take it as sharing in God's life and character through renewal, not becoming God in essence. The Creator–creature distinction remains. Church traditions have expressed this phrase with different emphases."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "5–7 节的「加上」是靠人的努力赚取救恩吗？",
+        "en": "Do the 'add' steps in vv. 5–7 mean earning salvation by effort?"
+      },
+      "answer": {
+        "zh": "不是。这段的前提是 3–4 节：一切已由神的能力赐下。「加上」是对已得恩典的回应与成长，信心是起点。10 节说「使所蒙的恩召坚定」，是确认而不是赚取。",
+        "en": "No. The premise is vv. 3–4: everything is already given by God's power. 'Add' describes responding to and growing in grace, with faith as the start. Verse 10 speaks of confirming the calling, not earning it."
+      },
+      "relatedVerses": [
+        3,
+        5,
+        6,
+        7,
+        10
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这些品德为什么是这个次序？",
+        "en": "Why this particular sequence of qualities?"
+      },
+      "answer": {
+        "zh": "这类「链条」在当时的文献中常见，是一种修辞手法。次序不必当作严格的先后阶梯，重点是信心不是孤立的，必然带出生活的果子，并以爱为终点。",
+        "en": "Such chains were a common rhetorical device. The order need not be a strict ladder; the point is that faith is never isolated but yields a life of fruit, ending in love."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "16–18 节说的是哪件事？",
+        "en": "Which event do vv. 16–18 recall?"
+      },
+      "answer": {
+        "zh": "这是指耶稣在山上变像的经历，彼得是在场的见证人（对照福音书，凭记忆，需核对：太 17 章）。他强调所传的不是巧编的故事，而是亲眼所见、亲耳所闻。",
+        "en": "This recalls Jesus' transfiguration on the mountain, where Peter was present (compare the Gospels; from memory, to be checked: Matt 17). He stresses what he taught was not cleverly devised stories but seen and heard."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "20 节「没有可随私意解说的」是禁止个人读经吗？",
+        "en": "Does v. 20 forbid personal Bible reading?"
+      },
+      "answer": {
+        "zh": "这节的解释有分歧：有人认为是说预言并非出于先知自己的见解（对照 21 节），有人认为是说解经不应随己意。无论采哪种读法，上下文的重点是经文的来源在神，而不是限制信徒阅读。",
+        "en": "Interpreters differ: some think it says prophecy did not originate from the prophet's own view (compare v. 21); others that interpretation should not be arbitrary. Either way the context stresses Scripture's divine origin, not restricting believers from reading."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "一切所需已经赐下",
+        "en": "Everything Needed Is Given"
+      },
+      "note": {
+        "zh": "彼得的起点是神已作成的事，不是人必须先做到什么。生命与虔敬都源于认识那召我们的主。",
+        "en": "Peter starts with what God has done, not what people must achieve. Life and godliness flow from knowing the One who called us."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "信心要结出果子",
+        "en": "Faith Must Bear Fruit"
+      },
+      "note": {
+        "zh": "信心不是停在口头，要有品德、知识与爱的长进。爱是整串品德的归宿。",
+        "en": "Faith is not left at words; it grows in character, knowledge and love. Love is where the whole chain arrives."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "不看顾的危险",
+        "en": "The Danger of Neglect"
+      },
+      "note": {
+        "zh": "缺少这些品德，就像只顾眼前、忘记已蒙洁净。这里是劝勉，不是定罪软弱的人。",
+        "en": "Lacking these qualities is like seeing only what is near and forgetting being cleansed. This is exhortation, not condemnation of the weak."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "亲眼所见的见证",
+        "en": "An Eyewitness Testimony"
+      },
+      "note": {
+        "zh": "彼得把信仰建立在历史事件的见证上，并指向先知话语如灯照在暗处，直到天亮。",
+        "en": "Peter grounds faith in witnessed events and points to the prophetic word as a lamp in a dark place until the day dawns."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "同得",
+      "note": {
+        "zh": "「同得」暗示这信心不是特殊阶层的专利，使徒与普通信徒所得一样宝贵。",
+        "en": "'Received' suggests this faith is no elite privilege; apostle and ordinary believer share an equally precious faith."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "性情有分",
+      "note": {
+        "zh": "指与神生命相连并被更新，不是成为神。",
+        "en": "Sharing in God's life and being renewed, not becoming God."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "殷勤",
+      "note": {
+        "zh": "是认真努力的态度，但根基仍是前面所赐的恩典。",
+        "en": "An earnest effort, resting on the grace already given."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "帐棚",
+      "note": {
+        "zh": "彼得把身体比作暂住的帐棚，知道离世的日子近了。",
+        "en": "Peter calls the body a tent, aware that his departure is near."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "晨星",
+      "note": {
+        "zh": "指天亮前的星，象征盼望的曙光；详细所指有不同解释。",
+        "en": "The star before dawn, a symbol of hope's daybreak; its precise reference is read in different ways."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "信仰不是一次决定后就搁置，而是在神已赐下的恩典里一步步长进。若你觉得自己进展缓慢，不必自责，从下一个小小的诚实与爱开始。若你正陷于严重的低落或绝望，请同时寻求可信任的亲友、牧者或专业人士的帮助。",
+    "en": "Faith is not a decision shelved, but step-by-step growth within the grace already given. If your progress feels slow, do not condemn yourself; begin with the next small act of honesty and love. If you are in deep despair, please also seek help from trusted friends, a pastor or a professional."
+  }
+}

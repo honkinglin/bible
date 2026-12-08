@@ -1,0 +1,244 @@
+{
+  "bookId": "jude",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "犹大书 第 1 章：为真道竭力争辩",
+    "en": "Jude 1: Contending for the Faith"
+  },
+  "subtitle": {
+    "zh": "那能保守你们不失脚、叫你们无瑕无疵、欢欢喜喜站在他荣耀之前的",
+    "en": "Now to Him who is able to keep you from stumbling and to present you unblemished in His glorious presence, with great joy"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "犹大是雅各的弟兄，向蒙召的人问安（1–2）。他本想写救恩，却不得不劝他们为真道竭力争辩，因有人偷着进来，将恩变作放纵（3–4）。他举出以色列不信的人、不守本位的天使、所多玛的例子（5–7），指出这些人的行为（8–13），并引以诺的预言（14–16）。他劝信徒记念使徒的话，在真道上造就自己、祷告、保守在神的爱中，怜悯怀疑的人（17–23），并以颂赞作结（24–25）。",
+    "en": "Jude, brother of James, greets the called (1–2). He meant to write about salvation but urges them to contend for the faith, since certain people slipped in and turned grace into license (3–4). He cites unbelieving Israel, angels, and Sodom (5–7), describes the intruders (8–13), and quotes Enoch (14–16). He urges remembering the apostles, building up faith, praying, keeping in God's love and showing mercy to doubters (17–23), ending with a doxology (24–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "3 节「竭力争辩」是要人好斗吗？",
+        "en": "Does 'contend earnestly' (v. 3) mean being combative?"
+      },
+      "answer": {
+        "zh": "原文是「竭力奋斗」，指全力守护信仰核心，而不是争论一切分歧。22–23 节的态度是怜悯与谨慎，说明争辩与慈爱并不冲突。",
+        "en": "The verb means striving hard to guard the core of the faith, not arguing over every disagreement. Verses 22–23 call for mercy and care, showing contending and love do not conflict."
+      },
+      "relatedVerses": [
+        3,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "7 节的所多玛是不是针对某类人？",
+        "en": "Is the Sodom reference in v. 7 aimed at any group?"
+      },
+      "answer": {
+        "zh": "不是。经文把所多玛当作放纵与不法的警戒。「逆性的情欲」一语的含义也有不同解释（可指与天使的越界等）。这节不能作为敌视或歧视现代任何群体的依据。",
+        "en": "No. Sodom serves as a warning of license and lawlessness. The phrase 'unnatural desire' is read differently (e.g., crossing boundaries with angels). The verse is not a basis for hostility or discrimination against any modern group."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "9 节米迦勒与魔鬼争辩摩西尸首的故事出自哪里？",
+        "en": "Where does the story of Michael and the body of Moses (v. 9) come from?"
+      },
+      "answer": {
+        "zh": "旧约没有这个记载。有人认为来自古代的外典传说（凭记忆，需核对），犹大可能引用当时流传的传统来说明一个观点：连天使长也不擅自责骂。引用并不等于认定该书整体为圣经。",
+        "en": "The Old Testament does not record it. Some think it comes from an ancient extra-biblical tradition (from memory; to be checked); Jude may use a circulating tradition to make a point. Quoting does not make the source Scripture as a whole."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "14–15 节引用以诺，是引用《以诺一书》吗？",
+        "en": "Do vv. 14–15 quote 1 Enoch?"
+      },
+      "answer": {
+        "zh": "多数学者认为与《以诺一书》的文字相近（凭记忆，需核对）。教会对这书的地位有不同看法，大多数传统不把它列入正典。犹大是借用其中的话作印证，而不是为全书背书。",
+        "en": "Most scholars see close parallels with 1 Enoch (from memory; to be checked). Traditions differ on its status and most do not include it in the canon. Jude uses a saying as corroboration, not as an endorsement of the whole book."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "22–23 节为什么对不同人有不同的态度？",
+        "en": "Why different approaches to different people in vv. 22–23?"
+      },
+      "answer": {
+        "zh": "人的处境不同：有的怀疑，有的陷得很深，有的需要谨慎。不同的抄本在这里分成两类或三类，所以翻译有差异。重点是用智慧与怜悯，对人要救，对污秽要远离，而不是定罪每一个挣扎的人。",
+        "en": "People's situations differ: some doubt, some are deeply entangled, some need caution. Manuscripts divide into two or three groups here, so translations vary. The point is wisdom and mercy: rescue people, hate the stain, not condemn every struggler."
+      },
+      "relatedVerses": [
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "偷着进来的人",
+        "en": "Those Who Slipped In"
+      },
+      "note": {
+        "zh": "危险常从内部来：把恩典变成放纵，实际上等于不认主。",
+        "en": "Danger often arrives from within: turning grace into license amounts to denying the Lord."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "三个历史警戒",
+        "en": "Three Historical Warnings"
+      },
+      "note": {
+        "zh": "以色列的不信、天使的越位、所多玛的败坏，说明蒙恩的身份不能当作放纵的理由。",
+        "en": "Israel's unbelief, angels leaving their place and Sodom's corruption show privilege is no excuse for license."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        20,
+        21
+      ],
+      "title": {
+        "zh": "在爱中保守自己",
+        "en": "Keep Yourselves in God's Love"
+      },
+      "note": {
+        "zh": "要在真道上造就自己、在圣灵里祷告、仰望主的怜悯，这是对抗败坏的积极回应。",
+        "en": "Build yourselves up, pray in the Spirit, and look to the Lord's mercy: a positive response to corruption."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25
+      ],
+      "title": {
+        "zh": "能保守的神",
+        "en": "The God Who Keeps"
+      },
+      "note": {
+        "zh": "结尾的颂赞指出，保守信徒到底的不是人的努力，而是神。",
+        "en": "The closing doxology points to God, not human effort, as the one who keeps to the end."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "蒙爱",
+      "note": {
+        "zh": "犹大先说明读者的身份：被召、蒙爱、被保守，然后才有劝勉。",
+        "en": "Jude first states the readers' identity: called, loved, kept; only then the exhortation."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "一次交付",
+      "note": {
+        "zh": "指信仰核心已经完整交付，不需要新的补充，需要的是守护。",
+        "en": "The core of the faith was delivered in full; it needs guarding, not supplementing."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "爱席",
+      "note": {
+        "zh": "早期教会的共餐聚会（凭记忆，需核对），在此被滥用。",
+        "en": "Early church communal meals (from memory; to be checked), here abused."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "保守",
+      "note": {
+        "zh": "「保守自己」与 24 节「那能保守你们」相对，人的责任与神的恩典并存。",
+        "en": "'Keep yourselves' pairs with 'who is able to keep you' in v. 24: human responsibility and divine grace together."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "从火中抢出来",
+      "note": {
+        "zh": "带有取自旧约的画面（凭记忆，需核对：亚 3:2），形容紧急的救援。",
+        "en": "An image echoing the Old Testament (from memory, to be checked: Zech 3:2), picturing urgent rescue."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "信仰需要守护，但守护的方式是真理加怜悯。对怀疑的人要有耐心，对受害的人要有保护。若你曾受过教会或团体里的操控、虐待或剥削，那不是你的错；请向可信任的人、专业辅导或当地求助机构寻求帮助。",
+    "en": "Faith needs guarding, and the way is truth with mercy. Be patient with the doubting and protective of the harmed. If you have been controlled, abused or exploited in a church or group, it is not your fault; reach out to trusted people, professional counselors or local help agencies."
+  }
+}

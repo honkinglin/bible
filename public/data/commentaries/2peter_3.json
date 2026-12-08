@@ -1,0 +1,246 @@
+{
+  "bookId": "2peter",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "彼得后书 第 3 章：主的日子与耐心",
+    "en": "2 Peter 3: The Day of the Lord and God's Patience"
+  },
+  "subtitle": {
+    "zh": "其实不是耽延，乃是宽容你们，不愿有一人沉沦，乃愿人人都悔改",
+    "en": "but is patient with you, not wanting anyone to perish but everyone to come to repentance."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这是彼得的第二封提醒信（1–2）。末世必有讥诮的人问「主要降临的应许在哪里」（3–4），他们忘了神的话曾造天、用水审判世界（5–7）。主看一日如千年，所谓的耽延其实是宽容，愿人人悔改（8–9）。主的日子如贼来到，天地要被火销化（10–12）。信徒盼望新天新地，有义居在其中，要殷勤、无可指摘（13–14）。保罗的信有难明白之处，不可强解（15–16），要防备并在恩典与知识上长进（17–18）。",
+    "en": "This is Peter's second reminder letter (1–2). Scoffers will ask 'Where is the promise of his coming?' (3–4), forgetting that God's word created the heavens and judged the world by water (5–7). A day is like a thousand years to the Lord; apparent delay is patience, wanting all to repent (8–9). The day of the Lord comes like a thief; the heavens dissolve in fire (10–12). Believers hope for a new heaven and earth where righteousness dwells (13–14). Paul's letters contain hard things that must not be twisted (15–16); guard and grow in grace (17–18)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "8 节「一日如千年」是在计算末日的时间吗？",
+        "en": "Does 'a day is like a thousand years' (v. 8) calculate the time of the end?"
+      },
+      "answer": {
+        "zh": "不是。这句话相反地提醒人：神对时间的看法不同于人，不能以人的耐性衡量。经文没有给出任何日期，用它推算末日并不符合其意。",
+        "en": "No. It says the opposite: God's view of time differs from ours and cannot be measured by human patience. The text gives no date, and using it to calculate the end goes against its meaning."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "9 节说神「不愿有一人沉沦」，那为什么还有人沉沦？",
+        "en": "If God does not want anyone to perish (v. 9), why do some perish?"
+      },
+      "answer": {
+        "zh": "这是一个古老的神学问题，各传统回答不同：有人强调神的拣选与主权，有人强调人的自由回应。可以肯定的是，这里表达了神的心意是怜悯与耐心，而不是以审判为乐。",
+        "en": "An ancient question answered differently across traditions: some stress God's election and sovereignty, others human free response. What the verse clearly shows is God's heart of mercy and patience, not delight in judgment."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "10–12 节的「火」是说世界会被毁灭吗？",
+        "en": "Do the 'fire' verses (vv. 10–12) mean the world will be destroyed?"
+      },
+      "answer": {
+        "zh": "解释不一：有人认为是物质宇宙被彻底毁灭后重造，有人认为是被火炼净更新，而不是消灭。「销化」一词也可以有「被显明」之意，不同抄本在 10 节末的读法也有差异。这段不能用来给出时间表或指认某国某事。",
+        "en": "Readings differ: complete destruction followed by re-creation, or purification and renewal by fire. Manuscripts also vary at the end of v. 10. The passage gives no timetable and cannot be used to identify any nation or event."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「主的日子如贼来到」是要人恐惧吗？",
+        "en": "Does 'like a thief' mean people should live in fear?"
+      },
+      "answer": {
+        "zh": "重点是不可预测，不是叫人惊恐。彼得随即说：既然如此，就该圣洁敬虔、殷勤度日（11、14 节）。若你为末世焦虑，可与可信任的牧者或医疗人员谈谈。",
+        "en": "The point is unpredictability, not terror. Peter at once says: therefore live in holiness and diligence (vv. 11, 14). If anxiety about the end troubles you, talk with a trusted pastor or healthcare professional."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        14
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "15–16 节为什么说保罗的信「有些难明白」？",
+        "en": "Why does vv. 15–16 say Paul's letters are 'hard to understand'?"
+      },
+      "answer": {
+        "zh": "彼得诚实地承认有难处，并警告不要强解。这也把保罗的信与「别的经书」并列，表明当时已被看重。好的做法是谦卑读经、对照整体、向教会请教。",
+        "en": "Peter honestly admits difficulty and warns against twisting. By placing Paul's letters alongside 'the other Scriptures' it shows they were already valued. A good practice: read humbly, compare with the whole, and consult the church."
+      },
+      "relatedVerses": [
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "讥诮与怀疑",
+        "en": "Scoffing and Doubt"
+      },
+      "note": {
+        "zh": "「万物仍是一样」是常见的怀疑。彼得没有回避，而是回到神的话语与历史。",
+        "en": "'Everything continues as before' is a common doubt. Peter does not dodge it but returns to God's word and history."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "所谓耽延是宽容",
+        "en": "Delay Is Patience"
+      },
+      "note": {
+        "zh": "神的拖延不是软弱，而是给人悔改的机会。",
+        "en": "God's delay is not weakness but an opportunity for repentance."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "盼望带来圣洁",
+        "en": "Hope Shapes Holiness"
+      },
+      "note": {
+        "zh": "末世的教导不是满足好奇，而是塑造现在的生活。",
+        "en": "End-time teaching is not for curiosity but to shape present life."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "新天新地",
+        "en": "New Heavens and New Earth"
+      },
+      "note": {
+        "zh": "盼望的核心是「有义居在其中」的世界，而不只是旧世界的终结。",
+        "en": "The core hope is a world where righteousness dwells, not merely the end of the old."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "末世",
+      "note": {
+        "zh": "指基督来临到再来之间的整个时期，不是单指某一时刻。",
+        "en": "The whole period between Christ's first and second coming, not one moment."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "一日如千年",
+      "note": {
+        "zh": "引用诗篇的意象（凭记忆，需核对：诗 90:4），表明神的时间观不同。",
+        "en": "Echoes a Psalm image (from memory, to be checked: Ps 90:4), showing God's different view of time."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "宽容",
+      "note": {
+        "zh": "「宽容」强调耐心等待，是神怜悯的表现。",
+        "en": "'Patient' stresses long-suffering, an expression of mercy."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "新天新地",
+      "note": {
+        "zh": "也见于以赛亚书（凭记忆，需核对：赛 65:17）。",
+        "en": "Also in Isaiah (from memory, to be checked: Isa 65:17)."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "强解",
+      "note": {
+        "zh": "原意含扭曲、拷问之意，指对经文施加暴力。",
+        "en": "The word suggests twisting or torturing, doing violence to the text."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的耐心不是放任，而是给人悔改与成长的时间。与其推算日期，不如问：今天我可以怎样更诚实、更有爱地生活？对末世的焦虑不必独自承担，可与可信的人倾诉。",
+    "en": "God's patience is not permissiveness but time for repentance and growth. Rather than calculating dates, ask how to live more honestly and lovingly today. You need not carry end-time anxiety alone; talk with someone you trust."
+  }
+}
