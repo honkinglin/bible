@@ -1,0 +1,264 @@
+{
+  "bookId": "hebrews",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "希伯来书 第 1 章：比天使更尊贵的儿子",
+    "en": "Hebrews 1: The Son Superior to Angels"
+  },
+  "subtitle": {
+    "zh": "他是 神荣耀所发的光辉，是 神本体的真像，常用他权能的命令托住万有",
+    "en": "The Son is the radiance of God’s glory and the exact representation of His nature, upholding all things by His powerful word."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "神古时借先知多次多方晓谕列祖，如今在末世借着儿子晓谕我们（1–2）。儿子是神荣耀的光辉、本体的真像，托住万有，洗净人的罪，坐在高天至大者的右边（3）。他承受的名比天使更尊贵（4）。作者连续引用旧约：神从未对哪个天使说「你是我的儿子」，使者要拜他，天使是风与火焰，对子却说「神啊，你的宝座是永永远远的」（5–9）。创造天地的主长存，天地要像衣服渐渐旧了（10–12）。天使是服役的灵，奉差遣为将要承受救恩的人效力（13–14）。",
+    "en": "God spoke of old by the prophets in many ways, and in these last days by a Son (1–2). The Son is the radiance of God's glory and exact imprint of his nature, upholding all things, who made purification for sins and sat at the right hand of the Majesty (3). He has inherited a name more excellent than the angels (4). The author strings together Old Testament citations: God never said to an angel 'You are my Son', angels worship him, are winds and flames, while to the Son 'Your throne, O God, is forever' (5–9). The Lord who founded the earth remains while heavens wear out like a garment (10–12). Angels are ministering spirits sent to serve those who will inherit salvation (13–14)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么一开始就把儿子与天使比较？",
+        "en": "Why compare the Son with angels at the start?"
+      },
+      "answer": {
+        "zh": "在当时的犹太思想中，律法是借天使传的（2:2），天使地位很高。作者要说明基督比这一切中介都更大，所以他的话比旧的启示更当郑重对待。这不是贬低天使，而是强调基督的独特。",
+        "en": "In Jewish thought the law came through angels (2:2) and angels held high place. The author shows Christ greater than any mediator, so his word deserves more weight. It does not demean angels but stresses Christ's uniqueness."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "3 节说基督是什么？",
+        "en": "What does v. 3 say Christ is?"
+      },
+      "answer": {
+        "zh": "「荣耀的光辉」像光出于太阳，「本体的真像」像印在蜡上的印记，这两个比喻说明他既与神相通，又启示神。基督教历史上的神学讨论常回到这里。读者可以看到：作者描述的重点是关系与启示，而不是抽象的术语。",
+        "en": "'Radiance' is like light from the sun and 'exact imprint' like a seal in wax, showing he shares and reveals God. Christian theology repeatedly returns here. The author's focus is relationship and revelation more than abstract terms."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "8–9 节「神啊，你的宝座」是谁对谁说？",
+        "en": "Who speaks to whom in 'Your throne, O God' (vv. 8–9)?"
+      },
+      "answer": {
+        "zh": "这是引用诗篇 45 篇（凭记忆，需核对），原是对以色列王的颂歌。作者把它用在儿子身上。「神」是否直接称呼儿子，在翻译上有不同意见，读者可以并列了解。",
+        "en": "A quotation of Psalm 45 (from memory; to be checked), originally praising an Israelite king, applied here to the Son. Translators differ on whether 'God' addresses the Son directly; readers may hold both."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么大量引用旧约？",
+        "en": "Why so many Old Testament citations?"
+      },
+      "answer": {
+        "zh": "作者对象是熟悉旧约的人（凭记忆，需核对：多数学者认为是犹太背景的信徒），用他们尊重的经文来论证。这是旧约与基督关系的一种解释方法。引用方式反映当时的解经习惯，与今天的解经方法不同。",
+        "en": "The audience knew the Old Testament (from memory; to be checked: most scholars think Jewish-background believers) and the author uses texts they honored. This is one way of relating Old Testament to Christ, reflecting the exegetical habits of the time, different from today's methods."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "14 节说天使是什么？",
+        "en": "What does v. 14 say about angels?"
+      },
+      "answer": {
+        "zh": "他们是「服役的灵」，奉差遣为将要承受救恩的人效力。这不是教导人去向天使祷告，而是说天使服事信徒。读者不应借此建立关于天使的复杂推论。",
+        "en": "They are 'ministering spirits' sent to serve those who will inherit salvation. It does not teach praying to angels but that angels serve believers. Do not build complex theories about angels from it."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "神借儿子晓谕",
+        "en": "God Has Spoken by His Son"
+      },
+      "note": {
+        "zh": "古时借先知，末世借儿子。",
+        "en": "Formerly by prophets, now by a Son."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "荣耀的光辉",
+        "en": "The Radiance of Glory"
+      },
+      "note": {
+        "zh": "本体的真像，托住万有，洗净罪，坐在右边。",
+        "en": "Exact imprint, upholding all, purifying sins, seated at the right hand."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "超过天使",
+        "en": "Above the Angels"
+      },
+      "note": {
+        "zh": "神对子说的话，没有对任何天使说过。",
+        "en": "What God says to the Son he never said to angels."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "永不改变的主",
+        "en": "The Unchanging Lord"
+      },
+      "note": {
+        "zh": "天地渐旧，惟有主长存；天使服事承受救恩的人。",
+        "en": "Heavens wear out, the Lord remains; angels serve heirs of salvation."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "末世",
+      "note": {
+        "zh": "在神计划的最后阶段。",
+        "en": "The final stage of God's plan."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "真像",
+      "note": {
+        "zh": "如印记之于印。",
+        "en": "As a stamp to its impression."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "更尊贵的名",
+      "note": {
+        "zh": "指儿子的身份。",
+        "en": "The status of Son."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "长子",
+      "note": {
+        "zh": "尊贵的地位。",
+        "en": "A place of honor."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "服役的灵",
+      "note": {
+        "zh": "天使的职分。",
+        "en": "The role of angels."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当你不知道神是什么样，可以看看儿子。今天读一小段福音书，看看耶稣怎样对待人。",
+    "en": "When you wonder what God is like, look at the Son. Read a short Gospel passage today and watch how Jesus treats people."
+  }
+}

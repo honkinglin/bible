@@ -1,0 +1,256 @@
+{
+  "bookId": "hebrews",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "希伯来书 第 5 章：大祭司与吃奶的人",
+    "en": "Hebrews 5: The High Priest and the Infants"
+  },
+  "subtitle": {
+    "zh": "他虽然为儿子，还是因所受的苦难学了顺从",
+    "en": "Although He was a Son, He learned obedience from what He suffered."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "作者说明大祭司的资格：从人间挑选，能体谅愚蒙失迷的人，因自己也被软弱所困，且要蒙神所召，像亚伦（1–4）。基督也不是自取荣耀，乃是神对他说「你是我的儿子」，又说「你是照着麦基洗德的等次永远为祭司」（5–6）。基督在肉体的时候大声哀哭，流泪祷告，虽然为儿子，还是因受苦学了顺从，成了永远得救的根源（7–10）。作者责备读者听不进去，本该作师傅，却还要吃奶，不能吃干粮；长大的才能分辨好歹（11–14）。",
+    "en": "The author states the high priest's qualifications: chosen from among men, able to deal gently with the ignorant and wayward since he is subject to weakness, and called by God as Aaron was (1–4). Christ did not exalt himself; God said 'You are my Son' and 'a priest forever after the order of Melchizedek' (5–6). In the days of his flesh he offered up prayers with loud cries and tears; though a Son he learned obedience through what he suffered and became the source of eternal salvation (7–10). The readers are dull of hearing; they should be teachers but still need milk, not solid food; the mature can discern good from evil (11–14)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "7 节「大声哀哭，流泪祷告」指什么？",
+        "en": "What does 'loud cries and tears' (v. 7) refer to?"
+      },
+      "answer": {
+        "zh": "一般认为是指客西马尼园的祷告（凭记忆，需核对：路加福音 22 章），但作者没有明说。重点是耶稣真实经历了人的恐惧与哀恸，而不是平静无波。读者可以看到：流泪祷告不是软弱的标志。",
+        "en": "Usually linked to Gethsemane (from memory; to be checked: Luke 22), though the author does not say. The point is that Jesus genuinely experienced fear and grief. Weeping prayer is no sign of weakness."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "8 节「学了顺从」是说他本来不顺从吗？",
+        "en": "Does 'learned obedience' (v. 8) mean he was disobedient before?"
+      },
+      "answer": {
+        "zh": "不是。「学」是指在实际的苦难中，亲身经历顺从的代价，而不是从悖逆转为顺从。作者说他「得以完全」（9 节），指完成使命，而不是从不完整到完整。",
+        "en": "No: 'learned' means experiencing the cost of obedience in real suffering, not turning from disobedience. 'Made perfect' (v. 9) means completing his mission, not moving from imperfect to perfect."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「麦基洗德」是谁？",
+        "en": "Who is Melchizedek?"
+      },
+      "answer": {
+        "zh": "他是创世记 14 章和诗篇 110 篇里出现的祭司王（凭记忆，需核对）。作者把基督的祭司职分与他联系，说明基督的祭司职分不是靠亚伦的血统。第 7 章会详细讲。读者可以暂时记住：这是与亚伦不同的另一种祭司。",
+        "en": "The priest-king of Genesis 14 and Psalm 110 (from memory; to be checked). The author links Christ's priesthood to him, showing it does not rest on Aaron's lineage; chapter 7 elaborates. For now remember: another kind of priesthood than Aaron's."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "11–14 节的批评怎么读？",
+        "en": "How should the criticism of vv. 11–14 be read?"
+      },
+      "answer": {
+        "zh": "作者批评的是读者在属灵上停滞：该成熟了，却仍需人教导基础。这不是对任何学习缓慢者的嘲笑，也不是对初信者的指责。读者可以把它当作成长的邀请。",
+        "en": "The author criticizes stagnation: they should have matured yet still need the basics. It is no mockery of slow learners nor blame of new believers. Readers may take it as an invitation to grow."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么说「吃奶」「吃干粮」？",
+        "en": "Why 'milk' and 'solid food'?"
+      },
+      "answer": {
+        "zh": "这是对成长的比喻：奶是基础教导，干粮是深入的理解和分辨力。作者的重点是分辨力要靠操练（14 节）。这并不意味着基础不重要。",
+        "en": "A growth metaphor: milk is basic teaching, solid food deeper understanding and discernment. The emphasis is discernment trained by practice (v. 14); it does not mean basics are unimportant."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "大祭司的资格",
+        "en": "Qualifications of a High Priest"
+      },
+      "note": {
+        "zh": "从人间挑选，体谅软弱的人，并蒙神所召。",
+        "en": "Chosen from men, gentle with the weak, called by God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "基督蒙神所召",
+        "en": "Christ Called by God"
+      },
+      "note": {
+        "zh": "「你是我的儿子」与麦基洗德的等次。",
+        "en": "'You are my Son' and the order of Melchizedek."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "因受苦学了顺从",
+        "en": "Learning Obedience through Suffering"
+      },
+      "note": {
+        "zh": "流泪祷告，成了永远得救的根源。",
+        "en": "Tearful prayer; he becomes the source of eternal salvation."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "吃奶与吃干粮",
+        "en": "Milk and Solid Food"
+      },
+      "note": {
+        "zh": "长大的人才能分辨好歹。",
+        "en": "The mature can discern good from evil."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "体谅",
+      "note": {
+        "zh": "温和对待。",
+        "en": "Treat with gentleness."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "麦基洗德的等次",
+      "note": {
+        "zh": "另一种祭司职分。",
+        "en": "Another kind of priesthood."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "哀哭",
+      "note": {
+        "zh": "强烈的呼求。",
+        "en": "Intense calling out."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "完全",
+      "note": {
+        "zh": "完成使命。",
+        "en": "Brought to completion."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "分辨",
+      "note": {
+        "zh": "靠操练得来的辨识力。",
+        "en": "Discernment trained by practice."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "成长常是在苦难中学来的。回头看，有没有一次困难，让你学到了意想不到的功课？",
+    "en": "Growth is often learned in hardship. Looking back, did a difficulty teach you something unexpected?"
+  }
+}

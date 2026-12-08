@@ -1,0 +1,268 @@
+{
+  "bookId": "hebrews",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "希伯来书 第 3 章：比摩西更尊荣",
+    "en": "Hebrews 3: Greater than Moses"
+  },
+  "subtitle": {
+    "zh": "总要趁着还有今日，天天彼此相劝，免得你们中间有人被罪迷惑，心里就刚硬了",
+    "en": "exhort one another daily, as long as it is called today, so that none of you may be hardened by sin’s deceitfulness."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "作者劝读者思想「使者、大祭司」耶稣，他像摩西在神的家忠心（1–2）。但基督更配多得荣耀，像建造房屋的比房屋更尊荣；摩西为仆人，基督为儿子（3–6）。接着引诗篇 95 篇：你们今日若听他的话，不要硬着心，像在旷野惹神发怒（7–11）。作者劝：谨慎，免得有人存着不信的恶心离弃神；天天彼此相劝（12–14）。他提醒听见话却惹怒神的，是那些跟摩西出埃及的人，尸首倒在旷野，不能进入安息是因为不信（15–19）。",
+    "en": "The author urges consideration of Jesus, apostle and high priest, faithful like Moses in God's house (1–2). Yet he deserves more glory, as a builder than the house; Moses was a servant, Christ a son (3–6). Quoting Psalm 95: if you hear his voice today do not harden your hearts as in the wilderness (7–11). Beware an unbelieving heart that turns from God; encourage one another daily (12–14). Those who heard and provoked were those who left Egypt with Moses, whose bodies fell in the wilderness, unable to enter rest because of unbelief (15–19)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么拿摩西作比较？",
+        "en": "Why compare with Moses?"
+      },
+      "answer": {
+        "zh": "摩西是犹太人最尊崇的人。作者没有贬低他，说他是在神的家中忠心的仆人，但基督是治理这家的儿子。这是说明基督的卓越，不是对摩西的轻视，也不是对犹太信仰的贬低。",
+        "en": "Moses is the most revered figure for Jews. The author does not belittle him: a faithful servant in God's house, while Christ is the Son over the house. It shows Christ's excellence, not contempt for Moses or Jewish faith."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么引用旷野的事？",
+        "en": "Why cite the wilderness story?"
+      },
+      "answer": {
+        "zh": "那一代人出了埃及，却因不信不能进入应许之地（民数记 13–14 章，凭记忆，需核对）。作者用它警告读者：起步好不保证终点，需要坚持。",
+        "en": "That generation left Egypt yet could not enter the land for unbelief (Numbers 13–14; from memory; to be checked). The author warns that a good start does not guarantee the end; perseverance is needed."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "12 节「不信的恶心」是对谁说的？",
+        "en": "To whom is the 'unbelieving heart' of v. 12 addressed?"
+      },
+      "answer": {
+        "zh": "是对「弟兄们」，即信徒共同体说的。作者关心的是共同体中有人慢慢变得刚硬。读者不应借此怀疑任何个人的信仰，也不应对有疑问的人下判断；怀疑与「不信的恶心」并不相同。",
+        "en": "To 'brothers', the believing community. The author fears someone growing gradually hard. It must not make anyone suspect another's faith nor judge those with doubts; doubt is not the same as an 'unbelieving heart'."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "13 节的「天天彼此相劝」有什么意义？",
+        "en": "What does 'exhort one another daily' (v. 13) mean?"
+      },
+      "answer": {
+        "zh": "信仰是需要群体的：作者给的解药是日复一日的相互劝勉。「今日」指机会的窗口。孤立会使人更容易刚硬。",
+        "en": "Faith needs community: the antidote is daily mutual encouragement. 'Today' is a window of opportunity. Isolation makes hardening easier."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "6、14 节「若坚持到底」是说救恩有条件吗？",
+        "en": "Do 'if we hold fast' (vv. 6, 14) make salvation conditional?"
+      },
+      "answer": {
+        "zh": "这是希伯来书中反复出现的主题，教会传统对此有不同的理解：有人认为是真信徒必然坚持，有人认为信徒也可能失落。读者可以并列了解，也不必因此陷入恐惧；作者的语气是劝勉与盼望。",
+        "en": "A recurring theme; church traditions differ: some say true believers necessarily persevere, others that believers can fall away. Readers may hold the views side by side without fear; the author's tone is exhortation and hope."
+      },
+      "relatedVerses": [
+        6,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "比摩西更尊荣",
+        "en": "Greater than Moses"
+      },
+      "note": {
+        "zh": "摩西为仆人，基督为儿子，治理神的家。",
+        "en": "Moses a servant, Christ a son over God's house."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "今日若听他的话",
+        "en": "If You Hear His Voice Today"
+      },
+      "note": {
+        "zh": "引诗篇 95 篇，不要像旷野的世代硬着心。",
+        "en": "From Psalm 95: do not harden hearts like the wilderness generation."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "天天彼此相劝",
+        "en": "Encourage One Another Daily"
+      },
+      "note": {
+        "zh": "谨慎不信的心，要彼此劝勉。",
+        "en": "Beware an unbelieving heart; encourage one another."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "旷野的教训",
+        "en": "Lesson of the Wilderness"
+      },
+      "note": {
+        "zh": "那一代人因不信不能进入安息。",
+        "en": "That generation could not enter rest because of unbelief."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "使者",
+      "note": {
+        "zh": "受差遣的人。",
+        "en": "One sent."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "尽忠",
+      "note": {
+        "zh": "对托付的忠诚。",
+        "en": "Loyalty to what is entrusted."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "硬着心",
+      "note": {
+        "zh": "拒绝回应。",
+        "en": "Refusing to respond."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "今日",
+      "note": {
+        "zh": "机会的窗口。",
+        "en": "A window of opportunity."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "不信",
+      "note": {
+        "zh": "不信靠神。",
+        "en": "Not trusting God."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "信仰需要同伴。今天，向一位朋友发一条简短的鼓励，说你为他祷告。",
+    "en": "Faith needs companions. Today send a friend a short word of encouragement saying you are praying for them."
+  }
+}
