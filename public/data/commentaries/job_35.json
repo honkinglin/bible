@@ -1,0 +1,246 @@
+{
+  "bookId": "job",
+  "chapter": 35,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 35 章：以利户论祷告与神的回应",
+    "en": "Job 35: Elihu on Prayer and God's Silence"
+  },
+  "subtitle": {
+    "zh": "却无人说：造我的神在哪里？他使人夜间歌唱",
+    "en": "But no one asks, Where is God my Maker, who gives us songs in the night"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "以利户说：你以为有理，或以为你的公义胜于神的公义吗？（2）。你要向天观看，瞻望那高于你的穹苍（5）。你若犯罪，能使神受何害呢？你若公义，还能加增他什么呢？（6–7）。你的过恶只害你这类的人，你的公义也只益人（8）。人因多受欺压就哀求，却无人说：造我的神在哪里？他使人夜间歌唱，教训我们胜于地上的走兽（9–11）。他们呼求，却无人答应，因恶人的骄傲（12）。虚妄的呼求，神必不垂听（13）。何况你说你不得见他，你的案件在他面前，你要等候他（14）。所以约伯开口说虚妄的话，多发无知识的言语（16）。",
+    "en": "Elihu says: do you think it right to say my righteousness is more than God's (2)? Look at the heavens and see the clouds high above you (5). If you sin, how does that affect him? If you are righteous, what do you give him (6–7)? Your wickedness affects only a man like you and your righteousness only others (8). Men cry out under oppression but no one says: where is God my Maker, who gives songs in the night, who teaches us more than the beasts (9–11)? There they cry out but he does not answer because of the pride of evil men (12). God does not hear an empty cry (13). How much less when you say you do not see him; the case is before him and you must wait (14). So Job opens his mouth in vain, multiplying words without knowledge (16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "6–8 节的论点是什么？",
+        "en": "What is the argument of vv. 6–8?"
+      },
+      "answer": {
+        "zh": "以利户说：人的罪或义不会影响神，只影响人自己与他人。这与 22:2–3 以利法的论点相近。它有一定的神学基础（神不依赖人），但忽略了圣经中神与人之间的约（关系）：神确实在乎人的回应（如何西阿书、先知书的呼吁）。",
+        "en": "Elihu says man's sin or righteousness does not affect God, only man and others. It is close to Eliphaz in 22:2–3. It has some theological basis (God does not depend on humans) but ignores the covenant relationship: God does care about human response (as the prophets show)."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "10 节「夜间歌唱」是什么意思？",
+        "en": "What does 'songs in the night' mean?"
+      },
+      "answer": {
+        "zh": "10 节「造我的神在哪里？他使人夜间歌唱」，是这一章最美的一句。它提醒人，在黑暗中神也给人安慰与歌声（诗篇 42:8，凭记忆，需核对）。以利户在这里说的是：人受苦时只呼求拯救，却不寻求神自己。这个观察有智慧，但他用它来批评约伯，并不恰当，因为约伯一直在寻找神（23:3）。",
+        "en": "Verse 10, where is God my Maker who gives songs in the night, is the chapter's finest line. It reminds that even in darkness God gives comfort and song (Psalm 42:8; from memory; to be checked). Elihu says people cry for rescue but do not seek God himself. It is wise, but misapplied to Job who has been seeking God (23:3)."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "12–13 节为什么神「不答应」？",
+        "en": "Why does God 'not answer' in vv. 12–13?"
+      },
+      "answer": {
+        "zh": "以利户说：人呼求却无人答应，因恶人的骄傲；虚妄的呼求，神不垂听。这对受苦者是一句沉重的话，似乎说：你没有得到回应，是因为你的呼求有问题。这是以利户与朋友们共通的倾向：把神的沉默解释为人的缺失。",
+        "en": "Elihu says people cry out but no one answers because of evil men's pride; God does not hear empty cries. It is heavy for a sufferer, seeming to say: you got no answer because your cry is flawed. Elihu shares with the friends the tendency to explain God's silence as human failure."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "14 节「你要等候他」怎么看？",
+        "en": "How to view 'wait for him' in v. 14?"
+      },
+      "answer": {
+        "zh": "14 节劝约伯在神面前等候。「等候」本身是圣经中很重要的态度（如诗篇 27:14，凭记忆，需核对），但以利户的话是在说约伯太急了。读者可以看到：同样的「等候」，对一个受苦的人，是鼓励也可能是催促保持安静。",
+        "en": "Verse 14 urges Job to wait before God. Waiting is an important biblical posture (e.g., Psalm 27:14; from memory; to be checked), but Elihu implies Job is too hasty. For a sufferer, the same 'wait' may be encouragement or a push to keep quiet."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这一章为什么较短？",
+        "en": "Why is this chapter short?"
+      },
+      "answer": {
+        "zh": "这一章只有 16 节，是以利户四段发言中最短的。内容主要是重复前面的主题：神高于人，人的义不能迫使神。这也为 36–37 章转向对神大能的赞美作了铺垫。",
+        "en": "This chapter has only 16 verses, the shortest of Elihu's four speeches. It mostly repeats earlier themes: God above man, human righteousness cannot compel God. It prepares for chapters 36–37 turning to praise of God's power."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "向天观看",
+        "en": "Look at the Heavens"
+      },
+      "note": {
+        "zh": "神的高远。",
+        "en": "God's loftiness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "你若犯罪，能使神受何害",
+        "en": "How Does Sin Harm God"
+      },
+      "note": {
+        "zh": "神不依赖人。",
+        "en": "God does not depend on man."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "夜间歌唱",
+        "en": "Songs in the Night"
+      },
+      "note": {
+        "zh": "黑暗中的神。",
+        "en": "God in the darkness."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "神不垂听",
+        "en": "God Does Not Hear"
+      },
+      "note": {
+        "zh": "沉默的解释。",
+        "en": "Explaining silence."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "胜于",
+      "note": {
+        "zh": "原文 min。",
+        "en": "Hebrew min."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "欺压",
+      "note": {
+        "zh": "原文 ashuqim。",
+        "en": "Hebrew ashuqim."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "歌唱",
+      "note": {
+        "zh": "原文 zemirot。",
+        "en": "Hebrew zemirot."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "虚妄",
+      "note": {
+        "zh": "原文 shav。",
+        "en": "Hebrew shav."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "等候",
+      "note": {
+        "zh": "原文 chul。",
+        "en": "Hebrew chul."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在黑暗里，神也给人夜间的歌声。但别用这句话催促人快快好起来。",
+    "en": "In darkness God also gives songs in the night. But do not use that line to hurry anyone to feel better."
+  }
+}

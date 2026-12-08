@@ -1,0 +1,249 @@
+{
+  "bookId": "job",
+  "chapter": 34,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 34 章：以利户为神辩护",
+    "en": "Job 34: Elihu Defends God"
+  },
+  "subtitle": {
+    "zh": "神必不作恶；全能者也不偏离公平",
+    "en": "God does not act wickedly, and the Almighty does not pervert justice"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "以利户请智慧人听他的话：耳朵试验话语，好像上膛尝食物（2–3）。约伯曾说：我是公义，神夺去我的理；我虽有理，还算为说谎言的（5–6）。谁像约伯，喝讥诮如同喝水？他与作孽的结伴（7–8）。所以你们明理的人要听我：神必不作恶，全能者也不偏离公平（10、12）。他必按人所做的报应人（11）。谁派他治理地？他若收回灵和气，凡有血气的必一同死亡（13–15）。难道恨恶公平的可以掌权吗？（17）。神注目观看人的道路，没有黑暗能给作孽的藏身（21–22）。有谁对神说：我受了责罚，不再犯罪，求你指教我？（31–32）。约伯说话没有知识；愿他被试验到底，因他在罪上又加悖逆（35–37）。",
+    "en": "Elihu asks the wise to hear: the ear tests words as the palate tastes food (2–3). Job said I am righteous yet God has denied me justice; though I am right I am counted a liar (5–6). What man is like Job, who drinks scoffing like water and keeps company with evildoers (7–8)? Hear me, men of understanding: God does not act wickedly and the Almighty does not pervert justice (10, 12). He repays man for his work (11). Who put him over the earth? If he gathered his spirit and breath all flesh would perish (13–15). Can one who hates justice govern (17)? His eyes are on man's ways; there is no darkness where evildoers can hide (21–22). Has anyone said to God: I have borne chastisement, I will not offend, teach me what I do not see (31–32)? Job speaks without knowledge; let him be tried to the end for answering like wicked men, adding rebellion to sin (35–37)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以利户的核心主张是什么？",
+        "en": "What is Elihu's central claim?"
+      },
+      "answer": {
+        "zh": "10、12 节「神必不作恶；全能者也不偏离公平」。这是以利户的出发点，也是朋友们的出发点。但他把它推进到：约伯质疑神的公平，就是把自己的义看得比神的更重要。这是对约伯话语的严重读法，约伯的话更像是对神的呼求而不是对神的定罪。",
+        "en": "Verses 10 and 12, God does not act wickedly and the Almighty does not pervert justice, are Elihu's starting point, as with the friends. He pushes it to: Job, by questioning God's justice, rates his own righteousness above God's. A severe reading; Job's words are more a cry to God than a verdict on him."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "他对约伯的引述准确吗？",
+        "en": "Is Elihu's citation of Job accurate?"
+      },
+      "answer": {
+        "zh": "他引述约伯说「人以神为乐总是无益」（9 节）。但约伯在全书中并没有说过这样的话；这是以利户的概括，而且是不准确的。同样，他说约伯「与作孽的结伴」（8 节），也没有依据。这再次显示：对约伯的指控，都缺乏证据。",
+        "en": "He quotes Job as saying 'it profits a man nothing to delight in God' (v. 9). Job never says this in the book; it is Elihu's summary, inaccurate. Likewise 'keeps company with evildoers' (v. 8) has no basis. Once more charges against Job lack evidence."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "13–15 节对神的主权有什么论证？",
+        "en": "What does vv. 13–15 argue about God's sovereignty?"
+      },
+      "answer": {
+        "zh": "以利户说：谁派神治理地？神若收回灵和气，所有生命都死亡。这是正确的神学：神是创造者与维持者，人不能要求神向他交代。这与 38 章神对约伯的发问有些相似，但以利户把它作为封口的理由。",
+        "en": "Elihu says: who appointed God over earth? If he withdrew his spirit and breath all life would die. This is sound theology: God is creator and sustainer and not accountable to man. It resembles God's questions to Job in chapter 38, but Elihu uses it to silence him."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "31–33 节的「悔改」建议怎么看？",
+        "en": "How to view the 'repentance' proposal in vv. 31–33?"
+      },
+      "answer": {
+        "zh": "31–32 节他建议约伯说「我受了责罚，不再犯罪；我所看不明的，求你指教」。这是一个看似谦卑的祷告，但预设了约伯确有需要悔改的事。这个预设与全书的开头（1:1，1:8）以及结局（42:7–8）相矛盾。",
+        "en": "In verses 31–32 he suggests Job say I have borne chastisement and will not offend; teach me what I do not see. A seemingly humble prayer presupposing Job has something to repent of, which conflicts with the book's opening (1:1, 1:8) and ending (42:7–8)."
+      },
+      "relatedVerses": [
+        31,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "36–37 节的结论为何严厉？",
+        "en": "Why is the conclusion in vv. 36–37 harsh?"
+      },
+      "answer": {
+        "zh": "以利户希望约伯被「试验到底」，说他是「在罪上又加悖逆」。这是对一个受苦者极其严厉的话。它的作用是提醒读者：一个人即使在神学上说得很对（神是公义的），也可能在对人的态度上严重失当。",
+        "en": "Elihu wishes Job tried to the end and charges him with adding rebellion to sin. It is extremely harsh for a sufferer. It reminds readers that one may be theologically correct (God is just) and yet seriously wrong in attitude toward a person."
+      },
+      "relatedVerses": [
+        35,
+        36,
+        37
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "耳朵试验话语",
+        "en": "The Ear Tests Words"
+      },
+      "note": {
+        "zh": "分辨的原则。",
+        "en": "A principle of discernment."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        12
+      ],
+      "title": {
+        "zh": "神必不作恶",
+        "en": "God Does Not Act Wickedly"
+      },
+      "note": {
+        "zh": "正确的出发点。",
+        "en": "A right starting point."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21,
+        22
+      ],
+      "title": {
+        "zh": "没有黑暗能藏身",
+        "en": "No Darkness to Hide In"
+      },
+      "note": {
+        "zh": "神的全知。",
+        "en": "God's omniscience."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        35,
+        36,
+        37
+      ],
+      "title": {
+        "zh": "愿他被试验到底",
+        "en": "Let Job Be Tried"
+      },
+      "note": {
+        "zh": "严厉的结论。",
+        "en": "A harsh conclusion."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "试验",
+      "note": {
+        "zh": "原文 bachan。",
+        "en": "Hebrew bachan."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "明理",
+      "note": {
+        "zh": "原文 anshei levav，「心的人」。",
+        "en": "Hebrew anshei levav, 'men of heart'."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "公平",
+      "note": {
+        "zh": "原文 mishpat。",
+        "en": "Hebrew mishpat."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "受了责罚",
+      "note": {
+        "zh": "原文 nasati。",
+        "en": "Hebrew nasati."
+      }
+    },
+    {
+      "verse": 37,
+      "word": "悖逆",
+      "note": {
+        "zh": "原文 pesha。",
+        "en": "Hebrew pesha."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "正确的神学若没有对人的体贴，也可能成为伤害。为神辩护之前，先问自己有没有看清眼前的人。",
+    "en": "Correct theology without care for the person can still wound. Before defending God, ask whether you really see the person before you."
+  }
+}

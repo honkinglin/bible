@@ -1,0 +1,248 @@
+{
+  "bookId": "job",
+  "chapter": 32,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 32 章：以利户登场",
+    "en": "Job 32: Elihu Appears"
+  },
+  "subtitle": {
+    "zh": "但在人里面有灵；全能者的气使人有聪明",
+    "en": "But there is a spirit in a man, the breath of the Almighty, that gives him understanding"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这三个人因约伯自以为义，就不再回答（1）。那时有布西人巴拉迦的儿子以利户向约伯发怒，因为约伯自以为义，不以神为义（2）。他又向三个朋友发怒，因为他们想不出回答，仍断定约伯有罪（3）。以利户因他们年长，就等候（4）。他说：我年轻，你们老迈，我不敢陈说我的意见（6）。但在人里面有灵，全能者的气使人有聪明；尊贵的不都有智慧，寿高的不都能明白公平（8–9）。他们惊奇不再回答（15）。我里面的灵激动我，我的胸怀如盛酒之囊（18–19）。我必不看人的情面，也不奉承人（21）。",
+    "en": "These three men stop answering Job because he is righteous in his own eyes (1). Then Elihu son of Barakel the Buzite becomes angry with Job for justifying himself rather than God (2). He is angry at the three friends too, for they found no answer yet condemned Job (3). He waited because they were older (4). He says: I am young and you are old, so I held back (6). But it is the spirit in man, the breath of the Almighty, that gives understanding; the old are not always wise (8–9). They are dismayed and answer no more (15). The spirit within me constrains me; my belly is like wine with no vent (18–19). I will show partiality to no one nor flatter any man (21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以利户是谁？",
+        "en": "Who is Elihu?"
+      },
+      "answer": {
+        "zh": "以利户是新登场的年轻人，名字意思是「他是我的神」（凭记忆，需核对）。他的出现在 1–2 章与 38–42 章里都没有被提及：开头没有，结尾神也没有提到他。因此学者对他的地位有争论：有人认为他是原书的一部分，有人认为是后来的补充（凭记忆，需核对）。读者可以把他看作一个对话中的新声音，而不是决定性的权威。",
+        "en": "Elihu is a new young speaker whose name means 'He is my God' (from memory; to be checked). He is not mentioned in chapters 1–2 or 38–42; God does not mention him at the end. Scholars debate his place: some see him as part of the original book, others a later addition (from memory; to be checked). Treat him as a new voice in the dialogue, not a decisive authority."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "以利户为何发怒？",
+        "en": "Why is Elihu angry?"
+      },
+      "answer": {
+        "zh": "他对两方都发怒：对约伯，因为约伯「自以为义，不以神为义」；对朋友，因为他们「无话回答，仍断定约伯有罪」。他看出了朋友的不足，但他仍然站在「约伯必有不对之处」的立场上。他的怒气，是读者对他应保持警觉的一个信号。",
+        "en": "He is angry with both sides: with Job for justifying himself rather than God; with the friends for having no answer yet condemning Job. He sees the friends' inadequacy yet still stands on 'Job must be wrong somewhere'. His anger is a signal for readers to stay alert."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "8–9 节对年龄与智慧的话怎么看？",
+        "en": "How to view the words on age and wisdom in vv. 8–9?"
+      },
+      "answer": {
+        "zh": "他说智慧不一定随年纪而来，是神的灵使人有聪明。这个观点本身有圣经依据，也是对朋友诉诸年长（15:10）的回应。但他对自己「被灵激动」的强调，也有自我抬高之嫌：他要求被听，是因为灵在他里面。读者需要在敬重与审视之间保持平衡。",
+        "en": "He says wisdom does not necessarily come with age but from God's spirit. The view has biblical grounds and answers the friends' appeal to age (15:10). But his emphasis on being moved by the spirit has a note of self-elevation: he asks to be heard because the spirit is within him. Readers should balance respect with scrutiny."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "18–20 节的比喻是什么？",
+        "en": "What is the image in vv. 18–20?"
+      },
+      "answer": {
+        "zh": "以利户把自己比作「盛酒的皮袋」，无处出气，将要裂开。这是急切要说话的形象。这样的比喻显出他的热情，也显出他的缺乏耐性。读者可以对照：约伯的朋友们起初七天沉默（2:13），而以利户则是憋不住。",
+        "en": "Elihu likens himself to a wineskin with no vent, ready to burst, a picture of urgent need to speak. It shows zeal and lack of patience. Compare Job's friends who first sat in silence seven days (2:13); Elihu cannot hold back."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "21–22 节「不看情面」有什么意味？",
+        "en": "What does 'show no partiality' mean in vv. 21–22?"
+      },
+      "answer": {
+        "zh": "以利户说他不会奉承任何人。这句话表明他认为自己会说出真话，但「不奉承」不等于「正确」。在这卷书里，是否「说真话」要看神最终的评价，而不是说话者的自我宣称。",
+        "en": "Elihu says he will flatter no one. It shows he thinks he will speak truth, but 'not flattering' is not 'being right'. In this book, whether one 'speaks truth' is decided by God's final judgment, not the speaker's claim."
+      },
+      "relatedVerses": [
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "三人不再回答",
+        "en": "The Three Fall Silent"
+      },
+      "note": {
+        "zh": "辩论的终点。",
+        "en": "The end of the debate."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "向两方发怒",
+        "en": "Anger at Both Sides"
+      },
+      "note": {
+        "zh": "新的声音。",
+        "en": "A new voice."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "智慧不随年纪",
+        "en": "Wisdom Is Not Age"
+      },
+      "note": {
+        "zh": "神的灵给人聪明。",
+        "en": "God's breath gives understanding."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19
+      ],
+      "title": {
+        "zh": "如盛酒的皮袋",
+        "en": "Like a Wineskin"
+      },
+      "note": {
+        "zh": "急切的言语。",
+        "en": "Urgent speech."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "以利户",
+      "note": {
+        "zh": "意思是「他是我的神」（凭记忆，需核对）。",
+        "en": "Meaning 'He is my God' (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "布西人",
+      "note": {
+        "zh": "与拿鹤之子布斯有关（凭记忆，需核对）。",
+        "en": "Related to Buz son of Nahor (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "灵",
+      "note": {
+        "zh": "原文 ruach。",
+        "en": "Hebrew ruach."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "气",
+      "note": {
+        "zh": "原文 neshamah。",
+        "en": "Hebrew neshamah."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "情面",
+      "note": {
+        "zh": "原文 penei ish。",
+        "en": "Hebrew penei ish."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "智慧不一定来自年纪，但也不一定来自「我被感动」。听话的人需要同时保持敬重与审视。",
+    "en": "Wisdom does not necessarily come with age, nor automatically from 'I was moved'. Listeners should hold respect and scrutiny together."
+  }
+}

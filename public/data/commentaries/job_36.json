@@ -1,0 +1,250 @@
+{
+  "bookId": "job",
+  "chapter": 36,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 36 章：以利户论神的大能",
+    "en": "Job 36: Elihu on God's Greatness"
+  },
+  "subtitle": {
+    "zh": "神有大能，并不藐视人；他的智慧甚广",
+    "en": "God is mighty, but He despises no one; He is mighty in strength of understanding"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "以利户说：你再容我片时，我就指示你，因我还有话为神说（2）。我的言语真不虚谎，有知识全备的与你同在（4）。神有大能，并不藐视人；他不保护恶人的性命，却为困苦人伸冤（5–6）。他们若被锁链捆住，他就指示他们的过犯，开通他们的耳朵得受教训（8–10）。若听从事奉他，就必度日亨通（11）。神借着困苦救拔困苦人，趁他们受欺压开通他们的耳朵（15）。他也必引你出离患难（16）。你要谨慎，不可重看罪孽（21）。神行事有高大的能力，教训人的有谁像他？（22）。神为大，我们不能全知（26）。他吸取水点，从云雾中变成雨，沛然降与世人（27–28）。他以电光遮手，命闪电击中敌人（32）。",
+    "en": "Elihu says: bear with me a little, for there is more to say on God's behalf (2). My words are not false; one perfect in knowledge is with you (4). God is mighty and despises no one; he does not keep the wicked alive but gives justice to the afflicted (5–6). If they are bound in fetters he tells them what they have done and opens their ears to instruction (8–10). If they obey and serve they spend their days in prosperity (11). He rescues the afflicted by their affliction and opens their ears in oppression (15). He would woo you out of distress (16). Beware, do not turn to iniquity (21). God is exalted in power; who is a teacher like him (22)? God is great, beyond our knowledge (26). He draws up drops of water that distill as rain and the clouds pour down on mankind (27–28). He covers his hands with lightning and commands it to strike (32)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "5 节「并不藐视人」为什么重要？",
+        "en": "Why is 'despises no one' in v. 5 important?"
+      },
+      "answer": {
+        "zh": "5 节说神有大能，却不藐视人。这是对约伯的一个温和提醒：神的大能并不使他对人冷漠。这也是对约伯在 7:17–19 等处抱怨神过度关注或冷漠的一种回应。但这句话是一句真话，被用在谨慎之处就是安慰。",
+        "en": "Verse 5 says God is mighty but despises no one. A gentle reminder to Job: God's power does not make him indifferent to humans. It responds to Job's complaints of excess scrutiny or coldness (7:17–19). It is a true line, and comforting where used carefully."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「借着困苦救拔困苦人」是什么意思？",
+        "en": "What does 'rescues the afflicted by their affliction' mean?"
+      },
+      "answer": {
+        "zh": "15 节说神借着困苦来拯救困苦人，趁他们受欺压开通他们的耳朵。这是以利户的苦难教育观的核心：苦难是神对人说话的方式。圣经有这样的例子（如诗篇 119:71，凭记忆，需核对），但把它当成对所有苦难的解释，就过度概括。",
+        "en": "Verse 15 says God rescues the afflicted by their affliction and opens ears in oppression. It is the core of Elihu's educative view: suffering is a way God speaks. Scripture has such examples (e.g., Psalm 119:71; from memory; to be checked), but treating it as the explanation of all suffering over-generalizes."
+      },
+      "relatedVerses": [
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "17–21 节对约伯的警告是什么？",
+        "en": "What is the warning to Job in vv. 17–21?"
+      },
+      "answer": {
+        "zh": "以利户警告约伯：不可让忿怒使你不服责罚，不要「切慕黑夜」，不可重看罪孽。他担心约伯的态度会使他走向更深的悖逆。这是一个善意的担忧，但仍然是在预设约伯有问题的前提下。",
+        "en": "Elihu warns Job not to let anger make him despise correction, not to long for night, not to turn to iniquity. He fears Job's attitude will lead to deeper rebellion. It is well-meant concern but still presumes Job has a problem."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "26–33 节转向自然有什么作用？",
+        "en": "What is the effect of turning to nature in vv. 26–33?"
+      },
+      "answer": {
+        "zh": "从 26 节起，以利户转向对神在自然中作为的赞美：雨、云、雷、闪电。这些描写预备了 38–41 章神的话，神也会以自然现象回应约伯。一些学者认为，这使以利户成为从辩论转向神显现的「过渡」（凭记忆，需核对）。",
+        "en": "From verse 26 Elihu turns to praise of God in nature: rain, cloud, thunder, lightning. These prepare for God's words in chapters 38–41, where God also answers Job with natural phenomena. Some scholars see Elihu as a transition from debate to theophany (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "22–23 节的问题是什么？",
+        "en": "What are the questions in vv. 22–23?"
+      },
+      "answer": {
+        "zh": "22 节「教训人的有谁像他」，23 节「谁能说：你所行的不义呢？」这是在强调神是最高的教师与审判者，没有人能纠正他。这是正确的，但以利户用它来结束约伯的申诉，而不是邀请约伯与神对话。",
+        "en": "Verse 22, who is a teacher like him, and verse 23, who can say you have done wrong, stress God as supreme teacher and judge no one can correct. True, but Elihu uses it to end Job's plea rather than invite him into dialogue."
+      },
+      "relatedVerses": [
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "并不藐视人",
+        "en": "Despises No One"
+      },
+      "note": {
+        "zh": "神的大能与怜悯。",
+        "en": "Power with care."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "借着困苦救拔人",
+        "en": "Rescued by Affliction"
+      },
+      "note": {
+        "zh": "苦难的教育观。",
+        "en": "The educative view."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21
+      ],
+      "title": {
+        "zh": "不可重看罪孽",
+        "en": "Beware of Iniquity"
+      },
+      "note": {
+        "zh": "带预设的警告。",
+        "en": "A warning with presumption."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "神为大，我们不能全知",
+        "en": "God Is Great Beyond Knowledge"
+      },
+      "note": {
+        "zh": "转向自然。",
+        "en": "Turn to nature."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "藐视",
+      "note": {
+        "zh": "原文 maas。",
+        "en": "Hebrew maas."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "开通耳朵",
+      "note": {
+        "zh": "原文 galah ozen。",
+        "en": "Hebrew galah ozen."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "救拔",
+      "note": {
+        "zh": "原文 chalats。",
+        "en": "Hebrew chalats."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "教训",
+      "note": {
+        "zh": "原文 moreh。",
+        "en": "Hebrew moreh."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "不能全知",
+      "note": {
+        "zh": "原文 lo nede。",
+        "en": "Hebrew lo nede."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的大能与他的体恤并不矛盾。但对受苦者说话，别让「神的大能」成为叫人闭嘴的理由。",
+    "en": "God's power and his care are not opposed. But do not let 'God's power' become a reason to silence the suffering."
+  }
+}
