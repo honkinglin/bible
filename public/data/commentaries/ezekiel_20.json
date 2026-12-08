@@ -1,0 +1,262 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 20 章：悖逆的历史",
+    "en": "Ezekiel 20: A History of Rebellion"
+  },
+  "subtitle": {
+    "zh": "我为我名的缘故，不照着你们的恶行和你们的坏事待你们",
+    "en": "for the sake of My name and not according to your wicked ways and corrupt acts"
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "第七年五月初十，几个长老来求问，神说「我必不被你们求问」（1–3）。神回顾以色列的历史：在埃及，他们不弃偶像，神本要倾怒，却为自己的名没有这样行（5–9）；在旷野，他们违背律例，神仍顾惜他们（10–17）；对下一代也如此（18–26）；进入迦南后仍在邱坛献祭（27–29）。神说：他们仍要被分散，却要被招聚，在圣山事奉神（30–44）。最后以南方田野的树林着火为预言，以西结说：人都说我讲比喻（45–49）。",
+    "en": "In the seventh year, fifth month, tenth day, elders come to inquire; God says 'I will not be inquired of by you' (1–3). He reviews Israel's history: in Egypt they kept idols and he would have poured out wrath but acted for his name's sake (5–9); in the wilderness they broke his statutes yet he spared them (10–17); so with the next generation (18–26); in Canaan they still sacrificed at high places (27–29). God says they will be scattered yet gathered, serving him on his holy mountain (30–44). Finally a prophecy of fire in the southern forest, and Ezekiel says people call him a speaker of parables (45–49)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "神为什么说「我必不被你们求问」？",
+        "en": "Why does God say 'I will not be inquired of by you'?"
+      },
+      "answer": {
+        "zh": "这些长老来求问，却没有回头。神拒绝的是不诚实的求问，而不是拒绝任何人的祷告。圣经许多地方说，神乐意听悔改之人的祷告。读者不应以此对一个挣扎的人说「神不听你」。",
+        "en": "The elders come to inquire without turning back. God refuses insincere inquiry, not all prayer; elsewhere Scripture says God gladly hears the repentant. It must not be told to a struggling person as 'God does not hear you'."
+      },
+      "relatedVerses": [
+        1,
+        3,
+        31
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「为我名的缘故」反复出现是什么意思？",
+        "en": "What does the repeated 'for the sake of my name' mean?"
+      },
+      "answer": {
+        "zh": "9、14、22 节三次说神没有倾怒，是为了不使祂的名在列国人眼前被亵渎。这表明神的行动不只是因为人的好坏，而是因为祂的信实与名声。这是被掳之民盼望的根据：神会为自己的名行事。",
+        "en": "Verses 9, 14 and 22 say three times that God held back wrath so his name would not be profaned before the nations. His action is grounded not only in human merit but in his faithfulness and reputation: the exiles' hope rests on God acting for his name."
+      },
+      "relatedVerses": [
+        9,
+        14,
+        22,
+        44
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "25–26 节「不美的律例」是怎么回事？",
+        "en": "What are the 'not good statutes' in vv. 25–26?"
+      },
+      "answer": {
+        "zh": "这是旧约最难解的经文之一。可能意思是神任凭他们走自己选择的道路，承受后果，包括将头生的经火（献儿童）。有人认为是讽刺或是神在审判中的「任凭」，也有人认为是对律法的某种调整。不应以此为任何献祭儿童的行为辩护。",
+        "en": "One of the Old Testament's hardest passages. It may mean God let them follow their chosen path and bear consequences, including passing firstborn through fire (child sacrifice). Some read it as irony or judicial 'giving over', others as an adjustment of law. It must not defend child sacrifice."
+      },
+      "relatedVerses": [
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "29 节的「巴麻」是什么意思？",
+        "en": "What is the point of 'Bamah' in v. 29?"
+      },
+      "answer": {
+        "zh": "「巴麻」（bamah）意思是「高处」。神的话带有文字游戏：「你们所上的那高处叫什么呢？」名字至今仍留着，成了对拜偶像的纪念。",
+        "en": "Bamah means 'high place'. God's question is wordplay: 'what is the high place you go to?' The name remains to this day, a monument to idolatry."
+      },
+      "relatedVerses": [
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "33–44 节为什么在审判之后又应许？",
+        "en": "Why promise restoration after judgment in vv. 33–44?"
+      },
+      "answer": {
+        "zh": "神说祂总要作王（33 节），要从列国招聚（34 节），要在旷野审判（35–38 节），最后他们在圣山事奉，神悦纳他们，他们厌恶自己的恶（40–43 节）。审判的目的是净化，不是毁灭。这再次呼应全书：目的是「使他们知道我是耶和华」。",
+        "en": "God says he will reign (verse 33), gather from the nations (34), judge in the wilderness (35–38), and finally they serve on his holy mountain, accepted, loathing their evil (40–43). The purpose of judgment is purification, not annihilation, echoing the book's aim: that they know he is the LORD."
+      },
+      "relatedVerses": [
+        33,
+        34,
+        40,
+        43,
+        44
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "来求问的长老",
+        "en": "Elders Who Inquire"
+      },
+      "note": {
+        "zh": "神拒绝不诚实的求问，要他们看见列祖的恶。",
+        "en": "God refuses insincere inquiry and shows them their fathers' wrongs."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "埃及与旷野",
+        "en": "Egypt and the Wilderness"
+      },
+      "note": {
+        "zh": "神为自己的名没有倾怒，赐下律例与安息日。",
+        "en": "For his name's sake God withheld wrath and gave statutes and Sabbaths."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "title": {
+        "zh": "邱坛与巴麻",
+        "en": "The High Places"
+      },
+      "note": {
+        "zh": "进入迦南后仍在高处献祭。",
+        "en": "In Canaan they still sacrificed at the high places."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "title": {
+        "zh": "圣山上的事奉",
+        "en": "Service on the Holy Mountain"
+      },
+      "note": {
+        "zh": "他们被招聚，在圣山事奉，神悦纳他们。",
+        "en": "Gathered, they serve on the holy mountain and God accepts them."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "求问",
+      "note": {
+        "zh": "darash，向神寻求指引。",
+        "en": "Darash: seeking God's guidance."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "我名",
+      "note": {
+        "zh": "神的名誉与信实。",
+        "en": "God's reputation and faithfulness."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "安息日",
+      "note": {
+        "zh": "作为神与以色列之间的记号，使人知道神使他们成圣。",
+        "en": "A sign between God and Israel that he sanctifies them."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "巴麻",
+      "note": {
+        "zh": "「高处」，对拜偶像地点的讽刺。",
+        "en": "'High place', a mocking name for idolatry's site."
+      }
+    },
+    {
+      "verse": 37,
+      "word": "杖下经过",
+      "note": {
+        "zh": "牧人数点羊群时用杖，指审查与拣选。",
+        "en": "A shepherd counting sheep under the rod: examination and selection."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "回顾过去不是为了定罪，而是为了看见神一直在信实地等候。你的生命中，有哪些时刻神「为祂的名」没有放弃你？",
+    "en": "Looking back is not to condemn but to see God faithfully waiting. In your life, when did God not give up on you 'for his name's sake'?"
+  }
+}
