@@ -1,0 +1,237 @@
+{
+  "bookId": "1samuel",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 26 章：再一次不杀扫罗",
+    "en": "1 Samuel 26: Sparing Saul Again"
+  },
+  "subtitle": {
+    "zh": "有谁伸手害耶和华的受膏者而无罪呢？",
+    "en": "Who can put out his hand against the LORD's anointed and be guiltless?"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "西弗人再次向扫罗告密，扫罗带三千精兵来到哈基拉山（1–3）。大卫夜间和亚比筛潜入营中，见扫罗睡在辎重营，枪插在头旁（4–7）。亚比筛要刺杀，大卫说不可，因为扫罗是耶和华的受膏者，他必被耶和华击打、死期到或阵亡（8–11）。大卫拿了枪和水瓶，因为耶和华使他们沉睡，没有人醒起（12）。大卫在远处山顶呼叫押尼珥，责备他没有保护王（13–16）。扫罗听出大卫的声音，大卫陈述自己无罪，称自己是被迫离开耶和华的产业（17–20）。扫罗说「我有罪了」，求大卫回来（21）。大卫请人来取枪，说愿耶和华重看他的性命，如同他重看扫罗（22–24）。扫罗祝福大卫，各自离开（25）。",
+    "en": "The Ziphites again inform on David and Saul comes with 3,000 men to the hill of Hachilah (1–3). By night David and Abishai enter the camp; Saul sleeps with his spear stuck in the ground by his head (4–7). Abishai wants to strike; David forbids since Saul is the LORD's anointed, saying the LORD will strike him, or his day will come, or he will die in battle (8–11). David takes the spear and water jug; a deep sleep from the LORD is upon all (12). From a distant hill David calls to Abner for failing to guard the king (13–16). Saul recognizes David's voice; David protests his innocence, saying he is driven from the LORD's heritage (17–20). Saul says, \"I have sinned,\" and asks him to return (21). David asks for the spear to be fetched and wishes the LORD would value his life as he has valued Saul's (22–24). Saul blesses David and they part (25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章和 24 章为什么很像？",
+        "en": "Why is this so like ch. 24?"
+      },
+      "answer": {
+        "zh": "两章的结构相似：西弗人告密、扫罗带三千精兵、大卫有机会杀扫罗却不杀、大卫出来与扫罗对话、扫罗认罪。作者重复，是为了强调大卫的一贯：不止一次的试探，他都选择把审判交给神。也表明扫罗虽然两次认罪，仍然没有改变。",
+        "en": "The structure parallels ch. 24: Ziphites inform, Saul with 3,000, David spares him, speaks to Saul, Saul confesses. Repetition stresses David's consistency across repeated temptation and Saul's lack of change despite twice confessing."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "大卫说「他必被耶和华击打」是什么意思？",
+        "en": "What does David mean by \"the LORD will strike him\"?"
+      },
+      "answer": {
+        "zh": "10 节他列出三种可能：神击打、死期到、阵亡，但没有一种是自己动手。这是对神主权的信靠，把结果交给神，也避免用不当手段得国。后来扫罗的死（31 章）正是其中之一，大卫没有亲手参与。",
+        "en": "In v. 10 he lists three ways: God strikes, his day comes, or he dies in battle, none by David's hand. It trusts God's sovereignty and avoids gaining the throne by wrong means. Saul's death (ch. 31) is among them, without David's hand."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「去事奉别神吧」是什么意思？",
+        "en": "What is \"Go, serve other gods\"?"
+      },
+      "answer": {
+        "zh": "19 节大卫说，那些挑唆扫罗的人赶他离开「耶和华的产业」，等于对他说「去事奉别神」。这反映在古代，离开神的土地常被理解为远离神的同在。他的逃亡不只是地理的，也有属灵的代价。",
+        "en": "In v. 19 David says those inciting Saul drive him from the LORD's heritage, tantamount to \"go serve other gods.\" In antiquity leaving God's land was seen as distance from his presence. His flight has spiritual as well as geographic cost."
+      },
+      "relatedVerses": [
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么大卫要批评押尼珥？",
+        "en": "Why does David rebuke Abner?"
+      },
+      "answer": {
+        "zh": "14–16 节押尼珥是元帅，没有保护王，大卫以此指出他们的失职。这既是对押尼珥的讽刺，也是对扫罗的一个证据：大卫比他的元帅更尊重王的性命。后来押尼珥与大卫的关系会有转折（撒母耳记下 3 章）。",
+        "en": "In vv. 14–16 Abner as commander failed to guard the king, and David exposes the lapse, both an irony toward Abner and evidence to Saul that David honors the king's life more than his general does. Their relation turns later (2 Samuel 3)."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "潜入营中",
+        "en": "Entering the Camp"
+      },
+      "note": {
+        "zh": "夜里的机会。",
+        "en": "A night opportunity."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "不可伸手",
+        "en": "Do Not Strike"
+      },
+      "note": {
+        "zh": "他是耶和华的受膏者。",
+        "en": "He is the LORD's anointed."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "沉沉的睡",
+        "en": "A Deep Sleep"
+      },
+      "note": {
+        "zh": "耶和华使他们沉睡。",
+        "en": "The LORD caused a deep sleep."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "title": {
+        "zh": "枪与水瓶",
+        "en": "Spear and Jug"
+      },
+      "note": {
+        "zh": "再次见证大卫的清白。",
+        "en": "Another proof of David's innocence."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "辎重营",
+      "note": {
+        "zh": "指军营的中心。",
+        "en": "The center of the camp."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "枪",
+      "note": {
+        "zh": "扫罗的象征物，19、20 章反复出现。",
+        "en": "Saul's emblem, recurring in chs. 19–20."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "沉沉地睡",
+      "note": {
+        "zh": "原文 tardemah，与创世记 2:21 相同。",
+        "en": "Hebrew tardemah, as in Genesis 2:21."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "产业",
+      "note": {
+        "zh": "指应许之地，与神同在之处。",
+        "en": "The promised land, place of God's presence."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "鹧鸪",
+      "note": {
+        "zh": "大卫形容自己被猎取。",
+        "en": "David's image of being hunted."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你做对的事，也可能被误解和追赶。把结果交给神，是在重压下仍保持清洁的方法。",
+    "en": "Doing right may bring misunderstanding and pursuit. Entrusting outcomes to God is how to stay clean under pressure."
+  }
+}

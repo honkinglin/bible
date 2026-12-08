@@ -1,0 +1,233 @@
+{
+  "bookId": "1samuel",
+  "chapter": 22,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 22 章：亚杜兰洞与挪伯的惨案",
+    "en": "1 Samuel 22: Adullam and the Massacre at Nob"
+  },
+  "subtitle": {
+    "zh": "你父的全家丧命，都是因我的缘故。",
+    "en": "I have occasioned the death of all the persons of your father's house."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "大卫逃到亚杜兰洞，家人和受窘迫的、欠债的、心里苦恼的人聚集到他那里，约有四百人（1–2）。他把父母托付给摩押王（3–4），先知迦得吩咐他回犹大（5）。扫罗在基比亚指责臣仆结党害他，以东人多益说看见大卫到挪伯见亚希米勒（6–10）。扫罗召来祭司们，亚希米勒申辩不知情，扫罗仍说他们该死（11–16）。侍卫不肯杀耶和华的祭司，多益遵命杀了八十五位祭司，又杀尽挪伯城的男女孩童牲畜（17–19）。亚希米勒的儿子亚比亚他逃到大卫那里，大卫承认是因自己的缘故，保护他（20–23）。",
+    "en": "David flees to the cave of Adullam; family and the distressed, indebted and bitter gather to him, about 400 men (1–2). He entrusts his parents to the king of Moab (3–4); the prophet Gad tells him to return to Judah (5). Saul at Gibeah accuses his servants of conspiracy; Doeg the Edomite says he saw David with Ahimelech at Nob (6–10). Saul summons the priests; Ahimelech protests ignorance, yet Saul declares them guilty (11–16). The guards refuse to strike the LORD's priests but Doeg kills 85 priests and then strikes Nob, men, women, children and livestock (17–19). Ahimelech's son Abiathar escapes to David, who admits responsibility and protects him (20–23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么大卫的队伍由这样的人组成？",
+        "en": "Why is David's band made up of such people?"
+      },
+      "answer": {
+        "zh": "2 节「受窘迫的、欠债的、心里苦恼的」，是社会边缘的人。他们后来成为大卫的勇士。这与士师记 11 章耶弗他的匪徒有相似之处，也预示神常借着被排斥的人成就大事。",
+        "en": "Verse 2, the distressed, indebted and bitter, are society's margins and later become David's warriors. It resembles Jephthah's band in Judges 11 and foreshadows God using the cast-out."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么大卫把父母送往摩押？",
+        "en": "Why send his parents to Moab?"
+      },
+      "answer": {
+        "zh": "3–4 节摩押是路得的故乡，大卫的曾祖母路得是摩押人（路得记 4:13–22）。这层亲缘关系使他向摩押王求助有理由。这也是路得记与撒母耳记的一个小连结。",
+        "en": "Verses 3–4: Moab was Ruth's homeland and David's great-grandmother was Moabite (Ruth 4:13–22), a reason to seek the king's help. It is a small link between Ruth and Samuel."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "挪伯惨案说明扫罗到了什么地步？",
+        "en": "How far had Saul fallen at Nob?"
+      },
+      "answer": {
+        "zh": "16–19 节扫罗杀祭司和一座城，连他的侍卫都不肯动手（17 节），经文称之为「耶和华的祭司」。他曾因不彻底灭绝亚玛力人被弃（15 章），现在却灭绝了自己人的祭司之城，讽刺极深。这也应验了 2:31–36 对以利家的预言（亚比亚他是以利的后裔，后来被所罗门革职，列王纪上 2:27）。",
+        "en": "In vv. 16–19 Saul destroys priests and a city, and even his guards refuse (v. 17), calling them the LORD's priests. Rejected for sparing Amalek (ch. 15), he now annihilates his own priestly city, a deep irony. It also fulfills the word against Eli's house (2:31–36; Abiathar was later removed by Solomon, 1 Kings 2:27)."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "大卫为此承担了什么责任？",
+        "en": "What responsibility does David accept?"
+      },
+      "answer": {
+        "zh": "22 节「你父的全家丧命，都是因我的缘故」，他承认 21 章自己的谎言和对多益在场的预感（21:7）造成了后果。他没有推诿，而是保护亚比亚他（23 节）。圣经记载的英雄不是无过的，而是肯承认。",
+        "en": "Verse 22 admits his lie in ch. 21 and his foreboding about Doeg (21:7) had consequences. He does not shift blame and protects Abiathar (v. 23). Scripture's heroes are not blameless but able to confess."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "亚杜兰洞的四百人",
+        "en": "The Four Hundred at Adullam"
+      },
+      "note": {
+        "zh": "落魄者聚集到大卫那里。",
+        "en": "The distressed gather to David."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "多益的告密",
+        "en": "Doeg's Report"
+      },
+      "note": {
+        "zh": "一个旁观者变成凶手。",
+        "en": "A bystander becomes an executioner."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "挪伯的屠杀",
+        "en": "The Slaughter at Nob"
+      },
+      "note": {
+        "zh": "连妇女孩童也不放过。",
+        "en": "Even women and children."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "大卫的承认",
+        "en": "David's Admission"
+      },
+      "note": {
+        "zh": "「因我的缘故」。",
+        "en": "\"Because of me.\""
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "亚杜兰",
+      "note": {
+        "zh": "犹大低地的洞穴地区。",
+        "en": "A cave region in the Judean lowland."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "头目",
+      "note": {
+        "zh": "原文 sar，「首领」。",
+        "en": "Hebrew sar, \"commander.\""
+      }
+    },
+    {
+      "verse": 7,
+      "word": "便雅悯人",
+      "note": {
+        "zh": "扫罗对本支派的人诉诸私利。",
+        "en": "Saul appeals to his own tribe's self-interest."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "细麻布以弗得",
+      "note": {
+        "zh": "祭司的服饰，说明被杀的是祭司。",
+        "en": "Priestly garment, identifying the dead as priests."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "亚比亚他",
+      "note": {
+        "zh": "后来成为大卫的祭司。",
+        "en": "Later David's priest."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一次软弱的谎言，可能带来意想不到的伤害。最重要的是承认责任，并为受害的人承担。",
+    "en": "One weak lie can cause unforeseen harm. What matters is owning responsibility and carrying it for those who suffered."
+  }
+}

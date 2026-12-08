@@ -1,0 +1,233 @@
+{
+  "bookId": "1samuel",
+  "chapter": 27,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 27 章：大卫在洗革拉",
+    "en": "1 Samuel 27: David at Ziklag"
+  },
+  "subtitle": {
+    "zh": "必有一日我死在扫罗手里。",
+    "en": "Now I shall perish one day by the hand of Saul."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "大卫心里说必有一日死在扫罗手里，不如逃到非利士地，就带着六百人和两个妻子投奔迦特王亚吉（1–3）。扫罗听说大卫在迦特，就不再寻索他（4）。大卫向亚吉请求一座京外的城，亚吉把洗革拉给了他，他在那里住了一年零四个月（5–7）。他们侵夺基述人、基色人、亚玛力人，击杀居民，不留一个，夺取牲畜衣服（8–9）。他对亚吉说攻击的是犹大的南方（10）。他不留活口，免得人把他的事告诉别人（11）。亚吉信了他，以为他使本族憎恶他，必永远作仆人（12）。",
+    "en": "David thinks he will perish by Saul's hand and flees to the Philistines with 600 men and two wives, to Achish of Gath (1–3). Saul stops seeking him (4). David asks Achish for a town in the country; Achish gives Ziklag, where David lives a year and four months (5–7). They raid Geshurites, Girzites and Amalekites, killing every man and woman and taking livestock and clothes (8–9). He tells Achish he raided the Negeb of Judah (10). He leaves no survivor to bring word to Gath (11). Achish trusts him, thinking he has made himself odious to Israel and will be his servant forever (12)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "大卫投奔非利士人，是不是失去了信心？",
+        "en": "Did David lose faith by joining the Philistines?"
+      },
+      "answer": {
+        "zh": "1 节「大卫心里说」，没有说他求问了神。前几章他一再求问（23 章），这里却自己决定。经文没有直接评论，但他随即陷入欺骗亚吉、屠杀等一系列的道德难题。许多读者看到这是他软弱的时期，神仍然保守他。",
+        "en": "Verse 1, \"David said in his heart,\" does not say he inquired of God as in ch. 23. The text does not comment directly, but he falls into deceiving Achish and killing. Many read this as a weak period in which God still preserves him."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "大卫对亚吉的欺骗和对居民的屠杀怎么看？",
+        "en": "How to view the deception and killing?"
+      },
+      "answer": {
+        "zh": "9–11 节他杀尽无论男女，目的是保密，对亚吉说攻击的是犹大南方，实则是外族。这是令人不安的段落，经文如实记载，没有称赞。亚玛力人在这里再次出现（参 15 章），而这些民族曾是以色列的敌人，但大卫这样做的方式，是出于自保与欺骗，而不是神的命令。我们应当谨慎，不把它当作楷模。",
+        "en": "In vv. 9–11 he kills every man and woman to keep it secret and tells Achish he raided Judah's south while actually attacking foreigners. It is disturbing; the text records without praise. Amalekites reappear (cf. ch. 15), yet his means are self-protection and deceit, not God's command. We should not take it as a model."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "洗革拉有什么意义？",
+        "en": "What is the significance of Ziklag?"
+      },
+      "answer": {
+        "zh": "6 节说洗革拉「属犹大王，直到今日」，这是叙述者在大卫王朝之后写下的注释。大卫在这里住了一年多，积蓄了力量、结交了犹大的长老（30 章），为他日后登基做准备。",
+        "en": "Verse 6 says Ziklag belonged to Judah's kings \"to this day,\" a narrator's note after David's dynasty. David lives there over a year, gathering strength and ties with Judah's elders (ch. 30), preparing for kingship."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "亚吉为什么信任大卫？",
+        "en": "Why does Achish trust David?"
+      },
+      "answer": {
+        "zh": "12 节他以为大卫使本族以色列人憎恶他，必永远作他的仆人。他被大卫的假报告骗了。这使下一章大卫陷入两难：被要求与非利士人一起攻击以色列。",
+        "en": "In v. 12 he believes David has made himself odious to Israel and will serve him forever, deceived by David's false reports. It sets up the dilemma in ch. 28: being asked to fight Israel with the Philistines."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "逃往非利士",
+        "en": "Flight to the Philistines"
+      },
+      "note": {
+        "zh": "对扫罗的恐惧。",
+        "en": "Fear of Saul."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "洗革拉",
+        "en": "Ziklag"
+      },
+      "note": {
+        "zh": "一年零四个月。",
+        "en": "A year and four months."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "侵夺与隐瞒",
+        "en": "Raids and Concealment"
+      },
+      "note": {
+        "zh": "不留活口，欺瞒亚吉。",
+        "en": "No survivors; Achish deceived."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "亚吉的信任",
+        "en": "Achish's Trust"
+      },
+      "note": {
+        "zh": "大卫被当作永远的仆人。",
+        "en": "David seen as a permanent servant."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "心里说",
+      "note": {
+        "zh": "没有说求问了耶和华。",
+        "en": "No mention of inquiring of the LORD."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "迦特",
+      "note": {
+        "zh": "歌利亚的家乡，大卫曾在此装疯（21 章）。",
+        "en": "Goliath's home, where David feigned madness (ch. 21)."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "洗革拉",
+      "note": {
+        "zh": "在犹大南部，靠近非利士边界。",
+        "en": "In southern Judah near Philistia's border."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "侵夺",
+      "note": {
+        "zh": "原文 pashat，「突袭」。",
+        "en": "Hebrew pashat, \"to raid.\""
+      }
+    },
+    {
+      "verse": 12,
+      "word": "憎恶",
+      "note": {
+        "zh": "亚吉的误解。",
+        "en": "Achish's misjudgment."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在恐惧中的决定，常会让人走进更复杂的困境。当我们没有先求问神，要小心一步一步陷入妥协。",
+    "en": "Decisions made in fear tend to lead into complex dilemmas. When we have not sought God first, beware sliding into compromise."
+  }
+}

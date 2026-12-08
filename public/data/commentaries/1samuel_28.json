@@ -1,0 +1,248 @@
+{
+  "bookId": "1samuel",
+  "chapter": 28,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 28 章：隐·多珥的交鬼妇人",
+    "en": "1 Samuel 28: The Medium of Endor"
+  },
+  "subtitle": {
+    "zh": "耶和华已经离开你，且与你为敌，你何必问我呢？",
+    "en": "The LORD has turned from you and become your enemy. Why do you ask me?"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "非利士人聚集攻打以色列，亚吉要大卫随军出战，大卫的回答含糊（1–2）。此时撒母耳已死，扫罗曾在国中驱逐交鬼的和行巫术的人（3）。扫罗见非利士大军，心中发颤，求问耶和华，却不借梦、乌陵或先知得回答（4–6）。他改装，夜里去隐·多珥找交鬼的妇人，要她招撒母耳上来，并指着耶和华起誓她必不受刑（7–10）。妇人看见撒母耳，大声呼叫（11–13）。撒母耳说：「耶和华已经离开你，且与你为敌」，重申因为没有灭绝亚玛力人，国权要给大卫，明日扫罗和众子必与他在一处（14–19）。扫罗仆倒，毫无气力，妇人劝他进食，他才吃，当夜离去（20–25）。",
+    "en": "The Philistines muster against Israel; Achish expects David to join, and David answers ambiguously (1–2). Samuel is dead, and Saul had expelled mediums and necromancers (3). Seeing the Philistine camp Saul trembles and inquires of the LORD but gets no answer by dreams, Urim or prophets (4–6). He disguises himself and goes by night to a medium at Endor, asking her to bring up Samuel, and swears by the LORD she will not be punished (7–10). She sees Samuel and cries out (11–13). Samuel says, \"The LORD has turned from you and become your enemy,\" repeats the Amalek charge, and announces the kingdom will go to David and Saul and his sons will be with him tomorrow (14–19). Saul collapses, powerless; the woman urges him to eat and he does, then leaves that night (20–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这位「撒母耳」是真的吗？",
+        "en": "Was this really Samuel?"
+      },
+      "answer": {
+        "zh": "解经家有几种看法：一是真的撒母耳被神允许现身（12 节妇人惊叫，说明连她也没想到；撒母耳的话与他生前的预言一致，19 节的预言也应验）；二是魔鬼或灵体的伪装；三是妇人的骗术，但这难以解释 12 节的惊惶和预言的准确。经文没有给出机制，我们应承认这是难解的段落。历代教会对此有不同意见。",
+        "en": "Interpreters differ: (1) the real Samuel permitted by God to appear (the woman's shock in v. 12, and his words match earlier prophecy and come true); (2) a spirit or demon impersonating; (3) the woman's trickery, which struggles with v. 12's alarm and the accuracy. The text gives no mechanism; we should admit it is hard, and the church has held varied views."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "律法怎么看交鬼和招魂？",
+        "en": "What does the law say about mediums?"
+      },
+      "answer": {
+        "zh": "3 节扫罗曾驱逐交鬼的人，是遵守利未记 19:31、20:27 和申命记 18:10–12 的禁令。他此时因绝望违背自己的法令。这不是说召唤亡灵可行；经文强调的是扫罗走投无路：神不回答，他就去找被禁止的路。",
+        "en": "In v. 3 Saul had expelled mediums in line with Leviticus 19:31, 20:27 and Deuteronomy 18:10–12. In despair he breaks his own ban. It does not make necromancy acceptable; it stresses Saul's desperation: when God does not answer he goes the forbidden way."
+      },
+      "relatedVerses": [
+        3,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么神不回答扫罗？",
+        "en": "Why does God not answer Saul?"
+      },
+      "answer": {
+        "zh": "6 节扫罗用三种合法的途径求问：梦、乌陵、先知，都没有回应。撒母耳在 16–18 节给的理由是：耶和华已离开他，因他不听从。这与 15 章的拒绝一致，也与 1:3 的「言语稀少」相对：神对诚心寻求的人是回应的（参 23 章大卫），对扫罗则沉默。",
+        "en": "In v. 6 Saul tries three legitimate means, dreams, Urim and prophets, with no answer. Samuel's reason (vv. 16–18): the LORD has left him because he did not obey, consistent with ch. 15. God answered David (ch. 23) but is silent to Saul."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "妇人的善意说明了什么？",
+        "en": "What does the woman's kindness show?"
+      },
+      "answer": {
+        "zh": "21–25 节她冒着生命危险帮扫罗，后来还宰了肥牛犊、烤了饼款待他。这是一幅对比：被神弃绝的王，却得到一位被社会边缘化的妇人的怜悯。作者没有评论她的职业，只描写她的善意。",
+        "en": "In vv. 21–25 she risked her life for Saul and then slaughtered a fattened calf and baked bread for him. A king rejected by God receives compassion from a socially marginal woman. The author comments not on her trade but her kindness."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "神不回答",
+        "en": "God Does Not Answer"
+      },
+      "note": {
+        "zh": "梦、乌陵、先知都沉默。",
+        "en": "Dreams, Urim and prophets are silent."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "禁止的路",
+        "en": "The Forbidden Way"
+      },
+      "note": {
+        "zh": "去找交鬼的妇人。",
+        "en": "Seeking a medium."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "撒母耳的宣告",
+        "en": "Samuel's Pronouncement"
+      },
+      "note": {
+        "zh": "国权转给大卫，明日必死。",
+        "en": "Kingdom to David; death tomorrow."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "妇人的款待",
+        "en": "The Woman's Hospitality"
+      },
+      "note": {
+        "zh": "绝望中的一餐。",
+        "en": "A meal in despair."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "交鬼的",
+      "note": {
+        "zh": "原文 'ov，招魂者。",
+        "en": "Hebrew 'ov, a necromancer."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "乌陵",
+      "note": {
+        "zh": "大祭司胸牌上的求问物。",
+        "en": "An inquiry device on the high priest's breastpiece."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "隐·多珥",
+      "note": {
+        "zh": "在基利波山北，非利士营附近。",
+        "en": "North of Gilboa near the Philistine camp."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "神",
+      "note": {
+        "zh": "原文 elohim，可指神明或灵体。",
+        "en": "Hebrew elohim, a divine or spirit being."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "为敌",
+      "note": {
+        "zh": "有的译本读作「在你的敌人那里」。",
+        "en": "Some versions read \"on your enemy's side.\""
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "沉默的时候，最危险的是自己找一个禁止的答案。要继续在神所定的道路上等候，也愿意回转。",
+    "en": "In silence the greatest danger is seeking forbidden answers. Keep waiting on the paths God has appointed, and be willing to turn back."
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "bookId": "1samuel",
+  "chapter": 31,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 31 章：扫罗之死",
+    "en": "1 Samuel 31: The Death of Saul"
+  },
+  "subtitle": {
+    "zh": "扫罗和他三个儿子，与拿他兵器的人，都一同死亡。",
+    "en": "Saul and his three sons and his armor-bearer died together."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "非利士人与以色列人在基利波山交战，以色列人逃跑，约拿单、亚比拿达、麦基舒亚被杀（1–2）。扫罗被弓箭手射伤，吩咐拿兵器的人刺死他，免得被未受割礼的人凌辱，拿兵器的人惧怕不肯，扫罗伏在刀上死了，拿兵器的人也伏刀而死（3–6）。平原那边的以色列人弃城逃跑（7）。次日，非利士人割下扫罗首级，剥他军装，把军装放在亚斯她录庙里，尸身钉在伯·珊的城墙上（8–10）。基列·雅比的勇士走了一夜，把扫罗和他儿子们的尸身取下来，用火烧了，葬在雅比的垂丝柳树下，禁食七日（11–13）。",
+    "en": "The Philistines fight Israel at Mount Gilboa; Israel flees and Jonathan, Abinadab and Malchi-shua are killed (1–2). Saul is wounded by archers and asks his armor-bearer to kill him lest the uncircumcised abuse him; the armor-bearer is afraid, so Saul falls on his sword and the armor-bearer follows (3–6). Israelites across the valley abandon their towns (7). Next day the Philistines cut off Saul's head, strip his armor, put it in the temple of Ashtaroth and fasten his body to the wall of Beth-shan (8–10). The men of Jabesh-gilead travel by night, take down the bodies, burn them, bury the bones under the tamarisk at Jabesh and fast seven days (11–13)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "扫罗的死怎么理解？",
+        "en": "How should Saul's death be read?"
+      },
+      "answer": {
+        "zh": "4 节他自杀，在旧约中是极少数记载（另见士师记 16:30 参孙，亚希多弗、心利等）。经文不加评论，只是如实记载一个战败的王的结局。这与 28:19 撒母耳的预言一致。撒母耳记下 1 章对这一事件有另一个版本（亚玛力人自称杀了他），应放在一起读。",
+        "en": "His suicide in v. 4 is among the rare recorded in the Old Testament (also Samson in Judges 16, Ahithophel, Zimri). The text does not comment, simply recording the end of a defeated king. It fits Samuel's word in 28:19. 2 Samuel 1 gives another account (an Amalekite claims he killed Saul) and should be read with it."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这与约拿单的死有什么关系？",
+        "en": "How does this relate to Jonathan's death?"
+      },
+      "answer": {
+        "zh": "2 节约拿单与弟兄同死，是这卷书的悲剧。他的忠诚使他在父亲和朋友之间痛苦，最后与父亲一同战死。大卫在撒母耳记下 1 章的哀歌对此有深刻的表达。",
+        "en": "In v. 2 Jonathan dies with his brothers, the tragedy of the book: torn between father and friend, he dies with his father. David's lament in 2 Samuel 1 expresses it deeply."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "基列·雅比人为什么要冒险？",
+        "en": "Why did Jabesh-gilead risk this?"
+      },
+      "answer": {
+        "zh": "11–13 节他们走一夜，把扫罗的尸体从敌城墙上取下。这是对 11 章扫罗解救他们的感恩。这件事也显示，扫罗在人间并非没有留下善意。",
+        "en": "In vv. 11–13 they travel by night to take Saul's body from the enemy wall, gratitude for Saul's rescue in ch. 11. It shows Saul left some goodwill among people."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这一章为什么放在卷末？",
+        "en": "Why end the book here?"
+      },
+      "answer": {
+        "zh": "以扫罗之死作结，是为撒母耳记下大卫登基作背景。读者看到，扫罗的悲剧是：拣选、才干、外表与机会都有，却因不听从而失去一切。这卷书的主题，也是听命胜于献祭（15:22）。",
+        "en": "Ending with Saul's death sets the stage for David's accession in 2 Samuel. His tragedy: choice, ability, looks and opportunity, yet all lost through disobedience. The book's theme: obedience over sacrifice (15:22)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "基利波之战",
+        "en": "The Battle of Gilboa"
+      },
+      "note": {
+        "zh": "约拿单与弟兄们阵亡。",
+        "en": "Jonathan and his brothers die."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "扫罗的结局",
+        "en": "Saul's End"
+      },
+      "note": {
+        "zh": "伏在刀上死了。",
+        "en": "He falls on his sword."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "尸身被辱",
+        "en": "Body Displayed"
+      },
+      "note": {
+        "zh": "首级、军装与城墙。",
+        "en": "Head, armor and wall."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "雅比人的感恩",
+        "en": "Jabesh's Gratitude"
+      },
+      "note": {
+        "zh": "走了一夜，取回尸体。",
+        "en": "A night's journey to bring him home."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "基利波",
+      "note": {
+        "zh": "在耶斯列谷南缘的山地。",
+        "en": "Highlands at the southern edge of the Jezreel Valley."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "未受割礼的人",
+      "note": {
+        "zh": "对非利士人的轻蔑称呼。",
+        "en": "A contemptuous term for Philistines."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "亚斯她录庙",
+      "note": {
+        "zh": "非利士人以军装献给神明。",
+        "en": "Armor dedicated to their deity."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "伯·珊",
+      "note": {
+        "zh": "在约旦河谷，是非利士人控制的城。",
+        "en": "A Jordan Valley town held by the Philistines."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "垂丝柳",
+      "note": {
+        "zh": "古代作墓树。",
+        "en": "A tree used as burial marker."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一个有机会的人，也可能因不听从而失去一切。我们要珍惜神所给的机会，也要学会顺服。",
+    "en": "One with every opportunity can lose all by not listening. Cherish God's opportunities and learn obedience."
+  }
+}

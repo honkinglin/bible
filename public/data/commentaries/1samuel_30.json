@@ -1,0 +1,269 @@
+{
+  "bookId": "1samuel",
+  "chapter": 30,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 30 章：洗革拉被烧与大卫的追赶",
+    "en": "1 Samuel 30: Ziklag Burned and the Pursuit"
+  },
+  "subtitle": {
+    "zh": "大卫却倚靠耶和华他的神，心里坚固。",
+    "en": "But David strengthened himself in the LORD his God."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "大卫回到洗革拉，发现亚玛力人烧了城，掳去妇女和孩子（1–3）。众人放声大哭，大卫的两个妻也被掳（4–5）。众人要用石头打死大卫，他却倚靠耶和华，心里坚固（6）。他求问耶和华，神说可以追，必追得上，都救得回来（7–8）。六百人追到比梭溪，二百人疲乏留下，四百人前去（9–10）。他们遇见一个被亚玛力人撇弃的埃及少年，给他饼和水，他同意带路（11–16）。大卫击杀亚玛力人，只有四百骑骆驼的少年逃脱，所有被掳的人和财物都夺回，没有失落一个（17–20）。回来时，有人不愿分给留守的二百人，大卫说应当平分，并定为以色列的律例（21–25）。大卫又将掠物送给犹大各城的长老（26–31）。",
+    "en": "David returns to Ziklag to find it burned and the women and children taken by Amalekites (1–3). The men weep, and David's two wives are captured (4–5). The men speak of stoning David, but he strengthens himself in the LORD (6). He inquires; God says pursue, you will overtake and rescue all (7–8). Of 600 men, 200 are too exhausted at the brook Besor and 400 go on (9–10). They find an Egyptian slave abandoned by the Amalekites, feed him, and he leads them (11–16). David strikes them, only 400 young men on camels escape, and everything is recovered, none missing (17–20). On return some refuse to share with the 200 who stayed; David says all share equally, making it a statute for Israel (21–25). He sends gifts of spoil to the elders of Judah's towns (26–31)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「倚靠耶和华他的神，心里坚固」是什么意思？",
+        "en": "What does \"strengthened himself in the LORD\" mean?"
+      },
+      "answer": {
+        "zh": "6 节在城毁、妻儿被掳、众人要打死他的时刻，大卫没有找借口，也没有反击，而是回到神面前。这也是他先求问神（7–8 节），再行动的模式。这一节对许多人是困境中的安慰。",
+        "en": "In v. 6, with the town burned, family taken and men threatening stoning, David neither excuses nor retaliates but turns to God, then inquires (vv. 7–8) and acts. This verse has comforted many in crisis."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要平分掠物？",
+        "en": "Why share the spoil equally?"
+      },
+      "answer": {
+        "zh": "22–25 节有人想独占，大卫认为战利品是耶和华所赐，不是人靠自己力量得来的，所以守物资的与上阵的都应得同样的份。这成为后来的律例（民数记 31:27 有类似原则）。它体现了「恩典」的逻辑：我们所得的，不是自己的功劳。",
+        "en": "In vv. 22–25 some want to keep the spoil; David says it was given by the LORD, not won by their power, so those who guarded the baggage share equally. It becomes a statute (cf. Numbers 31:27). It embodies grace: what we have is not merely our merit."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么提到埃及少年？",
+        "en": "Why mention the Egyptian youth?"
+      },
+      "answer": {
+        "zh": "11–16 节一个被主人在病中撇弃的奴隶，成为引路人。大卫善待他，使他带路。这也展示大卫对弱者的善意，与亚玛力人对仆人的冷酷形成对比。神借着一个不起眼的人完成了计划。",
+        "en": "In vv. 11–16 an ill slave abandoned by his master becomes the guide. David's kindness to him contrasts with the Amalekites' callousness, and God accomplishes his plan through an unnoticed person."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这一章如何与扫罗的失败相呼应？",
+        "en": "How does this chapter echo Saul's failure?"
+      },
+      "answer": {
+        "zh": "扫罗因没有灭绝亚玛力人而被弃（15 章），这一章大卫击败亚玛力人，并把战利品分享出去。同时，扫罗在 28 章得不到神的回答，而大卫在 30:7–8 得到。两章并置，使读者清楚看到神的选择。",
+        "en": "Saul was rejected for not destroying Amalek (ch. 15); here David defeats them and shares the spoil. Saul receives no answer in ch. 28 while David does in 30:7–8. The pairing makes God's choice plain."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        7,
+        8,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "大卫送礼给各城长老有什么意义？",
+        "en": "What is the point of David's gifts to the elders?"
+      },
+      "answer": {
+        "zh": "26–31 节这些城邑是大卫逃亡期间到过的地方，他以礼物回报他们的接待，也为日后得到犹大的支持铺路（撒母耳记下 2 章）。这是感恩，也是政治智慧，经文称这些物为「从耶和华仇敌那里夺来」。",
+        "en": "The towns in vv. 26–31 are places David visited as a fugitive; his gifts repay hospitality and prepare Judah's later support (2 Samuel 2). It is gratitude and political wisdom, spoil from \"the LORD's enemies.\""
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "城被烧毁",
+        "en": "The Town Burned"
+      },
+      "note": {
+        "zh": "妻子儿女都被掳去。",
+        "en": "Wives and children taken."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "心里坚固",
+        "en": "Strengthened in the LORD"
+      },
+      "note": {
+        "zh": "众人要打死他，他却倚靠神。",
+        "en": "The men talk of stoning him; he trusts God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "求问与应许",
+        "en": "Inquiry and Promise"
+      },
+      "note": {
+        "zh": "「必追得上，都救得回来」。",
+        "en": "\"You will surely overtake and rescue.\""
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "平分的律例",
+        "en": "The Statute of Equal Sharing"
+      },
+      "note": {
+        "zh": "守物资与上阵的同得。",
+        "en": "Those who stayed share equally."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "亚玛力人",
+      "note": {
+        "zh": "以色列的世仇。",
+        "en": "Israel's long-time enemy."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "心里坚固",
+      "note": {
+        "zh": "原文 chazaq，「使自己刚强」。",
+        "en": "Hebrew chazaq, \"to strengthen oneself.\""
+      }
+    },
+    {
+      "verse": 9,
+      "word": "比梭溪",
+      "note": {
+        "zh": "在南地，注入地中海。",
+        "en": "In the Negeb, flowing toward the Mediterranean."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "平分",
+      "note": {
+        "zh": "原文「他们要一同分」。",
+        "en": "Hebrew \"they shall share alike.\""
+      }
+    },
+    {
+      "verse": 26,
+      "word": "仇敌",
+      "note": {
+        "zh": "亚玛力人，对应 15 章。",
+        "en": "The Amalekites, cf. ch. 15."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当一切都失去时，仍然可以回到神面前，重新得力。得到恩典的人，也应当慷慨地与别人分享。",
+    "en": "When everything is lost we can still return to God and be strengthened. Those who receive grace should share generously."
+  }
+}
