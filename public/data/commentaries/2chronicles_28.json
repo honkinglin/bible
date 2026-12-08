@@ -1,0 +1,254 @@
+{
+  "bookId": "2chronicles",
+  "chapter": 28,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志下 第 28 章：亚哈斯的背道",
+    "en": "2 Chronicles 28: Ahaz's Apostasy"
+  },
+  "subtitle": {
+    "zh": "这亚哈斯王在急难的时候，越发得罪耶和华。",
+    "en": "In the time of his distress, King Ahaz became even more unfaithful to the LORD."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "亚哈斯二十岁登基，作王十六年，不像大卫行正事，反行以色列诸王的道，铸造巴力的像，在欣嫩子谷烧香，用火焚烧自己的儿女，又在邱坛和各青翠树下献祭（1–4）。耶和华把他交在亚兰王和以色列王比加手里，一日杀了犹大人十二万（5–6），以法莲勇士杀了王子玛西雅等人（7），又掳去二十万妇女儿童（8）。先知俄德出来责备以色列人：你们岂不也有得罪耶和华的事吗？要把掳来的弟兄释放回去（9–11）。以法莲几位族长也说不可带进这些人（12–13）。于是兵丁留下被掳的人，众首领给他们衣服、鞋，让他们吃喝、抹膏，让软弱的骑驴，送到耶利哥（14–15）。亚哈斯向亚述求助，亚述王提革拉毗列色上来却欺凌他，他从殿里取财宝给亚述也无济于事（16–21）。他在急难时越发得罪耶和华，祭祀大马士革的神，毁坏殿里的器皿，封锁殿门，各处立邱坛（22–25）。他死后葬在耶路撒冷城里，没有送入列王的坟墓（27）。",
+    "en": "Ahaz becomes king at twenty, reigns sixteen years, does not do right as David did, follows Israel's kings, makes images for the Baals, burns incense in the Valley of Ben-hinnom and burns his sons in fire, and sacrifices at high places and under green trees (1–4). The LORD gives him into the hands of the king of Aram and of Pekah of Israel, who kills 120,000 in Judah in one day (5–6); Zichri of Ephraim kills the king's son Maaseiah and others (7); and 200,000 women and children are carried off (8). The prophet Oded rebukes Israel: are you not guilty before the LORD yourselves? Send the captives back (9–11). Some Ephraimite leaders also say not to bring them in (12–13). The soldiers leave the captives and plunder before the officials, who clothe them, give them sandals, food, drink and ointment, put the weak on donkeys and bring them to Jericho (14–15). Ahaz appeals to Assyria, but Tiglath-pileser afflicts him instead, and the temple treasures he gave do not help (16–21). In his distress he becomes even more unfaithful, sacrificing to Damascus's gods, cutting up the temple vessels, shutting its doors and setting up altars everywhere (22–25). He is buried in Jerusalem but not in the kings' tombs (27)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「焚烧自己的儿女」是什么意思？",
+        "en": "What does 'burned his sons' mean?"
+      },
+      "answer": {
+        "zh": "3 节说亚哈斯在欣嫩子谷烧香，用火焚烧他的儿女，行外邦人的可憎之事。这指向以孩童献祭，常与摩洛崇拜相关（凭记忆，需核对）。圣经明确把这看为严重的罪（申命记 18:10，凭记忆，需核对）。读者读到这里会感到沉重，这也是历代志评价他为历代最坏之王的重要原因。",
+        "en": "Verse 3 says Ahaz burned incense in the Valley of Ben-hinnom and burned his sons in the fire, following the abominations of the nations. It points to child sacrifice, often associated with Molech worship (from memory; to be checked). Scripture clearly treats it as a grave sin (Deuteronomy 18:10; from memory; to be checked). Readers will find it heavy, and it is a main reason Chronicles judges him one of the worst kings."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么犹大被北国所败？",
+        "en": "Why is Judah defeated by the north?"
+      },
+      "answer": {
+        "zh": "5–6 节说是因为犹大人「离弃了耶和华」，所以神把他们交给亚兰和以色列。数字（一日杀十二万、掳走二十万人）常被认为庞大，也可能含夸张（凭记忆，需核对）。读者宜注意叙述的方式：战败不是偶然，而是与国家的背道相连。",
+        "en": "Verses 5–6 say it was because they had forsaken the LORD that he gave them to Aram and Israel. The numbers (120,000 killed in a day, 200,000 captured) are often thought large and may include hyperbole (from memory; to be checked). Note how the narrative presents defeat: not as chance but as tied to national apostasy."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "俄德的话为什么有力？",
+        "en": "Why is Oded's word powerful?"
+      },
+      "answer": {
+        "zh": "9–11 节先知俄德对得胜的以色列军说，你们杀戮、奴役弟兄，岂不也有得罪耶和华的事吗？胜利者往往以为神站在自己这边，先知提醒他们神对犹大的审判不等于对自己的认可。这是对得胜者的一个沉重提醒：战争的胜利不是道德的证明。",
+        "en": "In verses 9–11 the prophet Oded tells the victorious Israelite army that their killing and enslaving of brothers is also guilt before the LORD. Victors often assume God is on their side; the prophet reminds them God's judgment on Judah is no endorsement of them. It is a sobering note to victors: military success is no moral proof."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "被掳者得到怎样的待遇？",
+        "en": "How are the captives treated?"
+      },
+      "answer": {
+        "zh": "12–15 节以法莲的族长站出来反对，兵丁放下所掠，众首领用掠物给赤身的人穿衣、穿鞋，给他们吃喝、抹膏，让软弱的骑驴，送到耶利哥。这幅图景很细致，常使人联想起耶稣关于撒马利亚人的比喻（路加福音 10:30–37，凭记忆，需核对）。这是敌人之间出现的怜悯，值得注意。",
+        "en": "In verses 12–15 Ephraimite leaders stand up, the soldiers leave the spoil, and the leaders use it to clothe the naked, give sandals, food, drink and ointment, put the weak on donkeys and bring them to Jericho. The detailed picture often recalls Jesus' parable of the Samaritan (Luke 10:30–37; from memory; to be checked). It is mercy appearing between enemies, worthy of note."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "求助亚述为什么反而更糟？",
+        "en": "Why does asking Assyria make it worse?"
+      },
+      "answer": {
+        "zh": "16–21 节亚哈斯因多国攻击，向亚述求助，从殿里和王宫取财宝给亚述王，但亚述王「欺凌他」，并没有帮助。22 节说他「在急难的时候，越发得罪耶和华」，转去祭祀战胜者的神。这是一个典型的恶性循环：危机中离神更远，又以更多错误的倚靠去应对。",
+        "en": "Verses 16–21 say that under attack from several nations Ahaz appeals to Assyria and takes treasures from the temple and palace for its king, but Assyria afflicts rather than helps him. Verse 22 says in his distress he became even more unfaithful, turning to the gods of his conqueror. It is a typical vicious cycle: moving further from God in crisis and answering with more wrong reliance."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "焚烧儿女",
+        "en": "Burning His Sons"
+      },
+      "note": {
+        "zh": "行外邦人可憎之事。",
+        "en": "The abominations of the nations."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "俄德的责备",
+        "en": "Oded's Rebuke"
+      },
+      "note": {
+        "zh": "得胜者也有罪。",
+        "en": "Victors are guilty too."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15
+      ],
+      "title": {
+        "zh": "送到耶利哥",
+        "en": "Taken to Jericho"
+      },
+      "note": {
+        "zh": "仇敌间的怜悯。",
+        "en": "Mercy between enemies."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22
+      ],
+      "title": {
+        "zh": "急难中更背道",
+        "en": "More Unfaithful in Distress"
+      },
+      "note": {
+        "zh": "恶性循环。",
+        "en": "A vicious cycle."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "欣嫩子谷",
+      "note": {
+        "zh": "后来「地狱」（Gehenna）一词的来源（凭记忆，需核对）。",
+        "en": "Later source of 'Gehenna' (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "俄德",
+      "note": {
+        "zh": "北国的先知。",
+        "en": "A northern prophet."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "棕树城耶利哥",
+      "note": {
+        "zh": "在犹大和以法莲边界。",
+        "en": "On the Judah–Ephraim border."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "放肆",
+      "note": {
+        "zh": "原文 hifria'，使失去约束。",
+        "en": "Hebrew hifria', 'cast off restraint'."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "得罪",
+      "note": {
+        "zh": "原文 ma'al，「不忠」。",
+        "en": "Hebrew ma'al, 'unfaithful'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "危机中，我们的第一反应揭示了我们真正的倚靠。愿我们在最黑暗的时候，也仍然朝向神。",
+    "en": "In crisis our first reaction reveals what we really lean on. May we still turn toward God in the darkest hour."
+  }
+}
