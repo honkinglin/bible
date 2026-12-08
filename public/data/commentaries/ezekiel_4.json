@@ -1,0 +1,260 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 4 章：象征的行动",
+    "en": "Ezekiel 4: The Sign Acts"
+  },
+  "subtitle": {
+    "zh": "你要拿一块砖，摆在你面前，将一座耶路撒冷城画在其上",
+    "en": "take a brick, place it before you, and draw on it the city of Jerusalem."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "神吩咐以西结用砖画耶路撒冷，摆上攻城的模型，放铁鏊作铁墙，作为以色列家的预兆（1–3）。他要向左侧卧三百九十日，担当以色列的罪孽；再向右侧卧四十日，担当犹大家的罪孽，一日顶一年（4–8）。他要吃定量的杂粮饼，喝定量的水（9–11），用粪烘烤；他抗议后，神改为牛粪（12–15）。这些行动象征耶路撒冷围城中的缺粮与忧惧（16–17）。",
+    "en": "God has Ezekiel draw Jerusalem on a brick, set up a model siege and place an iron plate as a wall, a sign to Israel (1–3). He lies on his left side 390 days bearing Israel's guilt, then 40 days on his right for Judah, a day for a year (4–8). He eats rationed mixed-grain bread and drinks rationed water (9–11), baked over dung; after his protest God allows cow dung (12–15). The acts picture scarcity and dread in the siege (16–17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以西结真的侧卧了四百三十天吗？",
+        "en": "Did Ezekiel really lie down 430 days?"
+      },
+      "answer": {
+        "zh": "经文按字面写出日数，许多解经者认为这是真实的象征行动，也有人认为是异象中的行动，或分段进行。希腊文译本在数字上有不同（凭记忆，需核对）。无论哪种，重点是借身体的行动，使围城的苦难可见。",
+        "en": "The text gives the days literally; many take it as a real sign act, others as in vision or in stages. The Greek translation differs in the number (from memory; to be checked). Either way the point is making the siege's suffering visible through bodily action."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "390 与 40 天分别代表什么？",
+        "en": "What do 390 and 40 days represent?"
+      },
+      "answer": {
+        "zh": "「一日顶一年」，意味着以色列与犹大的罪孽年数。390 年与 40 年的具体所指有多种解释，如从某个王朝或圣殿建立起算，没有定论。数字象征罪孽被「担当」的分量，也可能与四十年旷野的数字呼应。",
+        "en": "'A day for a year' stands for years of Israel's and Judah's guilt. The specific reckoning of 390 and 40 is debated (from a dynasty or the temple's founding, for example) without consensus. The numbers symbolize the weight of guilt borne and may echo the forty wilderness years."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "以西结「担当罪孽」是替他们赎罪吗？",
+        "en": "Does Ezekiel 'bearing guilt' atone for them?"
+      },
+      "answer": {
+        "zh": "不是。他是以身体为象征，让人看见罪的后果，而不是替他们赎罪。圣经里真正的赎罪不在先知的侧卧。这也不是在指责任何病人或卧床者「有罪」。",
+        "en": "No. He is a bodily symbol showing guilt's consequences, not making atonement. Scripture's atonement is not in the prophet's lying down. Nor does it say anyone who is ill or bedridden is guilty."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "用人粪烘饼是什么意思？以西结为何抗议？",
+        "en": "What does baking over human dung mean, and why did Ezekiel protest?"
+      },
+      "answer": {
+        "zh": "这象征被掳之地所吃的「不洁净的食物」（13 节）。以西结身为祭司，向来遵守洁净的规条，因此抗议（14 节）。神允许改为牛粪，显示神体恤他，也显示祂的目的是象征，不是羞辱。这段与饮食、卫生有关，现代读者不必效仿。",
+        "en": "It symbolizes the 'unclean food' eaten in exile (verse 13). As a priest who had kept purity rules, Ezekiel protested (verse 14). God allows cow dung, showing care for him and a purpose of symbol, not humiliation. It concerns food and hygiene, and modern readers need not imitate it."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么这些行动要「在众人眼前」？",
+        "en": "Why must these acts be done before the people?"
+      },
+      "answer": {
+        "zh": "被掳者相信耶路撒冷不会陷落。先知用看得见的行动打破幻想：围城是真的，缺粮是真的。真话有时需要演出来，才能进入拒绝听的耳朵。",
+        "en": "The exiles believed Jerusalem would not fall. The prophet's visible acts break the illusion: the siege is real and so is scarcity. Sometimes truth must be enacted to reach ears that refuse to hear."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        12,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "砖上的耶路撒冷",
+        "en": "Jerusalem on a Brick"
+      },
+      "note": {
+        "zh": "用一块砖与一个铁鏊，作围城的模型。",
+        "en": "A brick and an iron plate form a siege model."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "左侧右侧",
+        "en": "Left Side and Right"
+      },
+      "note": {
+        "zh": "以身体承受罪孽的象征，一日顶一年，被绳索捆绑。",
+        "en": "A bodily symbol of guilt, a day for a year, bound with ropes."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "定量的饼",
+        "en": "Rationed Bread"
+      },
+      "note": {
+        "zh": "按分两吃，按制子喝，象征围城时的粮食缺乏。",
+        "en": "Bread by weight and water by measure picture siege scarcity."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "以西结的抗议",
+        "en": "Ezekiel's Protest"
+      },
+      "note": {
+        "zh": "神体恤祭司的洁净，改为牛粪。",
+        "en": "God honors the priest's purity and allows cow dung."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "砖",
+      "note": {
+        "zh": "巴比伦泥砖可书写刻画，适合画城。",
+        "en": "Babylonian clay bricks could be inscribed, suited to drawing a city."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "铁鏊",
+      "note": {
+        "zh": "在先知与城之间，象征神与城之间的隔绝。",
+        "en": "Between prophet and city, a barrier between God and the city."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "三百九十日",
+      "note": {
+        "zh": "对应以色列作孽的年数，具体算法有争议。",
+        "en": "Matching years of Israel's guilt; reckoning is debated."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "二十舍客勒",
+      "note": {
+        "zh": "约两百多克（凭记忆，需核对），是极少的口粮。",
+        "en": "About two hundred-some grams (from memory; to be checked): a meager ration."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "自死的",
+      "note": {
+        "zh": "祭司律法禁吃自死或被撕裂的肉。",
+        "en": "Priestly law forbade eating what died naturally or was torn by beasts."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "有时候，神的话需要通过「陪伴的行动」而不是语言来传达。想想你身边的人，在言语之外，是否可以用行动表达关心与诚实？",
+    "en": "Sometimes God's word comes through accompanying action rather than words. Think of someone near you: besides speech, can action express care and honesty?"
+  }
+}

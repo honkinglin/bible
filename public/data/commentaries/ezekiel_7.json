@@ -1,0 +1,262 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 7 章：结局到了",
+    "en": "Ezekiel 7: The End Has Come"
+  },
+  "subtitle": {
+    "zh": "结局到了，结局到了地的四境！",
+    "en": "The end! The end has come upon the four corners of the land."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "神对以色列地宣告：「结局到了」（1–2），神的怒气要照他们的行为临到（3–4）。灾一次接一次来到，日子快到了（5–7）。杖已开花，骄傲已发芽（10），买卖已无意义（12–13）。号角已吹，却无人出战（14），在外有刀剑，在内有瘟疫饥荒（15）。人们手软膝弱，抛银于街上，金银不能救他们（17–19）。圣殿被亵渎（20–22），地遍满流血的罪（23）；人们向先知求异象，却求不到（26–27）。",
+    "en": "God declares to the land of Israel: 'The end has come' (1–2), his anger coming according to their ways (3–4). Disaster follows disaster, the day is near (5–7). The rod has blossomed, pride has budded (10), and buying and selling lose meaning (12–13). The trumpet sounds yet no one goes to battle (14); sword outside, plague and famine inside (15). Hands go limp, knees turn to water, silver is thrown in the streets and cannot save them (17–19). The temple is desecrated (20–22), the land full of bloodshed (23), and people seek a vision from prophets in vain (26–27)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「结局」指什么？",
+        "en": "What is 'the end'?"
+      },
+      "answer": {
+        "zh": "「结局」指耶路撒冷与以色列地被毁的时刻，也就是巴比伦的最后进攻（主前 586 年，凭记忆，需核对）。这一章用重复的短句与诗歌式的节奏，表现灾难的急迫，像钟声一遍遍敲响。",
+        "en": "'The end' means the destruction of Jerusalem and the land, Babylon's final assault (586 BC; from memory; to be checked). The chapter's repeated short phrases and poetic rhythm convey urgency like a tolling bell."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这是对所有受苦者的宣告吗？",
+        "en": "Is this a statement about all who suffer?"
+      },
+      "answer": {
+        "zh": "不是。这是针对当时背约的耶路撒冷的宣告，不是说所有灾难都因个人的罪而来。读者不应对遭遇战争、灾害或疾病的人说「这是神的审判」。神在后文也会拒绝简单的「因果」说法（如 18 章）。",
+        "en": "No. It is a proclamation on covenant-breaking Jerusalem of that time, not a claim that every disaster comes from personal sin. Readers must not tell those in war, disaster or illness 'this is God's judgment'. Later the book rejects simple cause-and-effect (as in chapter 18)."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "10–11 节「杖已开花」是什么意思？",
+        "en": "What does 'the rod has blossomed' in vv. 10–11 mean?"
+      },
+      "answer": {
+        "zh": "「杖」常被理解为暴力或惩罚的工具（可能是巴比伦，也可能是以色列自己的强暴）；「开花、发芽」指时机已成熟。11 节的原文难解，译本差异很大，应带着试探性的态度阅读。",
+        "en": "The 'rod' is often taken as an instrument of violence or punishment (Babylon, or Israel's own violence); 'blossomed, budded' means the time is ripe. The Hebrew of verse 11 is difficult and translations vary widely, so read tentatively."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "19 节金银为什么「作了罪孽的绊脚石」？",
+        "en": "Why did gold and silver become 'a stumbling block' in v. 19?"
+      },
+      "answer": {
+        "zh": "财富本身不是罪，但他们把财富当作安全感，甚至用金银制造偶像（20 节）。灾难来临时，金银买不到饱足与拯救。这提醒读者，对财富的倚靠是脆弱的。",
+        "en": "Wealth itself is not sin, but they treated it as security and even made idols from silver and gold (verse 20). In disaster it buys neither satisfaction nor rescue, warning that reliance on wealth is fragile."
+      },
+      "relatedVerses": [
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "17–18 节的绝望情绪应如何看待？",
+        "en": "How should the despair in vv. 17–18 be viewed?"
+      },
+      "answer": {
+        "zh": "这几节描写灾难中人的身体反应：手发软、膝弱如水、用麻布束腰、头上光秃、羞愧。这是对灾难的诚实记录。如果你自己正感到类似的惊恐与无力，请不要独撑：告诉信任的人，或联系当地的心理援助与危机热线。",
+        "en": "These verses describe bodily reactions in disaster: limp hands, knees like water, sackcloth, shaved heads, shame, an honest record. If you feel similar terror or powerlessness, do not bear it alone: tell someone you trust or contact local mental-health or crisis lines."
+      },
+      "relatedVerses": [
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "结局到了",
+        "en": "The End Has Come"
+      },
+      "note": {
+        "zh": "简短而重复的宣告，传达灾难的迫近。",
+        "en": "Short, repeated declarations convey disaster's nearness."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "一灾接一灾",
+        "en": "Disaster After Disaster"
+      },
+      "note": {
+        "zh": "时候到了，日子近了，神按他们的行为报应。",
+        "en": "The time has come, the day is near; God repays according to their ways."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "无人出战",
+        "en": "No One Goes to Battle"
+      },
+      "note": {
+        "zh": "号角已吹，士气崩溃，金银无济于事。",
+        "en": "The trumpet sounds, morale collapses, gold and silver cannot help."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "圣所被亵渎",
+        "en": "The Sanctuary Profaned"
+      },
+      "note": {
+        "zh": "圣殿成了掠物，先知、祭司、长老都无话可说。",
+        "en": "The temple becomes plunder, and prophet, priest and elder have nothing to say."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "结局",
+      "note": {
+        "zh": "qets，意味着终点，与阿摩司书 8:2 的「结局」同词（凭记忆，需核对）。",
+        "en": "Qets, 'end', the same word as in Amos 8:2 (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "骄傲",
+      "note": {
+        "zh": "骄傲像植物发芽，意味着恶已成熟。",
+        "en": "Pride like a plant budding: evil has ripened."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "绊脚石",
+      "note": {
+        "zh": "金银使人跌倒，不能救人。",
+        "en": "Gold and silver trip people up and cannot save."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "锁链",
+      "note": {
+        "zh": "用锁链，指被掳的命运或不公的处罚。",
+        "en": "A chain, hinting at captivity or unjust punishment."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "求异象",
+      "note": {
+        "zh": "灾难中人们求问先知，却求不到。",
+        "en": "In disaster they seek prophets but find none."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当你拥有的东西一一被拿走，什么还留下？这一章提醒我们把倚靠放在不会被拿走的上。",
+    "en": "When what you own is taken away one by one, what remains? This chapter urges us to rest on what cannot be taken."
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 5 章：三分之一",
+    "en": "Ezekiel 5: A Third and a Third"
+  },
+  "subtitle": {
+    "zh": "这就是耶路撒冷。我曾将她安置在列邦之中；列国都在她的四围。",
+    "en": "This is Jerusalem, which I have set in the center of the nations, with countries all around her."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "神吩咐以西结用快刀剃头发和胡须，用天平分成三份（1）。三分之一在城中焚烧，三分之一在城四围用刀砍碎，三分之一任风吹散（2）；少数几根包在衣襟里（3），其中一些也被扔进火里（4）。神说：这就是耶路撒冷，她被安置在列国之中，却比列国更恶（5–6）。因此神要在列国眼前审判她（7–10），不顾惜、不怜悯（11），三分之一死于瘟疫饥荒，三分之一倒在刀下，三分之一分散（12）。她要成为羞辱与警戒（14–17）。",
+    "en": "God has Ezekiel shave his head and beard with a sharp sword and divide the hair by scales (1). A third is burned in the city, a third struck with the sword around it, a third scattered to the wind (2); a few strands are kept in his robe (3), some of which are thrown into the fire (4). God says: this is Jerusalem, set among the nations yet worse than they (5–6). So God will judge her before the nations (7–10), with no pity (11): a third dies by plague and famine, a third by the sword, a third scattered (12). She will become a reproach and warning (14–17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "剃头发是什么意思？",
+        "en": "What does shaving the hair mean?"
+      },
+      "answer": {
+        "zh": "祭司被禁止剃光头（凭记忆，需核对：利未记 21:5），这个行动对以西结来说是羞辱的。头发象征耶路撒冷的居民，被分成三份，预示他们的命运。这是对居民的象征，不是对剃发者的评断。",
+        "en": "Priests were forbidden to shave their heads (from memory; to be checked: Leviticus 21:5), so the act was shameful for Ezekiel. The hair symbolizes Jerusalem's inhabitants, divided into thirds to foreshadow their fate. It is a symbol of the inhabitants, not a judgment on anyone who shaves."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「三分之一」各是什么结局？",
+        "en": "What fate does each 'third' hold?"
+      },
+      "answer": {
+        "zh": "2 节与 12 节对应：三分之一死于火、瘟疫与饥荒；三分之一死于刀；三分之一分散，仍被刀追赶。结果是被围的惨状，也是后来历史的概括：一部分人死于围城，一部分被杀，一部分被掳或逃散。",
+        "en": "Verses 2 and 12 correspond: a third die by fire, plague and famine, a third by the sword, a third scattered and still pursued. It summarizes the siege's horror and the later course: some died in the siege, some were killed, some taken or scattered."
+      },
+      "relatedVerses": [
+        2,
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "几根留在衣襟里的头发是什么？",
+        "en": "What are the few hairs kept in his robe?"
+      },
+      "answer": {
+        "zh": "3 节说取几根包在衣襟里，表示有少数被保存。但 4 节又将其中一些扔进火里，说明即使是这样的余民，也未必都安全。这与 6 章「剩下的人」有对照，希望是有的，但不轻易。",
+        "en": "Verse 3 keeps a few hairs in his robe, a small preserved remnant, yet verse 4 throws some into the fire, so even the remnant is not all safe. It contrasts with 'those who escape' in chapter 6: hope exists but is not cheap."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "10 节「父亲要吃儿子」是怎么回事？",
+        "en": "What is going on in v. 10, 'fathers will eat their children'?"
+      },
+      "answer": {
+        "zh": "这是围城饥荒下的可怕预告，与耶利米书 19:9、耶利米哀歌 4:10 的描写相似（凭记忆，需核对）。经文把它当作神审判的惨状，不是对这种行为的鼓励，也不是对受饥荒折磨之人的指责。读者带着悲痛与同情去读。",
+        "en": "A dreadful forecast under siege famine, like Jeremiah 19:9 and Lamentations 4:10 (from memory; to be checked). The text presents it as the horror of judgment, no encouragement of the act nor blame of those tormented by famine. Read it with grief and compassion."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么神说「我眼必不顾惜」？这是否与神的怜悯相冲突？",
+        "en": "Why does God say 'my eye will not spare'? Does it clash with his mercy?"
+      },
+      "answer": {
+        "zh": "11 节与全书的对比：神的不顾惜是对长期拒绝悔改的回应，并非喜好。在 18 章与 33 章，神说祂不喜悦恶人死亡，而喜悦他们回转（凭记忆，需核对）。这段话不能作为向任何个人或群体传达「神已放弃你」的依据。",
+        "en": "Verse 11 is read alongside the whole book: God's refusal to spare answers long refusal to repent, not delight. In chapters 18 and 33 he says he takes no pleasure in the wicked's death but in their turning (from memory; to be checked). It cannot be used to tell anyone or any group that God has given up on them."
+      },
+      "relatedVerses": [
+        11,
+        13
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "头发的三份",
+        "en": "Hair in Three Parts"
+      },
+      "note": {
+        "zh": "烧、砍、吹散，三种命运。",
+        "en": "Burned, struck, scattered: three fates."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "耶路撒冷的责任",
+        "en": "Jerusalem's Responsibility"
+      },
+      "note": {
+        "zh": "她被安置在列国之中，本该成为榜样，却比列国更恶。",
+        "en": "Set among nations to be an example, she became worse than they."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "审判在列国眼前",
+        "en": "Judgment Before Nations"
+      },
+      "note": {
+        "zh": "神的审判公开，不顾惜、不怜悯，是对长期背约的回应。",
+        "en": "Public judgment without pity answers long covenant-breaking."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "羞辱与警戒",
+        "en": "Reproach and Warning"
+      },
+      "note": {
+        "zh": "耶路撒冷成为列国的羞辱与警戒，神的话也将得证实。",
+        "en": "Jerusalem becomes a reproach and warning, and God's word is vindicated."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "快刀",
+      "note": {
+        "zh": "本为战争的利器，被用作剃刀，暗示刀剑的审判。",
+        "en": "A war weapon used as a razor, hinting sword judgment."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "列邦之中",
+      "note": {
+        "zh": "耶路撒冷被安置在列国中间，肩负见证神的使命。",
+        "en": "Jerusalem set among the nations with a mission to witness to God."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "我与你反对",
+      "note": {
+        "zh": "这是严厉的盟约控诉用语，在以西结书里反复出现。",
+        "en": "A severe covenant-lawsuit formula, recurring in Ezekiel."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "圣所",
+      "note": {
+        "zh": "偶像与可憎之物玷污了神的圣所，这是审判的核心理由。",
+        "en": "Idols and abominations defiled the sanctuary, the central ground of judgment."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "热心",
+      "note": {
+        "zh": "qin'ah，神对盟约忠诚的热切，是爱的另一面。",
+        "en": "Qin'ah: God's fervor for covenant faithfulness, the other side of love."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "被神放在「列国之中」，意味着你的生活也被人看见。你的家、工作、教会，是否在不知不觉中影响着别人对神的看法？诚实地想一想。",
+    "en": "Being placed 'among the nations' means your life is seen. In your home, work and church, are you unknowingly shaping how others see God? Reflect honestly."
+  }
+}

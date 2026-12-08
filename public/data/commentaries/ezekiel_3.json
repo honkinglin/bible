@@ -1,0 +1,254 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 3 章：守望的人",
+    "en": "Ezekiel 3: The Watchman"
+  },
+  "subtitle": {
+    "zh": "人子啊，我立你作以色列家守望的人。",
+    "en": "Son of man, I have made you a watchman for the house of Israel."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "以西结吃下书卷，口中甜如蜜（1–3）。神说以色列家额坚心硬，神使以西结的脸与额比他们更硬（4–9）。灵举起他，他心中甚苦，到提勒·亚毕，在被掳者中忧闷地坐了七日（12–15）。七日后，神立他作守望的人：警戒恶人，才不至于担血债；警戒义人，使他存活（16–21）。神又对他说，要进房屋关上门，他将被捆绑、哑口，只有神开口时才说话（22–27）。",
+    "en": "Ezekiel eats the scroll and it is sweet as honey (1–3). Israel is hard-headed and hard-hearted, but God makes his face and forehead harder (4–9). The Spirit lifts him; bitter in spirit he comes to Tel Abib and sits stunned among the exiles seven days (12–15). Then God appoints him watchman: warning the wicked frees him of blood guilt, warning the righteous keeps them alive (16–21). God tells him to go into his house and shut the door; he will be bound and mute, speaking only when God opens his mouth (22–27)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "书卷为什么「甜如蜜」？",
+        "en": "Why was the scroll 'sweet as honey'?"
+      },
+      "answer": {
+        "zh": "书卷上写的是哀号与悲痛，吃下去却是甜的。这提醒读者：神的话本身是可爱的，即使其内容是审判；而传讲它的人心里却是苦的（14 节）。同样的组合在启示录 10:9–10 再现（凭记忆，需核对）。",
+        "en": "The scroll bears lament and woe, yet tastes sweet. God's word itself is delightful even when its content is judgment, while the one who speaks it is bitter in spirit (verse 14). The same pairing returns in Revelation 10:9–10 (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「守望的人」责任是什么？",
+        "en": "What is the watchman's responsibility?"
+      },
+      "answer": {
+        "zh": "守望的人负责警戒，并不负责保证对方悔改。17–21 节指出：警戒了，无论对方是否听，他自己脱离了罪；不警戒，才要担责。这是对先知职分的描述，不应变成对一般信徒的重担，以为他人的得救全靠自己。",
+        "en": "The watchman must warn, not guarantee repentance. Verses 17–21 say that if he warns, whether or not they listen, he has saved himself; if he does not, he bears responsibility. It describes the prophetic office and should not become a crushing burden on ordinary believers, as if others' salvation depended on them."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "20 节「义人离义而犯罪」是否表示救恩可以丢失？",
+        "en": "Does v. 20, a righteous person turning to sin, mean salvation can be lost?"
+      },
+      "answer": {
+        "zh": "这是神学上有分歧的问题。许多解经者认为，这段话重点在先知的责任与盟约中的警戒，不是在回答「救恩能否丢失」。不同传统会有不同读法，读者可以参照整本书 18 章与 33 章相关的论述。",
+        "en": "This is theologically contested. Many interpreters hold the focus is the prophet's duty and covenant warning, not the question of losing salvation. Traditions differ; readers may compare the related treatments in chapters 18 and 33."
+      },
+      "relatedVerses": [
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "以西结为什么「忧忧闷闷」坐了七日？",
+        "en": "Why did Ezekiel sit 'overwhelmed' for seven days?"
+      },
+      "answer": {
+        "zh": "他刚领受沉重的使命，又来到被掳者中，心中苦闷，灵性忿激。七日的静坐类似为丧事哀悼的天数（凭记忆，需核对）。先知也有软弱与震惊，圣经没有隐藏。如果你因为责任重、情绪低落到难以起身，请告诉可信任的人，必要时寻求专业支持。",
+        "en": "He had just received a heavy commission and arrived among the exiles bitter and troubled. Seven days resembles a mourning period (from memory; to be checked). Scripture does not hide the prophet's weakness and shock. If responsibility leaves you so low you cannot get up, tell someone you trust and seek professional help if needed."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "24–27 节的哑口与捆绑是什么？",
+        "en": "What are the muteness and binding in vv. 24–27?"
+      },
+      "answer": {
+        "zh": "这是先知被限制的方式：只有神开口时他才说话。这也使他的话更有分量。有些解经者认为这是象征性的行动，另一些认为是真实的身体状态，经文没有给出细节。把它解释成医学诊断没有根据，也不应因此评断任何身体状况的人。",
+        "en": "A way of restricting the prophet: he speaks only when God opens his mouth, giving his words weight. Some read it as symbolic, others as a real bodily state; the text gives no detail. Making a medical diagnosis of it has no basis, and it must not be used to judge anyone with a bodily condition."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "吃书卷",
+        "en": "Eating the Scroll"
+      },
+      "note": {
+        "zh": "先知先吃下神的话，才能传讲，口中甜如蜜。",
+        "en": "The prophet first eats God's word, sweet as honey, before he speaks."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "比他们更硬",
+        "en": "Harder Than Theirs"
+      },
+      "note": {
+        "zh": "神使他的脸与额硬过悖逆的人，预备他的使命。",
+        "en": "God makes his face and forehead harder than theirs to prepare his task."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15
+      ],
+      "title": {
+        "zh": "忧闷七日",
+        "en": "Seven Days Overwhelmed"
+      },
+      "note": {
+        "zh": "先知也有苦楚，他先陪被掳者坐了七日。",
+        "en": "The prophet too is bitter; he first sits seven days with the exiles."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "守望的责任",
+        "en": "The Watchman's Duty"
+      },
+      "note": {
+        "zh": "警戒是守望人的责任，结果由神与听者负责。",
+        "en": "Warning is the watchman's duty; outcomes rest with God and listeners."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "甜如蜜",
+      "note": {
+        "zh": "与诗篇 119:103 对神话语的形容相近。",
+        "en": "Close to Psalm 119:103's description of God's words."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "金钢钻",
+      "note": {
+        "zh": "比火石更硬的坚硬物，形容先知的刚毅。",
+        "en": "Harder than flint, picturing the prophet's firmness."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "提勒·亚毕",
+      "note": {
+        "zh": "被掳者的聚居地，在迦巴鲁河边（凭记忆，需核对其确切位置）。",
+        "en": "The exiles' settlement by the Kebar (exact location from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "守望的人",
+      "note": {
+        "zh": "城上守望的哨兵，负责在敌人来临时警告。",
+        "en": "A sentry on the wall who warns of approaching enemies."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "哑口",
+      "note": {
+        "zh": "先知的口只在神说话时才开启。",
+        "en": "The prophet's mouth opens only when God speaks."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你不必为每个人的回应负责，但需要在你所处的位置上诚实、温柔地说出该说的话。同时，也要承认自己的苦闷，别硬撑。",
+    "en": "You need not answer for everyone's response, but in your place speak honestly and gently what needs saying. Also admit your own weariness rather than pushing through."
+  }
+}

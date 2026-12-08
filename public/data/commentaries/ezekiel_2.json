@@ -1,0 +1,249 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 2 章：人子，你站起来",
+    "en": "Ezekiel 2: Son of Man, Stand Up"
+  },
+  "subtitle": {
+    "zh": "人子啊，你站起来，我要和你说话。",
+    "en": "Stand up on your feet and I will speak to you."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "神称以西结为「人子」，叫他站起来，灵进入他里面（1–2）。神差他往悖逆的以色列人那里去，他们面无羞耻，心里刚硬（3–4）。无论听与不听，他们必知道他们中间有了先知（5）。神吩咐他不要怕荆棘、蒺藜与蝎子，也不要惊惶（6–7），不要像他们一样悖逆（8）。然后一只手伸出来，手中有书卷，内外写着哀号、叹息、悲痛的话（9–10）。",
+    "en": "God calls Ezekiel 'son of man', tells him to stand, and the Spirit enters him (1–2). He is sent to a rebellious Israel, impudent and stubborn (3–4). Whether they listen or not they will know a prophet has been among them (5). He must not fear thorns, briers and scorpions nor be dismayed (6–7), and must not rebel as they do (8). A hand extends a scroll written front and back with lament, mourning and woe (9–10)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「人子」是什么意思？",
+        "en": "What does 'son of man' mean?"
+      },
+      "answer": {
+        "zh": "在以西结书里，「人子」一词出现近 90 次（凭记忆，需核对），意思是「人」，强调他是有限的凡人，站在神的荣耀面前。它与新约耶稣自称「人子」的用法相关，但两者的背景不同，不要简单画等号。",
+        "en": "In Ezekiel 'son of man' appears nearly ninety times (from memory; to be checked), meaning 'human being', stressing his creaturely limits before God's glory. It relates to Jesus' use of the term in the New Testament but the contexts differ, so do not simply equate them."
+      },
+      "relatedVerses": [
+        1,
+        3,
+        6,
+        8
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要先「站起来」，灵才进入他里面？",
+        "en": "Why must he stand before the Spirit enters?"
+      },
+      "answer": {
+        "zh": "1 节是命令「站起来」，2 节是灵使他站起来。顺序暗示：神的话要求人回应，而回应的力量由神的灵赐予。人先俯伏，是敬畏；人再站立，是领受差遣。",
+        "en": "Verse 1 commands standing, and verse 2 says the Spirit makes him stand. The order suggests God's word asks a response, and the strength to respond is given by his Spirit. Prostration is awe; standing is receiving a commission."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神为什么说以色列人「悖逆」？",
+        "en": "Why does God call Israel 'rebellious'?"
+      },
+      "answer": {
+        "zh": "3–4 节说他们和列祖「违背我，直到今日」，是从历史上长期背约的角度说的。「面无羞耻、心里刚硬」描述的是群体的态度，不是对每一个个人的判断。流亡者中也有忠心的人，不应把这句话套到任何现代群体身上。",
+        "en": "Verses 3–4 say they and their fathers 'have rebelled to this day', speaking of long covenant breach. 'Impudent and stubborn' describes the community's attitude, not each person; faithful people lived among the exiles. The phrase must not be applied to any modern group."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "明知他们不听，为什么还要差他去？",
+        "en": "Why send him if they will not listen?"
+      },
+      "answer": {
+        "zh": "神的目的是：「必知道在他们中间有了先知」（5 节）。先知的成功不由听众的反应衡量，而由忠心传讲衡量。这对今天的传讲者与关心者也是安慰：忠心不等于必见果效。",
+        "en": "God's purpose: 'they will know that a prophet has been among them' (verse 5). A prophet's success is measured by faithfulness, not audience response, a comfort for anyone who speaks or cares for others without visible results."
+      },
+      "relatedVerses": [
+        5,
+        7
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "吃书卷是什么意思？",
+        "en": "What does eating the scroll mean?"
+      },
+      "answer": {
+        "zh": "「开口吃我所赐给你的」（8 节）表示先知要先完全接受神的话，再传讲。书卷上写着哀号、叹息、悲痛（10 节），传讲的内容很沉重，3 章还会说吃的时候口中「甜如蜜」。",
+        "en": "'Open your mouth and eat what I give you' (verse 8) means the prophet must fully receive God's word before speaking it. The scroll holds lament, mourning and woe (verse 10), a heavy message; chapter 3 adds that it tasted 'sweet as honey'."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "站起来",
+        "en": "Stand Up"
+      },
+      "note": {
+        "zh": "俯伏的人被神的灵扶起，预备领受差遣。",
+        "en": "The prostrate man is raised by God's Spirit to receive a commission."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "被差往悖逆之家",
+        "en": "Sent to a Rebellious House"
+      },
+      "note": {
+        "zh": "神坦白告诉他：听众刚硬，但他们必知道有先知在。",
+        "en": "God tells him frankly: hard-hearted listeners, yet they will know a prophet was there."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "不要怕",
+        "en": "Do Not Fear"
+      },
+      "note": {
+        "zh": "荆棘、蒺藜、蝎子的比喻，说明工作的艰难，也说明神的陪伴。",
+        "en": "Thorns, briers and scorpions picture hardship and God's accompaniment."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "写满哀号的书卷",
+        "en": "A Scroll of Lament"
+      },
+      "note": {
+        "zh": "书卷内外都写满，信息沉重，先知要先领受。",
+        "en": "Written inside and out; a heavy message to be received first."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "人子",
+      "note": {
+        "zh": "ben-adam，「人」，强调以西结是有限的受造者。",
+        "en": "Ben-adam, 'human', stressing Ezekiel's creaturely limits."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "悖逆",
+      "note": {
+        "zh": "原文含「背叛」之意，是对盟约的违背。",
+        "en": "The Hebrew carries 'revolt', a breach of covenant."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "先知",
+      "note": {
+        "zh": "他们或听或不听，都「必知道」，是对神话语的见证。",
+        "en": "Whether they hear or not they 'will know', a witness to God's word."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "蝎子",
+      "note": {
+        "zh": "比喻环境的危险，不是实指。",
+        "en": "A figure for dangerous surroundings, not literal."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "书卷",
+      "note": {
+        "zh": "两面书写的书卷表示内容丰满，无可增补。",
+        "en": "A scroll written on both sides: full content, nothing to add."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "如果你正在一个没人愿意听的位置上，如家庭、职场或教会，这一章给你的话是：忠心比效果重要。同时，在沉重的话题上，也别独自承担，找可靠的同伴。",
+    "en": "If you stand where no one wants to listen, in family, work or church, this chapter says faithfulness matters more than results. And with heavy matters, do not carry them alone: find trusted companions."
+  }
+}
