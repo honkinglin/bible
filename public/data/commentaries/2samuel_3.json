@@ -1,0 +1,246 @@
+{
+  "bookId": "2samuel",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记下 第 3 章：押尼珥之死",
+    "en": "2 Samuel 3: The Death of Abner"
+  },
+  "subtitle": {
+    "zh": "我虽然受膏为王，今日还是软弱。",
+    "en": "I am weak today, though anointed king."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "扫罗家和大卫家争战许久，大卫日渐强盛（1）。列出大卫在希伯仑所生六个儿子（2–5）。伊施波设责备押尼珥与扫罗的妃嫔利斯巴同房，押尼珥发怒，宣布要使大卫得国（6–9、11）。他派人与大卫立约，大卫要他先带来米甲，米甲从帕铁那里被接回，帕铁一路哭着跟随（12–16）。押尼珥游说以色列长老，来见大卫，大卫设宴，打发他平安离去（17–21）。约押得知，责怪大卫，暗中追上押尼珥，把他带回，在城门的瓮洞刺死他，为亚撒黑报仇（22–27）。大卫宣告自己无罪，咒诅约押家（28–30）。他吩咐众人哀哭，自己跟在棺后，作哀歌，禁食，众人知道这非出于王意（31–37）。大卫说：「我虽然受膏为王，今日还是软弱，这洗鲁雅的两个儿子比我刚强」（38–39）。",
+    "en": "The war between Saul's house and David's lasts long, David growing stronger (1). Six sons born to David in Hebron are listed (2–5). Ish-bosheth accuses Abner of taking Saul's concubine Rizpah; Abner, angry, vows to transfer the kingdom to David (6–9, 11). He sends to David for a covenant; David demands Michal first, and she is taken from Paltiel, who follows weeping (12–16). Abner persuades Israel's elders, comes to David, is feasted and sent away in peace (17–21). Joab hears, rebukes David, summons Abner back and stabs him at the city gate to avenge Asahel (22–27). David declares himself innocent and curses Joab's house (28–30). He orders mourning, follows the bier, laments and fasts, and all see it was not by the king's will (31–37). David says, \"I am weak today, though anointed king; these sons of Zeruiah are too hard for me\" (38–39)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约押为什么杀押尼珥？",
+        "en": "Why did Joab kill Abner?"
+      },
+      "answer": {
+        "zh": "27 节明说是为弟弟亚撒黑报仇，但 24–25 节他还提出押尼珥是奸细。作者给了私人仇恨的理由，同时也暗示他可能担心押尼珥取代自己为元帅。约押的做法违反了对逃城制度的精神（民数记 35 章），是借机谋杀。",
+        "en": "Verse 27 states vengeance for Asahel, though vv. 24–25 also call Abner a spy. The author gives personal revenge and hints Joab may fear Abner replacing him as commander. Joab's act violates the spirit of the cities of refuge (Numbers 35) and is murder under cover."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "大卫为什么要把米甲接回来？",
+        "en": "Why does David demand Michal back?"
+      },
+      "answer": {
+        "zh": "13–14 节米甲是扫罗的女儿，娶她既是对旧约的恢复，也有政治意义：与扫罗家的联系可使他更容易被以色列接受。帕铁一路哭着跟随（16 节）让读者看到这件事对一个人的代价。经文没有评论，读者应当看见政治决策中的人情。",
+        "en": "Verses 13–14: Michal is Saul's daughter, a restored marriage and politically useful, easing acceptance among Israel. Paltiel's weeping follow (v. 16) shows the human cost. The text does not comment; readers should see the human side of political decisions."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "大卫对约押的咒诅怎么看？",
+        "en": "How to read David's curse on Joab?"
+      },
+      "answer": {
+        "zh": "29 节他诅咒约押家，不断有患漏症的、长大麻风的、架拐而行的、被刀杀死的、缺乏饮食的。他没有立刻惩罚约押，原因是他自己说「软弱」（39 节）。约押后来仍在位，大卫在临终前还对所罗门提到这件事（列王纪上 2:5–6）。",
+        "en": "In v. 29 he curses Joab's house with disease, crutches, the sword and want. He does not punish Joab at once, by his own admission \"weak\" (v. 39). Joab remained until David's deathbed charge to Solomon (1 Kings 2:5–6)."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        38,
+        39
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "大卫在这章怎样表现领导？",
+        "en": "How does David show leadership here?"
+      },
+      "answer": {
+        "zh": "31–37 节他公开哀哭、禁食，使众人知道他与此事无关。这既是真诚的悲痛，也是对局势的处理，使人看见他不是靠谋杀得国。33–34 节的哀歌也说押尼珥死得不应该。",
+        "en": "In vv. 31–37 he mourns and fasts publicly so all know he had no part, both sincere grief and management of the situation: he does not win the kingdom by murder. The lament in vv. 33–34 says Abner died undeservedly."
+      },
+      "relatedVerses": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "强盛与衰弱",
+        "en": "Growing Strong, Growing Weak"
+      },
+      "note": {
+        "zh": "大卫家强，扫罗家弱。",
+        "en": "David's house stronger, Saul's weaker."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "押尼珥的怒气",
+        "en": "Abner's Anger"
+      },
+      "note": {
+        "zh": "他决意使国归大卫。",
+        "en": "He resolves to transfer the kingdom."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        26,
+        27
+      ],
+      "title": {
+        "zh": "城门的谋杀",
+        "en": "Murder at the Gate"
+      },
+      "note": {
+        "zh": "约押报亚撒黑之仇。",
+        "en": "Joab avenges Asahel."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "title": {
+        "zh": "大卫的哀哭",
+        "en": "David's Mourning"
+      },
+      "note": {
+        "zh": "公开表明与此无关。",
+        "en": "Publicly showing his innocence."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "押沙龙",
+      "note": {
+        "zh": "日后成为大卫家的悲剧人物。",
+        "en": "Later the tragic figure of David's house."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "犹大的狗头",
+      "note": {
+        "zh": "押尼珥对被视为叛徒的愤慨。",
+        "en": "Abner's indignation at being called a traitor."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "瓮洞",
+      "note": {
+        "zh": "城门里面的空间，常在此谈事。",
+        "en": "The inner space of the city gate, a place for talks."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "捆绑",
+      "note": {
+        "zh": "原文「手没被绑，脚没被锁」，指他没有受审。",
+        "en": "Hebrew: hands not bound, feet not fettered, i.e. no trial."
+      }
+    },
+    {
+      "verse": 39,
+      "word": "软弱",
+      "note": {
+        "zh": "原文 rak，「柔弱」。",
+        "en": "Hebrew rak, \"tender\" or \"weak.\""
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "掌权者需要在正义与现实之间保持诚实。大卫承认自己的软弱，却没有因此参与恶事。",
+    "en": "Those in power must stay honest between justice and reality. David admits his weakness without joining the evil."
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "bookId": "2samuel",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记下 第 4 章：伊施波设之死",
+    "en": "2 Samuel 4: The Death of Ish-bosheth"
+  },
+  "subtitle": {
+    "zh": "你们要向恶人讨流他血的罪。",
+    "en": "I will require his blood at your hand."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "伊施波设听说押尼珥死了，手就发软（1）。他有两个军长巴拿和利甲（2–3）。插叙：约拿单的儿子米非波设五岁时因乳母逃跑跌伤，成了瘸腿（4）。午热时利甲和巴拿到伊施波设家，假装取麦子，刺死他午睡中的人，割下首级，带到希伯仑献给大卫，说是耶和华为他报了仇（5–8）。大卫说从前报扫罗死讯的人，他杀了作赏赐，何况恶人在床上杀义人（9–11）。他吩咐杀了二人，砍断手脚，挂在池旁，把伊施波设的首级葬在押尼珥的坟墓里（12）。",
+    "en": "Ish-bosheth, hearing Abner is dead, loses heart (1). He has two captains, Baanah and Rechab (2–3). An aside: Jonathan's son Mephibosheth, five years old, was dropped by his nurse in her flight and became lame (4). At midday Rechab and Baanah go to Ish-bosheth's house pretending to fetch wheat, stab him as he sleeps, cut off his head and bring it to David at Hebron, saying the LORD has avenged him on Saul (5–8). David says he killed the man who announced Saul's death, and how much more when wicked men kill a righteous man in his bed (9–11). He has them killed, hands and feet cut off and hung by the pool, and Ish-bosheth's head buried in Abner's tomb (12)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么忽然插入米非波设的故事？",
+        "en": "Why insert Mephibosheth's story?"
+      },
+      "answer": {
+        "zh": "4 节这一节似乎打断了叙述，但它是为 9 章做铺垫。它也说明扫罗家只剩一个无力的后裔，使这两个刺客的行动更显得没有必要。作者也借此为读者介绍一个被命运伤害的人。",
+        "en": "Verse 4 seems to interrupt but sets up ch. 9. It shows Saul's house has left only a powerless heir, making the assassins' act the more unnecessary, and introduces a person wounded by fate."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "两个刺客的话有什么问题？",
+        "en": "What is wrong with the assassins' claim?"
+      },
+      "answer": {
+        "zh": "8 节他们说「耶和华今日为我主我王……报了仇」，把谋杀说成神的作为，借此邀功。大卫不接受，正如他对 1 章亚玛力人的处理。借神的名为不义的行动辩护，是严重的错。",
+        "en": "In v. 8 they claim \"the LORD has avenged my lord the king,\" presenting murder as God's act to win favor. David rejects it as with the Amalekite in ch. 1. Using God's name to justify injustice is a grave wrong."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "大卫的处置是否过度？",
+        "en": "Was David's punishment excessive?"
+      },
+      "answer": {
+        "zh": "12 节他处死二人，并砍断手脚悬挂示众，这是古代近东常见的公开羞辱方式。经文没有评论，也不是说其他场合也应如此。读者可以注意的是：他不用这个机会获利，而是明确划清自己与暗杀的界线，并以隆重的方式埋葬伊施波设的首级。",
+        "en": "In v. 12 he has them executed and their hands and feet cut off and hung, a common public shaming in the ancient Near East. The text does not comment and does not make this a general norm. David refuses to profit, draws a line against assassination and gives Ish-bosheth's head an honorable burial."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这一章对于大卫得国有什么意义？",
+        "en": "What does it mean for David's rise?"
+      },
+      "answer": {
+        "zh": "伊施波设的死使扫罗家再无人能争国，下一章以色列众支派来到希伯仑。但经文强调：大卫的国不是靠暗杀得到的。这是对他品格的一再见证。",
+        "en": "With Ish-bosheth dead no one remains to contest the throne, and in the next chapter all Israel comes to Hebron. Yet the text stresses David's kingdom was not won by assassination, repeated witness to his character."
+      },
+      "relatedVerses": [
+        1,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "手就发软",
+        "en": "His Hands Fell Limp"
+      },
+      "note": {
+        "zh": "伊施波设失去依靠。",
+        "en": "Ish-bosheth loses his support."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "午睡时的谋杀",
+        "en": "Murder at Midday"
+      },
+      "note": {
+        "zh": "假装取麦子。",
+        "en": "Pretending to fetch wheat."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "大卫的回答",
+        "en": "David's Answer"
+      },
+      "note": {
+        "zh": "不接受以神的名为谋杀辩护。",
+        "en": "Rejecting God's name as cover for murder."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "处死与安葬",
+        "en": "Execution and Burial"
+      },
+      "note": {
+        "zh": "首级葬在押尼珥的坟墓里。",
+        "en": "The head buried in Abner's tomb."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "军长",
+      "note": {
+        "zh": "原文 sar-gedud，「军队的头领」。",
+        "en": "Hebrew sar-gedud, \"troop commander.\""
+      }
+    },
+    {
+      "verse": 4,
+      "word": "米非波设",
+      "note": {
+        "zh": "「羞耻被驱除」的意思，也作米利·巴力。",
+        "en": "Possibly \"dispelling shame\"; also Merib-baal."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "午热",
+      "note": {
+        "zh": "午睡的时间。",
+        "en": "Siesta time."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "报了仇",
+      "note": {
+        "zh": "他们把杀人说成神的伸冤。",
+        "en": "They present murder as God's vindication."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "讨流他血的罪",
+      "note": {
+        "zh": "指追讨杀人的罪。",
+        "en": "Demand accountability for murder."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "不要用神的名为自己的恶事辩护。借着不义的手段得来的「成就」，不是神的祝福。",
+    "en": "Do not defend evil in God's name. \"Success\" gained by unjust means is not God's blessing."
+  }
+}

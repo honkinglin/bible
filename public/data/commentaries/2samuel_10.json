@@ -1,0 +1,242 @@
+{
+  "bookId": "2samuel",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记下 第 10 章：对亚扪与亚兰的战争",
+    "en": "2 Samuel 10: War with Ammon and Aram"
+  },
+  "subtitle": {
+    "zh": "愿耶和华凭他的意旨而行！",
+    "en": "May the LORD do what seems good to him."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "亚扪王死了，儿子哈嫩接位，大卫派臣仆去安慰（1–2）。亚扪首领怀疑他们是探子，哈嫩剃去他们一半胡须，割断下半截衣服，打发回去（3–4）。大卫差人迎接，让他们住在耶利哥等胡须长起（5）。亚扪人知道惹怒了大卫，招募亚兰人的步兵和人马（6）。大卫差约押统军，亚扪人在城门前摆阵，亚兰人在郊野（7–8）。约押分兵，对亚比筛说「我们都当刚强……愿耶和华凭他的意旨而行」（9–12）。亚兰人和亚扪人逃跑，约押回耶路撒冷（13–14）。亚兰人又聚集，大卫亲自过约旦河到希兰，击败他们，杀死七百辆战车的人，亚兰诸王与以色列和好（15–19）。",
+    "en": "The Ammonite king dies and his son Hanun succeeds; David sends servants to comfort him (1–2). Ammonite princes suspect spies, and Hanun shaves half their beards and cuts off their garments at the hips, sending them back (3–4). David has them wait at Jericho until beards grow (5). Ammon knows they have become odious and hires Aramean infantry and others (6). David sends Joab; Ammon lines up at the gate and Aram in the open (7–8). Joab divides his forces and tells Abishai, \"Be strong... may the LORD do what seems good to him\" (9–12). Aram and Ammon flee and Joab returns to Jerusalem (13–14). Aram regroups; David himself crosses the Jordan to Helam and defeats them, killing the men of 700 chariots, and the Aramean kings make peace (15–19)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "哈嫩为什么羞辱大卫的使者？",
+        "en": "Why did Hanun humiliate David's envoys?"
+      },
+      "answer": {
+        "zh": "3 节亚扪的首领怀疑这是一次侦察，哈嫩听了他们的话。剃去半边胡须（古人视胡须为尊严）和割断衣服露出下体，是严重的羞辱，等于对大卫国宣战。这是一个关于猜疑如何使善意变成冲突的故事。",
+        "en": "In v. 3 Ammon's princes suspect scouting and Hanun heeds them. Shaving half the beard (a sign of dignity) and cutting garments to expose the body is a grave insult, tantamount to declaring war. It shows suspicion turning goodwill into conflict."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "约押的话「愿耶和华凭他的意旨而行」是什么意思？",
+        "en": "What does Joab's \"may the LORD do what seems good to him\" mean?"
+      },
+      "answer": {
+        "zh": "12 节约押在两面受敌时先作安排、互相支援，然后把结果交给神。他的话把人的努力与对神的信靠结合起来，这是这一章的亮点。约押的人品有争议，但这句话值得注意。",
+        "en": "In v. 12, facing enemies on two fronts, Joab arranges mutual support then leaves the outcome to God, combining human effort with trust. His character is disputed, but the line is notable."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这一章与下面几章有什么联系？",
+        "en": "How does this connect to what follows?"
+      },
+      "answer": {
+        "zh": "这场战争持续到 11–12 章，大卫留在耶路撒冷，约押围攻拉巴（11:1）。大卫在此章中亲自出战（17 节），而 11 章他却留在家中，这种对比为拔示巴事件做了铺垫，读者可以留意。",
+        "en": "The war continues into chs. 11–12, with Joab besieging Rabbah (11:1). David goes out himself in v. 17 yet stays home in ch. 11, a contrast that sets the stage for the Bathsheba episode."
+      },
+      "relatedVerses": [
+        7,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "亚兰人的联盟说明了什么？",
+        "en": "What does the Aramean coalition show?"
+      },
+      "answer": {
+        "zh": "6、15–19 节亚兰人在大卫击败后又联合，规模越来越大，最后被击败，诸王「与以色列人和好，归服他们」（19 节）。这表明大卫的国已成为区域强国，这是对 7 章应许的初步实现。",
+        "en": "In vv. 6 and 15–19 the Arameans coalesce again and larger, are defeated, and their kings submit (v. 19), showing David's kingdom as a regional power, a first realization of ch. 7."
+      },
+      "relatedVerses": [
+        6,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "大卫的善意",
+        "en": "David's Kindness"
+      },
+      "note": {
+        "zh": "照他父亲的恩典厚待。",
+        "en": "Kindness as to the father."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "哈嫩的羞辱",
+        "en": "Hanun's Insult"
+      },
+      "note": {
+        "zh": "剃胡须，割衣服。",
+        "en": "Shaved beards, cut garments."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "约押的安排与祷告",
+        "en": "Joab's Plan and Trust"
+      },
+      "note": {
+        "zh": "「愿耶和华凭他的意旨而行」。",
+        "en": "\"May the LORD do what seems good to him.\""
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "亚兰的联盟败亡",
+        "en": "The Aramean Coalition Falls"
+      },
+      "note": {
+        "zh": "诸王与以色列和好。",
+        "en": "The kings make peace with Israel."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "恩典",
+      "note": {
+        "zh": "原文 chesed，大卫对拿辖的回报。",
+        "en": "Hebrew chesed, David's repayment to Nahash."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "胡须",
+      "note": {
+        "zh": "男子尊严的象征。",
+        "en": "A sign of a man's dignity."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "憎恶",
+      "note": {
+        "zh": "原文 ba'ash，「发臭」。",
+        "en": "Hebrew ba'ash, \"to stink.\""
+      }
+    },
+    {
+      "verse": 12,
+      "word": "刚强",
+      "note": {
+        "zh": "原文 chazaq。",
+        "en": "Hebrew chazaq."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "大河那边",
+      "note": {
+        "zh": "指幼发拉底河。",
+        "en": "The Euphrates."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "善意被误会，常引起冲突。我们能做的，是尽力而为，把结果交给神。",
+    "en": "Good intentions get misread and cause conflict. We do our part and leave the outcome to God."
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "bookId": "2samuel",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记下 第 1 章：大卫的哀歌",
+    "en": "2 Samuel 1: David's Lament"
+  },
+  "subtitle": {
+    "zh": "英雄何竟仆倒！战具何竟灭没！",
+    "en": "How the mighty have fallen, and the weapons of war perished!"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "大卫击败亚玛力人回到洗革拉，第三天，一个衣服撕裂的人来报信，说扫罗和约拿单死了（1–4）。他自称是亚玛力人，说扫罗请他杀死自己，并拿来冠冕和镯子（5–10）。大卫撕裂衣服哀哭禁食（11–12）。他问那人为何不畏惧伸手杀耶和华的受膏者，就叫人把他杀了（13–16）。大卫作「弓歌」吊扫罗和约拿单，教导犹大人（17–18）。歌中哀叹英雄仆倒，不要在迦特传扬，咒基利波山无雨露，赞扫罗和约拿单比鹰更快，请女子为扫罗哭，并哀悼约拿单：「你向我发的爱情奇妙非常，过于妇女的爱情」（19–27）。",
+    "en": "After defeating the Amalekites David is at Ziklag when, on the third day, a man with torn clothes reports Saul's and Jonathan's death (1–4). He says he is an Amalekite, that Saul asked him to kill him, and brings the crown and armlet (5–10). David tears his clothes, mourns and fasts (11–12). He asks why the man did not fear to strike the LORD's anointed and has him killed (13–16). David composes the Song of the Bow for Judah (17–18): the mighty have fallen, do not tell it in Gath, no dew on Gilboa, Saul and Jonathan swifter than eagles, women weep for Saul, and for Jonathan, \"your love to me was extraordinary, surpassing the love of women\" (19–27)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "亚玛力人的话与撒母耳记上 31 章有什么不同？",
+        "en": "How does the Amalekite's story differ from 1 Samuel 31?"
+      },
+      "answer": {
+        "zh": "31 章扫罗伏刀自尽，这里的人说是他应扫罗的请求杀了他。常见的解释是：这人编了一个故事，想向大卫邀功，拿走冠冕和镯子（10 节）；也有人认为他可能在扫罗将死时遇见他。经文没有裁决，但大卫按他自己的口供判处他（16 节）。",
+        "en": "In 1 Samuel 31 Saul falls on his sword; here the man says he killed Saul at his request. Commonly, he fabricates a story to win favor and takes the crown and armlet (v. 10); others think he may have come upon the dying king. The text does not rule, but David judges him by his own testimony (v. 16)."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "大卫为什么处死报信的人？",
+        "en": "Why does David execute the messenger?"
+      },
+      "answer": {
+        "zh": "14–16 节理由是：他承认伸手杀了「耶和华的受膏者」。这与 24、26 章大卫一贯的立场一致：王位的转移是神的事，不容许人手夺取。这一行动也向以色列人表明，大卫没有参与扫罗之死，也不庆祝它。",
+        "en": "Verses 14–16 give the reason: by his own account he struck the LORD's anointed, consistent with David's stance in chs. 24 and 26. It also shows Israel that David had no part in Saul's death and does not celebrate it."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "哀歌的特点是什么？",
+        "en": "What marks the lament?"
+      },
+      "answer": {
+        "zh": "歌里没有提到扫罗的过错，没有借机攻击，只纪念他的勇敢与荣耀（19–24 节）。副歌「英雄何竟仆倒」（19、25、27 节）反复出现。对一个曾追杀自己的人，大卫仍用诗歌表达诚实的哀悼。这歌录在《雅煞珥书》（18 节），该书已失传。",
+        "en": "The song omits Saul's faults and seizes no chance to attack, remembering his valor and glory (vv. 19–24). The refrain \"How the mighty have fallen\" (vv. 19, 25, 27) repeats. For one who hunted him, David still offers honest mourning. It was recorded in the Book of Jashar (v. 18), now lost."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "26 节「过于妇女的爱情」该怎么理解？",
+        "en": "How to understand \"surpassing the love of women\" (v. 26)?"
+      },
+      "answer": {
+        "zh": "26 节是对约拿单的深情哀悼。「爱」在这里是盟约的语言（参撒母耳记上 18:1–4、20:17），描写忠诚、委身与舍己。「过于妇女的爱情」表示这份友谊的深度。现代有人从中读出别的含义，有人坚持是纯友谊，学者对此有争论。较稳妥的做法是：承认经文描写了一份非常深厚的友谊，而不把现代的概念硬套进去，也不必否认其中的感情。",
+        "en": "Verse 26 is a deeply felt lament for Jonathan. \"Love\" is covenant language (cf. 1 Samuel 18:1–4, 20:17) denoting loyalty, commitment and self-giving; \"surpassing the love of women\" marks its depth. Some modern readers find other meanings, others insist on pure friendship, and scholars debate. A prudent approach acknowledges an exceptionally deep friendship without forcing modern categories onto it or denying its affection."
+      },
+      "relatedVerses": [
+        26
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "噩耗",
+        "en": "The Report"
+      },
+      "note": {
+        "zh": "衣服撕裂，头蒙灰尘。",
+        "en": "Torn clothes and dust on his head."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "不敢伸手害受膏者",
+        "en": "Not Daring to Strike the Anointed"
+      },
+      "note": {
+        "zh": "报信的人被处死。",
+        "en": "The messenger is executed."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19,
+        25,
+        27
+      ],
+      "title": {
+        "zh": "英雄何竟仆倒",
+        "en": "How the Mighty Have Fallen"
+      },
+      "note": {
+        "zh": "哀歌的副歌。",
+        "en": "The lament's refrain."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26
+      ],
+      "title": {
+        "zh": "约拿单的爱",
+        "en": "Jonathan's Love"
+      },
+      "note": {
+        "zh": "深厚的友谊。",
+        "en": "A profound friendship."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "亚玛力人",
+      "note": {
+        "zh": "大卫刚击败他们（撒上 30 章）。",
+        "en": "David had just defeated them (1 Sam 30)."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "弓歌",
+      "note": {
+        "zh": "可能是歌名，也可能指教导使用弓的歌。",
+        "en": "Perhaps the song's name, or a song about the bow."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "雅煞珥书",
+      "note": {
+        "zh": "已失传的古代诗歌集，也见于约书亚记 10:13。",
+        "en": "A lost collection of ancient poetry, also in Joshua 10:13."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "尊荣者",
+      "note": {
+        "zh": "原文 tsevi，「荣耀」，也有「羚羊」之意。",
+        "en": "Hebrew tsevi, \"glory\" or \"gazelle.\""
+      }
+    },
+    {
+      "verse": 26,
+      "word": "爱情",
+      "note": {
+        "zh": "原文 ahavah，盟约之爱。",
+        "en": "Hebrew ahavah, covenant love."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "对曾逼迫过我们的人，也能诚实地为他们的逝去哀悼，是一种心灵的开阔。同时，不借别人的失败来获取利益。",
+    "en": "Honestly grieving even those who persecuted us is breadth of heart. Do not profit from another's downfall."
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "bookId": "2samuel",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记下 第 5 章：大卫作以色列王",
+    "en": "2 Samuel 5: David King over All Israel"
+  },
+  "subtitle": {
+    "zh": "大卫日见强盛，因为耶和华万军之神与他同在。",
+    "en": "David became greater and greater, for the LORD, the God of hosts, was with him."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "以色列众支派来到希伯仑，说「我们原是你的骨肉」，与大卫立约，膏他作以色列王（1–3）。他登基三十岁，作王四十年，在希伯仑七年半，在耶路撒冷三十三年（4–5）。大卫攻取耶布斯人的城锡安，改称大卫城（6–9）。他日见强盛，泰尔王希兰送来香柏木和工匠，建造宫殿（10–12）。他在耶路撒冷又立后妃，生了儿女（13–16）。非利士人上来，大卫求问耶和华，在巴力·毗拉心击败他们，拿走偶像（17–21）。非利士人再来，神吩咐绕到后面，听桑树梢上脚步声就进攻，大卫照做得胜（22–25）。",
+    "en": "All the tribes come to Hebron, say \"we are your bone and flesh,\" and anoint David king over Israel after a covenant (1–3). He is thirty at accession, reigns forty years, seven and a half in Hebron and thirty-three in Jerusalem (4–5). He captures the stronghold of Zion from the Jebusites and calls it the city of David (6–9). He grows greater; Hiram of Tyre sends cedar and craftsmen to build a house (10–12). In Jerusalem he takes more wives and has more children (13–16). The Philistines come up; David inquires and defeats them at Baal-perazim, taking their idols (17–21). They return; God tells him to circle behind and attack when he hears marching in the balsam trees, and he wins (22–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么选耶路撒冷作首都？",
+        "en": "Why choose Jerusalem as capital?"
+      },
+      "answer": {
+        "zh": "6–9 节耶路撒冷位于犹大和便雅悯之间的交界，不属于任何一个支派，是一个中立的位置，有利于统一南北。它是一座防御坚固的山城，也在后来成为圣殿所在地。「大卫城」的称号延续至今。",
+        "en": "Verses 6–9: Jerusalem lies on the border of Judah and Benjamin, belonging to no tribe, a neutral site helpful for uniting north and south. A well-fortified hill city, it later houses the temple. \"City of David\" persists to this day."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「瞎子、瘸子」是什么意思？",
+        "en": "What is the \"blind and lame\" saying?"
+      },
+      "answer": {
+        "zh": "6、8 节耶布斯人嘲笑说，连瞎子瘸子都能守住城，大卫就以此回应。8 节常有不同的翻译与解释：有人读为耶布斯人守城的人像瞎子瘸子；有人读为是一个俗语。经文本身难解，不应据此推论对残疾人的看法，圣经在其他地方对残疾人有明确保护（如 9 章对米非波设）。",
+        "en": "In vv. 6 and 8 the Jebusites taunt that even the blind and lame could hold the city, and David answers in kind. Translation and interpretation of v. 8 vary: the defenders as \"blind and lame\" or a proverb. The text is obscure and gives no basis for inferring attitudes toward people with disabilities; Scripture elsewhere protects them (cf. ch. 9 with Mephibosheth)."
+      },
+      "relatedVerses": [
+        6,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "大卫为什么一再求问耶和华？",
+        "en": "Why does David inquire repeatedly?"
+      },
+      "answer": {
+        "zh": "19、23 节每次战前他都求问，神给了不同的指示：第一次直接上去，第二次绕后。他不套用上一次的经验，而是每次重新倚靠神。这是他区别于扫罗的另一个标记。",
+        "en": "In vv. 19 and 23 he inquires before each battle and God gives different instructions: first straight up, then around behind. He does not apply the last method but relies on God anew, another mark distinguishing him from Saul."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "后妃与儿女的记载怎么理解？",
+        "en": "How should we read the record of wives and children?"
+      },
+      "answer": {
+        "zh": "13–16 节大卫在耶路撒冷再立后妃，与申命记 17:17 的「不可多立妃嫔」有张力。叙述者没有评论，但后面的家庭悲剧（11–19 章）显示了其代价。所罗门也在这个名单里（14 节）。",
+        "en": "Verses 13–16 add wives, in tension with Deuteronomy 17:17 against multiplying wives. The narrator does not comment, but the family tragedies (chs. 11–19) show the cost. Solomon appears in the list (v. 14)."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "众支派的立约",
+        "en": "The Tribes' Covenant"
+      },
+      "note": {
+        "zh": "他们膏大卫作以色列王。",
+        "en": "They anoint David king of Israel."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "攻取锡安",
+        "en": "Capturing Zion"
+      },
+      "note": {
+        "zh": "大卫城的由来。",
+        "en": "The origin of the City of David."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "耶和华与他同在",
+        "en": "The LORD With Him"
+      },
+      "note": {
+        "zh": "希兰的帮助，大卫知道神坚立他。",
+        "en": "Hiram's aid; David knows God established him."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "两次求问",
+        "en": "Two Inquiries"
+      },
+      "note": {
+        "zh": "不同的战术，同样的依靠。",
+        "en": "Different tactics, same dependence."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "骨肉",
+      "note": {
+        "zh": "亲族关系的用语。",
+        "en": "A phrase for kinship."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "锡安",
+      "note": {
+        "zh": "耶路撒冷的山岗，后来成为神的城的代称。",
+        "en": "A hill of Jerusalem, later a name for God's city."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "米罗",
+      "note": {
+        "zh": "「填土」之意，指防御工事的梯级建造。",
+        "en": "\"Fill,\" a terraced fortification."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "巴力·毗拉心",
+      "note": {
+        "zh": "「冲破之主」。",
+        "en": "\"Lord of breakthroughs.\""
+      }
+    },
+    {
+      "verse": 24,
+      "word": "桑树梢上的脚步声",
+      "note": {
+        "zh": "是神在前头争战的信号。",
+        "en": "A signal that God goes out before him."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "不要用昨天的方法打今天的仗。每一次都要重新倚靠神，因为神才是真正的统帅。",
+    "en": "Do not fight today's battle with yesterday's method. Rely on God anew each time; he is the true commander."
+  }
+}

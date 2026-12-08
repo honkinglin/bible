@@ -1,0 +1,247 @@
+{
+  "bookId": "2samuel",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记下 第 6 章：约柜迁入大卫城",
+    "en": "2 Samuel 6: The Ark Brought to Jerusalem"
+  },
+  "subtitle": {
+    "zh": "耶和华向乌撒发怒，因这错误击杀他。",
+    "en": "The anger of the LORD was kindled against Uzzah."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "大卫率三万人要把约柜从巴拉·犹大运来，放在新车上，亚比拿达的儿子乌撒和亚希约赶车，大卫和众人用各样乐器作乐跳舞（1–5）。到了拿艮的禾场，牛失前蹄，乌撒伸手扶住约柜，耶和华因这错误击杀他（6–7）。大卫愁烦，惧怕耶和华，把约柜暂放在迦特人俄别·以东家，三个月，耶和华赐福给他家（8–11）。大卫听说，欢欢喜喜地抬约柜，走了六步就献祭，他穿细麻布以弗得极力跳舞（12–15）。扫罗的女儿米甲从窗户看见，心里轻视他（16）。约柜安放在帐幕，大卫献祭、祝福，分饼给众人（17–19）。米甲讥讽，大卫说他在耶和华面前跳舞，必更加卑微（20–22）。米甲没有生养儿女（23）。",
+    "en": "David gathers 30,000 men to bring the ark from Baale-judah, set on a new cart driven by Abinadab's sons Uzzah and Ahio, with music and dancing (1–5). At Nacon's threshing floor the oxen stumble, Uzzah reaches out to steady the ark, and the LORD strikes him for his error (6–7). David is angry and afraid, leaves the ark with Obed-edom the Gittite for three months, and the LORD blesses his house (8–11). David then brings it up with joy, sacrificing after six steps and dancing in a linen ephod (12–15). Michal, Saul's daughter, sees from a window and despises him (16). The ark is set in a tent, David offers sacrifices, blesses the people and gives food (17–19). Michal mocks; David answers he will be more abased before the LORD (20–22). Michal remains childless (23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "乌撒为什么被击杀？",
+        "en": "Why was Uzzah struck down?"
+      },
+      "answer": {
+        "zh": "这是旧约最难读的事件之一。经文称「因这错误」（7 节）。律法规定约柜要由利未人用杠抬，不可触碰（民数记 4:15、7:9），而这里用新车运送（3 节），像非利士人的做法（撒母耳记上 6:7）。乌撒伸手扶柜，是违反了对圣物的规定。许多读者觉得惩罚过重；解经家常强调神的圣洁与对约的严肃，有人也认为他的善意并不能代替顺服。经文没有给更多的解释，我们应承认其中的难处。",
+        "en": "One of the hardest events in the Old Testament; the text says \"because of his error\" (v. 7). The law requires Levites to carry the ark by poles without touching (Numbers 4:15, 7:9), but here a new cart is used (v. 3), like the Philistines (1 Samuel 6:7). Uzzah touches it, violating rules for holy things. Many find the penalty severe; interpreters stress God's holiness and covenant seriousness, and that good intent does not substitute for obedience. The text gives no more explanation and we should admit the difficulty."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "大卫的反应是怎样的？",
+        "en": "How does David react?"
+      },
+      "answer": {
+        "zh": "8–9 节他先「愁烦」（也可译为「发怒」），然后「惧怕」。他不敢立刻把约柜搬到城里，而是暂放俄别·以东家。三个月后他听见神赐福那家，就带着正确的方式再来（13 节；参历代志上 15:2、13 的记载，说明要按律法由利未人抬，我凭记忆写出，可再核对）。",
+        "en": "In vv. 8–9 he is distressed (or angry) then afraid; he does not bring it into the city but leaves it with Obed-edom. After three months he hears of the blessing and returns (v. 13; 1 Chronicles 15:2, 13 notes it should be carried by Levites as the law requires, from memory and worth checking)."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "大卫的跳舞有什么意义？",
+        "en": "What is the meaning of David's dancing?"
+      },
+      "answer": {
+        "zh": "14、21–22 节大卫「极力跳舞」，穿的是细麻布以弗得，而不是王袍，表示他在神面前谦卑，把自己看为百姓的一员。他把舞蹈看作是对神的敬拜，而不是对人的表演。「更加卑微」是他对神的态度。",
+        "en": "In vv. 14 and 21–22 he dances with all his might in a linen ephod, not royal robes, humbling himself as one of the people. He sees it as worship, not performance for people, and willingly goes lower before God."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "米甲的反应说明什么？",
+        "en": "What does Michal's reaction show?"
+      },
+      "answer": {
+        "zh": "16、20 节她轻视大卫，用讥讽的话指责他。她是扫罗的女儿，也许看重王的体面。大卫指出自己是被神拣选的，废了扫罗的家（21 节）。23 节她终身没有儿女，经文没有说明原因，读者可以读为神的审判，也可能是别的因素，我们应该谨慎。",
+        "en": "In vv. 16 and 20 she despises David and mocks him; as Saul's daughter she may value royal dignity. David points to God's choice of him over Saul's house (v. 21). Her childlessness (v. 23) is not explained; some read it as divine judgment, others other causes, and we should be cautious."
+      },
+      "relatedVerses": [
+        16,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "新车与欢乐",
+        "en": "The New Cart and Joy"
+      },
+      "note": {
+        "zh": "热心，却没有照规矩。",
+        "en": "Zeal, but not by the rules."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "乌撒之死",
+        "en": "Uzzah's Death"
+      },
+      "note": {
+        "zh": "耶和华因这错误击杀他。",
+        "en": "The LORD strikes him for his error."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "俄别·以东的福",
+        "en": "Blessing on Obed-edom"
+      },
+      "note": {
+        "zh": "约柜带来祝福。",
+        "en": "The ark brings blessing."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15,
+        16,
+        20,
+        21,
+        22
+      ],
+      "title": {
+        "zh": "在耶和华面前跳舞",
+        "en": "Dancing Before the LORD"
+      },
+      "note": {
+        "zh": "谦卑与米甲的讥笑。",
+        "en": "Humility and Michal's scorn."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "留名",
+      "note": {
+        "zh": "约柜是神留名之所在。",
+        "en": "The ark where God's name dwells."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "拿艮",
+      "note": {
+        "zh": "一个禾场的名字。",
+        "en": "The name of a threshing floor."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "毗列斯·乌撒",
+      "note": {
+        "zh": "「乌撒之破」，纪念此事。",
+        "en": "\"Outburst against Uzzah.\""
+      }
+    },
+    {
+      "verse": 14,
+      "word": "以弗得",
+      "note": {
+        "zh": "细麻布的以弗得，是祭司的简单衣着。",
+        "en": "A simple priestly linen garment."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "拣选",
+      "note": {
+        "zh": "大卫强调这是神的拣选，不是自己的成就。",
+        "en": "David stresses this is God's choice, not his achievement."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "热心必须配合顺服。亲近神，需要按他所指示的方式，也要保持喜乐和谦卑。",
+    "en": "Zeal must go with obedience. We draw near in the way God shows, with joy and humility."
+  }
+}
