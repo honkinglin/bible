@@ -2,74 +2,93 @@
   "bookId": "genesis",
   "chapter": 34,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 34 章：底拿事件与示剑的屠城",
-    "en": "Genesis 34: Dinah and the Massacre at Shechem"
+    "zh": "创世记 第 34 章：底拿受辱与示剑的屠杀",
+    "en": "Genesis 34: The Violation of Dinah and the Massacre at Shechem"
   },
   "subtitle": {
-    "zh": "底拿被示剑玷污；雅各的儿子们以割礼为计，趁人疼痛时杀尽示剑城的男丁。",
-    "en": "Dinah is violated by Shechem; Jacob's sons use circumcision as a ruse and slaughter the men of the city while they are in pain."
+    "zh": "他岂可待我们的妹子如同妓女吗？",
+    "en": "Should he have treated our sister like a prostitute?"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "利亚所生的女儿底拿出去看那地的女子，希未人哈抹的儿子示剑看见她，就抓住她与她同寝，玷辱了她。示剑的心恋慕底拿，对父亲说要娶她。雅各听见时，他的儿子们在田野里，回来后又忿怒又愁烦。哈抹来提亲，要两家通婚，一同居住。雅各的儿子们用诡诈回答，说除非他们都受割礼，才可以答应。哈抹与示剑说服城里的男子受割礼。第三天，众人正在疼痛，西缅和利未拿刀进城，杀了所有男丁，包括哈抹和示剑，带走底拿。其他儿子洗劫了城。雅各责备他们给他招来祸患，他们回答：「他岂可待我们的妹子如同妓女吗？」",
-    "en": "Dinah, Leah's daughter, goes out to visit the women of the land, and Shechem son of Hamor the Hivite seizes and violates her. His soul is drawn to her and he asks his father to get her for his wife. Jacob hears while his sons are in the field; they return grieved and furious. Hamor proposes intermarriage and living together. The sons answer deceitfully: only if every male is circumcised. Hamor and Shechem persuade the town. On the third day, while they are in pain, Simeon and Levi enter the city with swords and kill all the males, including Hamor and Shechem, and take Dinah out. The other sons plunder the city. Jacob rebukes them for bringing trouble; they reply, 'Should he have treated our sister like a prostitute?'"
+    "zh": "雅各的女儿底拿出去看那地的女子，那地的首领示剑看见她，就强行玷辱了她，之后又想娶她（1–4）。雅各听见后沉默，等儿子们回来；哈抹来提亲，提议两族通婚、共享土地（5–12）。雅各的儿子们用诡计回答，要求示剑城所有男子受割礼（13–17）。城中男子都受了割礼，第三天正疼痛时，西缅和利未拿刀进城，杀了所有男丁，带回底拿；其他儿子掳掠全城（18–29）。雅各责备他们给他招来祸患，他们回答「他岂可待我们的妹子如同妓女吗？」（30–31）",
+    "en": "Jacob's daughter Dinah goes out to see the women of the land; Shechem, the local prince, sees her and rapes her, then wants to marry her (1–4). Jacob hears and stays silent until his sons return; Hamor proposes intermarriage and shared land (5–12). Jacob's sons answer deceitfully, demanding that every male in Shechem be circumcised (13–17). All the men comply; on the third day, while they are in pain, Simeon and Levi enter with swords, kill every male and take Dinah; the other sons plunder the city (18–29). Jacob rebukes them for bringing trouble on him; they reply, 'Should he have treated our sister like a prostitute?' (30–31)"
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "这一章要我们怎样看待暴行与报复？",
-        "en": "How does this chapter want us to view the violence and revenge?"
+        "zh": "底拿出去看那地的女子，是她的错吗？",
+        "en": "Was Dinah at fault for going out to see the women?"
       },
       "answer": {
-        "zh": "经文叙述示剑的侵犯是错误的（34:7），但西缅和利未的欺骗与屠杀远超出应有的惩罚。雅各在临终时谴责他们的忿怒残忍（创世记 49:5-7）。这一章呈现了暴力的连锁反应，没有称赞他们的行动。",
-        "en": "The text treats Shechem's assault as wrong (34:7), but Simeon and Levi's deceit and slaughter go far beyond proportionate justice. Jacob condemns their anger as cruel on his deathbed (Genesis 49:5-7). The chapter shows the chain of violence without praising their act."
+        "zh": "绝对不是。经文明确说示剑「拉住她，与她行淫，玷辱她」，这是性暴力，责任完全在施暴者。把受害者的外出、衣着或行为当作「原因」，是常见而有害的误解。若你或你认识的人遭受性侵犯，那不是受害者的错，请优先确保安全，并联络当地的求助热线、医疗或可信任的人。",
+        "en": "Absolutely not. The text says Shechem seized her, lay with her and violated her: sexual violence, with responsibility entirely on the perpetrator. Treating a victim's going out, clothing or behavior as the 'cause' is a common and harmful misreading. If you or someone you know has experienced sexual assault, it is not the victim's fault; please prioritize safety and contact a local helpline, medical care or someone you trust."
       },
       "relatedVerses": [
-        7,
-        25,
-        30
+        1,
+        2
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "割礼在这里被怎样利用？",
-        "en": "How is circumcision used here?"
+        "zh": "为什么整章都没有底拿的声音？",
+        "en": "Why is Dinah silent throughout the chapter?"
       },
       "answer": {
-        "zh": "割礼本是神与亚伯拉罕立约的记号（创世记 17 章），这里却被当作诡计的工具（34:13-17）。这显示圣礼被当作手段的危险，也提示读者：外在的记号如果没有对神的信靠，就会被扭曲。",
-        "en": "Circumcision, the covenant sign given to Abraham (Genesis 17), is here used as a tool of trickery (34:13-17). It shows the danger of turning a sacred sign into a means, and that outward signs without trust in God can be twisted."
+        "zh": "底拿没有说一句话，周围的男人——示剑、哈抹、雅各、她的哥哥们——都在为她做决定。许多读者注意到这种沉默反映了古代女性的处境，也提醒今天要倾听受害者本人的声音和需要，而不是由别人替她决定。",
+        "en": "Dinah never speaks; the men around her—Shechem, Hamor, Jacob, her brothers—decide for her. Many readers note that this silence reflects women's situation then, and it reminds us today to listen to victims' own voices and needs rather than deciding for them."
       },
       "relatedVerses": [
-        14,
-        15,
-        24,
-        25
+        5,
+        13,
+        26
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "雅各在这件事上的角色是什么？",
-        "en": "What is Jacob's role in this episode?"
+        "zh": "西缅和利未的报复是正义的吗？",
+        "en": "Was Simeon and Levi's revenge just?"
       },
       "answer": {
-        "zh": "雅各听说女儿被玷污，却保持沉默，等儿子们回来（34:5）。事后他只担心自己的名声和安全（34:30），没有表现出对底拿的关怀，也没有对神发出祷告。这反映了他当时的软弱。",
-        "en": "Jacob hears of Dinah's violation and keeps silent until his sons return (34:5). Afterward he worries only about his reputation and safety (34:30), showing no care for Dinah and no prayer to God. It reflects his weakness at that time."
+        "zh": "不是。他们用宗教记号（割礼）作诡计，屠杀全城无辜的男子，掳掠妇孺财物，报复远超过罪行。雅各在这里责备他们，临终时更咒诅他们的暴怒（49:5–7）。这段经文不能被用来为私刑、报复性暴力或以信仰为名的暴力辩护。",
+        "en": "No. They used a religious sign (circumcision) as a ruse, slaughtered a whole town's innocent men and plundered women, children and goods, far beyond the crime. Jacob rebukes them here and on his deathbed curses their fury (49:5–7). This passage cannot justify vigilante justice, revenge violence or violence in the name of faith."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27,
+        30
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "雅各的反应恰当吗？",
+        "en": "Was Jacob's response appropriate?"
+      },
+      "answer": {
+        "zh": "雅各听见女儿受辱时「闭口不言」，最后只关心自己的安全和名声（「使我在这地的居民中有了臭名」），没有表达对底拿的关心。许多解经者认为这显示他作为父亲的失职。",
+        "en": "When Jacob hears of his daughter's violation he 'kept silent', and in the end cares only about his safety and reputation ('you have made me a stench'), expressing no concern for Dinah. Many interpreters see a failure as a father."
       },
       "relatedVerses": [
         5,
@@ -77,7 +96,27 @@
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "示剑后来想娶底拿，能弥补他的罪吗？",
+        "en": "Could Shechem's wish to marry Dinah make amends?"
+      },
+      "answer": {
+        "zh": "不能。示剑「恋慕」底拿并不改变他先施暴的事实，而且底拿被留在示剑家中（26 节）。古代有时以婚姻处理这类事，但这不是对受害者的公义。今天也不应要求受害者与施暴者和解或结婚。",
+        "en": "No. Shechem's 'love' does not change his prior violence, and Dinah was being kept in his house (v. 26). Ancient custom sometimes resolved such cases by marriage, but that is not justice for the victim. Victims today should never be pressed to reconcile with or marry an abuser."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        26
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -85,52 +124,122 @@
     {
       "id": "h1",
       "verses": [
-        7
+        2
       ],
       "title": {
-        "zh": "在以色列中做了丑事",
-        "en": "A Disgraceful Thing in Israel"
+        "zh": "性暴力",
+        "en": "Sexual Violence"
       },
       "note": {
-        "zh": "经文对示剑行为的评价。",
-        "en": "The text's verdict on Shechem's act."
+        "zh": "责任完全在施暴者，而不是受害者。",
+        "en": "Responsibility lies wholly with the perpetrator, not the victim."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h2",
       "verses": [
-        25
+        5
       ],
       "title": {
-        "zh": "第三天",
-        "en": "On the Third Day"
+        "zh": "闭口不言",
+        "en": "Kept Silent"
       },
       "note": {
-        "zh": "利用割礼的疼痛行凶。",
-        "en": "Attacking while the circumcised are in pain."
+        "zh": "父亲的沉默让受害者更加孤立。",
+        "en": "A father's silence leaves the victim more isolated."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        25,
+        26
+      ],
+      "title": {
+        "zh": "刀剑屠城",
+        "en": "Slaughter by the Sword"
+      },
+      "note": {
+        "zh": "以暴制暴的报复，伤害了更多无辜的人。",
+        "en": "Revenge violence harms many more innocents."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        30,
+        31
+      ],
+      "title": {
+        "zh": "无解的问题",
+        "en": "An Unresolved Question"
+      },
+      "note": {
+        "zh": "本章以问题结束，没有简单的答案，留给读者深思。",
+        "en": "The chapter ends with a question and no easy answer, leaving readers to reflect."
+      },
+      "badge": {
+        "zh": "关键转折",
         "en": "Turning Point"
       }
     }
   ],
   "verseNotes": [
     {
+      "verse": 1,
+      "word": "底拿",
+      "note": {
+        "zh": "利亚的女儿（30:21）。",
+        "en": "Leah's daughter (30:21)."
+      }
+    },
+    {
       "verse": 2,
       "word": "玷辱",
       "note": {
-        "zh": "原文含有强暴之意，经文视为严重的恶行。",
-        "en": "The Hebrew conveys violation; the text treats it as a grave wrong."
+        "zh": "希伯来文意为「贬低」「苦待」，表示强暴。",
+        "en": "Hebrew 'humbled, afflicted', denoting rape."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "丑事",
+      "note": {
+        "zh": "希伯来文 nebalah，指严重违背伦理的恶行。",
+        "en": "Hebrew nebalah, a grave moral outrage."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "用诡诈的话",
+      "note": {
+        "zh": "雅各家的欺骗传统在儿子们身上延续。",
+        "en": "The family's deceit continues in the sons."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "第三天",
+      "note": {
+        "zh": "割礼后最疼痛的时候，男子无力抵抗。",
+        "en": "When circumcision pain peaks and men cannot resist."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "不义的伤害确实需要正视，但以更大的暴力和欺骗来回应，只会扩大伤害。求神赐智慧，以公义和怜悯行事。",
-    "en": "Injustice must be faced, but answering with greater violence and deceit only widens the harm. Ask God for wisdom to act with justice and mercy."
+    "zh": "这一章记载性暴力、沉默与报复，没有英雄。它提醒我们：要相信并倾听受害者，不责怪他们；也不以暴制暴。若你或你认识的人遭受性侵犯，那不是受害者的错，请优先确保安全，并联络当地的求助热线、医疗或可信任的人。",
+    "en": "This chapter records sexual violence, silence and revenge, with no heroes. It reminds us to believe and listen to victims without blaming them, and not to answer violence with violence. If you or someone you know has experienced sexual assault, it is not the victim's fault; please prioritize safety and contact a local helpline, medical care or someone you trust."
   }
 }

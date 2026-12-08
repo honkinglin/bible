@@ -2,39 +2,39 @@
   "bookId": "genesis",
   "chapter": 39,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 39 章：约瑟与波提乏的妻子",
-    "en": "Genesis 39: Joseph and Potiphar's Wife"
+    "zh": "创世记 第 39 章：约瑟在波提乏家",
+    "en": "Genesis 39: Joseph in Potiphar's House"
   },
   "subtitle": {
-    "zh": "约瑟在波提乏家蒙福，拒绝主母的引诱，反被诬告下监，耶和华仍与他同在。",
-    "en": "Joseph prospers in Potiphar's house, refuses his master's wife, is falsely accused and jailed, yet the LORD is still with him."
+    "zh": "我怎能作这大恶，得罪 神呢？",
+    "en": "So how could I do such a great evil and sin against God?"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "约瑟被带到埃及，卖给护卫长波提乏。耶和华与他同在，他诸事顺利，住在主人家里，波提乏见耶和华与他同在，就把家业都交给他管理。约瑟又俊美，主母就看上他，说：「你与我同寝吧。」约瑟拒绝，说：「我怎能作这大恶，得罪神呢？」她天天对他说，他仍不听从。一天，她拉住他的衣服，约瑟丢下衣服跑到外面。她就大声叫喊，诬告约瑟要调戏她，把衣服放在身边。波提乏听了就发怒，把约瑟下在监里。耶和华仍与约瑟同在，向他施慈爱，使他在司狱眼前蒙恩，司狱把监里的事都交给他。",
-    "en": "Joseph is taken to Egypt and bought by Potiphar, captain of the guard. The LORD is with Joseph and he prospers in the house; Potiphar sees this and puts him in charge of everything. Joseph is handsome, and his master's wife says, 'Sleep with me.' He refuses: 'How then could I do such a great evil and sin against God?' She speaks day after day. One day she grabs his cloak; he leaves it and runs outside. She cries out and accuses him, keeping the cloak as proof. Potiphar throws Joseph into prison. But the LORD is with him, extends kindness, and the warden puts all the prisoners under his care."
+    "zh": "约瑟被带到埃及，在护卫长波提乏家中，耶和华与他同在，他百事顺利，主人把全家交给他管理（1–6）。约瑟秀雅俊美，主人的妻子天天要他与她同寝，他拒绝说「我怎能作这大恶，得罪神呢？」（7–10）。有一天她拉住他的衣裳，约瑟丢下衣裳逃走，她却诬告约瑟要侮辱她（11–18）。主人发怒，把约瑟下在监里（19–20）。但耶和华与约瑟同在，使他在司狱眼前蒙恩，监中的事都交给他办理（21–23）。",
+    "en": "Brought to Egypt, Joseph serves in the house of Potiphar, captain of the guard; the LORD is with him, he prospers, and his master entrusts him with everything (1–6). Joseph is handsome, and his master's wife urges him daily to sleep with her; he refuses: 'How could I do such a great evil and sin against God?' (7–10). One day she grabs his garment; he leaves it and flees, and she falsely accuses him of assault (11–18). His master, enraged, puts him in prison (19–20). But the LORD is with Joseph and gives him favor with the warden, who puts him in charge of the prison (21–23)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "约瑟拒绝的理由是什么？",
-        "en": "On what grounds does Joseph refuse?"
+        "zh": "「耶和华与约瑟同在」为什么一再出现？",
+        "en": "Why does 'the LORD was with Joseph' keep recurring?"
       },
       "answer": {
-        "zh": "他先提到主人对他的信任（39:8-9），然后说「我怎能作这大恶，得罪神呢？」（39:9）。他把这件事看作首先是得罪神。这个根本的敬畏使他在天天的诱惑下依然拒绝，并且在她拉扯时逃走。",
-        "en": "He first cites his master's trust (39:8-9), then says, 'How could I do this great wickedness and sin against God?' (39:9). He sees it first as sin against God. This basic reverence lets him refuse day after day and flee when she grabs him."
+        "zh": "这句话在本章开头和结尾出现（2、21、23 节）。约瑟从被卖为奴到下监，处境越来越糟，但神的同在没有改变。顺利或患难都不是判断神是否同在的标准。",
+        "en": "The phrase frames the chapter (vv. 2, 21, 23). Joseph's situation worsens from slavery to prison, yet God's presence does not change. Neither success nor hardship is the measure of whether God is with us."
       },
       "relatedVerses": [
-        8,
-        9,
-        10,
-        12
+        2,
+        3,
+        21,
+        23
       ],
       "tag": {
         "zh": "核心教导",
@@ -44,41 +44,80 @@
     {
       "id": "q2",
       "question": {
-        "zh": "「耶和华与约瑟同在」是什么意思？",
-        "en": "What does 'the LORD was with Joseph' mean?"
+        "zh": "约瑟为什么拒绝？",
+        "en": "Why did Joseph refuse?"
       },
       "answer": {
-        "zh": "这句话在本章反复出现（39:2,3,21,23）。无论在主人家里还是在监里，约瑟身处低谷，神仍与他同在，使他所做的顺利。同在不等于免去苦难，而是在苦难中仍有神的看顾与托付。",
-        "en": "The phrase recurs in the chapter (39:2, 3, 21, 23). In a master's house or in prison, at his lowest, God is with Joseph and prospers his work. Presence does not mean no suffering, but care and trust within suffering."
+        "zh": "约瑟给出两个理由：不能辜负主人的信任，更不能「得罪神」。他把这看作对神的罪，而不只是对人的冒犯。他不只是拒绝，更是逃离，「不听从她，不与她同寝，也不和她在一处」（10 节）。",
+        "en": "Joseph gives two reasons: he cannot betray his master's trust, and above all cannot 'sin against God'. He sees it as sin against God, not just offense against people. He not only refuses but avoids her, not even being with her (v. 10)."
       },
       "relatedVerses": [
-        2,
-        3,
-        21,
-        23
+        8,
+        9,
+        10
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "为什么好人会被冤枉？",
-        "en": "Why is the good man wronged?"
+        "zh": "这段经文与性骚扰有什么关系？",
+        "en": "How does this passage relate to sexual harassment?"
       },
       "answer": {
-        "zh": "约瑟因为做对的事，反而下监（39:19-20）。经文不为此提供完整解释，只呈现事实：义人也会受冤屈。后来的故事显示，这段监狱经历成为他进入宫廷的路径（创世记 40–41 章）。",
-        "en": "Joseph does right yet ends up in prison (39:19-20). The text offers no full explanation, only the fact that the righteous can be wronged. Later chapters show prison becomes his road to the palace (Genesis 40-41)."
+        "zh": "约瑟是奴隶，主人的妻子利用权力地位反复施压，这是职场中权力不对等的性骚扰。受害者不论男女，都不是过错方。经文中的诬告也提醒司法要谨慎；但在现实中，诬告是少数，这段经文不应被用来怀疑或否定性暴力受害者的陈述。若你遭遇性骚扰，请记录事实，寻求可信任的人、相关机构或法律的帮助。",
+        "en": "Joseph was a slave, and his master's wife used her power to pressure him repeatedly: sexual harassment in an unequal power relationship. Victims, male or female, are not at fault. The false accusation reminds us of the need for careful justice; yet false accusations are rare, and this passage should not be used to doubt or dismiss survivors of sexual violence. If you face harassment, document what happened and seek trusted people, relevant agencies or legal help."
+      },
+      "relatedVerses": [
+        7,
+        10,
+        14,
+        17
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "波提乏真的相信妻子的话吗？",
+        "en": "Did Potiphar really believe his wife?"
+      },
+      "answer": {
+        "zh": "经文说他「就生气」，却没有说他生谁的气。有人注意到，按当时的法律，奴隶被控侵犯主母可能被处死，但约瑟只是被关进王的囚犯所在的监里，可能暗示波提乏有所怀疑（凭记忆，需核对）。",
+        "en": "The text says 'his anger burned' without saying at whom. Some note that a slave accused of assaulting his mistress might be executed, yet Joseph was only put in the king's prison, possibly hinting Potiphar had doubts (from memory, to be checked)."
       },
       "relatedVerses": [
         19,
         20
       ],
       "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "行善却受苦，神在哪里？",
+        "en": "Where is God when doing right leads to suffering?"
+      },
+      "answer": {
+        "zh": "约瑟做了对的事，却被诬告下监。经文没有解释为什么，但说神在监里仍与他同在、向他施恩。彼得前书 2:20 说「因行善受苦，能忍耐，这在神看是可喜爱的」。这不是要人默默忍受不公，而是在不公中仍可信靠神。",
+        "en": "Joseph did right yet was falsely imprisoned. The text does not explain why but says God was with him and showed him kindness there. 1 Peter 2:20 commends enduring suffering for doing good. This is not a call to silently accept injustice but to trust God within it."
+      },
+      "relatedVerses": [
+        20,
+        21
+      ],
+      "tag": {
         "zh": "信仰疑问",
-        "en": "Faith Question"
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -86,52 +125,121 @@
     {
       "id": "h1",
       "verses": [
-        9
+        2
       ],
       "title": {
-        "zh": "怎能得罪神",
-        "en": "How Could I Sin Against God?"
+        "zh": "耶和华与他同在",
+        "en": "The LORD Was with Him"
       },
       "note": {
-        "zh": "约瑟拒绝诱惑的根本理由。",
-        "en": "Joseph's fundamental reason for refusing temptation."
+        "zh": "在奴隶的处境中，神的同在使约瑟百事顺利。",
+        "en": "In slavery, God's presence makes Joseph prosper."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h2",
       "verses": [
-        21
+        9
       ],
       "title": {
-        "zh": "在监里也蒙恩",
-        "en": "Favor Even in Prison"
+        "zh": "我怎能得罪神",
+        "en": "How Could I Sin Against God?"
       },
       "note": {
-        "zh": "神的同在不因环境改变。",
-        "en": "God's presence does not change with circumstances."
+        "zh": "约瑟把试探看作对神的罪，而不只是对人的冒犯。",
+        "en": "Joseph sees temptation as sin against God, not just people."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "丢下衣裳逃跑",
+        "en": "He Fled, Leaving His Garment"
+      },
+      "note": {
+        "zh": "面对试探，逃离是智慧的选择。",
+        "en": "Fleeing temptation is wise."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        21
+      ],
+      "title": {
+        "zh": "在监里，神仍同在",
+        "en": "In Prison, God Was Still There"
+      },
+      "note": {
+        "zh": "被诬告下监，神的恩典没有离开。",
+        "en": "Falsely imprisoned, God's kindness did not leave him."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 12,
-      "word": "逃",
+      "verse": 1,
+      "word": "护卫长",
       "note": {
-        "zh": "约瑟面对诱惑的做法是离开现场。",
-        "en": "Joseph's response to temptation is to leave the scene."
+        "zh": "法老的高级官员。",
+        "en": "A high official of Pharaoh."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "秀雅俊美",
+      "note": {
+        "zh": "圣经少见地描写男性的外貌，为下文铺垫。",
+        "en": "A rare description of a man's looks, setting up what follows."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "衣裳",
+      "note": {
+        "zh": "约瑟第二次因衣服被陷害（参 37 章的彩衣）。",
+        "en": "The second time a garment is used against Joseph (cf. the robe in ch. 37)."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "希伯来人",
+      "note": {
+        "zh": "她用这个称呼强调约瑟是外族人，煽动众人。",
+        "en": "She stresses Joseph's foreignness to stir up others."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "监里",
+      "note": {
+        "zh": "关押王的囚犯的地方，为下一章遇见王的臣仆铺路。",
+        "en": "Where the king's prisoners were held, preparing for the next chapter."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "面对诱惑，可以先想到神，再想到后果。有时最好的做法就是离开。",
-    "en": "Facing temptation, think of God first, then consequences. Sometimes the best response is simply to leave."
+    "zh": "约瑟在没有人看见的地方选择忠于神，即使因此受苦，神仍与他同在。今天可以想一想，在无人知晓时，我们如何作选择？若你正因行善而受委屈，愿你知道神没有离开。",
+    "en": "Joseph chose faithfulness to God where no one saw, and though he suffered, God was with him. Today consider how we choose when no one knows. If you are wronged for doing right, may you know God has not left you."
   }
 }

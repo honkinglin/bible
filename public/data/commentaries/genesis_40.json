@@ -2,81 +2,115 @@
   "bookId": "genesis",
   "chapter": 40,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 40 章：监里解梦",
-    "en": "Genesis 40: Dreams in Prison"
+    "zh": "创世记 第 40 章：约瑟为酒政和膳长解梦",
+    "en": "Genesis 40: Joseph Interprets the Dreams of the Cupbearer and Baker"
   },
   "subtitle": {
-    "zh": "约瑟为法老的酒政和膳长解梦，应验后酒政却忘了他。",
-    "en": "Joseph interprets the dreams of Pharaoh's cupbearer and baker; the interpretations come true, but the cupbearer forgets him."
+    "zh": "解梦不是出于 神吗？",
+    "en": "Don’t interpretations belong to God?"
   },
   "readingTime": "5 min",
   "funOverview": {
-    "zh": "埃及王的酒政和膳长得罪了王，被关在护卫长的监里，交给约瑟伺候。一夜，两人各做了一梦，早晨愁容满面。约瑟问他们，说：「解梦不是出于神吗？请你们把梦告诉我。」酒政梦见葡萄树三根枝子，他把葡萄挤在法老杯中；约瑟说，三天之内法老必叫他官复原职，并求他得意时记念自己，施恩提拔。膳长看见解得吉利，也说了梦，他头顶三筐饼，被鸟吃了；约瑟说，三天之内法老必斩他的头，挂在木头上。第三日是法老的生日，一切如约瑟所说，但酒政竟忘记了约瑟。",
-    "en": "Pharaoh's cupbearer and baker offend him and are put in the captain of the guard's prison under Joseph's care. One night each has a dream and wakes troubled. Joseph asks, 'Do not interpretations belong to God? Tell me your dreams.' The cupbearer dreams of a vine with three branches and Pharaoh's cup; Joseph says in three days Pharaoh will restore him, and asks him to remember him and show kindness. Seeing the favorable meaning, the baker tells his dream of three baskets with birds eating from the top one; Joseph says in three days Pharaoh will lift off his head and hang him. On the third day, Pharaoh's birthday, it all happens as Joseph said, but the cupbearer forgets Joseph."
+    "zh": "法老的酒政和膳长得罪了法老，被关在约瑟所在的监里，护卫长派约瑟伺候他们（1–4）。一夜两人各做一梦，早晨愁闷，约瑟问他们为何脸带愁容，说「解梦不是出于神吗？」（5–8）。酒政梦见葡萄树三根枝子，约瑟解说三天内法老必恢复他的职位，并请他记念自己（9–15）。膳长梦见头顶三筐饼被鸟吃了，约瑟解说三天内他必被处死（16–19）。第三天是法老的生日，一切照约瑟所解的应验（20–22）。酒政却不记念约瑟，竟忘了他（23）。",
+    "en": "Pharaoh's cupbearer and baker offend him and are imprisoned where Joseph is; the captain assigns Joseph to attend them (1–4). One night each has a dream and is downcast by morning; Joseph asks why they look sad and says, 'Don't interpretations belong to God?' (5–8). The cupbearer dreams of a vine with three branches; Joseph says within three days Pharaoh will restore him, and asks to be remembered (9–15). The baker dreams of three baskets of bread eaten by birds; Joseph says within three days he will be executed (16–19). On the third day, Pharaoh's birthday, all happens as Joseph said (20–22). Yet the cupbearer does not remember Joseph; he forgets him (23)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「解梦不是出于神吗」表明什么？",
-        "en": "What does 'Do not interpretations belong to God?' show?"
+        "zh": "约瑟在监里为什么还关心别人？",
+        "en": "Why did Joseph care for others while in prison?"
       },
       "answer": {
-        "zh": "约瑟把解梦的能力归于神，而不是自己的才能（40:8）。后来他在法老面前也重复这一点（41:16）。这与埃及依赖术士与智慧人的做法形成对比，强调神才是知道未来的那一位。",
-        "en": "Joseph credits dream interpretation to God, not his own skill (40:8), and repeats this before Pharaoh (41:16). It contrasts with Egypt's reliance on magicians and wise men, stressing that God is the one who knows the future."
+        "zh": "约瑟注意到两人「脸上带着愁容」，主动关心。他自己处境艰难，却没有封闭在苦毒中。这种对他人的留意，成为神开路的契机。",
+        "en": "Joseph noticed their sad faces and asked. Though in hardship himself, he did not shut down in bitterness. This attentiveness became the opening God used."
       },
       "relatedVerses": [
-        8
+        6,
+        7
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "约瑟为什么请酒政记念他？",
-        "en": "Why does Joseph ask the cupbearer to remember him?"
+        "zh": "「解梦不是出于神吗」是什么意思？",
+        "en": "What does 'Don't interpretations belong to God?' mean?"
       },
       "answer": {
-        "zh": "约瑟说自己是从希伯来人之地被拐来的，在这里也没有做过什么该下监的事（40:15）。他请酒政向法老提说，是合理地为自己申冤。酒政却忘记了他（40:23），这使约瑟又多待了两年（41:1）。",
-        "en": "Joseph says he was kidnapped from the land of the Hebrews and did nothing here to deserve prison (40:15). Asking the cupbearer to mention him to Pharaoh is a reasonable plea. But the cupbearer forgets him (40:23), and Joseph waits two more years (41:1)."
+        "zh": "在埃及，解梦是专业的技艺，有解梦的书籍和专家（凭记忆，需核对）。约瑟却说解梦的能力来自神，不是来自技巧或自己。他把荣耀归给神，这与 41:16 对法老说的话一致。",
+        "en": "In Egypt dream interpretation was a professional craft with manuals and experts (from memory, to be checked). Joseph says interpretation comes from God, not technique or himself. He gives God the glory, as he says to Pharaoh in 41:16."
       },
       "relatedVerses": [
-        14,
-        15,
-        23
+        8
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "为什么两个梦结局不同？",
-        "en": "Why do the two dreams end differently?"
+        "zh": "今天的梦也有特别的意义吗？",
+        "en": "Do our dreams today carry special meaning?"
       },
       "answer": {
-        "zh": "酒政的梦是三根枝子，意思是三天；膳长的梦是三个筐，也是三天（40:12,18）。结局一个被恢复，一个被处死。这显示神的知识并非只带来好消息，约瑟也诚实地传达了不吉利的解释。",
-        "en": "The cupbearer's three branches and the baker's three baskets both mean three days (40:12, 18). One is restored, one executed. God's knowledge does not bring only good news, and Joseph honestly delivers the unfavorable interpretation."
+        "zh": "圣经中神确实有时借梦说话，尤其在创世记和但以理书中。但圣经没有把解梦定为寻求神旨意的常规方法，也警告假先知的梦（耶利米书 23:25–32）。基督徒对今天的梦是否有属灵意义看法不一，一般建议以圣经和智慧来分辨。",
+        "en": "God does sometimes speak through dreams in Scripture, especially in Genesis and Daniel. But Scripture does not make dream interpretation a standard way to know God's will and warns against false prophets' dreams (Jeremiah 23:25–32). Christians differ on whether dreams today carry spiritual meaning; discernment by Scripture and wisdom is generally advised."
       },
       "relatedVerses": [
-        12,
-        13,
-        18,
-        19
+        5,
+        8
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "约瑟请酒政记念他，是缺乏信心吗？",
+        "en": "Was asking the cupbearer to remember him a lack of faith?"
+      },
+      "answer": {
+        "zh": "不是。约瑟诚实地说出自己的冤屈（「我实在是被拐来的……我也没有做过什么」），并寻求合理的帮助。信靠神与主动寻求帮助并不冲突。若你正处在不公的处境，寻求帮助是正当的。",
+        "en": "No. Joseph honestly states his innocence ('I was kidnapped… I have done nothing') and seeks reasonable help. Trusting God and actively seeking help do not conflict. If you are in an unjust situation, seeking help is right."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "酒政忘了约瑟，这对约瑟意味着什么？",
+        "en": "What did the cupbearer's forgetting mean for Joseph?"
+      },
+      "answer": {
+        "zh": "41:1 说又过了「两年」。约瑟的盼望似乎落空，只能继续等待。人会忘记，但神没有忘记。这段漫长的等待也是约瑟被塑造的过程。",
+        "en": "41:1 says 'two full years' passed. Joseph's hope seemed dashed, and he had to keep waiting. People forget, but God does not. The long wait was part of shaping Joseph."
+      },
+      "relatedVerses": [
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -84,52 +118,120 @@
     {
       "id": "h1",
       "verses": [
-        8
+        7
       ],
       "title": {
-        "zh": "解梦是出于神",
-        "en": "Interpretations Belong to God"
+        "zh": "脸上带着愁容",
+        "en": "Downcast Faces"
       },
       "note": {
-        "zh": "约瑟的谦卑与信靠。",
-        "en": "Joseph's humility and trust."
+        "zh": "约瑟在自己的苦难中仍留意别人的需要。",
+        "en": "In his own suffering Joseph notices others' needs."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h2",
       "verses": [
+        8
+      ],
+      "title": {
+        "zh": "解梦出于神",
+        "en": "Interpretations Belong to God"
+      },
+      "note": {
+        "zh": "约瑟把能力和荣耀归给神。",
+        "en": "Joseph credits God with the ability and glory."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "我实在是被拐来的",
+        "en": "I Was Kidnapped"
+      },
+      "note": {
+        "zh": "约瑟诚实地说出自己的冤屈。",
+        "en": "Joseph honestly voices his injustice."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         23
       ],
       "title": {
-        "zh": "酒政忘了他",
-        "en": "The Cupbearer Forgot Him"
+        "zh": "竟忘了他",
+        "en": "He Forgot Him"
       },
       "note": {
-        "zh": "等待仍在继续。",
-        "en": "The waiting continues."
+        "zh": "人会忘记，但神的时间仍在进行。",
+        "en": "People forget, but God's timing continues."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 13,
-      "word": "抬起头来",
+      "verse": 1,
+      "word": "酒政",
       "note": {
-        "zh": "表示恢复职位；对膳长则同一词语带有被斩首的相反含义（40:19）。",
-        "en": "Means restoring to office; the same phrase for the baker implies beheading (40:19)."
+        "zh": "负责为王斟酒的近臣，深得王的信任。",
+        "en": "A trusted official who served the king's wine."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "三根枝子",
+      "note": {
+        "zh": "代表三天。",
+        "en": "Representing three days."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "三个筐子",
+      "note": {
+        "zh": "同样代表三天，但结局不同。",
+        "en": "Also three days, with a different outcome."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "挂在木头上",
+      "note": {
+        "zh": "可能指处死后示众。",
+        "en": "Possibly public display after execution."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "法老的生日",
+      "note": {
+        "zh": "古代君王常在特殊日子赦免或处置囚犯。",
+        "en": "Kings often pardoned or judged prisoners on special days."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "即使被忘记，也要继续忠心。神没有忘记，祂的时间会到。",
-    "en": "Stay faithful even when forgotten. God has not forgotten, and his time will come."
+    "zh": "即使被人遗忘，神的计划仍在进行。约瑟在监里没有停止关心别人，也没有停止把荣耀归给神。今天可以留意身边一个面带愁容的人，也在等待中继续忠心。",
+    "en": "Even when forgotten by people, God's plan continues. In prison Joseph kept caring for others and giving glory to God. Today notice someone near you who looks downcast, and stay faithful while waiting."
   }
 }

@@ -2,81 +2,119 @@
   "bookId": "genesis",
   "chapter": 32,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 32 章：雅各与神摔跤",
+    "zh": "创世记 第 32 章：雅各与神较力",
     "en": "Genesis 32: Jacob Wrestles with God"
   },
   "subtitle": {
-    "zh": "雅各因要遇见以扫而惧怕，祷告、送礼，夜间在雅博渡口与一个人摔跤，改名以色列。",
-    "en": "Jacob fears meeting Esau, prays and sends gifts, then wrestles a man at the Jabbok through the night and is renamed Israel."
+    "zh": "你的名不要再叫雅各，要叫以色列；因为你与 神与人较力，都得了胜。",
+    "en": "Your name will no longer be Jacob, but Israel, because you have struggled with God and with men, and you have prevailed."
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "雅各上路，神的使者遇见他，他说：「这是神的军营。」他差人去见以扫，使者回报说以扫带着四百人来迎接。雅各大惧大愁，把人分作两队，祈求：「耶和华啊，我不配蒙你向仆人所施的一切慈爱和诚实……求你救我脱离我哥哥的手。」他挑选许多牲畜为礼物，分成几群先走。夜里，雅各独自留下，有一个人与他摔跤直到黎明，那人摸了他的大腿窝，使他的髋关节错位。雅各说：「你不给我祝福，我就不容你去。」那人给他改名以色列，意思是与神与人较力都得胜。雅各称那地为毗努伊勒，说：「我面对面见了神。」他一瘸一拐地走。",
-    "en": "As Jacob goes on, angels of God meet him: 'This is the camp of God.' He sends messengers to Esau and hears that Esau is coming with four hundred men. In great fear he divides his people into two camps and prays: 'I am unworthy of all the kindness and faithfulness You have shown... Deliver me from the hand of my brother Esau.' He prepares gifts of livestock in successive droves. That night, alone, a man wrestles him until daybreak and strikes his hip socket. Jacob says, 'I will not let you go unless you bless me.' He is renamed Israel, and calls the place Peniel: 'I have seen God face to face.' He limps away."
+    "zh": "雅各遇见神的使者，称那地为玛哈念（1–2）。他差人去见以扫，听说以扫带四百人来迎，就甚惧怕，把人和牲畜分成两队（3–8）。雅各祷告，承认自己不配得神的慈爱和诚实，求神救他脱离以扫的手（9–12）。他预备大批礼物分批送去，盼望平息以扫的怒气（13–21）。夜里他独自留下，有一人来与他摔跤直到黎明，摸了他的大腿窝，使他瘸腿；雅各不放，要求祝福，那人给他改名为以色列（22–29）。雅各称那地为毗努伊勒，说「我面对面见了神」，他腿瘸了（30–32）。",
+    "en": "Jacob meets God's angels and names the place Mahanaim (1–2). He sends messengers to Esau and, hearing Esau is coming with four hundred men, is terrified and divides his people and flocks into two camps (3–8). He prays, confessing he is unworthy of God's steadfast love and faithfulness, and asks deliverance from Esau (9–12). He sends waves of gifts to appease Esau (13–21). That night, left alone, a man wrestles with him until dawn and touches his hip, leaving him limping; Jacob will not let go without a blessing, and the man renames him Israel (22–29). Jacob names the place Peniel—'I have seen God face to face'—and limps away (30–32)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
         "zh": "与雅各摔跤的是谁？",
-        "en": "Who wrestles with Jacob?"
+        "en": "Who wrestled with Jacob?"
       },
       "answer": {
-        "zh": "经文称他为「一个人」（32:24），雅各后来说他见了神的面（32:30），何西阿书 12:3-4 称之为与神、与天使较力。解经者多认为这是神自己的显现，其中也有不同的看法，经文没有给出完全清楚的答案。",
-        "en": "The text calls him 'a man' (32:24), and Jacob later says he saw God face to face (32:30); Hosea 12:3-4 speaks of striving with God and with an angel. Most interpreters see a manifestation of God himself, though some differ, and the text is not fully explicit."
+        "zh": "经文先说「有一个人」，后来雅各说「我面对面见了神」，何西阿书 12:4 说他「与天使较力」。所以多数解经者认为这是神（或神的使者）的显现，基督教传统中也有人认为是基督道成肉身前的显现。经文刻意保持神秘，那人也不肯说出名字。",
+        "en": "The text says 'a man', later Jacob says 'I have seen God face to face', and Hosea 12:4 says he 'struggled with the angel'. Most see a manifestation of God or his angel; some Christian traditions see a pre-incarnate Christ. The text keeps it mysterious, and the man withholds his name."
       },
       "relatedVerses": [
         24,
-        28,
+        29,
         30
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「以色列」是什么意思？",
-        "en": "What does 'Israel' mean?"
+        "zh": "人怎么能「胜过」神？",
+        "en": "How could a man 'prevail' against God?"
       },
       "answer": {
-        "zh": "经文给出的解释是「因为你与神与人较力，都得了胜」（32:28）。名字通常译为「与神角力」或「神得胜」，这里强调雅各从抓住、欺骗，转向在神面前坚持祈求祝福。",
-        "en": "The text explains it: 'you have struggled with God and with men and have prevailed' (32:28). The name is often rendered 'he struggles with God' or 'God strives.' Jacob moves from grasping and deceiving to persisting before God for blessing."
+        "zh": "那人只是摸一下就使雅各的大腿窝扭了，显示他其实大有能力。雅各「得胜」不是打败神，而是坚持抓住神、不肯放手，直到得着祝福。他从靠自己的骗子，变成一个瘸着腿、依靠神的人。",
+        "en": "The man dislocates Jacob's hip with a mere touch, showing his real power. Jacob 'prevails' not by defeating God but by clinging and not letting go until blessed. The self-reliant deceiver becomes a limping man dependent on God."
       },
       "relatedVerses": [
-        27,
+        25,
+        26,
         28
       ],
       "tag": {
-        "zh": "字词解释",
-        "en": "Word Study"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "为什么神要伤雅各的大腿？",
-        "en": "Why does God injure Jacob's hip?"
+        "zh": "「以色列」这个名字是什么意思？",
+        "en": "What does the name 'Israel' mean?"
       },
       "answer": {
-        "zh": "那人摸了他的大腿窝（32:25），使他瘸腿。这表明雅各的得胜不是靠自己的力气，他从此带着软弱的记号蒙福。以色列人也因此不吃大腿窝的筋（32:32）。",
-        "en": "The man touches Jacob's hip socket (32:25), leaving him limping. It shows Jacob's prevailing is not by his own strength; he is blessed bearing a mark of weakness. Israelites therefore do not eat the tendon of the hip (32:32)."
+        "zh": "经文解释为「与神较力」。确切的词源学者有讨论，也可能意为「神较力」或「神掌权」。这个名字后来成为整个民族的名字，意味着这个民族的身份就是与神摔跤、被神抓住的人。",
+        "en": "The text explains it as 'struggles with God'. Scholars debate the exact etymology; it might mean 'God strives' or 'God rules'. The name becomes the whole nation's, defining it as a people who wrestle with God and are held by him."
       },
       "relatedVerses": [
-        25,
-        31,
+        28
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "雅各的祷告有什么值得学习？",
+        "en": "What can we learn from Jacob's prayer?"
+      },
+      "answer": {
+        "zh": "这是雅各第一次长篇祷告：他提醒神的应许，承认「我一点也不配得」，坦白说「我怕他来杀我」，并求神拯救。诚实的恐惧、谦卑的认罪和对应许的信靠，在祷告中同时存在。",
+        "en": "This is Jacob's first extended prayer: he recalls God's promises, admits 'I am unworthy', confesses 'I am afraid he will come and attack me', and asks for rescue. Honest fear, humble confession and trust in the promise coexist in prayer."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么以色列人不吃大腿窝的筋？",
+        "en": "Why did Israelites not eat the hip sinew?"
+      },
+      "answer": {
+        "zh": "32 节说这成为以色列人的习俗，纪念雅各被摸大腿窝的事。至今犹太饮食律例中仍有相关规定（凭记忆，需核对）。",
+        "en": "Verse 32 says this became Israel's custom in memory of Jacob's touched hip. Jewish dietary practice still observes it (from memory, to be checked)."
+      },
+      "relatedVerses": [
         32
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -84,16 +122,15 @@
     {
       "id": "h1",
       "verses": [
-        9,
         10
       ],
       "title": {
-        "zh": "雅各的祷告",
-        "en": "Jacob's Prayer"
+        "zh": "我一点也不配得",
+        "en": "I Am Unworthy"
       },
       "note": {
-        "zh": "谦卑认罪，并引用神的应许。",
-        "en": "Humble confession, citing God's promise."
+        "zh": "雅各第一次谦卑地承认，一切都是神的恩典。",
+        "en": "Jacob humbly admits for the first time that all is God's grace."
       },
       "badge": {
         "zh": "核心教导",
@@ -103,37 +140,55 @@
     {
       "id": "h2",
       "verses": [
-        26
+        24
       ],
       "title": {
-        "zh": "你不给我祝福，我就不容你去",
-        "en": "I Will Not Let You Go Unless You Bless Me"
+        "zh": "独自留下",
+        "en": "Left Alone"
       },
       "note": {
-        "zh": "雅各的坚持。",
-        "en": "Jacob's persistence."
+        "zh": "在最孤单、最害怕的夜里，神来与他摔跤。",
+        "en": "On his loneliest, most fearful night, God comes to wrestle with him."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     },
     {
       "id": "h3",
       "verses": [
-        28
+        26
       ],
       "title": {
-        "zh": "改名以色列",
-        "en": "Renamed Israel"
+        "zh": "你不给我祝福",
+        "en": "Unless You Bless Me"
       },
       "note": {
-        "zh": "新的身份与新的开始。",
-        "en": "A new identity and a new beginning."
+        "zh": "雅各抓住神不放，渴望得着祝福。",
+        "en": "Jacob clings to God, longing for blessing."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        31
+      ],
+      "title": {
+        "zh": "他的腿就瘸了",
+        "en": "He Was Limping"
+      },
+      "note": {
+        "zh": "得着新名字的雅各，从此带着软弱行走。",
+        "en": "Renamed Jacob walks on with a lasting weakness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
@@ -142,8 +197,32 @@
       "verse": 2,
       "word": "玛哈念",
       "note": {
-        "zh": "意为「两个营」，纪念神的使者与雅各同在。",
-        "en": "Means 'two camps,' commemorating the angels of God."
+        "zh": "意为「两营」或「两队」。",
+        "en": "Means 'two camps'."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "四百人",
+      "note": {
+        "zh": "人数像一支军队，难怪雅各害怕。",
+        "en": "A force like an army, so Jacob is afraid."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "雅博渡口",
+      "note": {
+        "zh": "约旦河东边的支流。",
+        "en": "A tributary east of the Jordan."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "大腿窝",
+      "note": {
+        "zh": "被摸后扭了，雅各从此瘸腿。",
+        "en": "Dislocated by a touch, leaving Jacob lame."
       }
     },
     {
@@ -151,12 +230,12 @@
       "word": "毗努伊勒",
       "note": {
         "zh": "意为「神的面」。",
-        "en": "Means 'face of God.'"
+        "en": "Means 'face of God'."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "在最恐惧的夜里，把心里的挣扎带到神面前，不放手地祈求。神可能使我们软弱，却也更新我们。",
-    "en": "In your most fearful night, bring your struggle to God and keep asking. He may leave us weakened, yet renews us."
+    "zh": "雅各在最害怕的夜里与神摔跤，得着新名字，也带着瘸腿离开。信仰常是这样：不是一夜之间变得刚强，而是学会在软弱中依靠神。今天可以诚实地把你的恐惧和挣扎带到神面前。",
+    "en": "Jacob wrestled with God on his most fearful night, gaining a new name and a limp. Faith is often like that: not becoming strong overnight but learning to depend on God in weakness. Today bring your fears and struggles honestly before God."
   }
 }

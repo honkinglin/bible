@@ -2,8 +2,8 @@
   "bookId": "genesis",
   "chapter": 31,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
@@ -11,65 +11,84 @@
     "en": "Genesis 31: Jacob Leaves Laban"
   },
   "subtitle": {
-    "zh": "雅各在神的吩咐下带家人逃离；拉结偷了家神，拉班追赶后与雅各在基列立约。",
-    "en": "At God's command Jacob flees with his family; Rachel steals the household gods, and Laban pursues and makes a covenant with Jacob at Gilead."
+    "zh": "你要回你祖、你父之地，到你亲族那里去，我必与你同在。",
+    "en": "Go back to the land of your fathers and to your kindred, and I will be with you."
   },
-  "readingTime": "11 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "雅各听见拉班的儿子们埋怨他，拉班的脸色也不如从前。耶和华对他说：「你要回你祖你父之地去，我必与你同在。」雅各叫拉结和利亚到田野，说明拉班屡次改变他的工价，神却保护他。姐妹二人也说父亲拿她们当外人，同意跟他走。雅各趁拉班剪羊毛，带着妻儿牲畜逃走，拉结偷了父亲的家神。拉班追赶七日，神在夜间梦中警告他不可难为雅各。拉班搜查帐棚找家神，拉结坐在上面，没有被找到。雅各发怒，数说二十年的辛劳。两人在基列立约，堆石为证，各自回家。",
-    "en": "Jacob hears Laban's sons complaining and sees Laban's attitude has changed. The LORD says, 'Return to the land of your fathers... I will be with you.' Jacob calls Rachel and Leah to the field, explains Laban's cheating and God's protection, and they agree to go, feeling like outsiders to their father. Jacob flees while Laban shears sheep, and Rachel steals the household idols. Laban pursues seven days, but God warns him in a dream not to harm Jacob. Laban searches the tents; Rachel sits on the idols and they are not found. Jacob angrily recounts twenty years of service. They make a covenant at Gilead with a heap of stones and part."
+    "zh": "拉班的儿子们埋怨雅各夺了父亲的财物，拉班的气色也变了，耶和华吩咐雅各回到本地（1–3）。雅各与拉结、利亚商量，说神从拉班手中夺了牲畜给他；两姐妹说父亲「把我们卖了」，同意离开（4–16）。雅各趁拉班剪羊毛时带家眷牲畜逃走，拉结偷了父亲的家中神像（17–21）。拉班追赶，神在梦中警告他不可说好说歹（22–24）。拉班搜寻神像未果，雅各发怒诉说二十年的辛劳（25–42）。两人在基列山立石堆为证，彼此立约，起名米斯巴（43–55）。",
+    "en": "Laban's sons complain that Jacob took their father's wealth, Laban's attitude changes, and the LORD tells Jacob to return home (1–3). Jacob confers with Rachel and Leah, saying God took Laban's livestock and gave it to him; the sisters say their father 'sold us' and agree to leave (4–16). Jacob flees while Laban is shearing sheep, and Rachel steals her father's household gods (17–21). Laban pursues, but God warns him in a dream not to harm Jacob (22–24). Laban searches in vain for the idols; Jacob angrily recounts twenty years of toil (25–42). They set up a heap of stones in Gilead as a witness and make a covenant, calling it Mizpah (43–55)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "拉结为什么偷家神？",
-        "en": "Why does Rachel steal the household gods?"
+        "zh": "拉结为什么偷家中的神像？",
+        "en": "Why did Rachel steal the household gods?"
       },
       "answer": {
-        "zh": "经文没有说明动机。一种常见的解释是，在古代近东，家神与家产继承权有关，她可能想保证自己应得的权益；也可能带有偶像崇拜的残余。无论怎样，这也表明雅各的家庭信仰仍不纯净。",
-        "en": "The text gives no motive. A common explanation is that in the ancient Near East household gods were tied to inheritance rights, so she may have wanted to secure her share; it may also reflect lingering idolatry. Either way, it shows Jacob's household faith was not yet pure."
+        "zh": "经文没有说明原因。有人认为她想得到保护或祝福；有人认为在当时家中神像可能与继承权有关（凭记忆，需核对：常引用努斯文书，但这种联系近来受到质疑）；也有人认为她要报复父亲。这显示雅各家中仍有偶像的影响，到 35 章才被除去。",
+        "en": "The text does not say why. Some think she sought protection or blessing; some think household gods were linked to inheritance (from memory, to be checked: the Nuzi texts are often cited, though the link is now debated); others see revenge on her father. It shows idols still influenced Jacob's household until chapter 35."
       },
       "relatedVerses": [
         19,
-        32,
-        34
+        30,
+        32
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "雅各为什么不告诉拉班就走？",
-        "en": "Why does Jacob leave without telling Laban?"
+        "zh": "拉结用月经为借口骗过父亲，该怎么看？",
+        "en": "How should we view Rachel's use of menstruation to deceive her father?"
       },
       "answer": {
-        "zh": "雅各怕拉班夺回女儿（31:31）。他离开是出于神的吩咐（31:3），但偷偷逃走使冲突加剧。拉班最终没有伤害他，是因为神在梦中警告了他（31:24,29）。这显示雅各的平安是靠神的保护，而不是自己的计谋。",
-        "en": "Jacob fears Laban will take his daughters by force (31:31). He leaves at God's command (31:3), but fleeing secretly heightens conflict. Laban does not harm him because God warned him in a dream (31:24, 29). Jacob's safety comes from God's protection, not his own schemes."
+        "zh": "这个情节带有讽刺意味：一向欺骗人的拉班被女儿骗过。经文没有赞许偷窃或说谎，但也让读者看见拉班自食其果。这个家庭中欺骗的循环仍在继续。",
+        "en": "The scene is ironic: Laban the deceiver is deceived by his daughter. The text approves neither theft nor lying, yet lets readers see Laban reap what he sowed. The family's cycle of deceit continues."
       },
       "relatedVerses": [
-        3,
-        20,
-        24,
-        31
+        34,
+        35
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「米斯巴」的誓言是什么意思？",
-        "en": "What does the 'Mizpah' pledge mean?"
+        "zh": "雅各的羊群增加，是靠技巧还是神？",
+        "en": "Did Jacob's flocks grow through technique or God?"
       },
       "answer": {
-        "zh": "拉班说：「我们彼此离别以后，愿耶和华在你我中间鉴察。」（31:49）这原是双方互不侵犯、善待女儿的誓约，不是后世常见的温情祝福。",
-        "en": "Laban says, 'May the LORD keep watch between you and me when we are absent one from the other' (31:49). It was originally a mutual pledge of non-aggression and good treatment of the daughters, not the warm farewell blessing it later became."
+        "zh": "雅各在这里说，是神在梦中指示他，并且「神把你父亲的牲畜夺来赐给我了」（9 节）。这修正了第 30 章看似靠配种技巧的印象：真正的原因是神看见拉班的不公（12 节）。",
+        "en": "Jacob says here that God showed him in a dream, and 'God has taken away your father's livestock and given them to me' (v. 9). This corrects chapter 30's impression of breeding technique: the real cause is God seeing Laban's injustice (v. 12)."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「米斯巴」的祝福是温馨的道别吗？",
+        "en": "Is the Mizpah blessing a warm farewell?"
+      },
+      "answer": {
+        "zh": "「我们彼此离别以后，愿耶和华在你我中间鉴察」常被用作朋友分别的祝福。但在原文语境中，它更像是互不信任的双方请神作见证，警告对方不可越界伤害。读经时要注意语境。",
+        "en": "'May the LORD watch between you and me when we are apart' is often used as a farewell blessing. In context it is more like two distrustful parties calling God as witness, warning each other not to cross the line. Context matters."
       },
       "relatedVerses": [
         49,
@@ -77,8 +96,27 @@
         52
       ],
       "tag": {
-        "zh": "字词解释",
-        "en": "Word Study"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「以撒所敬畏的」是什么意思？",
+        "en": "What does 'the Fear of Isaac' mean?"
+      },
+      "answer": {
+        "zh": "这是对神的一个特别称呼，表示以撒所敬畏、所事奉的神。有人认为「敬畏」也可译为「亲族」，意思略有不同。雅各在这里还没有直接说「我的神」，显示他的信仰仍在成长中。",
+        "en": "A distinctive title for God, meaning the God Isaac revered. Some think the word could mean 'Kinsman', a slightly different sense. Jacob does not yet say 'my God' here, showing his faith still growing."
+      },
+      "relatedVerses": [
+        42,
+        53
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     }
   ],
@@ -89,30 +127,67 @@
         3
       ],
       "title": {
-        "zh": "回你祖你父之地去",
-        "en": "Return to the Land of Your Fathers"
+        "zh": "我必与你同在",
+        "en": "I Will Be with You"
       },
       "note": {
-        "zh": "神的呼召使雅各动身。",
-        "en": "God's call moves Jacob to act."
+        "zh": "神叫雅各回家，并重申 28 章的应许。",
+        "en": "God calls Jacob home, renewing the promise of chapter 28."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
       }
     },
     {
       "id": "h2",
       "verses": [
+        14,
+        15
+      ],
+      "title": {
+        "zh": "他把我们卖了",
+        "en": "He Has Sold Us"
+      },
+      "note": {
+        "zh": "利亚和拉结说出被父亲利用的痛苦。",
+        "en": "Leah and Rachel voice the pain of being used by their father."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        24
+      ],
+      "title": {
+        "zh": "神警告拉班",
+        "en": "God Warns Laban"
+      },
+      "note": {
+        "zh": "神保护雅各，不让拉班加害。",
+        "en": "God protects Jacob from Laban's harm."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         42
       ],
       "title": {
-        "zh": "以撒所敬畏的神",
-        "en": "The Fear of Isaac"
+        "zh": "神看见我的苦情",
+        "en": "God Saw My Affliction"
       },
       "note": {
-        "zh": "雅各把自己的蒙保护归给神。",
-        "en": "Jacob credits God for his protection."
+        "zh": "二十年被亏待的辛劳，神都看见了。",
+        "en": "God saw twenty years of mistreated labor."
       },
       "badge": {
         "zh": "核心教导",
@@ -122,24 +197,48 @@
   ],
   "verseNotes": [
     {
-      "verse": 19,
-      "word": "家神",
+      "verse": 7,
+      "word": "十次",
       "note": {
-        "zh": "原文 teraphim，小型家庭偶像，可能与继承权有关。",
-        "en": "Hebrew teraphim, small household idols possibly tied to inheritance."
+        "zh": "表示多次，不一定是确切数字。",
+        "en": "Means many times, not necessarily exact."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "家中的神像",
+      "note": {
+        "zh": "希伯来文 teraphim，家庭使用的小偶像。",
+        "en": "Hebrew teraphim, small household idols."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "大河",
+      "note": {
+        "zh": "指幼发拉底河。",
+        "en": "The Euphrates."
+      }
+    },
+    {
+      "verse": 41,
+      "word": "二十年",
+      "note": {
+        "zh": "十四年为妻子，六年为羊群。",
+        "en": "Fourteen years for wives, six for flocks."
       }
     },
     {
       "verse": 47,
       "word": "迦累得",
       "note": {
-        "zh": "雅各所起的名字，意为「见证堆」。",
-        "en": "Jacob's name for the place, 'witness heap' (Galeed)."
+        "zh": "希伯来文「见证的石堆」，拉班用亚兰文称同一意思。",
+        "en": "Hebrew 'heap of witness'; Laban uses the Aramaic equivalent."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "神保护祂的百姓，即使他们的做法并不完美。可以信靠神的保守，同时尽力以诚实待人。",
-    "en": "God protects his people even when their methods are imperfect. Trust his keeping, while striving to treat others honestly."
+    "zh": "雅各被亏待二十年，神都看见了。若你也在不公平的处境中长期付出，愿你知道神看见你的劳苦；也可以寻求适当的帮助与界线。今天也可以检视自己是否在利用别人。",
+    "en": "God saw Jacob's twenty mistreated years. If you too labor long under unfairness, may you know God sees your toil, and seek appropriate help and boundaries. Today also consider whether we exploit others."
   }
 }

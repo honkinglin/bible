@@ -2,33 +2,33 @@
   "bookId": "genesis",
   "chapter": 35,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 35 章：回伯特利；拉结与以撒之死",
-    "en": "Genesis 35: Return to Bethel; Deaths of Rachel and Isaac"
+    "zh": "创世记 第 35 章：回到伯特利",
+    "en": "Genesis 35: Return to Bethel"
   },
   "subtitle": {
-    "zh": "雅各除去外邦神回伯特利；神再次为他改名并重申应许；拉结生便雅悯而死；以撒去世。",
-    "en": "Jacob purges foreign gods and returns to Bethel; God reaffirms his name and promise; Rachel dies bearing Benjamin; Isaac dies."
+    "zh": "从今以后不要再叫雅各，要叫以色列。",
+    "en": "you will no longer be called Jacob. Instead, your name will be Israel."
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "神吩咐雅各上伯特利去住，在那里筑坛。雅各叫家人除掉外邦的神，洁净自己，更换衣裳。他们把外邦神和耳环交给他，他藏在示剑的橡树下。他们出发后，神使周围城邑惊恐，没有人追赶。到了伯特利，雅各筑坛，称那地为伊勒伯特利。利百加的乳母底波拉死了。神又向雅各显现，说他的名要叫以色列，并重申多国与土地的应许。雅各立柱并浇奠。离开伯特利不远，拉结生产艰难，生下便雅悯就死了，被葬在以法他路上。流便与父亲的妾辟拉同寝。雅各的十二个儿子被列出。以撒活了一百八十岁而死，以扫与雅各把他葬了。",
-    "en": "God tells Jacob to go to Bethel and build an altar. Jacob tells his household to get rid of foreign gods, purify themselves, and change clothes; they give him the gods and earrings, which he buries under the oak at Shechem. As they set out, a terror from God falls on surrounding cities. At Bethel Jacob builds an altar, El-bethel. Deborah, Rebekah's nurse, dies. God appears again and confirms the name Israel and the promise of nations and land; Jacob sets up a pillar. Near Ephrath Rachel dies in hard labor giving birth to Benjamin. Reuben sleeps with Bilhah. The twelve sons are listed. Isaac dies at 180 and Esau and Jacob bury him."
+    "zh": "神吩咐雅各上伯特利去筑坛（1）。雅各叫家人除掉外邦神像、自洁、更换衣服，把神像埋在示剑的橡树下；神使四围城邑的人惊惧，没有追赶他们（2–5）。雅各在伯特利筑坛，利百加的乳母底波拉去世（6–8）。神再次向雅各显现，确认他的新名字以色列，重申赐福和土地的应许（9–15）。拉结在路上难产，生下便雅悯后去世，葬在以法他（16–20）。流便与父亲的妾辟拉同寝（21–22）。经文列出雅各的十二个儿子（22–26），最后以撒去世，以扫和雅各一同埋葬他（27–29）。",
+    "en": "God tells Jacob to go to Bethel and build an altar (1). Jacob has his household put away foreign gods, purify themselves and change clothes, burying the idols under the oak at Shechem; God's terror falls on surrounding towns so no one pursues them (2–5). Jacob builds an altar at Bethel; Rebekah's nurse Deborah dies (6–8). God appears again, confirms the name Israel and renews the promises of blessing and land (9–15). Rachel dies in hard labor on the road after bearing Benjamin and is buried near Ephrath (16–20). Reuben sleeps with his father's concubine Bilhah (21–22). Jacob's twelve sons are listed (22–26), and Isaac dies; Esau and Jacob bury him (27–29)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么要除去外邦的神？",
-        "en": "Why must the foreign gods be removed?"
+        "zh": "雅各家中为什么还有外邦神像？",
+        "en": "Why did Jacob's household still have foreign gods?"
       },
       "answer": {
-        "zh": "雅各要去伯特利，就是当年神向他显现的地方，他要求家人除掉偶像并洁净自己（35:2）。这个举动表示在亲近神之前，要先清除偶像和污秽。这可能与拉结的家神（31:19）以及示剑事件后家中的状况有关。",
-        "en": "Jacob heads for Bethel, where God first appeared to him, and requires the household to remove idols and purify themselves (35:2). It signals that before drawing near to God, idols and defilement must go. It may relate to Rachel's household gods (31:19) and the state of the family after Shechem."
+        "zh": "包括拉结偷来的家中神像（31 章），以及可能从示剑掳来的物品。雅各在回伯特利前要求全家除掉偶像、自洁，表示专心归向神。这显示信仰的更新需要具体地放下拦阻的东西。",
+        "en": "Including Rachel's stolen household gods (ch. 31) and perhaps plunder from Shechem. Before returning to Bethel, Jacob has his household put away idols and purify themselves, signaling wholehearted return to God. Renewal requires concretely putting away hindrances."
       },
       "relatedVerses": [
         2,
@@ -36,48 +36,85 @@
         4
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "拉结为什么给孩子起名便俄尼，雅各又改称便雅悯？",
-        "en": "Why does Rachel name the baby Ben-oni and Jacob rename him Benjamin?"
+        "zh": "神为什么再次给雅各改名？",
+        "en": "Why does God rename Jacob again?"
       },
       "answer": {
-        "zh": "拉结临终时称他「便俄尼」，意为「我的苦难之子」。雅各改为「便雅悯」，意为「右手之子」（35:18）。这使孩子的名字带着祝福而不是悲伤。",
-        "en": "Dying, Rachel names him Ben-oni, 'son of my sorrow.' Jacob renames him Benjamin, 'son of the right hand' (35:18), giving the child a name of blessing rather than grief."
+        "zh": "32 章是在摔跤后改名，这里神在伯特利正式确认，并重申对亚伯拉罕和以撒的应许。有人认为这是两个传统的记载，也有人认为是神在雅各回到起点时再次确认他的身份。",
+        "en": "In chapter 32 the renaming followed the wrestling; here God formally confirms it at Bethel and renews the promises to Abraham and Isaac. Some see two traditions recorded; others see God reaffirming Jacob's identity as he returns to where he began."
       },
       "relatedVerses": [
-        16,
-        17,
-        18
+        10,
+        11,
+        12
       ],
       "tag": {
-        "zh": "字词解释",
-        "en": "Word Study"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "这一章在雅各生命中有什么意义？",
-        "en": "What is the significance of this chapter in Jacob's life?"
+        "zh": "拉结之死有什么意义？",
+        "en": "What is the significance of Rachel's death?"
       },
       "answer": {
-        "zh": "雅各回到伯特利，完成他当年的许愿（28:20-22）。神再次确认以色列的名字（35:10）。但也伴随着失去：底波拉、拉结、以撒相继去世，家庭还有流便的罪。这一章同时有回归与哀伤。",
-        "en": "Jacob returns to Bethel and fulfills his old vow (28:20-22), and God reconfirms the name Israel (35:10). Yet it also brings loss: Deborah, Rachel, and Isaac die, and Reuben sins. The chapter holds homecoming and grief together."
+        "zh": "拉结曾说「你给我孩子，不然我就死了」（30:1），她却在生第二个孩子时去世，令人心酸。她临终给孩子起名「便俄尼」（我苦难的儿子），雅各改为「便雅悯」（右手之子）。耶利米书 31:15 提到「拉结哭她儿女」，马太福音 2:18 引用。",
+        "en": "Rachel once said, 'Give me children, or I will die' (30:1), and she dies bearing her second, a poignant irony. Dying, she names him Ben-oni ('son of my sorrow'); Jacob renames him Benjamin ('son of the right hand'). Jeremiah 31:15 speaks of 'Rachel weeping for her children', quoted in Matthew 2:18."
       },
       "relatedVerses": [
-        1,
-        7,
-        10
+        16,
+        17,
+        18,
+        19
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "流便与辟拉同寝该怎么看？",
+        "en": "How should we view Reuben sleeping with Bilhah?"
+      },
+      "answer": {
+        "zh": "这是严重的冒犯，可能也是夺取家族领导权的行为（参撒母耳记下 16:21–22）。雅各后来因此夺去流便长子的地位（49:3–4）。辟拉是使女，经文没有记载她的意愿，她很可能是被动的一方，不应被责怪。",
+        "en": "A grave offense, possibly also a bid for family leadership (cf. 2 Samuel 16:21–22). Jacob later strips Reuben of firstborn status (49:3–4). Bilhah was a slave woman with no recorded consent, likely the powerless party, and should not be blamed."
+      },
+      "relatedVerses": [
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "以扫和雅各一同埋葬以撒有什么意义？",
+        "en": "What does Esau and Jacob burying Isaac together mean?"
+      },
+      "answer": {
+        "zh": "正如以撒和以实玛利一同埋葬亚伯拉罕（25:9），和好的兄弟在父亲的葬礼上一同出现。这为雅各故事的第一部分画上句号。",
+        "en": "Just as Isaac and Ishmael buried Abraham (25:9), the reconciled brothers appear together at their father's burial, closing the first part of Jacob's story."
+      },
+      "relatedVerses": [
+        29
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -88,12 +125,12 @@
         2
       ],
       "title": {
-        "zh": "除掉外邦的神",
-        "en": "Put Away the Foreign Gods"
+        "zh": "除掉外邦神像",
+        "en": "Put Away Foreign Gods"
       },
       "note": {
-        "zh": "亲近神的前提。",
-        "en": "A prerequisite for drawing near to God."
+        "zh": "信仰的更新从放下偶像开始。",
+        "en": "Renewal begins with putting away idols."
       },
       "badge": {
         "zh": "核心教导",
@@ -103,42 +140,103 @@
     {
       "id": "h2",
       "verses": [
-        10
+        3
       ],
       "title": {
-        "zh": "你的名要叫以色列",
-        "en": "Your Name Shall Be Israel"
+        "zh": "应允我、保佑我的神",
+        "en": "The God Who Answered Me"
       },
       "note": {
-        "zh": "神再次确认改名。",
-        "en": "God reconfirms the new name."
+        "zh": "雅各回顾神在患难中一路的看顾。",
+        "en": "Jacob recalls God's care through every trouble."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11
+      ],
+      "title": {
+        "zh": "要叫以色列",
+        "en": "Your Name Will Be Israel"
+      },
+      "note": {
+        "zh": "神在起点确认雅各的新身份与应许。",
+        "en": "At the starting point God confirms Jacob's new identity and promise."
+      },
+      "badge": {
+        "zh": "关键转折",
         "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "便俄尼与便雅悯",
+        "en": "Ben-oni and Benjamin"
+      },
+      "note": {
+        "zh": "在死亡与哀伤中，雅各给孩子起了带着盼望的名字。",
+        "en": "Amid death and grief, Jacob gives the child a hopeful name."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 7,
-      "word": "伊勒伯特利",
+      "verse": 4,
+      "word": "耳环",
       "note": {
-        "zh": "意为「伯特利的神」，纪念神在此向他显现。",
-        "en": "Means 'God of Bethel,' commemorating God's appearance there."
+        "zh": "可能带有护身符或宗教意义。",
+        "en": "Possibly amulets with religious meaning."
       }
     },
     {
-      "verse": 22,
-      "word": "流便",
+      "verse": 8,
+      "word": "亚伦巴古",
       "note": {
-        "zh": "他的行为后来使他失去长子的权利（创世记 49:4）。",
-        "en": "His act later costs him the firstborn's position (Genesis 49:4)."
+        "zh": "意为「哭泣的橡树」。",
+        "en": "Means 'oak of weeping'."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "全能的神",
+      "note": {
+        "zh": "El Shaddai，与 17:1、28:3 相同。",
+        "en": "El Shaddai, as in 17:1 and 28:3."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "以法他",
+      "note": {
+        "zh": "就是伯利恒，后来大卫与耶稣的出生地。",
+        "en": "That is, Bethlehem, later birthplace of David and Jesus."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "一百八十岁",
+      "note": {
+        "zh": "以撒是三位族长中最长寿的。",
+        "en": "Isaac is the longest-lived of the three patriarchs."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "回到神面前之前，先清理生命中的偶像。神也在失去与哀伤中继续带领我们。",
-    "en": "Before returning to God, clear out the idols in your life. God also leads us through loss and grief."
+    "zh": "回到伯特利，就是回到起初与神相遇的地方。今天可以想一想：有什么「偶像」需要放下，好让我们重新专心归向神？在哀伤中，也可以像雅各一样，为未来起一个带着盼望的名字。",
+    "en": "Returning to Bethel means returning to where we first met God. Today consider what 'idols' need putting away so we can turn wholeheartedly to God again. In grief, like Jacob, we can name the future with hope."
   }
 }

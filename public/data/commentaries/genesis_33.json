@@ -2,8 +2,8 @@
   "bookId": "genesis",
   "chapter": 33,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
@@ -11,48 +11,46 @@
     "en": "Genesis 33: Jacob and Esau Reconcile"
   },
   "subtitle": {
-    "zh": "以扫跑来拥抱雅各；雅各收下和好，往疏割，又在示剑买地筑坛。",
-    "en": "Esau runs to embrace Jacob; they reconcile, Jacob goes to Succoth, then buys land at Shechem and builds an altar."
+    "zh": "以扫跑来迎接他，将他抱住，又搂着他的颈项，与他亲嘴，两个人就哭了。",
+    "en": "Esau, however, ran to him and embraced him, threw his arms around his neck, and kissed him. And they both wept."
   },
   "readingTime": "5 min",
   "funOverview": {
-    "zh": "雅各举目，看见以扫带着四百人来了，就把孩子分给利亚、拉结和两个使女，自己在前头，七次俯伏在地，直到靠近哥哥。以扫跑来迎接他，抱着他的颈项亲嘴，两人都哭了。以扫问起妇女孩子，雅各一一介绍。雅各坚持请以扫收下礼物，说：「我见你的面，如同见神的面，你容纳了我。」以扫接受了。以扫要同行，雅各婉拒，说孩子娇嫩，他们慢慢走，以扫就回西珥去了。雅各到疏割盖了房子，后来平安到了示剑城，用一百块钱从哈抹的子孙手里买了一块地，在那里筑坛，起名伊利伊罗伊以色列。",
-    "en": "Jacob sees Esau coming with four hundred men, arranges his family with the servants first and Rachel and Joseph last, and goes ahead, bowing seven times. Esau runs to meet him, embraces him, kisses him, and they weep. Esau asks about the women and children and Jacob introduces them. Jacob urges Esau to accept his gift: 'To see your face is like seeing the face of God, now that you have received me favorably.' Esau accepts. Esau offers to travel together but Jacob declines because of the children; Esau returns to Seir. Jacob builds a house at Succoth, later arrives safely at Shechem, buys land from Hamor's sons, and builds an altar called El-Elohe-Israel."
+    "zh": "雅各看见以扫带着四百人来，就把孩子们分开安排，自己走在前面，一连七次俯伏在地（1–3）。以扫跑来迎接，抱住他的颈项亲嘴，兄弟二人都哭了（4）。以扫问起妻儿和礼物，起初推辞，雅各说「我见了你的面，如同见了神的面」，坚持请他收下（5–11）。以扫提议同行，雅各推说孩子和牲畜走得慢，请他先走（12–15）。以扫回西珥，雅各却到疏割，后来到示剑城买地，筑坛称为「伊利伊罗伊以色列」（16–20）。",
+    "en": "Seeing Esau approach with four hundred men, Jacob arranges his children and goes ahead, bowing seven times (1–3). Esau runs to meet him, embraces him and kisses him, and they both weep (4). Esau asks about the family and gifts, at first declining; Jacob says, 'seeing your face is like seeing the face of God', and urges him to accept (5–11). Esau offers to travel together; Jacob says the children and flocks are slow and asks him to go ahead (12–15). Esau returns to Seir, but Jacob goes to Succoth and later buys land at Shechem, building an altar called El-Elohe-Israel (16–20)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "以扫真的原谅了雅各吗？",
-        "en": "Has Esau truly forgiven Jacob?"
+        "zh": "以扫为什么改变了想杀雅各的心？",
+        "en": "Why did Esau stop wanting to kill Jacob?"
       },
       "answer": {
-        "zh": "经文说以扫跑来迎接，抱着他亲嘴，二人哭了（33:4），看起来是真诚的和好。有人认为雅各的谨慎（33:13-15）显示他仍不完全放心，但经文没有判断以扫的诚意，我们看到的是神回应了雅各的祷告。",
-        "en": "Esau runs to meet him, embraces and kisses him, and they weep (33:4), which looks like genuine reconciliation. Some think Jacob's caution (33:13-15) shows lingering unease, but the text does not judge Esau's sincerity; we see God answering Jacob's prayer."
+        "zh": "经文没有说明。二十年的时间、以扫自己的富足（「我的已经够了」）、雅各的谦卑和礼物，可能都有影响；信徒也看见神在第 32 章的祷告后动工。以扫的拥抱是这个故事中最动人的饶恕时刻。",
+        "en": "The text does not say. Twenty years, Esau's own prosperity ('I have plenty'), Jacob's humility and gifts may all have played a part; believers also see God at work after the prayer of chapter 32. Esau's embrace is the story's most moving moment of forgiveness."
       },
       "relatedVerses": [
         4,
-        9,
-        13
+        9
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「见你的面如同见神的面」是什么意思？",
-        "en": "What does 'seeing your face is like seeing the face of God' mean?"
+        "zh": "「如同见了神的面」是什么意思？",
+        "en": "What does 'like seeing the face of God' mean?"
       },
       "answer": {
-        "zh": "雅各刚在毗努伊勒见了神的面（32:30），现在见以扫被接纳，如同见神的面（33:10）。这表示他把和好看作神恩典的表现。这是对以扫的尊重，也是对神的感恩。",
-        "en": "Jacob has just seen God's face at Peniel (32:30), and now being received by Esau is like seeing God's face (33:10). He treats reconciliation as an expression of God's grace, showing respect for Esau and gratitude to God."
+        "zh": "前一夜雅各在毗努伊勒「面对面见了神」，现在他在被饶恕的哥哥脸上看见了神的恩典。这两次相遇相互呼应：与神和好与和人和好紧密相连。",
+        "en": "The night before, Jacob saw God face to face at Peniel; now he sees God's grace in his forgiving brother's face. The two encounters echo each other: reconciliation with God and with others are tightly linked."
       },
       "relatedVerses": [
-        10,
-        11
+        10
       ],
       "tag": {
         "zh": "核心教导",
@@ -62,22 +60,58 @@
     {
       "id": "q3",
       "question": {
-        "zh": "雅各为什么留在示剑附近？",
-        "en": "Why does Jacob settle near Shechem?"
+        "zh": "雅各说要去西珥，却没有去，是又在骗人吗？",
+        "en": "Jacob said he would come to Seir but did not; was he deceiving again?"
       },
       "answer": {
-        "zh": "雅各没有跟以扫回西珥，而是留在迦南地，买地筑坛（33:18-20）。他把坛称为「神是以色列的神」，表明他接受新名字，也承认神是他的神。不过下一章显示，在示剑的居留也带来危险。",
-        "en": "Jacob does not follow Esau to Seir but stays in Canaan, buying land and building an altar (33:18-20). He names it 'God, the God of Israel,' embracing his new name and the LORD as his God. The next chapter shows that living at Shechem brings danger."
+        "zh": "解经者看法不一。有人认为雅各仍然不完全信任以扫，用委婉的方式保持距离；也有人认为这是当时礼貌的说法。和好不一定意味着要住在一起，健康的距离有时也是智慧。",
+        "en": "Interpreters differ. Some think Jacob still did not fully trust Esau and politely kept his distance; others see customary courtesy. Reconciliation does not always mean living together; healthy distance can be wise."
       },
       "relatedVerses": [
-        17,
-        18,
-        19,
-        20
+        14,
+        16,
+        17
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Background"
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "雅各的礼物有什么意义？",
+        "en": "What did Jacob's gift signify?"
+      },
+      "answer": {
+        "zh": "雅各说「求你收下我带来的礼物」，原文中「礼物」一词与「祝福」相同（11 节）。有人认为这象征雅各把当年骗来的「福」还给以扫。",
+        "en": "Jacob says 'please accept my blessing that is brought to you'; the Hebrew word here is 'blessing' (v. 11). Some see it as Jacob symbolically returning the blessing he once stole."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这段和好故事对今天有什么启发？",
+        "en": "What does this reconciliation teach today?"
+      },
+      "answer": {
+        "zh": "饶恕是可能的，即使伤害很深、时间很长。以扫选择拥抱而不是报复，雅各选择谦卑而不是逃避。但真正的和解需要双方，若对方仍有危险，保护自己的安全同样重要。",
+        "en": "Forgiveness is possible even after deep, long hurts. Esau chose embrace over revenge, Jacob humility over avoidance. True reconciliation needs both sides, and if the other remains dangerous, protecting one's safety matters too."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -85,60 +119,120 @@
     {
       "id": "h1",
       "verses": [
-        4
+        3
       ],
       "title": {
-        "zh": "以扫跑来拥抱",
-        "en": "Esau Runs to Embrace"
+        "zh": "七次俯伏",
+        "en": "Bowing Seven Times"
       },
       "note": {
-        "zh": "和好的场景。",
-        "en": "A picture of reconciliation."
+        "zh": "曾夺取长子名分的雅各，现在谦卑地在哥哥面前俯伏。",
+        "en": "Jacob who took the birthright now bows humbly before his brother."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
       }
     },
     {
       "id": "h2",
       "verses": [
+        4
+      ],
+      "title": {
+        "zh": "兄弟相拥而哭",
+        "en": "The Brothers Weep"
+      },
+      "note": {
+        "zh": "二十年的怨恨在拥抱中消融。",
+        "en": "Twenty years of resentment melt in an embrace."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
         10
       ],
       "title": {
-        "zh": "如同见神的面",
-        "en": "Like Seeing the Face of God"
+        "zh": "如同见了神的面",
+        "en": "Like Seeing God's Face"
       },
       "note": {
-        "zh": "雅各把和好看为神的恩典。",
-        "en": "Jacob sees reconciliation as God's grace."
+        "zh": "在饶恕中看见神的恩典。",
+        "en": "God's grace is seen in forgiveness."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20
+      ],
+      "title": {
+        "zh": "伊利伊罗伊以色列",
+        "en": "El-Elohe-Israel"
+      },
+      "note": {
+        "zh": "雅各第一次宣告「以色列的神」，神成为他自己的神。",
+        "en": "Jacob first declares 'God, the God of Israel'; God becomes his own."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 3,
-      "word": "七次俯伏",
+      "verse": 2,
+      "word": "拉结和约瑟在最后",
       "note": {
-        "zh": "古代表示极度尊敬的礼节。",
-        "en": "An ancient gesture of utmost respect."
+        "zh": "显示雅各仍偏爱他们，为后来的故事埋下伏笔。",
+        "en": "Shows Jacob's continuing favoritism, foreshadowing later events."
       }
     },
     {
-      "verse": 20,
-      "word": "伊利伊罗伊以色列",
+      "verse": 9,
+      "word": "我的已经够了",
       "note": {
-        "zh": "意为「神，以色列的神」。",
-        "en": "Means 'God, the God of Israel.'"
+        "zh": "以扫已经很富足，不再在意当年的福分。",
+        "en": "Esau is prosperous and no longer cares about the old blessing."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "疏割",
+      "note": {
+        "zh": "意为「棚」，在约旦河东边。",
+        "en": "Means 'booths', east of the Jordan."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "示剑",
+      "note": {
+        "zh": "亚伯拉罕当年第一次筑坛的地方（12:6）。",
+        "en": "Where Abraham first built an altar (12:6)."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "一百块钱",
+      "note": {
+        "zh": "约书亚记 24:32 记载约瑟的骸骨葬在这块地。",
+        "en": "Joshua 24:32 says Joseph's bones were buried in this plot."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "和好常常比预想的更美，也需要谦卑。你可以先在神面前祷告，再主动去面对破裂的关系。",
-    "en": "Reconciliation can be better than expected, and requires humility. Pray first before God, then take the initiative toward a broken relationship."
+    "zh": "饶恕可以让多年的怨恨消融。今天可以想一想：是否有一段关系需要我们谦卑地踏出第一步？同时也要智慧地判断，和好不等于让自己再次陷入危险。",
+    "en": "Forgiveness can melt years of resentment. Today consider whether a relationship needs us to humbly take the first step, while wisely discerning that reconciliation does not mean putting ourselves in danger again."
   }
 }

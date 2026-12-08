@@ -2,8 +2,8 @@
   "bookId": "genesis",
   "chapter": 36,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
@@ -11,70 +11,108 @@
     "en": "Genesis 36: The Descendants of Esau"
   },
   "subtitle": {
-    "zh": "以扫（以东）的家谱，他迁往西珥山，成为以东人的祖先，并列出以东的族长与君王。",
-    "en": "Esau's (Edom's) genealogy: he moves to Mount Seir and becomes father of the Edomites, with lists of chiefs and kings."
+    "zh": "以扫就是以东，他的后代记在下面。",
+    "en": "This is the account of Esau (that is, Edom)."
   },
   "readingTime": "5 min",
   "funOverview": {
-    "zh": "这是以扫，就是以东的后代的记录。以扫娶了迦南的女子，也娶了以实玛利的女儿巴实抹，生了以利法、流珥、耶乌施、雅兰和可拉。他的财物太多，与雅各同住地方容不下，就带着家眷迁往西珥山。以扫就是以东人的始祖。本章列出以扫的儿子、孙子、各族族长，以及原住西珥地的何利人的族长。最后列出以东地在以色列有王之前作王的人，以及以东的各族长。",
-    "en": "This is the account of Esau, that is Edom. He took wives from the daughters of Canaan and Basemath, Ishmael's daughter, and had sons including Eliphaz, Reuel, Jeush, Jalam, and Korah. His possessions were too great to dwell with Jacob, so he moved with his household to Mount Seir. Esau is the father of the Edomites. The chapter lists his sons, grandsons, and chiefs, the Horite chiefs who lived in Seir, the kings who reigned in Edom before any king reigned over Israel, and the chiefs of Edom."
+    "zh": "本章记载以扫的妻子和儿子（1–5），他因牲畜众多，离开雅各迁到西珥山（6–8）。接着列出以扫的后代与族长（9–19）、西珥山原住民何利人的后代与族长（20–30），以及在以色列有王之前治理以东的诸王（31–39），最后再列出以东的族长（40–43）。这些名字显示神对以扫的应许也成就了，以东人后来成为以色列的邻国。",
+    "en": "The chapter lists Esau's wives and sons (1–5); because of large herds he leaves Jacob for Mount Seir (6–8). It then lists Esau's descendants and chiefs (9–19), the Horite inhabitants of Seir and their chiefs (20–30), and the kings who ruled Edom before Israel had a king (31–39), ending with Edom's chiefs (40–43). These names show God's promise to Esau was fulfilled; Edom became Israel's neighbor."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么圣经要记载以扫的家谱？",
-        "en": "Why does the Bible record Esau's genealogy?"
+        "zh": "为什么用一整章记载以扫的后代？",
+        "en": "Why devote a whole chapter to Esau's descendants?"
       },
       "answer": {
-        "zh": "这表明神对以扫也有应许的应验，他成为一个大国（25:23；27:39-40）。以东人后来与以色列有密切关系，这份名单也为理解以后的历史提供背景。创世记用「这是……的记录」的格式把旁支先交代清楚，然后继续讲雅各这一支。",
-        "en": "It shows God's word to Esau also coming true as he becomes a nation (25:23; 27:39-40). The Edomites later have close ties with Israel, and the list gives background for later history. Genesis uses the 'this is the account of' pattern to settle side branches before continuing with Jacob's line."
+        "zh": "以扫虽然不是约的继承人，但他仍是以撒的儿子，神也赐福给他（27:39–40）。创世记的模式是：先交代旁支，再回到主线（如 25 章先记以实玛利）。这显示神也看顾不在约的主线上的人。",
+        "en": "Though not the covenant heir, Esau is Isaac's son, and God blessed him too (27:39–40). Genesis's pattern is to treat the side line before returning to the main line (as with Ishmael in ch. 25). God cares for those outside the main covenant line too."
       },
       "relatedVerses": [
         1,
-        8,
-        9
+        8
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Background"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「以色列有王以前」是什么意思？",
-        "en": "What does 'before any king reigned over the Israelites' mean?"
+        "zh": "31 节「以色列人未有君王治理以先」是什么意思？",
+        "en": "What does 'before any king reigned over the Israelites' (v. 31) mean?"
       },
       "answer": {
-        "zh": "36:31 说这些是以东地在以色列人有王之前作王的。这与创世记 17:6、35:11 中神说君王要从后裔而出相呼应。有人认为这句话说明编订者后来对文本有补充或更新，但这并不影响对圣经权威的理解。",
-        "en": "Genesis 36:31 says these kings reigned in Edom before any king reigned over Israel, echoing the promises that kings would come from Abraham and Jacob (17:6; 35:11). Some think this indicates later editorial updating, which does not affect the Bible's authority."
+        "zh": "这句话暗示写作或编辑时以色列已经有王。传统认为摩西是创世记的作者，所以有人认为这是后来编者加上的注释；也有学者以此讨论五经的成书过程。基督徒对此看法不一。",
+        "en": "The phrase implies that Israel already had kings when it was written or edited. Since tradition credits Moses with Genesis, some see a later editorial note; scholars use it in discussing the Pentateuch's composition. Christians differ on this."
       },
       "relatedVerses": [
         31
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "以扫的妻子名字为什么与前面不同？",
-        "en": "Why do Esau's wives' names differ from earlier lists?"
+        "zh": "以东与以色列后来的关系如何？",
+        "en": "How did Edom relate to Israel later?"
       },
       "answer": {
-        "zh": "26:34 和 28:9 与本章（36:2-3）所列妻子的名字和父亲不完全一致，常见解释是古代人可能有多个名字，或记载侧重不同。经文没有说明，不必强行调和。",
-        "en": "The names and fathers of Esau's wives in 26:34 and 28:9 differ from 36:2-3. Common explanations are that people could have multiple names or the records have different emphases. The text does not explain, and harmonizing should not be forced."
+        "zh": "两国常有冲突：以东拒绝以色列过境（民数记 20:14–21），后来大卫征服以东，俄巴底亚书谴责以东在耶路撒冷陷落时幸灾乐祸。但申命记 23:7 说「不可憎恶以东人，因为他是你的弟兄」。这些历史不能被用来对任何今天的民族下定论。",
+        "en": "They often clashed: Edom refused Israel passage (Numbers 20:14–21), David conquered Edom, and Obadiah condemns Edom's gloating at Jerusalem's fall. Yet Deuteronomy 23:7 says, 'Do not despise an Edomite, for he is your brother.' This history must not be used to pronounce on any modern people."
       },
       "relatedVerses": [
-        2,
-        3
+        8,
+        9,
+        43
       ],
       "tag": {
-        "zh": "常见疑问",
-        "en": "Common Question"
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "亚玛力是谁？",
+        "en": "Who was Amalek?"
+      },
+      "answer": {
+        "zh": "亚玛力是以扫的孙子（12 节），他的后代亚玛力人后来成为以色列的宿敌（出埃及记 17:8–16）。经文只是记录家谱，并未评价亚玛力本人。",
+        "en": "Amalek was Esau's grandson (v. 12); his descendants, the Amalekites, later became Israel's enemies (Exodus 17:8–16). The genealogy simply records him without judging the man himself."
+      },
+      "relatedVerses": [
+        12,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "读这样的家谱有什么意义？",
+        "en": "What is the value of reading such genealogies?"
+      },
+      "answer": {
+        "zh": "家谱提醒我们：每一个名字都是真实的人，神的历史由许多不为人熟知的人组成。它也显示神信守应许，连旁支的后代也蒙福繁衍。读的时候不必记住每个名字，但可以看见神的信实。",
+        "en": "Genealogies remind us each name is a real person, and God's history is made of many little-known lives. They show God keeping his promises, even the side line flourishing. We need not memorize every name but can see God's faithfulness."
+      },
+      "relatedVerses": [
+        9,
+        40
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -82,52 +120,121 @@
     {
       "id": "h1",
       "verses": [
-        8
+        6,
+        7
       ],
       "title": {
-        "zh": "以扫住西珥山",
-        "en": "Esau Settles in Seir"
+        "zh": "兄弟分开居住",
+        "en": "The Brothers Part"
       },
       "note": {
-        "zh": "两兄弟各自成为一族。",
-        "en": "The two brothers each become a people."
-      },
-      "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        31
-      ],
-      "title": {
-        "zh": "以东的君王",
-        "en": "Kings of Edom"
-      },
-      "note": {
-        "zh": "列在以色列有王以前。",
-        "en": "Listed before Israel's kings."
+        "zh": "和好之后，两兄弟因产业众多和平地分开。",
+        "en": "After reconciliation the brothers part peacefully because of abundant possessions."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "以扫住在西珥",
+        "en": "Esau Settles in Seir"
+      },
+      "note": {
+        "zh": "以扫在自己的地上建立家族。",
+        "en": "Esau establishes his family in his own land."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        31
+      ],
+      "title": {
+        "zh": "以东的君王",
+        "en": "Edom's Kings"
+      },
+      "note": {
+        "zh": "以东比以色列更早有王，神对以扫的应许成就了。",
+        "en": "Edom had kings before Israel; God's promise to Esau was fulfilled."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "亚玛力",
+        "en": "Amalek"
+      },
+      "note": {
+        "zh": "这个名字预告了后来以色列历史中的冲突。",
+        "en": "This name foreshadows later conflict in Israel's history."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 1,
-      "word": "以东",
+      "verse": 2,
+      "word": "阿大",
       "note": {
-        "zh": "意为「红」，与以扫生下时的形貌及红汤有关（25:30）。",
-        "en": "Means 'red,' linked to Esau's appearance and the red stew (25:30)."
+        "zh": "以扫的妻子名字与 26:34 的记载略有不同。",
+        "en": "Esau's wives' names differ slightly from 26:34."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "西珥山",
+      "note": {
+        "zh": "死海东南的山区，以东的中心。",
+        "en": "Highlands southeast of the Dead Sea, Edom's heartland."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "族长",
+      "note": {
+        "zh": "希伯来文 alluph，指氏族首领。",
+        "en": "Hebrew alluph, clan chiefs."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "何利人",
+      "note": {
+        "zh": "以东人来到之前住在西珥的居民。",
+        "en": "The inhabitants of Seir before the Edomites."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "温泉",
+      "note": {
+        "zh": "这个词意思不确定，有译本译为「骡子」。",
+        "en": "The word is uncertain; some versions translate 'mules'."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "神也记念不在应许主线上的人，祂的信实超越我们的预期。读家谱时，可以留意其中的神的看顾。",
-    "en": "God remembers even those outside the promised line; his faithfulness exceeds expectation. When reading genealogies, notice his care within them."
+    "zh": "不在聚光灯下的人，神同样看顾。以扫的家谱提醒我们：每个人都有价值，神的信实也延伸到我们意想不到的地方。今天也可以想一想，如何善待那些和我们有历史恩怨的人。",
+    "en": "God cares for those outside the spotlight too. Esau's genealogy reminds us every person matters and God's faithfulness reaches unexpected places. Today consider how to treat kindly those with whom we share a difficult history."
   }
 }

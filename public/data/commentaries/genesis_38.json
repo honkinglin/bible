@@ -2,8 +2,8 @@
   "bookId": "genesis",
   "chapter": 38,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
@@ -11,24 +11,43 @@
     "en": "Genesis 38: Judah and Tamar"
   },
   "subtitle": {
-    "zh": "犹大的两个儿子先后死去，他玛假扮妓女从犹大怀孕；犹大承认「她比我更义」，生下法勒斯。",
-    "en": "Judah's two sons die; Tamar disguises herself and conceives by Judah, who admits 'She is more righteous than I' and Perez is born."
+    "zh": "她比我更有义",
+    "en": "She is more righteous than I"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "那时犹大离开弟兄们，娶了迦南人书亚的女儿，生了珥、俄南和示拉。犹大为长子珥娶了他玛，珥在耶和华眼中看为恶，耶和华就叫他死。犹大让俄南与嫂子同房，为哥哥生子，俄南知道孩子不归自己，就遗精在地，耶和华也叫他死。犹大叫他玛回娘家守寡，等示拉长大，但后来没有给她。犹大的妻子死后，他玛听说公公上亭拿剪羊毛，就换了衣服，蒙着脸坐在路旁。犹大以为她是妓女，与她同寝，把印、带子和杖留作当头。三个月后，人说他玛怀孕了，犹大要烧死她，她拿出这些信物。犹大说：「她比我更义。」她生了双胞胎，法勒斯和谢拉。",
-    "en": "Judah leaves his brothers, marries the daughter of Shua, and has Er, Onan, and Shelah. Judah takes Tamar for Er, who is wicked in the LORD's sight and dies. Onan is told to raise offspring for his brother, but spills his seed on the ground, which is wicked, and the LORD puts him to death. Judah tells Tamar to live as a widow in her father's house until Shelah grows up, but does not give him to her. After Judah's wife dies, Tamar disguises herself with a veil on the road to Timnah. Judah takes her for a prostitute and sleeps with her, leaving his seal, cord, and staff as a pledge. Three months later she is found pregnant and Judah orders her burned, but she produces the items. Judah says, 'She is more righteous than I.' She bears twins, Perez and Zerah."
+    "zh": "犹大离开弟兄，娶迦南女子为妻，生了珥、俄南、示拉（1–5）。长子珥娶他玛，因作恶被神取了性命；俄南按习俗应为哥哥立后，却不愿让孩子归在哥哥名下，也被神取了性命（6–10）。犹大怕示拉也死，就叫他玛回娘家守寡等候，却一直不把示拉给她（11–14）。他玛扮作妓女，犹大与她同寝，留下印、带子和杖作当头（15–23）。三个月后，犹大听说他玛怀孕，要把她烧死；他玛拿出当头，犹大承认「她比我更有义」（24–26）。他玛生了双胞胎法勒斯和谢拉（27–30）。",
+    "en": "Judah leaves his brothers, marries a Canaanite woman and has Er, Onan and Shelah (1–5). Er marries Tamar but is wicked, and the LORD puts him to death; Onan, obliged to raise offspring for his brother, refuses to let the child count as his brother's and is also put to death (6–10). Fearing for Shelah, Judah sends Tamar home as a widow to wait but never gives her Shelah (11–14). Tamar disguises herself as a prostitute; Judah sleeps with her, leaving his seal, cord and staff as a pledge (15–23). Three months later, told she is pregnant, Judah orders her burned; she produces the pledge, and Judah admits, 'She is more righteous than I' (24–26). Tamar bears twins, Perez and Zerah (27–30)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "什么是「兄终弟及」的婚姻？",
-        "en": "What is levirate marriage?"
+        "zh": "为什么这个故事插在约瑟的故事中间？",
+        "en": "Why is this story inserted into Joseph's story?"
       },
       "answer": {
-        "zh": "若丈夫死后无子，兄弟要与寡妇结婚，为死者立后（38:8）。这是古代近东常见的习俗，后来在申命记 25:5-10 中有律法规定。俄南拒绝履行责任，是因为孩子不归自己，经文说这在耶和华眼中为恶（38:9-10），重点是他自私，不顾家人。",
-        "en": "If a man dies childless, his brother is to marry the widow to raise offspring for him (38:8). It was a common ancient Near Eastern custom, later regulated in Deuteronomy 25:5-10. Onan refuses because the child would not be his; the text says this was wicked in the LORD's sight (38:9-10), the point being selfishness and neglect of family."
+        "zh": "它与前后形成对照：犹大刚提议卖约瑟，现在自己犯错并被揭露；约瑟在下一章拒绝诱惑，犹大却在此跌倒。这也是犹大转变的开始：他承认自己的错，为 44 章他愿意代替便雅悯为奴作了铺垫。",
+        "en": "It contrasts with what surrounds it: Judah has just proposed selling Joseph, and now he errs and is exposed; Joseph resists temptation in the next chapter, while Judah falls here. It also begins Judah's transformation: he admits his wrong, preparing for chapter 44 when he offers himself in Benjamin's place."
+      },
+      "relatedVerses": [
+        1,
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "俄南的罪是什么？",
+        "en": "What was Onan's sin?"
+      },
+      "answer": {
+        "zh": "俄南按当时「为兄立后」的习俗（后来见申命记 25:5–10）有义务让他玛生子，延续哥哥的名，他却只要享受同房而拒绝给后代，是自私地剥夺他玛应有的保障和权益。这段经文常被用来讨论自慰或避孕，但多数解经者认为经文的重点是他拒绝履行对寡妇的责任。",
+        "en": "Under the custom of levirate marriage (later in Deuteronomy 25:5–10), Onan was obliged to give Tamar a child to carry on his brother's name, but he took the relationship while refusing offspring, selfishly denying Tamar her security and rights. The passage is often used in debates about masturbation or contraception, but most interpreters see the point as his refusal of duty to the widow."
       },
       "relatedVerses": [
         8,
@@ -36,48 +55,66 @@
         10
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Background"
-      }
-    },
-    {
-      "id": "q2",
-      "question": {
-        "zh": "他玛的做法该怎么看？",
-        "en": "How should we view Tamar's action?"
-      },
-      "answer": {
-        "zh": "他玛被犹大亏待，没有得到示拉，也失去了生子的机会，她采用了冒险和欺骗的办法（38:14）。犹大事后承认「她比我更义」（38:26），意思是她比他更尽了对家族的责任，不是说她的手段无可挑剔。经文显示她的坚持促成了后来弥赛亚家谱的延续。",
-        "en": "Tamar was wronged: Shelah was withheld and she faced childlessness, so she resorted to a risky deception (38:14). Judah's verdict, 'She is more righteous than I' (38:26), means she fulfilled her family duty better than he did, not that her means were beyond reproach. Her persistence kept the line going toward the Messiah's genealogy."
-      },
-      "relatedVerses": [
-        11,
-        14,
-        26
-      ],
-      "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "这一章为何插在约瑟故事中间？",
-        "en": "Why is this chapter inserted in the Joseph story?"
+        "zh": "他玛扮作妓女，经文赞同吗？",
+        "en": "Does the text approve of Tamar disguising herself as a prostitute?"
       },
       "answer": {
-        "zh": "第 37 章约瑟被卖，第 39 章继续写他在埃及。第 38 章插入犹大的故事，让我们看到犹大的堕落与悔改，对比约瑟在试探中的坚守。后来犹大愿意代替便雅悯（创世记 44:33），显示他的改变。犹大一支也导向大卫与基督（马太福音 1:3）。",
-        "en": "Chapter 37 has Joseph sold and chapter 39 continues in Egypt. Chapter 38 inserts Judah's story, showing his decline and repentance and contrasting Joseph's steadfastness in temptation. Judah later offers himself for Benjamin (Genesis 44:33), showing change. Judah's line leads to David and Christ (Matthew 1:3)."
+        "zh": "经文借犹大之口说「她比我更有义」，因为犹大失信，不把示拉给她，使她无依无靠。他玛在一个对寡妇极不公平的处境中，用冒险的方法争取自己应得的。这不是鼓励欺骗，而是揭露犹大的不义。马太福音 1:3 把他玛列在耶稣的家谱中。",
+        "en": "Through Judah the text says, 'She is more righteous than I', because Judah broke faith by withholding Shelah, leaving her without recourse. In a deeply unjust situation for a widow, Tamar took a risky path to claim what was hers. It does not commend deception but exposes Judah's injustice. Matthew 1:3 names Tamar in Jesus' genealogy."
       },
       "relatedVerses": [
-        1,
-        26,
-        29
+        14,
+        26
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "犹大要烧死他玛，显示什么？",
+        "en": "What does Judah's order to burn Tamar show?"
+      },
+      "answer": {
+        "zh": "这是严重的双重标准：犹大自己与「妓女」同寝毫无愧疚，却要处死怀孕的他玛。直到证据摆在眼前，他才承认自己的错。这提醒我们警惕对女性的双重道德标准。",
+        "en": "A stark double standard: Judah slept with a 'prostitute' without shame yet ordered the pregnant Tamar executed. Only when confronted with evidence did he admit his wrong. It warns against double moral standards toward women."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "他玛为什么出现在耶稣的家谱中？",
+        "en": "Why does Tamar appear in Jesus' genealogy?"
+      },
+      "answer": {
+        "zh": "马太福音第 1 章的家谱中提到四位女性：他玛、喇合、路得和乌利亚的妻子。她们多是外邦人或有不寻常的经历。这显示神的救恩历史包括被边缘化、被不公对待的人，神的恩典超越人的界线。",
+        "en": "Matthew 1's genealogy names four women: Tamar, Rahab, Ruth and Uriah's wife, mostly foreigners or with unusual stories. God's saving history includes the marginalized and mistreated; his grace crosses human boundaries."
+      },
+      "relatedVerses": [
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
@@ -85,23 +122,59 @@
     {
       "id": "h1",
       "verses": [
-        26
+        11
       ],
       "title": {
-        "zh": "她比我更义",
-        "en": "She Is More Righteous Than I"
+        "zh": "被冷落的寡妇",
+        "en": "A Neglected Widow"
       },
       "note": {
-        "zh": "犹大认罪。",
-        "en": "Judah's confession."
+        "zh": "犹大把他玛打发回娘家，让她陷入无依无靠的处境。",
+        "en": "Judah sends Tamar away, leaving her without support."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h2",
+      "verses": [
+        24
+      ],
+      "title": {
+        "zh": "双重标准",
+        "en": "A Double Standard"
+      },
+      "note": {
+        "zh": "犹大要处死他玛，却忽视自己的行为。",
+        "en": "Judah orders Tamar's death while ignoring his own conduct."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        26
+      ],
+      "title": {
+        "zh": "她比我更有义",
+        "en": "She Is More Righteous Than I"
+      },
+      "note": {
+        "zh": "犹大第一次承认自己的错，这是他改变的开始。",
+        "en": "Judah admits his wrong for the first time, the start of his change."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
       "verses": [
         29
       ],
@@ -110,27 +183,59 @@
         "en": "Perez"
       },
       "note": {
-        "zh": "弥赛亚家谱中的一环（路得记 4:18-22）。",
-        "en": "A link in the Messianic line (Ruth 4:18-22)."
+        "zh": "他玛的儿子成为大卫与耶稣的祖先。",
+        "en": "Tamar's son becomes an ancestor of David and Jesus."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 29,
-      "word": "法勒斯",
+      "verse": 8,
+      "word": "为兄立后",
       "note": {
-        "zh": "意为「突破」，因他先于兄弟出生。",
-        "en": "Means 'breaking through,' since he came out ahead of his brother."
+        "zh": "古代的习俗，后来写入申命记 25 章。",
+        "en": "An ancient custom later codified in Deuteronomy 25."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "亭拿",
+      "note": {
+        "zh": "犹大剪羊毛的地方，剪羊毛常伴随宴乐。",
+        "en": "Where Judah sheared sheep; shearing often involved feasting."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "印、带子、杖",
+      "note": {
+        "zh": "相当于今天的身份证件，能证明物主身份。",
+        "en": "Like modern ID, proving the owner's identity."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "庙妓",
+      "note": {
+        "zh": "原文用不同的词，可能是为了维护犹大的面子。",
+        "en": "A different word, perhaps to save Judah's face."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "朱红线",
+      "note": {
+        "zh": "标记谁是先出生的，结果法勒斯却先出来。",
+        "en": "Marking the firstborn, yet Perez came out first."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "犹大被指出过错后能够承认，这是改变的开始。愿我们也能在被指出问题时诚实面对。",
-    "en": "Judah's ability to admit fault when exposed is where change begins. May we also face our failings honestly when they are pointed out."
+    "zh": "他玛在不公平的处境中被忽视，最后却被神纪念，列在救恩的家谱中。今天可以留意身边被忽略的人，也检视自己是否对别人有双重标准，像犹大一样勇敢承认自己的错。",
+    "en": "Tamar was neglected in an unjust situation yet remembered by God, named in the line of salvation. Today notice those overlooked around us, check ourselves for double standards, and like Judah have the courage to admit our wrongs."
   }
 }
