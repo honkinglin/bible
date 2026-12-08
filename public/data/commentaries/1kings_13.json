@@ -1,0 +1,274 @@
+{
+  "bookId": "1kings",
+  "chapter": 13,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪上 第 13 章：伯特利的神人与老先知",
+    "en": "1 Kings 13: The Man of God and the Old Prophet"
+  },
+  "subtitle": {
+    "zh": "你既违背耶和华的话……",
+    "en": "Because you have disobeyed the word of the LORD…"
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "一位犹大来的神人在伯特利坛前预言：大卫家必生一个叫约西亚的人，要在坛上杀邱坛祭司（1–2）。他设预兆：坛破裂灰倾撒（3–5）。耶罗波安伸手要拿他，手枯干，神人祷告后复原（4–6）。王邀他同回吃饭，他拒绝，说耶和华禁他在这地方吃喝，也不可从原路回（7–10）。伯特利一位老先知追上他，谎称有天使吩咐，神人就跟他回去吃喝（11–19）。席间耶和华的话临到老先知，宣告神人因违命不得入列祖的坟墓（20–22）。神人回去的路上被狮子咬死，狮子和驴站在尸身旁（23–25）。老先知把尸身运回安葬，哀哭，嘱咐儿子葬在旁边（26–32）。耶罗波安仍不悔改（33–34）。",
+    "en": "A man of God from Judah proclaims at the Bethel altar that a son named Josiah will be born to David's house and sacrifice the high-place priests on it (1–2). He gives a sign: the altar splits and the ashes pour out (3–5). Jeroboam stretches out his hand to seize him and it withers; at the man's prayer it is restored (4–6). The king invites him home for a meal, but he refuses: he was told not to eat or drink there nor return by the same way (7–10). An old prophet in Bethel overtakes him and, lying that an angel told him, brings him back to eat (11–19). At the table the LORD's word comes to the old prophet: the man will not enter his fathers' tomb (20–22). A lion kills him on the road, standing by the body with the donkey (23–25). The old prophet buries him, mourns, and asks to lie beside him (26–32). Jeroboam does not repent (33–34)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这是一个难读的故事，为什么神人被处死？",
+        "en": "This is a hard story; why is the man of God killed?"
+      },
+      "answer": {
+        "zh": "神人先后坚决拒绝了王的重赏，却被老先知的谎言骗了（18 节）。经文的逻辑是：他已经得到神明确的命令，没有理由相信另一个声称有「天使」说话的人。读者很容易觉得不公平，他毕竟是被骗的。几种看法：(1) 神的话明确，后来的「启示」不能随意推翻它；(2) 这是对先知责任的警诫；(3) 叙事刻意让人感到不安，借此强调神话语的严肃性。经文没有对此作解释，我们可以保留疑问。",
+        "en": "The man of God firmly refuses the king's rewards but is deceived by the old prophet's lie (v. 18). The logic: he has an explicit command from God and no reason to accept another's claim of an angel. Readers readily feel it unfair, since he was deceived. Views: (1) God's word was clear and a later 'revelation' cannot lightly overturn it; (2) a warning on prophetic responsibility; (3) the narrative deliberately unsettles to stress the seriousness of God's word. The text gives no explanation and we may hold the question."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "老先知为什么说谎？",
+        "en": "Why does the old prophet lie?"
+      },
+      "answer": {
+        "zh": "经文没有说明动机。他说「我也是先知，和你一样」（18 节），然后骗他回家。后来他又为神人哀哭安葬（29–30 节），并嘱咐把自己的尸骨葬在旁边（31 节）。可能他想与这位真先知同在、借他得到保护，也可能是别的原因。经文只是说「这都是老先知诓哄他」，没有给出理由，这提醒读者：同样说「我是先知」的人，不一定可靠。",
+        "en": "The text gives no motive. He says 'I too am a prophet' (v. 18) and deceives him. Later he mourns and buries the man (vv. 29–30) and asks to be buried beside him (v. 31). Perhaps he wanted association with a true prophet and protection, or another reason. The text says only 'he lied', a reminder that people claiming to be prophets are not necessarily reliable."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "关于约西亚的预言怎样应验？",
+        "en": "How is the prophecy about Josiah fulfilled?"
+      },
+      "answer": {
+        "zh": "2 节预言一个名叫约西亚的人要在伯特利的坛上杀邱坛的祭司，烧人的骨头。列王纪下 23:15–18 记载约西亚拆毁伯特利的坛，并烧了坛上的骨头，还提到神人的坟墓（凭记忆，需核对）。这个预言比约西亚出生早约三百年，这是圣经里少有的以名字预告的例子之一，也是对 12 章耶罗波安之罪的审判。",
+        "en": "Verse 2 foretells a man named Josiah sacrificing the high-place priests on the Bethel altar and burning human bones. 2 Kings 23:15–18 records Josiah destroying the Bethel altar, burning bones, and mentioning the man of God's tomb (from memory; to be checked). It comes some three centuries before Josiah, one of the Bible's rare predictions by name, and judges Jeroboam's sin of ch. 12."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶罗波安的手枯干又复原说明什么？",
+        "en": "What do the withering and healing of Jeroboam's hand show?"
+      },
+      "answer": {
+        "zh": "4–6 节：王伸手要拿神人，手就枯干；他求神人祷告，手复原。这表明神的话是真实的，也显示神的怜悯：神人为这位悖逆的王祷告。然而王并没有悔改（33 节），神迹不等于回转。",
+        "en": "In vv. 4–6 the king's hand withers when he reaches for the man of God and is restored at the man's prayer. It shows God's word is real and also his mercy: the man prays for the rebellious king. Yet the king does not repent (v. 33); signs do not equal turning."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这个故事今天给我们什么提醒？",
+        "en": "What does this story warn us today?"
+      },
+      "answer": {
+        "zh": "几个层面：一是神的话的清晰；二是当别人用「神的名」说话与神的话相反时，要谨慎；三是对神的差事的忠心，不能因酬谢或人情而动摇。最后，故事的另一个悲剧是：王离开了所有警告，没有回头。我们不必解开所有疑问，也可以认真对待其中的警戒。",
+        "en": "Several levels: the clarity of God's word; caution when someone speaks 'in God's name' contrary to it; faithfulness to God's commission despite rewards or social pressure. And the further tragedy: the king, with all warnings, does not turn back. We need not resolve every question to take its warning seriously."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        18,
+        33
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "约西亚",
+        "en": "Josiah"
+      },
+      "note": {
+        "zh": "三百年前的预言。",
+        "en": "A prophecy centuries ahead."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        6
+      ],
+      "title": {
+        "zh": "手枯干又复原",
+        "en": "Withered and Restored"
+      },
+      "note": {
+        "zh": "神迹也有怜悯。",
+        "en": "A sign with mercy."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "诓哄",
+        "en": "Deception"
+      },
+      "note": {
+        "zh": "同样自称先知的人。",
+        "en": "One who also calls himself prophet."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        28
+      ],
+      "title": {
+        "zh": "狮子与驴",
+        "en": "Lion and Donkey"
+      },
+      "note": {
+        "zh": "超常的景象。",
+        "en": "An unusual scene."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "神人",
+      "note": {
+        "zh": "先知的称呼。",
+        "en": "A title for a prophet."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "约西亚",
+      "note": {
+        "zh": "犹大王，在约三百年后出生，见列王纪下 22–23 章。",
+        "en": "King of Judah born about three centuries later; see 2 Kings 22–23."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "诓哄",
+      "note": {
+        "zh": "原文 kachash，「欺骗」。",
+        "en": "Hebrew kachash, 'deceive'."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "狮子",
+      "note": {
+        "zh": "在这里是神的执行者，尸身没有被吃。",
+        "en": "Here an agent of God; the body is not eaten."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "撒马利亚",
+      "note": {
+        "zh": "此处是后来的以色列首都，写法反映编者的后来视角。",
+        "en": "Later capital of Israel, a mention reflecting the editor's later vantage."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "有些故事不是为了让我们舒服，而是为了让我们认真对待神的话。当有人说「神对我说……」而与已经明白的话相反时，我们需要小心、分辨。",
+    "en": "Some stories are not meant to make us comfortable but to make us take God's word seriously. When someone says 'God told me' against what is already clear, we need care and discernment."
+  }
+}

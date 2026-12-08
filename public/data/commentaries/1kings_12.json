@@ -1,0 +1,265 @@
+{
+  "bookId": "1kings",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪上 第 12 章：国分裂了",
+    "en": "1 Kings 12: The Kingdom Divided"
+  },
+  "subtitle": {
+    "zh": "我们与大卫有什么分儿呢？与耶西的儿子并没有关涉。",
+    "en": "What portion do we have in David? We have no inheritance in the son of Jesse."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "罗波安到示剑接受以色列人拥立，百姓要求减轻重轭（1–4）。老年人建议服事百姓，少年人建议加重，罗波安听了少年人，用严厉的话回答（5–15）。以色列人喊着「各回各家」，立耶罗波安为王，只有犹大支派跟随罗波安；掌管徭役的亚多兰被石头打死（16–20）。罗波安要出兵，神人示玛雅传话止住（21–24）。耶罗波安恐怕百姓上耶路撒冷归向罗波安，就在伯特利和但各立一个金牛犊，设立非利未人的祭司，另定节期（25–33）。",
+    "en": "Rehoboam goes to Shechem to be made king, and the people ask for a lighter yoke (1–4). The elders advise serving them, his young friends advise heavier burdens, and he answers harshly (5–15). Israel cries 'To your tents', makes Jeroboam king, and only Judah follows Rehoboam; Adoram over the labor is stoned (16–20). Rehoboam prepares war but the man of God Shemaiah stops him (21–24). Jeroboam, fearing the people will return to Rehoboam by going to Jerusalem, sets up golden calves at Bethel and Dan, appoints non-Levite priests and a festival of his own devising (25–33)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "民为什么要求减轻重轭？",
+        "en": "Why do the people ask for a lighter yoke?"
+      },
+      "answer": {
+        "zh": "「重轭」指所罗门时代的徭役与赋税（4 节；参 5:13、9:15、4:7）。繁荣的背后是百姓的负担，积累成不满。罗波安的反应是整章的转折：老年人让他「服事这民如仆人」（7 节），他却听少年人加重。这个悲剧在于：一次本可以化解的谈判，因为骄傲而使国分裂。",
+        "en": "The heavy yoke is Solomon's labor levy and taxes (v. 4; cf. 5:13, 9:15, 4:7). Prosperity had rested on the people's burden, building resentment. Rehoboam's reaction is the pivot: the elders say serve the people like a servant (v. 7), yet he follows the young men and adds burden. The tragedy: a resolvable negotiation becomes a split through pride."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「这事乃出于耶和华」是什么意思？",
+        "en": "What does \"this was from the LORD\" mean?"
+      },
+      "answer": {
+        "zh": "15 节说罗波安不肯依从百姓，这事出于耶和华，为要应验亚希雅的话（11:29–39）。24 节神人也说「这事出于我」。这并不取消罗波安的责任：他的话、他的选择是他自己的，神的目的却借此成就。11 章已经说明这是对所罗门偏离的审判。",
+        "en": "Verse 15 says the king's refusal was from the LORD to fulfill Ahijah's word (11:29–39); in v. 24 the man of God says 'this thing is from me'. It does not cancel Rehoboam's responsibility: his words and choices were his own, while God's purpose is fulfilled through them. Chapter 11 already declared it judgment on Solomon's turning."
+      },
+      "relatedVerses": [
+        15,
+        24
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「各回各家」的口号有什么来历？",
+        "en": "Where does the slogan 'to your tents' come from?"
+      },
+      "answer": {
+        "zh": "16 节的口号与撒下 20:1 示巴的呼声几乎相同：「我们与大卫无分，与耶西的儿子无涉……各回各家去吧。」北方支派与大卫家的裂痕早已存在（撒下 19:41–43、20 章）。这次不是一个人的叛乱，而是整个北方的离开，只有犹大和便雅悯留下。",
+        "en": "The cry nearly repeats Sheba's in 2 Samuel 20:1: no portion in David, no inheritance in the son of Jesse, every man to his tents. The north's rift with David's house is old (2 Samuel 19:41–43, ch. 20). This time it is not one man's revolt but the north's departure, leaving only Judah and Benjamin."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶罗波安的金牛犊有什么问题？",
+        "en": "What is wrong with Jeroboam's golden calves?"
+      },
+      "answer": {
+        "zh": "他的动机是政治性的：怕百姓上耶路撒冷祭祀，心归向罗波安（26–27 节）。他说「这就是领你们出埃及地的神」（28 节），话语几乎与出埃及记 32:4 相同。他还立不属利未人的祭司、更改节期（31–33 节）。他可能把牛犊当作耶和华的宝座或座骑，而非另一位神，这是学者的一种解释，但经文把它称为「罪」（30 节），因为它违反第二条诫命，并分裂敬拜。",
+        "en": "His motive is political: fear that pilgrimage to Jerusalem will turn hearts to Rehoboam (vv. 26–27). He says 'here are your gods who brought you up out of Egypt' (v. 28), nearly the words of Exodus 32:4. He appoints non-Levite priests and alters the festival (vv. 31–33). Some scholars suggest the calves were meant as the LORD's pedestal rather than another god, but the text calls it sin (v. 30) as it violates the second commandment and divides worship."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么罗波安没有出兵？",
+        "en": "Why does Rehoboam not go to war?"
+      },
+      "answer": {
+        "zh": "他招聚了十八万犹大和便雅悯的战士（21 节），神人示玛雅传话：「你们不可上去与你们的弟兄以色列人争战……因为这事出于我」（24 节），众人听从。这是整章里少有的顺从神话语的时刻，避免了一场内战。",
+        "en": "He gathers 180,000 warriors of Judah and Benjamin (v. 21), but Shemaiah says do not fight your brothers for this is from the LORD (v. 24), and they obey. It is one of the chapter's few moments of obeying God's word, averting civil war."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "两种建议",
+        "en": "Two Counsels"
+      },
+      "note": {
+        "zh": "老年人让他服事，少年人加重。",
+        "en": "Elders say serve; young men say add."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "更重的轭",
+        "en": "A Heavier Yoke"
+      },
+      "note": {
+        "zh": "骄傲的回答。",
+        "en": "A prideful answer."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "各回各家",
+        "en": "To Your Tents"
+      },
+      "note": {
+        "zh": "国分为二。",
+        "en": "The kingdom splits in two."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24
+      ],
+      "title": {
+        "zh": "不可争战",
+        "en": "Do Not Fight"
+      },
+      "note": {
+        "zh": "听从神的话避免内战。",
+        "en": "Obeying God's word averts civil war."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "示剑",
+      "note": {
+        "zh": "古老的圣地，也是以色列人立约之处（书 24 章）。",
+        "en": "An ancient holy place, site of the covenant (Joshua 24)."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "轭",
+      "note": {
+        "zh": "徭役与赋税的象征。",
+        "en": "A figure for labor and taxation."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "蝎子鞭",
+      "note": {
+        "zh": "带刺的鞭，比普通鞭更残酷。",
+        "en": "A barbed whip, crueler than ordinary lashes."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "亚多兰",
+      "note": {
+        "zh": "即亚多尼兰（4:6、5:14），掌管徭役。",
+        "en": "The same as Adoniram (4:6, 5:14), over forced labor."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "金牛犊",
+      "note": {
+        "zh": "与西奈山的金牛犊事件呼应。",
+        "en": "An echo of the golden calf at Sinai."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "领导者的一句话可能决定一个国家的走向。听谁的建议，往往比建议本身更要紧：愿意服事的人，才会真正得人心。",
+    "en": "A leader's word can decide a nation's course. Whom we listen to matters; those willing to serve truly win hearts."
+  }
+}

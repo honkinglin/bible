@@ -1,0 +1,267 @@
+{
+  "bookId": "1kings",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪上 第 8 章：圣殿奉献",
+    "en": "1 Kings 8: Dedication of the Temple"
+  },
+  "subtitle": {
+    "zh": "神果真住在地上吗？看哪，天和天上的天尚且不足你居住的，何况我所建的这殿呢？",
+    "en": "But will God indeed dwell on the earth? Behold, heaven and the highest heaven cannot contain you; how much less this house that I have built!"
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "所罗门在七月节期召集全以色列，把约柜从大卫城抬进至圣所，放在基路伯翅膀底下；柜里只有两块石版（1–9）。祭司出来时，云充满殿，耶和华的荣光充满了殿（10–11）。所罗门向会众祝福，回顾神对大卫的应许（12–21）。他站在坛前举手祷告：赞美神的信实，承认神不是殿宇所能容纳，并为多种情形求神在天上垂听：誓言、败仗、旱灾、饥荒、外邦人、出战、被掳（22–53）。他再次祝福会众，劝他们存诚实的心（54–61）。献祭牛二万二千、羊十二万，守节十四天（62–66）。",
+    "en": "At the feast of the seventh month Solomon gathers Israel and brings the ark from the City of David into the inner sanctuary under the cherubim; it holds only the two tablets (1–9). As the priests come out a cloud fills the house with the LORD's glory (10–11). Solomon blesses the assembly and recalls God's promise to David (12–21). At the altar with hands spread he prays, praising God's faithfulness, acknowledging that no house contains him, and asking God to hear from heaven in many cases: oaths, defeat, drought, famine, foreigners, war, exile (22–53). He blesses the people again and urges a whole heart (54–61). Twenty-two thousand oxen and 120,000 sheep are offered, and the feast lasts fourteen days (62–66)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约柜里只有两块石版是什么意思？",
+        "en": "What does it mean that the ark holds only the two tablets?"
+      },
+      "answer": {
+        "zh": "9 节强调约柜里「惟有两块石版」，就是摩西在何烈山放的，别无他物。希伯来书 9:4 提到柜里有吗哪的罐和亚伦发芽的杖，这是凭记忆提到的差异，需要核对：旧约其他地方说这两样放在「柜前」或「在法柜旁」（出 16:34；民 17:10），解释家常常这样调和。本节的重点是：约柜是约的象征，神与百姓之间的约是圣殿的核心。",
+        "en": "Verse 9 stresses that only the two tablets Moses put there at Horeb are in the ark. Hebrews 9:4 mentions a jar of manna and Aaron's rod (from memory; to check); the Old Testament places these 'before' the testimony (Exodus 16:34; Numbers 17:10), and interpreters commonly harmonize this way. The point is that the ark symbolizes the covenant, central to the temple."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "荣光充满殿，祭司为什么不能站立？",
+        "en": "Why can the priests not stand when the glory fills the house?"
+      },
+      "answer": {
+        "zh": "10–11 节的云让人想起帐幕奉献时的光景（出 40:34–35）。祭司不能供职，说明神的同在是真实的，人无法掌控。所罗门接着说「耶和华曾说，他必住在幽暗之处」（12 节），表明神既真实同在，又不可被看见和掌控。",
+        "en": "The cloud recalls the tabernacle's dedication (Exodus 40:34–35). That priests cannot minister shows God's presence is real and beyond human control. Solomon then says the LORD said he would dwell in thick darkness (v. 12): present, yet neither seen nor managed."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "所罗门说神不住在殿里，那为什么还要建殿？",
+        "en": "If Solomon says God does not dwell in the house, why build it?"
+      },
+      "answer": {
+        "zh": "27 节「天和天上的天尚且不足你居住的」是整篇祷告的关键，表明神超越任何建筑。殿被理解为神的「名」居住之处（29 节），是祷告的方向，而不是神被关在其中。他不断说「求你在天上你的居所垂听」（30、32、34 等），显示殿是人向神祷告的聚焦点，神却在天上垂听。",
+        "en": "Verse 27 is the prayer's hinge: not even highest heaven contains God, so no building can. The house is where God's name dwells (v. 29), a focus for prayer, not a cage. Repeated 'hear in heaven your dwelling place' (vv. 30, 32, 34 etc.) shows the temple as the point toward which people pray while God hears from heaven."
+      },
+      "relatedVerses": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "祷告里列出的各种情形有什么共同点？",
+        "en": "What do the petitions have in common?"
+      },
+      "answer": {
+        "zh": "31–53 节列出七种情形：誓言纠纷、败仗、旱灾、饥荒瘟疫、外邦人、出战、被掳。其中好几处的模式是：百姓犯罪、遭遇灾难、「归向、承认、祈求」，然后求神垂听赦免（33–34、35–36、46–50 节）。这个模式预设了以色列会犯罪，也预设神愿意赦免。46 节说「世上没有不犯罪的人」，被后来的神学广泛引用。",
+        "en": "Verses 31–53 list seven cases: oath disputes, defeat, drought, famine and plague, foreigners, war, exile. Several follow a pattern: sin, disaster, turning, confessing, praying, then asking God to hear and forgive (vv. 33–34, 35–36, 46–50). It presupposes Israel will sin and God will forgive. Verse 46, 'there is no one who does not sin', is widely cited in later theology."
+      },
+      "relatedVerses": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "外邦人的祷告（41–43 节）有什么意义？",
+        "en": "What is the significance of the foreigner's prayer (vv. 41–43)?"
+      },
+      "answer": {
+        "zh": "所罗门求神垂听「不属你民以色列的外邦人」，使天下万民认识神的名（43 节）。这与亚伯拉罕之约「万族都要因你得福」（创 12:3）相通，也让以色列的殿成为列国祷告的方向。60 节再次说「使地上的万民都知道惟独耶和华是神」。这是旧约里很明确的列国视野。",
+        "en": "Solomon asks God to hear 'the foreigner who is not of your people Israel', so all peoples may know his name (v. 43). It echoes the Abrahamic promise that all families be blessed (Genesis 12:3) and makes Israel's temple a point of prayer for the nations. Verse 60 again asks that all peoples know the LORD alone is God. It is a clear Old Testament vision of the nations."
+      },
+      "relatedVerses": [
+        41,
+        42,
+        43,
+        60
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        10,
+        11
+      ],
+      "title": {
+        "zh": "荣光充满殿",
+        "en": "Glory Fills the House"
+      },
+      "note": {
+        "zh": "祭司不能站立供职。",
+        "en": "Priests cannot stand to minister."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        27
+      ],
+      "title": {
+        "zh": "天尚且不足",
+        "en": "Heaven Cannot Contain You"
+      },
+      "note": {
+        "zh": "神超越一切殿宇。",
+        "en": "God transcends every house."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        41,
+        42,
+        43
+      ],
+      "title": {
+        "zh": "为外邦人祷告",
+        "en": "Prayer for the Foreigner"
+      },
+      "note": {
+        "zh": "列国也能认识神的名。",
+        "en": "The nations may know God's name."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "title": {
+        "zh": "被掳之地的祷告",
+        "en": "Prayer in Exile"
+      },
+      "note": {
+        "zh": "预先为悔改的人求赦免。",
+        "en": "Pre-emptive prayer for the repentant."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "以他念月",
+      "note": {
+        "zh": "第七月，后来称提斯利月。",
+        "en": "The seventh month, later called Tishri."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "幽暗",
+      "note": {
+        "zh": "原文 araphel，神同在的象征（出 20:21）。",
+        "en": "Hebrew araphel, a sign of God's presence (Exodus 20:21)."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "名",
+      "note": {
+        "zh": "「耶和华的名」代表神的同在与权柄。",
+        "en": "'The LORD's name' stands for his presence and authority."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "垂听",
+      "note": {
+        "zh": "原文 shama'，「听」并「回应」。",
+        "en": "Hebrew shama', 'hear and respond'."
+      }
+    },
+    {
+      "verse": 46,
+      "word": "没有不犯罪的人",
+      "note": {
+        "zh": "这是对人的普遍状况的承认。",
+        "en": "An acknowledgment of the universal human condition."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神是我们无法装进任何建筑的神；教堂和礼拜的地方是我们向他祷告的方向，不是他居住的盒子。我们也可以像所罗门一样，在认罪之前，先相信神愿意垂听。",
+    "en": "God cannot be boxed into any building; churches and places of worship are where we face him in prayer, not boxes he lives in. Like Solomon we can believe, even before we confess, that God is willing to hear."
+  }
+}

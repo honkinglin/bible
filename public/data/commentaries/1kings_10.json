@@ -1,0 +1,257 @@
+{
+  "bookId": "1kings",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪上 第 10 章：示巴女王与所罗门的荣华",
+    "en": "1 Kings 10: The Queen of Sheba and Solomon's Splendor"
+  },
+  "subtitle": {
+    "zh": "耶和华……永远爱以色列，所以立你作王，使你秉公行义。",
+    "en": "Because the LORD loved Israel forever, he has made you king, that you may execute justice and righteousness."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "示巴女王听说所罗门的名声，带着大批人马和礼物来用难解的话试问他（1–2）。所罗门都能回答（3）。她看见他的智慧、宫室、筵席、群臣，诧异得神不守舍（4–5），称颂耶和华，并说神使他作王是要「秉公行义」（6–9）。她送给他一百二十他连得金子、香料和宝石（10–13）。接着描写所罗门的金子、盾牌、象牙宝座、金器皿、他施的船只、列王来朝、贡物（14–25）。最后是战车马兵与从埃及买马的记载（26–29）。",
+    "en": "The queen of Sheba hears of Solomon's fame and comes with a great caravan and gifts to test him with hard questions (1–2). He answers them all (3). Seeing his wisdom, house, table, officials and the stairway by which he goes up to the LORD's house, she is breathless (4–5), blesses the LORD and says God made him king 'to execute justice and righteousness' (6–9). She gives 120 talents of gold, spices and jewels (10–13). The chapter then describes his gold, shields, ivory throne, golden vessels, Tarshish ships, visiting kings and tribute (14–25), and closes with chariots, horsemen and horses bought from Egypt (26–29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "示巴在哪里？",
+        "en": "Where is Sheba?"
+      },
+      "answer": {
+        "zh": "传统上多认为是阿拉伯半岛西南部（今也门一带），一些传统（如埃塞俄比亚）则把示巴与非洲联系起来。经文没有给出确切位置，只提到她从远方来，带着香料、金子、宝石（2 节），这与阿拉伯南部的香料贸易吻合。这是学者的推测，不是经文所说。",
+        "en": "Traditionally southwest Arabia (modern Yemen), while some traditions (e.g. Ethiopian) link it to Africa. The text gives no precise location, only that she came from afar with spices, gold and jewels (v. 2), matching south Arabian spice trade. This is scholarly inference, not stated in the text."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "女王的话有什么重点？",
+        "en": "What is the point of the queen's words?"
+      },
+      "answer": {
+        "zh": "她先说「人所告诉我的还不到一半」（7 节），然后把荣耀归给耶和华：「耶和华—你的神是应当称颂的！他喜悦你……因为他永远爱以色列，所以立你作王，使你秉公行义」（9 节）。她看出王权的目的不是荣华，而是公义。这句话成为全章的钥匙：读者在后面看到所罗门的财富时，要记得这个标准。",
+        "en": "She says what she heard was not half (v. 7), then gives glory to the LORD: he delighted in you and, because he loved Israel forever, made you king to execute justice and righteousness (v. 9). She sees that the purpose of kingship is justice, not splendor. That line is the chapter's key: reading Solomon's wealth later, remember this standard."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "所罗门的财富是单纯的祝福吗？",
+        "en": "Is Solomon's wealth simply blessing?"
+      },
+      "answer": {
+        "zh": "神在 3:13 确实应许了富足，所以这里的繁荣是应许的成就。但读者也会看到申命记 17:16–17 的警告：君王不可多得马匹、不可使百姓回埃及去买马、不可多积金银。26–29 节恰好写了战车、从埃及买马、银子多如石头（27 节）。叙事没有明说批评，却让两者并排放着。",
+        "en": "God did promise riches (3:13), so this prosperity is fulfillment. But readers see Deuteronomy 17:16–17: the king must not multiply horses, return people to Egypt for horses, or accumulate silver and gold. Verses 26–29 describe chariots, horses bought from Egypt and silver like stones (v. 27). The narrative does not criticize outright but sets the two side by side."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「难解的话」是什么？",
+        "en": "What are the \"hard questions\"?"
+      },
+      "answer": {
+        "zh": "1 节原文 chidoth，指谜语或难题。经文没有记录具体内容，只说所罗门都能回答，「没有一句不明白、不能答的」（3 节）。后世传说里添加了很多细节，但这些不是经文所说。",
+        "en": "Verse 1's Hebrew chidoth means riddles or hard questions. The text records none, only that Solomon answered all and nothing was too hard (v. 3). Later legends add many details, which are not in the text."
+      },
+      "relatedVerses": [
+        1,
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "六百六十六他连得金子有什么特别吗？",
+        "en": "Is the 666 talents of gold special?"
+      },
+      "answer": {
+        "zh": "14 节说所罗门每年所得的金子共有六百六十六他连得。这个数字与启示录 13:18 的「六百六十六」在字面上相同，但两者没有明确的联系，把这里的数字解为象征或暗示，是读者的联想，经文没有这样说。一他连得的重量只能估算，所以不必强行换算。",
+        "en": "Verse 14 gives Solomon's annual gold as 666 talents. The number matches Revelation 13:18 in form, but nothing explicit links them; reading symbolism here is readers' association, not the text's statement. A talent's weight can only be estimated, so there is no need to force a conversion."
+      },
+      "relatedVerses": [
+        14
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "试问",
+        "en": "Testing with Questions"
+      },
+      "note": {
+        "zh": "难解的话。",
+        "en": "Hard questions."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "秉公行义",
+        "en": "Justice and Righteousness"
+      },
+      "note": {
+        "zh": "王权的目的。",
+        "en": "The purpose of kingship."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "象牙宝座",
+        "en": "The Ivory Throne"
+      },
+      "note": {
+        "zh": "荣华的极致。",
+        "en": "The height of splendor."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "title": {
+        "zh": "战车与马匹",
+        "en": "Chariots and Horses"
+      },
+      "note": {
+        "zh": "申命记 17 章的警告。",
+        "en": "The warning of Deuteronomy 17."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "难解的话",
+      "note": {
+        "zh": "原文 chidoth，谜语。",
+        "en": "Hebrew chidoth, riddles."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "神不守舍",
+      "note": {
+        "zh": "原文直译「再没有灵」。",
+        "en": "Literally 'no more spirit in her'."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "秉公行义",
+      "note": {
+        "zh": "原文 mishpat u-tsedaqah，是王职的核心。",
+        "en": "Hebrew mishpat u-tsedaqah, the core of kingship."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "他施",
+      "note": {
+        "zh": "远方的贸易地，位置不详（可能在西班牙一带）。",
+        "en": "A distant trade region, location uncertain (possibly Spain)."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "从埃及带来",
+      "note": {
+        "zh": "与申命记 17:16 的禁令形成对照。",
+        "en": "In tension with the prohibition of Deuteronomy 17:16."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "外人看出了所罗门的王权应当是什么：秉公行义。繁荣和智慧都是礼物，真正的衡量标准是我们怎样对待人。",
+    "en": "An outsider sees what Solomon's kingship should be: justice and righteousness. Prosperity and wisdom are gifts; the true measure is how we treat people."
+  }
+}
