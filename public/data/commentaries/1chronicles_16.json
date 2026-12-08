@@ -1,0 +1,265 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 16,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 16 章：约柜入帐幕与感恩的诗歌",
+    "en": "1 Chronicles 16: The Ark in the Tent and the Psalm of Thanksgiving"
+  },
+  "subtitle": {
+    "zh": "应当称谢耶和华；因他本为善，他的慈爱永远长存！",
+    "en": "Give thanks to the LORD, for He is good; His loving devotion endures forever."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "约柜被安放在大卫所搭的帐幕里，众人献燔祭和平安祭，大卫奉耶和华的名给民祝福，并分饼给每个人（1–3）。大卫派利未人在约柜前事奉，亚萨为首（4–6）。那日，大卫第一次借亚萨和他的弟兄以诗歌称颂耶和华（7–36）：这诗歌劝人称谢、寻求耶和华，记念祂的约，向万邦述说祂的荣耀，宣告祂作王。37–42 节安排约柜前和基遍帐幕的事奉，43 节众民各归各家。",
+    "en": "The ark is placed in the tent David pitched, and burnt and peace offerings are made; David blesses the people in the LORD's name and gives each a loaf, a portion of meat and a raisin cake (1–3). He appoints Levites to minister before the ark, with Asaph as chief (4–6). That day David first gives a psalm of thanks through Asaph and his brothers (7–36): it urges giving thanks and seeking the LORD, remembering his covenant, declaring his glory to the nations and proclaiming that he reigns. Verses 37–42 arrange ministry before the ark and at the Gibeon tent, and in verse 43 the people go home."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗歌是从哪里来的？",
+        "en": "Where does this psalm come from?"
+      },
+      "answer": {
+        "zh": "8–22 节与诗篇 105:1–15 相近，23–33 节与诗篇 96 篇相近，34–36 节与诗篇 106:1、47–48 相近（凭记忆，需核对，各处有细微差异）。这说明作者可能把已有的诗歌编在一起，作为大卫当日的颂赞。读者不必为此疑惑，这种编辑在古代很常见。",
+        "en": "Verses 8–22 are close to Psalm 105:1–15, verses 23–33 to Psalm 96, and verses 34–36 to Psalm 106:1, 47–48 (from memory; to be checked; with small differences). The author seems to combine existing songs as David's praise that day. This kind of editing is common in the ancient world."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        23,
+        34,
+        35,
+        36
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "诗中的主要信息是什么？",
+        "en": "What are the poem's main messages?"
+      },
+      "answer": {
+        "zh": "它有三个部分：一是称谢并寻求耶和华（8–13）；二是记念祂与亚伯拉罕、以撒、雅各所立的约，当时以色列人丁有限，在迦南为寄居的，神仍保护他们（15–22）；三是邀请全地歌唱，宣告「耶和华作王了」，祂必审判全地（23–33）。最后以祈求聚集、称颂作结（35–36）。",
+        "en": "It has three parts: giving thanks and seeking the LORD (vv. 8–13); remembering his covenant with Abraham, Isaac and Jacob, when Israel was few and sojourning and God protected them (vv. 15–22); and inviting all the earth to sing, proclaiming that the LORD reigns and will judge the earth (vv. 23–33). It ends with a petition to gather and a blessing (vv. 35–36)."
+      },
+      "relatedVerses": [
+        8,
+        11,
+        15,
+        16,
+        17,
+        18,
+        23,
+        24,
+        31,
+        33
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「不可难为我受膏的人」是什么意思？",
+        "en": "What does 'do not touch my anointed ones' mean?"
+      },
+      "answer": {
+        "zh": "22 节引述的是神对列祖的保护：当时族长们在列国中游行，神不容人欺负，甚至为他们责备君王（21）。「受膏的人」在这里指祖先们，原文是复数。它不是后世用来拒绝批评领袖的理由，而是说明神对祂百姓的保护。",
+        "en": "Verse 22 recalls God's protection of the patriarchs: wandering among nations, God let none oppress them and rebuked kings on their account (v. 21). 'My anointed ones' refers here to the ancestors, in the plural. It is not a later pretext to refuse criticism of leaders but a statement of God's protection of his people."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么说「外邦的神都属虚无」？",
+        "en": "Why 'the gods of the peoples are idols'?"
+      },
+      "answer": {
+        "zh": "26 节「外邦的神都属虚无」，原文 elilim，意思是「微不足道的东西」，与「创造诸天」的耶和华对比。这是以色列信仰里一个重要的区分：万邦的神与创造者不是同一个层级。这样的宣告是在敬拜的语境里说的，用来赞美耶和华，而不是鼓励贬低他人。",
+        "en": "Verse 26 says the gods of the peoples are idols; the Hebrew elilim means 'nothings', contrasted with the LORD who made the heavens. It marks a key distinction in Israel's faith: the gods of the nations are not on the same level as the Creator. The statement is made in the setting of worship, to praise the LORD, not to encourage contempt for people."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么有两个敬拜的地方？",
+        "en": "Why two places of worship?"
+      },
+      "answer": {
+        "zh": "37–42 节写约柜在耶路撒冷的帐幕前有亚萨等人事奉，而基遍的耶和华帐幕和燔祭坛前有撒督和祭司献祭（39）。这是一个过渡时期的安排：会幕与祭坛仍在基遍，约柜则在耶路撒冷。所罗门建殿后，两者才合一（历代志下 5 章，凭记忆，需核对）。",
+        "en": "Verses 37–42 place Asaph and others before the ark in Jerusalem, while Zadok and the priests offer at the LORD's tabernacle and altar of burnt offering at Gibeon (v. 39). It is a transitional arrangement: the tabernacle and altar remain at Gibeon, the ark in Jerusalem. Only after Solomon's temple are they united (2 Chronicles 5; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        37,
+        38,
+        39,
+        41,
+        42
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "祝福与分享",
+        "en": "Blessing and Sharing"
+      },
+      "note": {
+        "zh": "每人得一个饼。",
+        "en": "A loaf for each person."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "称谢与寻求",
+        "en": "Thanks and Seeking"
+      },
+      "note": {
+        "zh": "诗歌的开端。",
+        "en": "The opening of the psalm."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "记念祂的约",
+        "en": "Remember His Covenant"
+      },
+      "note": {
+        "zh": "与亚伯拉罕所立的约。",
+        "en": "The covenant with Abraham."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        31,
+        34
+      ],
+      "title": {
+        "zh": "耶和华作王了",
+        "en": "The LORD Reigns"
+      },
+      "note": {
+        "zh": "全地欢喜，称谢祂的慈爱。",
+        "en": "All earth rejoices and thanks his love."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "称谢",
+      "note": {
+        "zh": "原文 hodot。",
+        "en": "Hebrew hodot."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "记念",
+      "note": {
+        "zh": "原文 zakar，「记念」。",
+        "en": "Hebrew zakar, 'remember'."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "虚无",
+      "note": {
+        "zh": "原文 elilim，「无有价值之物」。",
+        "en": "Hebrew elilim, 'worthless things'."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "作王",
+      "note": {
+        "zh": "原文 malak。",
+        "en": "Hebrew malak."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "慈爱",
+      "note": {
+        "zh": "原文 chesed，约的慈爱。",
+        "en": "Hebrew chesed, covenant love."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "感恩可以成为一种有内容的诗：记得神做过什么、神是谁、祂要做什么。你的感恩，有这样的内容吗？",
+    "en": "Thanksgiving can be a poem with content: remembering what God has done, who he is, and what he will do. Does your thanks have that content?"
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 15,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 15 章：约柜被正确地抬上来",
+    "en": "1 Chronicles 15: The Ark Rightly Carried Up"
+  },
+  "subtitle": {
+    "zh": "除了利未人之外，无人可抬神的约柜；因为耶和华拣选他们抬神的约柜，且永远事奉他。",
+    "en": "\"No one but the Levites may carry the ark of God, because the LORD has chosen them to carry the ark of the LORD and to minister before Him forever.\""
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "大卫在大卫城建宫殿，并为约柜预备帐幕（1）。他宣告只有利未人可以抬约柜（2），召聚利未各族的族长，吩咐他们自洁（4–12）。大卫承认先前没有按定例求问，所以神刑罚他们（13）。利未人用杠肩抬约柜（15），又派歌唱的人和乐师（16–24）。众人欢欢喜喜地把约柜抬上来，献七只公牛七只公羊（25–28）。29 节写米甲从窗户看见大卫跳舞，心里轻视他。",
+    "en": "David builds a palace in the City of David and prepares a tent for the ark (1). He declares that only Levites may carry it (2), assembles the Levitical heads and tells them to consecrate themselves (4–12). He admits that earlier they did not inquire about the proper order, so the LORD broke out against them (13). The Levites carry the ark on their shoulders with poles (15), and singers and musicians are appointed (16–24). Everyone brings the ark up with joy, offering seven bulls and seven rams (25–28). Verse 29 notes that Michal watches David dancing from a window and despises him."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这次与乌撒那次有什么不同？",
+        "en": "How does this differ from the Uzzah attempt?"
+      },
+      "answer": {
+        "zh": "这一次大卫先预备地方（1），明确规定只有利未人抬（2），要他们自洁（12），并用杠肩抬（15），是照耶和华借摩西所吩咐的。13 节说「按定例求问」，意思是上次错在方式不合。差别不在热情，而在遵循神所指示的方式。",
+        "en": "This time David first prepares a place (v. 1), rules that only Levites carry it (v. 2), has them consecrate themselves (v. 12) and carry it by poles on their shoulders (v. 15), as the LORD commanded through Moses. Verse 13 speaks of inquiring about the proper order, meaning the earlier error was in method. The difference is not enthusiasm but following the way God prescribed."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "13 节大卫的话怎么读？",
+        "en": "How to read David's words in verse 13?"
+      },
+      "answer": {
+        "zh": "大卫对利未人说：「因你们先前没有（抬这约柜），按定例求问……所以他刑罚我们。」这是大卫的自省，也带着对利未人的责任追问：上次抬约柜的责任本在他们。有些译本把这句理解为利未人上次不在场（凭记忆，需核对，原文有不同译法）。无论如何，重点是承认过错并改正。",
+        "en": "David tells the Levites that because they did not inquire about the proper order, the LORD broke out against them. It is both self-examination and a reminder of the Levites' responsibility, since carrying the ark was theirs. Some translations take it as the Levites having been absent the first time (from memory; to be checked; the Hebrew can be rendered differently). The point is acknowledging error and correcting it."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么写这么多音乐的细节？",
+        "en": "Why so much detail about music?"
+      },
+      "answer": {
+        "zh": "16–24 节列出歌唱和乐师的名字：希幔、亚萨、以探敲铜钹，其他人鼓瑟、弹琴。作者看重敬拜中的音乐是有秩序、有分工的事奉。也正因为这样的预备，日后所罗门的殿中才有一套成型的敬拜安排（历代志下 5 章，凭记忆，需核对）。",
+        "en": "Verses 16–24 name the singers and musicians: Heman, Asaph and Ethan with bronze cymbals, others with harps and lyres. The author regards music in worship as ordered, assigned service. This preparation later underlies the established worship arrangements in Solomon's temple (2 Chronicles 5; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "米甲为什么轻视大卫？",
+        "en": "Why does Michal despise David?"
+      },
+      "answer": {
+        "zh": "29 节只说她从窗户看见大卫「踊跃跳舞」，心里轻视他。撒母耳记下 6 章有更多的对话（凭记忆，需核对），历代志只留下这一句。她站在窗内，远离队伍。作者留这一个对比：众人欢呼，而她站在旁边。这提示读者，对敬拜的热情，有人认同，有人不能进入。",
+        "en": "Verse 29 says only that she saw David leaping and dancing from the window and despised him in her heart. 2 Samuel 6 has more dialogue (from memory; to be checked); Chronicles keeps this one line. She stands inside at a window, apart from the procession. The author leaves a contrast: the crowd rejoices while she stands aside. Not everyone can enter into worship's joy."
+      },
+      "relatedVerses": [
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「俄别·以东」是同一个人吗？",
+        "en": "Is this the same Obed-edom?"
+      },
+      "answer": {
+        "zh": "18、24 节有「守门的俄别·以东」，21 节则有弹琴的俄别·以东，这里可能是不同的人，或同名的不同家族（凭记忆，需核对）。13:13 那位迦特人俄别·以东，也可能与其中之一有关。经文没有说明，读者可以保留不确定。",
+        "en": "Verses 18 and 24 mention Obed-edom as a gatekeeper, and verse 21 an Obed-edom who played the lyre; they may be different men or branches (from memory; to be checked). The Gittite Obed-edom of 13:13 may be connected to one. The text does not clarify and readers may leave it uncertain."
+      },
+      "relatedVerses": [
+        18,
+        21,
+        24
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "只有利未人",
+        "en": "Only the Levites"
+      },
+      "note": {
+        "zh": "按神所拣选的抬约柜。",
+        "en": "Carried as God chose."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "自洁与认过",
+        "en": "Consecration and Admission"
+      },
+      "note": {
+        "zh": "承认上次的错。",
+        "en": "Admitting the earlier error."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        22
+      ],
+      "title": {
+        "zh": "歌唱的人",
+        "en": "The Singers"
+      },
+      "note": {
+        "zh": "音乐也有秩序。",
+        "en": "Music also has order."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        28
+      ],
+      "title": {
+        "zh": "神赐恩，众人欢呼",
+        "en": "God Helps, All Rejoice"
+      },
+      "note": {
+        "zh": "这次平安抬上。",
+        "en": "This time the ark arrives safely."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "拣选",
+      "note": {
+        "zh": "原文 bachar，「拣选」。",
+        "en": "Hebrew bachar, 'choose'."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "自洁",
+      "note": {
+        "zh": "使自己合乎礼仪的洁净。",
+        "en": "Make yourselves ritually clean."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "杠",
+      "note": {
+        "zh": "约柜的抬杠（出埃及记 25:14）。",
+        "en": "The ark's poles (Exodus 25:14)."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "神赐恩",
+      "note": {
+        "zh": "原文 'azar，「帮助」。",
+        "en": "Hebrew 'azar, 'help'."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "轻视",
+      "note": {
+        "zh": "原文 bazah。",
+        "en": "Hebrew bazah."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "认错并改正，是敬拜的一部分。我们有没有也愿意回头，把上次做错的方式改过来？",
+    "en": "Admitting a mistake and correcting it is part of worship. Are we also willing to turn back and correct the way we got it wrong?"
+  }
+}

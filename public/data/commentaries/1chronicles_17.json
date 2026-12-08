@@ -1,0 +1,259 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 17,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 17 章：大卫之约",
+    "en": "1 Chronicles 17: The Davidic Covenant"
+  },
+  "subtitle": {
+    "zh": "耶和华 神啊，我是谁，我的家算什么，你竟使我到这地步呢？",
+    "en": "\"Who am I, O LORD God, and what is my house, that You have brought me this far?\""
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "大卫对先知拿单说，自己住香柏木的宫，约柜却在幔子里（1）。拿单先说可以照心意而行（2），当夜神的话临到拿单：大卫不可为神建殿（4–6），神却要为大卫建立家室（10）。神应许：大卫的后裔必接续他，他要建造殿宇，神要坚定他的国位直到永远，要作他的父，他作神的子，神的慈爱不离开他，不像离开扫罗（11–14）。大卫进去坐在耶和华面前祷告，承认自己的卑微，赞美神的独一，求神坚定所应许的（16–27）。",
+    "en": "David tells the prophet Nathan that he lives in a cedar house while the ark sits under curtains (1). Nathan first says go ahead (2), but that night God's word comes: David is not to build the house (4–6); God will build David a house (10). God promises David's offspring will succeed him and build the temple, that his throne will be established forever, that God will be his father and he God's son, and that his steadfast love will not depart as it did from Saul (11–14). David goes in, sits before the LORD, confesses his unworthiness, praises God's uniqueness and asks that the promise be established (16–27)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "拿单为什么先说「可以」，后来又改？",
+        "en": "Why does Nathan say yes, then change?"
+      },
+      "answer": {
+        "zh": "2 节拿单凭常理回答：你可以照你的心意而行。但神的话当夜临到，说不可建殿（3–4）。这是先知也会先凭自己的判断，随后被神纠正的例子。重要的是，拿单把神的话如实告诉大卫（15），没有保留自己先前的回答。",
+        "en": "In verse 2 Nathan answers on ordinary reasoning: do all that is in your heart. That night God's word comes, saying David is not to build (vv. 3–4). It shows a prophet first speaking from his own judgment and then being corrected by God. What matters is that Nathan reports God's word faithfully to David (v. 15) and does not hold to his earlier answer."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么神不要大卫建殿？",
+        "en": "Why does God not want David to build?"
+      },
+      "answer": {
+        "zh": "4–6 节说神从出埃及起就没住过殿宇，只在帐幕里行走，也从未向任何士师说为何不建香柏木的殿。这里的重点是：神不由人为祂安置，是祂主动为人建立家室。历代志另处（22:8，凭记忆，需核对）还提到大卫因争战流了许多血，这里没有说明。",
+        "en": "Verses 4–6 say God has not dwelt in a house since the Exodus but has moved in tents and never asked any judge why no cedar house was built. The emphasis: God is not placed by humans; he takes the initiative to build a house for them. Elsewhere in Chronicles (22:8; from memory; to be checked) David's shedding of much blood in war is mentioned, not stated here."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「家室」有两层含义吗？",
+        "en": "Does 'house' carry two meanings?"
+      },
+      "answer": {
+        "zh": "10 节「必为你建立家室」的「家」既指王朝，也与「殿」是同一个词（原文 bayit）。大卫要为神建殿，神却要为大卫建家：一语双关。这个对比是整段的核心。",
+        "en": "'House' in verse 10 ('I will build you a house') means dynasty, and is the same word (Hebrew bayit) as 'temple'. David wants to build God a house; God will build David a house. The wordplay is the heart of the passage."
+      },
+      "relatedVerses": [
+        1,
+        10,
+        12
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这个应许与撒母耳记下 7 章有什么不同？",
+        "en": "How does this promise differ from 2 Samuel 7?"
+      },
+      "answer": {
+        "zh": "历代志的版本没有撒母耳记下 7:14 的一句「他若犯罪，我必用人的杖责打他」（凭记忆，需核对），并且在 14 节说「我要将他永远坚立在我家里和我国里」，强调是在「我的家」「我的国」里。这反映作者的取向：突出神的信实与国位的永恒，以及应许与圣殿的联系。两处可以并读。",
+        "en": "This version lacks the clause of 2 Samuel 7:14, 'when he does wrong I will discipline him with a rod of men' (from memory; to be checked), and verse 14 says 'I will set him over my house and my kingdom forever', stressing 'my house' and 'my kingdom'. This reflects the author's emphasis on God's faithfulness, the throne's permanence and the link with the temple. The two accounts can be read together."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "大卫的祷告有什么特点？",
+        "en": "What marks David's prayer?"
+      },
+      "answer": {
+        "zh": "16–27 节以「我是谁」开始，承认神的恩典远超他的资格。他赞美神的独一（20），回顾神救赎以色列（21），最后求神「坚定」所应许的，使神的名永远被尊为大（23–24）。整个祷告的重心是神，而不是他自己。他「坐在耶和华面前」，这种姿势与传统的站立祷告不同（凭记忆，需核对）。",
+        "en": "Verses 16–27 begin with 'Who am I?', acknowledging grace beyond his qualifications. He praises God's uniqueness (v. 20), recalls the redemption of Israel (v. 21), and asks that the promise be established so God's name be great forever (vv. 23–24). The center of the prayer is God, not himself. He 'sat before the LORD', a posture different from standing prayer (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        27
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "先说可以，又被纠正",
+        "en": "Yes, Then Corrected"
+      },
+      "note": {
+        "zh": "先知也需要神的话。",
+        "en": "Even a prophet needs God's word."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "神为大卫建家",
+        "en": "God Builds David a House"
+      },
+      "note": {
+        "zh": "一语双关。",
+        "en": "A play on words."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "父与子",
+        "en": "Father and Son"
+      },
+      "note": {
+        "zh": "神的慈爱不离开他。",
+        "en": "His love will not depart."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "我是谁",
+        "en": "Who Am I"
+      },
+      "note": {
+        "zh": "大卫的谦卑。",
+        "en": "David's humility."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "香柏木",
+      "note": {
+        "zh": "贵重的建材。",
+        "en": "A costly building wood."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "家室",
+      "note": {
+        "zh": "原文 bayit，既指家也指殿。",
+        "en": "Hebrew bayit: house and temple."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "作他的父",
+      "note": {
+        "zh": "后来成为弥赛亚期待的基础（凭记忆，需核对）。",
+        "en": "Later a base of messianic hope (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "直到永远",
+      "note": {
+        "zh": "原文 'ad 'olam。",
+        "en": "Hebrew 'ad 'olam."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "赐福",
+      "note": {
+        "zh": "原文 barak。",
+        "en": "Hebrew barak."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "我们常想着为神做什么，神却先说：祂要为我们做什么。恩典总是先于我们的付出。",
+    "en": "We often think of what to do for God, yet God first says what he will do for us. Grace always precedes our giving."
+  }
+}

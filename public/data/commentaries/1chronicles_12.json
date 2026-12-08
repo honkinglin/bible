@@ -1,0 +1,249 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 12 章：投奔大卫的人",
+    "en": "1 Chronicles 12: Those Who Came to David"
+  },
+  "subtitle": {
+    "zh": "以上都是能守行伍的战士，他们都诚心来到希伯仑，要立大卫作以色列的王。以色列其余的人也都一心要立大卫作王。",
+    "en": "All these men of war, arrayed for battle, came to Hebron fully determined to make David king over all Israel. And all the rest of the Israelites were of one mind to make David king."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "本章列出在不同阶段投奔大卫的人：他躲避扫罗在洗革拉时，便雅悯人（1–7）、迦得人（8–15）、便雅悯和犹大人（16–18）、玛拿西人（19–22）都来帮助他。亚玛撒受神的灵感动，说「大卫啊，我们是归于你的」（18）。23–38 节记各支派来希伯仑要立大卫为王的人数，以萨迦人「通达时务」（32），西布伦人「不生二心」（33）。39–40 节写他们在那里三日，一同吃喝欢乐。",
+    "en": "The chapter lists those who joined David at different stages: while he hid from Saul at Ziklag, Benjaminites (1–7), Gadites (8–15), Benjamin and Judah (16–18) and Manassites (19–22) came to help. Amasai, moved by the Spirit, says 'We are yours, David!' (18). Verses 23–38 give the numbers of each tribe coming to Hebron to make David king; Issachar 'understood the times' (32), Zebulun were 'not of double heart' (33). Verses 39–40 describe three days of eating and drinking together in joy."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "左右手都能用的便雅悯人说明什么？",
+        "en": "What do the ambidextrous Benjaminites show?"
+      },
+      "answer": {
+        "zh": "2 节说他们善于拉弓，能用左右两手甩石射箭，是扫罗的族弟兄。便雅悯是扫罗的支派，竟有人去投奔大卫，这是一个有代价的选择，也是对亲族与合法王位之间忠诚的取舍。他们的技能（士师记 20:16，凭记忆，需核对）也在这里被承认。",
+        "en": "Verse 2 says they were archers who could use right or left hand with stones and arrows, kinsmen of Saul from Benjamin. That some of Saul's own tribe defected to David was a costly choice between kin and the rightful king. Their skill (Judges 20:16; from memory; to be checked) is acknowledged here."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "亚玛撒的话有什么意义？",
+        "en": "What is the significance of Amasai's words?"
+      },
+      "answer": {
+        "zh": "17 节大卫先说：若是和平而来我心相契，若是出卖我就愿神察看责罚。18 节神的灵感动亚玛撒，说「我们是归于你的！……愿你平平安安」。这是一个忠诚的宣告，也说明忠心的行动是被神的灵所感动的。大卫在这里没有强求，而是先开诚布公地说明条件。",
+        "en": "In verse 17 David says: if you come in peace my heart is knit to you; if you betray me, may God see and judge. In verse 18 the Spirit clothes Amasai and he says 'We are yours... peace to you'. It is a declaration of loyalty, moved by God's Spirit. David does not demand but states honestly the terms."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "迦得人的描述有什么特别？",
+        "en": "What is distinctive about the Gadites?"
+      },
+      "answer": {
+        "zh": "8 节说他们面貌像狮子，快跑如同山上的鹿；14 节说至小的能抵一百人，至大的能抵一千人。15 节写他们正月河水涨过两岸时过约旦河。这是用夸张的修辞颂扬他们的英勇，同时也说明他们为了投奔大卫付出很大的代价。",
+        "en": "Verse 8 says their faces were like lions and they were swift as gazelles on the mountains; verse 14 says the least was equal to a hundred and the greatest to a thousand. Verse 15 has them crossing the Jordan in the first month when it overflowed its banks. It is heroic hyperbole and also shows the cost of coming to David."
+      },
+      "relatedVerses": [
+        8,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "以萨迦人「通达时务」是什么意思？",
+        "en": "What does Issachar 'understood the times' mean?"
+      },
+      "answer": {
+        "zh": "32 节说以萨迦有二百族长，通达时务，知道以色列人所当行的。这不是指军事人数，而是指判断力：能分辨时代、知道该怎么做。这样的人在这样的时刻被记载，说明立王不只靠兵力，也靠智慧与判断。",
+        "en": "Verse 32 says Issachar had two hundred chiefs who understood the times and knew what Israel should do. It refers not to troop numbers but to discernment: reading the moment and knowing what to do. That such people are recorded at this moment shows that making a king needs wisdom and judgment, not only force."
+      },
+      "relatedVerses": [
+        32
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这些人数该怎么理解？",
+        "en": "How should the numbers be understood?"
+      },
+      "answer": {
+        "zh": "24–37 节的数字合计很大，如西布伦五万、河东三支派十二万。这类数字在古代常被讨论，「千」可能指军事单位而非精确的一千（凭记忆，需核对）。无论如何，经文的目的在于表明「以色列其余的人也都一心要立大卫作王」（38）：这是全民的拥戴，不是一个派系的胜利。",
+        "en": "The numbers in verses 24–37 add up to very large figures, e.g., fifty thousand from Zebulun and one hundred twenty thousand from the three tribes east of the Jordan. Such figures are often discussed, since 'thousand' may denote a military unit rather than exactly one thousand (from memory; to be checked). Either way the point is verse 38: all the rest of Israel was of one mind, a national acclaim and not a faction's win."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        30,
+        33,
+        37,
+        38
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "便雅悯的弓箭手",
+        "en": "Benjamin's Archers"
+      },
+      "note": {
+        "zh": "扫罗的族人投奔大卫。",
+        "en": "Saul's kinsmen join David."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        17,
+        18
+      ],
+      "title": {
+        "zh": "我们是归于你的",
+        "en": "We Are Yours"
+      },
+      "note": {
+        "zh": "忠诚的宣告。",
+        "en": "A declaration of loyalty."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        32
+      ],
+      "title": {
+        "zh": "通达时务",
+        "en": "Understanding the Times"
+      },
+      "note": {
+        "zh": "智慧与判断。",
+        "en": "Wisdom and discernment."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        38,
+        39,
+        40
+      ],
+      "title": {
+        "zh": "一心立王",
+        "en": "One Mind"
+      },
+      "note": {
+        "zh": "全以色列的欢乐。",
+        "en": "The joy of all Israel."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "洗革拉",
+      "note": {
+        "zh": "大卫躲避扫罗时住的城。",
+        "en": "The town where David lived while hiding from Saul."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "左右两手",
+      "note": {
+        "zh": "便雅悯人的特长。",
+        "en": "A Benjaminite skill."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "灵感动",
+      "note": {
+        "zh": "原文字面是「灵披戴」。",
+        "en": "Literally 'the Spirit clothed'."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "通达时务",
+      "note": {
+        "zh": "原文 yode'ei binah la'ittim。",
+        "en": "Hebrew yode'ei binah la'ittim."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "不生二心",
+      "note": {
+        "zh": "原文 'lo b'lev va-lev'。",
+        "en": "Hebrew 'without a heart and a heart'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一心，不是人人一样，而是各用所长朝同一个方向。你所在的群体，有没有「通达时务」的人被倾听？",
+    "en": "Being of one mind is not everyone being the same but each using their gifts in one direction. In your community, are those who 'understand the times' heard?"
+  }
+}

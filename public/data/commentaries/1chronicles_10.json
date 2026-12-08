@@ -1,0 +1,253 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 10 章：扫罗之死",
+    "en": "1 Chronicles 10: The Death of Saul"
+  },
+  "subtitle": {
+    "zh": "这样，扫罗死了。因为他干犯耶和华，没有遵守耶和华的命；又因他求问交鬼的妇人。",
+    "en": "So Saul died for his unfaithfulness to the LORD, because he did not keep the word of the LORD and even consulted a medium for guidance,"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "历代志从家谱转入叙事，第一件事就是扫罗的结局。非利士人在基利波山击败以色列，扫罗的三个儿子被杀，扫罗被弓箭手射伤，求拿兵器的人刺死他，对方不肯，扫罗就伏在刀上死了，拿兵器的人也随他死去（1–6）。非利士人剥去他的军装，割下首级，钉在大衮庙里（8–10）。基列·雅比的勇士夺回尸身，葬在橡树下，禁食七日（11–12）。13–14 节是作者的评语：扫罗因不忠而死，国归于大卫。",
+    "en": "After the genealogies, Chronicles turns to narrative with Saul's end. The Philistines defeat Israel on Mount Gilboa and kill Saul's three sons; Saul is wounded by archers, asks his armor-bearer to kill him, is refused, and falls on his own sword, the armor-bearer dying with him (1–6). The Philistines strip him, cut off his head and fasten it in the temple of Dagon (8–10). Warriors of Jabesh-gilead recover the bodies, bury them under the oak and fast seven days (11–12). Verses 13–14 give the author's verdict: Saul died for unfaithfulness, and the kingdom passed to David."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "历代志为什么只写扫罗的死？",
+        "en": "Why does Chronicles give only Saul's death?"
+      },
+      "answer": {
+        "zh": "撒母耳记用了多章来写扫罗的兴衰，历代志却几乎跳过他的一生，只写最后一仗。原因是作者的焦点在大卫的王朝与圣殿，扫罗只是交代王位如何转到大卫手里的前奏（14 节）。这是一种选材的取向，不是说扫罗的生平不重要。",
+        "en": "Samuel spends many chapters on Saul's rise and fall, while Chronicles skips nearly his whole life and gives only the last battle. The author's focus is David's dynasty and the temple; Saul is the prelude explaining how the throne passed to David (v. 14). It is a choice of emphasis, not a claim that his life was unimportant."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        6,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "扫罗自杀，经文怎么评价？",
+        "en": "How does the text assess Saul's suicide?"
+      },
+      "answer": {
+        "zh": "4–5 节只是记载：他怕被未受割礼的人凌辱，求拿兵器的人刺死他，对方不肯，他就伏刀而死。作者没有把评价放在自杀这个行为上，而放在 13 节：他一生对神不忠。读者不必由此推出对自杀者的论断；经文关心的是扫罗作为王的失败。对正在受苦、有这类念头的人，需要的是陪伴与专业帮助，而不是一句经文的论断。",
+        "en": "Verses 4–5 simply record that he feared abuse by the uncircumcised, asked his armor-bearer to kill him, was refused, and fell on his sword. The author's verdict is not placed on the act itself but in verse 13: a life of unfaithfulness. Nothing here requires a judgment on those who die by suicide; the text concerns Saul's failure as king. Anyone struggling with such thoughts needs company and professional help, not a verdict from one verse."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「没有求问耶和华」与撒母耳记是否矛盾？",
+        "en": "Does 'did not inquire of the LORD' conflict with Samuel?"
+      },
+      "answer": {
+        "zh": "14 节说扫罗「没有求问耶和华」，但撒母耳记上 28:6 写他曾求问，耶和华却不回答（凭记忆，需核对）。常见解释是：历代志的意思是他没有以正当的方式、带着悔意去求问，而转向交鬼的妇人（13 节）。这是作者用概括性的语言作神学评价，读者可以并读两处，看到一个先求问不得、再转向别处的过程。",
+        "en": "Verse 14 says he did not inquire of the LORD, yet 1 Samuel 28:6 says he did inquire and the LORD did not answer (from memory; to be checked). A common explanation: Chronicles means he did not seek rightly, with repentance, and turned to the medium (v. 13). It is a summary theological verdict, and the two accounts can be read together as a process of inquiring without answer, then turning elsewhere."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "尸身被辱、基列·雅比人的行动说明什么？",
+        "en": "What do the abuse of the bodies and Jabesh-gilead's act show?"
+      },
+      "answer": {
+        "zh": "8–10 节写非利士人剥去军装、割首级、挂在神庙里，是古代战争中对战败者的羞辱，目的是显示他们的神得胜。基列·雅比人夜行取回尸身并安葬（11–12），这与撒母耳记上 11 章扫罗曾救他们相呼应（凭记忆，需核对）。这一幕说明恩情被记念，也保留了王的尊严。",
+        "en": "Verses 8–10 show the Philistines stripping armor, severing the head and displaying it in a temple, ancient humiliation of the defeated to proclaim their gods' victory. The men of Jabesh-gilead recover and bury the bodies (vv. 11–12), echoing Saul's earlier rescue of them in 1 Samuel 11 (from memory; to be checked). The scene shows kindness remembered and the king's dignity preserved."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「不忠」是这卷书的关键词吗？",
+        "en": "Is 'unfaithfulness' a key word of the book?"
+      },
+      "answer": {
+        "zh": "13 节的「干犯」原文是 ma'al，意思是对神背约不忠，这个词在历代志里反复出现（9:1、5:25 等，凭记忆，需核对）。作者用它来解释被掳，也用它来解释扫罗的下场。这显示书卷一个中心：王与民的命运，取决于他们是否忠于神。",
+        "en": "The Hebrew behind 'unfaithfulness' in verse 13 is ma'al, breach of faith toward God, recurring in Chronicles (9:1, 5:25 and elsewhere; from memory; to be checked). The author uses it for the exile and for Saul's end. It points to a central idea: the fate of king and people depends on faithfulness to God."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        6
+      ],
+      "title": {
+        "zh": "基利波山的败仗",
+        "en": "Defeat on Gilboa"
+      },
+      "note": {
+        "zh": "扫罗全家一同死亡。",
+        "en": "Saul's house dies together."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "伏刀而死",
+        "en": "Falling on the Sword"
+      },
+      "note": {
+        "zh": "经文只记载，不作自杀的论断。",
+        "en": "Recorded, with no pronouncement on suicide."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "基列·雅比的勇士",
+        "en": "The Men of Jabesh-gilead"
+      },
+      "note": {
+        "zh": "夜行取回尸身并安葬。",
+        "en": "They recover and bury the bodies."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "不忠与王位转移",
+        "en": "Unfaithfulness and the Transfer of the Kingdom"
+      },
+      "note": {
+        "zh": "国归于耶西的儿子大卫。",
+        "en": "The kingdom goes to David son of Jesse."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "基利波山",
+      "note": {
+        "zh": "以色列北部山地。",
+        "en": "A mountain in northern Israel."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "大衮庙",
+      "note": {
+        "zh": "非利士人的神庙。",
+        "en": "The Philistine god's temple."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "橡树",
+      "note": {
+        "zh": "基列·雅比的葬地。",
+        "en": "The burial place at Jabesh."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "干犯",
+      "note": {
+        "zh": "原文 ma'al。",
+        "en": "Hebrew ma'al."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "交鬼的妇人",
+      "note": {
+        "zh": "指撒母耳记上 28 章恩多珥的妇人（凭记忆，需核对）。",
+        "en": "The woman of Endor in 1 Samuel 28 (from memory; to be checked)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一个人的结局，常常是长期选择的总和。比起一次失败，更要紧的是我们长期向谁敞开。",
+    "en": "A person's end is often the sum of long choices. More than any one failure, what matters is whom we stay open to over time."
+  }
+}

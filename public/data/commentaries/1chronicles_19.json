@@ -1,0 +1,245 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 19,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 19 章：亚扪人的羞辱与战争",
+    "en": "1 Chronicles 19: The Ammonite Insult and War"
+  },
+  "subtitle": {
+    "zh": "我们都当刚强，为本国的民和神的城邑作大丈夫，愿耶和华凭他的意旨而行。",
+    "en": "\"Be strong and let us fight bravely for our people and for the cities of our God. May the LORD do what is good in His sight.\""
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "亚扪王拿辖死了，大卫要厚待他的儿子哈嫩，差使者去吊唁（1–2）。哈嫩的首领猜疑他们是来窥探，哈嫩就剃去使者一半的胡须，割断衣服，使他们露出下体（3–4）。大卫怜惜他们的羞耻，叫他们先住在耶利哥（5）。亚扪人知道结怨，雇亚兰人的战车马兵（6–7）。约押分兵对敌，对亚比筛说要刚强，愿耶和华凭他的意旨而行（8–13）。亚兰人先逃，亚扪人也逃进城（14–15）。亚兰人再次集结，大卫亲自出战，击败他们，他们就与大卫和好（16–19）。",
+    "en": "The Ammonite king Nahash dies, and David sends envoys to console his son Hanun out of kindness (1–2). Hanun's officials suspect spies, and Hanun shaves half the envoys' beards and cuts their garments at the hips, exposing them (3–4). David, mindful of their shame, tells them to stay at Jericho (5). Knowing they have offended David, the Ammonites hire Aramean chariots and horsemen (6–7). Joab divides the army and tells Abishai to be strong and let the LORD do what is good (8–13). The Arameans flee, then the Ammonites into the city (14–15). The Arameans regroup; David himself crosses the Jordan, defeats them, and they make peace with David (16–19)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么剃去胡须是严重的侮辱？",
+        "en": "Why is shaving the beards so grave an insult?"
+      },
+      "answer": {
+        "zh": "在古代近东，胡须是男人尊严的象征，剃去一半、割断衣服露出下体，是公开的羞辱，也是对使者所代表的国王的宣战。5 节大卫「差人去迎接他们，因为他们甚觉羞耻」，让他们先在耶利哥等胡须长起，显出他对使者的体恤。",
+        "en": "In the ancient Near East a beard was a mark of male dignity; shaving half and cutting clothes to expose them was public humiliation and a declaration of hostility to the king they represented. In verse 5 David sends to meet them because they were greatly ashamed and has them wait in Jericho until their beards grow, showing care for his envoys."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "大卫的善意为什么被误解？",
+        "en": "Why is David's kindness misread?"
+      },
+      "answer": {
+        "zh": "2 节大卫说要照拿辖厚待他的恩典厚待哈嫩，3 节亚扪首领却说他是来窥探、倾覆这地。在国际关系里善意常被怀疑，尤其当对方是强国时。这个故事不是说怀疑总是错，而是说，在恐惧与猜疑的驱动下，一个本可避免的冲突被放大。",
+        "en": "In verse 2 David says he will show kindness to Hanun as Nahash showed him, while in verse 3 the Ammonite officials say he comes to spy and overthrow the land. In international relations goodwill is often suspected, especially from a stronger power. The story does not say suspicion is always wrong, but that, driven by fear, an avoidable conflict is magnified."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "约押的话有什么特点？",
+        "en": "What marks Joab's speech?"
+      },
+      "answer": {
+        "zh": "12–13 节约押先安排互相支援：亚兰人强就来帮我，亚扪人强我就去帮你。随后说「我们都当刚强……愿耶和华凭他的意旨而行」。他的话结合了周密的战术和对神的交托。人尽了责任，结果交给神。",
+        "en": "In verses 12–13 Joab first arranges mutual support: if Aram is too strong for me, you help; if Ammon is too strong for you, I will help. Then he says 'Be strong... may the LORD do what is good in his sight.' His words combine careful tactics with entrusting the outcome to God: human duty done, results left to God."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "战车和人数与撒母耳记下一致吗？",
+        "en": "Do the chariots and numbers match 2 Samuel?"
+      },
+      "answer": {
+        "zh": "7 节说雇了三万二千辆战车，撒母耳记下 10:6 则写的是步兵二万与其他兵力（凭记忆，需核对）。18 节杀了亚兰七千辆战车的人，撒母耳记下 10:18 作七百辆（凭记忆，需核对）。两处数字不同，可能是抄写或统计方式造成。经文没有解释，读者可以承认差异。",
+        "en": "Verse 7 says thirty-two thousand chariots were hired, while 2 Samuel 10:6 speaks of twenty thousand foot soldiers and other forces (from memory; to be checked). Verse 18 says David killed the men of seven thousand chariots, while 2 Samuel 10:18 has seven hundred (from memory; to be checked). The difference may come from copying or counting methods. The text does not explain, so readers may acknowledge it."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么历代志略去拔示巴的事？",
+        "en": "Why does Chronicles omit the Bathsheba episode here?"
+      },
+      "answer": {
+        "zh": "撒母耳记下 10–12 章中，亚扪战争与拔示巴事件相连。历代志把战争写在这里，下一章（20:1）只写围攻拉巴，不提大卫在耶路撒冷犯罪的事（凭记忆，需核对）。这是作者的取舍，不代表那件事没有发生。读者若想了解完整的记载，可以并读撒母耳记。",
+        "en": "In 2 Samuel 10–12 the Ammonite war is tied to the Bathsheba episode. Chronicles tells the war here and in the next chapter (20:1) mentions only the siege of Rabbah, without David's sin in Jerusalem (from memory; to be checked). It is the author's selection, not a denial that it happened. Readers wanting the full record can read Samuel alongside."
+      },
+      "relatedVerses": [
+        1,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "大卫的善意",
+        "en": "David's Kindness"
+      },
+      "note": {
+        "zh": "照拿辖的恩典。",
+        "en": "As Nahash showed kindness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "猜疑与羞辱",
+        "en": "Suspicion and Humiliation"
+      },
+      "note": {
+        "zh": "使者被羞辱。",
+        "en": "The envoys are humiliated."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "体恤受辱的人",
+        "en": "Care for the Shamed"
+      },
+      "note": {
+        "zh": "等胡须长起。",
+        "en": "Wait until your beards grow."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "刚强与交托",
+        "en": "Strong and Entrusting"
+      },
+      "note": {
+        "zh": "尽力，也交托。",
+        "en": "Do your part and entrust the rest."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "恩典",
+      "note": {
+        "zh": "原文 chesed，「慈爱」，此处指善待。",
+        "en": "Hebrew chesed, here goodwill."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "露出下体",
+      "note": {
+        "zh": "严重的羞辱。",
+        "en": "A grave humiliation."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "耶利哥",
+      "note": {
+        "zh": "近约旦河，使者等候之处。",
+        "en": "Near the Jordan, where the envoys waited."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "刚强",
+      "note": {
+        "zh": "原文 chazaq。",
+        "en": "Hebrew chazaq."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "和好",
+      "note": {
+        "zh": "原文 shalam，「和平」。",
+        "en": "Hebrew shalam, 'peace'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "善意有时会被误解，一场不必要的冲突也会因猜疑而发生。我们能做的，是尽力，并把结果交给神。",
+    "en": "Goodwill is sometimes misread, and unnecessary conflict can arise from suspicion. What we can do is our part, and then leave the outcome to God."
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 11 章：大卫作王与勇士",
+    "en": "1 Chronicles 11: David Made King and His Mighty Men"
+  },
+  "subtitle": {
+    "zh": "大卫日见强盛，因为万军之耶和华与他同在。",
+    "en": "And David became greater and greater, for the LORD of Hosts was with him."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "以色列众支派聚集到希伯仑，称大卫为他们的骨肉，在耶和华面前与他立约，膏他作王（1–3）。大卫攻取耶布斯，即锡安的保障，改称大卫城，约押因先上去而作元帅（4–8）。9 节说他日见强盛，因为万军之耶和华与他同在。10–47 节列出大卫的勇士：三个首领、亚比筛、比拿雅，以及三十个勇士，其中有赫人乌利亚（41）。三勇士为大卫打来伯利恒的水，大卫不肯喝，奠在耶和华面前（15–19）。",
+    "en": "All Israel gathers at Hebron, calls David their bone and flesh, makes a covenant with him before the LORD and anoints him king (1–3). David takes Jebus, the stronghold of Zion, renamed the City of David; Joab becomes commander for going up first (4–8). Verse 9 says David grew greater because the LORD of Hosts was with him. Verses 10–47 list his mighty men: the three, Abishai, Benaiah and the thirty, including Uriah the Hittite (41). Three of them break through to bring water from Bethlehem's well; David refuses to drink and pours it out to the LORD (15–19)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么历代志直接从扫罗跳到全以色列立大卫？",
+        "en": "Why does Chronicles go straight to all Israel crowning David?"
+      },
+      "answer": {
+        "zh": "撒母耳记下 2–5 章写大卫先作犹大王七年半，再作全以色列王。历代志略去这一段过程，让 10 章扫罗之死紧接着 11 章「以色列众人聚集」。这表现作者对「全以色列同心」的偏重：国的合一在大卫身上实现。",
+        "en": "2 Samuel 2–5 has David first king of Judah for seven and a half years, then of all Israel. Chronicles skips that stretch so that chapter 10's death of Saul is followed at once by all Israel gathering. It reflects the author's stress on a united Israel finding unity in David."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "攻取耶布斯是怎样的？",
+        "en": "How is Jebus taken?"
+      },
+      "answer": {
+        "zh": "4–7 节写耶布斯人说大卫决不能进来，大卫仍攻取了锡安的保障，把它称为大卫城。6 节说先攻上去的人必作元帅，约押先上，就作了元帅。撒母耳记下 5 章记载「水道」（凭记忆，需核对，进城的方式学者有不同理解），历代志没有写。要点是：耶路撒冷成为王权与敬拜的中心，是从大卫开始的。",
+        "en": "Verses 4–7 say the Jebusites tell David he will not come in, yet he captures the stronghold of Zion and names it the City of David. Verse 6 says whoever goes up first will be chief and commander; Joab goes first and receives it. 2 Samuel 5 mentions a 'water shaft' (from memory; to be checked; scholars differ on how entry was made), which Chronicles omits. The point is that Jerusalem becomes the center of kingship and worship from David."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "大卫为什么不肯喝伯利恒的水？",
+        "en": "Why does David refuse to drink the Bethlehem water?"
+      },
+      "answer": {
+        "zh": "17 节大卫只是随口说渴想，三个勇士却冒死闯营把水取来。大卫把水奠在耶和华面前，说这水好像他们的血（18–19）。奠酒是献给神的举动。这显示大卫认识到：他人冒着生命换来的东西，不是他能随便享用的。他对自己手下人的生命的重视，是领导者的一种品格。",
+        "en": "In verse 17 David only voices a longing, yet three men break through the Philistine camp to bring water. David pours it out before the LORD, saying it is like their blood (vv. 18–19). Pouring out is an offering to God. He recognizes that what others risk their lives for is not his to enjoy casually. His regard for his men's lives is a mark of a leader."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "勇士名单中为什么有赫人乌利亚？",
+        "en": "Why is Uriah the Hittite in the list?"
+      },
+      "answer": {
+        "zh": "41 节「赫人乌利亚」是三十个勇士之一，也就是后来大卫杀害的拔示巴的丈夫（撒母耳记下 11 章，凭记忆，需核对）。历代志没有记那件事，但这个名字留在名单里，使读过撒母耳记的人读到这里会停一下。此外，名单中还有亚扪人洗勒（39）、摩押人伊特玛（46），说明大卫的勇士中有外族人。",
+        "en": "'Uriah the Hittite' in verse 41 is one of the thirty, the husband of Bathsheba whom David later had killed (2 Samuel 11; from memory; to be checked). Chronicles does not narrate that, yet the name stays in the list and makes readers of Samuel pause. The list also includes Zelek the Ammonite (v. 39) and Ithmah the Moabite (v. 46), showing foreigners among David's warriors."
+      },
+      "relatedVerses": [
+        39,
+        41,
+        46
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「一时举枪杀了三百人」该怎么读？",
+        "en": "How to read 'killed three hundred at one time'?"
+      },
+      "answer": {
+        "zh": "11、20 节写雅朔班和亚比筛各举枪杀三百人。撒母耳记下 23:8 的数字作八百（凭记忆，需核对，抄本有差异）。这类数字属于古代勇士传说的夸张或概括，经文把重点放在神使他们得胜（14 节）。读者不必为数字的精确争论，也不要把战争中的杀戮当作可效法的荣耀。",
+        "en": "Verses 11 and 20 say Jashobeam and Abishai each killed three hundred with a spear at one time. 2 Samuel 23:8 gives eight hundred for the first (from memory; to be checked; manuscripts differ). Such figures belong to the heroic idiom of ancient warriors, and the text stresses that the LORD gave the victory (v. 14). We need not argue over exact numbers, nor treat killing in war as glory to imitate."
+      },
+      "relatedVerses": [
+        11,
+        14,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "立约与受膏",
+        "en": "Covenant and Anointing"
+      },
+      "note": {
+        "zh": "众长老在耶和华面前与大卫立约。",
+        "en": "The elders make a covenant with David before the LORD."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "大卫城",
+        "en": "The City of David"
+      },
+      "note": {
+        "zh": "锡安成为王城。",
+        "en": "Zion becomes the royal city."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "耶和华与他同在",
+        "en": "The LORD with Him"
+      },
+      "note": {
+        "zh": "强盛的原因。",
+        "en": "The reason for his strength."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "奠在耶和华面前",
+        "en": "Poured Out Before the LORD"
+      },
+      "note": {
+        "zh": "不肯喝勇士冒死取来的水。",
+        "en": "He will not drink what they risked their lives to bring."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "骨肉",
+      "note": {
+        "zh": "表示同族亲属。",
+        "en": "A phrase for kinship."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "锡安",
+      "note": {
+        "zh": "后来成为耶路撒冷的代称。",
+        "en": "Later a name for Jerusalem."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "万军之耶和华",
+      "note": {
+        "zh": "原文 YHWH tseva'ot。",
+        "en": "Hebrew YHWH tseva'ot."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "奠在耶和华面前",
+      "note": {
+        "zh": "原文 nasak，奠酒的动词。",
+        "en": "Hebrew nasak, the verb for a drink offering."
+      }
+    },
+    {
+      "verse": 41,
+      "word": "乌利亚",
+      "note": {
+        "zh": "赫人，大卫勇士之一。",
+        "en": "A Hittite, one of David's warriors."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "真正的领导者懂得：别人为你付出的，不是理所当然。你身边有谁在默默为你「打水」？",
+    "en": "A true leader knows what others pay for you is not owed. Who is quietly 'drawing water' for you?"
+  }
+}

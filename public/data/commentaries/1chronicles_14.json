@@ -1,0 +1,247 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 14,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 14 章：大卫的兴旺与战胜非利士",
+    "en": "1 Chronicles 14: David's Prosperity and Victory over the Philistines"
+  },
+  "subtitle": {
+    "zh": "大卫求问神，说：「我可以上去攻打非利士人吗？你将他们交在我手里吗？」耶和华说：「你可以上去，我必将他们交在你手里。」",
+    "en": "So David inquired of God, \"Should I go up against the Philistines? Will You deliver them into my hand?\" \"Go,\" replied the LORD, \"for I will deliver them into your hand.\""
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "泰尔王希兰送来香柏木和工匠，为大卫建造宫殿（1），大卫知道耶和华坚立他作王（2）。他在耶路撒冷又立后妃，生了许多儿女（3–7）。非利士人听说他受膏作王，就上来寻索他（8–9）。大卫求问神，神说可以上去，大卫在巴力·毗拉心击败他们，把他们遗下的神像用火焚烧（10–12）。非利士人再来，大卫再求问，神指示他转到后头、听见桑树梢的脚步声才出战，大卫照着行，从基遍追到基色（13–16）。他的名传扬到列国（17）。",
+    "en": "Hiram of Tyre sends cedar and craftsmen to build David a house (1), and David knows the LORD has established him as king (2). In Jerusalem he takes more wives and has more children (3–7). When the Philistines hear he is anointed king over Israel they come seeking him (8–9). David inquires; God says go, and he defeats them at Baal-perazim and burns their abandoned gods (10–12). They raid again; David inquires again and is told to circle behind and attack when he hears marching in the balsam trees; he does and pursues them from Gibeon to Gezer (13–16). His fame spreads among all nations (17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么两次战役的指示不同？",
+        "en": "Why different instructions for the two battles?"
+      },
+      "answer": {
+        "zh": "第一次神说「你可以上去」（10），第二次神说「不要一直地上去，要转到他们后头」，听见桑树梢的脚步声才出战（14–15）。这说明大卫不能把第一次的方式当成固定的公式，必须每一次都重新求问。这是历代志的一个重要想法：信靠神意味着随时求问，而不是依靠过去的经验。",
+        "en": "The first time God says go up (v. 10); the second time he says do not go straight up but circle behind and attack at the sound of marching in the balsam trees (vv. 14–15). David cannot treat the first method as a fixed formula; he must inquire anew each time. A key idea in Chronicles: trusting God means inquiring continually, not leaning on past experience."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "焚烧神像与撒母耳记下有差异吗？",
+        "en": "Is the burning of the idols different from Samuel?"
+      },
+      "answer": {
+        "zh": "12 节说大卫吩咐人把神像用火焚烧，这与申命记 7:5、25 的吩咐一致。撒母耳记下 5:21 写的是「大卫和他的人把神像带走了」（凭记忆，需核对）。常见看法是：先搬走，后焚烧，两处可以并读。历代志在这里强调大卫遵照律法处理偶像。",
+        "en": "Verse 12 says David ordered the gods burned, in line with Deuteronomy 7:5, 25. 2 Samuel 5:21 says David and his men carried them away (from memory; to be checked). A common view is that they carried them off and then burned them, so the two can be read together. Chronicles stresses David dealing with idols as the law requires."
+      },
+      "relatedVerses": [
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "希兰送香柏木说明什么？",
+        "en": "What does Hiram's gift of cedar show?"
+      },
+      "answer": {
+        "zh": "1 节说泰尔王希兰差使者、运香柏木、石匠木匠来建宫殿。2 节说大卫因此知道「耶和华坚立他作以色列王」。外邦王的善意被解读为神的作为。这也预告后来所罗门建殿时与希兰的合作（历代志下 2 章，凭记忆，需核对）。",
+        "en": "Verse 1 says Hiram of Tyre sends envoys, cedar, masons and carpenters to build a house. Verse 2 says David knew the LORD had established him as king. A foreign king's goodwill is read as God's work. It also prefigures Solomon's cooperation with Hiram in building the temple (2 Chronicles 2; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "大卫的妻妾与子女为什么要写？",
+        "en": "Why record David's wives and children?"
+      },
+      "answer": {
+        "zh": "3–7 节说他在耶路撒冷又立后妃，生儿女，列出十三个儿子的名字，与 3:5–8 的名单相近。这是王权稳固的标志，同时也预示后来的家庭纷争（撒母耳记下 13–18 章，凭记忆，需核对）。历代志在这里只给出名单，不加评论。",
+        "en": "Verses 3–7 say he took more wives in Jerusalem and lists thirteen sons, similar to 3:5–8. It is a sign of a secure throne and foreshadows later family conflict (2 Samuel 13–18; from memory; to be checked). Chronicles only lists names, with no comment."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「神已经在你前头」是什么意思？",
+        "en": "What does 'God has gone out before you' mean?"
+      },
+      "answer": {
+        "zh": "15 节说听见桑树梢上有脚步的声音，就要出战，「因为神已经在你前头去攻打非利士人的军队」。这是一个信号，也是一个保证：战争的主动者是神。人的责任是听从并行动，而不是依靠自己的计谋。",
+        "en": "Verse 15 says that when you hear the sound of marching in the balsam trees, go out, 'for God has gone out before you' to strike the Philistine army. It is a signal and an assurance: God is the one initiating. The human part is to listen and act, not rely on one's own schemes."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "耶和华坚立他",
+        "en": "The LORD Established Him"
+      },
+      "note": {
+        "zh": "希兰的帮助。",
+        "en": "Hiram's help."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "求问神",
+        "en": "Inquiring of God"
+      },
+      "note": {
+        "zh": "先问，再行动。",
+        "en": "Ask first, then act."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "焚烧神像",
+        "en": "Burning the Idols"
+      },
+      "note": {
+        "zh": "照律法处理偶像。",
+        "en": "Dealing with idols as the law requires."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15
+      ],
+      "title": {
+        "zh": "再次求问，新的指示",
+        "en": "Inquiring Again, New Direction"
+      },
+      "note": {
+        "zh": "不依赖上次的方法。",
+        "en": "Not relying on the last method."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "希兰",
+      "note": {
+        "zh": "泰尔王。",
+        "en": "King of Tyre."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "受膏",
+      "note": {
+        "zh": "大卫已被众支派立为王。",
+        "en": "David had been made king by all the tribes."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "巴力·毗拉心",
+      "note": {
+        "zh": "意思是「破裂之主」。",
+        "en": "Meaning 'master of breakthroughs'."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "桑林",
+      "note": {
+        "zh": "树种不确定（凭记忆，需核对）。",
+        "en": "The tree type is uncertain (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "基遍直到基色",
+      "note": {
+        "zh": "追击的范围。",
+        "en": "The range of the pursuit."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "昨天有效的方法，今天不一定有效。每一次都重新问，是信靠最日常的形式。",
+    "en": "What worked yesterday may not work today. Asking afresh each time is the most everyday form of trust."
+  }
+}
