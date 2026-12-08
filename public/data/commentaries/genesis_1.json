@@ -1,77 +1,122 @@
 {
   "bookId": "genesis",
   "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
   "title": {
-    "zh": "创世记 第 1 章：起初，光与秩序的诞生",
-    "en": "Genesis Chapter 1: In the Beginning, Light & Order"
+    "zh": "创世记 第 1 章：起初，神创造天地",
+    "en": "Genesis 1: In the Beginning God Created"
   },
   "subtitle": {
-    "zh": "从一片混沌黑暗，到井然有序的六日交响乐",
-    "en": "From Chaos and Darkness to a Six-Day Symphony of Order"
+    "zh": "起初， 神创造天地。",
+    "en": "In the beginning God created the heavens and the earth."
   },
-  "readingTime": "3 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "如果你以为创世记是枯燥的神话古籍，那你就低估它了！在古代近东地区，其他民族的神话（如巴比伦史诗）里创世全是神仙打架、血雨腥风；而圣经里的上帝创世只需优雅地'说话'。这不仅是一场宏大的创造，更是写给每一个迷茫者的宣言：不论生活多么混乱，神都有能力带出秩序与光明。",
-    "en": "If you think Genesis is just an ancient dusty myth, think again! In ancient Near Eastern myths (like the Babylonian Enuma Elish), creation was born out of bloody wars between volatile monsters. In the Bible, God creates through the sheer power and beauty of spoken words! It's a declaration for anyone facing chaos: God brings supreme order, purpose, and radiant light out of total darkness."
+    "zh": "圣经的第一章不是一篇科学报告，而是一首庄严的创造宣告。起初地是空虚混沌（1–2），神用说话创造：头三日分开光暗、天与水、陆与海，并使地长出植物（3–13）；后三日再把这些空间充满：日月星辰、鱼鸟、走兽，最后照自己的形象造男造女，赐福他们管理全地（14–31）。每一天都以「神看着是好的」作结，第六日更是「甚好」。这一章回答的不是「怎么造」的全部细节，而是「谁造」「为什么造」「人是谁」。",
+    "en": "The Bible's first chapter is not a science report but a majestic proclamation of creation. The earth begins formless and empty (1–2). God speaks: in the first three days he separates light and darkness, sky and waters, land and sea, and makes plants grow (3–13); in the next three he fills these realms with sun, moon and stars, fish and birds, animals, and finally male and female in his own image, blessed to care for the earth (14–31). Each day closes with 'God saw that it was good', and the sixth with 'very good'. The chapter answers not every 'how' but 'who', 'why' and 'what is a human being'."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "第 3 节第一天就有了光，为什么第 16 节第四天才造太阳和月亮？",
-        "en": "Light appeared on Day 1, so why weren't the sun and moon made until Day 4?"
+        "zh": "「六日」是字面的 24 小时吗？和科学冲突吗？",
+        "en": "Are the 'six days' literal 24-hour days? Does this conflict with science?"
       },
       "answer": {
-        "zh": "这是很多初读者最大的困惑！答案其实极其震撼：在古代世界，所有异教文明都把太阳和月亮当成掌控命运的至高神灵来拜。创世记作者在这里故意颠覆了这个迷信——光来源于造物主本身，而不是太阳神！在第四天，作者甚至连太阳、月亮的名字都不提，只称它们为'大光'和'小光'，在神眼中，它们不过是被造来计时的'灯具'而已！",
-        "en": "This is one of the most common puzzles for readers! In the ancient world, neighboring cultures worshipped the sun and moon as deities that controlled human destiny. Genesis intentionally demystifies them: Light comes directly from the Creator, not celestial gods! On Day 4, the author doesn't even use the pagan names for sun and moon—they are merely 'the greater light' and 'the lesser light', essentially heavenly clocks hung up by God."
+        "zh": "基督徒之间有几种真诚的看法：年轻地球派认为是字面的六日；日—代理论认为「日」代表很长的时期；框架论认为六日是文学结构（前三日造空间、后三日充满空间），重点不在时间长度。各派都承认神是创造者。这一章的主要目的，是在古代近东众多神话中宣告：只有一位神，万物都是他造的，而不是众神争战的结果。",
+        "en": "Christians hold several sincere views: young-earth creationists read six literal days; day-age views take each 'day' as a long period; the framework view sees a literary structure (three days forming realms, three filling them) not focused on duration. All affirm God as Creator. The chapter's main aim, amid ancient Near Eastern myths, is to proclaim one God who made everything, not a world born from wars among gods."
       },
       "relatedVerses": [
         3,
-        14,
-        16
+        5,
+        31
       ],
       "tag": {
-        "zh": "硬核背景",
-        "en": "Historical Context"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "第 26 节说的'我们要照着我们的形象……造人'，'我们'是指谁？",
-        "en": "In verse 26, God says 'Let US make mankind in OUR image'—who is 'Us'?"
+        "zh": "26 节「我们要照着我们的形象」为什么用「我们」？",
+        "en": "Why does v. 26 say 'Let us make man in our image'?"
       },
       "answer": {
-        "zh": "圣经在这里用了复数代词'我们'！基督教神学通常视之为'三位一体'（圣父、圣子、圣灵）在永恒交通中的隐现；同时希伯来文学也具有皇家尊贵复数（Royal We）的韵味。这表明人不是孤独的意外，而是出自至高神充满爱、交通与计划的巅峰杰作。",
-        "en": "The plural 'Us' is a profound moment in Scripture! Christian theology sees here an early glimpse of the Trinity (Father, Son, and Holy Spirit in eternal fellowship), along with the majestic plural of royalty. Humanity is not a cosmic accident, but the crowning masterpiece crafted from divine counsel, relationship, and love."
+        "zh": "解释有几种：有人认为是三位一体的暗示（这是基督教后来的读法，新约约翰福音 1:1–3 说道参与了创造）；有人认为是神对天上议会说话；也有人认为是一种表示庄重的说法。经文本身没有展开说明，这几种读法都有支持者。",
+        "en": "Readings vary: a hint of the Trinity (a later Christian reading; John 1:1–3 says the Word took part in creation); God addressing a heavenly council; or a plural of majesty. The text does not elaborate, and each reading has supporters."
       },
       "relatedVerses": [
         26,
         27
       ],
       "tag": {
-        "zh": "信仰解密",
-        "en": "Theology Insight"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "什么是'神的形象'？难道神长得像人类吗？",
-        "en": "What does 'in the image of God' actually mean? Does God have a human body?"
+        "zh": "「神的形象」是什么意思？",
+        "en": "What does 'the image of God' mean?"
       },
       "answer": {
-        "zh": "古代帝王会在他们征服的领地上树立自己的雕像（Image），代表王的权柄与看顾。因此，拥有神的形象不是指肉身长相，而是神委派人作为祂在受造世界中的'代理人'与'管家'，拥有创造力、爱、理性、公义以及看顾自然万物的尊贵使命。最酷的是：无论国王还是平民、男性还是女性，人人平等拥有神的尊贵形象！",
-        "en": "In antiquity, monarchs set up statues ('images') of themselves in distant provinces to represent their authority and benevolent rule. Bearing God's image doesn't mean physical appearance; it means humans are crowned as God's representatives, stewards, and caretakers on earth—endowed with creativity, love, rationality, and moral purpose. Crucially, Genesis revolutionary declares that every person—male and female—shares this divine dignity!"
+        "zh": "古代君王会在领土上立自己的像，表示这地归他管。人被造成神的形象，意思是人代表神在地上，有尊严、有责任。这里说「造男造女」，表明男女同样承载神的形象，没有高低之分。这也是今天尊重每一个人的根基，无论种族、性别、能力或处境。",
+        "en": "Ancient kings set up statues in their territory to show their rule. Humans made in God's image represent God on earth, with dignity and responsibility. 'Male and female he created them' shows both equally bear God's image. This is a foundation for honoring every person regardless of ethnicity, sex, ability or circumstance."
       },
       "relatedVerses": [
         26,
-        27,
-        28
+        27
       ],
       "tag": {
-        "zh": "核心价值",
-        "en": "Core Concept"
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「管理」「治理」是允许人随意利用自然吗？",
+        "en": "Does 'rule' and 'subdue' (v. 28) permit exploiting nature?"
+      },
+      "answer": {
+        "zh": "不是。管理的模范是神自己：他创造、供应、看着一切都好。第 2 章更说人被安置在园中「修理看守」（创世记 2:15）。所以这是受托的管家职分，不是掠夺的许可。许多基督徒从这里得出照顾环境的责任。",
+        "en": "No. The model of rule is God himself, who creates, provides and sees everything as good. Chapter 2 places humans in the garden 'to work it and take care of it' (Genesis 2:15). This is stewardship, not license for plunder, and many Christians draw a duty of creation care from it."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么第一日就有光，第四日才有太阳？",
+        "en": "Why is there light on day one but the sun only on day four?"
+      },
+      "answer": {
+        "zh": "这一点常被问到。有人认为第一日的光来自神自己，或指光在地上开始可见；框架论者认为这正说明经文是按主题而不是严格时间顺序排列的。值得注意的是，经文不直接说「太阳」「月亮」，只说「大光」「小光」，可能有意淡化当时被当作神明崇拜的日月。",
+        "en": "A common question. Some think the first light comes from God himself or marks light first visible on earth; framework readers see the text arranged by theme rather than strict chronology. Notably the text avoids the words 'sun' and 'moon', saying 'greater light' and 'lesser light', perhaps deliberately demoting bodies worshiped as gods in that world."
+      },
+      "relatedVerses": [
+        3,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -82,83 +127,120 @@
         1
       ],
       "title": {
-        "zh": "【经文起点】时空与物质的诞生",
-        "en": "The Ultimate Inception"
+        "zh": "起初",
+        "en": "In the Beginning"
       },
       "note": {
-        "zh": "『起初，神创造天地。』——短短七个字奠定了整个世界观的根基：时间有起点（起初），世界不是无休止的虚无循环；物质宇宙是善意的受造，而非偶然的尘埃。",
-        "en": "'In the beginning, God created the heavens and the earth.' Seven Hebrew words revolutionize reality: time had a dawn, matter is not an eternal illusion, and existence has an intentional Author."
+        "zh": "圣经开头没有证明神存在，而是直接宣告神是一切的源头。万物不是偶然，也不是众神争斗的副产品。",
+        "en": "The Bible opens not with an argument for God but with a declaration: God is the source of all. Creation is neither accident nor the by-product of warring gods."
       },
       "badge": {
-        "zh": "绝对基石",
-        "en": "Cornerstone"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h2",
       "verses": [
-        2
+        2,
+        3
       ],
       "title": {
-        "zh": "空虚混沌与圣灵的盘旋",
-        "en": "Tohu va-Bohu & The Hovering Spirit"
+        "zh": "从混沌到秩序",
+        "en": "From Chaos to Order"
       },
       "note": {
-        "zh": "希伯来原文用 Tohu va-Bohu（空虚混沌）形容尚未成型的荒凉大地，但紧接着'神的灵运行（盘旋，如母鹰护雏）在水面上'。这告诉我们：即使在最荒凉绝望的境地，神的同在也从未离开，随时预备带来新生。",
-        "en": "The Hebrew phrase 'Tohu va-Bohu' describes an unformed, wild wasteland. Yet the Spirit of God was hovering over the deep—like an eagle brooding protectively over its nest—poised to bring forth exquisite life."
+        "zh": "神的灵运行在水面上，神一说话，混沌就有了光和秩序。这也给在混乱中的人带来盼望。",
+        "en": "The Spirit hovers over the waters; God speaks and chaos receives light and order, a hope for anyone in disorder."
       },
       "badge": {
-        "zh": "文学之美",
-        "en": "Literary Gem"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h3",
       "verses": [
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "照神的形象造人",
+        "en": "Made in God's Image"
+      },
+      "note": {
+        "zh": "人的尊严来自神，男女同样尊贵，并被托付照管世界的责任。",
+        "en": "Human dignity comes from God; men and women are equally honored and entrusted with care for the world."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         31
       ],
       "title": {
-        "zh": "从'好'到'甚好'的圆满",
-        "en": "The Climax: 'Very Good!'"
+        "zh": "甚好",
+        "en": "Very Good"
       },
       "note": {
-        "zh": "在创造光、植物、动物时神每一天都说'好的'，直到创造了人、受造界彼此联结后，神才赞叹：'看哪，甚好（极美）！'神看你我为至珍至贵的存在。",
-        "en": "Throughout creation, God inspected each day's work and called it 'good'. But when humanity stepped onto the stage, God gazed at everything and pronounced it 'Very Good' (Tov Meod)."
+        "zh": "受造界本是好的。罪是后来进入的扭曲，不是物质世界本身的邪恶。",
+        "en": "Creation is good. Sin is a later distortion, not evil inherent in the material world."
       },
       "badge": {
-        "zh": "高潮总结",
-        "en": "Grand Finale"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 1,
-      "word": "起初 / In the beginning",
+      "word": "创造",
       "note": {
-        "zh": "希伯来文 Bereshit，也是整卷《创世记》在希伯来圣经中的书名。",
-        "en": "Hebrew 'Bereshit'—also the traditional Hebrew title of the entire book."
+        "zh": "希伯来文 bara，在旧约中主语总是神，强调只有神能这样创造。",
+        "en": "Hebrew bara; in the Old Testament its subject is always God, stressing creation as his unique work."
       }
     },
     {
-      "verse": 3,
-      "word": "要有光 / Let there be light",
+      "verse": 2,
+      "word": "空虚混沌",
       "note": {
-        "zh": "著名的拉丁语 'Fiat Lux'，神的话语带着无与伦比的创造能效。",
-        "en": "The renowned Latin phrase 'Fiat Lux'—God creates effortlessly by speech."
+        "zh": "希伯来文 tohu wabohu，描写未成形、没有生命的状态，后面六日正好回应这两个问题。",
+        "en": "Hebrew tohu wabohu, an unformed, lifeless state; the six days answer both conditions."
       }
     },
     {
-      "verse": 27,
-      "word": "照着他的形象造男造女",
+      "verse": 5,
+      "word": "有晚上，有早晨",
       "note": {
-        "zh": "男女在受造时即拥有完全对等的神圣尊严与被造目的。",
-        "en": "Both male and female equally reflect the divine nature and dignity from the very beginning."
+        "zh": "希伯来人一日从晚上开始，这句话为每一天画上句号。",
+        "en": "The Hebrew day began at evening; this refrain closes each day."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "大光、小光",
+      "note": {
+        "zh": "不直接称日月，可能是为了表明它们只是受造之物。",
+        "en": "Not named sun and moon, perhaps to show they are mere creatures."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "管理",
+      "note": {
+        "zh": "指代表神照管，如同牧人看顾羊群，而不是压榨。",
+        "en": "Ruling on God's behalf like a shepherd, not exploitation."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "生活有时会让我们陷入'混沌空虚'——混乱的思绪、失控的日程、迷茫的情绪。创世记第 1 章提醒我们：造物主不仅创造了浩瀚星河，祂更是那位能把'空虚混沌'塑造成'各从其类的美好秩序'的神。今天，不妨安静下来，请祂在你的混乱中说一句：'要有光'。",
-    "en": "Life sometimes feels like 'Tohu va-Bohu'—chaotic thoughts, unruly schedules, emotional haze. Genesis 1 reminds us that the Creator does not abandon the mess; His specialty is speaking peace and shaping purpose out of void. Whenever you feel overwhelmed today, invite Him to speak into your storm: 'Let there be light'."
+    "zh": "每一个人都承载神的形象，包括我们觉得难相处的人。今天可以留意一个常被忽视的人，用尊重的态度对待他；也可以在日常中做一件照顾受造界的小事，比如少浪费一点。",
+    "en": "Every person bears God's image, including those we find difficult. Today we might notice someone often overlooked and treat them with respect, and do one small thing to care for creation, such as wasting a little less."
   }
 }

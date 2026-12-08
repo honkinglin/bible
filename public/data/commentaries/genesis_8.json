@@ -2,81 +2,116 @@
   "bookId": "genesis",
   "chapter": 8,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 8 章：神记念挪亚，洪水退去",
-    "en": "Genesis 8: God Remembers Noah and the Waters Recede"
+    "zh": "创世记 第 8 章：水退与新的开始",
+    "en": "Genesis 8: The Waters Recede and a New Beginning"
   },
   "subtitle": {
-    "zh": "水势渐退，方舟停在亚拉腊山，挪亚放出乌鸦和鸽子，出方舟后筑坛献祭，神应许不再毁灭大地。",
-    "en": "The waters recede, the ark rests on Ararat, Noah sends out a raven and a dove, then offers sacrifice, and God promises never again to destroy the earth."
+    "zh": "地还存留的时候，稼穑、寒暑、冬夏、昼夜就永不停息了。",
+    "en": "As long as the earth endures, seedtime and harvest, cold and heat, summer and winter, day and night shall never cease."
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "神记念挪亚和方舟里的一切活物，叫风吹过地，水势渐落。方舟停在亚拉腊山上。挪亚先放出一只乌鸦，又三次放出鸽子：第一次鸽子找不到落脚的地方就回来，第二次叼着新拧下来的橄榄叶，第三次就没有回来。地上干了，神吩咐挪亚出方舟。挪亚为耶和华筑了一座坛，献上燔祭。耶和华闻到馨香之气，心里说：「我不再因人的缘故咒诅地……地还存留的时候，稼穑、寒暑、冬夏、日夜就永不停息。」",
-    "en": "God remembers Noah and all the animals with him, sends a wind over the earth, and the waters recede. The ark comes to rest on the mountains of Ararat. Noah sends out a raven, then a dove three times: the first returns, the second brings back a freshly plucked olive leaf, and the third does not return. When the earth is dry God tells Noah to come out. Noah builds an altar to the LORD and offers burnt offerings. The LORD smells the pleasing aroma and says in his heart, \"Never again will I curse the ground because of man... seedtime and harvest, cold and heat, summer and winter, day and night shall never cease.\""
+    "zh": "神记念挪亚和方舟里的活物，叫风吹地，水势渐落（1–3）。方舟停在亚拉腊山上，山顶渐渐显露（4–5）。挪亚先放出乌鸦，又三次放出鸽子：第一次无处落脚，第二次叼回橄榄叶，第三次不再回来（6–12）。地干了以后，神吩咐挪亚和家人、动物出方舟（13–19）。挪亚筑坛献祭，耶和华闻那馨香之气，说不再因人的缘故咒诅地，并应许四季昼夜永不停息（20–22）。",
+    "en": "God remembers Noah and the animals and sends a wind; the waters recede (1–3). The ark rests on the mountains of Ararat as the peaks appear (4–5). Noah sends out a raven, then a dove three times: first finding no rest, then returning with an olive leaf, then not returning (6–12). When the earth is dry, God tells Noah and all with him to leave the ark (13–19). Noah builds an altar and offers sacrifices; the LORD smells the pleasing aroma, resolves never again to curse the ground because of humans, and promises the seasons will not cease (20–22)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「神记念挪亚」是什么意思？",
-        "en": "What does \"God remembered Noah\" mean?"
+        "zh": "「神记念挪亚」是说神曾忘了他吗？",
+        "en": "Does 'God remembered Noah' mean God had forgotten him?"
       },
       "answer": {
-        "zh": "8:1 是全篇的转折点。「记念」在圣经中不是神忘了又想起来，而是神采取行动来施恩，如创世记 19:29 记念亚伯拉罕，30:22 记念拉结。神使风吹过地，水势就渐渐退去，这呼应创造时神的灵运行在水面上（创世记 1:2）。",
-        "en": "Genesis 8:1 is the turning point. In the Bible \"remember\" does not mean God had forgotten but that he acts in grace, as with Abraham in Genesis 19:29 and Rachel in 30:22. He sends a wind over the earth and the waters recede, echoing the Spirit hovering over the waters at creation (Genesis 1:2)."
+        "zh": "不是。在希伯来文里，「记念」不只是想起，而是采取行动兑现承诺（参出埃及记 2:24 神记念他的约）。这一句是整个洪水叙事的转折点：从这里开始，水开始消退。",
+        "en": "No. In Hebrew, 'remember' means acting to fulfill a commitment (cf. Exodus 2:24, God remembered his covenant). This line is the turning point of the flood narrative: from here the waters recede."
       },
       "relatedVerses": [
         1
       ],
       "tag": {
-        "zh": "字词解释",
-        "en": "Word Study"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "为什么要放出乌鸦和鸽子？",
-        "en": "Why send out the raven and the dove?"
+        "zh": "亚拉腊山在哪里？方舟找到了吗？",
+        "en": "Where is Ararat? Has the ark been found?"
       },
       "answer": {
-        "zh": "挪亚用这些鸟来探测水是否退去。乌鸦飞来飞去直到水干（8:7）；鸽子第一次找不到落脚之处，第二次带回橄榄叶，说明树木已经长出，第三次不再回来，说明地已经可居住（8:8-12）。橄榄叶后来成为和平的象征，但经文本身只是说明水已退去。",
-        "en": "Noah uses the birds to test whether the waters have receded. The raven flies back and forth until the earth dries (8:7); the dove finds no resting place the first time, brings back an olive leaf the second, showing trees are growing, and does not return the third, showing the land is habitable (8:8-12). The olive leaf later became a symbol of peace, though the text itself simply reports the waters' retreat."
+        "zh": "经文说「亚拉腊山」（复数，指亚拉腊一带的山），古代的亚拉腊地区大约在今天土耳其东部和亚美尼亚一带。历史上有许多声称找到方舟的说法，但都没有得到学术界的确认，应谨慎看待。",
+        "en": "The text says 'the mountains of Ararat' (plural, a region), roughly today's eastern Turkey and Armenia. Many claims to have found the ark have been made, none confirmed by scholars, so caution is warranted."
       },
       "relatedVerses": [
-        7,
-        8,
-        11,
-        12
+        4
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "神说「人从小时心里怀着恶念」，却又不再咒诅地，这矛盾吗？",
-        "en": "God says man's heart is evil from youth yet promises not to curse the ground again; is this a contradiction?"
+        "zh": "21 节说「人从小时心里怀着恶念」，那神为什么还应许不再咒诅？",
+        "en": "Verse 21 says the human heart is evil from youth; why then promise not to curse again?"
       },
       "answer": {
-        "zh": "8:21 神承认人心的倾向从小就是恶的，但这次他不是以此作为审判的理由，而是作为不再毁灭的理由（与创世记 6:5 对比）。这是说神的恩典不是建立在人变好之上，而是建立在神自己的应许与献祭之上，因为挪亚献祭后神闻到馨香之气（8:20-21）。",
-        "en": "In 8:21 God acknowledges that the inclination of the human heart is evil from youth, but now this is the ground not for judgment but for promising never again to destroy (compare Genesis 6:5). God's grace rests not on humans becoming better but on his own promise, given after Noah's sacrifice (8:20-21)."
+        "zh": "这正是恩典的地方：洪水前，人心的恶是审判的理由（6:5）；洪水后，同样的事实却成为神忍耐的理由。神没有因为人变好了才应许，而是出于自己的怜悯。这为后来的救恩铺路。",
+        "en": "This is grace: before the flood human evil was the reason for judgment (6:5); after, the same fact becomes a reason for patience. God promises not because people improved but from his own mercy, preparing for later salvation."
       },
       "relatedVerses": [
-        20,
-        21,
-        22
+        21
       ],
       "tag": {
         "zh": "核心教导",
         "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "鸽子和橄榄叶有什么象征意义？",
+        "en": "What do the dove and olive leaf symbolize?"
+      },
+      "answer": {
+        "zh": "在叙事中，橄榄叶表示地上的植物重新生长，生命回来了。后来鸽子与橄榄枝成为和平的象征，但这是后来文化的发展。新约中圣灵如鸽子降下（马太福音 3:16），有人认为与此相呼应，但这属于联想而非经文明说。",
+        "en": "In the story, the olive leaf shows plants growing again: life has returned. The dove and olive branch later became symbols of peace, a later cultural development. The Spirit descending like a dove (Matthew 3:16) may echo this, but that is association rather than explicit teaching."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「馨香之气」是说神需要祭物的气味吗？",
+        "en": "Does the 'pleasing aroma' mean God needs the smell of sacrifices?"
+      },
+      "answer": {
+        "zh": "这是拟人化的表达，意思是神悦纳挪亚的敬拜。古代近东的洪水故事中，众神因为饥饿而争抢祭物，圣经刻意不同：神不需要人供养，而是以恩典回应人的感恩。",
+        "en": "This is anthropomorphic: God accepts Noah's worship. In some ancient Near Eastern flood stories the gods crowd hungrily around sacrifices; Genesis deliberately differs: God needs nothing, and responds to gratitude with grace."
+      },
+      "relatedVerses": [
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -91,53 +126,114 @@
         "en": "God Remembered Noah"
       },
       "note": {
-        "zh": "审判后的转折，神主动施恩。",
-        "en": "The turn after judgment: God acts in grace."
+        "zh": "神的记念就是行动，转折从这里开始。",
+        "en": "God's remembering is action; the turn begins here."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
       }
     },
     {
       "id": "h2",
       "verses": [
+        11
+      ],
+      "title": {
+        "zh": "橄榄叶",
+        "en": "The Olive Leaf"
+      },
+      "note": {
+        "zh": "小小的叶子带来大地复苏的消息。",
+        "en": "A small leaf brings news of the earth's renewal."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        20,
+        21
+      ],
+      "title": {
+        "zh": "筑坛与神的回应",
+        "en": "Altar and God's Response"
+      },
+      "note": {
+        "zh": "挪亚出方舟后的第一件事是敬拜，神以恩典回应。",
+        "en": "Noah's first act on leaving the ark is worship; God responds with grace."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         22
       ],
       "title": {
-        "zh": "四季不再停息",
-        "en": "Seasons Will Never Cease"
+        "zh": "四季永不停息",
+        "en": "Seasons Shall Not Cease"
       },
       "note": {
-        "zh": "神应许大地的节律稳定，这是一般恩典的基础。",
-        "en": "God promises the stability of earth's rhythms, a basis of common grace."
+        "zh": "神的应许保证了世界的规律，这是每天都看得见的信实。",
+        "en": "God's promise secures the world's rhythms, a faithfulness seen every day."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 4,
-      "word": "亚拉腊山",
+      "verse": 1,
+      "word": "记念",
       "note": {
-        "zh": "经文说的是亚拉腊「山脉」或地区，不一定指某一座山峰。",
-        "en": "The text speaks of the \"mountains\" of Ararat, a region, not necessarily one peak."
+        "zh": "希伯来文 zakar，指按照约定采取行动。",
+        "en": "Hebrew zakar, acting in keeping with a commitment."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "亚拉腊",
+      "note": {
+        "zh": "古代地区名，大约在今天土耳其东部一带。",
+        "en": "An ancient region, roughly eastern Turkey today."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "乌鸦",
+      "note": {
+        "zh": "吃腐肉的鸟，可以在外面存活，因此没有回来。",
+        "en": "A scavenger that could survive outside, so it did not return."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "坛",
+      "note": {
+        "zh": "圣经第一次提到「坛」，象征敬拜与感恩。",
+        "en": "The first mention of an altar, a sign of worship and thanksgiving."
       }
     },
     {
       "verse": 21,
       "word": "馨香之气",
       "note": {
-        "zh": "献祭中常用的说法，表示神悦纳。",
-        "en": "A common phrase for sacrifices, meaning God's acceptance."
+        "zh": "表示神悦纳敬拜，常用于后来的献祭条例。",
+        "en": "Signals God's acceptance of worship, common in later sacrificial laws."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "挪亚出方舟后做的第一件事是敬拜。可以想想：在脱离困境之后，我是否先回到神面前，向祂献上感谢？",
-    "en": "The first thing Noah does after leaving the ark is worship. After a difficulty passes, do I first return to God with thanks?"
+    "zh": "每天日出日落、四季更替，都是神信实的记号。在漫长等待之后，挪亚第一件事是敬拜。今天可以为一件平凡却可靠的事感恩，比如早晨的阳光或一餐饭。",
+    "en": "Every sunrise and season is a sign of God's faithfulness. After long waiting, Noah's first act was worship. Today we might give thanks for one ordinary but dependable thing, like morning light or a meal."
   }
 }

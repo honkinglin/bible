@@ -2,80 +2,118 @@
   "bookId": "genesis",
   "chapter": 5,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 5 章：亚当的后代与以诺",
-    "en": "Genesis 5: Adam's Line and Enoch"
+    "zh": "创世记 第 5 章：从亚当到挪亚的家谱",
+    "en": "Genesis 5: From Adam to Noah"
   },
   "subtitle": {
-    "zh": "从亚当到挪亚的家谱，神的形像代代相传，死亡也同样；以诺与神同行，被神取去。",
-    "en": "The genealogy from Adam to Noah: God's image passes down, and so does death; Enoch walks with God and is taken."
+    "zh": "以诺与 神同行， 神将他取去，他就不在世了。",
+    "en": "Enoch walked with God, and then he was no more, because God had taken him away."
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "这一章是「亚当的后代的书」。神造人的时候照着自己的样式造他，亚当也生了一个有自己形像样式的儿子塞特。接着每一代都用同一个格式记载：活了多少岁生子，之后又活多少年，「他就死了」。唯独以诺不同：他与神同行，神将他取去，他就不在世了。拉麦给儿子起名挪亚，盼望他能安慰人脱离地上的劳苦。章末，挪亚五百岁生了闪、含、雅弗。",
-    "en": "This is the book of the generations of Adam. God made man in his own likeness, and Adam fathers Seth in his own likeness and image. Each generation follows the same pattern: so many years before the son, so many after, \"and then he died.\" Enoch alone is different: he walked with God, and God took him. Lamech names his son Noah, hoping he will comfort them in the toil of the cursed ground. At the end, Noah at 500 fathers Shem, Ham, and Japheth."
+    "zh": "本章是从亚当到挪亚的家谱，共十代（1–32）。开头再次提到神照自己的样式造人、造男造女并赐福他们（1–2）。每一代都按「某人活到几岁生了谁，又活了多少年，生儿养女，共活了多少岁就死了」的格式记录，形成一种节奏，「就死了」不断重复，提醒第 3 章的后果。其中只有以诺例外：他与神同行，神将他取去（21–24）。最后提到拉麦给儿子起名挪亚，盼望他带来安慰（28–32）。",
+    "en": "This chapter traces ten generations from Adam to Noah (1–32). It opens by recalling that God made humans in his likeness, male and female, and blessed them (1–2). Each generation follows a pattern: someone lived so many years, fathered a son, lived more years with other children, and 'then he died'. The refrain recalls chapter 3. Enoch alone breaks the pattern: he walked with God and God took him (21–24). Lamech names his son Noah, hoping he will bring comfort (28–32)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么这些人活得这么长？",
-        "en": "Why do these people live so long?"
+        "zh": "古人真的能活到九百多岁吗？",
+        "en": "Did people really live over 900 years?"
       },
       "answer": {
-        "zh": "这一章记载的年龄有的接近一千岁（5:27 玛土撒拉九百六十九岁）。对此有多种理解：有人按字面理解，认为是早期人类的寿命；有人认为数字有象征意义，也有人比较古代近东文献中类似的长寿名单。经文没有解释，读者可以注意的是它反复强调的结论：「他就死了」，死亡是罪的后果（创世记 3:19）。",
-        "en": "Some ages approach a thousand years (5:27, Methuselah 969). Interpretations vary: some take them literally as early human lifespans, others see symbolic numbers, and some compare ancient Near Eastern lists of long-lived figures. The text does not explain; what it stresses is the refrain \"and then he died,\" death as the consequence of sin (Genesis 3:19)."
+        "zh": "基督徒有几种看法：有人按字面理解，认为洪水前的环境不同；有人认为数字有象征或尊荣的意义，古代近东的君王表（如苏美尔王表）也有极长的寿数；也有人认为可能有不同的计算方式。经文的重点是：死亡临到每一代，但神的应许没有中断。",
+        "en": "Christians hold several views: literal ages in a different pre-flood world; symbolic or honorific numbers (ancient Near Eastern king lists like the Sumerian King List also have enormous reigns); or different reckoning systems. The text's point: death reaches every generation, yet God's promise continues."
       },
       "relatedVerses": [
         5,
         27
       ],
       "tag": {
-        "zh": "常见疑问",
-        "en": "Common Question"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「以诺与神同行，神将他取去」是什么意思？",
-        "en": "What does \"Enoch walked with God, and God took him\" mean?"
+        "zh": "以诺「与神同行」是什么意思？他去了哪里？",
+        "en": "What does Enoch 'walking with God' mean, and where did he go?"
       },
       "answer": {
-        "zh": "在一连串「他就死了」之中，以诺是例外（5:24）。「与神同行」表示持久亲密的相交（5:22）。「神将他取去」的说法，希伯来书 11:5 理解为他没有经历死亡就被接去。经文没有交代细节，但它表明与神的同行比死亡更长久。",
-        "en": "Against a refrain of \"and then he died,\" Enoch is the exception (5:24). \"Walked with God\" suggests lasting intimate fellowship (5:22). Hebrews 11:5 understands \"God took him\" as being taken without experiencing death. The text gives no detail, but it shows that walking with God outlasts death."
+        "zh": "「与神同行」描写一种亲密、持续的关系。经文只说「神将他取去」，希伯来书 11:5 解释他「被接去，不至于见死」。具体去了哪里，经文没有细说。他的故事在一连串「就死了」中显得格外突出，表示死亡不是最终的结局。",
+        "en": "'Walking with God' describes an intimate, continuing relationship. The text says only that 'God took him'; Hebrews 11:5 explains he was taken 'so that he did not see death'. Where he went is not detailed. Amid the refrain 'and he died', his story stands out: death is not the final word."
       },
       "relatedVerses": [
         22,
+        23,
         24
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "为什么要记载这么长的家谱？",
-        "en": "Why such a long genealogy?"
+        "zh": "为什么圣经要记这么长的家谱？",
+        "en": "Why does the Bible record such long genealogies?"
       },
       "answer": {
-        "zh": "家谱把创造（5:1-2）与洪水连在一起，说明神的应许沿着一条线延续：从亚当到塞特，再到挪亚。它也提醒读者，创造时神的形像（5:1-3）并没有因堕落而完全消失，人仍然带着这形像繁衍。拉麦为挪亚起名时的盼望（5:29）则预备了下一个故事。",
-        "en": "The genealogy links creation (5:1-2) to the flood and shows God's purposes continuing along one line: Adam, Seth, Noah. It also reminds readers that the divine image (5:1-3) is not wiped out by the fall; people still bear it as they multiply. Lamech's hope at Noah's birth (5:29) prepares for the next story."
+        "zh": "家谱在古代有重要功能：连接历史、确认身份与传承。这里的家谱表明神的应许（3:15 女人的后裔）通过一代代传下去，最后通向挪亚，再到亚伯拉罕和以色列，新约更把耶稣的家谱追溯到亚当（路加福音 3:38）。",
+        "en": "Genealogies connected history and established identity and inheritance. This one shows God's promise (3:15, the woman's offspring) passing down generations to Noah, then Abraham and Israel; the New Testament traces Jesus' line back to Adam (Luke 3:38)."
       },
       "relatedVerses": [
         1,
         3,
+        32
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "3 节「形象样式和自己相似」有什么意义？",
+        "en": "What is the significance of 'in his own likeness' (v. 3)?"
+      },
+      "answer": {
+        "zh": "1 节说人照神的样式被造，3 节说塞特照亚当的样式而生。这暗示神的形象在人类中延续下去，虽然受到罪的影响，却没有被抹去（参创世记 9:6）。",
+        "en": "Verse 1 says humans were made in God's likeness; v. 3 says Seth was born in Adam's likeness. God's image continues in humanity, marred by sin but not erased (see Genesis 9:6)."
+      },
+      "relatedVerses": [
+        1,
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "29 节拉麦给挪亚起名有什么含义？",
+        "en": "What does Lamech's naming of Noah (v. 29) mean?"
+      },
+      "answer": {
+        "zh": "「挪亚」与「安慰、安息」发音相近。拉麦盼望这个儿子能在「耶和华咒诅的地」上带来安慰，回应第 3 章劳苦的后果。这为洪水故事和神与挪亚立约作了铺垫。",
+        "en": "'Noah' sounds like 'comfort' or 'rest'. Lamech hopes this son will bring relief from toil on 'the ground the LORD has cursed', echoing chapter 3. It prepares for the flood story and God's covenant with Noah."
+      },
+      "relatedVerses": [
         29
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     }
   ],
@@ -83,36 +121,76 @@
     {
       "id": "h1",
       "verses": [
-        24
+        1,
+        2
       ],
       "title": {
-        "zh": "与神同行",
-        "en": "Walking with God"
+        "zh": "照神的样式",
+        "en": "In God's Likeness"
       },
       "note": {
-        "zh": "在满篇的死亡记录中，以诺的同行成为一道亮光。",
-        "en": "Amid a page of death records, Enoch's walk shines like a light."
+        "zh": "家谱从重申人的尊严开始：男女都按神的样式被造，并蒙赐福。",
+        "en": "The genealogy opens by restating human dignity: male and female in God's likeness and blessed."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h2",
       "verses": [
+        5,
+        8
+      ],
+      "title": {
+        "zh": "就死了",
+        "en": "And He Died"
+      },
+      "note": {
+        "zh": "重复的「就死了」提醒罪的后果是真实的。",
+        "en": "The repeated 'and he died' reminds that sin's consequences are real."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22,
+        23,
+        24
+      ],
+      "title": {
+        "zh": "以诺与神同行",
+        "en": "Enoch Walked with God"
+      },
+      "note": {
+        "zh": "在死亡的节奏中，以诺的故事显出与神同行的生命和盼望。",
+        "en": "Amid the rhythm of death, Enoch's story shows life and hope with God."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         29
       ],
       "title": {
-        "zh": "挪亚：安慰",
-        "en": "Noah: Comfort"
+        "zh": "安慰的盼望",
+        "en": "A Hope for Comfort"
       },
       "note": {
-        "zh": "拉麦盼望这个儿子带来安慰，下一章就是挪亚的故事。",
-        "en": "Lamech hopes this son will bring comfort; the next chapter turns to Noah."
+        "zh": "挪亚的名字表达了人对安慰的渴望，为下一段救恩预备。",
+        "en": "Noah's name voices longing for comfort and prepares for the next act of rescue."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
       }
     }
@@ -120,23 +198,47 @@
   "verseNotes": [
     {
       "verse": 3,
-      "word": "形像样式",
+      "word": "塞特",
       "note": {
-        "zh": "与创世记 1:26 同样的用语，表明神的形像仍然通过后代传承。",
-        "en": "The same language as Genesis 1:26, showing the image of God carried on through descendants."
+        "zh": "意为「指定、代替」，代替被杀的亚伯，敬虔的线索由他延续。",
+        "en": "Means 'appointed', replacing Abel; the line of faith continues through him."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "以诺",
+      "note": {
+        "zh": "与第 4 章该隐的儿子以诺同名，但两人生命方向截然不同。",
+        "en": "Shares a name with Cain's son in chapter 4, yet their lives point in opposite directions."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "取去",
+      "note": {
+        "zh": "表示神亲自将他带走，没有经历一般的死亡。",
+        "en": "God himself took him; he did not experience ordinary death."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "玛土撒拉",
+      "note": {
+        "zh": "圣经记载最长寿的人，九百六十九岁。",
+        "en": "The longest-lived person recorded, 969 years."
       }
     },
     {
       "verse": 29,
       "word": "挪亚",
       "note": {
-        "zh": "名字与「安慰」的发音相近，反映拉麦的盼望。",
-        "en": "The name sounds like the Hebrew for \"comfort,\" reflecting Lamech's hope."
+        "zh": "名字与「安慰、安息」相关。",
+        "en": "The name relates to 'comfort, rest'."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "人生的长短有限，每个故事都以「他就死了」作结，但以诺的生命提醒我们，与神同行才是最重要的事。",
-    "en": "Life is finite and every story ends \"and then he died,\" but Enoch's life reminds us that walking with God matters most."
+    "zh": "我们的一生也会成为家谱里的一行。重要的不是活多久，而是像以诺一样与神同行。今天可以在日常的工作和家庭中，留一点时间与神相处，也想想我们要留给下一代什么。",
+    "en": "Our lives too will become a line in a genealogy. What matters is not length but, like Enoch, walking with God. Today we might set aside time with God amid work and family, and consider what we will pass on to the next generation."
   }
 }

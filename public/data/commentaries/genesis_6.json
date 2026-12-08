@@ -2,87 +2,145 @@
   "bookId": "genesis",
   "chapter": 6,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 6 章：世界败坏与挪亚造方舟",
-    "en": "Genesis 6: Corruption and Noah's Ark"
+    "zh": "创世记 第 6 章：人的败坏与挪亚造方舟",
+    "en": "Genesis 6: Human Corruption and Noah's Ark"
   },
   "subtitle": {
-    "zh": "人的罪恶满盈，神后悔造人，但挪亚在神眼前蒙恩，遵命造方舟。",
-    "en": "Human wickedness fills the earth and God grieves, but Noah finds favor and builds the ark as commanded."
+    "zh": "惟有挪亚在耶和华眼前蒙恩。",
+    "en": "Noah, however, found favor in the eyes of the LORD."
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "人在地上增多，神的儿子们看见人的女子美貌，就随意挑选为妻。耶和华说人的年日要到一百二十年。那时有伟人（拿非利人）在地上。耶和华见人的罪恶很大，终日所思想的尽都是恶，就后悔造人，心中忧伤，决定将人涂抹。惟有挪亚在耶和华眼前蒙恩。挪亚是义人，在当时的世代是完全人，与神同行。神见地上满了强暴，吩咐挪亚造一只方舟，说要与他立约，叫他和家人进入方舟。挪亚就这样行了，神怎样吩咐他，他就怎样行。",
-    "en": "As people multiply, the sons of God take as wives whomever they choose among the daughters of men, and the LORD says man's days will be 120 years. The Nephilim are on the earth. The LORD sees that every inclination of the human heart is only evil, regrets making man, and is grieved. He resolves to blot man out, but Noah finds favor. Noah is righteous and blameless in his generation, and walks with God. Seeing the earth full of violence, God tells Noah to build an ark and promises to establish his covenant with him and his family. Noah does everything precisely as God commanded."
+    "zh": "人在地上多起来，神的儿子们娶人的女子为妻，那时有伟人在地上（1–4）。耶和华见人终日所思想的尽都是恶，就后悔造人，心中忧伤，决定要除灭（5–7），惟有挪亚在耶和华眼前蒙恩（8）。挪亚是义人，与神同行，而地上满了强暴（9–13）。神吩咐挪亚用歌斐木造方舟，说明尺寸和结构（14–16），宣告要降洪水，却与挪亚立约，叫他带家人和各样活物进入方舟（17–21）。挪亚就照神所吩咐的行了（22）。",
+    "en": "People multiply; the sons of God take human wives; the Nephilim are on the earth (1–4). The LORD sees that every intention of the human heart is only evil, regrets making them, is grieved, and resolves to wipe them out (5–7), but Noah finds favor (8). Noah is righteous and walks with God while the earth is filled with violence (9–13). God tells Noah to build an ark of gopher wood with given dimensions (14–16), announces the flood, makes a covenant with Noah, and tells him to bring his family and the animals (17–21). Noah does all God commanded (22)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「神的儿子们」和「拿非利人」是谁？",
-        "en": "Who are the \"sons of God\" and the Nephilim?"
+        "zh": "「神的儿子们」和「人的女子」是谁？",
+        "en": "Who are the 'sons of God' and the 'daughters of men'?"
       },
       "answer": {
-        "zh": "6:2 的「神的儿子们」有几种主要解释：一是指塞特的后代（敬虔之人）；二是指天使性的存在（比较约伯记 1:6）；三是指古代的王和掌权者。「拿非利人」（6:4）一词的意思也有不同说法，民数记 13:33 再次提到。经文本身没有给出定论，读者可以留意这段的核心：罪恶和强暴在地上蔓延。",
-        "en": "The \"sons of God\" in 6:2 are taken in several main ways: descendants of Seth (the godly line); heavenly beings (compare Job 1:6); or ancient kings and rulers. The meaning of \"Nephilim\" (6:4) is also debated, and Numbers 13:33 mentions them again. The text gives no verdict; the passage's main point is the spread of wickedness and violence."
+        "zh": "主要有三种解释：一是指天使性的存在与人通婚（犹太传统中较早的读法，参犹大书 6–7 节）；二是指塞特敬虔的后代与该隐的后代通婚；三是指古代君王娶多妻、滥用权力。各种看法都有支持者，经文没有定论。重点是人的罪恶不断扩大。",
+        "en": "Three main views: angelic beings marrying humans (an early Jewish reading; cf. Jude 6–7); Seth's godly line intermarrying with Cain's; or ancient kings taking many wives and abusing power. Each has supporters and the text does not settle it. The point is the spread of human evil."
       },
       "relatedVerses": [
+        1,
         2,
         4
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "神为什么会「后悔」？",
-        "en": "Why does God \"regret\"?"
+        "zh": "神「后悔」造人，是说神犯了错吗？",
+        "en": "Does God 'regretting' making humans mean he made a mistake?"
       },
       "answer": {
-        "zh": "6:6 说耶和华后悔造人，心中忧伤。这是以人的语言描述神对罪的真实反应：不是漠不关心，而是伤心。许多神学家认为这不是说神原来不知道、犯了错，而是说神对人的败坏有真实的情感回应。紧接着的 6:8 显示，神的忧伤并没有使恩典消失。",
-        "en": "Genesis 6:6 says the LORD regretted making man and was grieved. This is human language for God's real response to sin: not indifference but sorrow. Many theologians hold it does not mean God did not know or made a mistake, but that he responds with genuine feeling to human corruption. Verse 8 shows his grief does not erase grace."
+        "zh": "这是用人的感情语言描写神（称为「拟人化」）。它表达的不是神计划失误，而是神对罪的真实痛心：「心中忧伤」。圣经也说神「不是人，必不后悔」（撒母耳记上 15:29）。两者并存，表明神既不改变，又不是冷漠的。",
+        "en": "This describes God in human emotional terms (anthropomorphism). It expresses not a failed plan but God's genuine grief over sin: 'grieved in his heart'. Scripture also says God 'is not a man, that he should change his mind' (1 Samuel 15:29). Together they show God is unchanging yet not indifferent."
       },
       "relatedVerses": [
-        5,
         6,
-        8
+        7
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "挪亚是「完全人」，是说他没有罪吗？",
-        "en": "Does Noah being \"blameless\" mean he was sinless?"
+        "zh": "神用洪水除灭人，是否太残酷？",
+        "en": "Is destroying people with a flood too harsh?"
       },
       "answer": {
-        "zh": "6:9 说挪亚是义人，在当时的世代是完全人，并与神同行。「完全」指的是忠诚、没有可指责之处，而不是毫无罪过；创世记 9:20-21 就记载了他后来的失败。更重要的是 6:8：挪亚「在耶和华眼前蒙恩」，这先于他的义，说明救恩来自神的恩典。",
-        "en": "Genesis 6:9 calls Noah righteous, blameless in his generation, walking with God. \"Blameless\" means faithful and above reproach, not sinless; Genesis 9:20-21 records his later failure. More important is 6:8: Noah \"found favor in the eyes of the LORD,\" which precedes his righteousness, showing that salvation comes from God's grace."
+        "zh": "这是许多读者真诚的挣扎。经文强调当时「地上满了强暴」，神的审判是对暴力与败坏的回应，而且神「心中忧伤」，不是以审判为乐。彼得后书 2:5 称挪亚是「传义道的」，暗示有悔改的机会。同时承认，这仍是一段沉重、令人不安的经文，信徒为此思考和挣扎是正常的。",
+        "en": "Many readers sincerely struggle here. The text stresses the earth was 'filled with violence'; the judgment answers violence and corruption, and God is grieved, not delighted. 2 Peter 2:5 calls Noah a 'preacher of righteousness', implying opportunity to repent. It remains a heavy, unsettling passage, and wrestling with it is normal."
       },
       "relatedVerses": [
-        8,
-        9,
-        22
+        5,
+        11,
+        12,
+        13
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "挪亚的方舟有多大？",
+        "en": "How big was Noah's ark?"
+      },
+      "answer": {
+        "zh": "长三百肘、宽五十肘、高三十肘。一肘约 45 厘米，所以方舟约长 135 米、宽 22 米、高 13 米。比例接近现代货船，适合在水上漂浮而非航行。",
+        "en": "Three hundred cubits long, fifty wide and thirty high. With a cubit about 45 cm, roughly 135 m long, 22 m wide and 13 m high, proportions similar to modern cargo vessels and suited to floating rather than sailing."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「伟人」（拿非利人）是什么？",
+        "en": "Who were the Nephilim ('giants')?"
+      },
+      "answer": {
+        "zh": "希伯来文 Nephilim 的含义有争议，可能与「倒下」有关。民数记 13:33 再次提到，形容身材高大的人。他们的身份与「神的儿子们」的解释相连，经文没有给出更多细节。",
+        "en": "The meaning of Hebrew Nephilim is debated, possibly related to 'fall'. Numbers 13:33 mentions them again as people of great stature. Their identity is tied to how one reads 'sons of God'; the text gives no more detail."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     }
   ],
   "keyHighlights": [
     {
       "id": "h1",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "神心中忧伤",
+        "en": "God's Grief"
+      },
+      "note": {
+        "zh": "神对罪的反应不是冷漠，而是痛心。",
+        "en": "God's response to sin is not indifference but grief."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
       "verses": [
         8
       ],
@@ -91,26 +149,27 @@
         "en": "But Noah Found Favor"
       },
       "note": {
-        "zh": "在满篇败坏的叙述中，这句「惟有」带来转折。",
-        "en": "In a chapter of corruption, this \"but\" brings the turn."
+        "zh": "在一片黑暗中，恩典仍然开路。挪亚蒙恩，是故事的转折。",
+        "en": "Amid darkness grace makes a way. Noah's favor is the story's turn."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
       }
     },
     {
-      "id": "h2",
+      "id": "h3",
       "verses": [
-        18
+        9,
+        11
       ],
       "title": {
-        "zh": "我却要与你立约",
-        "en": "I Will Establish My Covenant with You"
+        "zh": "义人与强暴的世界",
+        "en": "A Righteous Man in a Violent World"
       },
       "note": {
-        "zh": "这是圣经里第一次出现「立约」，成为后来诸约的开端。",
-        "en": "The first appearance of \"covenant\" in the Bible, the beginning of the covenants that follow."
+        "zh": "挪亚在败坏的世代中与神同行，显出不随波逐流的可能。",
+        "en": "Noah walks with God in a corrupt age, showing one need not follow the crowd."
       },
       "badge": {
         "zh": "核心教导",
@@ -118,52 +177,69 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
+        18,
         22
       ],
       "title": {
-        "zh": "怎样吩咐，就怎样行",
-        "en": "Did Everything as Commanded"
+        "zh": "立约与顺服",
+        "en": "Covenant and Obedience"
       },
       "note": {
-        "zh": "挪亚的顺服是信心的表现（希伯来书 11:7）。",
-        "en": "Noah's obedience expresses faith (Hebrews 11:7)."
+        "zh": "神先应许立约，挪亚以顺服回应。",
+        "en": "God first promises a covenant; Noah responds with obedience."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 5,
-      "word": "终日所思想的尽都是恶",
+      "verse": 3,
+      "word": "一百二十年",
       "note": {
-        "zh": "指人心的倾向全然偏向恶，说明问题出在内心。",
-        "en": "Describes the heart's inclination as wholly bent toward evil, locating the problem within."
+        "zh": "可能指人寿的上限，也可能指洪水前的宽限期，解释不一。",
+        "en": "Possibly a limit on lifespan or a grace period before the flood; readings differ."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "完全人",
+      "note": {
+        "zh": "指正直无可指摘，不是毫无罪过。",
+        "en": "Upright and blameless, not sinless."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "强暴",
+      "note": {
+        "zh": "希伯来文 hamas，指不公与暴力，是洪水审判的主因。",
+        "en": "Hebrew hamas, injustice and violence, the main reason for the flood."
       }
     },
     {
       "verse": 14,
       "word": "歌斐木",
       "note": {
-        "zh": "原文 gopher wood，这个木材的确切种类不能确定。",
-        "en": "Gopher wood: the exact type of wood is uncertain."
+        "zh": "只在此出现，确切树种不详。",
+        "en": "Appears only here; the exact tree is unknown."
       }
     },
     {
-      "verse": 15,
-      "word": "肘",
+      "verse": 18,
+      "word": "立约",
       "note": {
-        "zh": "古代长度单位，约四十五厘米上下，方舟长三百肘。",
-        "en": "An ancient unit of about 45 cm; the ark is 300 cubits long."
+        "zh": "圣经中第一次出现「约」字，神主动与人建立关系。",
+        "en": "The first use of 'covenant', God initiating a binding relationship."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "在一个败坏的环境里，挪亚没有随波逐流，而是与神同行并顺服。可以想想，你今天要在哪件事上「神怎么吩咐就怎么行」？",
-    "en": "In a corrupt environment Noah did not drift with the tide but walked with God and obeyed. Where will you do just what God has commanded today?"
+    "zh": "在随波逐流很容易的环境里，挪亚选择与神同行。我们不必等所有人都改变才行善。今天可以在一个具体的选择上，坚持做正直的事，即使没有人看见。",
+    "en": "Where going with the flow is easy, Noah chose to walk with God. We need not wait for everyone to change before doing good. Today we can hold to what is right in one concrete choice, even unseen."
   }
 }

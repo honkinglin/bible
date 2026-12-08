@@ -2,78 +2,119 @@
   "bookId": "genesis",
   "chapter": 7,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 7 章：洪水来临",
-    "en": "Genesis 7: The Flood Comes"
+    "zh": "创世记 第 7 章：洪水",
+    "en": "Genesis 7: The Flood"
   },
   "subtitle": {
-    "zh": "挪亚和家人及动物进入方舟，耶和华把他关在里面，洪水泛滥，地上有气息的都死了。",
-    "en": "Noah, his family, and the animals enter the ark, the LORD shuts him in, and the flood destroys all life on the dry land."
+    "zh": "凡有血肉进入方舟的，都是有公有母，正如 神所吩咐挪亚的。耶和华就把他关在方舟里头。",
+    "en": "Then the LORD shut him in."
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶和华吩咐挪亚带全家进入方舟，洁净的牲畜带七对，不洁净的带一对，飞鸟也带七对。七天后，大渊的泉源都裂开，天上的窗户也敞开，雨降在地上四十昼夜。挪亚和家人以及各样动物都按神的吩咐进入方舟，「耶和华把门关上」。水势浩大，把方舟从地上漂起，山岭都被淹没，凡地上有气息的活物都死了，只留下挪亚和与他在方舟里的。水势在地上共一百五十天。",
-    "en": "The LORD tells Noah to enter the ark with his whole family, taking seven pairs of clean animals, one pair of unclean, and seven pairs of birds. Seven days later the fountains of the great deep burst open and the windows of the heavens open, and rain falls for forty days and nights. Noah, his family, and the animals enter as God commanded, and \"the LORD shut him in.\" The waters surge and lift the ark, the mountains are covered, and everything with the breath of life on dry land dies. Only Noah and those with him in the ark remain. The waters prevail for 150 days."
+    "zh": "耶和华吩咐挪亚全家进入方舟，并带洁净的畜类七公七母、不洁净的一公一母，因为七天后要降雨四十昼夜（1–5）。挪亚六百岁那年，洪水来了，他和家人、动物照神的吩咐进入方舟，耶和华亲自把他关在方舟里（6–16）。大渊的泉源裂开，天上的窗户敞开，水势浩大，高山都被淹没（17–20）。地上有血肉的都死了，只留下挪亚和方舟里的（21–23）。水势浩大一百五十天（24）。",
+    "en": "The LORD tells Noah to enter the ark with his household and take seven pairs of clean animals and one pair of unclean, for in seven days rain will fall forty days and nights (1–5). In Noah's six hundredth year the flood comes; Noah, his family and the animals enter as commanded, and the LORD shuts him in (6–16). The fountains of the deep burst, the windows of heaven open, and the waters cover the high mountains (17–20). All flesh on land dies; only Noah and those with him remain (21–23). The waters prevail 150 days (24)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么说「耶和华把他关在方舟里」？",
-        "en": "Why does it say \"the LORD shut him in\"?"
+        "zh": "洪水是全球性的还是区域性的？",
+        "en": "Was the flood global or regional?"
       },
       "answer": {
-        "zh": "7:16 说挪亚与动物都进入方舟之后，耶和华把门关上。这不仅是一个细节：它表明挪亚的得救不是靠自己的力量，而是靠神的保护。方舟是神所设计的避难所，门的开关由神掌管。",
-        "en": "After Noah and the animals enter, the LORD shuts the door (7:16). More than a detail, it shows Noah's safety does not depend on his own strength but on God's protection. The ark is God's designed refuge, and the door is in his hands."
+        "zh": "基督徒有不同看法：有人认为是覆盖整个地球的洪水；有人认为是当时人所知世界（美索不达米亚一带）的大洪水，「天下」是从叙述者的视角说的；也有人强调这段叙事的神学意义胜于地质细节。古代近东也有洪水传说（如《吉尔伽美什史诗》），但圣经的叙述强调神的公义和怜悯，而非众神的任性。",
+        "en": "Christians differ: a worldwide flood; a vast regional flood covering the then-known world (Mesopotamia), 'under heaven' from the narrator's viewpoint; or emphasizing theology over geology. Ancient Near Eastern flood stories exist (e.g., the Epic of Gilgamesh), but Genesis stresses God's justice and mercy rather than divine caprice."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        23
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 6 章说每样两个，第 7 章说洁净的七公七母，矛盾吗？",
+        "en": "Chapter 6 says two of each, chapter 7 says seven pairs of clean animals; is that a contradiction?"
+      },
+      "answer": {
+        "zh": "6:19 是总体的原则（每类至少一公一母），7:2 补充了洁净动物需要更多，因为之后要献祭（8:20）并作食物。有些学者认为这反映了不同的资料来源，但这两处也可以读作概括与细节的关系。",
+        "en": "Genesis 6:19 gives the general principle (at least a pair of each kind); 7:2 adds more of the clean animals, needed for sacrifice (8:20) and food. Some scholars see different sources, but the two can be read as summary and detail."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「耶和华就把他关在方舟里头」有什么意义？",
+        "en": "What does 'the LORD shut him in' mean?"
+      },
+      "answer": {
+        "zh": "这个细节显示神亲自保护挪亚。门的开关不在挪亚手里，而在神手里。这也成为后来圣经中救恩的图画：在审判中，神亲自保守属他的人（参彼得前书 3:20）。",
+        "en": "This detail shows God personally protecting Noah. The door is in God's hand, not Noah's. It becomes a later image of salvation: in judgment God keeps his own (cf. 1 Peter 3:20)."
       },
       "relatedVerses": [
         16
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
-      "id": "q2",
+      "id": "q4",
       "question": {
-        "zh": "洁净的动物为什么多带几只？",
-        "en": "Why take more of the clean animals?"
+        "zh": "洪水中死去的人和动物怎么理解？",
+        "en": "How should we think about the people and animals who died?"
       },
       "answer": {
-        "zh": "神吩咐挪亚洁净的牲畜带七对，不洁净的带一对（7:2）。许多解经家认为，这与后来的献祭有关：洪水退去后挪亚献了燔祭（创世记 8:20），需要有额外的洁净动物。这也显示，洁净与不洁净的区分在摩西律法之前已经存在。",
-        "en": "God tells Noah to take seven pairs of clean animals and one pair of unclean (7:2). Many interpreters link this to the later sacrifice: Noah offers burnt offerings after the flood (Genesis 8:20), which requires extra clean animals. It also shows the clean/unclean distinction predates the law of Moses."
+        "zh": "这是一个沉重的问题。经文将洪水描写为对暴力和败坏的审判，同时也是一种「反创造」：水重新淹没大地，好像回到第 1 章的混沌。我们可以承认这段经文带来的不安，也看到神随后立约，承诺不再用洪水毁灭全地（9:11）。不应把现实中的天灾简单解释为对受害者的惩罚。",
+        "en": "A heavy question. The flood is portrayed as judgment on violence and corruption and as a kind of 'de-creation': waters again cover the earth as in chapter 1's chaos. We may acknowledge the unease it brings and note God's later covenant never again to destroy the earth by flood (9:11). Real natural disasters should not be explained simply as punishment on victims."
       },
       "relatedVerses": [
-        2
-      ],
-      "tag": {
-        "zh": "历史背景",
-        "en": "Background"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "洪水是全地的吗？",
-        "en": "Was the flood worldwide?"
-      },
-      "answer": {
-        "zh": "经文用了很强的措辞：「天下的高山都淹没了」（7:19），有气息的都死了（7:22）。基督徒对洪水的范围有不同看法：有人主张全球性洪水，有人认为是描述当时已知世界的区域性大洪水。读的时候可以先注意经文的神学重点：罪的审判与神对挪亚的保守。",
-        "en": "The language is strong: \"all the high mountains under all the heavens were covered\" (7:19) and everything with the breath of life died (7:22). Christians differ on its extent: some hold a global flood, others a catastrophic regional flood described from the perspective of the known world. A good first step is to notice the theological emphasis: judgment on sin and God's preservation of Noah."
-      },
-      "relatedVerses": [
-        19,
         21,
-        22
+        22,
+        23
       ],
       "tag": {
         "zh": "信仰疑问",
-        "en": "Faith Question"
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "日期细节（二月十七日等）有什么用？",
+        "en": "Why the precise dates (the seventeenth day of the second month, etc.)?"
+      },
+      "answer": {
+        "zh": "这些细节让叙事显得像一份记录，强调事件的真实性和挪亚生命的具体时间。7:11、8:4、8:13–14 的日期一起构成大约一年的洪水时间线。",
+        "en": "Such details give the account the feel of a record, stressing reality and fixing events within Noah's life. The dates in 7:11, 8:4 and 8:13–14 form a timeline of about a year."
+      },
+      "relatedVerses": [
+        6,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -81,60 +122,122 @@
     {
       "id": "h1",
       "verses": [
-        16
+        1
       ],
       "title": {
-        "zh": "耶和华把门关上",
-        "en": "The LORD Shut the Door"
+        "zh": "你和你的全家",
+        "en": "You and Your Household"
       },
       "note": {
-        "zh": "审判中的保护，神亲自关上方舟的门。",
-        "en": "Protection within judgment: God himself shuts the ark's door."
+        "zh": "神对挪亚的怜悯延及他的家人。",
+        "en": "God's mercy to Noah extends to his family."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h2",
       "verses": [
-        5
+        5,
+        9
       ],
       "title": {
-        "zh": "挪亚都照着行",
-        "en": "Noah Did All the LORD Commanded"
+        "zh": "照神所吩咐的行",
+        "en": "As God Commanded"
       },
       "note": {
-        "zh": "挪亚的顺服在本章反复出现（7:5, 7:9, 7:16）。",
-        "en": "Noah's obedience is repeated in this chapter (7:5, 7:9, 7:16)."
+        "zh": "挪亚的顺服在叙事中反复出现，是他信心的表现。",
+        "en": "Noah's obedience recurs in the account, the expression of his faith."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "大渊与天窗",
+        "en": "The Deep and the Windows of Heaven"
+      },
+      "note": {
+        "zh": "洪水的描写像是回到创造之前的混沌，强调审判的严重。",
+        "en": "The flood resembles a return to pre-creation chaos, underscoring judgment's gravity."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "耶和华把他关在里头",
+        "en": "The LORD Shut Him In"
+      },
+      "note": {
+        "zh": "安全不靠挪亚自己，而是神亲自保护。",
+        "en": "Safety rests not on Noah but on God's own protection."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 11,
-      "word": "大渊的泉源",
+      "verse": 2,
+      "word": "洁净的畜类",
       "note": {
-        "zh": "古人想象大地下有水，创造时水被分开（创世记 1:6-7），这里像是创造的逆转。",
-        "en": "The ancients pictured waters beneath the earth; the waters separated at creation (Genesis 1:6-7) now surge back, like creation undone."
+        "zh": "可以用于献祭和食用的动物，摩西律法后来有详细规定（利未记 11 章）。",
+        "en": "Animals fit for sacrifice and food, later detailed in the law (Leviticus 11)."
       }
     },
     {
-      "verse": 24,
-      "word": "一百五十天",
+      "verse": 4,
+      "word": "四十昼夜",
       "note": {
-        "zh": "水势强盛的时间，与 8:3 水退的一百五十天对应。",
-        "en": "The period of the waters' strength, matching the 150 days of receding in 8:3."
+        "zh": "四十在圣经中常表示试验或转变的时期。",
+        "en": "Forty often marks a period of testing or transition in Scripture."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "大渊的泉源",
+      "note": {
+        "zh": "指地底的水，与第 1 章的「渊」相呼应。",
+        "en": "Waters beneath the earth, echoing 'the deep' of chapter 1."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "十五肘",
+      "note": {
+        "zh": "约七米，描写水势之高。",
+        "en": "About seven meters, depicting the height of the waters."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "只留下",
+      "note": {
+        "zh": "挪亚一家成为人类新的开始。",
+        "en": "Noah's family becomes humanity's new beginning."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "在审判中，神仍保守信靠祂的人。可以想想：我在生活的风浪中，是否信靠神所预备的避难所？",
-    "en": "Even in judgment God preserves those who trust him. In life's storms, am I trusting the refuge God has provided?"
+    "zh": "在混乱与不确定之中，挪亚的安全来自神亲手关上的门。若你正经历生命中的「洪水」，不必假装没事，可以把恐惧带到神面前，也向身边可信的人求助。",
+    "en": "Amid chaos and uncertainty, Noah's safety came from the door God himself shut. If you are going through a 'flood' in life, you need not pretend all is well; bring your fears to God and seek help from trusted people."
   }
 }

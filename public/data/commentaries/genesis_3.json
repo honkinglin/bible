@@ -2,122 +2,119 @@
   "bookId": "genesis",
   "chapter": 3,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 3 章：蛇的试探、堕落与逐出伊甸园",
-    "en": "Genesis 3: The Serpent, the Fall, and Expulsion from Eden"
+    "zh": "创世记 第 3 章：堕落与应许",
+    "en": "Genesis 3: The Fall and the Promise"
   },
   "subtitle": {
-    "zh": "蛇引诱女人，人违背神的命令，罪进入世界；神宣告后果，同时留下仍将得胜的应许，并为人穿上皮衣。",
-    "en": "The serpent tempts the woman, the man and woman disobey, sin enters the world; God pronounces consequences, gives a promise of eventual victory, and clothes them in skins."
+    "zh": "耶和华 神呼唤那人，对他说：「你在哪里？」",
+    "en": "Where are you?"
   },
-  "readingTime": "10 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "蛇比田野一切的活物更狡猾，它问女人：「神岂是真说，不许你们吃园中所有树上的果子吗？」女人回答时在神的话上加了「也不可摸」，蛇便说：「你们不一定死。」女人见那树的果子好作食物，也悦人的眼目，又可喜爱，能使人有智慧，就摘下来吃了，也给了丈夫。他们的眼睛开了，知道自己赤身露体，就用无花果树的叶子为自己编裙子。听见神的声音，他们躲了起来。神呼唤：「你在哪里？」人把责任推给女人，女人推给蛇。神对蛇宣告咒诅，并说：「女人的后裔要伤你的头，你要伤他的脚跟。」神对女人说生产的痛苦，对亚当说地要因他的缘故受咒诅，他要汗流满面才得糊口，终必归于尘土。亚当给妻子起名叫夏娃，因为她是众生之母。神用皮子作衣服给他们穿，把他们赶出伊甸园，并安设基路伯和发火焰的剑，把守通往生命树的道路。",
-    "en": "The serpent, more crafty than any beast of the field, asks the woman, \"Did God really say, 'You must not eat from any tree in the garden?'\" She answers, adding \"or touch it,\" and the serpent says, \"You will not surely die.\" The woman sees that the tree is good for food, pleasing to the eyes, and desirable for wisdom, and she eats, giving some to her husband. Their eyes are opened, they know they are naked, and they sew fig leaves together. Hearing the LORD God walking in the garden, they hide. God calls, \"Where are you?\" The man blames the woman, and the woman the serpent. God pronounces a curse on the serpent and says, \"He will crush your head, and you will strike his heel.\" He tells the woman of pain in childbirth, and tells Adam the ground is cursed because of him, that he will toil by the sweat of his brow and return to dust. Adam names his wife Eve, mother of all the living. God makes garments of skin for them, banishes them from Eden, and stations cherubim and a flaming sword to guard the way to the tree of life."
+    "zh": "蛇引诱女人怀疑神的话：「神岂是真说……？」「你们不一定死」（1–5）。女人看果子好作食物、悦人眼目、能使人有智慧，就吃了，也给丈夫吃（6）。二人眼睛明亮，发现赤身，用无花果树叶编裙子，并躲藏起来（7–8）。神呼唤：「你在哪里？」人互相推诿（9–13）。神宣告对蛇、女人、男人的后果，其中包含女人的后裔要伤蛇的头的应许（14–19）。神用皮子为他们做衣服，并把他们赶出伊甸园，以免他们吃生命树的果子永远活着（20–24）。",
+    "en": "The serpent leads the woman to doubt God's word: 'Did God really say…?' 'You will not surely die' (1–5). Seeing the fruit good for food, pleasing and desirable for wisdom, she eats and gives to her husband (6). Their eyes open; they sew fig leaves and hide (7–8). God calls 'Where are you?' and they shift blame (9–13). God pronounces consequences for serpent, woman and man, including the promise that the woman's offspring will crush the serpent's head (14–19). He clothes them with skins and sends them from Eden, lest they eat from the tree of life and live forever (20–24)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "蛇是谁？为什么它能说话？",
-        "en": "Who is the serpent, and why can it speak?"
+        "zh": "蛇是谁？蛇真的会说话吗？",
+        "en": "Who is the serpent? Did a snake really talk?"
       },
       "answer": {
-        "zh": "创世记 3:1 只说蛇是耶和华神所造的活物中最狡猾的，没有明说它背后是谁。后来的圣经传统常把它与撒但联系起来（如启示录 12:9）。有些解经家认为这里更重要的是蛇所代表的对神话语的质疑。蛇会说话这一点，经文没有加以解释，读者可以注意的是蛇的话如何一步步扭曲神的命令。",
-        "en": "Genesis 3:1 only says the serpent was more crafty than any beast the LORD God had made, without naming who is behind it. Later biblical tradition often connects it with Satan (e.g., Revelation 12:9). Some interpreters emphasize what the serpent represents: doubt about God's word. The text does not explain why it speaks; what matters is how its words step by step twist God's command."
+        "zh": "创世记本身只说蛇是「狡猾」的受造物。后来的圣经把它与撒但联系起来（启示录 12:9 称「古蛇」）。对于这段是字面叙事还是带象征的叙事，基督徒有不同理解，但都同意它讲述了真实的事：人背离神，罪进入世界。",
+        "en": "Genesis only calls the serpent a 'crafty' creature. Later Scripture links it to Satan (Revelation 12:9, 'that ancient serpent'). Christians differ on whether the account is literal or uses symbolism, but agree it tells a real truth: humanity turned from God and sin entered the world."
       },
       "relatedVerses": [
         1,
-        4,
-        5
+        14
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "蛇的试探是怎样一步步进行的？",
-        "en": "How does the serpent's temptation unfold?"
+        "zh": "这段经文是不是说罪是女人的错？",
+        "en": "Does this passage blame women for sin?"
       },
       "answer": {
-        "zh": "蛇先问「神岂是真说」，把神的命令说得比实际更严苛（3:1）。女人回应时，神的话被稍微改动，加上了「也不可摸」（3:3）。然后蛇直接否定神的话：「你们不一定死」，并暗示神是在隐藏好处：吃了就像神一样（3:4-5）。女人最后以自己的眼目判断，而不是以神的话为准（3:6）。这展示了试探如何从怀疑神的话和神的善意，走向自己做主。",
-        "en": "The serpent first asks, \"Did God really say...?\" making God's command sound harsher than it was (3:1). In her reply the woman slightly alters God's words, adding \"or touch it\" (3:3). The serpent then flatly denies God's word, \"You will not surely die,\" and implies God is withholding something good: you will be like God (3:4-5). The woman finally judges by what she sees rather than by what God said (3:6). Temptation moves from doubting God's word and goodness to self-rule."
+        "zh": "不是。经文说她丈夫「和她在一起」（6 节），神也首先追问男人（9 节），后来新约多次把罪归咎于亚当（罗马书 5:12）。历史上把这段用来贬低女性，是对经文的误用。两人都选择了不信靠神，也都在推卸责任。",
+        "en": "No. The text says her husband was 'with her' (v. 6), God questions the man first (v. 9), and the New Testament attributes sin to Adam (Romans 5:12). Using this passage to demean women misuses it. Both chose not to trust God and both shifted blame."
       },
       "relatedVerses": [
-        1,
-        3,
-        4,
-        5,
-        6
+        6,
+        9,
+        12,
+        13
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「女人的后裔要伤你的头」是什么意思？",
-        "en": "What does \"he will crush your head\" mean?"
+        "zh": "16 节「你丈夫必管辖你」是神的命令吗？",
+        "en": "Is 'he will rule over you' (v. 16) God's command?"
       },
       "answer": {
-        "zh": "神对蛇说，要使它与女人彼此为仇，女人的后裔要伤蛇的头，蛇要伤他的脚跟（3:15）。字面上这是人与蛇之间的敌对，但许多基督教传统把这节经文看为福音的第一个暗示，即女人的后裔最终要胜过恶者，并在争战中受伤；教会历史上称之为「原始福音」。犹太传统和部分现代学者对这一解释有不同的理解，认为它主要描述人类与邪恶之间的持续争战。",
-        "en": "God tells the serpent he will put enmity between it and the woman, and her offspring will crush its head while it strikes his heel (3:15). Literally this is enmity between humans and snakes, but many Christian traditions see here the first hint of the gospel, that the woman's offspring will ultimately defeat the evil one while being wounded, a reading called the \"protoevangelium.\" Jewish tradition and some modern scholars understand it differently, as describing the ongoing conflict between humanity and evil."
-      },
-      "relatedVerses": [
-        14,
-        15
-      ],
-      "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "「你必恋慕你丈夫，你丈夫必管辖你」是神的命令吗？",
-        "en": "Is \"your desire will be for your husband, and he will rule over you\" a command?"
-      },
-      "answer": {
-        "zh": "这句话在 3:16 出现在对罪的后果的宣告之中，描述的是罪使关系扭曲后的现状，而不是对理想关系的规定。这与创世记 2:23-25 里的和谐形成对比。对「恋慕」一词的理解有不同意见，例如创世记 4:7 使用了相近的表达。读的时候可以注意，这是神对堕落后果的说明，不应当被当作为支配他人提供理由。",
-        "en": "This statement appears in 3:16 within the pronouncement of consequences, describing relationships distorted by sin rather than prescribing the ideal. It contrasts with the harmony of Genesis 2:23-25. How to understand \"desire\" is debated; Genesis 4:7 uses a similar expression. It is best read as God describing a consequence of the fall, not as a justification for domination."
+        "zh": "多数解经者认为这是对罪所带来的扭曲的描述，而不是神对婚姻的理想或命令：原本平等的伙伴关系（第 2 章）变成了争夺和支配。它绝不能被用来为控制、暴力或虐待辩护。若你在婚姻或关系中遭受暴力或控制，请优先保护自己的安全，并联络当地的求助热线或可信任的人。",
+        "en": "Most interpreters see this as describing the distortion sin brings, not God's ideal or command: the equal partnership of chapter 2 becomes struggle and domination. It must never justify control, violence or abuse. If you face violence or control in a marriage or relationship, prioritize your safety and contact a local helpline or someone you trust."
       },
       "relatedVerses": [
         16
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "15 节为什么被称为「第一个福音」？",
+        "en": "Why is v. 15 called the 'first gospel'?"
+      },
+      "answer": {
+        "zh": "神对蛇说，女人的后裔要伤它的头，它要伤他的脚跟。基督教传统常把这看作对基督战胜邪恶的最早预告，称为「原始福音」。在犹太传统中，它也被理解为人与邪恶之间的长期斗争。无论哪种，在审判的话语中，神已经说出盼望。",
+        "en": "God tells the serpent that the woman's offspring will crush its head while it strikes his heel. Christian tradition often sees this as the first hint of Christ's victory over evil, the 'protoevangelium'. Jewish tradition also reads it as humanity's long struggle with evil. Either way, God speaks hope within judgment."
+      },
+      "relatedVerses": [
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "为什么神为他们造皮子作衣服？",
-        "en": "Why does God make garments of skin for them?"
+        "zh": "人吃了果子并没有立刻死，神说的「必定死」是什么意思？",
+        "en": "They did not die immediately; what did 'you will surely die' mean?"
       },
       "answer": {
-        "zh": "亚当和夏娃自己用无花果叶编裙子（3:7），但耶和华神却为他们造皮子作衣服给他们穿（3:21）。这显示神在审判之中仍然关怀他们。有些解经家认为这暗示了动物的死亡来遮盖他们的羞耻，也有人看出这是神对人的恩慈，经文本身没有解释。同时人仍被逐出园子（3:23-24），审判和恩慈在同一章里并存。",
-        "en": "Adam and Eve make their own fig-leaf coverings (3:7), but the LORD God makes garments of skin and clothes them (3:21). It shows God's care even in judgment. Some interpreters see an implied animal death to cover their shame, others simply God's kindness; the text does not explain. They are still banished (3:23-24), so judgment and grace sit side by side."
+        "zh": "解释有：他们从此走向肉身死亡（19 节「你必归于尘土」）；与神的关系立刻断裂，这是更深的死亡；也有人注意到神的怜悯推迟了审判。新约把罪与死连在一起（罗马书 6:23），同时宣告在基督里有生命。",
+        "en": "Readings: they became mortal (v. 19, 'to dust you shall return'); relationship with God broke at once, a deeper death; and God's mercy delayed judgment. The New Testament links sin and death (Romans 6:23) and proclaims life in Christ."
       },
       "relatedVerses": [
-        7,
-        21,
-        23,
-        24
+        3,
+        4,
+        19,
+        22
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -125,37 +122,40 @@
     {
       "id": "h1",
       "verses": [
-        1
+        1,
+        4,
+        5
       ],
       "title": {
-        "zh": "「神岂是真说」",
-        "en": "\"Did God Really Say?\""
+        "zh": "怀疑神的话",
+        "en": "Doubting God's Word"
       },
       "note": {
-        "zh": "试探从质疑神的话开始，这个手法在圣经里反复出现（比较马太福音 4:1-11）。",
-        "en": "Temptation begins by questioning God's word, a pattern that recurs in Scripture (compare Matthew 4:1-11)."
+        "zh": "试探从扭曲神的话开始，让人以为神在隐瞒好东西。",
+        "en": "Temptation begins by twisting God's word, implying he withholds good things."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h2",
       "verses": [
+        8,
         9
       ],
       "title": {
-        "zh": "「你在哪里？」",
-        "en": "\"Where Are You?\""
+        "zh": "你在哪里？",
+        "en": "Where Are You?"
       },
       "note": {
-        "zh": "犯罪之后，神仍然主动寻找人，问他在哪里。",
-        "en": "After the sin, God still takes the initiative to seek the man, asking where he is."
+        "zh": "神不是不知道人在哪里，而是寻找、呼唤。这是恩典的开始。",
+        "en": "God knows where they are; he seeks and calls. Grace begins here."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     },
     {
@@ -164,16 +164,34 @@
         15
       ],
       "title": {
-        "zh": "女人的后裔与蛇",
-        "en": "The Woman's Offspring and the Serpent"
+        "zh": "女人的后裔",
+        "en": "The Woman's Offspring"
       },
       "note": {
-        "zh": "在审判之中，神留下了盼望：恶者终要被击败。",
-        "en": "Within the judgment God leaves hope: the evil one will finally be defeated."
+        "zh": "在审判之中，神给了盼望的应许。",
+        "en": "Within judgment God gives a promise of hope."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21
+      ],
+      "title": {
+        "zh": "皮子做的衣服",
+        "en": "Garments of Skin"
+      },
+      "note": {
+        "zh": "神亲自为犯罪的人遮盖羞耻，显出他的照顾没有停止。",
+        "en": "God himself covers their shame; his care does not stop."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
@@ -182,37 +200,45 @@
       "verse": 1,
       "word": "狡猾",
       "note": {
-        "zh": "希伯来文 arum，与第 2 章 25 节「赤身」(arom) 读音相近，经文似乎有意玩文字游戏。",
-        "en": "Hebrew arum is close to arom, \"naked,\" in 2:25, apparently a deliberate wordplay."
+        "zh": "希伯来文 arum，与 2:25「赤身」arummim 发音相近，是文字游戏。",
+        "en": "Hebrew arum, echoing arummim ('naked') in 2:25, a wordplay."
       }
     },
     {
-      "verse": 15,
-      "word": "后裔",
+      "verse": 6,
+      "word": "好作食物",
       "note": {
-        "zh": "原文是单数的「种子」，可以指整体的后代，也可以指其中一位，所以不同解释并存。",
-        "en": "The Hebrew \"seed\" is singular and can mean descendants collectively or a single one, which is why interpretations differ."
+        "zh": "三重吸引：身体的、视觉的、骄傲的，与约翰一书 2:16 相呼应。",
+        "en": "A threefold appeal: bodily, visual and pride, echoed in 1 John 2:16."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "无花果树叶",
+      "note": {
+        "zh": "人自己设法遮盖羞耻，却不足够。",
+        "en": "Human attempts to cover shame, which prove inadequate."
       }
     },
     {
       "verse": 20,
       "word": "夏娃",
       "note": {
-        "zh": "名字与「生命、活着」相关，经文说她是「众生之母」，即使在审判之后，人类仍有未来。",
-        "en": "The name is related to \"life,\" and she is called \"mother of all the living,\" signaling a future for humanity even after judgment."
+        "zh": "名字与「生命」相关，在死亡的宣告后起名，带着盼望。",
+        "en": "The name relates to 'life', given after the word of death, carrying hope."
       }
     },
     {
       "verse": 24,
       "word": "基路伯",
       "note": {
-        "zh": "守卫圣地的天使性受造物，后来也出现在会幕的幔子和施恩座上。",
-        "en": "Angelic guardians of holy space, later depicted on the tabernacle curtains and the mercy seat."
+        "zh": "守卫神圣之处的天使性存在，后来也出现在约柜上。",
+        "en": "Angelic guardians of holy space, later depicted on the ark."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "试探往往从对神话语的一个小小怀疑开始。罪发生后，人想要躲避和推卸，但神仍然呼唤「你在哪里」。可以诚实地回到神面前，而不是躲在无花果叶后面。",
-    "en": "Temptation often begins with a small doubt about God's word. After sin, we hide and shift blame, yet God still calls, \"Where are you?\" We can return honestly rather than hiding behind fig leaves."
+    "zh": "罪常常从「神不是真的为我好」这个怀疑开始。当我们犯错时，神的第一句话不是控诉，而是「你在哪里？」不必躲藏，可以诚实地回到神面前。若你在关系中正经历控制或暴力，请寻求可信任的人与专业帮助。",
+    "en": "Sin often starts with the suspicion that God is not really for us. When we fail, God's first word is not accusation but 'Where are you?' We need not hide but may return honestly. If you are experiencing control or violence in a relationship, seek trusted people and professional help."
   }
 }
