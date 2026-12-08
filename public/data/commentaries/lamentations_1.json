@@ -1,0 +1,257 @@
+{
+  "bookId": "lamentations",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "耶利米哀歌 第 1 章：孤坐的城",
+    "en": "Lamentations 1: The City Sits Alone"
+  },
+  "subtitle": {
+    "zh": "先前满有人民的城， 现在何竟独坐！",
+    "en": "How lonely lies the city, once so full of people!"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "耶路撒冷陷落之后，诗人哀叹这座曾经满有人民的城如今独坐，像寡妇一样（1）。她夜间痛哭，没有一个安慰她的，朋友都成了仇敌（2）。锡安的路径无人来守圣节（4），她的孩童被掳（5），外邦人进入圣所（10）。耶路撒冷自己开口：「你们一切过路的人哪，这事你们不介意吗？」（12）她承认自己犯罪，神是公义的（18），却不断呼求：「求你观看」「没有安慰我的」（9、11、20–21），章末求神对仇敌施行报应（22）。",
+    "en": "After Jerusalem's fall the poet laments that the once populous city sits alone like a widow (1). She weeps at night with no one to comfort her, friends turned enemies (2). Zion's roads mourn for lack of festival-goers (4), her children are taken captive (5), and foreigners enter the sanctuary (10). Jerusalem herself cries: 'Is this nothing to you, all you who pass by?' (12). She admits sin and that the LORD is righteous (18) yet keeps pleading 'look' and 'no one to comfort me' (9, 11, 20–21), ending with a plea that God deal with her enemies (22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "《耶利米哀歌》是什么性质的书？",
+        "en": "What kind of book is Lamentations?"
+      },
+      "answer": {
+        "zh": "这是五首哀歌，在耶路撒冷于主前 586 年被毁之后写成。传统归于耶利米（凭记忆，需核对；历代志下 35:25 提到耶利米为约西亚作哀歌），书本身没有署名。第 1、2、4 章是字母诗（每节依希伯来字母顺序开头），第 3 章三倍字母诗，第 5 章有 22 节却不依字母。这种形式给无序的悲伤一个框架。",
+        "en": "Five laments composed after Jerusalem's destruction in 586 BC. Tradition ascribes them to Jeremiah (from memory; to be checked; 2 Chronicles 35:25 mentions Jeremiah's lament for Josiah), though the book is unsigned. Chapters 1, 2 and 4 are acrostics (each verse begins with successive Hebrew letters), chapter 3 a triple acrostic, and chapter 5 has 22 verses without the pattern. The form gives disordered grief a frame."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么锡安被称为「寡妇」？",
+        "en": "Why is Zion called a 'widow'?"
+      },
+      "answer": {
+        "zh": "1 节用「寡妇」「进贡的」描写曾经尊贵的城如今失去保护与地位。这是对城市的拟人化，不是对寡妇或女性的评价。圣经其他地方明确要求关怀寡妇（出埃及记 22:22、耶利米书 49:11）。读者应将这个比喻读为失去的痛，而不是对寡妇的轻视。",
+        "en": "Verse 1 uses 'widow' and 'forced laborer' to depict a once-honored city that lost protection and status, personifying the city, not judging widows or women. Scripture elsewhere insists on care for widows (Exodus 22:22; Jeremiah 49:11). Read the metaphor as loss, not contempt for widows."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "8–10 节「赤露」「污秽」是什么意思？",
+        "en": "What do 'nakedness' and 'uncleanness' mean in vv. 8–10?"
+      },
+      "answer": {
+        "zh": "这几节借妇女被羞辱的形象描写城邑被攻破、被掠夺：她被「赤露」，敌人夺取她的美物。这样的描写令人不安，因为它借用了对女性的羞辱与性暴力意象。读者需明白，这是诗人的比喻，不是对受害女性的责备，更不是为任何性羞辱或暴力辩护。有过类似经历的人，不应被这段经文再次伤害。",
+        "en": "These verses borrow the image of a shamed woman to depict a city breached and plundered: she is 'exposed' and enemies seize her treasures. It is disturbing, since it borrows imagery of humiliation and sexual violence against women. It is the poet's figure, not blame of female victims, and no defense of sexual shaming or violence. Survivors of similar harm should not be hurt again by this text."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "诗人为何说神使她受苦，又承认神是公义的？",
+        "en": "Why does the poet say God caused the suffering and also that he is righteous?"
+      },
+      "answer": {
+        "zh": "5、12–15、17 节把苦难归于耶和华的忿怒，18 节却说「耶和华是公义的，是因我违背他的命令」。这是先知传统的神学：灾难与背约有关。但全书也留出哀号的空间：诗人没有停在解释，而是向神呼求「求你观看」。读者不应借此对任何个人的苦难作「你有罪所以受苦」的推论。",
+        "en": "Verses 5, 12–15 and 17 attribute the suffering to the LORD's wrath, while verse 18 says 'the LORD is righteous, for I rebelled'. It is prophetic theology linking disaster with covenant breach. Yet the book makes space to cry out: the poet does not stop at explanation but pleads 'look'. It must not support inferring 'you suffer because you sinned' about any individual's pain."
+      },
+      "relatedVerses": [
+        5,
+        12,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "21–22 节求神报应仇敌可以这样祷告吗？",
+        "en": "Can we pray as in vv. 21–22, asking God to repay enemies?"
+      },
+      "answer": {
+        "zh": "这是被压迫者向神喊冤的诗，把正义的要求交给神，而不是自己动手。圣经容许人向神说出愤怒，但这类话不能被用来为个人的报复或群体暴力辩护。新约也呼召爱仇敌（马太福音 5:44）。读者可以把这个祷告视为诚实的愤怒，也让它引向对公义与怜悯的盼望。",
+        "en": "This is an oppressed people's cry for justice, handing the demand to God instead of acting themselves. Scripture permits voicing anger to God, but such words must not justify personal revenge or group violence, and the New Testament calls for love of enemies (Matthew 5:44). Read it as honest anger leading toward hope for justice and mercy."
+      },
+      "relatedVerses": [
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "孤坐与痛哭",
+        "en": "Alone and Weeping"
+      },
+      "note": {
+        "zh": "城独坐如寡妇，夜间痛哭，无人安慰。悲伤从孤独写起。",
+        "en": "The city sits alone like a widow, weeping at night with no comforter. The grief begins with loneliness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "失去的荣耀",
+        "en": "Lost Glory"
+      },
+      "note": {
+        "zh": "圣节无人来、孩童被掳、首领像失去草场的鹿。往日的乐境成为回忆。",
+        "en": "No festival-goers, children captured, leaders like deer without pasture. Former joys become memory."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "你们过路的人哪",
+        "en": "All You Who Pass By"
+      },
+      "note": {
+        "zh": "耶路撒冷向路人发问：这事你们不介意吗？悲伤需要被看见。",
+        "en": "Jerusalem asks passersby: is this nothing to you? Grief needs to be seen."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "title": {
+        "zh": "承认与呼求",
+        "en": "Confession and Plea"
+      },
+      "note": {
+        "zh": "诗人承认神是公义的，仍然不断呼求观看与安慰。",
+        "en": "The poet admits God is righteous yet keeps pleading for him to look and comfort."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "何竟",
+      "note": {
+        "zh": "全书希伯来文书名 Eichah 即「何竟」，是哀歌开头的叹词。",
+        "en": "Eichah, 'How!', is the Hebrew title, the lament's opening cry."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "没有一个安慰她",
+      "note": {
+        "zh": "这个短语在 1:9、16、17、21 重复，是本章的主调。",
+        "en": "The phrase recurs in 1:9, 16, 17, 21, the chapter's refrain."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "污秽在衣襟上",
+      "note": {
+        "zh": "比喻罪的痕迹，也与羞辱形象相连。诗人没有对受害者的评价。",
+        "en": "A figure for the stain of sin tied to shame imagery; no judgment on victims is meant."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "这事你们不介意吗",
+      "note": {
+        "zh": "是向旁观者的呼求，要求他们看见苦难。",
+        "en": "A plea to bystanders to see the suffering."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "公义",
+      "note": {
+        "zh": "tsaddiq，承认神的审判是正当的，但并没有结束哀号。",
+        "en": "Tsaddiq: acknowledging God's judgment as just, though the lament does not end."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "悲伤需要被看见。如果你身边有人经历失落，不要急着解释「为什么」，先停下来看一看。你自己的悲伤，也可以像这首诗一样，对神说：「求你观看。」",
+    "en": "Grief needs to be seen. If someone near you suffers loss, do not rush to explain 'why'; stop and look. Your own grief too may say to God, as this poem does, 'look and see'."
+  }
+}

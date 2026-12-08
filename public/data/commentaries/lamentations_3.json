@@ -1,0 +1,284 @@
+{
+  "bookId": "lamentations",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "耶利米哀歌 第 3 章：每早晨都是新的",
+    "en": "Lamentations 3: New Every Morning"
+  },
+  "subtitle": {
+    "zh": "我们不致消灭， 是出于耶和华诸般的慈爱； 是因他的怜悯不致断绝。",
+    "en": "Because of the loving devotion of the LORD we are not consumed, for His mercies never fail."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "这是全书的中心。诗人以「我」为说话者，描写神使他行在黑暗中，如熊如狮埋伏、箭射入肺腑（1–18），到「我在耶和华那里毫无指望」（18）。转折来自一个回忆：「我想起这事，心里就有指望」（21）。他说我们不致消灭，是因神的慈爱与怜悯，每早晨都是新的，神的诚实极其广大（22–23）。他劝人安静等候（25–27），神不甘心使人受苦（33）。他呼吁考察己行、归向神（40），并从深牢中求告，得到「不要惧怕」的回应（55–57）。",
+    "en": "This is the book's center. The poet, speaking as 'I', describes God leading him in darkness, ambushing like a bear and lion, shooting arrows into his heart (1–18), to 'my hope in the LORD is gone' (18). The turn comes with a memory: 'this I call to mind, and therefore I have hope' (21). We are not consumed because of God's loving devotion and compassion, new every morning; his faithfulness is great (22–23). He urges quiet waiting (25–27); God does not willingly afflict (33). He calls to examine our ways and return (40) and, from the deep pit, cries out and hears 'do not fear' (55–57)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "22–23 节为何是旧约最著名的经文之一？",
+        "en": "Why are vv. 22–23 among the Old Testament's best-known?"
+      },
+      "answer": {
+        "zh": "这两节在最黑暗的描写之后出现：诗人没有否认痛苦，却回想起神的慈爱与诚实。「每早晨都是新的」成为许多诗歌与祷告的主题（后世赞美诗「你的信实何广大」据此写成，凭记忆，需核对）。要点是：盼望不是情绪好转，而是在痛苦中仍然想起神的性情。",
+        "en": "They come after the darkest description: the poet does not deny pain but recalls God's loving devotion and faithfulness. 'New every morning' inspired many hymns and prayers (the hymn 'Great Is Thy Faithfulness' draws on it; from memory; to be checked). Hope is not improved mood but remembering God's character in pain."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "1–18 节与 22–33 节为什么看起来互相矛盾？",
+        "en": "Why do vv. 1–18 and 22–33 seem to contradict each other?"
+      },
+      "answer": {
+        "zh": "前半说神像仇敌攻击他，后半说神的慈爱不尽、不甘心使人受苦。这两种声音并存，是哀歌的特点：诚实说出感受，也承认神的性情。这对读者的意义是：信心与痛苦的感觉可以同时存在，不必为其中一个而否认另一个。",
+        "en": "The first half has God attacking like an enemy; the second says his love is inexhaustible and he does not willingly afflict. The two voices coexist, a mark of lament: honest feeling alongside confession of God's character. Faith and the feeling of pain can coexist without denying either."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        18,
+        22,
+        31,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "27–30 节「负轭」「由人打腮颊」是教人忍受虐待吗？",
+        "en": "Do vv. 27–30, 'bear the yoke' and 'offer his cheek to the smiter', teach enduring abuse?"
+      },
+      "answer": {
+        "zh": "不是。这几节在哀歌的处境里，劝受苦者安静等候神，而不是鼓励人留在被虐待的处境里。圣经其他地方明确谴责压迫与暴力（34–36 节也说神看不上人在讼事上颠倒是非）。受到虐待或暴力的人，应寻求安全、向可靠的人求助，必要时联系专业与法律支持。这一段不是在要求任何人忍受伤害。",
+        "en": "No. Within the lament, these verses urge the sufferer to wait quietly on God, not to stay in abuse. Scripture elsewhere condemns oppression and violence (verses 34–36 say God disapproves of denying justice). Those facing abuse or violence should seek safety, help from trusted people, and where needed professional and legal support. This passage does not ask anyone to endure harm."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        34,
+        35,
+        36
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "39 节「活人因自己的罪受罚，为何发怨言呢？」是在禁止抱怨吗？",
+        "en": "Does v. 39 forbid complaint?"
+      },
+      "answer": {
+        "zh": "这节不能脱离上下文：整卷书与这一章本身就充满了怨言与呼求。39 节更像诗人对群体的自省，要他们看到自己的责任（40 节「当深深考察自己的行为」）。它不是对受苦者的指责，也不是否定哀号。读者不应用它对受苦的人说「你不该抱怨」。",
+        "en": "The verse must be read in context: the whole book and this chapter are full of complaint and cry. Verse 39 is more like the poet's call to the community to see its responsibility (verse 40, 'examine our ways'). It is no reproach of sufferers nor denial of lament, and must not be used to tell the suffering 'you should not complain'."
+      },
+      "relatedVerses": [
+        39,
+        40,
+        41
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "18 节「毫无指望」时，诗人的状态应该怎样理解？",
+        "en": "How should the poet's state of hopelessness in v. 18 be understood?"
+      },
+      "answer": {
+        "zh": "这是诗人最低点的诚实表达：「我的力量衰败，我在耶和华那里毫无指望！」圣经保留这样的话，说明绝望的感觉也能被带到神面前。若你或身边的人有长期的绝望感或轻生的念头，请尽快联系家人、朋友、医生或当地的危机热线。你并不孤单。",
+        "en": "This is the poet's lowest, most honest expression: 'my strength has perished, and so has my hope from the LORD'. Scripture preserves it, showing despair can be brought to God. If you or someone near you has lasting hopelessness or thoughts of suicide, please contact family, friends, a doctor or a local crisis line quickly. You are not alone."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "神的手如仇敌",
+        "en": "God's Hand as Enemy"
+      },
+      "note": {
+        "zh": "诗人以几个比喻描写苦难：黑暗、围墙、熊与狮、箭靶。",
+        "en": "The poet describes suffering through images: darkness, walls, bear and lion, target."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "毫无指望",
+        "en": "No Hope"
+      },
+      "note": {
+        "zh": "诗人说出他最低的感受，力量衰败，对神也失去指望。",
+        "en": "The poet voices his lowest feeling: strength gone, hope in God gone."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "想起这事",
+        "en": "This I Call to Mind"
+      },
+      "note": {
+        "zh": "转折来自回忆：神的慈爱不致断绝，诚实极其广大，每早晨都是新的。",
+        "en": "The turn comes from memory: God's love never ends and his faithfulness is great, new every morning."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        31,
+        32,
+        33,
+        40,
+        41,
+        55,
+        56,
+        57
+      ],
+      "title": {
+        "zh": "深牢中的求告",
+        "en": "Calling from the Pit"
+      },
+      "note": {
+        "zh": "神不甘心使人受苦；诗人从深牢求告，得到「不要惧怕」。",
+        "en": "God does not willingly afflict; from the pit the poet calls and hears 'do not fear'."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "困苦的人",
+      "note": {
+        "zh": "「我」可能是诗人个人，也可能是整个群体的代表。",
+        "en": "'I' may be the poet or a representative of the community."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "慈爱",
+      "note": {
+        "zh": "hesed，约中的忠诚。是对神性情的核心描述。",
+        "en": "Hesed, covenant loyalty, a core description of God's character."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "诚实",
+      "note": {
+        "zh": "emunah，信实。「每早晨都是新的」强调神的信实持续不断。",
+        "en": "Emunah, faithfulness; 'new every morning' stresses its continual renewal."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "不甘心",
+      "note": {
+        "zh": "原文是「不是从心里」，意思是苦难不是神的喜好。",
+        "en": "Literally 'not from his heart': affliction is not God's delight."
+      }
+    },
+    {
+      "verse": 57,
+      "word": "不要惧怕",
+      "note": {
+        "zh": "是对祷告的回应，与以赛亚书 41:10 的安慰语一致。",
+        "en": "A response to prayer, like the comfort of Isaiah 41:10."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "最深的黑暗里，仍可以「想起」一件事。你可以试着写下：在我最困难的日子里，有哪些神曾经的信实？回想不会消除痛苦，却能在痛苦里给出一点光。",
+    "en": "Even in deepest darkness one can 'call to mind' one thing. Try writing down: in my hardest days, what faithfulness of God do I remember? Remembering does not remove pain but gives a little light within it."
+  }
+}

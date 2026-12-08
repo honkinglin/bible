@@ -1,0 +1,252 @@
+{
+  "bookId": "lamentations",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "耶利米哀歌 第 4 章：黄金失光",
+    "en": "Lamentations 4: The Gold Has Lost Its Luster"
+  },
+  "subtitle": {
+    "zh": "黄金何其失光！ 纯金何其变色！",
+    "en": "How the gold has become tarnished, the pure gold has become dull!"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "诗人以对比写围城后的惨状：纯金变色，锡安宝贵的众子如同窑匠所做的瓦瓶（1–2）。母亲因饥饿对孩子残忍（3–4），素来吃美食的人躺卧粪堆（5）。耶路撒冷的罪孽比所多玛更大，所多玛转眼被倾覆（6）。贵胄本来比雪纯净，如今面貌比煤炭更黑（7–8）。慈心的妇人亲手煮儿女（10）。责任归于先知与祭司的罪恶（13–16）。章末向以东说话，预告苦杯也会传到他们，而锡安的罪孽刑罚受足了（21–22）。",
+    "en": "The poet contrasts the siege's aftermath: pure gold dulled, Zion's precious sons counted as potters' jars (1–2). Mothers grown cruel from hunger (3–4); those raised in luxury lie on ash heaps (5). Jerusalem's guilt exceeds Sodom's, which was overthrown in a moment (6). Nobles once purer than snow are blacker than soot (7–8). Compassionate women cook their own children (10). Blame falls on the sins of prophets and priests (13–16). The chapter ends addressing Edom: the cup will pass to them, while Zion's punishment is complete (21–22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "3 节说母亲「残忍，像旷野的鸵鸟」，是在责备母亲吗？",
+        "en": "Does v. 3 blame mothers by calling them cruel like ostriches?"
+      },
+      "answer": {
+        "zh": "这节描写的是饥荒让母亲无力哺养孩子的惨况，诗人借鸵鸟（被认为遗弃其蛋，约伯记 39:14–16）作比较，是为了表达灾难的可怕，而不是责备母亲。饥荒中无法养育孩子的母亲是受害者。读者不应用这节去评断任何母亲。",
+        "en": "This describes famine leaving mothers unable to feed their children; the poet compares the ostrich (thought to abandon its eggs; Job 39:14–16) to express the disaster's horror, not to blame mothers. Mothers unable to feed children in famine are victims. It must not be used to judge any mother."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "10 节煮自己儿女是什么意思？",
+        "en": "What does v. 10 about cooking their own children mean?"
+      },
+      "answer": {
+        "zh": "这是围城饥荒中最令人震惊的画面（参申命记 28:53–57、列王纪下 6:28–29，凭记忆，需核对），诗人不加修饰地记下。经文不是为这种行为辩护，也不是责备那些在极端处境下的人，而是展示灾难的深度。读者应带着沉重与同情读它。",
+        "en": "This is the siege famine's most shocking picture (compare Deuteronomy 28:53–57; 2 Kings 6:28–29; from memory; to be checked), recorded plainly. It does not defend the act nor blame those in extremity but shows the disaster's depth. Read it with weight and compassion."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "6 节为什么说罪孽比所多玛更大？",
+        "en": "Why is Jerusalem's guilt said to be greater than Sodom's in v. 6?"
+      },
+      "answer": {
+        "zh": "所多玛转眼被毁，没有人动手；耶路撒冷却经历了漫长的围城与痛苦。这是一个比较而不是为所多玛辩护，说明灾难的痛苦可能延续更久。读者不必就此判断两座城的道德高低，重点是描写苦难的漫长。",
+        "en": "Sodom was overthrown in a moment without human hands, while Jerusalem endured long siege and suffering. It is a comparison, not a defense of Sodom, noting suffering's longer duration. Readers need not rank the cities morally; the point is suffering's length."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "13–16 节为什么说先知与祭司「流义人的血」？",
+        "en": "Why do vv. 13–16 say the prophets and priests 'shed the blood of the righteous'?"
+      },
+      "answer": {
+        "zh": "13 节指他们在城中的罪恶，包括不义的杀害，也包括以假话导致城邑败亡。他们的结局是被人躲避，被视为不洁（14–15 节）。这与耶利米书 23、26 章的控诉一致：宗教领袖的责任更重。",
+        "en": "Verse 13 points to their crimes, including unjust killing and leading the city to ruin with falsehood. They end shunned as unclean (14–15). It agrees with Jeremiah 23 and 26: religious leaders bear greater responsibility."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "21–22 节为什么对以东说话？",
+        "en": "Why does vv. 21–22 address Edom?"
+      },
+      "answer": {
+        "zh": "以东在耶路撒冷陷落时幸灾乐祸、协助敌人（诗篇 137:7，俄巴底亚书，凭记忆，需核对）。诗人说「苦杯也必传到你那里」，同时对锡安说「你罪孽的刑罚受足了，耶和华必不使你再被掳去」。这是书里第一次出现明确的安慰，也是 5 章向神求复新的铺垫。这些话是对古代国家的判语，不能用于对待任何现代族群。",
+        "en": "Edom gloated and aided the enemy at Jerusalem's fall (Psalm 137:7; Obadiah; from memory; to be checked). The poet says 'the cup will pass to you' and tells Zion 'your punishment is complete; he will not exile you again'. It is the book's first clear comfort, preparing chapter 5's plea for renewal. These are verdicts on an ancient state, not usable against any modern people."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "黄金变色",
+        "en": "Gold Dulled"
+      },
+      "note": {
+        "zh": "从精金到瓦瓶，从华服到粪堆。强烈的对比使失落更深。",
+        "en": "From fine gold to clay jars, from fine clothes to ash heaps. Sharp contrast deepens the loss."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "饥荒的惨状",
+        "en": "Famine's Horror"
+      },
+      "note": {
+        "zh": "贵胄变黑，饿死不如被刀杀，慈心的妇人煮儿女。极端的灾难。",
+        "en": "Nobles turn black, starving is worse than the sword, compassionate women cook their children. Extreme disaster."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "领袖的责任",
+        "en": "The Leaders' Responsibility"
+      },
+      "note": {
+        "zh": "先知与祭司的罪恶，使他们被视为不洁，被人躲开。",
+        "en": "The prophets' and priests' sins make them shunned as unclean."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        21,
+        22
+      ],
+      "title": {
+        "zh": "刑罚受足",
+        "en": "Punishment Complete"
+      },
+      "note": {
+        "zh": "对锡安说刑罚受足，不再被掳；对以东说苦杯也必传到。",
+        "en": "To Zion: punishment complete, no more exile; to Edom: the cup will come."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "失光",
+      "note": {
+        "zh": "「黄金」比喻锡安的尊贵，也可指圣殿的金饰。",
+        "en": "'Gold' images Zion's honor and perhaps the temple's gold."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "瓦瓶",
+      "note": {
+        "zh": "从贵重的金子变为普通的瓦器，是价值被贬低的比喻。",
+        "en": "From precious gold to common pottery, a figure of lost value."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "所多玛",
+      "note": {
+        "zh": "对照创世记 19 章。用作灾难的原型。",
+        "en": "Compare Genesis 19; used as the archetype of ruin."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "耶和华的受膏者",
+      "note": {
+        "zh": "可能指西底家王，被俘于坑中（耶利米书 39 章）。",
+        "en": "Probably King Zedekiah, captured in a pit (Jeremiah 39)."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "受足",
+      "note": {
+        "zh": "原文有「完成」之意，指刑罚的期限已满。",
+        "en": "The Hebrew means 'completed': the term of punishment is full."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "繁华与荣耀并不永远，苦难也不永远。读这一章时，我们或许不必给出解释，只需承认：有些痛苦是真实的，需要同情的陪伴。同时，也别忘了最后那句话：「刑罚受足了。」",
+    "en": "Splendor does not last, and neither does suffering. Reading this chapter we need not give explanations, only admit that some pain is real and needs compassionate company. And remember the last line: 'your punishment is complete'."
+  }
+}
