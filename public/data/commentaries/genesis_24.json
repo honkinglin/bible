@@ -2,8 +2,8 @@
   "bookId": "genesis",
   "chapter": 24,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
@@ -11,75 +11,109 @@
     "en": "Genesis 24: A Wife for Isaac"
   },
   "subtitle": {
-    "zh": "亚伯拉罕的仆人往美索不达米亚，在井旁祷告，遇见利百加，她愿意跟随他去嫁给以撒。",
-    "en": "Abraham's servant travels to Mesopotamia, prays at the well, meets Rebekah, and she agrees to go and marry Isaac."
+    "zh": "至于我，耶和华在路上引领我，直走到我主人的兄弟家里。",
+    "en": "As for me, the LORD has led me on the journey to the house of my master’s relatives."
   },
-  "readingTime": "11 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "亚伯拉罕年纪老迈，让管家起誓，不可为以撒在迦南女子中娶妻，要到他的本地本族去娶，也不可带以撒回那里。仆人带着十匹骆驼出发，到了城外井旁祷告：「若我对哪一个女子说『请你拿水瓶来给我喝』，她说『请喝，我也给你的骆驼喝』，愿那就是你为以撒所预定的。」话还没说完，利百加就出来了，她正是这样做的。仆人敬拜耶和华，到了她家，述说一切，拉班和彼土利说这事出于耶和华。第二天，利百加被问到是否愿去，她说「我去」。以撒在田间默想，看见骆驼来了，就娶利百加为妻，安慰了丧母之后的心。",
-    "en": "Abraham, old, makes his chief servant swear not to take a wife for Isaac from the Canaanites but from his own country and kindred, and not to take Isaac back there. The servant sets out with ten camels and prays at the well: may the girl who says 'Drink, and I will water your camels too' be the one appointed for Isaac. Before he finishes, Rebekah comes and does exactly this. He worships the LORD, tells her family everything, and Laban and Bethuel say, 'This is from the LORD.' Next day Rebekah is asked if she will go and says, 'I will go.' Isaac, meditating in the field, sees the camels, takes Rebekah as his wife, and is comforted after his mother's death."
+    "zh": "年老的亚伯拉罕差派老仆人回到本族，为以撒娶妻，不可娶迦南女子，也不可带以撒回去（1–9）。仆人到了拿鹤的城，在井旁祷告求一个记号：愿意给他和骆驼喝水的女子（10–14）。利百加正好来打水，殷勤地给他和骆驼喝水，仆人就俯伏敬拜，称颂神的慈爱诚实（15–27）。仆人向拉班家述说经过，家人说「这事乃出于耶和华」（28–51）。家人问利百加的意愿，她说「我去」（52–61）。以撒在田间默想时遇见利百加，娶她为妻，并且爱她，得了安慰（62–67）。",
+    "en": "Aged Abraham sends his servant back to his kin for a wife for Isaac, not a Canaanite, and not to take Isaac back there (1–9). At Nahor's city the servant prays by a well for a sign: a woman who will offer water to him and his camels (10–14). Rebekah comes and generously waters him and the camels; the servant bows and praises God's steadfast love and faithfulness (15–27). He recounts everything to Laban's household, who say, 'This is from the LORD' (28–51). Asked her wishes, Rebekah says, 'I will go' (52–61). Isaac, meditating in the field, meets Rebekah, marries her and loves her, and is comforted (62–67)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "仆人的祷告是在「求兆头」吗？",
-        "en": "Is the servant's prayer 'asking for a sign'?"
+        "zh": "仆人求记号的做法值得效法吗？",
+        "en": "Should we imitate the servant's request for a sign?"
       },
       "answer": {
-        "zh": "仆人定下的标准是：女子主动给他和骆驼喝水（24:14）。给十匹骆驼打水是辛苦的事，这个标准实际是在看品格。他的祷告是向亚伯拉罕的神求施慈爱（24:12），并非随意测试。经文把这件事看作神的引领（24:27）。",
-        "en": "The servant's criterion is a girl who offers water to him and his camels (24:14). Drawing water for ten camels is laborious, so the test really looks at character. His prayer asks the God of Abraham for kindness (24:12), not a casual gimmick. The text regards the result as God's guidance (24:27)."
+        "zh": "仆人的祷告值得学习的是他在每一步都依靠神，而且他求的记号也测试了女子的品格（愿意为陌生人和十匹骆驼打水是很大的劳力）。但圣经没有把求记号定为寻求神旨意的固定方法。基督徒通常结合祷告、圣经原则、智慧与他人的建议来做决定。",
+        "en": "What is worth learning is the servant's dependence on God at every step, and his sign also tested character (watering a stranger's ten camels is hard labor). But Scripture does not make sign-seeking the standard way to discern God's will. Christians usually combine prayer, biblical principles, wisdom and counsel."
       },
       "relatedVerses": [
         12,
-        14,
-        27
+        13,
+        14
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "利百加有什么值得注意的品格？",
-        "en": "What is notable about Rebekah?"
+        "zh": "利百加有选择权吗？",
+        "en": "Did Rebekah have a choice?"
       },
       "answer": {
-        "zh": "她主动、殷勤，快快为陌生人和骆驼打水（24:18-20），被问到是否愿意去，她立即回答「我去」（24:58）。她的决定出于自愿，也显出她对这件事的信心。",
-        "en": "She is initiative-taking and generous, hurrying to draw water for a stranger and his camels (24:18-20). Asked whether she will go, she answers at once, 'I will go' (24:58). Her decision is voluntary and shows confidence in the matter."
+        "zh": "在包办婚姻普遍的时代，经文特别记载家人问她：「你和这人同去吗？」她回答「我去」（58 节）。这显示她的同意被重视。她的决定也呼应亚伯拉罕当年离开本地的信心。",
+        "en": "In an age of arranged marriages, the text notes that her family asked, 'Will you go with this man?' and she answered, 'I will go' (v. 58). Her consent mattered. Her decision echoes Abraham's faith in leaving his homeland."
       },
       "relatedVerses": [
-        18,
-        19,
-        20,
+        57,
         58
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "亚伯拉罕为什么不要以撒娶迦南女子？",
-        "en": "Why does Abraham not want Isaac to marry a Canaanite?"
+        "zh": "为什么不让以撒娶迦南女子？",
+        "en": "Why not let Isaac marry a Canaanite?"
       },
       "answer": {
-        "zh": "亚伯拉罕要儿子的妻子来自他的亲族，而不是迦南人（24:3-4），这是为保存对神的信仰和约的延续。他也不许以撒回原居地（24:6），因为神的应许在迦南地。",
-        "en": "Abraham wants a wife from his own kindred rather than the Canaanites (24:3-4) to preserve faith in God and the covenant line. He forbids Isaac to return to the old homeland (24:6), since God's promise is tied to Canaan."
+        "zh": "重点是信仰与约的延续，而不是种族优越：亚伯拉罕担心迦南的宗教习俗影响约的家庭。这段经文不能被用来支持种族隔离或反对跨族婚姻；圣经中也有许多外族人加入神的子民，如喇合、路得。",
+        "en": "The concern is faith and the covenant's continuity, not racial superiority: Abraham feared Canaanite religious practices would affect the covenant family. This passage cannot support racial segregation or oppose interethnic marriage; Scripture includes many foreigners joining God's people, such as Rahab and Ruth."
       },
       "relatedVerses": [
         3,
-        4,
-        6,
-        7
+        4
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Background"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「放在我大腿底下」起誓是什么意思？",
+        "en": "What does 'put your hand under my thigh' mean?"
+      },
+      "answer": {
+        "zh": "这是古代一种郑重的起誓方式，可能与生殖、后裔有关，表示这誓言关系到家族的未来（凭记忆，需核对）。47:29 雅各也要约瑟这样起誓。",
+        "en": "An ancient solemn oath gesture, possibly linked to procreation and offspring, signaling the oath concerns the family's future (from memory, to be checked). Jacob asks Joseph for the same oath in 47:29."
+      },
+      "relatedVerses": [
+        2,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "本章「慈爱诚实」有什么重要？",
+        "en": "Why is 'steadfast love and faithfulness' important here?"
+      },
+      "answer": {
+        "zh": "希伯来文 hesed 与 emet，是描述神守约之爱的重要词组（参出埃及记 34:6）。仆人在故事中两次称颂神的慈爱诚实，整个故事被呈现为神在平凡事件中的引导。",
+        "en": "Hebrew hesed and emet, a key pair describing God's covenant love (cf. Exodus 34:6). The servant praises it twice, presenting the whole story as God's guidance in ordinary events."
+      },
+      "relatedVerses": [
+        12,
+        27
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     }
   ],
@@ -90,12 +124,12 @@
         12
       ],
       "title": {
-        "zh": "耶和华我主人亚伯拉罕的神",
-        "en": "O LORD, God of My Master Abraham"
+        "zh": "仆人的祷告",
+        "en": "The Servant's Prayer"
       },
       "note": {
-        "zh": "仆人以祷告开始他的任务。",
-        "en": "The servant begins his mission with prayer."
+        "zh": "在重要的任务前，仆人先求神施恩。",
+        "en": "Before an important task, the servant first asks for God's kindness."
       },
       "badge": {
         "zh": "核心教导",
@@ -105,19 +139,20 @@
     {
       "id": "h2",
       "verses": [
-        27
+        19,
+        20
       ],
       "title": {
-        "zh": "耶和华一路引导我",
-        "en": "The LORD Led Me on the Way"
+        "zh": "殷勤的利百加",
+        "en": "Generous Rebekah"
       },
       "note": {
-        "zh": "仆人认出神的引领与慈爱。",
-        "en": "The servant recognizes God's leading and kindness."
+        "zh": "利百加主动为陌生人和骆驼打水，显出慷慨的品格。",
+        "en": "Rebekah volunteers to water a stranger's camels, showing generosity."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
@@ -126,39 +161,81 @@
         58
       ],
       "title": {
-        "zh": "「我去」",
-        "en": "\"I Will Go\""
+        "zh": "我去",
+        "en": "I Will Go"
       },
       "note": {
-        "zh": "利百加的回应。",
-        "en": "Rebekah's response."
+        "zh": "利百加的同意被尊重，她以信心踏上未知的路。",
+        "en": "Rebekah's consent is honored; she steps into the unknown in faith."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        67
+      ],
+      "title": {
+        "zh": "以撒得了安慰",
+        "en": "Isaac Was Comforted"
+      },
+      "note": {
+        "zh": "失去母亲后，以撒在爱中得到安慰。",
+        "en": "After losing his mother, Isaac finds comfort in love."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 2,
-      "word": "放在我大腿底下",
+      "word": "老仆人",
       "note": {
-        "zh": "古代起誓的一种方式，表示郑重。",
-        "en": "An ancient oath gesture indicating solemnity."
+        "zh": "可能就是 15:2 的以利以谢，经文没有说明。",
+        "en": "Possibly Eliezer of 15:2, though the text does not say."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "米所波大米",
+      "note": {
+        "zh": "意为「两河之间的亚兰」。",
+        "en": "Means 'Aram of the two rivers'."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "金环",
+      "note": {
+        "zh": "鼻环，是古代常见的饰物与聘礼。",
+        "en": "A nose ring, a common ornament and gift."
+      }
+    },
+    {
+      "verse": 53,
+      "word": "财物",
+      "note": {
+        "zh": "聘礼，显示主人家的诚意与富足。",
+        "en": "Bride gifts, showing the family's sincerity and wealth."
       }
     },
     {
       "verse": 63,
       "word": "默想",
       "note": {
-        "zh": "原文词义有些不确定，常见翻译是默想或散步，显示以撒的内心生活。",
-        "en": "The Hebrew word is uncertain; commonly 'meditate' or 'walk,' hinting at Isaac's inner life."
+        "zh": "希伯来文意思不太确定，也可能是「散步」。",
+        "en": "The Hebrew is uncertain; it may mean 'walk'."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "重要的人生决定可以先祷告，再采取行动。留意神在日常的预备，也别忘记感谢。",
-    "en": "For important life decisions, pray first, then act. Notice God's provision in daily events and remember to give thanks."
+    "zh": "神常在平凡的日常中引导我们：一次祷告、一次打水、一个愿意的回应。今天可以在要做的决定上先祷告，同时留意身边人的品格，也学习尊重别人的选择。",
+    "en": "God often guides in ordinary moments: a prayer, drawing water, a willing answer. Today we can pray first about a decision, notice character in those around us, and learn to respect others' choices."
   }
 }

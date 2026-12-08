@@ -2,80 +2,117 @@
   "bookId": "genesis",
   "chapter": 25,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 25 章：亚伯拉罕之死与雅各夺长子名分",
-    "en": "Genesis 25: Abraham's Death and Jacob Takes the Birthright"
+    "zh": "创世记 第 25 章：亚伯拉罕去世与以扫卖长子名分",
+    "en": "Genesis 25: Abraham's Death and Esau Sells His Birthright"
   },
   "subtitle": {
-    "zh": "亚伯拉罕寿终，以实玛利的后代；以撒与利百加生下以扫和雅各，雅各用红汤换了长子名分。",
-    "en": "Abraham dies; Ishmael's descendants listed; Isaac and Rebekah have Esau and Jacob, and Jacob buys the birthright for stew."
+    "zh": "这就是以扫轻看了他长子的名分。",
+    "en": "Thus Esau despised his birthright."
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "亚伯拉罕又娶了基土拉，生了几个儿子，他把一切所有的都给了以撒，又在生前把礼物分给妾的儿子，打发他们往东方去。亚伯拉罕活了一百七十五岁，寿高年迈而终，以撒和以实玛利把他葬在麦比拉洞。随后记载以实玛利的后代和他的寿数。以撒为不生育的利百加祈求，耶和华应允，她怀了双胎，神对她说：「两国在你腹内，……大的要服事小的。」先出来的身体发红，全身有毛，叫以扫；后出来的手抓住以扫的脚跟，叫雅各。以扫成了打猎的人，雅各喜欢静居帐棚。一天以扫从田野回来饿了，雅各用红豆汤换了他的长子名分，以扫轻看了长子的名分。",
-    "en": "Abraham takes another wife, Keturah, who bears sons; he leaves everything to Isaac and sends the others east with gifts. He dies at 175, 'old and contented,' and Isaac and Ishmael bury him in Machpelah. Ishmael's descendants and age at death are recorded. Isaac prays for barren Rebekah, who conceives twins; God says, 'Two nations are in your womb... the older will serve the younger.' The first is red and hairy, named Esau; the second grasps his heel and is named Jacob. Esau becomes a hunter, Jacob a quiet tent-dweller. When a famished Esau returns, Jacob trades him stew for the birthright, and Esau despises it."
+    "zh": "亚伯拉罕又娶基土拉，生了几个儿子，他把产业给以撒，又打发其他儿子往东方去（1–6）。亚伯拉罕享寿一百七十五岁去世，以撒和以实玛利一同埋葬他（7–11）。接着记载以实玛利的十二个族长与他的去世（12–18）。利百加不生育，以撒祈求，她怀了双胞胎，两子在腹中相争；耶和华说「大的要服事小的」（19–26）。以扫善于打猎，雅各安静住在帐棚，父亲偏爱以扫，母亲偏爱雅各（27–28）。以扫饥饿时用长子名分换了雅各的红豆汤（29–34）。",
+    "en": "Abraham marries Keturah and has more sons; he gives his estate to Isaac and sends the others east (1–6). He dies at 175, and Isaac and Ishmael bury him together (7–11). Ishmael's twelve chiefs and his death are recorded (12–18). Rebekah is barren; Isaac prays, she conceives twins who struggle in her womb, and the LORD says, 'the older will serve the younger' (19–26). Esau is a hunter, Jacob a quiet tent-dweller; Isaac favors Esau, Rebekah Jacob (27–28). Famished, Esau trades his birthright for Jacob's lentil stew (29–34)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「大的要服事小的」是什么意思？",
-        "en": "What does 'the older will serve the younger' mean?"
+        "zh": "「大的要服事小的」是否表示神任意偏爱？",
+        "en": "Does 'the older will serve the younger' mean God plays favorites?"
       },
       "answer": {
-        "zh": "神在孩子出生前就对利百加说明（25:23），表明选择出于神的主权，而不是看出生顺序或行为。保罗在罗马书 9:10-13 引用这段，说明神拣选的自由。这里讲的主要是两个民族的命运，不能简单地推成每个人的永恒结局。",
-        "en": "God tells Rebekah before the birth (25:23), showing that the choice rests on God's sovereignty, not birth order or deeds. Paul cites it in Romans 9:10-13 on God's freedom in election. It concerns two nations' destinies and should not be simply read as each person's eternal fate."
+        "zh": "神的拣选常颠覆长子优先的惯例（亚伯、以撒、雅各、约瑟、大卫），显示恩典不取决于人的地位。保罗在罗马书 9:10–13 引用此节，说明拣选「不在乎人的行为，乃在乎召人的主」。基督徒对拣选的含义理解不一：有人认为指个人得救，也有人认为指两个民族在历史中的角色。这节不能被用来贬低以东人或任何民族。",
+        "en": "God's choices often overturn firstborn privilege (Abel, Isaac, Jacob, Joseph, David), showing grace does not depend on status. Paul cites this in Romans 9:10–13: election rests 'not on works but on him who calls'. Christians differ: some see individual salvation, others the historical roles of two nations. It must not be used to demean Edomites or any people."
       },
       "relatedVerses": [
         23
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "以扫的错在哪里？",
-        "en": "What was Esau's fault?"
+        "zh": "长子名分是什么？",
+        "en": "What was the birthright?"
       },
       "answer": {
-        "zh": "以扫说「我将死，要长子的名分有什么益处呢？」（25:32），为了一碗汤放弃了长子名分，经文评论他「轻看了长子的名分」（25:34）。希伯来书 12:16 称他为贪恋世俗的人。问题在于他看重眼前的满足，轻看属神的事。",
-        "en": "Esau says, 'I am about to die, so what good is a birthright to me?' (25:32), giving it up for a meal, and the text comments that he despised it (25:34). Hebrews 12:16 calls him profane. His problem is prizing immediate gratification over what belongs to God."
+        "zh": "长子通常继承双份产业（申命记 21:17）并成为家族的领袖。在亚伯拉罕家，它也牵涉到约的应许。以扫为一碗汤出卖它，显示他只看眼前的需要，轻看了长远的价值。希伯来书 12:16 用他作警戒。",
+        "en": "The firstborn usually inherited a double share (Deuteronomy 21:17) and family leadership; in Abraham's family it also involved the covenant promise. Esau sold it for a bowl of stew, valuing immediate need over lasting worth. Hebrews 12:16 uses him as a warning."
       },
       "relatedVerses": [
-        29,
+        31,
         32,
+        33,
         34
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "雅各的做法对吗？",
-        "en": "Was Jacob right?"
+        "zh": "雅各趁人之危，经文赞同吗？",
+        "en": "Does the text approve of Jacob exploiting Esau's hunger?"
       },
       "answer": {
-        "zh": "雅各趁以扫饥饿时提条件（25:31），虽然以扫自愿发誓，但雅各是在利用别人的软弱。经文没有直接评论他，而是呈现这个人的性格与后面的欺骗（27 章）相呼应。神的拣选并不等于认可他的每一个手段。",
-        "en": "Jacob names his price while Esau is famished (25:31); Esau swears willingly, but Jacob exploits weakness. The text does not comment directly but sets up the character who later deceives (chapter 27). God's election does not mean endorsing every method."
+        "zh": "经文指出的是「以扫轻看了」名分，但这不表示雅各的做法是正当的。雅各的名字与「抓脚跟」「欺骗」相关，他后来也经历被欺骗的痛苦。圣经如实呈现双方的问题。",
+        "en": "The text says Esau 'despised' his birthright, but that does not make Jacob's tactic right. Jacob's name relates to 'heel-grabbing' and 'deceiving', and he later suffers deception himself. Scripture presents both brothers' faults honestly."
       },
       "relatedVerses": [
-        30,
         31,
         33
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "父母偏爱对家庭有什么影响？",
+        "en": "What effect did parental favoritism have?"
+      },
+      "answer": {
+        "zh": "「以撒爱以扫，利百加却爱雅各」（28 节）为第 27 章的欺骗和兄弟反目埋下伏笔。这种偏爱在雅各家中继续（偏爱约瑟），带来更多伤害。这提醒父母留意自己的偏好对孩子的影响。",
+        "en": "'Isaac loved Esau, but Rebekah loved Jacob' (v. 28) sets up chapter 27's deception and the brothers' estrangement. The favoritism continues in Jacob's family (favoring Joseph), causing more harm. It warns parents to notice how preferences affect children."
+      },
+      "relatedVerses": [
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "以撒和以实玛利一同埋葬父亲有什么意义？",
+        "en": "What does Isaac and Ishmael burying their father together signify?"
+      },
+      "answer": {
+        "zh": "被分开多年的两兄弟在父亲的葬礼上一同出现。经文没有多说，但这一幕带着和解的可能，也显示以实玛利仍是亚伯拉罕的儿子，神对他的应许（十二族长）也成就了。",
+        "en": "Brothers long separated appear together at their father's burial. The text says little, but the scene carries the possibility of reconciliation and shows Ishmael is still Abraham's son, with God's promise of twelve chiefs fulfilled."
+      },
+      "relatedVerses": [
+        9,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -83,15 +120,34 @@
     {
       "id": "h1",
       "verses": [
-        23
+        8,
+        9
       ],
       "title": {
-        "zh": "两国在你腹内",
-        "en": "Two Nations in Your Womb"
+        "zh": "年纪老迈，气绝而死",
+        "en": "Full of Years"
       },
       "note": {
-        "zh": "神对利百加的预言。",
-        "en": "God's oracle to Rebekah."
+        "zh": "亚伯拉罕满足地离世，两个儿子一同埋葬他。",
+        "en": "Abraham dies satisfied, and both sons bury him."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        21
+      ],
+      "title": {
+        "zh": "以撒为妻子祈求",
+        "en": "Isaac Prayed for His Wife"
+      },
+      "note": {
+        "zh": "面对不生育，以撒以祷告回应，神应允了他。",
+        "en": "Facing barrenness, Isaac prays and God answers."
       },
       "badge": {
         "zh": "核心教导",
@@ -99,44 +155,86 @@
       }
     },
     {
-      "id": "h2",
+      "id": "h3",
+      "verses": [
+        23
+      ],
+      "title": {
+        "zh": "大的要服事小的",
+        "en": "The Older Will Serve the Younger"
+      },
+      "note": {
+        "zh": "神的拣选颠覆了人的惯例，恩典不按地位分配。",
+        "en": "God's choice overturns custom; grace is not allotted by status."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
       "verses": [
         34
       ],
       "title": {
-        "zh": "以扫轻看长子名分",
-        "en": "Esau Despised His Birthright"
+        "zh": "轻看长子名分",
+        "en": "Despising the Birthright"
       },
       "note": {
-        "zh": "一碗汤换掉了属灵的产业。",
-        "en": "A bowl of stew trades away a spiritual inheritance."
+        "zh": "为一时的需要出卖长远的价值。",
+        "en": "Trading lasting worth for an immediate need."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "警戒",
+        "en": "Warning"
       }
     }
   ],
   "verseNotes": [
     {
+      "verse": 1,
+      "word": "基土拉",
+      "note": {
+        "zh": "她的后代包括米甸人。",
+        "en": "Her descendants include the Midianites."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "巴旦亚兰",
+      "note": {
+        "zh": "美索不达米亚北部，哈兰一带。",
+        "en": "Northern Mesopotamia, around Haran."
+      }
+    },
+    {
       "verse": 25,
       "word": "以扫",
       "note": {
-        "zh": "与「毛」的发音相近，也与「红」的称呼有关（25:30 以东）。",
-        "en": "Sounds like 'hairy' and is tied to 'red' (Edom, 25:30)."
+        "zh": "可能与「多毛」有关，「红」则与以东（Edom）相关。",
+        "en": "Possibly related to 'hairy'; 'red' links to Edom."
       }
     },
     {
       "verse": 26,
       "word": "雅各",
       "note": {
-        "zh": "意为「抓脚跟」，也有「欺骗」的含意。",
-        "en": "Means 'heel-grasper,' also carrying the sense of 'deceiver.'"
+        "zh": "与「脚跟」发音相近，引申为「取代」。",
+        "en": "Sounds like 'heel', suggesting 'supplanter'."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "红汤",
+      "note": {
+        "zh": "「红」（adom）与以东（Edom）谐音。",
+        "en": "'Red' (adom) puns on Edom."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "不要为眼前的满足放弃长远的、属神的价值。同时，神的计划不靠我们的诡计来成就。",
-    "en": "Do not trade lasting, God-given value for immediate satisfaction. And God's plan is not achieved by our schemes."
+    "zh": "我们也容易为了眼前的满足，放弃更有价值的东西。今天可以想一想：有什么长远珍贵的事（关系、信仰、健康）正被眼前的需要挤掉？父母也可以留意，不要让偏爱伤害孩子。",
+    "en": "We too easily trade what is valuable for immediate satisfaction. Today, consider what lasting treasure (relationships, faith, health) is being crowded out by immediate needs. Parents can also guard against favoritism that wounds children."
   }
 }

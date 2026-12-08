@@ -2,8 +2,8 @@
   "bookId": "genesis",
   "chapter": 27,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
@@ -11,72 +11,112 @@
     "en": "Genesis 27: Jacob Steals the Blessing"
   },
   "subtitle": {
-    "zh": "利百加帮雅各扮成以扫，骗取以撒的祝福；以扫愤怒，雅各被迫逃往哈兰。",
-    "en": "Rebekah helps Jacob impersonate Esau and take Isaac's blessing; Esau is furious and Jacob must flee to Haran."
+    "zh": "声音是雅各的声音，手却是以扫的手。",
+    "en": "The voice is the voice of Jacob, but the hands are the hands of Esau."
   },
-  "readingTime": "10 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "以撒年老眼花，叫以扫去打猎，做美味给他吃，好在死前给他祝福。利百加听见了，就叫雅各用两只山羊羔做好吃的，穿上以扫的衣服，手上和颈项上蒙上羊羔皮，去骗父亲。以撒起了疑心，摸他，问他，最后闻到以扫衣服的香气，就给他祝福：「愿神赐你天上的甘露，地上的肥土，并许多五谷新酒。」雅各刚走，以扫就打猎回来，以撒战兢，说祝福已给了别人，不能收回。以扫痛哭，只得到一个次等的祝福，并心怀怨恨，想杀雅各。利百加得知，就叫雅各逃往哈兰的拉班那里，并对以撒说，她厌烦赫人的女子。",
-    "en": "Old and nearly blind, Isaac sends Esau to hunt and prepare a meal so he may bless him before dying. Rebekah overhears and has Jacob bring two young goats, wear Esau's clothes, and cover his hands and neck with goatskins. Isaac grows suspicious, touches and questions him, smells Esau's clothes, and blesses him: 'May God give you the dew of heaven and the richness of the earth.' Esau returns to find the blessing given and irrevocable; he weeps bitterly and receives a lesser blessing, then resolves to kill Jacob. Rebekah sends Jacob to Laban in Haran, telling Isaac she is weary of Hittite wives."
+    "zh": "以撒年老眼花，叫以扫去打猎做美味，好为他祝福（1–4）。利百加听见，设计让雅各假扮以扫，用山羊皮包手和颈项（5–17）。雅各进去冒充以扫，以撒虽有怀疑，说「声音是雅各的声音，手却是以扫的手」，仍为他祝福（18–29）。以扫回来，得知真相，放声痛哭，求父亲也为他祝福，以撒给了他另一番较难的话（30–40）。以扫心中怨恨，想杀雅各；利百加得知，就打发雅各逃往哈兰的拉班那里（41–46）。",
+    "en": "Old and nearly blind, Isaac sends Esau to hunt and prepare a meal so he can bless him (1–4). Rebekah overhears and has Jacob impersonate Esau, covering his hands and neck with goatskins (5–17). Jacob poses as Esau; Isaac is suspicious—'the voice is Jacob's, but the hands are Esau's'—yet blesses him (18–29). Esau returns, learns the truth, weeps bitterly and begs for a blessing; Isaac gives him a harder word (30–40). Esau resolves to kill Jacob; Rebekah learns of it and sends Jacob to Laban in Haran (41–46)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "这个欺骗是谁的责任？",
-        "en": "Who is responsible for the deception?"
+        "zh": "神的计划（大的服事小的）是否使欺骗变得正当？",
+        "en": "Does God's plan ('the older will serve the younger') justify the deception?"
       },
       "answer": {
-        "zh": "几个人都有责任。以撒想要违背神对利百加的预言（25:23）而祝福以扫，利百加策划欺骗（27:6-10），雅各亲口说谎（27:19），以扫也曾轻看长子名分。经文没有赞许任何一方的手段，后来各人都付出代价。",
-        "en": "Several share the blame: Isaac aims to bless Esau despite the oracle (25:23), Rebekah plans the deceit (27:6-10), Jacob lies aloud (27:19), and Esau had despised the birthright. The text approves no one's methods, and each pays a price later."
+        "zh": "不。神的应许不需要人用欺骗来成全。经文没有称赞利百加和雅各，反而记载了后果：兄弟反目、雅各被迫逃亡二十年、利百加可能再也没有见到儿子。神在人的错误中仍成就他的旨意，但这不表示错误是对的。",
+        "en": "No. God's promise does not need human deceit to fulfill it. The text does not praise Rebekah or Jacob and records the consequences: estranged brothers, Jacob's twenty-year exile, and Rebekah possibly never seeing her son again. God works out his purposes through human wrongs, but that does not make them right."
       },
       "relatedVerses": [
-        4,
         6,
+        8,
+        13,
         19
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "为什么祝福说出后无法收回？",
-        "en": "Why can't the blessing be taken back?"
+        "zh": "祝福说出来以后为什么不能收回？",
+        "en": "Why couldn't the blessing be revoked once spoken?"
       },
       "answer": {
-        "zh": "以撒说「我已为他祝福，他也必蒙福」（27:33）。在当时的文化里，口头祝福带有约束力，是向神祈求并宣告。经文没有解释所有细节，但显示神的计划（25:23）在人的失败中仍然进行。",
-        "en": "Isaac says, 'I have blessed him, and indeed he will be blessed' (27:33). In that culture a spoken blessing was binding, a declaration before God. The text does not explain every detail but shows God's plan (25:23) moving forward through human failure."
+        "zh": "在古代近东，临终的祝福被视为有法律效力和属灵分量，类似遗嘱（凭记忆，需核对）。以撒说「他将来也必蒙福」（33 节），可能也意识到这背后有神的旨意。",
+        "en": "In the ancient Near East a deathbed blessing was seen as legally binding and spiritually weighty, like a will (from memory, to be checked). Isaac says 'indeed he will be blessed' (v. 33), perhaps recognizing God's will behind it."
       },
       "relatedVerses": [
         33,
+        35,
         37
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Background"
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "以扫得到了什么？",
-        "en": "What does Esau receive?"
+        "zh": "以撒对以扫说的话是诅咒吗？",
+        "en": "Was Isaac's word to Esau a curse?"
       },
       "answer": {
-        "zh": "以扫哀求「我父啊，你只有一个祝福吗？」（27:38），得到的是离开肥土、倚靠刀剑、服事弟弟，但终将挣脱的预言（27:39-40）。这与后来以东人与以色列的关系有关。",
-        "en": "Esau cries, 'Do you have only one blessing, my father?' (27:38), and receives a word of dwelling away from the richness, living by the sword, serving his brother, yet eventually breaking free (27:39-40). It relates to later Edom-Israel relations."
+        "zh": "这番话比给雅各的祝福艰难：「你必倚靠刀剑度日，又必事奉你的兄弟」，但也说「到你强盛的时候，必从你颈项上挣开他的轭」（40 节）。这预告以东与以色列的历史关系。这段话不能被用来对任何今天的民族下定论。",
+        "en": "The word is harder than Jacob's blessing: 'You will live by the sword and serve your brother', yet 'when you rebel, you will tear his yoke from your neck' (v. 40). It anticipates Edom and Israel's history. It must not be used to pronounce verdicts on any modern people."
       },
       "relatedVerses": [
-        38,
         39,
         40
       ],
       "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "以扫的痛哭说明什么？",
+        "en": "What does Esau's weeping reveal?"
+      },
+      "answer": {
+        "zh": "以扫「放声痛哭」，求父亲「也为我祝福」。他虽曾轻看长子名分，此刻的痛苦是真实的。希伯来书 12:17 说他「虽然号哭切求，却得不着门路使他父亲的心意回转」。经文对他也带着同情。",
+        "en": "Esau 'cried out with a loud and bitter cry', begging 'Bless me too'. Though he had despised his birthright, his pain is real. Hebrews 12:17 says he found no chance to change his father's mind though he sought it with tears. The text treats him with sympathy too."
+      },
+      "relatedVerses": [
+        34,
+        38
+      ],
+      "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这个家庭的问题根源在哪里？",
+        "en": "What was the root of this family's problems?"
+      },
+      "answer": {
+        "zh": "父母各有偏爱（25:28）、缺乏坦诚沟通、各自操纵局面。以撒想私下祝福以扫，利百加暗中设计，雅各说谎，以扫怀恨。每个人都有份。这提醒我们：家庭冲突常是多方面造成的，修复需要诚实与和解。",
+        "en": "Each parent's favoritism (25:28), lack of honest communication, and manipulation. Isaac planned a private blessing, Rebekah schemed, Jacob lied, Esau nursed hatred. Everyone had a part. Family conflict often has many causes, and repair needs honesty and reconciliation."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        41
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -84,54 +124,121 @@
     {
       "id": "h1",
       "verses": [
-        28,
-        29
+        13
       ],
       "title": {
-        "zh": "雅各所得的祝福",
-        "en": "The Blessing Jacob Receives"
+        "zh": "罪归到我身上",
+        "en": "Let the Curse Fall on Me"
       },
       "note": {
-        "zh": "甘露、肥土与万民服事。",
-        "en": "Dew, richness of the earth, and nations serving."
+        "zh": "利百加愿意承担后果，却选择了操纵的道路。",
+        "en": "Rebekah is willing to bear the consequences but chooses manipulation."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h2",
       "verses": [
-        41,
-        43
+        22
+      ],
+      "title": {
+        "zh": "声音与手",
+        "en": "The Voice and the Hands"
+      },
+      "note": {
+        "zh": "以撒的怀疑没有阻止欺骗，家庭的信任破裂了。",
+        "en": "Isaac's suspicion does not stop the deception; family trust shatters."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        34
+      ],
+      "title": {
+        "zh": "放声痛哭",
+        "en": "A Bitter Cry"
+      },
+      "note": {
+        "zh": "被欺骗的以扫，痛苦是真实的。",
+        "en": "Deceived Esau's pain is real."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        43,
+        44
       ],
       "title": {
         "zh": "逃往哈兰",
-        "en": "Flight to Haran"
+        "en": "Flee to Haran"
       },
       "note": {
-        "zh": "欺骗的后果：雅各被迫离家。",
-        "en": "A consequence of the deception: Jacob forced from home."
+        "zh": "欺骗带来的不是平安，而是长年的离散。",
+        "en": "Deception brings not peace but long separation."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "警戒",
+        "en": "Warning"
       }
     }
   ],
   "verseNotes": [
     {
+      "verse": 1,
+      "word": "眼睛昏花",
+      "note": {
+        "zh": "以撒的失明成为被欺骗的关键。",
+        "en": "Isaac's blindness is key to the deception."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "山羊羔皮",
+      "note": {
+        "zh": "用来模仿以扫多毛的手。",
+        "en": "Used to imitate Esau's hairy hands."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "天上的甘露",
+      "note": {
+        "zh": "在干旱地区，露水是丰收的重要来源。",
+        "en": "In dry lands, dew was vital for crops."
+      }
+    },
+    {
       "verse": 36,
       "word": "雅各",
       "note": {
-        "zh": "以扫说他的名字配得上，因为他欺骗了他两次，这与「抓脚跟」有关。",
-        "en": "Esau says the name fits, since he has cheated him twice, tying to 'heel-grasper.'"
+        "zh": "以扫把名字理解为「欺骗」，与「脚跟」相关。",
+        "en": "Esau reads the name as 'deceiver', related to 'heel'."
+      }
+    },
+    {
+      "verse": 45,
+      "word": "一日丧两子",
+      "note": {
+        "zh": "若以扫杀了雅各，他自己也可能因此被处死。",
+        "en": "If Esau killed Jacob, he too might be executed."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "用不当手段达成神的目的，往往带来伤害。家庭中偏爱和欺骗会代代留下伤痕。",
-    "en": "Using improper means to reach God's ends often brings harm. Favoritism and deceit in families leave scars across generations."
+    "zh": "这个家庭的每个人都在用自己的方法争取想要的东西，结果是破裂与离散。今天可以检视：我们是否用操纵代替坦诚？若家中有伤痕，可以先从一次诚实的谈话开始修复。",
+    "en": "Everyone in this family grasped for what they wanted their own way, ending in rupture and separation. Today ask whether we use manipulation instead of honesty. If there are family wounds, repair can begin with one honest conversation."
   }
 }

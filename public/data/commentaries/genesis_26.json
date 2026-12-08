@@ -2,57 +2,81 @@
   "bookId": "genesis",
   "chapter": 26,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 26 章：以撒在基拉耳",
-    "en": "Genesis 26: Isaac in Gerar"
+    "zh": "创世记 第 26 章：以撒与基拉耳的井",
+    "en": "Genesis 26: Isaac and the Wells of Gerar"
   },
   "subtitle": {
-    "zh": "饥荒中神向以撒重申应许；以撒重蹈父亲称妻为妹的覆辙，却蒙福，重挖水井，与亚比米勒立约。",
-    "en": "In famine God renews the promise to Isaac; he repeats his father's 'sister' claim yet prospers, reopens wells, and makes a covenant with Abimelech."
+    "zh": "耶和华现在给我们宽阔之地，我们必在这地昌盛。",
+    "en": "At last the LORD has made room for us, and we will be fruitful in the land."
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "迦南地又遇饥荒，耶和华向以撒显现，叫他不要下埃及，要住在所指示的地方，应许与他同在、赐福，并把这些地赐给他的后裔，因为亚伯拉罕听从了神的话。以撒住在基拉耳，称利百加为妹妹，后来被亚比米勒发现，亚比米勒警告众人不可侵犯他们。以撒耕种，那年收成百倍，非利士人嫉妒，把亚伯拉罕挖的井填上，又要他离开。以撒重挖父亲的井，几次遇到争竞，最后挖到一口没有人争的井，叫利河伯。耶和华在别是巴向他显现，亚比米勒后来来见他，彼此立誓和好。以扫娶了赫人女子，使以撒和利百加心里愁烦。",
-    "en": "Another famine strikes, and the LORD appears to Isaac: do not go to Egypt, stay in the land; I will be with you and bless you and give these lands to your descendants, because Abraham obeyed. Isaac settles in Gerar and says Rebekah is his sister; Abimelech discovers the truth and warns his people not to touch them. Isaac sows and reaps a hundredfold; the Philistines envy him, stop up Abraham's wells, and ask him to leave. He reopens the wells, endures quarrels, and finally digs one without dispute, Rehoboth. The LORD appears at Beersheba, and Abimelech comes to make a peace oath. Esau marries Hittite wives, bringing grief to Isaac and Rebekah."
+    "zh": "遇到饥荒，耶和华向以撒显现，叫他不要下埃及，应许与他同在，坚定向亚伯拉罕所起的誓（1–5）。以撒住在基拉耳，因怕被杀，说利百加是他的妹子，亚比米勒发现后责备他，并下令保护他们（6–11）。以撒耕种得百倍收成，日渐富足，非利士人嫉妒，塞住他的井（12–16）。以撒一再挖井，牧人一再争竞，他就迁移，直到挖出不争的井，起名「利河伯」（17–22）。耶和华在别是巴向他显现，他筑坛，并与亚比米勒立约和好（23–33）。以扫娶赫人女子，使父母心里愁烦（34–35）。",
+    "en": "In a famine the LORD appears to Isaac, tells him not to go to Egypt, and promises to be with him and confirm the oath to Abraham (1–5). In Gerar, fearing for his life, Isaac says Rebekah is his sister; Abimelech discovers the truth, rebukes him and orders their protection (6–11). Isaac reaps a hundredfold and grows rich; the envious Philistines stop up his wells (12–16). Isaac digs well after well amid quarrels and keeps moving until he digs one without dispute and names it Rehoboth (17–22). The LORD appears at Beersheba; Isaac builds an altar and makes peace with Abimelech (23–33). Esau marries Hittite women, grieving his parents (34–35)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "以撒与亚伯拉罕的经历为何如此相似？",
-        "en": "Why is Isaac's story so similar to Abraham's?"
+        "zh": "以撒为什么重复父亲的错误？",
+        "en": "Why does Isaac repeat his father's mistake?"
       },
       "answer": {
-        "zh": "以撒面对饥荒、称妻为妹、与亚比米勒的往来（26:1,7,26），都与父亲的经历相似。圣经编者可能想表明应许在第二代延续，同时也显示软弱会代代重现。但神对他的应许是一样的（26:3-5）。",
-        "en": "Famine, the 'sister' claim, and dealings with Abimelech (26:1, 7, 26) all parallel Abraham's life. The narrator shows the promise continuing into the second generation, and also how weaknesses recur. God's promise to him is the same (26:3-5)."
+        "zh": "以撒同样因恐惧谎称妻子为妹子，几乎与 12、20 章如出一辙。这显示家庭中的模式可能代代相传。利百加是受威胁的一方，不应被责怪。神仍然保护了她，亚比米勒的正直再次反衬出族长的软弱。",
+        "en": "Isaac likewise lies out of fear that his wife is his sister, nearly identical to chapters 12 and 20. Family patterns can pass down generations. Rebekah is the one endangered and should not be blamed. God still protects her, and Abimelech's integrity again contrasts with the patriarch's weakness."
       },
       "relatedVerses": [
-        1,
         7,
-        26
+        9,
+        10
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "为什么神不让以撒下埃及？",
-        "en": "Why does God not let Isaac go to Egypt?"
+        "zh": "以撒一再让出水井，是软弱还是智慧？",
+        "en": "Was Isaac's repeated yielding of wells weakness or wisdom?"
       },
       "answer": {
-        "zh": "饥荒时下埃及是常见选择，亚伯拉罕也曾如此，但神要以撒留在应许之地（26:2-3）。这是要他依靠神，而不是靠表面看起来安全的办法。神同时应许同在与赐福。",
-        "en": "Going to Egypt in famine was common, and Abraham did so, but God tells Isaac to stay in the promised land (26:2-3). He is to rely on God rather than an apparently safer option, with the promise of presence and blessing."
+        "zh": "在干旱地区，水井关系到生存，争井是严重冲突。以撒选择迁移而不是争战，最后得到「宽阔之地」。这可以看作温柔与信靠的表现：他相信神会为他开路。这不意味着人必须在任何不公中都沉默，但显示不以报复为第一选择的智慧。",
+        "en": "In dry lands wells meant survival, and disputes over them were serious. Isaac moved on rather than fight, finally finding 'room'. It can be read as meekness and trust that God would make a way. It does not mean silence in every injustice, but shows the wisdom of not making retaliation the first choice."
       },
       "relatedVerses": [
-        2,
-        3
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神对以撒的应许与对亚伯拉罕的有何关系？",
+        "en": "How do God's promises to Isaac relate to those to Abraham?"
+      },
+      "answer": {
+        "zh": "神向以撒重申对亚伯拉罕的应许：后裔、土地、万国因他得福（3–4 节）。神说这是「因为亚伯拉罕听从我的话」，显示约的延续。以撒在神的计划中不是配角，神也亲自向他显现。",
+        "en": "God repeats Abraham's promises to Isaac: offspring, land, and blessing for nations (vv. 3–4), 'because Abraham obeyed my voice', showing covenant continuity. Isaac is no mere bit player; God appears to him personally."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        24
       ],
       "tag": {
         "zh": "核心教导",
@@ -60,24 +84,41 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q4",
       "question": {
-        "zh": "为什么水井这么重要？",
-        "en": "Why do the wells matter?"
+        "zh": "「百倍」的收成可信吗？",
+        "en": "Is a 'hundredfold' harvest plausible?"
       },
       "answer": {
-        "zh": "在干旱地区，水井关系到生存和土地权。非利士人填井（26:15），以撒重挖并面对争竞，他起名埃色、西提拿，最后得到不争的井，叫利河伯，意为「宽阔」（26:20-22）。他以和平回应冲突，神使他在地上宽阔发展。",
-        "en": "In arid land, wells meant survival and land claims. The Philistines fill them in (26:15); Isaac reopens them amid quarrels, naming them Esek and Sitnah, then finds an uncontested one, Rehoboth, 'room' (26:20-22). He answers conflict with peace, and God gives him room to flourish."
+        "zh": "在古代农业中，这是极其丰盛的收成，经文强调这是「耶和华赐福给他」。这不是保证信徒必然富足，而是叙述神在饥荒之地对以撒的特别供应。",
+        "en": "In ancient farming this was an extraordinary harvest, and the text stresses 'the LORD blessed him'. It is not a guarantee that believers will be wealthy but narrates God's special provision for Isaac in a famine-struck land."
       },
       "relatedVerses": [
-        15,
-        18,
-        20,
-        22
+        12,
+        13
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Background"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "以扫的婚姻为什么使父母愁烦？",
+        "en": "Why did Esau's marriages grieve his parents?"
+      },
+      "answer": {
+        "zh": "以扫娶了两位赫人女子，可能意味着与迦南的宗教习俗混合，偏离了约的家庭（参 24:3）。这也为第 27–28 章利百加安排雅各离家埋下伏笔。",
+        "en": "Esau married two Hittite women, possibly mixing with Canaanite religious practices and straying from the covenant family (cf. 24:3). It also sets up Rebekah's arranging Jacob's departure in chapters 27–28."
+      },
+      "relatedVerses": [
+        34,
+        35
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -92,16 +133,34 @@
         "en": "I Will Be with You"
       },
       "note": {
-        "zh": "神对以撒的应许。",
-        "en": "God's promise to Isaac."
+        "zh": "在饥荒中，神的同在是以撒最大的保障。",
+        "en": "In famine, God's presence is Isaac's greatest security."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "重复的谎言",
+        "en": "A Repeated Lie"
+      },
+      "note": {
+        "zh": "父亲的软弱在儿子身上重演。",
+        "en": "The father's weakness recurs in the son."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
       "verses": [
         22
       ],
@@ -110,35 +169,78 @@
         "en": "Rehoboth"
       },
       "note": {
-        "zh": "「耶和华给我们宽阔之地」。",
-        "en": "'The LORD has given us room.'"
+        "zh": "不断让步之后，神为以撒开出宽阔之地。",
+        "en": "After repeated yielding, God makes room for Isaac."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        28,
+        31
+      ],
+      "title": {
+        "zh": "立约和好",
+        "en": "A Covenant of Peace"
+      },
+      "note": {
+        "zh": "曾经的对手看见神与以撒同在，主动求和。",
+        "en": "Former rivals see God is with Isaac and seek peace."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 12,
-      "word": "百倍",
+      "verse": 1,
+      "word": "基拉耳",
       "note": {
-        "zh": "丰收的表现，强调这是神的赐福。",
-        "en": "A bumper crop, stressing God's blessing."
+        "zh": "迦南南部、非利士人地区。",
+        "en": "In southern Canaan, Philistine territory."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "戏玩",
+      "note": {
+        "zh": "与「以撒」同字根，暗示夫妻的亲昵。",
+        "en": "Same root as 'Isaac', implying marital intimacy."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "埃色",
+      "note": {
+        "zh": "意为「相争」。",
+        "en": "Means 'contention'."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "西提拿",
+      "note": {
+        "zh": "意为「敌对」。",
+        "en": "Means 'hostility'."
       }
     },
     {
       "verse": 33,
-      "word": "别是巴",
+      "word": "示巴",
       "note": {
-        "zh": "与亚伯拉罕所起的名相连（见 21:31），以撒再次确认。",
-        "en": "Connected to Abraham's naming (see 21:31), reconfirmed by Isaac."
+        "zh": "意为「誓言」或「七」，与别是巴相关。",
+        "en": "Means 'oath' or 'seven', linked to Beersheba."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "面对争竞，不一定要硬碰硬。以谦让和耐心回应，神常在别处给我们宽阔之地。",
-    "en": "Facing rivalry, we need not fight head on. Respond with patience and yielding; God often gives room elsewhere."
+    "zh": "当冲突一再出现时，以撒选择让步、迁移，最后得到宽阔之地。今天可以想一想，是否有一场争执值得放下？我们也可以留意家中重复出现的模式，在神的帮助下打破它。",
+    "en": "Amid repeated conflict Isaac yielded and moved on, finally finding room. Today consider whether some dispute is worth releasing. We can also notice recurring family patterns and, with God's help, break them."
   }
 }

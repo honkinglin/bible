@@ -2,8 +2,8 @@
   "bookId": "genesis",
   "chapter": 28,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
@@ -11,46 +11,27 @@
     "en": "Genesis 28: Jacob's Dream at Bethel"
   },
   "subtitle": {
-    "zh": "雅各被打发往巴旦亚兰；途中梦见天梯，神向他重申亚伯拉罕之约，他立柱起誓。",
-    "en": "Jacob is sent to Paddan-aram; on the way he dreams of a ladder, God renews the Abrahamic promise, and he sets up a pillar and vows."
+    "zh": "耶和华真在这里，我竟不知道！",
+    "en": "Surely the LORD is in this place, and I was unaware of it."
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "以撒叫雅各来，给他祝福，嘱咐他不可娶迦南女子，要往巴旦亚兰娶拉班的女儿，愿全能的神赐福给他，把亚伯拉罕的福赐给他和后裔。雅各离开别是巴往哈兰去，日落时在一个地方过夜，枕石而睡。他梦见一个梯子立在地上，梯顶通天，神的使者在梯子上上下下，耶和华站在梯子以上，对他说：「我是耶和华，你祖亚伯拉罕的神……我也必与你同在，无论你往哪里去，我必保佑你。」雅各醒来说：「耶和华真在这里，我竟不知道！」他把石头立为柱子，起名伯特利，并许愿：若神保佑他，使他平安回家，耶和华就作他的神，并要把所得的十分之一献给神。",
-    "en": "Isaac blesses Jacob and charges him not to marry a Canaanite but to go to Paddan-aram to Laban's house, praying that God Almighty give him the blessing of Abraham. Jacob leaves Beersheba, sleeps at a place with a stone for a pillow, and dreams of a ladder reaching heaven with angels ascending and descending, and the LORD above it: 'I am the LORD, the God of your father Abraham... I am with you and will watch over you wherever you go.' Waking, Jacob says, 'Surely the LORD is in this place, and I did not know it!' He sets up the stone as a pillar, names the place Bethel, and vows that if God keeps him and brings him home, the LORD will be his God and he will give a tenth."
+    "zh": "以撒为雅各祝福，打发他往巴旦亚兰去，从舅舅拉班的女儿中娶妻（1–5）。以扫见父母不喜欢迦南女子，就去娶了以实玛利的女儿（6–9）。雅各在路上露宿，枕着石头睡觉，梦见一个梯子立在地上，顶着天，神的使者上去下来（10–12）。耶和华站在梯子以上，重申对亚伯拉罕的应许，并说「我也与你同在」，必领他归回（13–15）。雅各醒来说「耶和华真在这里，我竟不知道」，称那地为伯特利，立石柱并许愿献上十分之一（16–22）。",
+    "en": "Isaac blesses Jacob and sends him to Paddan-aram to marry one of Laban's daughters (1–5). Seeing his parents dislike Canaanite women, Esau marries a daughter of Ishmael (6–9). On the road Jacob sleeps on a stone and dreams of a stairway on earth reaching heaven, with God's angels ascending and descending (10–12). The LORD stands above it, renews Abraham's promises and says, 'I am with you' and will bring him back (13–15). Jacob wakes: 'Surely the LORD is in this place, and I did not know it'; he names it Bethel, sets up a pillar and vows a tenth (16–22)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「梯子」象征什么？",
-        "en": "What does the 'ladder' symbolize?"
+        "zh": "神为什么向骗子雅各显现？",
+        "en": "Why did God appear to Jacob the deceiver?"
       },
       "answer": {
-        "zh": "梯子连接天与地，使者上下（28:12），表示神与人之间有沟通，神在照管雅各的行程。约翰福音 1:51 中耶稣提到天开了，神的使者在人子身上上去下来，有人认为这与基督作为天地间的中保有关。",
-        "en": "The ladder connects heaven and earth with angels going up and down (28:12), showing communication between God and humans and God's oversight of Jacob's journey. In John 1:51 Jesus speaks of angels ascending and descending on the Son of Man, which some link to Christ as mediator."
-      },
-      "relatedVerses": [
-        12
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
-      }
-    },
-    {
-      "id": "q2",
-      "question": {
-        "zh": "神为什么向逃亡的雅各显现？",
-        "en": "Why does God appear to Jacob the fugitive?"
-      },
-      "answer": {
-        "zh": "雅各刚刚欺骗了父亲和兄长，孤身逃亡。神没有先责备他，而是重申亚伯拉罕之约，并应许同在与保佑（28:13-15）。这是恩典：雅各不配得，神却主动与他同在。",
-        "en": "Jacob has just deceived his father and brother and flees alone. God does not begin with rebuke but renews the Abrahamic covenant and promises presence and protection (28:13-15). It is grace: Jacob does not deserve it, yet God takes the initiative."
+        "zh": "雅各刚刚骗取祝福、正在逃亡，神却在他最孤单的时候主动向他显现，没有一句责备，只有应许。这显示神的恩典不是人赚来的。雅各后来仍要面对自己的问题（被拉班欺骗），但神的同在先于他的改变。",
+        "en": "Jacob has just stolen the blessing and is fleeing, yet God appears to him at his loneliest with promises, not rebuke. God's grace is not earned. Jacob will still face his issues (deceived by Laban), but God's presence comes before his change."
       },
       "relatedVerses": [
         13,
-        14,
         15
       ],
       "tag": {
@@ -59,14 +40,32 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q2",
       "question": {
-        "zh": "雅各的许愿是讨价还价吗？",
-        "en": "Is Jacob's vow a bargain?"
+        "zh": "梯子代表什么？",
+        "en": "What does the stairway represent?"
       },
       "answer": {
-        "zh": "雅各说「若神……保佑我」（28:20-21），语气像是条件。有人认为这显示他的信心尚不成熟，也有人认为这是对神应许的回应，承认神为自己的神。无论如何，这是他个人信仰的开始。",
-        "en": "Jacob says 'If God will be with me...' (28:20-21), which sounds conditional. Some see immature faith; others see a response to God's promise, taking the LORD as his God. Either way it marks the start of his personal faith."
+        "zh": "希伯来字可能指阶梯或类似塔庙的台阶，象征天地相通、神与人之间的联系。耶稣在约翰福音 1:51 说「你们要看见天开了，神的使者上去下来在人子身上」，表明他自己就是连接天地的那道梯子。",
+        "en": "The Hebrew may mean a stairway or ramp, perhaps like a ziggurat's steps, symbolizing heaven and earth connected. In John 1:51 Jesus says, 'you will see heaven opened and the angels of God ascending and descending on the Son of Man', presenting himself as the stairway."
+      },
+      "relatedVerses": [
+        12
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "雅各的许愿是在和神讲条件吗？",
+        "en": "Was Jacob's vow a bargain with God?"
+      },
+      "answer": {
+        "zh": "「神若与我同在……我就必以耶和华为我的神」（20–21 节）听起来像讲条件。也有人认为「若」可以理解为「既然」，是对神应许的回应。无论如何，这反映了雅各信心的起点：真诚但尚不成熟，而神愿意从这里开始与他同行。",
+        "en": "'If God will be with me… then the LORD will be my God' (vv. 20–21) sounds like bargaining. Others read 'if' as 'since', a response to the promise. Either way it reflects the start of Jacob's faith: sincere but immature, and God is willing to walk with him from there."
       },
       "relatedVerses": [
         20,
@@ -74,8 +73,46 @@
         22
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "立石柱、浇油是什么意思？",
+        "en": "What does setting up and anointing a pillar mean?"
+      },
+      "answer": {
+        "zh": "立石柱是古代纪念重要事件的方式，浇油表示把它分别为圣。后来律法禁止为偶像立柱（申命记 16:22），但雅各的石柱是纪念神显现的记号，不是拜石头。",
+        "en": "Setting up a pillar commemorated important events; pouring oil set it apart as holy. Later law forbade pillars for idols (Deuteronomy 16:22), but Jacob's pillar marks God's appearing, not stone worship."
+      },
+      "relatedVerses": [
+        18,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「我竟不知道」对今天有什么提醒？",
+        "en": "What does 'I did not know it' teach today?"
+      },
+      "answer": {
+        "zh": "雅各以为自己在荒野中孤身一人，却发现神就在那里。神的同在常在我们没有察觉的地方。孤单、迷茫或逃离的时候，神可能比我们想象的更近。",
+        "en": "Jacob thought he was alone in the wild but found God there. God's presence is often where we do not notice. In loneliness, confusion or flight, God may be nearer than we think."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -83,53 +120,120 @@
     {
       "id": "h1",
       "verses": [
-        15
+        12
       ],
       "title": {
-        "zh": "我必与你同在",
-        "en": "I Am with You"
+        "zh": "天梯",
+        "en": "The Stairway"
       },
       "note": {
-        "zh": "给逃亡者的应许。",
-        "en": "A promise to a fugitive."
+        "zh": "天地相通，神与人之间的道路被打开。",
+        "en": "Heaven and earth connect; a way between God and humans opens."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h2",
       "verses": [
-        16,
-        17
+        15
+      ],
+      "title": {
+        "zh": "我也与你同在",
+        "en": "I Am with You"
+      },
+      "note": {
+        "zh": "逃亡者得到神亲自的应许：不离弃你。",
+        "en": "The fugitive receives God's own promise: I will not leave you."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16
       ],
       "title": {
         "zh": "耶和华真在这里",
-        "en": "Surely the LORD Is in This Place"
+        "en": "The LORD Is in This Place"
       },
       "note": {
-        "zh": "雅各在荒野中认出神的同在。",
-        "en": "Jacob recognizes God's presence in the wilderness."
+        "zh": "神常在我们没有察觉的地方。",
+        "en": "God is often where we do not notice."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "伯特利",
+        "en": "Bethel"
+      },
+      "note": {
+        "zh": "荒野中的一个地方，成为「神的殿」。",
+        "en": "A spot in the wild becomes the 'house of God'."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 19,
-      "word": "伯特利",
+      "verse": 3,
+      "word": "全能的神",
       "note": {
-        "zh": "意为「神的殿」，之前这城叫路斯。",
-        "en": "Means 'house of God'; the city was formerly Luz."
+        "zh": "El Shaddai，与 17:1 同名。",
+        "en": "El Shaddai, as in 17:1."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "枕头",
+      "note": {
+        "zh": "石头作枕头，显示他逃亡的处境。",
+        "en": "A stone for a pillow, showing his fugitive state."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "尘沙",
+      "note": {
+        "zh": "与 13:16 的应许相呼应。",
+        "en": "Echoes the promise of 13:16."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "路斯",
+      "note": {
+        "zh": "伯特利原来的名字。",
+        "en": "Bethel's original name."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "十分之一",
+      "note": {
+        "zh": "与 14:20 亚伯兰献十分之一相呼应。",
+        "en": "Echoes Abram's tithe in 14:20."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "神在我们最低谷、最孤单的时候也与我们同在。可以在荒野中留意祂的同在。",
-    "en": "God is present with us in our lowest, loneliest moments. Be alert to his presence even in the wilderness."
+    "zh": "雅各在逃亡、孤单、带着过去的错误时遇见神。也许你正处在类似的荒野，神可能比你想象的更近。今天可以安静下来，留意神在平凡之处的同在。",
+    "en": "Jacob met God while fleeing, alone and carrying past wrongs. Perhaps you are in a similar wilderness; God may be nearer than you imagine. Today we can be still and notice God's presence in ordinary places."
   }
 }

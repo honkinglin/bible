@@ -2,57 +2,98 @@
   "bookId": "genesis",
   "chapter": 22,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 22 章：亚伯拉罕献以撒",
+    "zh": "创世记 第 22 章：献以撒",
     "en": "Genesis 22: The Binding of Isaac"
   },
   "subtitle": {
-    "zh": "神试验亚伯拉罕，要他献上独生子以撒；千钧一发之际，神预备了公羊，并重申誓约。",
-    "en": "God tests Abraham by asking for his only son Isaac; at the last moment God provides a ram and swears the promise again."
+    "zh": "我儿， 神必自己预备作燔祭的羊羔。",
+    "en": "God Himself will provide the lamb for the burnt offering, my son."
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "神试验亚伯拉罕，叫他带着独生子以撒到摩利亚地，在山上献为燔祭。亚伯拉罕清早起来，劈好柴，带着以撒上路，第三日远远看见那地方。以撒问：「火与柴都有了，燔祭的羊羔在哪里呢？」亚伯拉罕说：「我儿，神必自己预备作燔祭的羊羔。」他筑坛捆绑以撒，举刀要杀，耶和华的使者从天上呼叫他，说不要伤害孩子，因为现在知道他敬畏神。亚伯拉罕看见灌木中有一只公羊，就取来献为燔祭，给那地方起名「耶和华以勒」。神再次起誓，要大大赐福，使万国因他的后裔得福。",
-    "en": "God tests Abraham, telling him to take his only son Isaac to Moriah and offer him as a burnt offering. Abraham rises early, and on the third day sees the place. Isaac asks, 'Where is the lamb for the burnt offering?' Abraham answers, 'God Himself will provide the lamb, my son.' He builds the altar, binds Isaac and takes the knife, when the angel of the LORD calls from heaven: do not lay a hand on the boy, for now I know you fear God. Abraham sees a ram caught in a thicket and offers it, naming the place 'The LORD Will Provide.' God swears again to bless him and that all nations will be blessed through his offspring."
+    "zh": "神试验亚伯拉罕，叫他带着「独生的儿子，你所爱的以撒」往摩利亚地，在山上把他献为燔祭（1–2）。亚伯拉罕清早起来出发，第三日到了那地方（3–5）。以撒问羊羔在哪里，亚伯拉罕说「神必自己预备」（6–8）。他筑坛、捆绑以撒，正要下手时，耶和华的使者呼叫他住手，他看见一只公羊，就献上代替他的儿子，给那地方起名「耶和华以勒」（9–14）。神再次起誓赐福，地上万国都必因他的后裔得福（15–19）。最后记载拿鹤的后代，包括利百加（20–24）。",
+    "en": "God tests Abraham, telling him to take 'your only son Isaac, whom you love' to Moriah and offer him as a burnt offering (1–2). Abraham sets out early and arrives on the third day (3–5). Isaac asks where the lamb is; Abraham says, 'God himself will provide' (6–8). He builds an altar and binds Isaac, but as he reaches for the knife the angel of the LORD stops him; he sees a ram and offers it instead, naming the place 'The LORD Will Provide' (9–14). God swears again to bless him, and all nations will be blessed through his offspring (15–19). Nahor's descendants, including Rebekah, are listed (20–24)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "神为什么要试验亚伯拉罕？",
-        "en": "Why does God test Abraham?"
+        "zh": "神怎么会要人献上自己的孩子？",
+        "en": "How could God ask someone to sacrifice his child?"
       },
       "answer": {
-        "zh": "经文开头说明这是「试验」（22:1），不是真要人献祭。神的使者说「现在我知道你是敬畏神的人」（22:12），表明亚伯拉罕的信靠在行动中得到显明。结局是神阻止献祭，也是神预备祭物，后来的律法明确禁止以人为祭。",
-        "en": "The chapter opens by calling it a test (22:1), not a real demand for sacrifice. The angel says, 'Now I know that you fear God' (22:12), showing Abraham's trust demonstrated in action. In the end God stops the sacrifice and provides the offering, and later law clearly forbids human sacrifice."
+        "zh": "这是圣经中最难读的经文之一。经文一开始就告诉读者这是「试验」，结局是神亲自阻止，并预备了替代。古代近东有献孩童的做法，而以色列的律法后来严厉禁止（利未记 18:21；申命记 12:31），先知也谴责。许多解经者认为这段故事的一个意义正是：以色列的神不要人献孩子。这段经文绝不能被用来为伤害儿童或任何以信仰为名的暴力辩护。",
+        "en": "This is among the Bible's hardest passages. The text tells readers from the start it is a 'test', and it ends with God stopping it and providing a substitute. Child sacrifice existed in the ancient Near East; Israel's law later strictly forbade it (Leviticus 18:21; Deuteronomy 12:31), and the prophets condemned it. Many interpreters see one point of the story as precisely that Israel's God does not want children sacrificed. It can never justify harming children or any violence in the name of faith."
       },
       "relatedVerses": [
         1,
         2,
+        11,
         12
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "亚伯拉罕怎么相信神仍会成就应许？",
-        "en": "How could Abraham still trust the promise?"
+        "zh": "神为什么要「试验」亚伯拉罕？神不是知道一切吗？",
+        "en": "Why did God 'test' Abraham if he knows everything?"
       },
       "answer": {
-        "zh": "亚伯拉罕对仆人说：「我们要去敬拜，还要回到你们这里来」（22:5），又对以撒说神必预备羊羔（22:8）。希伯来书 11:19 解释，他认为神能使人从死里复活。这说明他的信心不是盲目服从，而是对神信实的依靠。",
-        "en": "Abraham tells his servants, 'We will worship and then we will come back to you' (22:5), and tells Isaac that God will provide the lamb (22:8). Hebrews 11:19 explains he reasoned that God could raise the dead. His faith is not blind obedience but reliance on God's faithfulness."
+        "zh": "试验的目的不是让神获得新的信息，而是让亚伯拉罕的信心显明、被炼净。12 节「现在我知道你是敬畏神的了」是叙事的说法。希伯来书 11:17–19 说亚伯拉罕认为「神还能叫人从死里复活」。",
+        "en": "The test was not to give God new information but to reveal and refine Abraham's faith. 'Now I know that you fear God' (v. 12) is narrative language. Hebrews 11:17–19 says Abraham reasoned that God could raise the dead."
       },
       "relatedVerses": [
-        5,
-        8
+        1,
+        12
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "以撒当时多大？他是被迫的吗？",
+        "en": "How old was Isaac, and was he forced?"
+      },
+      "answer": {
+        "zh": "以撒能背起燔祭的柴，可能已是少年或青年，经文没有说明年龄。犹太传统中有人认为他是自愿顺服的。经文对以撒的感受保持沉默，许多读者也对这份沉默感到不安，这种不安是可以诚实面对的。",
+        "en": "Isaac could carry the wood, so he may have been a teenager or young man; the text gives no age. Some Jewish traditions see him as submitting willingly. The text is silent on Isaac's feelings, and many readers find that silence unsettling; that discomfort can be faced honestly."
+      },
+      "relatedVerses": [
+        6,
+        9
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这段故事与耶稣有什么关联？",
+        "en": "How does this story relate to Jesus?"
+      },
+      "answer": {
+        "zh": "基督徒常把以撒看作基督的预表：「独生的儿子」「你所爱的」，背着柴上山，第三日。不同之处是：以撒被替代了，而约翰福音 3:16 说神「将他的独生子赐给他们」。「神必自己预备羊羔」也被联系到约翰福音 1:29「神的羔羊」。",
+        "en": "Christians often see Isaac as a type of Christ: 'only son', 'whom you love', carrying wood up the hill, the third day. The difference: Isaac was spared, while John 3:16 says God 'gave his only Son'. 'God will provide the lamb' is linked to 'the Lamb of God' in John 1:29."
+      },
+      "relatedVerses": [
+        2,
+        6,
+        8,
+        13
       ],
       "tag": {
         "zh": "核心教导",
@@ -60,23 +101,22 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q5",
       "question": {
-        "zh": "这件事与基督有什么联系？",
-        "en": "How does this connect to Christ?"
+        "zh": "摩利亚山在哪里？",
+        "en": "Where is Mount Moriah?"
       },
       "answer": {
-        "zh": "基督徒传统常把以撒驮柴（22:6）、神预备羊羔（22:8,14）与基督联系起来，约翰福音 1:29 称耶稣为「神的羔羊」。这是后来的神学呼应，经文本身强调的是亚伯拉罕的信靠与神的预备。",
-        "en": "Christian tradition often links Isaac carrying the wood (22:6) and God providing the lamb (22:8, 14) to Christ; John 1:29 calls Jesus 'the Lamb of God.' This is a later theological echo; the passage itself stresses Abraham's trust and God's provision."
+        "zh": "历代志下 3:1 说所罗门在「摩利亚山」建造圣殿，所以传统认为摩利亚就是耶路撒冷的圣殿山。也有学者认为两者的联系是后来的传统。",
+        "en": "2 Chronicles 3:1 says Solomon built the temple on 'Mount Moriah', so tradition identifies Moriah with Jerusalem's temple mount. Some scholars see the link as later tradition."
       },
       "relatedVerses": [
-        6,
-        8,
+        2,
         14
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -84,78 +124,121 @@
     {
       "id": "h1",
       "verses": [
-        8
+        2
       ],
       "title": {
-        "zh": "神必预备",
-        "en": "God Will Provide"
+        "zh": "你所爱的独生子",
+        "en": "Your Only Son, Whom You Love"
       },
       "note": {
-        "zh": "亚伯拉罕对以撒的回答。",
-        "en": "Abraham's answer to Isaac."
+        "zh": "神要的是亚伯拉罕最珍贵的，这是信心最深的试验。",
+        "en": "God asks for what Abraham holds most dear, the deepest test of faith."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     },
     {
       "id": "h2",
       "verses": [
-        12
+        8
       ],
       "title": {
-        "zh": "现在我知道",
-        "en": "Now I Know"
+        "zh": "神必自己预备",
+        "en": "God Himself Will Provide"
       },
       "note": {
-        "zh": "神阻止亚伯拉罕，显明他的敬畏。",
-        "en": "God stops Abraham and acknowledges his fear of God."
+        "zh": "在最黑暗的路上，亚伯拉罕仍相信神会预备。",
+        "en": "On the darkest road Abraham still trusts God to provide."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h3",
       "verses": [
-        18
+        12,
+        13
       ],
       "title": {
-        "zh": "万国必因你的后裔得福",
-        "en": "All Nations Blessed Through Your Offspring"
+        "zh": "住手与替代",
+        "en": "Stop, and a Substitute"
       },
       "note": {
-        "zh": "再次重申普世的祝福。",
-        "en": "The universal blessing is reaffirmed."
+        "zh": "神阻止了献子，并亲自预备公羊代替。",
+        "en": "God stops the sacrifice and provides a ram in his place."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "万国因你的后裔得福",
+        "en": "Blessing for All Nations"
+      },
+      "note": {
+        "zh": "试验之后，神再次确认要借这家祝福全地。",
+        "en": "After the test, God reaffirms blessing the whole earth through this family."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 2,
-      "word": "独生子",
+      "verse": 1,
+      "word": "试验",
       "note": {
-        "zh": "指应许之子以撒，强调这个要求的重量。",
-        "en": "Refers to Isaac, the promised son, stressing the weight of the demand."
+        "zh": "不是引诱人犯罪，而是显明并炼净信心。",
+        "en": "Not tempting to sin, but proving and refining faith."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "回到你们这里",
+      "note": {
+        "zh": "亚伯拉罕说「我们」要回来，暗示他的信心。",
+        "en": "Abraham says 'we' will return, hinting at his faith."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "捆绑",
+      "note": {
+        "zh": "犹太传统称本章为 Akedah，意为「捆绑」。",
+        "en": "Jewish tradition calls this chapter the Akedah, 'the binding'."
       }
     },
     {
       "verse": 14,
       "word": "耶和华以勒",
       "note": {
-        "zh": "意为「耶和华必预备」。",
-        "en": "Means 'The LORD will provide.'"
+        "zh": "希伯来文直译「耶和华必看见」，引申为预备。",
+        "en": "Literally 'the LORD will see', hence 'provide'."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "利百加",
+      "note": {
+        "zh": "预告以撒未来的妻子。",
+        "en": "Introduces Isaac's future wife."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "当神似乎要你放下最宝贵的东西时，可以记得祂是预备的神。把最爱的交在祂手中，反而更安稳。",
-    "en": "When God seems to ask you to release what is most precious, remember he is the God who provides. Entrusting what you love most to him brings deeper security."
+    "zh": "信心有时意味着把最珍贵的交托给神，相信他必预备。这段经文不是要我们伤害任何人，而是让我们看见神亲自预备了羔羊。今天可以把一件我们紧紧抓住的事交托给神。",
+    "en": "Faith sometimes means entrusting what we hold dearest to God, believing he will provide. This passage does not call us to harm anyone; it shows God himself provides the lamb. Today we might entrust to God something we grip tightly."
   }
 }

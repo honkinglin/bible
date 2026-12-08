@@ -2,58 +2,98 @@
   "bookId": "genesis",
   "chapter": 21,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 21 章：以撒出生，夏甲被逐",
-    "en": "Genesis 21: Isaac Born, Hagar Sent Away"
+    "zh": "创世记 第 21 章：以撒出生与夏甲被赶出",
+    "en": "Genesis 21: Isaac's Birth and Hagar's Departure"
   },
   "subtitle": {
-    "zh": "神按应许使撒拉生子；夏甲和以实玛利被打发走，神在旷野看顾他们；亚伯拉罕与亚比米勒立约。",
-    "en": "God fulfills his promise as Sarah bears Isaac; Hagar and Ishmael are sent away and cared for; Abraham makes a covenant with Abimelech."
+    "zh": "神使我喜笑，凡听见的必与我一同喜笑",
+    "en": "God has made me laugh, and everyone who hears of this will laugh with me."
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶和华照着所说的眷顾撒拉，她就怀孕，在亚伯拉罕年老时生了一个儿子，起名以撒。以撒生后第八天，亚伯拉罕为他行割礼。撒拉说：「神使我欢笑。」以撒断奶那天，撒拉看见夏甲的儿子戏笑，就要亚伯拉罕赶走他们。亚伯拉罕为难，神说要听撒拉的话，也说必使以实玛利成为大国。夏甲在别是巴的旷野水尽，神的使者从天上呼唤她，开她的眼，使她看见水井，神也与孩子同在。后来亚比米勒与亚伯拉罕在别是巴立约，亚伯拉罕在那里栽下垂丝柳，求告永生神的名。",
-    "en": "The LORD attends to Sarah as promised, and she bears Isaac to Abraham in his old age; Abraham circumcises him at eight days. Sarah says, 'God has made me laugh.' At Isaac's weaning feast Sarah sees Ishmael mocking and asks Abraham to expel Hagar and her son. Abraham is distressed, but God tells him to listen to Sarah and promises to make Ishmael a nation too. In the Wilderness of Beersheba Hagar's water runs out; the angel of God calls from heaven, opens her eyes to a well, and God is with the boy. Abimelech and Abraham then make a covenant at Beersheba, where Abraham plants a tamarisk and calls on the Eternal God."
+    "zh": "耶和华照他所说的眷顾撒拉，她在亚伯拉罕一百岁时生了以撒，撒拉说「神使我喜笑」（1–7）。以撒断奶时，撒拉看见以实玛利戏笑，就要亚伯拉罕赶出夏甲母子；亚伯拉罕很忧愁，神叫他听撒拉的话，并应许以实玛利也必成为一国（8–13）。夏甲带着孩子在别是巴的旷野迷路，水喝尽了，她坐在远处哭泣；神听见童子的声音，开她的眼睛看见水井（14–21）。最后亚伯拉罕与亚比米勒在别是巴立约（22–34）。",
+    "en": "The LORD visits Sarah as promised; she bears Isaac when Abraham is a hundred, and says, 'God has made me laugh' (1–7). At Isaac's weaning Sarah sees Ishmael mocking and demands that Hagar and her son be driven out; Abraham is distressed, but God tells him to listen to Sarah and promises Ishmael will also become a nation (8–13). Hagar wanders in the wilderness of Beersheba; when the water runs out she sits weeping at a distance, and God hears the boy and opens her eyes to a well (14–21). Abraham then makes a covenant with Abimelech at Beersheba (22–34)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "撒拉为什么要赶走夏甲母子？",
-        "en": "Why does Sarah want Hagar and Ishmael sent away?"
+        "zh": "以撒的出生为什么重要？",
+        "en": "Why does Isaac's birth matter?"
       },
       "answer": {
-        "zh": "撒拉看见以实玛利戏笑以撒（21:9），担心他将来与以撒共同承受产业（21:10）。这一幕令人痛心，亚伯拉罕也很忧愁（21:11）。神吩咐他听撒拉的话，因为应许要借以撒延续，同时保证以实玛利也要成为一国（21:12-13）。加拉太书 4:21-31 也借此作了寓意讲解。",
-        "en": "Sarah sees Ishmael mocking Isaac (21:9) and fears he will share the inheritance (21:10). The scene is painful and Abraham is greatly distressed (21:11). God tells him to listen to Sarah because the promise runs through Isaac, while assuring that Ishmael will also become a nation (21:12-13). Paul draws an allegory from it in Galatians 4:21-31."
+        "zh": "从第 12 章蒙召到现在，亚伯拉罕等了二十五年。以撒的出生说明神的应许不靠人的能力：一百岁的父亲、九十岁且不能生育的母亲。经文强调「照他所说的」，重复三次，突出神的信实。",
+        "en": "Abraham has waited twenty-five years since his call in chapter 12. Isaac's birth shows God's promise does not rest on human ability: a hundred-year-old father and a barren ninety-year-old mother. The text stresses 'as he had said', highlighting God's faithfulness."
       },
       "relatedVerses": [
-        9,
-        10,
-        12,
-        13
+        1,
+        2,
+        5
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "神怎样对待被赶走的夏甲？",
-        "en": "How does God treat the outcast Hagar?"
+        "zh": "撒拉赶走夏甲母子，神为什么同意？",
+        "en": "Why did God agree to Sarah expelling Hagar and her son?"
       },
       "answer": {
-        "zh": "夏甲在旷野水尽，把孩子放在灌木下，自己不忍看他死。神听见孩子的声音，使者从天上呼唤她，叫她不要惧怕（21:16-17），并开她的眼看见水井（21:19）。神不仅看顾以撒，也看顾被排除在应许线之外的人。",
-        "en": "In the wilderness Hagar's water runs out; she places the boy under a bush and cannot watch him die. God hears the boy's voice, the angel calls to her not to fear (21:16-17), and opens her eyes to a well (21:19). God cares not only for Isaac but also for those outside the promised line."
+        "zh": "这是很难读的经文。撒拉的要求出于保护以撒的继承权，也夹杂着嫉妒；夏甲母子是家中最弱势的人。神叫亚伯拉罕听从，同时亲自承担照顾夏甲母子的责任，应许以实玛利成为大国。经文没有把撒拉的态度当作榜样，也不能用来为排斥、驱逐弱势者辩护。",
+        "en": "This is hard to read. Sarah acts to protect Isaac's inheritance, mixed with jealousy; Hagar and her son are the most vulnerable in the household. God tells Abraham to comply while taking on their care himself, promising Ishmael a great nation. The text does not hold up Sarah's attitude as a model, nor can it justify excluding or expelling the vulnerable."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "以实玛利的「戏笑」是什么意思？",
+        "en": "What was Ishmael's 'mocking'?"
+      },
+      "answer": {
+        "zh": "希伯来文与「以撒」（笑）同一字根，可以理解为嘲笑、戏弄，也可能只是玩耍。加拉太书 4:29 把它理解为「逼迫」。经文没有细说，读者对以实玛利的过错程度看法不一。",
+        "en": "The Hebrew shares the root of 'Isaac' (laugh) and can mean mocking or teasing, or simply playing. Galatians 4:29 reads it as 'persecuting'. The text does not elaborate, and readers differ on how serious it was."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "神在旷野如何对待夏甲？",
+        "en": "How did God treat Hagar in the wilderness?"
+      },
+      "answer": {
+        "zh": "当夏甲绝望到不忍看孩子死去时，「神听见童子的声音」，呼叫她说「不要害怕」，并开她的眼睛看见水井。这与第 16 章「看顾人的神」相呼应：被赶出的人仍在神的眼中。经文说「神保佑童子」，他在旷野长大。",
+        "en": "When Hagar despairs and cannot bear to watch her child die, 'God heard the voice of the boy', tells her 'Do not be afraid' and opens her eyes to a well. It echoes 'the God who sees' in chapter 16: the expelled remain in God's sight. 'God was with the boy' as he grew up in the wilderness."
       },
       "relatedVerses": [
         16,
         17,
+        18,
         19,
         20
       ],
@@ -63,24 +103,22 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q5",
       "question": {
-        "zh": "「别是巴」是什么意思？",
-        "en": "What does 'Beersheba' mean?"
+        "zh": "保罗在加拉太书怎样使用这段故事？",
+        "en": "How does Paul use this story in Galatians?"
       },
       "answer": {
-        "zh": "经文说那地叫别是巴，因为二人在那里起誓（21:31）。这个名字可以理解为「誓言之井」，也可理解为「七口井」，与七只母羊羔作证有关（21:28-30）。亚伯拉罕在那里求告永生神的名（21:33）。",
-        "en": "The text says the place was called Beersheba because the two swore an oath there (21:31). The name can mean 'well of the oath' or 'well of seven,' tied to the seven ewe lambs as witness (21:28-30). There Abraham calls on the Eternal God (21:33)."
+        "zh": "保罗在加拉太书 4:21–31 把夏甲与撒拉作为两约的「比方」，说明靠律法与靠应许的分别。这是寓意式的应用，不是对夏甲或以实玛利后裔的族群判断，不能用来贬低任何民族。",
+        "en": "In Galatians 4:21–31 Paul uses Hagar and Sarah as an allegory of two covenants, contrasting law and promise. It is an allegorical application, not an ethnic verdict on Hagar or Ishmael's descendants, and must not be used to demean any people."
       },
       "relatedVerses": [
-        28,
-        30,
-        31,
-        33
+        10,
+        12
       ],
       "tag": {
-        "zh": "字词解释",
-        "en": "Word Study"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -92,57 +130,119 @@
         2
       ],
       "title": {
-        "zh": "神照应许成就",
-        "en": "God Fulfills His Promise"
+        "zh": "照他所说的",
+        "en": "As He Had Said"
       },
       "note": {
-        "zh": "「正当神所说的日期」，强调神的信实。",
-        "en": "'At the very time God had promised' stresses God's faithfulness."
+        "zh": "等了二十五年，神的应许终于成就。",
+        "en": "After twenty-five years, God's promise is fulfilled."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h2",
       "verses": [
-        17
+        6
       ],
       "title": {
-        "zh": "神听见孩童的声音",
-        "en": "God Heard the Boy's Voice"
+        "zh": "神使我喜笑",
+        "en": "God Has Made Me Laugh"
       },
       "note": {
-        "zh": "以实玛利的名字「神听见」得到印证。",
-        "en": "Ishmael's name, 'God hears,' is confirmed."
+        "zh": "曾经怀疑的笑，变成了喜乐的笑。",
+        "en": "Laughter of doubt becomes laughter of joy."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11
+      ],
+      "title": {
+        "zh": "赶出使女",
+        "en": "Driving Out the Slave Woman"
+      },
+      "note": {
+        "zh": "家中的冲突让最弱势的母子承受最大的痛苦。",
+        "en": "Household conflict falls hardest on the most vulnerable mother and child."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        19
+      ],
+      "title": {
+        "zh": "神听见童子的声音",
+        "en": "God Heard the Boy"
+      },
+      "note": {
+        "zh": "在绝望的旷野中，神听见、并开了夏甲的眼睛。",
+        "en": "In the desperate wilderness, God hears and opens Hagar's eyes."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 6,
-      "word": "欢笑",
+      "verse": 3,
+      "word": "以撒",
       "note": {
-        "zh": "「笑」与「以撒」同源，从怀疑的笑变为喜乐的笑。",
-        "en": "'Laugh' shares a root with 'Isaac,' shifting from skeptical laughter to joy."
+        "zh": "意为「他笑」。",
+        "en": "Means 'he laughs'."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "断奶",
+      "note": {
+        "zh": "古代孩子约两三岁断奶，常设宴庆祝（凭记忆，需核对）。",
+        "en": "Children were weaned around two or three, often with a feast (from memory, to be checked)."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "皮袋",
+      "note": {
+        "zh": "用兽皮做的水袋。",
+        "en": "A water container made of animal hide."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "别是巴",
+      "note": {
+        "zh": "意为「盟誓之井」或「七之井」。",
+        "en": "Means 'well of the oath' or 'well of seven'."
       }
     },
     {
       "verse": 33,
-      "word": "永生神",
+      "word": "垂丝柳树",
       "note": {
-        "zh": "原文为 El Olam，强调神是永远的。",
-        "en": "Hebrew El Olam, stressing that God is eternal."
+        "zh": "耐旱的树，种树可能表示长期定居。",
+        "en": "A drought-hardy tree; planting it may signal settling long-term."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "神的应许会在祂的时间成就。即使人间的安排令人心痛，神仍看顾每一个受苦的人。",
-    "en": "God's promises are fulfilled in his time. Even when human arrangements are painful, God still cares for every sufferer."
+    "zh": "神的应许有时要等很久，但他是信实的。夏甲的故事也提醒我们：神看见被排挤、被赶出的人。若你正处在被拒绝或无依无靠的处境，请寻求可信任的人和当地机构的帮助；我们也可以成为别人旷野中的那口井。",
+    "en": "God's promises may take long, but he is faithful. Hagar's story reminds us God sees the excluded and cast out. If you are facing rejection or have nowhere to turn, please seek help from trusted people and local services; we too can be a well in someone's wilderness."
   }
 }

@@ -2,33 +2,33 @@
   "bookId": "genesis",
   "chapter": 29,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 29 章：雅各娶利亚与拉结",
-    "en": "Genesis 29: Jacob Marries Leah and Rachel"
+    "zh": "创世记 第 29 章：雅各、拉结与利亚",
+    "en": "Genesis 29: Jacob, Rachel and Leah"
   },
   "subtitle": {
-    "zh": "雅各在井边遇见拉结，为她服事七年，却被拉班用利亚替换；他再服事七年，娶了拉结；利亚生了四个儿子。",
-    "en": "Jacob meets Rachel at a well, serves seven years for her, is given Leah instead, serves seven more for Rachel; Leah bears four sons."
+    "zh": "他因为深爱拉结，就看这七年如同几天。",
+    "en": "yet it seemed but a few days because of his love for her."
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "雅各到了东方人的地方，在井边遇见牧羊人，拉结带着父亲的羊来了。雅各给她打水，吻她，放声而哭，告诉她自己是利百加的儿子。拉班接他住下，雅各愿为拉结服事七年，那些年在他看来如同几天，因为他爱她。婚礼当晚，拉班把利亚送入洞房，早晨雅各才发现。拉班说，我们这里的规矩，小女儿不能先嫁，并要他再服事七年。雅各过了七天娶了拉结，爱拉结胜过利亚。耶和华见利亚失宠，就使她生育，生了流便、西缅、利未、犹大，拉结却不生育。",
-    "en": "Jacob reaches the land of the east and meets shepherds at a well; Rachel arrives with her father's sheep. He waters them, kisses her, weeps aloud, and tells her he is Rebekah's son. Laban welcomes him, and Jacob agrees to serve seven years for Rachel, which seem like a few days because he loves her. On the wedding night Laban gives him Leah, and only in the morning does Jacob discover it. Laban says it is not their custom for the younger to marry first and asks seven more years. Jacob marries Rachel a week later and loves her more. The LORD sees Leah is unloved and opens her womb: Reuben, Simeon, Levi, Judah; Rachel remains barren."
+    "zh": "雅各来到东方，在井旁遇见舅舅拉班的女儿拉结，为她挪开井口的石头，亲她并放声而哭（1–12）。拉班接待他，雅各愿意为拉结服事七年，因为深爱她，七年如同几天（13–20）。婚宴之夜，拉班却把姐姐利亚送进去，雅各早晨才发现，拉班说「大女儿还没有给人，先把小女儿给人，在我们这地方没有这规矩」，要他再服事七年娶拉结（21–30）。耶和华见利亚失宠，就使她生育，她接连生了流便、西缅、利未、犹大，每个名字都表达她渴望被爱，最后说「这回我要赞美耶和华」（31–35）。",
+    "en": "Jacob reaches the east and meets Laban's daughter Rachel at a well; he rolls away the stone, kisses her and weeps aloud (1–12). Laban welcomes him; Jacob agrees to serve seven years for Rachel, which seem like a few days because he loves her (13–20). On the wedding night Laban substitutes the elder daughter Leah; at dawn Jacob discovers it, and Laban says it is not their custom to give the younger before the older, requiring seven more years for Rachel (21–30). The LORD sees Leah is unloved and opens her womb; she bears Reuben, Simeon, Levi and Judah, each name voicing her longing to be loved, and finally says, 'This time I will praise the LORD' (31–35)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "雅各被拉班欺骗，有没有讽刺意味？",
-        "en": "Is there irony in Jacob being deceived by Laban?"
+        "zh": "雅各被拉班欺骗，是报应吗？",
+        "en": "Was Laban's deception of Jacob payback?"
       },
       "answer": {
-        "zh": "雅各曾借着夜色、伪装骗取兄长的祝福；现在又在夜里被拉班用另一个新娘欺骗。他骗了「长子」的名分，如今被迫娶了「长女」。许多读者看到这里有因果呼应，但经文没有明说，只让读者自己体会。",
-        "en": "Jacob once used disguise to take his elder brother's blessing; now Laban deceives him by night with another bride. He took the 'firstborn's' blessing and must marry the 'firstborn' daughter. Many readers see a deliberate echo, though the text leaves it unstated."
+        "zh": "经文没有用「报应」这个词，但其中的呼应很明显：雅各曾利用父亲眼花，冒充哥哥；现在他在黑暗中被姐姐「冒充」妹妹，拉班的话（「先把小女儿给人」）更像是在提醒他长幼次序。叙事让读者看见欺骗者也尝到被欺骗的痛苦。",
+        "en": "The text does not say 'payback', but the echoes are clear: Jacob exploited his father's blindness to impersonate his elder brother; now in the dark the elder sister is substituted for the younger, and Laban's words about the firstborn sound like a pointed reminder. The narrative lets the deceiver taste deception."
       },
       "relatedVerses": [
         23,
@@ -37,22 +37,43 @@
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "神怎样对待不被爱的利亚？",
-        "en": "How does God treat the unloved Leah?"
+        "zh": "圣经赞同一夫多妻吗？",
+        "en": "Does the Bible endorse polygamy?"
       },
       "answer": {
-        "zh": "耶和华见利亚失宠，就使她生育（29:31）。她给孩子起的名字反映了她的心情：流便是「看见我的苦情」，西缅是「听见」，利未是「联合」，犹大是「赞美」（29:32-35）。最后一个名字显示她转向赞美神，犹大后来成为大卫与基督的祖先。",
-        "en": "The LORD sees that Leah is unloved and opens her womb (29:31). Her sons' names reflect her heart: Reuben, 'he has seen my affliction'; Simeon, 'heard'; Levi, 'attached'; Judah, 'praise' (29:32-35). The last shows her turning to praise God; Judah becomes an ancestor of David and of Christ."
+        "zh": "圣经记载了族长的一夫多妻，但叙事显示它带来的痛苦：嫉妒、竞争、被冷落。创世记 2:24 的创造秩序是一男一女，耶稣也引用这节（马太福音 19:4–6）。所以多数基督徒认为这些记载是描述，而不是推荐。",
+        "en": "Scripture records the patriarchs' polygamy, but the narratives show its pain: jealousy, rivalry, neglect. The creation pattern in Genesis 2:24 is one man and one woman, quoted by Jesus (Matthew 19:4–6). Most Christians see these accounts as descriptive, not prescriptive."
+      },
+      "relatedVerses": [
+        28,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "利亚的处境告诉我们什么？",
+        "en": "What does Leah's situation tell us?"
+      },
+      "answer": {
+        "zh": "利亚被父亲当作交易的工具，又在婚姻中不被丈夫所爱。她给孩子起的名字表达心声：「我的丈夫必爱我」「耶和华因听见我失宠」。神看见了她（31 节）。到第四个儿子，她的焦点转向赞美神。犹大后来成为王室与弥赛亚的支派。",
+        "en": "Leah was used by her father as a bargaining tool and unloved in marriage. Her sons' names voice her heart: 'Surely my husband will love me', 'the LORD heard that I am unloved'. God saw her (v. 31). With her fourth son her focus turns to praising God. Judah becomes the royal, messianic tribe."
       },
       "relatedVerses": [
         31,
         32,
+        33,
         35
       ],
       "tag": {
@@ -61,22 +82,42 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q4",
       "question": {
-        "zh": "七年为何「如同几天」？",
-        "en": "Why did seven years seem like a few days?"
+        "zh": "利亚和拉结在这件事中有选择吗？",
+        "en": "Did Leah and Rachel have a choice?"
       },
       "answer": {
-        "zh": "经文说因为他爱拉结（29:20）。爱使等待变得轻省。这也是圣经中描写爱情的名句，同时提醒读者这段婚姻关系后来仍充满偏爱与竞争。",
-        "en": "The text says because he loved Rachel (29:20). Love makes waiting light. It is a famous line about love in the Bible, yet the marriage later remains full of favoritism and rivalry."
+        "zh": "经文没有记载她们的意见。两姐妹都被父亲安排，利亚被迫参与欺骗，拉结的婚约被延迟，两人后来都说父亲「把我们卖了」（31:15）。她们是被利用的一方，读这段时不应责怪她们。",
+        "en": "The text records no opinion from them. Both sisters were arranged by their father; Leah was made part of the deception and Rachel's marriage delayed. Both later say their father 'sold us' (31:15). They were the ones used, and should not be blamed."
       },
       "relatedVerses": [
-        18,
-        20
+        23,
+        24,
+        28
       ],
       "tag": {
-        "zh": "字词解释",
-        "en": "Word Study"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "雅各在井旁「放声而哭」是为什么？",
+        "en": "Why did Jacob weep aloud at the well?"
+      },
+      "answer": {
+        "zh": "经过长途逃亡，雅各终于见到亲人，可能是释放了长久的孤单、恐惧和思乡。这也是一个有血有肉的雅各：他不只是狡猾的人，也有深厚的感情。",
+        "en": "After a long flight, Jacob at last meets family, perhaps releasing long loneliness, fear and homesickness. It shows a flesh-and-blood Jacob: not only cunning but deeply emotional."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -87,20 +128,38 @@
         20
       ],
       "title": {
-        "zh": "如同几天",
-        "en": "A Few Days"
+        "zh": "七年如同几天",
+        "en": "Seven Years Like a Few Days"
       },
       "note": {
-        "zh": "爱使七年显得短暂。",
-        "en": "Love makes seven years seem short."
+        "zh": "真爱让漫长的等待显得短暂。",
+        "en": "True love makes a long wait seem brief."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h2",
+      "verses": [
+        25
+      ],
+      "title": {
+        "zh": "你为什么欺哄我？",
+        "en": "Why Have You Deceived Me?"
+      },
+      "note": {
+        "zh": "欺骗者第一次尝到被欺骗的滋味。",
+        "en": "The deceiver tastes deception for the first time."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
       "verses": [
         31
       ],
@@ -109,27 +168,77 @@
         "en": "The LORD Saw Leah Was Unloved"
       },
       "note": {
-        "zh": "神眷顾被冷落的人。",
-        "en": "God cares for the neglected."
+        "zh": "被冷落的人，神看见了。",
+        "en": "God sees the one who is neglected."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        35
+      ],
+      "title": {
+        "zh": "这回我要赞美耶和华",
+        "en": "This Time I Will Praise the LORD"
+      },
+      "note": {
+        "zh": "利亚的焦点从渴望丈夫的爱转向赞美神。",
+        "en": "Leah's focus shifts from longing for her husband's love to praising God."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 35,
-      "word": "犹大",
+      "verse": 2,
+      "word": "井",
       "note": {
-        "zh": "意为「赞美」，利亚此时说「这回我要赞美耶和华」。",
-        "en": "Means 'praise'; Leah says, 'This time I will praise the LORD.'"
+        "zh": "井旁是圣经中常见的相遇之地（参 24 章）。",
+        "en": "Wells are common meeting places in Scripture (cf. ch. 24)."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "眼睛没有神气",
+      "note": {
+        "zh": "意思不确定，可能是「柔和」或「无神」。",
+        "en": "Uncertain; may mean 'tender' or 'dull'."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "使女",
+      "note": {
+        "zh": "陪嫁的女奴，后来成为雅各的妾（30 章）。",
+        "en": "A slave given with the bride, later Jacob's concubine (ch. 30)."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "满了七日",
+      "note": {
+        "zh": "婚宴通常持续七天。",
+        "en": "Wedding feasts usually lasted a week."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "流便",
+      "note": {
+        "zh": "意为「看哪，一个儿子」，与「看见我的苦情」谐音。",
+        "en": "Means 'see, a son', echoing 'seen my misery'."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "被忽略的人也在神眼中。把失望带到神面前，可以让心转向赞美。",
-    "en": "Those overlooked are seen by God. Bringing disappointment to God can turn the heart toward praise."
+    "zh": "利亚渴望被爱，最后在神里面找到赞美的理由。若你觉得在关系中被冷落，愿你知道神看见你；也可以向可信任的人倾诉。今天也可以想一想，我们是否在无意中冷落了身边的人。",
+    "en": "Leah longed to be loved and finally found reason to praise in God. If you feel neglected in a relationship, may you know God sees you, and talk with someone you trust. Today also consider whether we unknowingly neglect those near us."
   }
 }

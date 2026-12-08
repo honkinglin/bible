@@ -2,81 +2,118 @@
   "bookId": "genesis",
   "chapter": 23,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 23 章：撒拉之死与麦比拉洞",
+    "zh": "创世记 第 23 章：撒拉去世与麦比拉洞",
     "en": "Genesis 23: Sarah's Death and the Cave of Machpelah"
   },
   "subtitle": {
-    "zh": "撒拉享年一百二十七岁；亚伯拉罕向赫人买下麦比拉洞，作为葬地，也是应许之地的第一块产业。",
-    "en": "Sarah dies at 127; Abraham buys the cave of Machpelah from the Hittites, the first piece of the promised land he owns."
+    "zh": "我在你们中间是外人，是寄居的。",
+    "en": "I am a foreigner and an outsider among you."
   },
   "readingTime": "5 min",
   "funOverview": {
-    "zh": "撒拉一百二十七岁，死在迦南地的基列亚巴，就是希伯仑，亚伯拉罕为她哀哭。他对赫人说：「我在你们中间是外人，是寄居的，求你们给我一块地，好埋葬我的死人。」赫人称他为「神所立的王子」，愿意把最好的坟墓给他。亚伯拉罕向人下拜，请以弗仑把田头的麦比拉洞卖给他。以弗仑说要白送，亚伯拉罕坚持付价，以弗仑说地值四百舍客勒银子，亚伯拉罕就照商人通用的平，在赫人众人面前称了银子。田和洞于是归亚伯拉罕为业，他把撒拉埋在那里。",
-    "en": "Sarah dies at 127 at Kiriath-arba, that is Hebron, and Abraham mourns. He tells the Hittites, 'I am a foreigner and an outsider among you. Give me a burial site.' They call him a prince of God and offer their finest tombs. Abraham bows and asks to buy the cave of Machpelah from Ephron. Ephron offers it as a gift, Abraham insists on paying, and Ephron names a price of four hundred shekels of silver. Abraham weighs it out before the Hittites at the city gate, and the field and cave become his possession, where he buries Sarah."
+    "zh": "撒拉享寿一百二十七岁，死在希伯仑，亚伯拉罕为她哀恸哭号（1–2）。他向赫人说，自己在他们中间是外人、是寄居的，求一块地埋葬亡妻（3–4）。赫人尊称他为「尊大的王子」，愿意让他任选坟地（5–6）。亚伯拉罕请求购买以弗仑在麦比拉的洞，以弗仑先说要白送，后来提出四百舍客勒银子的价钱，亚伯拉罕照数称给他（7–16）。那田和洞就正式归亚伯拉罕为业，他把撒拉埋葬在那里（17–20）。",
+    "en": "Sarah dies at 127 in Hebron, and Abraham mourns and weeps for her (1–2). He tells the Hittites he is a foreigner and outsider and asks for a burial site (3–4). They honor him as 'a mighty prince' and offer any tomb (5–6). Abraham asks to buy Ephron's cave at Machpelah; Ephron first offers it free, then names 400 shekels of silver, and Abraham weighs it out (7–16). The field and cave become Abraham's property, and he buries Sarah there (17–20)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么这一章写得这么详细？",
-        "en": "Why is this chapter so detailed?"
+        "zh": "为什么用一整章记载买坟地？",
+        "en": "Why devote a whole chapter to buying a grave?"
       },
       "answer": {
-        "zh": "这是亚伯拉罕在应许之地第一次取得产业，买卖在城门口公开进行，并有见证人（23:10,16-18）。这使他的家族在迦南有了合法的立足点，也表明他对应许的信心：他把亡妻葬在这片他相信将来要属于后裔的地上。",
-        "en": "It is the first property Abraham acquires in the promised land, transacted publicly at the city gate with witnesses (23:10, 16-18). It gives his family a legal foothold in Canaan and reflects his faith: he buries his wife in a land he believes will belong to his descendants."
+        "zh": "神应许把迦南全地赐给亚伯拉罕的后裔，但到他晚年，他在那里拥有的只是一块坟地。这块地是应许的「首期」，也表达他相信后裔将来要承受这地。后来亚伯拉罕、以撒、雅各等都葬在这里（49:29–32）。",
+        "en": "God promised all Canaan to Abraham's offspring, yet in old age he owns only a burial plot. It is a 'down payment' on the promise, expressing faith that his descendants will inherit the land. Abraham, Isaac and Jacob are later buried there (49:29–32)."
       },
       "relatedVerses": [
-        10,
-        16,
-        18
+        17,
+        18,
+        19,
+        20
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Background"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「外人，是寄居的」是什么意思？",
-        "en": "What does 'foreigner and outsider' mean?"
+        "zh": "以弗仑说要白送，是真心的吗？",
+        "en": "Was Ephron sincere in offering the land free?"
       },
       "answer": {
-        "zh": "亚伯拉罕说自己在赫人中是外人、寄居的（23:4），没有土地所有权。希伯来书 11:9-16 把他描述为在应许之地像外人寄居，渴望更美的家乡。",
-        "en": "Abraham says he is a foreigner and outsider among the Hittites (23:4), without landholding rights. Hebrews 11:9-16 describes him as living like a foreigner in the promised land, longing for a better homeland."
+        "zh": "这符合古代近东的讨价还价礼节：先表示慷慨，再提出价钱。「四百舍客勒」在当时可能是相当高的价钱（凭记忆，需核对）。亚伯拉罕坚持公开付全款，是为了确保这块地合法地永远归他，不留后患。",
+        "en": "It fits ancient Near Eastern bargaining etiquette: first a show of generosity, then a price. Four hundred shekels may have been quite high (from memory, to be checked). Abraham insists on paying in full publicly so the land is legally and permanently his."
       },
       "relatedVerses": [
-        4
+        11,
+        15,
+        16
       ],
       "tag": {
-        "zh": "字词解释",
-        "en": "Word Study"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "以弗仑说「白送」，亚伯拉罕为什么坚持付钱？",
-        "en": "Why does Abraham insist on paying when Ephron offers it free?"
+        "zh": "「外人、寄居的」对信徒有什么意义？",
+        "en": "What does 'foreigner and outsider' mean for believers?"
       },
       "answer": {
-        "zh": "以弗仑说要把田和洞送给他（23:11），按当时礼节这往往是谈价的开场。亚伯拉罕坚持付全价（23:13），这样产业权没有争议，后代也不会有人声称是被施舍的。",
-        "en": "Ephron says he gives the field and cave (23:11), which in the custom of the time was often an opening for bargaining. Abraham insists on paying in full (23:13), so title is beyond dispute and no one can later claim it was a gift."
+        "zh": "亚伯拉罕虽有应许，却以寄居者的身份生活。希伯来书 11:13 说先祖们「承认自己在世上是客旅，是寄居的」，所羡慕的是「更美的家乡」。这也提醒信徒善待寄居的外人，因为自己也曾是寄居者。",
+        "en": "Though promised the land, Abraham lived as a sojourner. Hebrews 11:13 says the patriarchs 'acknowledged that they were strangers and exiles', longing for 'a better country'. It also reminds believers to treat foreigners kindly, having been sojourners themselves."
       },
       "relatedVerses": [
-        11,
-        13,
-        15,
-        16
+        4
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "亚伯拉罕的哀哭说明什么？",
+        "en": "What does Abraham's weeping show?"
+      },
+      "answer": {
+        "zh": "信心之父也为失去妻子哀恸哭号。经文没有说有信心的人不该悲伤。哀伤是爱的表达，信心与哀伤可以同时存在。若你正经历丧亲之痛，允许自己哀伤，也可以寻求陪伴与支持。",
+        "en": "The father of faith mourns and weeps for his wife. The text never says the faithful should not grieve. Grief expresses love, and faith and grief can coexist. If you are bereaved, allow yourself to grieve and seek companionship and support."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "赫人是谁？",
+        "en": "Who were the Hittites?"
+      },
+      "answer": {
+        "zh": "小亚细亚有一个强大的赫梯帝国，但本章中住在希伯仑的「赫人」可能是迦南地的一个本地族群，两者的关系学者看法不一（凭记忆，需核对）。",
+        "en": "A powerful Hittite empire existed in Anatolia, but the 'Hittites' at Hebron here may be a local Canaanite group; scholars debate the relationship (from memory, to be checked)."
+      },
+      "relatedVerses": [
+        3,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -84,15 +121,15 @@
     {
       "id": "h1",
       "verses": [
-        4
+        2
       ],
       "title": {
-        "zh": "我是外人，是寄居的",
-        "en": "A Foreigner and Outsider"
+        "zh": "哀恸哭号",
+        "en": "Mourning and Weeping"
       },
       "note": {
-        "zh": "亚伯拉罕的自我认知。",
-        "en": "Abraham's self-understanding."
+        "zh": "信心之父也为所爱的人哀哭。",
+        "en": "The father of faith weeps for the one he loved."
       },
       "badge": {
         "zh": "核心教导",
@@ -102,42 +139,103 @@
     {
       "id": "h2",
       "verses": [
+        4
+      ],
+      "title": {
+        "zh": "外人与寄居的",
+        "en": "Foreigner and Outsider"
+      },
+      "note": {
+        "zh": "拥有应许的人，在世上仍以寄居者的身份生活。",
+        "en": "Those with the promise still live as sojourners."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
         16
       ],
       "title": {
-        "zh": "四百舍客勒银子",
-        "en": "Four Hundred Shekels of Silver"
+        "zh": "照数称银子",
+        "en": "Weighing Out the Silver"
       },
       "note": {
-        "zh": "应许之地的第一块产业。",
-        "en": "The first plot of the promised land."
+        "zh": "亚伯拉罕公开、正直地完成交易。",
+        "en": "Abraham completes the transaction openly and honestly."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20
+      ],
+      "title": {
+        "zh": "应许之地的第一块地",
+        "en": "The First Plot of the Promised Land"
+      },
+      "note": {
+        "zh": "一块坟地，成为神应许将要成就的记号。",
+        "en": "A burial plot becomes a sign that God's promise will be fulfilled."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 2,
-      "word": "基列亚巴",
+      "verse": 1,
+      "word": "一百二十七岁",
       "note": {
-        "zh": "即希伯仑的旧名。",
-        "en": "The older name of Hebron."
+        "zh": "撒拉是圣经中唯一记载寿数的女性。",
+        "en": "Sarah is the only woman whose age at death the Bible records."
       }
     },
     {
       "verse": 6,
-      "word": "神所立的王子",
+      "word": "尊大的王子",
       "note": {
-        "zh": "赫人对亚伯拉罕的尊称，显示他在当地受尊敬。",
-        "en": "The Hittites' respectful title for Abraham, showing his standing."
+        "zh": "直译「神的王子」，表示极大的尊敬。",
+        "en": "Literally 'prince of God', a mark of high respect."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "麦比拉",
+      "note": {
+        "zh": "可能意为「双重」，指双洞。",
+        "en": "Possibly 'double', referring to a double cave."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "城门",
+      "note": {
+        "zh": "公开交易需在城门口有见证人。",
+        "en": "Public transactions required witnesses at the city gate."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "舍客勒",
+      "note": {
+        "zh": "重量单位，当时还没有铸币。",
+        "en": "A unit of weight; coins did not yet exist."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "面对失去亲人的哀伤，亚伯拉罕既悲伤，也有条理地处理后事。信靠神不排斥哀哭，也不排斥务实。",
-    "en": "In grief Abraham both mourns and handles affairs with care. Trusting God does not exclude weeping or practicality."
+    "zh": "失去所爱的人时，哀伤是自然的，信心不要求我们压抑眼泪。亚伯拉罕在哀伤中仍然正直地处理事务，也在一块小小的坟地上抓住神的应许。若你正在哀伤中，愿你有人同行。",
+    "en": "Grief is natural when we lose loved ones; faith does not require suppressing tears. Abraham grieved yet handled matters honestly and held on to God's promise through a small burial plot. If you are grieving, may you have companions on the way."
   }
 }
