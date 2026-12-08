@@ -1,0 +1,263 @@
+{
+  "bookId": "judges",
+  "chapter": 21,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "士师记 第 21 章：为便雅悯找妻子",
+    "en": "Judges 21: Wives for Benjamin"
+  },
+  "subtitle": {
+    "zh": "那时以色列中没有王，各人任意而行。",
+    "en": "In those days there was no king in Israel; everyone did what was right in his own eyes."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "以色列人在米斯巴曾起誓不把女儿给便雅悯人为妻，战后他们在伯特利哀哭，因为缺了一个支派（1–3）。他们筑坛献祭，发现基列·雅比没有人来会众，就派一万二千勇士去杀尽那里的男子和已嫁的女子，只留下四百个未嫁的处女，带到示罗（4–12）。这些女子给了便雅悯人，还是不够（13–15）。长老想出办法：让便雅悯人在示罗的节期，埋伏在葡萄园，抢夺跳舞的女子为妻（16–23）。众人各归本地。最后一节重复：那时以色列中没有王，各人任意而行（24–25）。",
+    "en": "At Mizpah Israel had sworn not to give their daughters to Benjamin; after the war they weep at Bethel over a missing tribe (1–3). They build an altar and sacrifice, then find that Jabesh-gilead sent no one to the assembly; they send 12,000 warriors to kill all the men and married women, sparing 400 virgins, taken to Shiloh (4–12). These are given to Benjamin but are not enough (13–15). The elders plan: Benjamites hide in the vineyards at Shiloh's feast and seize dancing girls as wives (16–23). Everyone returns home. The book ends: no king in Israel, everyone did what was right in his own eyes (24–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么这一章读起来令人不安？",
+        "en": "Why is this chapter so disturbing?"
+      },
+      "answer": {
+        "zh": "为了拯救一个支派，以色列人遵守一个誓言，却违反更大的诫命：10–11 节灭绝基列·雅比，12 节掳走处女，21–23 节让人抢夺女子。他们用一个罪来解决另一个罪。作者把这些一并摆出来，最后一句说「各人任意而行」（25 节），不是称赞，而是定性。",
+        "en": "To save a tribe Israel keeps one oath while breaking greater commands: destroying Jabesh-gilead (vv. 10–11), taking virgins (v. 12), and having women seized (vv. 21–23). One wrong is used to remedy another. The narrator lays it out and concludes with \"everyone did what was right in his own eyes\" (v. 25), not praise but verdict."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        21,
+        22,
+        23,
+        25
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么他们这么看重誓言？",
+        "en": "Why do they treat the oath so seriously?"
+      },
+      "answer": {
+        "zh": "1、7、18 节反复提到誓言，同时对基列·雅比的另一个誓言（5 节：不来的必治死）也严格执行。诚然，遵守誓言在圣经里很重要（民数记 30 章），但这里的誓言本身是在愤怒中所发，执行起来导致了更多的伤害。这与 11 章的耶弗他呼应：鲁莽的誓言造成悲剧。",
+        "en": "The oath is mentioned repeatedly (vv. 1, 7, 18), and the other oath (v. 5, those absent must die) is enforced strictly. Keeping vows matters in Scripture (Numbers 30), but these were made in anger and enforcing them brings more harm. It echoes Jephthah in ch. 11: rash vows breed tragedy."
+      },
+      "relatedVerses": [
+        1,
+        5,
+        7,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "示罗的抢亲是神的吩咐吗？",
+        "en": "Was the Shiloh abduction commanded by God?"
+      },
+      "answer": {
+        "zh": "不是。16–22 节这是长老想出的办法，经文没有说他们求问神。他们用文字游戏：「不是你们给的，就不算有罪」（22 节）。这是在规避誓言的字面，却违背了它的精神。读者不应把这当作婚姻的榜样。",
+        "en": "No. Verses 16–22 are the elders' scheme; the text does not say they inquired of God. They use a technicality: \"it was not you who gave them\" (v. 22), dodging the oath's letter and breaching its spirit. It is not a model for marriage."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这个结尾与后面的书卷有什么联系？",
+        "en": "How does this ending link to what follows?"
+      },
+      "answer": {
+        "zh": "基列·雅比后来被扫罗解救（撒母耳记上 11 章），而扫罗是便雅悯人（撒母耳记上 9 章），许多人看到这是一个线索：扫罗的出身与这些事件有关。士师记以「没有王」结尾，为撒母耳记中的王权铺路。",
+        "en": "Jabesh-gilead is later rescued by Saul (1 Samuel 11), and Saul is a Benjamite (1 Samuel 9); many see a link between Saul's background and these events. Judges ends with \"no king,\" preparing for kingship in Samuel."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        25
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "整卷士师记的结论是什么？",
+        "en": "What is the conclusion of Judges?"
+      },
+      "answer": {
+        "zh": "士师记以下滑为主线：外敌的压迫（前半）逐渐转为内部的败坏（后半）；士师从俄陀聂逐渐变成参孙，最后不再有士师。结论是：以色列需要的不是更多的英雄，而是一位真正的王，和一颗回转的心。读者可以期待下一卷路得记所展示的另一幅画面。",
+        "en": "Judges follows a downward line: foreign oppression gives way to internal corruption; judges decline from Othniel to Samson and finally none. The conclusion: Israel needs not more heroes but a true king and a turned heart. Ruth, next, shows a different picture."
+      },
+      "relatedVerses": [
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "缺了一个支派",
+        "en": "A Missing Tribe"
+      },
+      "note": {
+        "zh": "他们哀哭，但没有悔改。",
+        "en": "They weep but do not repent."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "基列·雅比的灭亡",
+        "en": "The Destruction of Jabesh-gilead"
+      },
+      "note": {
+        "zh": "用一个罪来补另一个罪。",
+        "en": "One sin used to patch another."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "示罗的葡萄园",
+        "en": "The Vineyards at Shiloh"
+      },
+      "note": {
+        "zh": "抢夺女子为妻。",
+        "en": "Women seized as wives."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        25
+      ],
+      "title": {
+        "zh": "各人任意而行",
+        "en": "Everyone Did As He Pleased"
+      },
+      "note": {
+        "zh": "全书的结论。",
+        "en": "The book's verdict."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "哭号",
+      "note": {
+        "zh": "原文说「放声痛哭」，说明悲伤是真实的。",
+        "en": "Hebrew \"wept loudly,\" showing real grief."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "后悔",
+      "note": {
+        "zh": "原文 naham，与 2:18 神的「后悔」同词。",
+        "en": "Hebrew naham, same word as God's relenting in 2:18."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "一万二千",
+      "note": {
+        "zh": "大数字，用于一次惩罚行动。",
+        "en": "A large force for a punitive raid."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "示罗的节期",
+      "note": {
+        "zh": "年年有耶和华的节期，是敬拜的场合。",
+        "en": "A yearly feast, an occasion of worship."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "没有王",
+      "note": {
+        "zh": "全书的结语，也预示撒母耳记中王权的出现。",
+        "en": "The book's closing line, preparing for kingship in Samuel."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当社会不再有共同的标准，人就会用一个错误掩盖另一个错误。要有可以回归的标准：神的话，和谦卑悔改的心。",
+    "en": "When a society loses a shared standard, people cover one wrong with another. We need a standard to return to: God's word and a humble, repentant heart."
+  }
+}

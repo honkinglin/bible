@@ -1,0 +1,252 @@
+{
+  "bookId": "judges",
+  "chapter": 18,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "士师记 第 18 章：但支派的迁移",
+    "en": "Judges 18: The Migration of Dan"
+  },
+  "subtitle": {
+    "zh": "你作一家的祭司好呢，还是作以色列一支派的祭司好呢？",
+    "en": "Is it better to be priest to one man's house or to a tribe and clan in Israel?"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "但支派还没有得到地业，派五个勇士窥探，他们在米迦家住宿，认出那利未人，请他求问神，他回答说可以平平安安去（1–6）。五人来到拉亿，见那里的民安居无虑（7）。他们回去劝弟兄上去攻取（8–10）。六百但人出发，路过米迦家，五人把神像、以弗得和铸像拿走，并以更大的祭司职分劝那利未人跟他们走，他心里喜悦（11–20）。米迦追来，但人威胁他，他见势力不敌转身回去（21–26）。但人杀了拉亿的人，放火烧城，改名为但，为自己设立雕刻的像，约拿单的子孙作但支派的祭司，直到被掳之日（27–31）。",
+    "en": "Dan, without a territory, sends five scouts who lodge at Micah's house, recognize the Levite and ask him to inquire of God; he says their way is under the LORD's eye (1–6). They find Laish, a quiet people dwelling securely (7), and urge their kin to take it (8–10). Six hundred Danites set out, pass Micah's house, and the five take the idol, ephod and household gods, offering the Levite a bigger priesthood, which pleases him (11–20). Micah pursues, is threatened, and goes home (21–26). The Danites kill Laish's people, burn the city, rename it Dan, set up the carved image, and Jonathan's descendants are priests until the exile (27–31)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "但支派为什么要迁移？",
+        "en": "Why did Dan migrate?"
+      },
+      "answer": {
+        "zh": "1 节说他们「还没有在以色列支派中得地为业」。约书亚记 19:40–48 记载但本来得了地，但被亚摩利人和非利士人压制，没能占有（参士师记 1:34）。这里的迁移，是对没有完成占领的补救，也说明他们没有倚靠神去争战。",
+        "en": "Verse 1 says they had not yet received an inheritance among Israel's tribes. Joshua 19:40–48 records Dan's allotment, but Amorites and Philistines pressed them back (cf. Judges 1:34). The migration is a remedy for unfinished conquest and shows they did not rely on God to fight."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "祭司对窥探者说的「平平安安地去」可靠吗？",
+        "en": "Is the priest's \"Go in peace\" reliable?"
+      },
+      "answer": {
+        "zh": "5–6 节祭司没有说「耶和华说」，只给了一个顺耳的答案。结果证明他是为雇主以外的人服务：他后来很快跟着但人走（19–20 节）。经文暗示这类求问并不是真正的神谕，而是投人所好。",
+        "en": "In vv. 5–6 the priest does not say \"thus says the LORD\" but gives a pleasant answer. He soon follows the Danites (vv. 19–20). The text implies this \"inquiry\" is no true oracle but tailored to the audience."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "但人对拉亿的攻击怎样看？",
+        "en": "How should we view the attack on Laish?"
+      },
+      "answer": {
+        "zh": "7、27–28 节拉亿是安居无虑、与人没有来往的人，没有神明确吩咐，但人用刀杀尽并烧城。申命记 20 章虽然规定了对远方城邑的战争规则，但这里没有求问神，也没有神的命令。读者可以看到这与约书亚时代神所吩咐的战争不同，是一次掠夺性的行动，不能当作神的吩咐。",
+        "en": "In vv. 7 and 27–28 Laish is a quiet, isolated people; the Danites slaughter and burn without a clear command from God. Deuteronomy 20 has rules for distant cities, but here there is no real inquiry or divine order. It differs from Joshua's God-commanded wars and is a grab for land, not to be taken as God's command."
+      },
+      "relatedVerses": [
+        7,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "约拿单是谁？为什么这件事重要？",
+        "en": "Who is Jonathan and why does it matter?"
+      },
+      "answer": {
+        "zh": "30 节说他是「摩西的孙子、革舜的儿子」，在但支派作祭司，直到被掳。希伯来文抄本中，「摩西」的「摩」字上有一个悬起的小字母，使读音可能变成「玛拿西」，有人认为这是为了避免玷污摩西的名声，这种说法来自抄写传统，我凭记忆写出，可再核对。无论怎样读，要点是：祭司职分被私人化、地方化，但支派因此有了与示罗并列的偶像崇拜中心（31 节）。",
+        "en": "Verse 30 calls him grandson of Moses, son of Gershom, serving Dan as priest until the exile. In the Hebrew manuscripts a small suspended letter in \"Moses\" can change the reading to \"Manasseh,\" thought by some to protect Moses' reputation; this is from scribal tradition, written from memory and worth checking. Either way, the priesthood is privatized and localized, giving Dan an idolatrous center rivaling Shiloh (v. 31)."
+      },
+      "relatedVerses": [
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「神的殿在示罗」与但的像并列，意味着什么？",
+        "en": "What does juxtaposing Shiloh with Dan's image imply?"
+      },
+      "answer": {
+        "zh": "31 节把真正的敬拜中心与假的并列，是预示。后来耶罗波安在但设立金牛犊（列王纪上 12:28–30），那个地方继续成为偶像崇拜的据点。",
+        "en": "Verse 31 sets the true worship center beside the false, a foreshadowing. Later Jeroboam set up a golden calf at Dan (1 Kings 12:28–30), continuing the site's idolatry."
+      },
+      "relatedVerses": [
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "没有得地为业",
+        "en": "No Inheritance"
+      },
+      "note": {
+        "zh": "但支派没有完成占领。",
+        "en": "Dan had not secured its allotment."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "顺耳的答复",
+        "en": "A Pleasing Answer"
+      },
+      "note": {
+        "zh": "没有「耶和华说」的求问。",
+        "en": "An inquiry without \"thus says the LORD.\""
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19,
+        20
+      ],
+      "title": {
+        "zh": "更大的祭司职分",
+        "en": "A Bigger Priesthood"
+      },
+      "note": {
+        "zh": "祭司跟着更有利的去处走。",
+        "en": "The priest follows the better offer."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "title": {
+        "zh": "但城与偶像",
+        "en": "The City of Dan and Its Idol"
+      },
+      "note": {
+        "zh": "偶像成了一个支派的中心。",
+        "en": "An idol becomes a tribe's center."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "窥探",
+      "note": {
+        "zh": "与摩西派探子的方式相似，但这里是为自己谋利。",
+        "en": "Like Moses' spies, but here for self-interest."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "安居无虑",
+      "note": {
+        "zh": "这样的民没有防备，更显攻击的不义。",
+        "en": "Their lack of defense deepens the injustice."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "用手捂口",
+      "note": {
+        "zh": "一个要对方不要说话的手势。",
+        "en": "A gesture demanding silence."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "性暴的人",
+      "note": {
+        "zh": "原文 mar nefesh，「心中苦恼的人」，指暴躁的人。",
+        "en": "Hebrew mar nefesh, bitter of soul, hot-tempered men."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "但",
+      "note": {
+        "zh": "以始祖之名改称拉亿，表示占有。",
+        "en": "Renamed for the tribe's ancestor, marking possession."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "没有神的话作依据的「平安」，只是顺耳的回答。我们要问的是神说了什么，而不是什么对我方便。",
+    "en": "\"Peace\" without God's word is only a pleasing answer. Ask what God has said, not what is convenient."
+  }
+}

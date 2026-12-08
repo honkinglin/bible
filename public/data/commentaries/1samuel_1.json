@@ -1,0 +1,264 @@
+{
+  "bookId": "1samuel",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 1 章：哈拿的祈祷",
+    "en": "1 Samuel 1: Hannah's Prayer"
+  },
+  "subtitle": {
+    "zh": "我祈求为要得这孩子；耶和华已将我所求的赐给我了。",
+    "en": "For this child I prayed, and the LORD has granted my petition."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "以利加拿有两个妻子：哈拿没有儿女，毗尼拿有儿女，并常激动哈拿（1–7）。以利加拿安慰她，说有他不比十个儿子还好吗（8）。在示罗，哈拿痛哭祈祷，许愿若得一子，必使他终身归耶和华，不用剃头刀（9–11）。祭司以利看她动唇不出声，以为她醉了，哈拿说自己是心里愁苦的人，不是喝酒（12–16）。以利说愿神允准，哈拿面上再没有愁容（17–18）。她怀孕生子，取名撒母耳（19–20）。孩子断奶后，她带他到示罗献给耶和华，使他终身归与耶和华（21–28）。",
+    "en": "Elkanah has two wives: Hannah is childless, Peninnah has children and provokes Hannah (1–7). Elkanah comforts her: \"Am I not more to you than ten sons?\" (8). At Shiloh Hannah weeps and prays, vowing that if given a son she will give him to the LORD for life, with no razor on his head (9–11). Eli sees her lips moving and thinks she is drunk; she says she is a woman troubled in spirit, pouring out her soul (12–16). Eli says God grant her petition, and her face is no longer sad (17–18). She conceives and bears Samuel (19–20). After weaning she brings him to Shiloh and lends him to the LORD for life (21–28)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "哈拿的祷告有什么特点？",
+        "en": "What marks Hannah's prayer?"
+      },
+      "answer": {
+        "zh": "10、15 节她「痛痛哭泣」「倾心吐意」，没有掩饰自己的愁苦，也没有修饰的话。她的祈祷默默无声（13 节），却是真诚的倾诉。以利一度误会她，后来给了祝福。这个故事提醒我们，对神的祷告不是靠措辞，而是靠真诚。",
+        "en": "In vv. 10 and 15 she weeps bitterly and pours out her soul, with no polish. Her prayer is silent (v. 13) but sincere. Eli first misreads her, then blesses her. Prayer depends not on eloquence but on honesty."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么圣经说「耶和华不使哈拿生育」？",
+        "en": "Why does it say the LORD closed Hannah's womb?"
+      },
+      "answer": {
+        "zh": "5–6 节的说法反映当时对生育的理解：一切都在神的主权下。这并不意味着神喜欢她受苦；故事的走向显示神怜悯她并回应她的祷告。圣经中类似的不孕后得子的故事（撒拉、利百加、拉结、参孙的母亲）都有这个主题：神的恩典借着人的软弱显明。",
+        "en": "Verses 5–6 reflect the view that everything lies under God's sovereignty. It does not mean God enjoys her suffering; the story shows him moved and answering. Similar barren-to-child stories (Sarah, Rebekah, Rachel, Samson's mother) share this theme: God's grace shown through human weakness."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "哈拿的许愿是不是交易？",
+        "en": "Is Hannah's vow a bargain?"
+      },
+      "answer": {
+        "zh": "11 节她的誓愿是把孩子献给神，不是向神讨价还价，而是让她所求的成为神的。她后来真的做到了（24–28 节）。这与士师记 11 章耶弗他的鲁莽誓愿形成对比：哈拿的誓愿是献出，不是伤害。另外，有拿细耳人式的奉献（不用剃头刀）。",
+        "en": "In v. 11 her vow gives the child to God, less a bargain than making what she asks God's. She fulfills it (vv. 24–28). Contrast Jephthah's rash vow in Judges 11: hers is giving, not harming. It includes a Nazirite-style dedication (no razor)."
+      },
+      "relatedVerses": [
+        11,
+        22,
+        24,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "以利的角色怎样？",
+        "en": "What is Eli's role?"
+      },
+      "answer": {
+        "zh": "13–17 节以利先误会，后给祝福，显示他有牧者之心，但 3 节也提到他的儿子何弗尼和非尼哈是祭司，后文会揭示这个家的败坏。这里他的祝福是对的，但他整体的领导是有缺陷的。",
+        "en": "In vv. 13–17 Eli first misjudges then blesses, showing pastoral care, but v. 3 introduces his sons Hophni and Phinehas as priests, whose corruption follows. His blessing here is right, yet his leadership is flawed."
+      },
+      "relatedVerses": [
+        3,
+        12,
+        13,
+        14,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么要记哈拿家里的纷争？",
+        "en": "Why record Hannah's household tension?"
+      },
+      "answer": {
+        "zh": "一夫多妻的家庭在圣经中常带来痛苦（如撒拉与夏甲、拉结与利亚）。这里的记载是如实描述，并没有认可。毗尼拿的刁难（6–7 节）和以利加拿的安慰（8 节）都是真实的家庭情景，为接下来哈拿的祷告提供了背景。",
+        "en": "Polygamous households in Scripture bring pain (Sarah and Hagar, Rachel and Leah). This is honest description, not approval. Peninnah's provocation (vv. 6–7) and Elkanah's comfort (v. 8) set the stage for Hannah's prayer."
+      },
+      "relatedVerses": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "被激动的哈拿",
+        "en": "Provoked Hannah"
+      },
+      "note": {
+        "zh": "毗尼拿的刁难，丈夫的安慰也不够。",
+        "en": "Peninnah's taunting; her husband's comfort is not enough."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11
+      ],
+      "title": {
+        "zh": "痛哭与许愿",
+        "en": "Weeping and Vow"
+      },
+      "note": {
+        "zh": "她把苦情带到神面前。",
+        "en": "She brings her anguish to God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "倾心吐意",
+        "en": "Pouring Out the Soul"
+      },
+      "note": {
+        "zh": "以利的祝福，哈拿面上不再有愁容。",
+        "en": "Eli blesses; Hannah's sadness lifts."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "归与耶和华",
+        "en": "Given to the LORD"
+      },
+      "note": {
+        "zh": "撒母耳出生，哈拿还愿。",
+        "en": "Samuel is born; Hannah keeps her vow."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "拉玛·琐非",
+      "note": {
+        "zh": "在以法莲山地，即后来的拉玛。",
+        "en": "In Ephraim's hills, later Ramah."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "万军之耶和华",
+      "note": {
+        "zh": "撒母耳记中首次出现这个称号，强调神的统治。",
+        "en": "First use in Samuel; stresses God's rule."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "垂顾",
+      "note": {
+        "zh": "原文 ra'ah，「看见」，求神看见她的苦情。",
+        "en": "Hebrew ra'ah, \"see,\" asking God to see her affliction."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "倾心吐意",
+      "note": {
+        "zh": "原文 shaphak nefesh，诗篇常见。",
+        "en": "Hebrew shaphak nefesh, common in the Psalms."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "撒母耳",
+      "note": {
+        "zh": "与「神听见」（shama' El）相关，纪念祷告蒙应允。",
+        "en": "Associated with \"God heard,\" commemorating answered prayer."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "把心里的愁苦如实地带到神面前。神不嫌我们的哭泣，他听见，也在合适的时候，用自己的方式回应。",
+    "en": "Bring heartache to God honestly. He does not scorn our tears; he hears and answers in his time and way."
+  }
+}

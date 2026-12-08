@@ -1,0 +1,259 @@
+{
+  "bookId": "judges",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "士师记 第 20 章：以色列与便雅悯的战争",
+    "en": "Judges 20: Israel's War with Benjamin"
+  },
+  "subtitle": {
+    "zh": "我们当再出去与我们弟兄便雅悯人打仗呢，还是罢兵呢？",
+    "en": "Shall we go out again to battle against our brothers the people of Benjamin, or shall we cease?"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "以色列众人在米斯巴聚集，利未人陈述事件，众民决定征伐基比亚（1–11）。他们要求便雅悯交出匪徒，便雅悯拒绝，召集二万六千人和七百精兵（12–17）。以色列求问神，神说犹大当先，却两次大败，共死四万人（18–25）。他们哭号、禁食、献祭，非尼哈在约柜前，神说明日必交在他们手中（26–28）。以色列设伏，诱敌出城，烟气上腾，全城被毁，便雅悯死二万五千人，只剩六百人逃到临门磐（29–47）。以色列人又杀尽便雅悯各城的人和牲畜，放火烧城（48）。",
+    "en": "Israel assembles at Mizpah; the Levite tells his account and the people resolve to punish Gibeah (1–11). They demand the guilty men; Benjamin refuses and musters 26,000 plus 700 elite slingers (12–17). Israel inquires of God, who says Judah first, but is defeated twice, losing 40,000 in total (18–25). They weep, fast and offer sacrifices; Phinehas serves before the ark, and God says tomorrow he will give them victory (26–28). Israel sets an ambush, draws Benjamin out, the smoke rises, the city is destroyed, 25,000 Benjamites fall and only 600 flee to Rimmon (29–47). Israel then strikes the towns of Benjamin, men and animals, and burns them (48)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么神说「上去」，以色列却两次战败？",
+        "en": "Why does God say \"go up\" yet Israel loses twice?"
+      },
+      "answer": {
+        "zh": "18、23、27 节神每次都回答了，但前两次没有应许得胜（18 节只说犹大当先，23 节说「可以上去攻击」），第三次才说「明日我必将他们交在你们手中」。经文暗示，神使他们经历败仗，是在审判双方：便雅悯包庇罪恶，以色列自己也不洁。有人也看到，他们在战前没有先悔改、哭号，直到败了才这样做（23、26 节）。",
+        "en": "God answers each time, but the first two replies do not promise victory (v. 18 only says Judah first; v. 23, \"go up\") until the third, \"tomorrow I will give them into your hand\" (v. 27). It suggests God used the defeats to judge both sides: Benjamin shielded evil and Israel itself was impure. Some note they only wept and fasted after losing (vv. 23, 26)."
+      },
+      "relatedVerses": [
+        18,
+        21,
+        23,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "便雅悯为什么不交出匪徒？",
+        "en": "Why did Benjamin refuse to hand over the men?"
+      },
+      "answer": {
+        "zh": "13 节便雅悯不肯听「他们的弟兄」的话，选择以支派的忠诚为先，包庇罪行。这与约书亚记 7 章对亚干的处理形成对比：那里的罪被揭露并审判。这里的支派主义压倒了对神律法的忠诚。",
+        "en": "In v. 13 Benjamin refuses their brothers and puts tribal loyalty first, shielding the crime. Contrast Joshua 7 and Achan, where sin was exposed and judged. Here tribalism overrides loyalty to God's law."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这场战争的数字怎样理解？",
+        "en": "How should the numbers be understood?"
+      },
+      "answer": {
+        "zh": "15 节二万六千，35 节二万五千一百，46 节二万五千，这些数字相近但不完全一致，可能是不同的估算和约数；古代军事数字的意义，学者常有不同意见。更重要的是整体的结果：一个支派几乎被消灭，只剩六百人（47 节）。",
+        "en": "Verses 15 (26,000), 35 (25,100) and 46 (25,000) are close but not identical, perhaps different tallies and approximations; scholars differ on ancient military numbers. More important is the outcome: a tribe nearly wiped out, only 600 left (v. 47)."
+      },
+      "relatedVerses": [
+        15,
+        35,
+        44,
+        46,
+        47
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "以色列对便雅悯各城的做法该怎样看？",
+        "en": "How to view Israel's destruction of Benjamin's towns?"
+      },
+      "answer": {
+        "zh": "48 节他们杀尽「各城的人和牲畜，并一切所遇见的」，放火烧城，类似「当灭的物」（herem，圣战中的灭绝）的做法，却是对自己同胞。基比亚的罪是真实的，但这样的报复扩大成对整个支派的灭绝，几乎超出了对罪犯的惩罚。作者没有赞许，也没有明确责备，接着 21 章就是悔恨。",
+        "en": "In v. 48 they kill \"the city, man and beast, all they found\" and burn the towns, like the ban (herem) but against their own kin. Gibeah's crime was real, yet the retaliation expands to near-annihilation of a tribe, beyond punishing the guilty. The author neither praises nor explicitly blames; ch. 21 follows with remorse."
+      },
+      "relatedVerses": [
+        48
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "非尼哈在这里出现有什么意义？",
+        "en": "What is the significance of Phinehas appearing here?"
+      },
+      "answer": {
+        "zh": "27–28 节提到亚伦的孙子非尼哈侍立在约柜前。按年代他应属约书亚时代不久之后，这说明 17–21 章的事件在年代上可能较早，是附录性质的记载，而不是士师记的结尾。这也说明这些堕落发生得很早。",
+        "en": "Verses 27–28 place Aaron's grandson Phinehas before the ark, which would date the events soon after Joshua; chs. 17–21 are likely an appendix, not chronologically last. It suggests this decline occurred early."
+      },
+      "relatedVerses": [
+        27
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "如同一人",
+        "en": "As One Man"
+      },
+      "note": {
+        "zh": "以色列聚集，利未人叙述。",
+        "en": "Israel assembles; the Levite speaks."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "便雅悯的拒绝",
+        "en": "Benjamin Refuses"
+      },
+      "note": {
+        "zh": "部落的忠诚压过了公义。",
+        "en": "Tribal loyalty overrides justice."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "两次战败",
+        "en": "Two Defeats"
+      },
+      "note": {
+        "zh": "哭号、禁食，才真正转向。",
+        "en": "Weeping and fasting come after loss."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        35,
+        44,
+        46,
+        47,
+        48
+      ],
+      "title": {
+        "zh": "支派几乎被灭",
+        "en": "A Tribe Nearly Destroyed"
+      },
+      "note": {
+        "zh": "只剩六百人。",
+        "en": "Only six hundred remain."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "从但到别是巴",
+      "note": {
+        "zh": "表示以色列全境，后来成为习语。",
+        "en": "Meaning all Israel, later an idiom."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "运粮",
+      "note": {
+        "zh": "从各支派抽调粮草，组织严密。",
+        "en": "Organized supplies from all tribes."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "左手便利",
+      "note": {
+        "zh": "便雅悯意为「右手之子」，这里是讽刺。",
+        "en": "Benjamin means \"son of the right hand,\" so this is ironic."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "禁食",
+      "note": {
+        "zh": "承认罪过和依靠神的表示。",
+        "en": "A sign of confession and dependence."
+      }
+    },
+    {
+      "verse": 47,
+      "word": "六百人",
+      "note": {
+        "zh": "为 21 章的问题埋下伏笔。",
+        "en": "Setting up ch. 21's problem."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "公义若伴随着怒火和部落意识，常会越过界限。追究罪，也要问：怎样才不使自己成为新的不义。",
+    "en": "Justice driven by anger and tribalism overshoots. Pursuing wrong also means asking how not to become a new injustice."
+  }
+}

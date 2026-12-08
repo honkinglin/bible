@@ -1,0 +1,236 @@
+{
+  "bookId": "ruth",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "路得记 第 3 章：禾场上的夜晚",
+    "en": "Ruth 3: Night on the Threshing Floor"
+  },
+  "subtitle": {
+    "zh": "你是个贤德的女子。",
+    "en": "You are a worthy woman."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "拿俄米要为路得找一个安身之处，叫她沐浴抹膏，换上衣服，下到禾场，等波阿斯睡了，掀开他脚上的被躺下（1–4）。路得照做（5–7）。半夜波阿斯惊醒，路得说：「求你用你的衣襟遮盖我，因为你是我一个至近的亲属」（8–9）。波阿斯称赞她的忠诚，更甚于先前，说本城的人都知道她是个贤德的女子，还有一个人比他更近，明早若他不肯尽本分，他必尽（10–13）。路得躺到天快亮，波阿斯叫她不要让人知道，给了她六簸箕大麦（14–15）。拿俄米让她安坐等候，因为波阿斯今日必办成这事（16–18）。",
+    "en": "Naomi wants security for Ruth and tells her to wash, anoint herself, dress, go down to the threshing floor, and when Boaz lies down, uncover his feet and lie there (1–4). Ruth does so (5–7). At midnight Boaz wakes; Ruth says, \"Spread your wing over your servant, for you are a redeemer\" (8–9). He praises her loyalty, greater than before, says all know she is a worthy woman, and that there is a nearer kinsman; if he declines Boaz will redeem (10–13). She lies until before dawn; Boaz asks that no one know, and gives her six measures of barley (14–15). Naomi tells her to wait, for he will settle it today (16–18)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章的举动该怎么理解？",
+        "en": "How should the actions here be understood?"
+      },
+      "answer": {
+        "zh": "这是古代近东一个相当含蓄的求婚方式，读者有不同的看法：有人读作带有风险的大胆行动，有人读作带有象征性的请求保护的仪式。「脚」可能是一个婉言，但经文强调波阿斯的克制（13 节）和保护路得名声（14 节），整体气氛是端庄的。我们应当承认，对这个场景的细节，学者有不同意见。",
+        "en": "This is a restrained courtship act in the ancient Near East, read differently: a bold, risky move, or a symbolic request for protection. \"Feet\" may be a euphemism, but the text stresses Boaz's restraint (v. 13) and protecting Ruth's reputation (v. 14); the tone is respectful. Scholars differ on details of the scene."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「用你的衣襟遮盖我」是什么意思？",
+        "en": "What does \"spread your wing/skirt over me\" mean?"
+      },
+      "answer": {
+        "zh": "9 节「衣襟」原文 kanaf，与 2:12「翅膀」是同一个字。路得借此提醒波阿斯：他曾祝福她来投靠神的翅膀下，现在她请他成为那保护的实际行动者。这也是对婚姻的请求（参以西结书 16:8）。",
+        "en": "The \"wing\" in v. 9 is kanaf, the same word as \"wings\" in 2:12. Ruth reminds Boaz that he prayed she would take refuge under God's wings and now asks him to be the instrument. It is also a marriage request (cf. Ezekiel 16:8)."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "波阿斯为什么说她「末后的恩比先前更大」？",
+        "en": "Why is her \"last kindness greater than the first\"?"
+      },
+      "answer": {
+        "zh": "10 节先前的恩是对拿俄米的忠诚，末后的恩是她愿意嫁给一个年长的亲属，为的是使死人的名在产业上存留，而不是追求年轻人。这显示她的动机不是自利，而是对家族和婆婆的责任。",
+        "en": "The first kindness was loyalty to Naomi; the last is her willingness to marry an older kinsman to preserve the dead man's name on his inheritance, rather than pursuing younger men. Her motive is duty to family, not self-interest."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么波阿斯要保密？",
+        "en": "Why does Boaz ask for secrecy?"
+      },
+      "answer": {
+        "zh": "14 节「不可使人知道有女子到场上来」，是为了保护路得和他自己的名声，在事情按法律办妥之前不让误会发生。他的做法一方面守规矩，另一方面不使用不当的手段。这也与 13 节他起誓一定办好相配。",
+        "en": "Verse 14 protects Ruth's and his reputation until the matter is settled lawfully. He observes propriety and avoids improper means, matching his oath in v. 13 to see it done."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "拿俄米的计划",
+        "en": "Naomi's Plan"
+      },
+      "note": {
+        "zh": "为路得寻求安身之处。",
+        "en": "Seeking security for Ruth."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "求你遮盖我",
+        "en": "Spread Your Wing"
+      },
+      "note": {
+        "zh": "向波阿斯请求作亲属的责任。",
+        "en": "A request for him to act as redeemer."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "贤德的女子",
+        "en": "A Worthy Woman"
+      },
+      "note": {
+        "zh": "波阿斯承诺必办妥。",
+        "en": "Boaz promises to see it through."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "六簸箕大麦",
+        "en": "Six Measures of Barley"
+      },
+      "note": {
+        "zh": "「你不可空手回去」。",
+        "en": "\"Do not go back empty-handed.\""
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "安身之处",
+      "note": {
+        "zh": "原文 manoach，「安息」，对应 1:9。",
+        "en": "Hebrew manoach, \"rest,\" echoing 1:9."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "脚上的被",
+      "note": {
+        "zh": "可能是婉言，经文用语含蓄。",
+        "en": "Possibly a euphemism; the language is discreet."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "衣襟",
+      "note": {
+        "zh": "原文 kanaf，与 2:12 的「翅膀」同字。",
+        "en": "Hebrew kanaf, same word as \"wings\" in 2:12."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "贤德",
+      "note": {
+        "zh": "原文 chayil，与箴言 31:10「才德的妇人」同词。",
+        "en": "Hebrew chayil, as in Proverbs 31:10."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "六簸箕",
+      "note": {
+        "zh": "数量可观，象征他的慷慨。",
+        "en": "A generous amount, a sign of his generosity."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "忠诚和谦卑的行动，在合宜的时候往往获得答案。也要在做事时谨守界限，保护别人的名誉。",
+    "en": "Faithful, humble action meets its answer in due time. Keep proper boundaries and protect others' reputations as you act."
+  }
+}

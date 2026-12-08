@@ -1,0 +1,234 @@
+{
+  "bookId": "judges",
+  "chapter": 17,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "士师记 第 17 章：米迦的神堂",
+    "en": "Judges 17: Micah's Shrine"
+  },
+  "subtitle": {
+    "zh": "那时以色列中没有王，各人任意而行。",
+    "en": "In those days there was no king in Israel; everyone did what was right in his own eyes."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "以法莲山地的米迦偷了母亲的一千一百舍客勒银子，听到母亲咒诅后归还。母亲说要把银子献给耶和华，却拿二百舍客勒请银匠做了雕刻的像和铸成的像，安置在米迦的家中（1–4）。米迦有了神堂，又做了以弗得和家中的神像，派一个儿子作祭司（5）。作者点出：那时以色列中没有王，各人任意而行（6）。一个寄居的犹大伯利恒利未人经过，米迦雇他作祭司，给他银子、衣服和食物（7–12）。米迦说：「现在我知道耶和华必赐福与我，因我有一个利未人作祭司」（13）。",
+    "en": "Micah of Ephraim returns 1,100 shekels he stole from his mother after hearing her curse. She says she dedicates it to the LORD, yet has 200 shekels made into a carved and a cast image for his house (1–4). Micah has a shrine, an ephod and household gods, and installs a son as priest (5). The narrator notes: no king in Israel, everyone did what was right in his own eyes (6). A wandering Levite from Bethlehem arrives and Micah hires him as priest with silver, clothes and food (7–12). Micah says, \"Now I know that the LORD will prosper me, because I have a Levite as priest\" (13)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章里的宗教有什么问题？",
+        "en": "What is wrong with the religion here?"
+      },
+      "answer": {
+        "zh": "3 节说银子「献给耶和华」，用来「雕刻一个像」，这违背十诫关于不可雕刻偶像的禁令（出埃及记 20:4）。这里用耶和华的名字，做法却是迦南式的：私人神堂、神像、以弗得和雇来的祭司。这是以自己的意思「改良」敬拜，而不是照神所定的方式。",
+        "en": "Verse 3 dedicates the silver \"to the LORD\" yet to make a carved image, violating the commandment against images (Exodus 20:4). The LORD's name is used but the practice is Canaanite-style: private shrine, idol, ephod and hired priest. It is worship tailored to one's preferences, not God's appointed way."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「各人任意而行」是什么意思？",
+        "en": "What does \"everyone did what was right in his own eyes\" mean?"
+      },
+      "answer": {
+        "zh": "6 节这句话在士师记结尾出现四次（17:6、18:1、19:1、21:25），是 17–21 章的主题。「眼中看为正」的标准由各人自己定，而不是神的律法（参申命记 12:8）。作者不是在怀念王权，而是在说明当神的话不被尊重时，社会走向混乱。",
+        "en": "This refrain appears four times at the end of Judges (17:6, 18:1, 19:1, 21:25) and frames chs. 17–21. Each person sets the standard instead of God's law (cf. Deuteronomy 12:8). The author is not nostalgic for monarchy but shows disorder when God's word is not honored."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "米迦的话「现在我知道耶和华必赐福与我」错在哪里？",
+        "en": "What is wrong with Micah's confidence?"
+      },
+      "answer": {
+        "zh": "13 节他以为雇了一位利未人，就等于得了耶和华的赐福。这是把神当作可以控制的资源，以外在的程序代替顺服。这个误解今天也可能出现：以为有了某种宗教形式、人物或仪式，就保证了神的祝福。",
+        "en": "In v. 13 he thinks hiring a Levite guarantees the LORD's blessing, treating God as a resource to control and putting procedure in place of obedience. The same mistake recurs: assuming a religious form or figure ensures blessing."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "利未人为什么要接受这样的差事？",
+        "en": "Why does the Levite accept this?"
+      },
+      "answer": {
+        "zh": "7–10 节这位利未人在寄居，要找「可住的地方」，说明利未人本应有的城邑和供养（约书亚记 21 章）没有落实。他接受每年十舍客勒银子、一套衣服和食物。这里祭司成了受雇的职业，而不是神的呼召，18 章会进一步显明。",
+        "en": "In vv. 7–10 the Levite is seeking a place to live, suggesting the cities and support assigned in Joshua 21 were not working. He accepts ten shekels a year, clothes and food. The priest becomes a hired job rather than a calling, as ch. 18 will show."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "偷银与祝福",
+        "en": "Theft and Blessing"
+      },
+      "note": {
+        "zh": "咒诅与祝福的话混杂。",
+        "en": "Curses and blessings mixed."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "神像与神堂",
+        "en": "Image and Shrine"
+      },
+      "note": {
+        "zh": "借耶和华的名做偶像。",
+        "en": "An idol made in the LORD's name."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "各人任意而行",
+        "en": "Everyone Did As He Pleased"
+      },
+      "note": {
+        "zh": "全书的结语，也是后五章的主题。",
+        "en": "The book's refrain and theme of the last chapters."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "雇来的祭司",
+        "en": "A Hired Priest"
+      },
+      "note": {
+        "zh": "以为有利未人就有祝福。",
+        "en": "Assuming a Levite guarantees blessing."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "雕刻一个像，铸成一个像",
+      "note": {
+        "zh": "原文两个词并列，可能指同一个像，或是木胎包银。",
+        "en": "Two terms may denote one object, or a wooden core overlaid with silver."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "以弗得",
+      "note": {
+        "zh": "本是祭司的服饰，这里和家中神像并列，用于求问。",
+        "en": "A priestly garment, here with household gods, used for inquiry."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "没有王",
+      "note": {
+        "zh": "在士师记的结语里，表示缺少权威与秩序。",
+        "en": "In Judges' refrain it signals lack of authority and order."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "利未人",
+      "note": {
+        "zh": "本应有城邑和供养，这里却在寄居。",
+        "en": "He should have towns and support but is a sojourner."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "父",
+      "note": {
+        "zh": "米迦以「父」称祭司，是尊崇，也带控制意味。",
+        "en": "Micah calls the priest \"father,\" honoring and controlling him."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "拿「耶和华」的名去做自己想做的事，并不等于敬拜耶和华。要问的不是「我喜欢怎样敬拜」，而是「神喜悦怎样被敬拜」。",
+    "en": "Using the LORD's name for what we want is not worshiping him. The question is not how I like to worship but how God is pleased to be worshiped."
+  }
+}
