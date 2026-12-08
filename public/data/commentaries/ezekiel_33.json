@@ -1,0 +1,268 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 33,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 33 章：守望人再次受立",
+    "en": "Ezekiel 33: The Watchman Reappointed"
+  },
+  "subtitle": {
+    "zh": "我断不喜悦恶人死亡，惟喜悦恶人转离所行的道而活。",
+    "en": "I take no pleasure in the death of the wicked, but rather that the wicked should turn from their ways and live."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "以西结书的转折点。神再次立以西结作守望的人（1–9），与 3 章呼应。百姓说：「我们的过犯罪恶在我们身上，怎能存活呢？」神回答：「我断不喜悦恶人死亡，惟喜悦恶人转离所行的道而活。你们转回，转回吧！」（10–11）。神重申各人为自己负责（12–20）。被掳十二年十月五日，有人从耶路撒冷逃来，说「城已攻破」（21）。以西结的口开了。神谴责留在地上的人说「这地是给我们为业的」（24–29），也责备被掳者听道不行（30–33）。",
+    "en": "The book's turning point. God reappoints Ezekiel as watchman (1–9), echoing chapter 3. People say, 'Our transgressions and sins are upon us; how can we live?' God answers: 'I take no pleasure in the death of the wicked… Turn, turn!' (10–11). He restates individual responsibility (12–20). On the fifth day of the tenth month of the twelfth year of exile a fugitive arrives: 'The city has fallen' (21). Ezekiel's mouth is opened. God condemns those left in the land saying 'the land is ours' (24–29) and the exiles who hear but do not do (30–33)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "21 节「城已攻破」是什么时候？",
+        "en": "When is 'the city has fallen' in v. 21?"
+      },
+      "answer": {
+        "zh": "被掳十二年十月五日，约主前 585 年初（凭记忆，需核对）。耶路撒冷实际陷落是在约主前 586 年夏天，消息约半年后才传到被掳者那里。从此之后，以西结的信息由审判转向安慰与重建。",
+        "en": "The fifth day of the tenth month, year twelve of exile, roughly early 585 BC (from memory; to be checked). Jerusalem actually fell around summer 586 BC and news took about half a year. From here Ezekiel's message turns from judgment to comfort and rebuilding."
+      },
+      "relatedVerses": [
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "10 节的绝望该怎样回应？",
+        "en": "How should the despair of v. 10 be answered?"
+      },
+      "answer": {
+        "zh": "百姓说：「我们的过犯罪恶在我们身上，我们必因此消灭，怎能存活呢？」神的回答是：祂不喜悦人死，而是喜悦人回头。罪咎与绝望的感觉不是终点。若你被罪疚或绝望压得喘不过气，甚至有轻生的念头，请告诉可信任的人，联系医生或当地危机热线，你并不孤单。",
+        "en": "The people say, 'Our sins are upon us and we waste away; how can we live?' God's answer: he takes no pleasure in death but in turning. Guilt and despair are not the end. If guilt or despair overwhelms you, even to thoughts of ending your life, tell someone you trust and contact a doctor or a local crisis line; you are not alone."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "守望人的责任与 3 章有何不同？",
+        "en": "How does the watchman's duty differ from chapter 3?"
+      },
+      "answer": {
+        "zh": "2–6 节先用日常的守望比喻（吹角警戒），再把以西结放在其中。与 3 章相比，这里更强调：听见警戒而不理的人，责任在自己；守望人尽了责，就脱了罪（9 节）。这减轻了守望人的重担。",
+        "en": "Verses 2–6 first use the everyday watchman picture (blowing the horn) and then place Ezekiel in it. Compared with chapter 3 it stresses more that one who hears and ignores the warning bears his own responsibility, and the watchman who warns is free (verse 9), lightening the burden."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "24–29 节「亚伯拉罕独自一人能得这地」是什么意思？",
+        "en": "What is the claim 'Abraham was one man and he got the land' in vv. 24–29?"
+      },
+      "answer": {
+        "zh": "留在以色列地的人以为，亚伯拉罕一人尚得地，他们人更多，所以地更是他们的。神的回答是：他们吃带血的物、拜偶像、流人血、行可憎的事，怎能得这地为业？地的拥有不是靠人数与血统，而是依靠公义。这一段不应被用来为任何现代的土地争端提供简单的神学判决。",
+        "en": "Those left in the land thought if Abraham alone received it, they, being many, surely did. God answers: eating blood, idols, bloodshed and abominations, how can you possess the land? Possession depends on righteousness, not numbers or descent. The passage must not provide simple theological verdicts for modern land disputes."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "30–32 节「听却不去行」有什么提醒？",
+        "en": "What does 'hearing but not doing' in vv. 30–32 warn?"
+      },
+      "answer": {
+        "zh": "人们把以西结看作演唱雅歌的人，爱听却不行（32 节）。「口多显爱情，心却追随财利」（31 节）。这是对只把信仰当娱乐的警告。读者可以问：我听的话，在生活里有没有改变？",
+        "en": "They treat Ezekiel as a singer of love songs, enjoying but not doing (verse 32): 'with their mouths they express devotion, but their hearts pursue gain' (verse 31). It warns against treating faith as entertainment. Ask: do the words I hear change my life?"
+      },
+      "relatedVerses": [
+        30,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "守望人",
+        "en": "The Watchman"
+      },
+      "note": {
+        "zh": "守望人警戒，百姓各自回应，责任分明。",
+        "en": "The watchman warns, each hearer responds, responsibility is clear."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11
+      ],
+      "title": {
+        "zh": "转回，转回吧",
+        "en": "Turn, Turn"
+      },
+      "note": {
+        "zh": "神断不喜悦恶人死亡，只喜悦恶人转离恶道而活。",
+        "en": "God takes no pleasure in the wicked's death but in their turning and living."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21,
+        22
+      ],
+      "title": {
+        "zh": "城已攻破",
+        "en": "The City Has Fallen"
+      },
+      "note": {
+        "zh": "逃难者带来消息，以西结的口开了。",
+        "en": "A fugitive brings the news and Ezekiel's mouth opens."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "title": {
+        "zh": "听而不行",
+        "en": "Hearing but Not Doing"
+      },
+      "note": {
+        "zh": "地上的人倚仗人数，被掳者爱听道却不行。",
+        "en": "Those in the land trust numbers; the exiles love hearing but do not do."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "守望的",
+      "note": {
+        "zh": "tsofeh，城上的哨兵。",
+        "en": "Tsofeh: a sentry on the wall."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "转回",
+      "note": {
+        "zh": "shuvu，悔改的呼召，重复两次。",
+        "en": "Shuvu, the call to repent, doubled."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "逃来的",
+      "note": {
+        "zh": "带来耶路撒冷陷落消息的人。",
+        "en": "The one bringing news of Jerusalem's fall."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "开我的口",
+      "note": {
+        "zh": "解除 3:26 及 24:27 的哑口。",
+        "en": "Lifting the muteness of 3:26 and 24:27."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "雅歌",
+      "note": {
+        "zh": "人们当作娱乐，却不行动。",
+        "en": "Treated as entertainment, not acted upon."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "有时我们对「听」很在行，对「行」却拖延。今天，你可以选一件已经明白却还没做的事，迈出第一步。",
+    "en": "We are good at hearing and slow at doing. Choose one thing you already understand but have not done, and take the first step today."
+  }
+}

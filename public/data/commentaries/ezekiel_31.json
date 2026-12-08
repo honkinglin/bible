@@ -1,0 +1,257 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 31,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 31 章：高大的香柏树",
+    "en": "Ezekiel 31: The Towering Cedar"
+  },
+  "subtitle": {
+    "zh": "亚述王曾如黎巴嫩中的香柏树",
+    "en": "Look at Assyria, a cedar in Lebanon, with beautiful branches that shaded the forest."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "神叫以西结对埃及王法老说：你在威势上谁能与你相比？接着讲一个比喻：亚述王曾像黎巴嫩的香柏树，枝条荣美，树尖插入云中，空中飞鸟在枝上搭窝，万国的人在它荫下居住（1–7）。连神伊甸园中的树都不及它，也嫉妒它（8–9）。但它心骄气傲，被外邦强暴的人砍断（10–12）。它倒下之后，列国震动（13–16）。最后，神对法老说：你也要与这些树一同下到阴府（17–18）。",
+    "en": "God tells Ezekiel to ask Pharaoh: who is like you in greatness? Then a parable: Assyria was a cedar in Lebanon, beautiful branches, top among the clouds, birds nesting in its boughs and nations dwelling in its shade (1–7). Even trees of God's Eden did not match it and envied it (8–9). But it grew proud and was cut down by ruthless foreigners (10–12). At its fall the nations tremble (13–16). Finally God tells Pharaoh he too will go down with these trees to the pit (17–18)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这棵树是亚述还是埃及？",
+        "en": "Is the tree Assyria or Egypt?"
+      },
+      "answer": {
+        "zh": "3 节明说亚述曾如香柏树，但 2 节和 18 节的对象是法老。这是借亚述的衰亡作警戒：连亚述这样强大的帝国也被砍倒，埃及更不能自夸。亚述在主前 612 年左右陷落（凭记忆，需核对），对当时的人是近期的事。",
+        "en": "Verse 3 says Assyria was the cedar, but verses 2 and 18 address Pharaoh. Assyria's collapse serves as a warning: even such a great empire was felled, so Egypt cannot boast. Assyria fell about 612 BC (from memory; to be checked), recent for the audience."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        18
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "伊甸园的树是什么意思？",
+        "en": "What are the trees of Eden?"
+      },
+      "answer": {
+        "zh": "8–9 节用伊甸园的意象描写这棵树的非凡，连神园中的树都嫉妒它。伊甸在本书中用来代表最美好的状态（也见于 28:13、36:35）。这是诗歌与象征，不是对伊甸园的字面描述。",
+        "en": "Verses 8–9 use Eden imagery for the tree's splendor: even trees in God's garden envied it. Eden in this book denotes the most glorious state (also 28:13 and 36:35). It is poetry and symbol, not a literal Eden account."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        16,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "荫下的飞鸟与走兽象征什么？",
+        "en": "What do the birds and beasts in its shade symbolize?"
+      },
+      "answer": {
+        "zh": "6 节说所有大国的人民都在它的荫下居住，象征强大的帝国曾给列国带来某种保护与秩序。当它倒下，这荫庇就消失。17 节说作它膀臂的邦国也一同下阴间。帝国的覆灭牵连许多依赖它的人。",
+        "en": "Verse 6 says all great nations lived in its shade, symbolizing the protection and order a great empire gave. When it falls the shelter goes. Verse 17 says its allies descend with it. An empire's fall drags those depending on it."
+      },
+      "relatedVerses": [
+        6,
+        13,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么骄傲是核心问题？",
+        "en": "Why is pride the core issue?"
+      },
+      "answer": {
+        "zh": "10 节：「因它高大，树尖插入云中，心骄气傲」。14 节的目的是让别的树「不因高大而自尊」。这与 28 章泰尔王、29 章法老的主题一致：地位越高，越需警惕自我神化。",
+        "en": "Verse 10: 'because it towered, its top among the clouds, its heart proud'. Verse 14's aim is that other trees not 'exalt themselves'. It matches Tyre's king in chapter 28 and Pharaoh in chapter 29: the higher the position the greater the danger of self-deification."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        14
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "18 节「未受割礼的人」是在贬低其他民族吗？",
+        "en": "Does 'the uncircumcised' in v. 18 demean other peoples?"
+      },
+      "answer": {
+        "zh": "在这一部分，「未受割礼」是指不属于以色列盟约群体的人，用来描写阴间中与被杀者躺卧的情形，是当时以色列人的说法。读者不应以它来贬低任何民族，也不要把它当作评判现代人的标准。",
+        "en": "Here 'uncircumcised' marks those outside Israel's covenant community, used for lying among the slain in the pit, an Israelite idiom of the time. It must not be used to demean any people or judge people today."
+      },
+      "relatedVerses": [
+        18
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "高大的香柏",
+        "en": "The Great Cedar"
+      },
+      "note": {
+        "zh": "亚述荣耀如香柏，得众水滋养而高大。",
+        "en": "Assyria's glory like a cedar, grown tall by abundant water."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "万国的荫庇",
+        "en": "Shelter for the Nations"
+      },
+      "note": {
+        "zh": "飞鸟走兽栖息，连伊甸园的树也嫉妒。",
+        "en": "Birds and beasts nest; even Eden's trees envy it."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "心骄气傲",
+        "en": "Pride and Fall"
+      },
+      "note": {
+        "zh": "它因高大而骄傲，被外邦强暴人砍断。",
+        "en": "Proud of its height, it is cut down by ruthless foreigners."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "同下阴府",
+        "en": "Down to the Pit"
+      },
+      "note": {
+        "zh": "列国震动，法老也要与诸树同下。",
+        "en": "Nations tremble; Pharaoh too goes down with the trees."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "香柏树",
+      "note": {
+        "zh": "黎巴嫩的香柏树，代表尊贵与高大。",
+        "en": "Lebanon cedars symbolize majesty."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "神园",
+      "note": {
+        "zh": "伊甸，指最美的境界。",
+        "en": "Eden, the finest state."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "威势",
+      "note": {
+        "zh": "可能指尼布甲尼撒。",
+        "en": "Probably Nebuchadnezzar."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "自尊",
+      "note": {
+        "zh": "高大者不可因此自夸。",
+        "en": "The tall must not exalt themselves."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "阴府",
+      "note": {
+        "zh": "死者之所，诗歌语言。",
+        "en": "The realm of the dead in poetic language."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "越高的地方，越需要谦卑。想想你拥有的「荫庇」：影响力、位置、资源，你是在服务别人，还是在满足自己的名声？",
+    "en": "The higher the place, the more humility is needed. Consider your 'shade': influence, position, resources. Do you serve others or your own name?"
+  }
+}

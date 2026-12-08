@@ -1,0 +1,276 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 32,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 32 章：法老的哀歌",
+    "en": "Ezekiel 32: A Lament for Pharaoh"
+  },
+  "subtitle": {
+    "zh": "你要为埃及王法老作哀歌",
+    "en": "take up a lament for Pharaoh king of Egypt"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "十二年十二月初一，神吩咐以西结为法老作哀歌：你从前像列国中的少壮狮子，现在却像海中的大鱼，搅浑江河（1–2）。神要用网将他拉上来，抛在地上，给飞鸟走兽吃饱（3–6）。天空要变黑暗，列国震惊（7–10）。巴比伦的刀要临到埃及（11–16）。后半（17–32 节）描写埃及群众下到阴间，与亚述、以拦、米设、土巴、以东、西顿等曾使人惊恐的列国一同躺卧，法老见他们，便为他被杀的军队受安慰。",
+    "en": "On the first day of the twelfth month of the twelfth year God tells Ezekiel to lament for Pharaoh: once a young lion among nations, now a sea monster churning rivers (1–2). God will haul him up in a net, throw him on the ground for birds and beasts (3–6). The heavens darken and nations are appalled (7–10). Babylon's sword comes on Egypt (11–16). The second half (17–32) pictures Egypt's multitude going down to the pit, lying among Assyria, Elam, Meshech, Tubal, Edom and Sidon, once terrors on earth; Pharaoh sees them and is comforted over his slain army."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "阴间的描写是对死后世界的教导吗？",
+        "en": "Is the pit scene a teaching about the afterlife?"
+      },
+      "answer": {
+        "zh": "18–32 节用了诗歌式的意象：曾使人惊恐的强国都躺在阴间，彼此相伴。这是以色列人对死亡的普遍想象（阴暗、安静），主旨是对强权的讽刺：他们终将与所有人一样。不要把它当作对来世的详尽描述。",
+        "en": "Verses 18–32 use poetic imagery: once-fearsome powers lie in the pit together. It reflects Israel's common picture of death (shadowy, silent) and mocks the mighty: they end like everyone. It is no detailed account of the afterlife."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「未受割礼」反复出现，是在指责这些民族吗？",
+        "en": "Does the repeated 'uncircumcised' blame these peoples?"
+      },
+      "answer": {
+        "zh": "这是对与以色列盟约无关者的标签，用来说明他们死后与以色列的死者不同。它不是种族评价，读者不应以此贬低任何民族。",
+        "en": "It labels those outside Israel's covenant, marking their death as distinct from Israel's dead. It is no racial judgment and must not demean any people."
+      },
+      "relatedVerses": [
+        19,
+        21,
+        24,
+        25,
+        26,
+        29,
+        30,
+        32
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "狮子与海中大鱼是什么意思？",
+        "en": "What do the lion and sea monster mean?"
+      },
+      "answer": {
+        "zh": "2 节两个比喻并列：狮子象征勇猛，海中大鱼（鳄鱼）象征他搅浑江河。法老自认强大，却在神面前被网拉上来。这与 29 章的主题相同。",
+        "en": "Two images side by side: lion for fierceness, sea monster (crocodile) for churning rivers. Pharaoh sees himself as mighty but is hauled up in God's net, as in chapter 29."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "天空变暗是什么意思？",
+        "en": "What does the darkening of the heavens mean?"
+      },
+      "answer": {
+        "zh": "7–8 节用宇宙性的意象（星暗、日蚀、月不放光）描写灾难之日，是旧约常见的审判语言，如耶和华日（30 章）。它描写的是政治与历史的巨变，而不一定是字面的天象。",
+        "en": "Verses 7–8 use cosmic imagery (stars dark, sun covered, moon dim) for a day of disaster, common Old Testament judgment language like the day of the LORD (chapter 30). It portrays political and historical upheaval, not necessarily literal astronomy."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "31 节「受安慰」怎么理解？",
+        "en": "How is 'comforted' in v. 31 understood?"
+      },
+      "answer": {
+        "zh": "法老看见他们，便为自己被杀的军队「受安慰」，意思是他发现并非只有自己如此。这是带讽刺的安慰：强权的下场并不独特。它也提醒读者，对灾难的比较并不能带来真正的盼望。",
+        "en": "Pharaoh sees them and is 'comforted' over his slain army: he is not alone. It is ironic comfort: power's end is not unique. Comparing disasters brings no real hope."
+      },
+      "relatedVerses": [
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "网中的大鱼",
+        "en": "The Monster in the Net"
+      },
+      "note": {
+        "zh": "法老被多国的网拉上来，抛在地上。",
+        "en": "Pharaoh is hauled up by a net of many nations and cast on the ground."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "天地昏暗",
+        "en": "Darkened Heavens"
+      },
+      "note": {
+        "zh": "灾难之日使列国震惊，君王战兢。",
+        "en": "Disaster's day appalls nations and makes kings tremble."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "巴比伦的刀",
+        "en": "Babylon's Sword"
+      },
+      "note": {
+        "zh": "埃及的骄傲归于无有，成为荒凉。",
+        "en": "Egypt's pride comes to nothing and she lies desolate."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "title": {
+        "zh": "阴间的列国",
+        "en": "Nations in the Pit"
+      },
+      "note": {
+        "zh": "亚述、以拦、米设、土巴、以东、西顿，同样躺卧。",
+        "en": "Assyria, Elam, Meshech, Tubal, Edom and Sidon lie there too."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "哀歌",
+      "note": {
+        "zh": "qinah，与 19、26–27 章并读。",
+        "en": "Qinah; compare chapters 19 and 26–27."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "遮蔽",
+      "note": {
+        "zh": "天空的黑暗象征审判之日。",
+        "en": "Heavenly darkness as judgment day."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "亚述",
+      "note": {
+        "zh": "曾使人惊恐的帝国，如今在阴间。",
+        "en": "A once-terrifying empire, now in the pit."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "以拦",
+      "note": {
+        "zh": "古代东方强国，在今伊朗西南（凭记忆，需核对）。",
+        "en": "An ancient eastern power in present-day southwest Iran (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "西顿人",
+      "note": {
+        "zh": "腓尼基城邦，与泰尔相邻。",
+        "en": "A Phoenician city-state beside Tyre."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "每个强大的人都会走向同一个终点。与其比较谁更强，不如问：留下了什么真正有益的事？",
+    "en": "Every mighty person goes to the same end. Rather than compare strength, ask what truly useful thing is left behind."
+  }
+}
