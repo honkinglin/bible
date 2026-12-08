@@ -1,0 +1,249 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 24,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 24 章：祭司的班次",
+    "en": "1 Chronicles 24: The Divisions of the Priests"
+  },
+  "subtitle": {
+    "zh": "这就是他们的班次，要照耶和华以色列神借他们祖宗亚伦所吩咐的条例进入耶和华的殿办理事务。",
+    "en": "This was their appointed order for service when they entered the house of the LORD, according to the regulations prescribed for them by their forefather Aaron, as the LORD, the God of Israel, had commanded him."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "本章记载亚伦的子孙分为二十四班。拿答和亚比户死在父亲之先，没有儿子，只有以利亚撒和以他玛供祭司的职分（1–2）。撒督和亚希米勒与大卫一起分班（3）。以利亚撒的子孙中为首的有十六人，以他玛的有八人（4），用掣签的方式分派，彼此一样（5）。书记示玛雅记录名字（6）。7–19 节列出二十四班的名单，由耶何雅立排第一。20–31 节列出其他利未人的族长，也同样掣签。",
+    "en": "Aaron's descendants are divided into twenty-four divisions. Nadab and Abihu died before their father without sons, so only Eleazar and Ithamar served as priests (1–2). Zadok and Ahimelech help David assign the divisions (3). Eleazar's descendants had sixteen heads and Ithamar's eight (4), assigned by lot, equally (5). The scribe Shemaiah records the names (6). Verses 7–19 list the twenty-four divisions, with Jehoiarib first. Verses 20–31 list the other Levitical heads, also assigned by lot."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么用掣签？",
+        "en": "Why use lots?"
+      },
+      "answer": {
+        "zh": "5 节说「都掣签分立，彼此一样」。用掣签是为了公平，使谁先谁后不由人的偏好决定，而交给神（箴言 16:33，凭记忆，需核对）。掣签也避免了以利亚撒和以他玛两族之间的争竞。这是一个制度上的智慧：把争议的分配交给一个超越人意的方式。",
+        "en": "Verse 5 says they were assigned by lot, impartially. Lots keep the order from being decided by preference and leave it to God (Proverbs 16:33; from memory; to be checked). It also avoids rivalry between the houses of Eleazar and Ithamar. It is institutional wisdom: handing a contested allocation to a means beyond human will."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "拿答和亚比户为什么被提到？",
+        "en": "Why are Nadab and Abihu mentioned?"
+      },
+      "answer": {
+        "zh": "2 节只用一句话提到拿答和亚比户死在父亲之先，没有儿子（参利未记 10 章，凭记忆，需核对）。他们的死是祭司历史中的一个严重事件，这里不再展开，只是作为解释祭司只剩两支的背景。读者可以意识到，名单背后有一段沉重的历史。",
+        "en": "Verse 2 mentions in one sentence that Nadab and Abihu died before their father, with no sons (cf. Leviticus 10; from memory; to be checked). Their deaths were a grave event in the priesthood's history; it is not retold here but explains why only two lines remain. The list carries a heavy history behind it."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么是二十四班？",
+        "en": "Why twenty-four divisions?"
+      },
+      "answer": {
+        "zh": "4 节说以利亚撒有十六个族长，以他玛有八个，合计二十四。每一班轮流供职（19 节），大约一年之中每班有两次，每次一周（凭记忆，需核对，这是后世的做法，路加福音 1:5 提到「亚比雅班」）。这样的轮班使每位祭司都有机会，也使殿中的事奉不间断。",
+        "en": "Verse 4 says Eleazar had sixteen heads and Ithamar eight, twenty-four in all. Each served in turn (v. 19), roughly twice a year for a week each (from memory; to be checked; a later practice, with Luke 1:5 mentioning the course of Abijah). Rotation gave every priest a turn and kept service in the house continuous."
+      },
+      "relatedVerses": [
+        4,
+        7,
+        8,
+        9,
+        10,
+        19
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "撒督和亚希米勒是谁？",
+        "en": "Who are Zadok and Ahimelech?"
+      },
+      "answer": {
+        "zh": "3 节说撒督属以利亚撒的子孙，亚希米勒属以他玛的子孙。6 节说亚希米勒是亚比亚他的儿子。大卫时期，撒督与亚比亚他是两位大祭司（撒母耳记下 15 章，凭记忆，需核对）。后来亚比亚他因支持亚多尼雅而被所罗门革职（列王纪上 2 章），撒督一系成为主要的祭司家族（凭记忆，需核对）。",
+        "en": "Verse 3 says Zadok was of Eleazar's line and Ahimelech of Ithamar's; verse 6 says Ahimelech was Abiathar's son. In David's time Zadok and Abiathar were the two chief priests (2 Samuel 15; from memory; to be checked). Abiathar was later removed by Solomon for supporting Adonijah (1 Kings 2), and Zadok's line became the main priestly family (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        3,
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么还要提其他利未人的族长？",
+        "en": "Why also list other Levite heads?"
+      },
+      "answer": {
+        "zh": "20–31 节再次列出利未人的族长，说他们也掣签，「正如他们弟兄亚伦的子孙」。这表示祭司与一般利未人在分班上遵循同一原则：地位不同，而程序一样。大小族、长幼没有分别（31 节）。",
+        "en": "Verses 20–31 list other Levitical heads, who also cast lots 'just as their brothers the sons of Aaron'. Priests and ordinary Levites follow one principle in assignment: different status, same procedure. There is no distinction between large and small clans or elder and younger (v. 31)."
+      },
+      "relatedVerses": [
+        20,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "拿答和亚比户",
+        "en": "Nadab and Abihu"
+      },
+      "note": {
+        "zh": "祭司谱系的伤痕。",
+        "en": "A scar in the priestly line."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "掣签，彼此一样",
+        "en": "Lots, Equally"
+      },
+      "note": {
+        "zh": "公平分派。",
+        "en": "Fair assignment."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        19
+      ],
+      "title": {
+        "zh": "二十四班",
+        "en": "Twenty-Four Divisions"
+      },
+      "note": {
+        "zh": "轮班供职。",
+        "en": "Serving in rotation."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        31
+      ],
+      "title": {
+        "zh": "大小无别",
+        "en": "No Distinction"
+      },
+      "note": {
+        "zh": "长幼同等掣签。",
+        "en": "Elder and younger cast lots alike."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "班次",
+      "note": {
+        "zh": "原文 machloqot，分班。",
+        "en": "Hebrew machloqot, divisions."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "掣签",
+      "note": {
+        "zh": "原文 goralot。",
+        "en": "Hebrew goralot."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "耶何雅立",
+      "note": {
+        "zh": "第一班。",
+        "en": "The first division."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "亚比雅",
+      "note": {
+        "zh": "第八班，路加福音 1:5 提到（凭记忆，需核对）。",
+        "en": "The eighth division, mentioned in Luke 1:5 (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "条例",
+      "note": {
+        "zh": "亚伦所立的规则。",
+        "en": "The rules set by Aaron."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "公平的制度，可以把争竞化成服事。你所在的群体，有没有一种让每个人都得以参与的方式？",
+    "en": "A fair arrangement can turn rivalry into service. Does your community have a way for everyone to take part?"
+  }
+}

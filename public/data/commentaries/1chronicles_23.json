@@ -1,0 +1,246 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 23,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 23 章：利未人的职分",
+    "en": "1 Chronicles 23: The Duties of the Levites"
+  },
+  "subtitle": {
+    "zh": "每日早晚，站立称谢赞美耶和华。",
+    "en": "They were also to stand every morning to give thanks and praise to the LORD, and likewise in the evening."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "大卫年老，立所罗门为王（1），并招聚首领、祭司、利未人（2）。三十岁以上的利未男丁共三万八千人，分派各样事奉：二万四千管理殿事，六千作官长和士师，四千作守门的，四千以乐器颂赞（3–5）。接着按革顺、哥辖、米拉利三族列出族长（6–23）。24–32 节解释：因为耶和华使百姓平安，永远住在耶路撒冷，利未人不必再抬帐幕，所以改为从二十岁起事奉，协助祭司，管理殿中的事，每日早晚称谢赞美，并在安息日、月朔和节期献祭时站在场上。",
+    "en": "David, old, makes Solomon king (1) and assembles the leaders, priests and Levites (2). Levites from thirty years up number 38,000, assigned: 24,000 oversee the house, 6,000 officers and judges, 4,000 gatekeepers, 4,000 praising with instruments (3–5). The heads of the Gershonite, Kohathite and Merarite clans are listed (6–23). Verses 24–32 explain that because the LORD has given his people rest and dwells in Jerusalem forever, the Levites no longer need to carry the tabernacle; they serve from age twenty, assisting the priests, caring for the house, standing morning and evening to give thanks and praise, and attending offerings on Sabbaths, new moons and feasts."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么利未人的职务改变了？",
+        "en": "Why do the Levites' duties change?"
+      },
+      "answer": {
+        "zh": "25–26 节解释：耶和华已使百姓平安，永远住在耶路撒冷，利未人「不必再抬帐幕和其中所用的一切器皿」。从前他们的主要工作是搬运会幕，如今会幕有了固定的居所，职分就转为守门、歌唱、管理殿事和协助祭司。这显示一个原则：职分是为事奉的需要而设，环境改变时，事奉的形式也随之调整。",
+        "en": "Verses 25–26 explain that the LORD has given rest to his people and dwells in Jerusalem forever, so the Levites no longer need to carry the tabernacle and its vessels. Previously their main work was transporting the tent; now with a fixed dwelling their duties shift to gatekeeping, singing, caring for the house and assisting priests. The principle: roles exist for service, and when circumstances change, the form of service adjusts."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么起始年龄有三十岁和二十岁两种？",
+        "en": "Why two starting ages, thirty and twenty?"
+      },
+      "answer": {
+        "zh": "3 节数点的是三十岁以上，27 节说「照着大卫临终所吩咐的」，从二十岁以上被数点。民数记 4 章规定的是三十到五十岁（凭记忆，需核对），民数记 8:24 则是二十五岁。这里的两个年龄可能反映不同时期的规定：当职务从搬运变为殿中的事奉，体力要求降低，起始年龄就提前了。",
+        "en": "Verse 3 counts from age thirty, while verse 27 says by David's last words they were counted from twenty. Numbers 4 gives thirty to fifty (from memory; to be checked) and Numbers 8:24 gives twenty-five. The two ages here may reflect different periods: when duty changed from carrying to service in the house, physical demands lessened and the age was lowered."
+      },
+      "relatedVerses": [
+        3,
+        24,
+        27
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「站立称谢赞美」说明什么？",
+        "en": "What does 'stand to give thanks and praise' show?"
+      },
+      "answer": {
+        "zh": "30 节说他们每日早晚站立称谢赞美耶和华。对神的赞美被安排成每天固定的事奉，而不是只有节期才有。这与 16 章的诗歌互相呼应。固定的、日常的敬拜，并不比特别的敬拜低微。",
+        "en": "Verse 30 says they stand every morning and evening to give thanks and praise the LORD. Praise is built into daily rhythm, not only at feasts. It echoes the psalm of chapter 16. Regular, everyday worship is no lesser than special occasions."
+      },
+      "relatedVerses": [
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "六千人作官长和士师是什么意思？",
+        "en": "What are the 6,000 officers and judges?"
+      },
+      "answer": {
+        "zh": "4 节说有六千利未人作官长和士师。这表明利未人不仅在敬拜里服事，也在社会的司法与行政中承担职责。这与律法里「利未人在各支派中分散居住」的安排相合（凭记忆，需核对），他们的服事遍布全国。",
+        "en": "Verse 4 says six thousand Levites were officers and judges. Levites served not only in worship but also in judicial and administrative roles. This fits the law's arrangement of Levites scattered among the tribes (from memory; to be checked), with service across the country."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么大卫在年老时重新安排这些？",
+        "en": "Why does David reorganize at old age?"
+      },
+      "answer": {
+        "zh": "1 节说大卫年纪老迈，日子满足，立所罗门为王。他的最后一件大事，就是为殿的事奉预备人员的安排。这也说明，他把权位交接和敬拜的安排视为一件事：王位和殿的事是连在一起的。",
+        "en": "Verse 1 says David, old and full of days, made Solomon king. His last major work is arranging personnel for the temple's service. He treats succession and worship arrangements as one thing: the throne and the house of God are bound together."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "大卫立所罗门",
+        "en": "David Installs Solomon"
+      },
+      "note": {
+        "zh": "交接王位。",
+        "en": "The handover."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "利未人的分工",
+        "en": "Division of the Levites"
+      },
+      "note": {
+        "zh": "四类职分。",
+        "en": "Four kinds of duty."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        25,
+        26
+      ],
+      "title": {
+        "zh": "不必再抬帐幕",
+        "en": "No More Carrying the Tent"
+      },
+      "note": {
+        "zh": "职分随处境调整。",
+        "en": "Roles adjust to circumstances."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        30
+      ],
+      "title": {
+        "zh": "早晚称谢",
+        "en": "Morning and Evening Thanks"
+      },
+      "note": {
+        "zh": "日常的赞美。",
+        "en": "Daily praise."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "三十岁",
+      "note": {
+        "zh": "与 27 节的二十岁并读。",
+        "en": "Read with the twenty in verse 27."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "官长和士师",
+      "note": {
+        "zh": "原文 shoterim ve-shofetim。",
+        "en": "Hebrew shoterim ve-shofetim."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "永远住在耶路撒冷",
+      "note": {
+        "zh": "神的同在有固定的居所。",
+        "en": "God's presence has a fixed home."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "洁净",
+      "note": {
+        "zh": "协助祭司的洁净事务。",
+        "en": "Assisting priests in purification matters."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "称谢",
+      "note": {
+        "zh": "原文 hodot。",
+        "en": "Hebrew hodot."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "稳定的环境使事奉能够从「搬运」转为「深耕」。你现在的处境，是在要求你换一种方式事奉吗？",
+    "en": "A stable setting lets service move from carrying to deepening. Is your present situation asking you to serve in a different way?"
+  }
+}

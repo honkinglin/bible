@@ -1,0 +1,243 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 20 章：拉巴城与巨人的后裔",
+    "en": "1 Chronicles 20: Rabbah and the Descendants of the Giants"
+  },
+  "subtitle": {
+    "zh": "到列王出战的时候，约押率领军兵毁坏亚扪人的地，围攻拉巴；大卫仍住在耶路撒冷。",
+    "en": "In the spring, at the time when kings march out to war, Joab led out the army and ravaged the land of the Ammonites. He came to Rabbah and besieged it, but David remained in Jerusalem."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "约押围攻亚扪人的都城拉巴，大卫仍住在耶路撒冷（1）。城破之后，大卫取得亚扪王的金冠冕，戴在自己头上，并从城里夺了许多财物（2）。3 节写大卫把城里的人拉出来，放在锯、铁耙、铁斧下。随后记载三场与非利士人的战事：西比该杀了细派（4），伊勒哈难杀了拉哈米（5），大卫的侄子约拿单杀了一个有二十四个指头的高大者（6–7）。8 节总结：这些迦特巨人的后裔都死在大卫和他仆人手下。",
+    "en": "Joab besieges the Ammonite capital Rabbah while David stays in Jerusalem (1). After the city falls David takes the Ammonite king's gold crown, which is placed on his own head, and much plunder (2). Verse 3 says he brought out the people and set them to work with saws, iron picks and axes. Three clashes with the Philistines follow: Sibbecai kills Sippai (4), Elhanan kills Lahmi (5), and David's nephew Jonathan kills a huge man with twenty-four digits (6–7). Verse 8 sums up: these descendants of the giants of Gath fell to David and his servants."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么历代志写大卫「仍住在耶路撒冷」？",
+        "en": "Why does Chronicles say David 'remained in Jerusalem'?"
+      },
+      "answer": {
+        "zh": "1 节说列王出战的时候，约押出征，大卫留在耶路撒冷。在撒母耳记下 11 章，这正是大卫与拔示巴事件发生的背景（凭记忆，需核对）。历代志没有把那件事写进来，只保留这句话。读过撒母耳记的读者，读到这一句会有所察觉，没有读过的则只会看到一次普通的围城。这是作者选材的结果，并不是说那件事不存在。",
+        "en": "Verse 1 says that at the time kings go out to war Joab went and David stayed in Jerusalem. In 2 Samuel 11 this is the setting of David's affair with Bathsheba (from memory; to be checked). Chronicles omits that story and keeps only this line. Readers who know Samuel will notice it; others see an ordinary siege. It is the author's selection, not a claim that it did not happen."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "3 节「放在锯下」是什么意思？",
+        "en": "What does 'set them under saws' mean in verse 3?"
+      },
+      "answer": {
+        "zh": "这一节在中文和英文译本中有不同理解：一种是把居民放到锯、铁耙、铁斧「之下」，意指受酷刑或处死；另一种理解是让他们「用」锯、镐、斧做苦工（凭记忆，需核对，希伯来文的动词有不同读法）。撒母耳记下 12:31 有类似的记载，译者也有不同处理。无论哪一种读法，这是对战败者的强制性的、严厉的处置，经文只是记载，没有称赞，也不能作为今日对待战俘的依据。",
+        "en": "Translations differ on verse 3. One reading puts the inhabitants 'under' saws, picks and axes, i.e., torture or execution; another has them set to work with these tools as forced labor (from memory; to be checked; the Hebrew verb allows different readings). 2 Samuel 12:31 is similar and translators also vary. Either way it is a harsh, coerced treatment of the defeated, recorded without praise and no guide for treating prisoners today."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "金冠冕「重一他连得」怎么理解？",
+        "en": "How to understand the crown 'weighing a talent'?"
+      },
+      "answer": {
+        "zh": "2 节说冠冕所含的金子重一他连得，约三十多公斤（凭记忆，需核对），这样的重量不可能长时间戴在头上，学者有不同解释：可能是象征性的短暂加冕，或冠冕与其他饰物合计的重量（凭记忆，需核对）。经文只是强调战利品的丰厚，以及大卫取得亚扪王的地位。",
+        "en": "Verse 2 says the gold in the crown weighed a talent, some thirty kilograms (from memory; to be checked). Such weight could hardly be worn for long, and scholars suggest a brief ceremonial crowning or the weight of the whole set of ornaments (from memory; to be checked). The text only stresses the rich spoil and David taking the Ammonite king's place."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "伊勒哈难和歌利亚是怎么回事？",
+        "en": "What about Elhanan and Goliath?"
+      },
+      "answer": {
+        "zh": "5 节说睚珥的儿子伊勒哈难杀了「迦特人歌利亚的兄弟拉哈米」。撒母耳记下 21:19 的说法是伊勒哈难杀了「迦特人歌利亚」（凭记忆，需核对，现有抄本的读法不同）。常见的解释是历代志保存了更完整的读法，或撒母耳记在传抄中出现了讹误。经文没有解释，读者可以承认两处的差异。",
+        "en": "Verse 5 says Elhanan son of Jair killed Lahmi, the brother of Goliath the Gittite, while 2 Samuel 21:19 has Elhanan killing 'Goliath the Gittite' (from memory; to be checked; the received readings differ). A common explanation is that Chronicles preserves the fuller reading, or that Samuel suffered a copying error. The text does not explain and readers may acknowledge the difference."
+      },
+      "relatedVerses": [
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「伟人」的后裔是谁？",
+        "en": "Who are the 'descendants of the giants'?"
+      },
+      "answer": {
+        "zh": "4、6、8 节说这些人是「伟人」（原文 rafah/rapha）的儿子，迦特的巨人。他们是古代近东对高大者的称呼，与申命记里提到的利乏音人相关（凭记忆，需核对）。这里的叙述把大卫一生与巨人的争战收结：从歌利亚开始，到这些后裔为止（8 节）。",
+        "en": "Verses 4, 6 and 8 call these men sons of the giants (Hebrew rapha), the giants of Gath. This is ancient Near Eastern language for the very tall, related to the Rephaim mentioned in Deuteronomy (from memory; to be checked). The account closes David's long struggle with giants, from Goliath to these descendants (v. 8)."
+      },
+      "relatedVerses": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "大卫仍住在耶路撒冷",
+        "en": "David Remained in Jerusalem"
+      },
+      "note": {
+        "zh": "一句话带出的暗示。",
+        "en": "A line that carries an undertone."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "拉巴城的结局",
+        "en": "The Fate of Rabbah"
+      },
+      "note": {
+        "zh": "战败者的处境。",
+        "en": "The condition of the defeated."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "三场与非利士人的战事",
+        "en": "Three Clashes with the Philistines"
+      },
+      "note": {
+        "zh": "从伙伴中得胜。",
+        "en": "Victory through companions."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "死在大卫和他仆人手下",
+        "en": "Fell by David and His Servants"
+      },
+      "note": {
+        "zh": "巨人的后裔被制伏。",
+        "en": "The giants' descendants are subdued."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "列王出战的时候",
+      "note": {
+        "zh": "指春天，战争季节。",
+        "en": "Spring, the campaigning season."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "他连得",
+      "note": {
+        "zh": "古代的重量单位。",
+        "en": "An ancient unit of weight."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "锯",
+      "note": {
+        "zh": "此节动词的含义有不同读法。",
+        "en": "The verb has different readings."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "伟人",
+      "note": {
+        "zh": "原文 rapha。",
+        "en": "Hebrew rapha."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "二十四个指头",
+      "note": {
+        "zh": "手脚各六指。",
+        "en": "Six on each hand and foot."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一句看似平常的话，可能背后藏着一个没有说出口的故事。读经时，也要留意经文没有说的地方。",
+    "en": "A seemingly ordinary line may hide an untold story. In reading Scripture, we may also notice what the text does not say."
+  }
+}

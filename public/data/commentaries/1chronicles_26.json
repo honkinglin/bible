@@ -1,0 +1,257 @@
+{
+  "bookId": "1chronicles",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志上 第 26 章：守门的、掌府库的与官长",
+    "en": "1 Chronicles 26: Gatekeepers, Treasurers and Officials"
+  },
+  "subtitle": {
+    "zh": "他们将争战时所夺的财物分别为圣，以备修造耶和华的殿。",
+    "en": "They had dedicated some of the plunder from their battles to the repair of the house of the LORD."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "本章先列守门的班次：可拉族的米施利米雅和他的七个儿子（1–3），俄别·以东和他的八个儿子（4–8，「因神赐福与俄别·以东」），何萨和他的子孙（10–11）。守门的按宗族掣签，分守东、北、南、西门和库房（12–18）。接着是掌管府库的人（20–28），其中包括历代把争战所夺之物分别为圣的人，如撒母耳、扫罗、押尼珥、约押（26–28）。29–32 节记在殿外的官长和士师，以及希伯仑族的壮士，在约旦河两边办理耶和华与王的事务。",
+    "en": "The chapter begins with the gatekeepers: Meshelemiah the Korahite and his seven sons (1–3), Obed-edom and his eight sons (4–8, 'for God blessed Obed-edom'), and Hosah and his sons (10–11). They cast lots by families for the east, north, south and west gates and the storehouse (12–18). Then come those over the treasuries (20–28), including those who dedicated spoils of war, such as Samuel, Saul, Abner and Joab (26–28). Verses 29–32 mention officials and judges outside the temple and the Hebronite warriors who managed the LORD's and the king's affairs on both sides of the Jordan."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么特别写「神赐福与俄别·以东」？",
+        "en": "Why highlight 'God blessed Obed-edom'?"
+      },
+      "answer": {
+        "zh": "5 节说俄别·以东有八个儿子，「因为神赐福与俄别·以东」。这回应 13:14：约柜在他家三个月，耶和华赐福给他的家。这里把他的后代列为守门人，使那一次的祝福在家族中延续。这也说明接待神的约柜对他家的影响是长远的。",
+        "en": "Verse 5 says Obed-edom had eight sons because God blessed him. It answers 13:14, where the ark stayed in his house three months and the LORD blessed it. His descendants are made gatekeepers, so that blessing continues in the family. Hosting the ark had a long-term effect on his household."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "何萨的儿子申利为什么「原不是长子」？",
+        "en": "Why was Shimri 'not the firstborn'?"
+      },
+      "answer": {
+        "zh": "10 节说何萨的儿子申利，「他原不是长子，是他父亲立他作长子」。这说明在家族中，长子的名分有时可以由父亲指定。这是一个很小的细节，却显示家谱中人的实际安排：家族的领导不一定严格依照出生顺序。",
+        "en": "Verse 10 says Hosah's son Shimri was not the firstborn but his father made him chief. It shows that within a family the firstborn's position could at times be designated by the father. A small detail, it reveals the practical arrangement behind genealogies: family leadership did not always follow birth order strictly."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "守门职务为什么这样复杂？",
+        "en": "Why is the gatekeeping so elaborate?"
+      },
+      "answer": {
+        "zh": "13–18 节写按宗族掣签分守各门：东门六人，北门四人，南门四人，库房两人，西面街道和廊子也各有安排。这样周密的轮班显示殿的安全与秩序被认真对待，守门不是闲职，而是责任：保护圣所不受亵渎，也保护府库。",
+        "en": "Verses 13–18 assign gates by lot among families: six at the east gate, four at north, four at south, two at the storehouse, with more at the west street and colonnade. Such careful rotation shows the temple's safety and order were taken seriously; gatekeeping was a duty to protect the sanctuary from defilement and the treasuries from loss."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "战利品「分别为圣」是什么意思？",
+        "en": "What does 'dedicated the plunder' mean?"
+      },
+      "answer": {
+        "zh": "26–28 节说大卫王、族长们以及撒母耳、扫罗、押尼珥、约押都把争战时所夺的财物分别为圣，存在府库里，以备修造耶和华的殿。战争的获利被归于神。这既是感恩，也是一种提醒：胜利不是他们自己的。注意：这里的「扫罗」「押尼珥」「约押」是历代的人，也包括与大卫曾对立的人，说明奉献的传统在不同时期持续。",
+        "en": "Verses 26–28 say David the king and the family heads, as well as Samuel, Saul, Abner and Joab, dedicated war plunder, kept in the treasuries for repairing the LORD's house. Gains from war were given to God, an expression of thanks and a reminder that victory was not their own. It includes people from different eras and even those who opposed David, showing the tradition of dedication continuing over time."
+      },
+      "relatedVerses": [
+        20,
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "殿外的官长与士师是做什么的？",
+        "en": "What do the officials and judges outside the temple do?"
+      },
+      "answer": {
+        "zh": "29–32 节说基拿尼雅一家在殿外作官长和士师，希伯仑族的哈沙比雅等人在约旦河西办理「耶和华和王的事务」，耶利雅家在河东（吕便、迦得、玛拿西半支派）办理「神和王的事」。这些利未人把宗教与行政事务结合：他们代表的是「耶和华与王」双重的权威。",
+        "en": "Verses 29–32 say Chenaniah's family served as officials and judges outside the temple, and Hebronites such as Hashabiah administered 'the LORD's work and the king's service' west of the Jordan, Jeriah's family on the east (Reuben, Gad and half Manasseh). These Levites joined religious and administrative tasks, representing the double authority of the LORD and the king."
+      },
+      "relatedVerses": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "可拉族守门人",
+        "en": "Korahite Gatekeepers"
+      },
+      "note": {
+        "zh": "米施利米雅有七个儿子。",
+        "en": "Meshelemiah and his seven sons."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "神赐福与俄别·以东",
+        "en": "God Blessed Obed-edom"
+      },
+      "note": {
+        "zh": "八个儿子。",
+        "en": "Eight sons."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "按宗族掣签",
+        "en": "Lots by Family"
+      },
+      "note": {
+        "zh": "守各门的安排。",
+        "en": "Assignments of the gates."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "战利品归给神",
+        "en": "Plunder Given to God"
+      },
+      "note": {
+        "zh": "历代的奉献。",
+        "en": "Dedication across generations."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "可拉族",
+      "note": {
+        "zh": "利未的一族，守门与歌唱者的来源之一。",
+        "en": "A Levite clan, a source of gatekeepers and singers."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "赐福",
+      "note": {
+        "zh": "原文 barak。",
+        "en": "Hebrew barak."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "立他作长子",
+      "note": {
+        "zh": "原文 sim ... lero'sh，「立为头」。",
+        "en": "Hebrew, 'set as head'."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "府库",
+      "note": {
+        "zh": "殿里存放圣物的仓库。",
+        "en": "Storerooms of dedicated things in the temple."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "分别为圣",
+      "note": {
+        "zh": "原文 qadash。",
+        "en": "Hebrew qadash."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "看守门的人，往往不被看见，却使所有人能安全敬拜。你周围有没有这样的人值得感谢？",
+    "en": "Gatekeepers are often unseen, yet they allow everyone to worship safely. Is there someone around you worth thanking?"
+  }
+}
