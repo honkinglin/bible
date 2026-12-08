@@ -1,0 +1,261 @@
+{
+  "bookId": "joel",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约珥书 第 1 章：蝗灾与哀号",
+    "en": "Joel 1: The Locusts and the Lament"
+  },
+  "subtitle": {
+    "zh": "剪虫剩下的，蝗虫来吃； 蝗虫剩下的，蝻子来吃",
+    "en": "What the devouring locust has left, the swarming locust has eaten"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "耶和华的话临到毗土珥的儿子约珥（1）。先知呼召老年人与居民：你们的日子或列祖的日子，曾有这样的事吗？要传与子孙（2–3）。蝗虫一批接一批，把田地吃尽（4–7）。酒醉的人、农夫、祭司都要哀号，因为五谷、新酒、油断绝，素祭与奠祭也从神殿中断绝（5–13）。先知呼召分定禁食的日子，宣告严肃会，向耶和华哀求（14）。「耶和华的日子临近了」（15）。粮食断绝，喜乐止息，牲畜哀鸣，火烧灭草场，田野的走兽也向神发喘（16–20）。",
+    "en": "The word of the LORD comes to Joel son of Pethuel (1). The prophet calls elders and inhabitants: has anything like this happened in your days or your fathers'? Tell your children (2–3). Locusts come wave after wave and strip the land (4–7). Drunkards, farmers and priests must lament, for grain, new wine and oil are gone and offerings are cut off from the temple (5–13). A fast is called, a solemn assembly, and a cry to the LORD (14). 'The day of the LORD is near' (15). Food is cut off, joy has ceased, animals groan, fire devours pastures, and even wild beasts pant to the LORD (16–20)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约珥书是什么时候写成的？",
+        "en": "When was Joel written?"
+      },
+      "answer": {
+        "zh": "经文没有说明君王与年代，学者有多种推测：从主前九世纪到主前四世纪都有人提出（凭记忆，需核对）。许多人认为在被掳回归后的时期，因为书中提到祭司与圣殿，没有提到王。这是争议问题，不影响信息的理解。",
+        "en": "The text names no king or date, and scholars propose dates from the ninth to fourth century BC (from memory; to be checked). Many favor the post-exilic period since priests and temple appear but no king. It is contested and does not block understanding the message."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "蝗灾是字面的还是比喻的？",
+        "en": "Is the locust plague literal or figurative?"
+      },
+      "answer": {
+        "zh": "1 章的描写像是真实的蝗灾，农业与祭祀都被摧毁；2 章的蝗虫被描绘成军队，有人理解为同一灾难的深化，也有人认为是敌军的比喻。这是解释分歧，可以并列了解。",
+        "en": "Chapter 1 reads like a real plague that ruins farming and worship; in chapter 2 the locusts are pictured as an army, read either as the same disaster intensified or as a figure for an enemy force. Interpretations differ; keep both in view."
+      },
+      "relatedVerses": [
+        4,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "灾难是因为他们的罪吗？",
+        "en": "Was the disaster because of their sin?"
+      },
+      "answer": {
+        "zh": "1 章没有明说灾难的原因，只描述了灾情，并呼召哀哭与向神呼求。读者不应据此把天灾归因于受灾者的罪，也不应责备经历灾荒、失去生计的人。",
+        "en": "Chapter 1 does not state a cause, only describes the devastation and calls for lament and prayer. It must not be used to blame victims for natural disasters or to condemn those who lose their livelihood."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「耶和华的日子」是什么？",
+        "en": "What is 'the day of the LORD'?"
+      },
+      "answer": {
+        "zh": "15 节第一次出现这个词：神介入历史的日子，既可能是审判，也可能是拯救。在这里，蝗灾被看作这日子的先兆。同一个词在 2、3 章会有更多含义。",
+        "en": "Verse 15 first uses the term: a day of God's intervention in history, either judgment or deliverance. Here the plague is seen as a foretaste. The phrase gains more meaning in chapters 2 and 3."
+      },
+      "relatedVerses": [
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么连动物也向神呼求？",
+        "en": "Why do even animals cry to God?"
+      },
+      "answer": {
+        "zh": "19–20 节描写田野的走兽「向你发喘」，在旱灾中向神求。这展示一幅造物一同受苦的画面，也说明人的灾难与整个受造界相连。",
+        "en": "Verses 19–20 show wild animals 'panting to you' in drought, a picture of creation suffering together, showing human calamity is bound up with all creation."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "前所未有的事",
+        "en": "Unprecedented"
+      },
+      "note": {
+        "zh": "老年人也未曾见过，要传与后代。",
+        "en": "Even elders have not seen it; tell the generations."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "层层的蝗虫",
+        "en": "Wave upon Wave"
+      },
+      "note": {
+        "zh": "一批一批的蝗虫吃尽田地。",
+        "en": "Locust after locust strips the land."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "为失去哀号",
+        "en": "Lament for Loss"
+      },
+      "note": {
+        "zh": "五谷断绝，祭祀中断，农夫祭司都哀号。",
+        "en": "Grain gone, offerings stopped; farmers and priests lament."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "向耶和华哀求",
+        "en": "Cry to the LORD"
+      },
+      "note": {
+        "zh": "分定禁食、严肃会，连走兽也向神发喘。",
+        "en": "A fast and solemn assembly; even beasts cry to God."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "蝗虫",
+      "note": {
+        "zh": "原文有四个不同的词，可能指不同阶段或种类。",
+        "en": "Four Hebrew words, perhaps stages or kinds."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "哀号",
+      "note": {
+        "zh": "为失去伴侣般的哀伤。",
+        "en": "Grief like losing a young husband."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "披上麻布",
+      "note": {
+        "zh": "哀悼与悔改的表示。",
+        "en": "A sign of mourning and repentance."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "严肃会",
+      "note": {
+        "zh": "全民聚集祷告。",
+        "en": "The whole people gathered to pray."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "耶和华的日子",
+      "note": {
+        "zh": "神介入历史的日子。",
+        "en": "A day of God's intervention in history."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "灾难中，约珥没有劝人立刻明白原因，而是带领人一起哀哭、一起向神呼求。若你正处于失去，哀伤本身就是合宜的开始。",
+    "en": "In disaster Joel does not urge people to explain it at once but leads them to lament together and cry to God. If you are in loss, grieving itself is a fitting beginning."
+  }
+}
