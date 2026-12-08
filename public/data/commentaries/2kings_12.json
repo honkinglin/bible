@@ -1,0 +1,251 @@
+{
+  "bookId": "2kings",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪下 第 12 章：约阿施修殿",
+    "en": "2 Kings 12: Joash Repairs the Temple"
+  },
+  "subtitle": {
+    "zh": "约阿施在祭司耶何耶大教训他的时候，就行耶和华眼中看为正的事。",
+    "en": "Jehoash did what was right in the eyes of the LORD all his days, because Jehoiada the priest instructed him."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "约阿施在耶户第七年登基，作王四十年，在耶何耶大教训他时行正（1–3）。他吩咐祭司把殿里的银子用于修理，但到了二十三年仍未修理（4–6）。他召来祭司，改变办法：耶何耶大放一个钻孔的柜子，银子投入其中，交给督工修理，因为办事诚实不与他们算账（7–16）。亚兰王哈薛攻取迦特，要上耶路撒冷；约阿施把殿和宫中的金银送给他，哈薛离去（17–18）。约阿施被臣仆在米罗宫杀害，亚玛谢接续（19–21）。",
+    "en": "Joash becomes king in Jehu's seventh year, reigns forty years and does right while Jehoiada instructs him (1–3). He tells the priests to use the temple's money for repairs, but by his twenty-third year nothing is repaired (4–6). He summons them and changes the method: Jehoiada puts a chest with a hole in its lid by the altar, the money goes in, is given to the supervisors, and no accounting is required because they deal faithfully (7–16). Hazael of Syria takes Gath and sets his face against Jerusalem; Joash sends him the dedicated gold from the temple and palace and Hazael leaves (17–18). Joash's servants conspire and kill him at the house of Millo, and Amaziah succeeds (19–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「在耶何耶大教训他的时候」是什么意思？",
+        "en": "What does 'all his days, because Jehoiada instructed him' imply?"
+      },
+      "answer": {
+        "zh": "2 节说约阿施行正，是在耶何耶大教训他的时候。这是一种意味深长的措辞：他的善行依赖于一位导师的存在。历代志下 24:17–19 记载耶何耶大死后约阿施转向偶像，甚至杀了耶何耶大的儿子撒迦利亚，这是凭记忆提到的补充，需要核对。这提醒我们：借来的信仰并不等于自己的信仰。",
+        "en": "Verse 2 says Joash did right all his days because Jehoiada instructed him, a telling phrase: his goodness depended on a mentor. 2 Chronicles 24:17–19 records that after Jehoiada's death Joash turned to idols and even killed Jehoiada's son Zechariah (from memory; to be checked). It warns that borrowed faith is not one's own faith."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "修殿的款项为什么没有用在修理上？",
+        "en": "Why was the repair money not used for repairs?"
+      },
+      "answer": {
+        "zh": "祭司们收了款，二十三年后仍没有修理（6 节）。经文没有说他们贪污，只说他们没有做。约阿施的办法是改变制度：把钱放在公开的柜子里，由王的书记和大祭司数算，交给督工，因为他们诚实，所以「不与他们算账」（15 节）。这是一个关于财务透明与信任的故事，既有制度，也有诚信。",
+        "en": "The priests collected the money but twenty-three years later nothing was repaired (v. 6). The text does not accuse them of theft, only inaction. Joash's solution changes the system: money into a public chest, counted by the king's scribe and the high priest, given to supervisors who are not required to account because they are honest (v. 15). It is a story about transparency and trust, both system and integrity."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "哈薛为什么收了金银就走？",
+        "en": "Why does Hazael leave after receiving the gold?"
+      },
+      "answer": {
+        "zh": "17–18 节约阿施把列祖和自己所分别为圣的物，以及殿和宫中所有的金子送给哈薛，换取不攻打耶路撒冷。这与列王纪上 15:18 亚撒的做法类似：用神殿的财宝换取一时的安全。叙事没有直接评论，但与前面修殿的情节形成对照：修殿用的银子，最后又被拿去赔款。",
+        "en": "Verses 17–18: Joash sends Hazael the dedicated things of his fathers and his own and all the gold in temple and palace so he will not attack Jerusalem. It resembles Asa's action in 1 Kings 15:18: temple treasures for temporary safety. The narrative does not comment directly but contrasts with the repair story: silver gathered for the temple ends up as tribute."
+      },
+      "relatedVerses": [
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "约阿施为什么被杀？",
+        "en": "Why is Joash killed?"
+      },
+      "answer": {
+        "zh": "20–21 节说他的臣仆起来背叛，在米罗宫杀了他。列王纪没有给出原因。历代志下 24:25 说是因为他杀了耶何耶大的儿子（需核对）。从这里我们看到，一个在年幼时蒙神保守、早年有好表现的王，最终死于臣仆的谋杀。圣经叙事不怕写出善始者的失败。",
+        "en": "Verses 20–21 say his servants conspired and killed him at the house of Millo, with no reason given. 2 Chronicles 24:25 attributes it to his killing Jehoiada's son (to be checked). A king preserved in infancy and good in youth ends murdered by his servants; the narrative is not afraid to show a good beginner failing."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「邱坛还没有废去」这句话反复出现，有什么意思？",
+        "en": "What does the repeated 'high places were not removed' mean?"
+      },
+      "answer": {
+        "zh": "3 节与 15:14 一样，评价好王时的保留。邱坛是地方祭祀场所，常与迦南宗教混杂，申命记要求只在耶和华所选择的地方敬拜（申 12 章）。这样的评价提醒读者：「行正」也有程度，改革常常不彻底。直到希西家和约西亚才有较大的清除（王下 18、23 章）。",
+        "en": "As in 15:14, verse 3 qualifies praise of a good king. High places were local shrines often mixed with Canaanite religion, while Deuteronomy requires worship only at the place the LORD chooses (Deuteronomy 12). The remark shows 'doing right' has degrees and reforms are often incomplete; only Hezekiah and Josiah make larger removals (2 Kings 18, 23)."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "在教训下行正",
+        "en": "Right While Instructed"
+      },
+      "note": {
+        "zh": "借来的信仰。",
+        "en": "Borrowed faith."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "带孔的柜子",
+        "en": "The Chest with a Hole"
+      },
+      "note": {
+        "zh": "一个透明的办法。",
+        "en": "A transparent method."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "办事诚实",
+        "en": "They Dealt Faithfully"
+      },
+      "note": {
+        "zh": "不必算账的信任。",
+        "en": "Trust without accounting."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "金银换平安",
+        "en": "Gold for Peace"
+      },
+      "note": {
+        "zh": "殿里的财宝成了赔款。",
+        "en": "Temple treasure becomes tribute."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "约阿施",
+      "note": {
+        "zh": "约阿施的另一种拼法，后面也有以色列王同名。",
+        "en": "Another spelling of Joash; an Israelite king shares the name."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "柜子",
+      "note": {
+        "zh": "原文 aron，也用于约柜，此处指普通箱子。",
+        "en": "Hebrew aron, also used of the ark; here an ordinary chest."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "赎愆祭",
+      "note": {
+        "zh": "这些银子归祭司，不用于修殿（利 5–7）。",
+        "en": "Silver from these went to the priests, not repairs (Leviticus 5–7)."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "迦特",
+      "note": {
+        "zh": "非利士城邑，被哈薛攻取。",
+        "en": "A Philistine city taken by Hazael."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "米罗宫",
+      "note": {
+        "zh": "耶路撒冷的建筑，具体位置不详。",
+        "en": "A Jerusalem structure, location uncertain."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在有导师的时候做对的事不难；难的是在导师不在时，仍然属于自己地走在神面前。财务上的透明与诚信，是信任的基石。",
+    "en": "It is not hard to do right when a mentor is present; the difficulty is still walking before God as one's own when the mentor is gone. Transparency and integrity in money are the foundation of trust."
+  }
+}
