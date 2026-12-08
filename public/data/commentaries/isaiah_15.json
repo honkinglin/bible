@@ -1,0 +1,222 @@
+{
+  "bookId": "isaiah",
+  "chapter": 15,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 15 章：论摩押的默示",
+    "en": "Isaiah 15: The Oracle on Moab"
+  },
+  "subtitle": {
+    "zh": "我心为摩押悲哀",
+    "en": "My heart cries out over Moab"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "一夜之间，摩押的两座城亚珥与基珥变为荒废（1）。百姓上高处哭泣，各人头发剃光，胡须剪去，在街上腰束麻布（2–3）。希实本和以利亚利的哀声传到雅杂，战士也战兢（4）。先知说：我心为摩押悲哀（5）。水干涸，草枯干，财物运过柳树河（6–7）。哀声遍地，底们的水充满血，还有狮子要来追逐逃脱者（8–9）。",
+    "en": "In one night Ar and Kir, two cities of Moab, are laid waste (1). People go up to the high places to weep, heads shaved, beards cut, sackcloth in the streets (2–3). The cries of Heshbon and Elealeh reach Jahaz and even the soldiers tremble (4). The prophet says: my heart cries out over Moab (5). Waters dry up, grass withers, wealth is carried over the Brook of Willows (6–7). Wailing fills the land, the waters of Dibon are full of blood, and lions come for the survivors (8–9)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么先知为敌国哭泣？",
+        "en": "Why does the prophet weep for a neighboring nation?"
+      },
+      "answer": {
+        "zh": "5 节「我心为摩押悲哀」是整章最动人的话。摩押与以色列关系复杂：有血缘（创世记 19 章，凭记忆，需核对），也有敌对。先知却以人的同情回应，这提醒我们，神对审判的态度不是幸灾乐祸。这也呼应先知书里常见的主题：神不喜悦恶人死亡（以西结书 33:11，凭记忆，需核对）。",
+        "en": "Verse 5, 'my heart cries out over Moab', is the most moving line of the chapter. Moab's relation to Israel is complex: kinship (Genesis 19; from memory; to be checked) and hostility. Yet the prophet responds with human compassion, reminding us that God's attitude to judgment is not gloating. It echoes a prophetic theme: God takes no pleasure in the death of the wicked (Ezekiel 33:11; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这些地名是什么？",
+        "en": "What are all these place names?"
+      },
+      "answer": {
+        "zh": "亚珥、基珥、底本、尼波、米底巴、希实本、以利亚利、琐珥、何罗念等，多是摩押境内的城镇，大致在死海东面（凭记忆，需核对）。许多地点今日无法确定，学者的辨认也不尽相同。读者不必记全这些名字，只要理解：先知把一连串熟悉的城市念出来，让听众感受灾难的范围，像念出地图上的一串伤口。",
+        "en": "Ar, Kir, Dibon, Nebo, Medeba, Heshbon, Elealeh, Zoar, Horonaim and others are mostly Moabite towns east of the Dead Sea (from memory; to be checked). Many sites cannot be pinned down today and scholars' identifications differ. Readers need not memorize the names; the prophet reads out a string of familiar towns so listeners feel how wide the disaster is, like a list of wounds on the map."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "光头、剪须、披麻布是什么意思？",
+        "en": "What are the shaved heads, cut beards and sackcloth?"
+      },
+      "answer": {
+        "zh": "2–3 节所描写的是古代近东的哀悼习俗：剃头、剪须、披麻布、在房顶上哀号。在当时这是公开的悲哀行为，表示痛失一切。注意它们是摩押人的行为，并不是《圣经》为信徒规定的做法。",
+        "en": "Verses 2–3 describe ancient Near Eastern mourning customs: shaving the head, cutting the beard, wearing sackcloth and wailing on rooftops. In that world these were public signs of total loss. Note that these are Moabite practices, not rules for believers laid down by the Bible."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "6–9 节的水、草与血有什么含义？",
+        "en": "What do the water, grass and blood of vv. 6–9 mean?"
+      },
+      "answer": {
+        "zh": "6 节水干涸、青草枯干，说明战争与灾荒夺去了土地的生命。9 节「底们的水充满了血」是夸张的诗歌说法，可能是因地名与「血」（dam）谐音（凭记忆，需核对）。最后「叫狮子来追上摩押逃脱的民」，意味着灾难一再加重，逃脱也不是真正的出路。",
+        "en": "In verse 6 dry water and withered grass show that war and famine drain the land's life. 'The waters of Dibon are full of blood' in verse 9 is poetic exaggeration, perhaps a wordplay between the town name and 'blood' (dam; from memory; to be checked). Lions pursuing the survivors suggests disaster after disaster, with escape no real exit."
+      },
+      "relatedVerses": [
+        6,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "一夜之间",
+        "en": "In One Night"
+      },
+      "note": {
+        "zh": "灾难来得突然。",
+        "en": "Disaster arrives suddenly."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "举国哀悼",
+        "en": "A Nation in Mourning"
+      },
+      "note": {
+        "zh": "公开的悲哀。",
+        "en": "Public grief."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "我心为摩押悲哀",
+        "en": "My Heart Cries Out"
+      },
+      "note": {
+        "zh": "对敌国的同情。",
+        "en": "Compassion for a neighbor."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "灾难加增",
+        "en": "More to Come"
+      },
+      "note": {
+        "zh": "逃脱也不是出路。",
+        "en": "Escape is not a way out."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "默示",
+      "note": {
+        "zh": "原文 massa。",
+        "en": "Hebrew massa."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "高处",
+      "note": {
+        "zh": "摩押人敬拜的地方。",
+        "en": "Places of worship."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "麻布",
+      "note": {
+        "zh": "哀悼的衣着。",
+        "en": "Mourning garb."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "悲哀",
+      "note": {
+        "zh": "原文 zaaq，指哭喊。",
+        "en": "Hebrew zaaq, to cry out."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "柳树河",
+      "note": {
+        "zh": "可能指摩押南界的溪流。",
+        "en": "Perhaps a stream on Moab's southern border."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当别人遭遇灾难，先知的反应是流泪，而不是评论。我们也可以学习：即使是对立的一方，苦难也值得被看见与同情。",
+    "en": "When others suffer, the prophet weeps rather than comments. We can learn that suffering deserves to be seen and felt with compassion even on the other side of a conflict."
+  }
+}

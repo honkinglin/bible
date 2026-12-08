@@ -1,0 +1,253 @@
+{
+  "bookId": "isaiah",
+  "chapter": 14,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 14 章：巴比伦王的讽刺诗",
+    "en": "Isaiah 14: Taunt against the King of Babylon"
+  },
+  "subtitle": {
+    "zh": "万军之耶和华既然定意，谁能废弃呢",
+    "en": "The LORD of Hosts has purposed, and who can thwart Him"
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "神要怜恤雅各，使他们回到本地（1–2），他们要唱一首讽刺巴比伦王的诗：欺压人的竟息灭了，全地得安息，连松树也欢乐（3–8）。阴间的阴魂迎接他，说你也成了我们的样子（9–11）。「明亮之星」想升到天上与至上者同等，却坠落阴间（12–15）。后半段宣告亚述必破（24–27）和非利士不可喜乐（28–32）。",
+    "en": "God will have compassion on Jacob and bring them to their land (1–2); they will sing a taunt against the king of Babylon: the oppressor has ceased, the whole earth is at rest, even the cypresses rejoice (3–8). The dead in Sheol greet him: you too have become like us (9–11). The 'shining one' who wanted to ascend and be like the Most High is brought down to Sheol (12–15). The rest declares Assyria will be broken (24–27) and warns the Philistines not to rejoice (28–32)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "12 节的「明亮之星」是谁？",
+        "en": "Who is the 'morning star' of v. 12?"
+      },
+      "answer": {
+        "zh": "原文 helel ben shachar，意为「明亮者，晨曦之子」，可能指晨星（金星）。上下文清楚指向「巴比伦王」（4 节），以诗歌讽刺一位想要与神平等的君王。后世有人把它读为撒但，这是基督教传统中的另一层解读，但经文在这里首先是对一位人间君王的讽刺诗。",
+        "en": "The Hebrew helel ben shachar means 'shining one, son of the dawn' and may refer to the morning star (Venus). The context points clearly to 'the king of Babylon' (verse 4), a poem mocking a ruler who wanted to be equal to God. Some later readers apply it to Satan, a further layer in Christian tradition, but in this text it is first a taunt against a human king."
+      },
+      "relatedVerses": [
+        4,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这段与「路西弗」有什么关系？",
+        "en": "How is this passage related to 'Lucifer'?"
+      },
+      "answer": {
+        "zh": "「路西弗」是拉丁译本把 helel 译成 lucifer（「带来光的」）而来的（凭记忆，需核对），后来被教父与中世纪文学（如米尔顿）与撒但连在一起。许多现代学者认为，这是常见的误读：本文没有说天使堕落，而是描写一位帝王的骄傲与败亡。不同教会传统对这段是否也有属灵层面的应用，有不同看法。",
+        "en": "'Lucifer' comes from the Latin translation rendering helel as lucifer ('light-bringer'; from memory; to be checked), later linked with Satan by church fathers and medieval literature such as Milton. Many modern scholars regard this as a common misreading: the text does not speak of an angel's fall but of an emperor's pride and ruin. Church traditions differ on whether a spiritual application is also valid."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "9–11 节阴间的描写是对死后的教导吗？",
+        "en": "Do vv. 9–11 teach about the afterlife?"
+      },
+      "answer": {
+        "zh": "这几节是诗歌的想象：阴间的亡魂起来迎接新来者，说他也变得软弱，床铺是虫，被子是蛆。这是借用古代近东对阴间（Sheol）的形象，来讽刺暴君的下场，不是系统讲论死后的状态。读者宜把它读为讽刺诗的修辞，不是死后生活的蓝图。",
+        "en": "These verses are poetic imagination: the shades in Sheol rise to greet the newcomer, saying he too is weak, his bed maggots and his blanket worms. It borrows ancient Near Eastern images of Sheol to mock a tyrant's end; it is not a systematic teaching about the dead. Read it as satirical rhetoric, not a blueprint of the afterlife."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "21 节「预备杀戮他的子孙」怎么理解？",
+        "en": "How do we read v. 21, 'prepare slaughter for his sons'?"
+      },
+      "answer": {
+        "zh": "这节读来很刺耳：因为先人的罪孽，子孙要被杀戮。这是古代近东处置败亡王朝的语言，反映当时政治现实，不代表《圣经》教导后代必须为祖先的罪被惩罚。以西结书 18 章明确讲到儿子不担当父亲的罪孽（凭记忆，需核对）。它不能成为对任何家族或民族集体惩罚的根据。",
+        "en": "This is jarring: descendants are to be slaughtered for ancestors' sins. It is the language of ancient Near Eastern politics about fallen dynasties and does not teach that children must be punished for forebears' sins. Ezekiel 18 says explicitly that a son does not bear his father's guilt (from memory; to be checked). It is no basis for collective punishment of any family or people."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "28–32 节对非利士说的话是什么？",
+        "en": "What is said to the Philistines in vv. 28–32?"
+      },
+      "answer": {
+        "zh": "28 节说这是「亚哈斯王崩的那年」的默示（约主前 715 年，凭记忆，需核对）。非利士人因打他们的「杖」折断而欢喜，先知警告不要高兴，因为有更凶的力量会从北方来。32 节的结论是：给外邦使者的答复是，「耶和华建立了锡安，他百姓中的困苦人必投奔在其中」。",
+        "en": "Verse 28 dates this oracle to the year King Ahaz died (about 715 BC; from memory; to be checked). The Philistines rejoice that the rod that struck them is broken; the prophet warns against joy because a fiercer force will come from the north. Verse 32's answer to the envoys is that the LORD has founded Zion and his afflicted people find refuge in it."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "欺压者息灭",
+        "en": "The Oppressor Ceases"
+      },
+      "note": {
+        "zh": "暴政的终结是全地的安息。",
+        "en": "The end of tyranny brings rest to the earth."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "我要升到天上",
+        "en": "I Will Ascend"
+      },
+      "note": {
+        "zh": "自比神的骄傲。",
+        "en": "The pride of claiming equality with God."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "坠落阴间",
+        "en": "Brought Down"
+      },
+      "note": {
+        "zh": "骄傲者的终点。",
+        "en": "The end of the proud."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        27
+      ],
+      "title": {
+        "zh": "谁能废弃",
+        "en": "Who Can Thwart"
+      },
+      "note": {
+        "zh": "神的旨意不被阻止。",
+        "en": "God's purpose cannot be stopped."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "诗歌",
+      "note": {
+        "zh": "原文 mashal，讽刺或箴言体的诗。",
+        "en": "Hebrew mashal, a satirical or proverbial poem."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "阴间",
+      "note": {
+        "zh": "原文 Sheol，亡者之地。",
+        "en": "Hebrew Sheol, the realm of the dead."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "明亮之星",
+      "note": {
+        "zh": "原文 helel。",
+        "en": "Hebrew helel."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "聚会的山",
+      "note": {
+        "zh": "原文 har moed，可能指诸神聚会之山的意象。",
+        "en": "Hebrew har moed, perhaps imagery of a divine assembly mountain."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "废弃",
+      "note": {
+        "zh": "原文 parar，指破坏、使无效。",
+        "en": "Hebrew parar, to annul or frustrate."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "骄傲想要取代神，终究只会坠落。暴政看似不可一世，但在神的计划里有它的界限；受欺压者的安息并非遥不可及。",
+    "en": "Pride that tries to replace God ends in a fall. Tyranny looks unstoppable but has limits in God's plan; rest for the oppressed is not out of reach."
+  }
+}

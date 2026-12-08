@@ -1,0 +1,242 @@
+{
+  "bookId": "isaiah",
+  "chapter": 17,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 17 章：论大马士革的默示",
+    "en": "Isaiah 17: The Oracle on Damascus"
+  },
+  "subtitle": {
+    "zh": "人必仰望造他们的主，眼目重看以色列的圣者",
+    "en": "men will look to their Maker and turn their eyes to the Holy One of Israel"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "大马士革将变成乱堆，亚罗珥的城邑变为牧羊之处（1–2）。以法莲失去保障，因为它与亚兰结盟（3）。雅各的荣耀渐渐枵薄，像收割后剩下的穗子，像橄榄树梢上的两三个果子（4–6）。到那日，人必仰望造他们的主，不再看自己手所做的偶像（7–8）。因为忘记救他们的神，所以他们的收成变为愁苦（9–11）。多民喧嚷如海浪，神一斥责就逃远了（12–14）。",
+    "en": "Damascus will become a heap of ruins and the towns of Aroer will be left to flocks (1–2). Ephraim loses its fortress because it allied with Aram (3). Jacob's glory dwindles like gleanings after harvest, like two or three olives on the topmost branch (4–6). On that day people will look to their Maker and no longer to the idols they made (7–8). Because they forgot the God of their salvation, their harvest turns to grief (9–11). Many peoples roar like the sea, but a rebuke makes them flee (12–14)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么论大马士革的宣告也提到以法莲？",
+        "en": "Why does an oracle on Damascus mention Ephraim?"
+      },
+      "answer": {
+        "zh": "3 节说以法莲（北国以色列）不再有保障，因为它与亚兰结盟。主前 8 世纪，亚兰（首都大马士革）与以法莲联手对付犹大，被称为叙利亚—以法莲战争（约主前 734–732 年，凭记忆，需核对），7 章也提到。亚述后来攻取大马士革（约主前 732 年）和撒马利亚（主前 722 年，凭记忆，需核对）。先知提醒：依靠人的联盟，不如依靠神。",
+        "en": "Verse 3 says Ephraim, the northern kingdom, loses its fortress because it allied with Aram. In the 8th century BC Aram (capital Damascus) and Ephraim joined against Judah, called the Syro-Ephraimite war (about 734–732 BC; from memory; to be checked), also mentioned in chapter 7. Assyria later took Damascus (about 732 BC) and Samaria (722 BC; from memory; to be checked). The prophet's reminder: human alliances are worth less than trusting God."
+      },
+      "relatedVerses": [
+        1,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "收割的比喻在说什么？",
+        "en": "What are the harvest images saying?"
+      },
+      "answer": {
+        "zh": "4–6 节三个画面：割麦后遗落的穗子、橄榄树顶只剩的两三个果子、结果少的旁枝。这是「余民」的主题：大部分被拿走，只剩一点点。这既是警告，也是微小的盼望：遗落的果子仍然存在。这类图象让人想到律法允许穷人拾穗（利未记 19:9–10，凭记忆，需核对）。",
+        "en": "Verses 4–6 give three pictures: gleanings left after reaping, two or three olives at the top of the tree, a few fruits on side branches. This is the remnant theme: most is taken and only a little is left. It is both a warning and a small hope, since the leftover fruit remains. The images recall the law letting the poor glean (Leviticus 19:9–10; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "7–8 节的「仰望造他们的主」是什么转折？",
+        "en": "What is the turn in 'look to their Maker' in vv. 7–8?"
+      },
+      "answer": {
+        "zh": "在灾难之后，人才开始仰望「以色列的圣者」，不再依靠祭坛、木偶和日像（偶像的象征）。这与 6 章的圣者呼应。先知在这里说的是：有时候失去一切，才能使人把目光从自己手所做的东西转向造他们的主。",
+        "en": "After disaster, people finally look to the Holy One of Israel and no longer to altars, wooden images and sun pillars (idols). It echoes chapter 6's holy God. The prophet's point is that sometimes loss turns eyes from the work of our own hands to the Maker."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "10–11 节的「佳美的树秧子」是什么？",
+        "en": "What are the 'delightful plants' in vv. 10–11?"
+      },
+      "answer": {
+        "zh": "10 节说因为忘记救他们的神，所以他们栽上佳美的树秧子和「异样的栽子」，但收成变为愁苦。有些学者认为这是外邦（如异教生育之神）园圃崇拜的暗示（凭记忆，需核对），但学者的意见不一，也可能只是泛指他们辛勤种植却一无所得。核心是：忘记神，再多经营也不能带来安稳。",
+        "en": "Verse 10 says that because they forgot the God of their salvation they planted delightful plants and exotic cuttings, but the harvest turns to grief. Some scholars see a hint of foreign garden cults (from memory; to be checked), though opinions differ and it may just mean they toil hard and gain nothing. The core: forgetting God, no amount of effort brings security."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "12–14 节的多民喧嚷是什么意思？",
+        "en": "What does the roaring of the many nations in vv. 12–14 mean?"
+      },
+      "answer": {
+        "zh": "12–13 节把列国的攻击比成海浪与大水的吼声，是古代近东常见的混沌象征。可是神只要一斥责，他们就像山上被风吹散的糠。这段通常被看为对亚述入侵的描写，特别是 14 节「到晚上有惊吓，未到早晨他们就没有了」，有人联想到 37 章亚述军队一夜之间败亡（凭记忆，需核对）。",
+        "en": "Verses 12–13 liken the attack of the nations to roaring sea and waters, a common ancient Near Eastern symbol of chaos. Yet one rebuke from God scatters them like chaff before the wind. Often read as describing the Assyrian invasion, especially verse 14, 'by evening, terror; before morning, gone', some link it to Assyria's overnight defeat in chapter 37 (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "变作乱堆",
+        "en": "A Heap of Ruins"
+      },
+      "note": {
+        "zh": "强大的城也会被废弃。",
+        "en": "Even strong cities are abandoned."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "两三个果子",
+        "en": "Two or Three Olives"
+      },
+      "note": {
+        "zh": "余民的微小盼望。",
+        "en": "The small hope of a remnant."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "仰望造他们的主",
+        "en": "Look to the Maker"
+      },
+      "note": {
+        "zh": "灾后的转向。",
+        "en": "A turn after disaster."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "忘记救你的神",
+        "en": "You Forgot God"
+      },
+      "note": {
+        "zh": "忘记的代价。",
+        "en": "The cost of forgetting."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "乱堆",
+      "note": {
+        "zh": "原文 meiy，指瓦砾堆。",
+        "en": "Hebrew meiy, a pile of rubble."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "保障",
+      "note": {
+        "zh": "原文 mivtsar。",
+        "en": "Hebrew mivtsar."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "橄榄树",
+      "note": {
+        "zh": "打橄榄后剩下的少数果子。",
+        "en": "The few olives left after beating the tree."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "日像",
+      "note": {
+        "zh": "原文 chammanim，可能是香坛或太阳柱。",
+        "en": "Hebrew chammanim, perhaps incense altars or sun pillars."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "磐石",
+      "note": {
+        "zh": "原文 tsur，神的称呼。",
+        "en": "Hebrew tsur, a title of God."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在最顺利的时候最容易忘记神。把所做的当作靠山，是最大的不安全；仰望造我们的主，才有真正的立足点。",
+    "en": "We forget God most easily when things go well. Relying on what we have made is the greatest insecurity; looking to our Maker is the real footing."
+  }
+}
