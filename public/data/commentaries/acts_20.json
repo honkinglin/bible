@@ -1,0 +1,276 @@
+{
+  "bookId": "acts",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 20 章：以弗所长老的告别",
+    "en": "Acts 20: Farewell to the Ephesian Elders"
+  },
+  "subtitle": {
+    "zh": "我却不以性命为念，也不看为宝贵，只要行完我的路程",
+    "en": "I consider my life of no value to me, if only I may finish my course"
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "保罗经马其顿、希腊，犹太人设计要害他，他由马其顿回去（1–6）。在特罗亚擘饼聚会，讲到半夜，少年犹推古坐窗台上沉睡，从三楼掉下，保罗下去抱着他，他就活了，众人得安慰（7–12）。保罗经米利都，请以弗所的长老来（13–17）。他回顾自己流泪服事、毫不避讳地教导；说圣灵向他指证有捆锁患难，但他不以性命为念（18–24）。他嘱咐长老要谨慎、牧养神的教会，必有豺狼入群，也有人起来说悖谬的话（25–31）。他说「施比受更为有福」，众人痛哭，送他上船（32–38）。",
+    "en": "Paul goes through Macedonia and Greece; a Jewish plot makes him return through Macedonia (1–6). At Troas, as he speaks until midnight, the youth Eutychus sleeps in a window and falls from the third floor; Paul embraces him and he lives, to the comfort of all (7–12). From Miletus he summons Ephesus's elders (13–17). He recalls serving with tears and hiding nothing; the Spirit warns of chains and afflictions, yet he counts his life of no value if he finishes the course (18–24). He urges them to watch over themselves and shepherd God's church; wolves will come, and some will distort the truth (25–31). He recalls 'it is more blessed to give than to receive'; all weep and see him off (32–38)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "犹推古的事怎么理解？",
+        "en": "How is Eutychus's story understood?"
+      },
+      "answer": {
+        "zh": "一个少年在长篇讲道中睡着，坠楼，保罗使他活了。经文没有责备他，路加只是平静记录。读者不应借此嘲笑睡着的人；对失去亲人的人要保持敏感。保罗说「他的灵魂还在身上」（10 节），学者对他是真死还是昏迷有不同的解读。",
+        "en": "A youth falls asleep in a long sermon and falls; Paul restores him. The text does not blame him; Luke records it calmly. It must not be used to mock the sleepy; be sensitive to the bereaved. Scholars differ on whether he was truly dead or only seemed so."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "保罗为什么说「你们以后不得再见我的面」？",
+        "en": "Why does Paul say they will not see his face again?"
+      },
+      "answer": {
+        "zh": "他预感前面有捆锁与患难（22–23 节），所以这是一次严肃的告别。路加没有说他后来是否再见到以弗所人（凭记忆，需核对：教牧书信的暗示有不同看法）。",
+        "en": "He senses chains and affliction ahead (vv. 22–23), so this is a solemn farewell. Luke does not say whether he saw them again (from memory; to be checked: the pastoral letters are read differently)."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25,
+        36,
+        37,
+        38
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "28 节「监督」与「牧养」说明什么？",
+        "en": "What do 'overseers' and 'shepherd' (v. 28) imply?"
+      },
+      "answer": {
+        "zh": "长老被圣灵立为监督，职责是牧养。他们要先谨慎自己。这是对教会领袖的叮嘱：先守住自己，再照顾别人。「他用自己血所买来的」这句话在抄本与翻译上有不同的读法（凭记忆，需核对）。",
+        "en": "Elders are made overseers by the Spirit, to shepherd, watching themselves first: a charge for leaders. The phrase 'with his own blood' has textual and translation variants (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "29–30 节的「豺狼」警告什么？",
+        "en": "What does the 'wolves' warning (vv. 29–30) mean?"
+      },
+      "answer": {
+        "zh": "外来的教导者和内部的人都会带来扭曲。这是对教会内部警醒的叮嘱，不是对任何具体的人群或教派的论断。",
+        "en": "Distortion will come from outside and inside. It is a call to vigilance within the church, not a verdict on any specific group or denomination."
+      },
+      "relatedVerses": [
+        29,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "35 节「施比受更为有福」出自哪里？",
+        "en": "Where does 'more blessed to give' (v. 35) come from?"
+      },
+      "answer": {
+        "zh": "这是耶稣的话，却没有记在福音书中，只在这里被引用。保罗以自己劳作、供给自己和同伴为榜样，扶助软弱的人。读者不应借此向贫困者施压，也不应当作只给予而不接受的要求。",
+        "en": "A saying of Jesus not recorded in the Gospels, quoted only here. Paul's own work supporting himself and companions is the example, helping the weak. It must not pressure the poor nor demand giving without ever receiving."
+      },
+      "relatedVerses": [
+        33,
+        34,
+        35
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "特罗亚的聚会",
+        "en": "Meeting at Troas"
+      },
+      "note": {
+        "zh": "犹推古掉下又活了，众人得了不小的安慰。",
+        "en": "Eutychus falls and lives; the people are greatly comforted."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "title": {
+        "zh": "保罗的见证",
+        "en": "Paul's Testimony"
+      },
+      "note": {
+        "zh": "服事主、眼中流泪，不以性命为念。",
+        "en": "Serving with tears, counting his life of no value."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "title": {
+        "zh": "谨慎与牧养",
+        "en": "Watch and Shepherd"
+      },
+      "note": {
+        "zh": "长老要谨慎自己，牧养全群，提防豺狼。",
+        "en": "Elders watch themselves, shepherd the flock, beware wolves."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "title": {
+        "zh": "施比受更为有福",
+        "en": "More Blessed to Give"
+      },
+      "note": {
+        "zh": "交托神，榜样地劳苦，痛哭告别。",
+        "en": "Committed to God, an example of labor; a tearful farewell."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 7,
+      "word": "擘饼",
+      "note": {
+        "zh": "聚会的共同的餐与纪念。",
+        "en": "The shared meal and remembrance of the gathering."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "路程",
+      "note": {
+        "zh": "生命的赛程。",
+        "en": "The race of life."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "监督",
+      "note": {
+        "zh": "照看者。",
+        "en": "Those who watch over."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "豺狼",
+      "note": {
+        "zh": "对羊群有害的人。",
+        "en": "Those harmful to the flock."
+      }
+    },
+    {
+      "verse": 35,
+      "word": "施比受更为有福",
+      "note": {
+        "zh": "耶稣的话，福音书未载。",
+        "en": "Jesus' saying, not in the Gospels."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "帮助别人之前，先留意自己的光景。你今天有没有顾到自己的休息与健康？",
+    "en": "Before helping others, watch your own state. Have you attended to your own rest and health today?"
+  }
+}

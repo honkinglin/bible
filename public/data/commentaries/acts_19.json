@@ -1,0 +1,294 @@
+{
+  "bookId": "acts",
+  "chapter": 19,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 19 章：以弗所的扰乱",
+    "en": "Acts 19: Uproar in Ephesus"
+  },
+  "subtitle": {
+    "zh": "主的道大大兴旺，而且得胜",
+    "en": "the word of the Lord powerfully continued to spread and prevail."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "保罗在以弗所遇见只受过约翰洗礼的十二个人，奉主耶稣的名受洗，圣灵降在他们身上（1–7）。他在会堂讲道三个月，后在推喇奴的学房天天辩论两年，神借他行非常的奇事（8–12）。念咒赶鬼的士基瓦的儿子们擅用耶稣的名，被恶鬼所伤；人们惧怕，承认罪行，烧毁邪术的书（13–20）。银匠底米丢因保罗的话影响亚底米神的生意，煽动众人，满城喊「大哉，以弗所人的亚底米」，拥进戏园（23–34）。城里的书记安抚众人，说若有控告可循正当的途径（35–41）。",
+    "en": "At Ephesus Paul finds twelve disciples who know only John's baptism; they are baptized in Jesus' name and receive the Spirit (1–7). He teaches in the synagogue three months, then daily in the hall of Tyrannus for two years, and God works extraordinary miracles (8–12). Sons of Sceva misuse Jesus' name and are overpowered; fear falls, people confess and burn their magic books (13–20). The silversmith Demetrius, worried for the trade in Artemis shrines, stirs a mob; the city cries 'Great is Artemis' and rushes to the theater (23–34). The city clerk calms them and says to use lawful channels (35–41)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这十二个人是什么人？",
+        "en": "Who were these twelve?"
+      },
+      "answer": {
+        "zh": "他们只受过约翰的洗，没有听说圣灵。保罗解释并带他们受洗，圣灵降下（5–6 节）。这是一个过渡性的特殊情况，学者对此的神学含义有不同的看法。读者不宜把它当作一般的规则。",
+        "en": "They knew only John's baptism and had not heard of the Spirit; Paul explains, they are baptized and the Spirit comes (vv. 5–6). A transitional special case whose theological meaning is debated; it should not be taken as a general rule."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "士基瓦的儿子的故事怎么理解？",
+        "en": "How is the story of Sceva's sons understood?"
+      },
+      "answer": {
+        "zh": "他们想把耶稣的名当作咒语使用，被恶鬼拒绝（15 节）。故事说明耶稣的名不是魔法的工具，而是关乎与祂的关系。读者不应把一切精神或心理困难都解释为鬼附；对有精神困扰的人，应鼓励他们寻求医疗与心理帮助。",
+        "en": "They tried to use Jesus' name as a charm and the spirit rejected them (v. 15). The story shows the name is no magic tool but about relationship. It must not be used to treat every mental or psychological struggle as possession; encourage those struggling to seek medical and mental-health help."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "烧书说明什么？",
+        "en": "What does the book-burning show?"
+      },
+      "answer": {
+        "zh": "信的人自愿拿出自己的邪术书烧毁，价值五万块钱，这是他们对过去的决断（19 节）。这是自愿的行动，不是教会强迫烧书，也不是支持焚书或压制思想的依据。",
+        "en": "Believers voluntarily burned their own sorcery scrolls, worth fifty thousand silver pieces, a decisive break with the past (v. 19). A voluntary act, not church-imposed, and no warrant for burning books or suppressing thought."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "底米丢的动机是什么？",
+        "en": "What motivated Demetrius?"
+      },
+      "answer": {
+        "zh": "表面是宗教热情，实际是生意受影响（25–27 节）。许多社会冲突背后都有经济利益，这是值得读者留意的。",
+        "en": "Outwardly religious zeal, really trade at stake (vv. 25–27). Economic interests often lie behind social conflicts, worth noting."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "书记的话有什么特点？",
+        "en": "What marks the clerk's speech?"
+      },
+      "answer": {
+        "zh": "他用冷静的论证平息众人，指出保罗等没有亵渎，有控告可循法律程序，又担心无故聚众会受罗马追究（37–40 节）。这是一个法治与克制的描绘。",
+        "en": "With calm reasoning he quiets the crowd, notes the men committed no sacrilege, points to legal channels and warns of Roman consequences (vv. 37–40): a picture of law and restraint."
+      },
+      "relatedVerses": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "以弗所的十二个人",
+        "en": "The Twelve at Ephesus"
+      },
+      "note": {
+        "zh": "奉主耶稣的名受洗，圣灵降下。",
+        "en": "Baptized in Jesus' name; the Spirit comes."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "推喇奴的学房",
+        "en": "The Hall of Tyrannus"
+      },
+      "note": {
+        "zh": "天天辩论两年，亚细亚人都听见主的道。",
+        "en": "Daily discussion for two years; all in Asia hear the word."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "惧怕与烧书",
+        "en": "Fear and Burning"
+      },
+      "note": {
+        "zh": "耶稣的名被尊大，人们承认罪、烧毁邪术书。",
+        "en": "Jesus' name is honored; people confess and burn their sorcery books."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "title": {
+        "zh": "大哉亚底米",
+        "en": "Great Is Artemis"
+      },
+      "note": {
+        "zh": "底米丢煽动，书记平息。",
+        "en": "Demetrius stirs the crowd; the clerk calms them."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "受了圣灵",
+      "note": {
+        "zh": "信的时候是否受了圣灵。",
+        "en": "Whether they received the Spirit when they believed."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "学房",
+      "note": {
+        "zh": "推喇奴的讲堂。",
+        "en": "Tyrannus's lecture hall."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "五万块钱",
+      "note": {
+        "zh": "邪术书的价值，数目巨大。",
+        "en": "The great value of the scrolls."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "银龛",
+      "note": {
+        "zh": "亚底米神殿的小像。",
+        "en": "Small images of Artemis' temple."
+      }
+    },
+    {
+      "verse": 35,
+      "word": "书记",
+      "note": {
+        "zh": "城里的高级官员。",
+        "en": "A senior city official."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "旧习惯有时需要一个可见的了结。你有没有一件需要放下的东西，今天可以坦然放下？",
+    "en": "Old habits sometimes need a visible ending. Is there something you could openly put down today?"
+  }
+}

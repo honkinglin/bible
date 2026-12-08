@@ -1,0 +1,266 @@
+{
+  "bookId": "acts",
+  "chapter": 18,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 18 章：哥林多的一年半",
+    "en": "Acts 18: A Year and a Half in Corinth"
+  },
+  "subtitle": {
+    "zh": "有我与你同在，必没有人下手害你，因为在这城里我有许多的百姓",
+    "en": "I am with you and no one will lay a hand on you, because I have many people in this city."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "保罗到哥林多，遇见亚居拉与百基拉，同做帐棚（1–3）。他在会堂辩论，遭抗拒后说要往外邦人那里去，管会堂的基利司布全家信了（4–8）。主夜间说不要怕，我有许多百姓（9–11）。犹太人把保罗拉到方伯迦流面前，迦流说这是你们律法的事，把他们撵出（12–17）。保罗经坚革哩到以弗所，路过耶路撒冷、安提阿（18–23）。亚波罗来到以弗所，只晓得约翰的洗礼，百基拉与亚居拉讲解更详细，他往亚该亚去，驳倒犹太人（24–28）。",
+    "en": "Paul meets Aquila and Priscilla in Corinth and works with them as tentmakers (1–3). He argues in the synagogue; after opposition he says he will go to the Gentiles; Crispus the synagogue ruler and his household believe (4–8). The Lord says in a vision 'do not be afraid… I have many people in this city' (9–11). Jews bring Paul before the proconsul Gallio, who says it is a matter of their law and drives them out (12–17). Paul sails via Cenchrea to Ephesus and visits Jerusalem and Antioch (18–23). Apollos comes to Ephesus knowing only John's baptism; Priscilla and Aquila explain more; he goes to Achaia and refutes Jews from Scripture (24–28)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "保罗为什么做帐棚？",
+        "en": "Why does Paul make tents?"
+      },
+      "answer": {
+        "zh": "他靠手艺自给，不加重教会的负担（徒 20:34，凭记忆，需核对）。与亚居拉、百基拉同业同住，也建立了长久的同工关系。这提示事奉与职业不必分开。",
+        "en": "He supported himself, not burdening the church (Acts 20:34; from memory; to be checked), and lived with Aquila and Priscilla, forming a lasting partnership. Ministry and trade need not be separate."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "6 节「你们的罪归到你们自己头上」怎么读？",
+        "en": "How is 'your blood be on your own heads' (v. 6) read?"
+      },
+      "answer": {
+        "zh": "这是保罗在这个场合对抗拒者的话，类似先知的警告，不是对犹太人整体的审判；下一节他就进入会堂隔壁的犹士都家，连管会堂的基利司布全家也信了。读者不应用此节支持对犹太人的偏见。",
+        "en": "Said on this occasion to those opposing, like a prophet's warning, not a verdict on Jews as a whole; Crispus, the synagogue ruler, believed with his household. It must not be used to support prejudice against Jews."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "迦流的裁决有什么意义？",
+        "en": "What is the significance of Gallio's ruling?"
+      },
+      "answer": {
+        "zh": "他认为这是犹太人内部的律法问题，不予受理，等于没有把基督信仰当作犯罪。这在历史上提供了短暂的保护（凭记忆，需核对：迦流任职的年代常用来推算保罗的年表）。",
+        "en": "He saw it as an internal Jewish law matter and declined it, not treating the faith as a crime, giving a brief protection. Gallio's term is often used to date Paul's chronology (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "17 节所提尼被打是怎么回事？",
+        "en": "What of Sosthenes being beaten (v. 17)?"
+      },
+      "answer": {
+        "zh": "路加没有说是谁打的，可能是外邦人借机对犹太人发泄，也可能是犹太人自己人。经文没有评论，读者可以注意：群体暴力常发生在冲突的缝隙里，应当谴责。",
+        "en": "Luke does not say who beat him: Gentiles venting on Jews or Jews themselves. The text gives no comment; mob violence in the gaps of conflict deserves condemnation."
+      },
+      "relatedVerses": [
+        17
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "亚波罗为什么要被「讲解更加详细」？",
+        "en": "Why was Apollos taught 'more accurately'?"
+      },
+      "answer": {
+        "zh": "他有学问、心里火热，只是不完全知道道。百基拉和亚居拉没有当众指正他，而是把他接到家中。这是一个温和纠正的榜样，也有妇女参与教导。",
+        "en": "Learned and fervent, he lacked full knowledge. Priscilla and Aquila did not correct him publicly but took him home: a gentle model of correction, with a woman taking part in teaching."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "帐棚同工",
+        "en": "Tentmaking Partners"
+      },
+      "note": {
+        "zh": "保罗与亚居拉、百基拉同住同做。",
+        "en": "Paul lives and works with Aquila and Priscilla."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "转向外邦人，基利司布信了",
+        "en": "Turning and Crispus"
+      },
+      "note": {
+        "zh": "受抗拒后转向，管会堂的全家也信了。",
+        "en": "After opposition he turns, yet the synagogue ruler's household believes."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "不要怕",
+        "en": "Do Not Be Afraid"
+      },
+      "note": {
+        "zh": "主说有我与你同在，迦流不受理控告。",
+        "en": "The Lord says he is with him; Gallio dismisses the charge."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "亚波罗",
+        "en": "Apollos"
+      },
+      "note": {
+        "zh": "被温和地讲解更详细，又去帮助别人。",
+        "en": "Gently taught more fully, he goes on to help others."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "帐棚",
+      "note": {
+        "zh": "可能是皮革或粗布的制作。",
+        "en": "Perhaps leather or cloth goods."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "我的百姓",
+      "note": {
+        "zh": "神已预备好的人。",
+        "en": "People God has already prepared."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "方伯",
+      "note": {
+        "zh": "罗马的行省总督。",
+        "en": "A Roman provincial governor."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "许过愿",
+      "note": {
+        "zh": "拿细耳人式的愿（凭记忆，需核对）。",
+        "en": "Perhaps a Nazirite-type vow (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "约翰的洗礼",
+      "note": {
+        "zh": "悔改的洗。",
+        "en": "A baptism of repentance."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你想帮助的人，也许只缺一点点补充。你今天可以怎样温和地与某人分享你多知道的一点？",
+    "en": "The one you want to help may lack only a little. How could you gently share something you know with someone today?"
+  }
+}

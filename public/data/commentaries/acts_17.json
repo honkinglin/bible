@@ -1,0 +1,280 @@
+{
+  "bookId": "acts",
+  "chapter": 17,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 17 章：雅典的讲道",
+    "en": "Acts 17: Preaching in Athens"
+  },
+  "subtitle": {
+    "zh": "我们生活、动作、存留，都在乎他",
+    "en": "in Him we live and move and have our being"
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "保罗在帖撒罗尼迦的会堂本着圣经辩论三个安息日，有人信了，不信的犹太人煽动群众，攻击耶孙的家（1–9）。在庇哩亚，人天天考查圣经，信的人很多，帖撒罗尼迦的人又来搅扰（10–15）。在雅典，保罗见满城偶像，与哲学家辩论，被带到亚略·巴古（16–21）。他说：你们有座坛写着「未识之神」，创造万物的神不住人手所造的殿，我们生活、动作、存留都在祂（22–28）；不当以为神像金银石，祂已定了日子审判天下，并叫耶稣复活（29–31）。有人讥诮，有人说再听，有几个人信了（32–34）。",
+    "en": "At Thessalonica Paul reasons from Scripture for three Sabbaths; some believe, but jealous Jews rouse a mob against Jason's house (1–9). At Berea the people examine the Scriptures daily and many believe; agitators come from Thessalonica (10–15). At Athens Paul, distressed by idols, debates philosophers and is brought to the Areopagus (16–21). He says: you have an altar 'to an unknown god'; the Creator does not live in temples made by hands, and in him we live and move and have our being (22–28); we should not think the divine like gold or stone; he has set a day to judge and raised Jesus (29–31). Some mock, some want to hear more, a few believe (32–34)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "保罗为什么这样对雅典人讲话？",
+        "en": "Why does Paul speak this way to Athenians?"
+      },
+      "answer": {
+        "zh": "他从他们已经有的东西出发（未识之神的坛、诗人的话），而不是从旧约。这是对没有圣经背景的人说话的方式：先找共同点，然后带到不同的地方。他引用的诗人通常认为是亚拉图或克里安提斯（凭记忆，需核对）。",
+        "en": "He starts from what they already have (an altar to an unknown god, their poets), not the Old Testament: finding common ground, then moving to new ground. The poet cited is usually thought to be Aratus or Cleanthes (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "26 节「预先定准他们的年限和所住的疆界」是什么意思？",
+        "en": "What does 'determined boundaries of their habitation' (v. 26) mean?"
+      },
+      "answer": {
+        "zh": "重点是：众人都出自一本（一个起源），神是万人的创造者。这节不应被用来为种族隔离、民族优越或国界的绝对性辩护。读者不应借此建立任何歧视性的观念。",
+        "en": "The emphasis is that all peoples come from one origin, with God the Creator of all. The verse must not defend segregation, ethnic superiority or the absoluteness of borders, nor any discriminatory idea."
+      },
+      "relatedVerses": [
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "庇哩亚人为什么被称赞？",
+        "en": "Why are the Bereans praised?"
+      },
+      "answer": {
+        "zh": "他们甘心领受，又每天考查圣经，看保罗所讲的是否属实。这是一个榜样：开放的心加上认真的验证。",
+        "en": "They received the message eagerly and examined the Scriptures daily to see if it was true: an example of open heart plus careful testing."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "31 节所说的「日子」是什么？",
+        "en": "What is the 'day' of v. 31?"
+      },
+      "answer": {
+        "zh": "指神要按公义审判天下的日子，复活是对此的凭据。保罗没有说日期；读者不应借此推算或恐吓他人。",
+        "en": "The day God will judge the world in righteousness, with the resurrection as assurance. Paul names no date; it must not be used to calculate or frighten."
+      },
+      "relatedVerses": [
+        30,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "帖撒罗尼迦的控告说明什么？",
+        "en": "What does the charge at Thessalonica show?"
+      },
+      "answer": {
+        "zh": "他们说使徒「说另有一个王耶稣」，违背凯撒的命令，这是把宗教问题转化为政治指控。这种做法在历史中经常出现，值得警惕。",
+        "en": "They claim the apostles say 'another king, Jesus', defying Caesar, turning a religious matter into a political charge, a recurring pattern worth watching."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "帖撒罗尼迦",
+        "en": "Thessalonica"
+      },
+      "note": {
+        "zh": "辩论三个安息日，有人信，也引起了骚乱。",
+        "en": "Three Sabbaths of reasoning; some believe and a riot follows."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "庇哩亚人",
+        "en": "The Bereans"
+      },
+      "note": {
+        "zh": "天天考查圣经，甘心领受。",
+        "en": "They examine Scripture daily and receive eagerly."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "未识之神",
+        "en": "The Unknown God"
+      },
+      "note": {
+        "zh": "保罗从雅典人的坛说起。",
+        "en": "Paul begins with the Athenians' own altar."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "title": {
+        "zh": "创造主与复活",
+        "en": "Creator and Resurrection"
+      },
+      "note": {
+        "zh": "神不住人手所造的殿，已叫耶稣复活作凭据。",
+        "en": "God does not live in hand-made temples; he has raised Jesus as proof."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 11,
+      "word": "考查",
+      "note": {
+        "zh": "仔细查验。",
+        "en": "Carefully checked."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "伊壁鸠鲁和斯多亚",
+      "note": {
+        "zh": "两大希腊哲学派别。",
+        "en": "Two major Greek schools."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "亚略·巴古",
+      "note": {
+        "zh": "雅典的议事处。",
+        "en": "Athens's council place."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "未识之神",
+      "note": {
+        "zh": "坛上的字样。",
+        "en": "The inscription on the altar."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "我们也是他所生的",
+      "note": {
+        "zh": "引用希腊诗人。",
+        "en": "Quoting Greek poets."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "与人对话，先找他们已经有的好东西。今天你可以先肯定谁的什么？",
+    "en": "In conversation, start with the good people already have. Whose what could you affirm first today?"
+  }
+}
