@@ -1,0 +1,288 @@
+{
+  "bookId": "acts",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 5 章：亚拿尼亚与迦玛列",
+    "en": "Acts 5: Ananias and Gamaliel"
+  },
+  "subtitle": {
+    "zh": "顺从 神，不顺从人，是应当的",
+    "en": "We must obey God rather than men."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "亚拿尼亚和妻子撒非喇卖了田产，私留几分，却说是全部，彼得说他们欺哄圣灵，二人先后仆倒断气，教会和听见的人都甚惧怕（1–11）。使徒行了许多神迹，病人被抬到街上求医治（12–16）。大祭司和撒都该人忌恨，把使徒收监，主的使者夜间开监门，叫他们去殿里讲道（17–21）。公会再审，使徒说顺从神不顺从人（22–32）。公会想杀他们，法利赛人迦玛列劝他们不要管，若出于神就不能败坏；公会打了使徒后释放，他们欢喜因被算是配为这名受辱，每日不住教训人（33–42）。",
+    "en": "Ananias and Sapphira sell property, keep back part while claiming to give all; Peter says they lied to the Spirit, and both fall dead; great fear seizes the church (1–11). Many signs occur; the sick are laid in the streets (12–16). The high priest and Sadducees, jealous, jail the apostles; an angel opens the doors at night and sends them to teach in the temple (17–21). Before the council they say they must obey God rather than men (22–32). The council wants to kill them; Gamaliel advises leaving them alone; they are flogged and released, rejoicing to be dishonored for the Name, teaching daily (33–42)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "亚拿尼亚与撒非喇的罪是什么？",
+        "en": "What was the sin of Ananias and Sapphira?"
+      },
+      "answer": {
+        "zh": "彼得说的重点不是留下一部分，而是撒谎：田产原是自己的，如何处理是自由的，他们却假装全数奉献（4 节）。这是对虚伪的严重警告。读者应注意，经文没有要求人必须把一切都卖掉。",
+        "en": "Peter's point is not keeping part but lying: the property was theirs to handle freely, yet they pretended to give all (v. 4). A grave warning on hypocrisy. The text does not require anyone to sell everything."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "他们的死怎么理解？",
+        "en": "How is their death understood?"
+      },
+      "answer": {
+        "zh": "这是旧约式的神圣审判故事，与早期教会初创时对圣洁的警示相联系，类似拿答、亚比户（凭记忆，需核对：利未记 10 章）。这个故事不是教会惩罚成员的模式，也不应被用来指责失去亲人的人。对读者而言，要严肃面对虚伪，也要记得神的怜悯。",
+        "en": "A story of divine judgment in the Old Testament mold, like Nadab and Abihu at a founding moment (from memory; to be checked: Leviticus 10), warning about holiness. It is no model for church punishment and must not blame the bereaved. Take hypocrisy seriously, remember God's mercy."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "15 节「彼得的影儿」要读成迷信吗？",
+        "en": "Should Peter's shadow (v. 15) be read as superstition?"
+      },
+      "answer": {
+        "zh": "路加只是记述人们的期望，并没有说影儿本身有能力。重点是众人对神的能力的渴望与医治的发生。读者不必从中建立仪式。",
+        "en": "Luke records people's hope and does not say the shadow itself had power. The point is hunger for God's power and healing. No ritual need be built on it."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "迦玛列的建议是普遍原则吗？",
+        "en": "Is Gamaliel's advice a universal principle?"
+      },
+      "answer": {
+        "zh": "迦玛列说：若出于人必败坏，若出于神就不能败坏。这是在特定场合的审慎建议，不是说凡存留的都出于神。读者不应把它当作判断一切运动是否出于神的公式。",
+        "en": "Gamaliel says: if of men it will fail, if of God you cannot stop it. A prudent counsel for that occasion, not a claim that whatever endures is from God. It is no formula to judge every movement."
+      },
+      "relatedVerses": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "41 节为什么欢喜？",
+        "en": "Why rejoice in v. 41?"
+      },
+      "answer": {
+        "zh": "被打后，他们欢喜，因为被算是配为耶稣的名受辱。这不是赞美苦难，更不是鼓励受害者忍受不公。读者不应用此要求受虐者沉默；若你正受到伤害，请寻求安全与帮助。",
+        "en": "After flogging they rejoice at being counted worthy to suffer for the Name. It does not praise suffering nor ask victims to endure injustice silently. If you are being harmed, seek safety and help."
+      },
+      "relatedVerses": [
+        40,
+        41,
+        42
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "欺哄圣灵",
+        "en": "Lying to the Holy Spirit"
+      },
+      "note": {
+        "zh": "亚拿尼亚假装全数奉献，被揭露而死。",
+        "en": "Ananias pretends to give all, is exposed and dies."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "撒非喇与全教会",
+        "en": "Sapphira and the Church"
+      },
+      "note": {
+        "zh": "妻子同样撒谎，教会甚惧怕。",
+        "en": "His wife lies likewise; the church is gripped by fear."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "title": {
+        "zh": "天使开监门",
+        "en": "The Angel Opens the Prison"
+      },
+      "note": {
+        "zh": "使徒被释放，仍回殿里教训人，说顺从神。",
+        "en": "Freed, they return to the temple and say they obey God."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "title": {
+        "zh": "迦玛列与欢喜",
+        "en": "Gamaliel and Joy"
+      },
+      "note": {
+        "zh": "公会释放使徒，他们欢喜，每日不住地教训人。",
+        "en": "The council releases them; they rejoice and teach daily."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "欺哄",
+      "note": {
+        "zh": "说谎。",
+        "en": "To deceive."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "作主",
+      "note": {
+        "zh": "原本是他们自己的自由。",
+        "en": "It was within their own control."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "教会",
+      "note": {
+        "zh": "路加在使徒行传首次用此词指教会（凭记忆，需核对）。",
+        "en": "Possibly Luke's first use of the word 'church' here (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "迦玛列",
+      "note": {
+        "zh": "受人敬重的教法师（凭记忆，需核对：保罗的老师）。",
+        "en": "A respected teacher of the law (from memory; to be checked: Paul's teacher)."
+      }
+    },
+    {
+      "verse": 41,
+      "word": "受辱",
+      "note": {
+        "zh": "为耶稣之名受辱。",
+        "en": "Dishonor for Jesus' name."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "诚实比慷慨更要紧。你有没有一个想让别人看见的「完美」，其实可以更真实一点？",
+    "en": "Honesty matters more than generosity. Is there an image of perfection you project that could be more truthful?"
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "bookId": "acts",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 4 章：没有别的名",
+    "en": "Acts 4: No Other Name"
+  },
+  "subtitle": {
+    "zh": "除他以外，别无拯救；因为在天下人间，没有赐下别的名，我们可以靠着得救",
+    "en": "Salvation exists in no one else, for there is no other name under heaven given to men by which we must be saved."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "彼得、约翰向百姓讲话时，祭司们、守殿官和撒都该人来了，把他们拘押，信的人约五千（1–4）。第二天在公会前，彼得被圣灵充满，说这人得痊愈是因耶稣基督的名，并引诗篇「匠人所弃的石头」，说除他以外别无拯救（5–12）。官长见他们胆量，无话可驳，只能禁止他们讲论，彼得说听从神不听从人，合理吗（13–22）。信徒同心祷告，求放胆讲道，聚会的地方震动（23–31）。信的人一心一意，凡物公用，巴拿巴卖地为例（32–37）。",
+    "en": "While Peter and John speak, priests, the captain and Sadducees arrest them; about five thousand believe (1–4). Before the council Peter, filled with the Spirit, says the man was healed by Jesus Christ's name, citing the stone the builders rejected: no salvation in anyone else (5–12). Amazed at their boldness and unable to refute, the leaders only forbid them; Peter asks whether it is right to obey them rather than God (13–22). The believers pray together for boldness and the place shakes (23–31). They are of one heart, sharing goods, Barnabas selling a field as an example (32–37)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "12 节「别无拯救」怎么理解？",
+        "en": "How is 'no other name' (v. 12) understood?"
+      },
+      "answer": {
+        "zh": "这是彼得在公会前对「这人怎么得了痊愈」的回答，宣告耶稣是拯救的唯一名。基督教内部对此的含义有不同的理解（如排他论、包容论等），可以并列了解。无论如何，经文不是用来强迫他人信仰，或轻视其他信仰者。",
+        "en": "Peter's answer before the council about how the man was healed, declaring Jesus the name of salvation. Christians understand its scope differently (exclusivism, inclusivism and others), which may be set side by side. The verse is no warrant to coerce belief or to despise people of other faiths."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「房角的头块石头」是什么？",
+        "en": "What is the 'cornerstone'?"
+      },
+      "answer": {
+        "zh": "出自诗篇 118:22（凭记忆，需核对）。被匠人（领袖）弃绝的石头，反而成为建筑的根基，是对耶稣被弃与被高举的写照。",
+        "en": "From Psalm 118:22 (from memory; to be checked): the stone rejected by the builders, the leaders, becomes the foundation, a picture of Jesus' rejection and exaltation."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "19–20 节「听从神，不听从人」是否可作违法的依据？",
+        "en": "Does 'obey God rather than men' (vv. 19–20) justify breaking any law?"
+      },
+      "answer": {
+        "zh": "这是在被禁止讲论耶稣之名时的回答，涉及信仰自由与良心。它不是任意违背权柄的通行证；经文强调的是不能不说所见所闻的见证。读者可以在谦卑中思考良心与权柄的关系。",
+        "en": "A response when forbidden to speak of Jesus, touching religious freedom and conscience. It is no blanket permit to defy authority; the text stresses they cannot stop speaking what they saw and heard. Think humbly about conscience and authority."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "24–28 节的祷告有什么特点？",
+        "en": "What marks the prayer of vv. 24–28?"
+      },
+      "answer": {
+        "zh": "信徒没有求免除威胁，而是求放胆。他们引用诗篇 2 篇，认出所发生的事也在神的主权下。这种祷告把恐惧交给神，转为使命。",
+        "en": "They do not ask to escape the threats but for boldness. They cite Psalm 2, seeing events under God's sovereignty. Such prayer hands fear to God and turns it to mission."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        31
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "32–37 节的共享怎样读？",
+        "en": "How to read the sharing of vv. 32–37?"
+      },
+      "answer": {
+        "zh": "这是自愿的分享，巴拿巴是例子。这与下一章亚拿尼亚的事件形成对比：重点是诚实与爱，而不是被迫的奉献。读者不应以此对任何人施压。",
+        "en": "Voluntary sharing, with Barnabas as example, contrasts with Ananias in the next chapter. The stress is honesty and love, not forced giving. It must not pressure anyone."
+      },
+      "relatedVerses": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "被拘押，信的人加多",
+        "en": "Arrested, Yet Believers Grow"
+      },
+      "note": {
+        "zh": "祭司与撒都该人拘押使徒，信的约五千人。",
+        "en": "Priests and Sadducees arrest the apostles; about five thousand believe."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "在公会前",
+        "en": "Before the Council"
+      },
+      "note": {
+        "zh": "彼得被圣灵充满，说耶稣之名使人痊愈。",
+        "en": "Filled with the Spirit, Peter says Jesus' name healed the man."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "title": {
+        "zh": "不能不说",
+        "en": "We Cannot Help Speaking"
+      },
+      "note": {
+        "zh": "官长禁止，使徒说所见所闻不能不说。",
+        "en": "Forbidden, they say they cannot help speaking of what they saw and heard."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33
+      ],
+      "title": {
+        "zh": "祷告与放胆",
+        "en": "Prayer and Boldness"
+      },
+      "note": {
+        "zh": "聚会的地方震动，他们放胆讲论神的道。",
+        "en": "The place shakes; they speak God's word boldly."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "男丁",
+      "note": {
+        "zh": "古代常按男丁计数。",
+        "en": "Ancient counts often by men."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "名",
+      "note": {
+        "zh": "在圣经中代表人与权柄。",
+        "en": "In Scripture, the person and authority."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "胆量",
+      "note": {
+        "zh": "公开说话的勇气。",
+        "en": "Confidence to speak openly."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "震动",
+      "note": {
+        "zh": "神同在的记号。",
+        "en": "A sign of God's presence."
+      }
+    },
+    {
+      "verse": 36,
+      "word": "劝慰子",
+      "note": {
+        "zh": "巴拿巴的意思。",
+        "en": "The meaning of Barnabas."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在压力下，试着把祷告从「求免除」转为「求放胆」。今天有什么压力，可以这样祷告？",
+    "en": "Under pressure, try turning prayer from 'remove it' to 'give me boldness'. What pressure today could you pray this way about?"
+  }
+}

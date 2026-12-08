@@ -1,0 +1,265 @@
+{
+  "bookId": "acts",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 1 章：等候与见证",
+    "en": "Acts 1: Waiting and Witnessing"
+  },
+  "subtitle": {
+    "zh": "但圣灵降临在你们身上，你们就必得着能力，并要在耶路撒冷、犹太全地，和撒马利亚，直到地极，作我的见证",
+    "en": "But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "路加向提阿非罗交代前书之后的故事：耶稣复活后四十天向使徒显现，讲神国的事，吩咐他们等候圣灵（1–5）。门徒问是否此时复兴以色列国，耶稣说时候日期不是他们可以知道的，但圣灵降临，他们要作见证，从耶路撒冷直到地极（6–8）。耶稣被云彩接去，两位白衣人说他还要怎样去、怎样来（9–11）。门徒回到楼房同心祷告（12–14）。彼得提议补选犹大的缺，祷告后摇签，马提亚加入十一使徒（15–26）。",
+    "en": "Luke resumes after his first book: for forty days the risen Jesus appears and speaks of God's kingdom, telling the apostles to wait for the Spirit (1–5). Asked whether he will now restore Israel's kingdom, Jesus says times are not for them to know, but the Spirit will make them witnesses from Jerusalem to the ends of the earth (6–8). He is taken up in a cloud; two men in white say he will come in the same way (9–11). The disciples pray together in the upper room (12–14). Peter proposes replacing Judas; after prayer lots are cast and Matthias joins the eleven (15–26)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "门徒为什么问「复兴以色列国」？",
+        "en": "Why do the disciples ask about 'restoring the kingdom'?"
+      },
+      "answer": {
+        "zh": "他们带着当时的期待：弥赛亚要复兴以色列。耶稣没有否定这个盼望，却把焦点转到当下的使命：作见证。他说时候日期是父的权柄所定，不是人可以知道的。读者不应借此推算末日的日期。",
+        "en": "They carry the expectation that the Messiah will restore Israel. Jesus does not deny it but turns to present mission: witness. Times are set by the Father's authority; no one should use this to calculate the end."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "8 节的地理次序有什么意义？",
+        "en": "What is the significance of the geography in v. 8?"
+      },
+      "answer": {
+        "zh": "耶路撒冷、犹太、撒马利亚、地极，大致是全书的结构：福音从城市向周边、再向外邦扩展。这也说明「见证」是越过界线的任务。",
+        "en": "Jerusalem, Judea, Samaria and the ends of the earth roughly outline the book: the gospel moves outward across boundaries."
+      },
+      "relatedVerses": [
+        8
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "升天与「还要怎样来」是什么意思？",
+        "en": "What do the ascension and 'will come in the same way' mean?"
+      },
+      "answer": {
+        "zh": "云彩是神同在的常见象征。两个白衣人的话提醒门徒：不要只站着望天，要去做被交托的事。关于再来的方式与时间，有不同的神学传统；经文本身强调的是盼望与使命，不是日期。",
+        "en": "Cloud is a common sign of God's presence. The men in white tell the disciples not to stand gazing but to do the task given. Traditions differ on manner and timing of the return; the text stresses hope and mission, not dates."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "犹大之死的两种记载怎样看？",
+        "en": "How should the two accounts of Judas's death be viewed?"
+      },
+      "answer": {
+        "zh": "18–19 节与马太福音 27 章的叙述细节不同（凭记忆，需核对：马太记他上吊）。学者有多种调和的方式。重点是犹大失去使徒的职分。读者不必对细节做过度的断定，也不应借此对任何自杀者或其家人作论断。",
+        "en": "Verses 18–19 differ in detail from Matthew 27 (from memory; to be checked: Matthew has hanging). Scholars harmonize in several ways; the point is Judas lost the apostolic place. Avoid overconfidence on details and never use it to judge anyone who died by suicide or their families."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "摇签选马提亚是好榜样吗？",
+        "en": "Is casting lots for Matthias a model?"
+      },
+      "answer": {
+        "zh": "摇签是旧约的做法（凭记忆，需核对：箴言 16:33）。之后的使徒行传不再用它，而是更多强调圣灵。读者不必把它当作今天做决定的方法，但可以看见祷告与群体共同寻求。",
+        "en": "Casting lots was an Old Testament practice (from memory; to be checked: Proverbs 16:33). Acts later stresses the Spirit instead. It need not be a method today, but shows prayer and communal seeking."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        26
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "等候圣灵的应许",
+        "en": "Wait for the Promise"
+      },
+      "note": {
+        "zh": "耶稣吩咐使徒不要离开耶路撒冷，等候圣灵的洗。",
+        "en": "Jesus tells them to stay in Jerusalem and wait for the Spirit."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "作见证",
+        "en": "Be My Witnesses"
+      },
+      "note": {
+        "zh": "圣灵赐能力，使门徒作见证，直到地极。",
+        "en": "The Spirit gives power to witness to the ends of the earth."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "被接升天",
+        "en": "The Ascension"
+      },
+      "note": {
+        "zh": "云彩接去，白衣人提醒：不要只站着望天。",
+        "en": "A cloud takes him; do not stand gazing at the sky."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26
+      ],
+      "title": {
+        "zh": "同心祷告与补选",
+        "en": "United in Prayer and the Choice of Matthias"
+      },
+      "note": {
+        "zh": "门徒同心祷告，补选马提亚，加入十一使徒。",
+        "en": "The disciples pray together and Matthias joins the eleven."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "凭据",
+      "note": {
+        "zh": "确凿的证据，指复活后的显现。",
+        "en": "Convincing proofs, the resurrection appearances."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "见证",
+      "note": {
+        "zh": "亲身见证，不仅是讲论。",
+        "en": "Personal testimony, not mere talk."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "云彩",
+      "note": {
+        "zh": "神同在的象征。",
+        "en": "A symbol of God's presence."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "同心合意",
+      "note": {
+        "zh": "共同的心志。",
+        "en": "Shared purpose."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "摇签",
+      "note": {
+        "zh": "旧约式的做决定的方式。",
+        "en": "An Old Testament way of deciding."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在你被差遣之前，先学会等候与祷告。你今天有没有一件事需要先安静地等候？",
+    "en": "Before being sent, learn to wait and pray. Is there something today you need to wait on quietly?"
+  }
+}
