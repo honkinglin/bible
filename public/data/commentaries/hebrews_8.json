@@ -1,0 +1,255 @@
+{
+  "bookId": "hebrews",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "希伯来书 第 8 章：更美的约",
+    "en": "Hebrews 8: A Better Covenant"
+  },
+  "subtitle": {
+    "zh": "我要将我的律法放在他们里面， 写在他们心上； 我要作他们的 神； 他们要作我的子民",
+    "en": "I will put My laws in their minds and inscribe them on their hearts. And I will be their God, and they will be My people."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "作者说我们所讲的第一要紧的，是有这样的大祭司，已经坐在天上至大者宝座的右边，在真帐幕里作执事（1–2）。地上的祭司所供奉的是天上事的影像（3–5）。耶稣所得的职任更美，所立的约也更美（6）。若前约没有瑕疵，就无处寻求后约（7）。作者引耶利米书 31 章：日子将到，我要与以色列家和犹大家另立新约；不像从前的约，要将律法写在他们心上；人人都认识主；我要宽恕他们的不义（8–12）。既说新约，就以前约为旧了；渐旧渐衰的必快归无有（13）。",
+    "en": "The main point: we have such a high priest, seated at the right hand of the Majesty, a minister in the true tent (1–2). Earthly priests serve a copy and shadow of heavenly things (3–5). Jesus has a more excellent ministry as mediator of a better covenant (6). If the first were faultless there would be no place for a second (7). Quoting Jeremiah 31: days are coming when I will make a new covenant with Israel and Judah, not like the old; laws written on hearts; all will know me; sins remembered no more (8–12). By calling it 'new' he makes the first obsolete; what is growing old will soon disappear (13)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「新约」从哪里来？",
+        "en": "Where does the 'new covenant' come from?"
+      },
+      "answer": {
+        "zh": "来自耶利米书 31:31–34（凭记忆，需核对），作者几乎整段引用，这是新约圣经中最长的旧约引用。耶利米对以色列家和犹大家说，这是旧约自己的盼望，而不是外来的观念。",
+        "en": "From Jeremiah 31:31–34 (from memory; to be checked), quoted almost in full, the longest Old Testament citation in the New Testament. Addressed to Israel and Judah, it is the Old Testament's own hope, not an alien idea."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "13 节「前约旧了」是说犹太教已经过时吗？",
+        "en": "Does 'the first is obsolete' (v. 13) mean Judaism is outdated?"
+      },
+      "answer": {
+        "zh": "这是书信中最容易被误用的一句。作者讨论的是圣殿献祭制度在基督里的完成，而不是犹太人或犹太信仰的废除。这些话曾被用来贬低犹太人，这是对经文的严重误读。保罗在罗马书 9–11 章表达神对以色列仍有信实（凭记忆，需核对）。",
+        "en": "This is the letter's most misused line. The author is discussing the temple sacrificial system's fulfillment in Christ, not abolition of Jews or Jewish faith. It has been misused to disparage Jews, a grave misreading. Paul affirms God's faithfulness to Israel in Romans 9–11 (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        13
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「写在心上」是什么意思？",
+        "en": "What does 'write on hearts' mean?"
+      },
+      "answer": {
+        "zh": "新约的特点是内在的：律法不再只是外在的石版，而是内在的倾向。「不用各人教导自己的邻舍」的意思不是不需要教导，而是认识神不靠身份，而是个人的相交。",
+        "en": "The new covenant is inward: the law is no longer only stone tablets but an inner leaning. 'No need to teach neighbor' does not mean no teaching but that knowing God is personal, not by status."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「天上事的形状和影像」是什么？",
+        "en": "What are 'copy and shadow of heavenly things'?"
+      },
+      "answer": {
+        "zh": "作者用柏拉图式的「影像与实体」的比喻，说地上的帐幕是天上事物的影子。这是一个类比，而不是说地上的敬拜没有价值。",
+        "en": "The author uses a shadow-and-reality image, saying the earthly tent is a shadow of heavenly things: an analogy, not a claim that earthly worship is worthless."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "12 节「不再记念他们的罪愆」怎么理解？",
+        "en": "How is 'remember their sins no more' (v. 12) understood?"
+      },
+      "answer": {
+        "zh": "这是神的宽恕的宣告：不再以罪作为关系的障碍。这不是说神健忘，而是不再追究。对被愧疚困扰的人，是盼望。",
+        "en": "A declaration of forgiveness: sin is no longer a barrier. It does not mean God forgets but no longer holds it against us. For those burdened by guilt, a hope."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "天上的大祭司",
+        "en": "The Heavenly High Priest"
+      },
+      "note": {
+        "zh": "在真帐幕里作执事，地上的是影像。",
+        "en": "He ministers in the true tent; the earthly is a shadow."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "更美的约",
+        "en": "A Better Covenant"
+      },
+      "note": {
+        "zh": "更美的职任、更美的约、更美的应许。",
+        "en": "A better ministry, covenant and promises."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "耶利米书的新约",
+        "en": "Jeremiah's New Covenant"
+      },
+      "note": {
+        "zh": "律法写在心上，人人认识主，罪不再被记念。",
+        "en": "Law on hearts; all know the Lord; sins remembered no more."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13
+      ],
+      "title": {
+        "zh": "前约渐旧",
+        "en": "The First Grows Old"
+      },
+      "note": {
+        "zh": "既说新约，就以前约为旧了。",
+        "en": "By calling it new he makes the first obsolete."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "真帐幕",
+      "note": {
+        "zh": "天上的圣所。",
+        "en": "The heavenly sanctuary."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "影像",
+      "note": {
+        "zh": "预示的象征。",
+        "en": "A prefiguring symbol."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "中保",
+      "note": {
+        "zh": "立约的中间人。",
+        "en": "The go-between in a covenant."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "写在他们心上",
+      "note": {
+        "zh": "内在的更新。",
+        "en": "Inward renewal."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "旧了",
+      "note": {
+        "zh": "指献祭制度的完成。",
+        "en": "Refers to the fulfillment of the sacrificial system."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "信仰不只是外在的规条，更是内心的认识。今天有没有一个规条，其实是你已经愿意去做的？",
+    "en": "Faith is more than outward rules: it is inner knowing. Is there a rule today that you already want to do from the heart?"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "bookId": "hebrews",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "希伯来书 第 7 章：麦基洗德的等次",
+    "en": "Hebrews 7: In the Order of Melchizedek"
+  },
+  "subtitle": {
+    "zh": "凡靠着他进到 神面前的人，他都能拯救到底；因为他是长远活着，替他们祈求",
+    "en": "He is able to save completely those who draw near to God through Him, since He always lives to intercede for them."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "麦基洗德是撒冷王，又是至高神的祭司，迎接杀败诸王回来的亚伯拉罕，给他祝福，亚伯拉罕把十分之一给他（1–2）。他「无父无母无族谱」，与神的儿子相似（3）。他收十分之一并给亚伯拉罕祝福，所以比亚伯拉罕和利未更大（4–10）。若利未人的祭司职任能使人完全，何必另起一位祭司（11）？耶稣出自犹大，是照无穷之生命的大能成为祭司，并由起誓立的（12–22）。他长远活着，替人祈求，能拯救到底（23–25）。他圣洁无邪，只一次献上自己（26–28）。",
+    "en": "Melchizedek, king of Salem and priest of the Most High, met Abraham returning from battle and blessed him; Abraham gave him a tenth (1–2). 'Without father, mother or genealogy', he resembles the Son of God (3). By receiving tithes and blessing Abraham he is greater than Abraham and Levi (4–10). If perfection came through the Levitical priesthood, why another priest (11)? Jesus is from Judah, a priest by the power of an indestructible life, appointed by oath (12–22). He lives forever, intercedes and saves completely (23–25). Holy, blameless, he offered himself once for all (26–28)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "麦基洗德为什么「无父无母」？",
+        "en": "Why is Melchizedek 'without father or mother'?"
+      },
+      "answer": {
+        "zh": "创世记没有记载他的家谱，作者把这种沉默当作象征，说他与神的儿子相似。这是一种类型学的读法，不是说他真的没有出生。读者可以理解为作者的解经方式，而非历史断言。",
+        "en": "Genesis records no genealogy, and the author reads the silence symbolically, saying he resembles the Son of God: a typological reading, not a claim he had no birth. Readers may see it as the author's exegetical method rather than a historical assertion."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么说麦基洗德比亚伯拉罕大？",
+        "en": "Why is Melchizedek greater than Abraham?"
+      },
+      "answer": {
+        "zh": "作者的逻辑：收十分之一并祝福的人，位分比被祝福的大（7 节）；利未当时「在亚伯拉罕身中」，所以连利未的祭司职任也被包括在内（9–10 节）。这是古代的论证方式，今日读者可能觉得陌生。",
+        "en": "The logic: the one who receives tithes and blesses is greater (v. 7); Levi was 'in Abraham's loins' so even the Levitical priesthood is included (vv. 9–10): an ancient style of argument that may seem strange today."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "11–19 节说律法「软弱无益」是贬低律法吗？",
+        "en": "Does calling the law 'weak and useless' (vv. 11–19) belittle it?"
+      },
+      "answer": {
+        "zh": "作者的意思是律法不能使人得完全，而不是律法是坏的。这不是对犹太教的否定，也不应成为反犹太的依据；作者自己和他的读者都是犹太背景的信徒。",
+        "en": "The author means the law could not bring perfection, not that it is bad. It is no rejection of Judaism and must not ground anti-Jewish views; the author and readers were of Jewish background."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "25 节「拯救到底」是什么意思？",
+        "en": "What does 'save completely' (v. 25) mean?"
+      },
+      "answer": {
+        "zh": "这个词可以指「完全地」或「永远地」。重点是基督不断地代求，使人可以确信不会被抛下。这对担心自己信心不足的人是安慰。",
+        "en": "The word can mean 'completely' or 'forever'. The point is Christ's ongoing intercession gives assurance of not being abandoned, a comfort to those worried about weak faith."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "27 节「只一次将自己献上」有什么意义？",
+        "en": "What does 'once for all' (v. 27) signify?"
+      },
+      "answer": {
+        "zh": "旧约的祭司需要每日重复献祭，基督的献祭是一次完成的。这是对读者的安慰：不需要不断地担心自己是否「够好」。读者不应把它理解为对其他宗教的评价。",
+        "en": "Old Testament priests had to offer repeatedly; Christ's offering was once and complete, a comfort that one need not keep worrying whether one is 'good enough'. It must not be read as judgment on other religions."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "麦基洗德的尊荣",
+        "en": "Melchizedek's Greatness"
+      },
+      "note": {
+        "zh": "收十分之一并祝福亚伯拉罕，比利未更大。",
+        "en": "He received tithes and blessed Abraham, greater than Levi."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "另一种祭司",
+        "en": "Another Priest"
+      },
+      "note": {
+        "zh": "出自犹大，照无穷之生命的大能，引进更美的指望。",
+        "en": "From Judah, by indestructible life, bringing a better hope."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "永远的代求",
+        "en": "Forever Interceding"
+      },
+      "note": {
+        "zh": "起誓立的祭司，长远活着替人祈求。",
+        "en": "A priest appointed by oath, living forever to intercede."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "圣洁无邪的大祭司",
+        "en": "The Holy, Blameless High Priest"
+      },
+      "note": {
+        "zh": "一次献上自己，成全到永远。",
+        "en": "He offered himself once for all, perfect forever."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "撒冷王",
+      "note": {
+        "zh": "平安王的意思。",
+        "en": "Meaning king of peace."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "与神的儿子相似",
+      "note": {
+        "zh": "类型学的比喻。",
+        "en": "A typological figure."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "无穷之生命",
+      "note": {
+        "zh": "不受死亡阻断。",
+        "en": "Not cut short by death."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "拯救到底",
+      "note": {
+        "zh": "完全或永远。",
+        "en": "Completely or forever."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "无玷污",
+      "note": {
+        "zh": "没有污秽。",
+        "en": "Without defilement."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "有人永远在为你说话。在你觉得孤立无援时，想想这一句：祂长远活着，替你祈求。",
+    "en": "Someone speaks for you forever. When you feel alone, recall: he always lives to intercede for you."
+  }
+}
