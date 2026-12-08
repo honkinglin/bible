@@ -1,0 +1,252 @@
+{
+  "bookId": "isaiah",
+  "chapter": 41,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 41 章：不要害怕，我与你同在",
+    "en": "Isaiah 41: Do Not Fear, for I Am with You"
+  },
+  "subtitle": {
+    "zh": "你不要害怕，因为我与你同在；不要惊惶，因为我是你的神",
+    "en": "Do not fear, for I am with you; do not be afraid, for I am your God"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "耶和华召列国到法庭，问谁从东方兴起一人，凭公义召他，使他管辖君王（1–4）。列国惊惶，工匠们彼此鼓励，加固偶像（5–7）。对以色列，神说：你是我的仆人，我所拣选的，不要害怕，我与你同在（8–10）。仇敌必蒙羞，你这虫雅各不要怕，你要成为打粮的新器具（11–16）。神要在旷野开江河（17–20）。最后神挑战假神：你们有什么预言？你们属乎虚无（21–29）。",
+    "en": "The LORD summons the nations to court and asks who raised up one from the east in righteousness, subduing kings (1–4). The nations tremble and craftsmen encourage each other to fasten their idols (5–7). To Israel God says: you are my servant, whom I chose; do not fear, I am with you (8–10). Foes will be shamed; Jacob, the worm, need not fear, and will be a new threshing sledge (11–16). God will open rivers in the wilderness (17–20). Finally he challenges the false gods: what have you foretold? You are nothing (21–29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章为什么像一场审判？",
+        "en": "Why does this chapter read like a trial?"
+      },
+      "answer": {
+        "zh": "1、21–23 节神召列国到「法庭」，要他们呈上案件和理由，这是先知书常用的诉讼体裁。争论的核心是：谁是真神？谁能预言将来并使之成就？神说自己「是首先的，也与末后的同在」（4），而偶像只能被工匠加固，免得动摇（7）。这是接下来 40–48 章对偶像讥讽的开端。",
+        "en": "In verses 1 and 21–23 God summons the nations to 'court' to present their case, a common prophetic lawsuit form. The core dispute: who is God? Who can foretell and bring it to pass? God says he is first and with the last (4), while idols are fastened by craftsmen so they will not fall (7). It begins the polemic against idols in chapters 40–48."
+      },
+      "relatedVerses": [
+        1,
+        4,
+        7,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "2、25 节「从东方兴起的人」是谁？",
+        "en": "Who is the one 'from the east' in vv. 2 and 25?"
+      },
+      "answer": {
+        "zh": "多数学者认为指波斯王塞鲁士（居鲁士），44–45 章会明说他的名字（凭记忆，需核对）。也有人认为 2 节指亚伯拉罕（他来自东方），因 8 节提到他。读者可以承认两种读法，并留意重点：神在历史中兴起人，使列国服从，这是神的作为，不是偶像的成就。",
+        "en": "Most scholars take it to be Cyrus of Persia, named in chapters 44–45 (from memory; to be checked). Some read verse 2 as Abraham, who came from the east, since verse 8 mentions him. Readers may admit both readings and notice the point: God raises up people in history and subdues nations; it is his work, not the idols'."
+      },
+      "relatedVerses": [
+        2,
+        8,
+        25
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「你这虫雅各」是贬低吗？",
+        "en": "Is 'you worm Jacob' demeaning?"
+      },
+      "answer": {
+        "zh": "14 节称雅各为「虫」，并不是贬低，而是承认被掳之民的软弱与渺小。紧接着神说「我必帮助你」「你的救赎主就是以色列的圣者」。弱小者与强大的神相对，前后的话是安慰：神不是因为你强大才选你（8–9），也不会因你软弱而弃你。对觉得自己微不足道的人，这是一句温柔的话。",
+        "en": "Verse 14 calls Jacob a 'worm', not to demean but to acknowledge the exiles' weakness and smallness. Immediately God says 'I will help you' and 'your Redeemer is the Holy One of Israel'. The small stands against the mighty God and the words are comfort: God did not choose you for strength (8–9) and will not abandon you for weakness. For those feeling insignificant it is a tender word."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "15–16 节「打粮的新器具」把山岭打碎是什么意思？",
+        "en": "What is the 'new threshing sledge' that crushes mountains in vv. 15–16?"
+      },
+      "answer": {
+        "zh": "15 节说以色列要像有快齿的新打谷器，把山岭打粉碎，簸扬风吹去。这是象征性的凯旋语言：弱小者因神的帮助，胜过似乎不可逾越的障碍或强权。16 节说，他们要以耶和华为喜乐。这不应被读成对任何现代民族的暴力许可，而是对被压迫者的盼望。",
+        "en": "Verse 15 says Israel will be like a new threshing sledge with sharp teeth that crushes mountains and winnows them away. It is symbolic triumph language: the small, helped by God, overcome seemingly insurmountable obstacles or powers. Verse 16 says they will rejoice in the LORD. It should not be read as permission for violence by any modern group but as hope for the oppressed."
+      },
+      "relatedVerses": [
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "17–20 节旷野的水是什么？",
+        "en": "What is the water in the wilderness of vv. 17–20?"
+      },
+      "answer": {
+        "zh": "困苦穷乏的人寻水无处，神说「我必应允他们」，在净光的高处开江河，在谷中开泉源，在旷野种上香柏、皂荚、番石榴、野橄榄、松树、杉树。这是新出埃及与创造更新的画面，也是对贫穷者的特别应许，目的是让人「看见、知道、思想、明白」是神所做的（20）。",
+        "en": "The needy search for water and find none; God says 'I will answer them', opening rivers on bare heights, springs in valleys and planting cedars, acacias, myrtles, olives, cypress, plane and pine in the wilderness. It is a picture of a new exodus and creation renewed and a special promise to the poor, so that people see, know, consider and understand that God did it (20)."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        4
+      ],
+      "title": {
+        "zh": "首先的与末后的",
+        "en": "The First and the Last"
+      },
+      "note": {
+        "zh": "神是历史的主。",
+        "en": "God is Lord of history."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "我所拣选的",
+        "en": "Whom I Have Chosen"
+      },
+      "note": {
+        "zh": "被拣选而非被弃绝。",
+        "en": "Chosen, not rejected."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "不要害怕",
+        "en": "Do Not Fear"
+      },
+      "note": {
+        "zh": "因为我与你同在。",
+        "en": "Because I am with you."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18
+      ],
+      "title": {
+        "zh": "旷野开江河",
+        "en": "Rivers in the Wilderness"
+      },
+      "note": {
+        "zh": "对穷乏者的应允。",
+        "en": "An answer for the needy."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "公义",
+      "note": {
+        "zh": "原文 tsedeq，也可译为「得胜」。",
+        "en": "Hebrew tsedeq, can also be rendered 'victory'."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "朋友",
+      "note": {
+        "zh": "原文 ohavi，亚伯拉罕被称为神的朋友。",
+        "en": "Hebrew ohavi, Abraham called God's friend."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "虫",
+      "note": {
+        "zh": "原文 tolat，指微小的虫。",
+        "en": "Hebrew tolat, a tiny worm."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "救赎主",
+      "note": {
+        "zh": "原文 goel，赎回亲人者。",
+        "en": "Hebrew goel, kinsman redeemer."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "器具",
+      "note": {
+        "zh": "原文 morag，打谷器。",
+        "en": "Hebrew morag, threshing sledge."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "软弱不是被神拒绝的理由。神对觉得微小的人说：我拣选你，我与你同在；而在你看不见出路的旷野，祂能开江河。",
+    "en": "Weakness is not a reason for God to reject you. To those who feel small God says: I chose you and am with you; and in a wilderness where you see no way, he can open rivers."
+  }
+}

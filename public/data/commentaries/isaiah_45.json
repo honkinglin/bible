@@ -1,0 +1,247 @@
+{
+  "bookId": "isaiah",
+  "chapter": 45,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 45 章：受膏的塞鲁士",
+    "en": "Isaiah 45: Cyrus, the Anointed"
+  },
+  "subtitle": {
+    "zh": "地极的人都当仰望我，就必得救",
+    "en": "Turn to Me and be saved"
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "耶和华对祂所膏的塞鲁士说：我搀扶你的右手，使列国降伏在你面前，打破铜门，赐你暗中的宝物，使你知道我是耶和华（1–3）。这是为我仆人雅各的缘故，你虽不认识我，我也加给你名号（4–6）。我造光，又造暗，施平安，又降灾祸（7）。诸天降下公义（8）。与造他的主争论的有祸了（9–13）。神是自隐的神（15）。万民都当仰望我，万膝必向我跪拜（14–25）。",
+    "en": "The LORD says to Cyrus, his anointed: I take hold of your right hand to subdue nations, break bronze doors and give you hidden treasures so you may know I am the LORD (1–3). It is for the sake of my servant Jacob; though you do not know me I give you a title (4–6). I form light and create darkness, bring prosperity and create calamity (7). Let the heavens rain down righteousness (8). Woe to those who quarrel with their Maker (9–13). Truly you are a God who hides himself (15). All ends of the earth turn to me; every knee will bow (14–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么称外邦王塞鲁士为「受膏者」？",
+        "en": "Why is a foreign king, Cyrus, called 'anointed'?"
+      },
+      "answer": {
+        "zh": "1 节的「受膏者」原文是 mashiach（弥赛亚），在旧约通常指以色列的君王、祭司，这里却用在一位不认识耶和华的波斯王（4–5 节）身上，因为神拣选他完成释放被掳之民的使命。这表明神可以使用任何人成就祂的计划，而不必等他们认识祂。这并不等于塞鲁士被神认可为属祂的人，或是对他的政策的全面赞许。",
+        "en": "'Anointed' in verse 1 is mashiach (messiah), usually for Israel's kings and priests but here used of a Persian king who does not know the LORD (verses 4–5), chosen to carry out the release of exiles. It shows God can use anyone for his plan without their knowing him. It does not mean Cyrus is endorsed as belonging to God or that his policies are approved wholesale."
+      },
+      "relatedVerses": [
+        1,
+        4,
+        5,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "7 节「我造光，又造暗，降灾祸」是怎么回事？",
+        "en": "What does 'I form light and create darkness... create calamity' mean in v. 7?"
+      },
+      "answer": {
+        "zh": "这句话是对波斯二元论（光明与黑暗二神）的回应（凭记忆，需核对）：只有一位神，祂掌管光明与黑暗，平安与灾祸。「灾祸」原文 ra，有时译为灾难，不一定指道德上的恶。这节不是说神是罪恶的来源，而是说在历史中，无论繁荣还是灾难，都在祂的主权之下。读者对受苦的原因要保持谦卑，不应轻易把某一次苦难归于神的特定意图。",
+        "en": "This is likely a response to Persian dualism of two powers, light and darkness (from memory; to be checked): there is only one God who rules light and dark, peace and calamity. 'Calamity' (Hebrew ra) means disaster and not necessarily moral evil. It does not say God is the source of sin but that in history both prosperity and disaster are under his sovereignty. Readers should be humble about the causes of suffering and not quickly assign a specific divine intention to a particular hardship."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "9–10 节陶器与陶匠是不让人发问吗？",
+        "en": "Does the potter and clay in vv. 9–10 forbid questions?"
+      },
+      "answer": {
+        "zh": "9–10 节说与造他的主争论的有祸了。上下文是有人质疑神为何使用外邦王塞鲁士（13 节）。这里批评的是傲慢地命令神应该怎样做，而不是真诚的提问或哀歌，旧约很多地方（如诗篇、约伯记、哈巴谷书）都容许人向神诚实地发问。读者不要把它读成禁止怀疑与痛苦的诉说。",
+        "en": "Verses 9–10 say woe to those who strive with their Maker. The context is some questioning why God uses a foreign king, Cyrus (verse 13). What is criticized is arrogantly dictating how God should act, not sincere questions or lament; much of the Old Testament (Psalms, Job, Habakkuk) allows honest questions to God. Do not read it as forbidding doubt or expressions of pain."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        13
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "15 节神是「自隐的神」，18–19 节又说没有在隐密处说话？",
+        "en": "God 'hides himself' (v. 15) yet 'did not speak in secret' (vv. 18–19)?"
+      },
+      "answer": {
+        "zh": "15 节的感叹出于被掳之民的经验：神似乎隐藏在历史之后，使用塞鲁士这样的人行事。但 19 节神说：「我没有在隐密黑暗之地说话；我没有对雅各的后裔说，你们寻求我是徒然的。」两者并不矛盾：神的方式有时隐秘难测，但祂的话是公开的、可信的。读者在困惑中仍可以寻求祂。",
+        "en": "Verse 15 is an exile's exclamation: God seems hidden behind history, working through someone like Cyrus. But verse 19 says: 'I did not speak in secret or say to Jacob's offspring, seek me in vain.' They do not conflict: God's ways may be hidden and unfathomable, but his word is public and trustworthy. Readers who are puzzled may still seek him."
+      },
+      "relatedVerses": [
+        15,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "22–23 节「万膝必向我跪拜」是什么意思？",
+        "en": "What does 'every knee will bow' in vv. 22–23 mean?"
+      },
+      "answer": {
+        "zh": "22 节邀请「地极的人」仰望神得救，23 节神起誓：万膝跪拜，万口起誓。腓立比书 2:10–11 把这话用在耶稣身上（凭记忆，需核对）。这一段既强调神的独一，也强调救恩的普世性：邀请先于宣告。24–25 节说人归向祂，向祂发怒的蒙羞。注意：这是对神的主权的宣告，而不是授权任何人强迫他人信仰。",
+        "en": "Verse 22 invites 'all the ends of the earth' to turn to God and be saved; verse 23 has God swear that every knee will bow and every tongue swear. Philippians 2:10–11 applies it to Jesus (from memory; to be checked). The passage stresses both God's uniqueness and the universality of salvation: invitation comes before declaration. Verses 24–25 say people turn to him and those who rage against him are shamed. Note it proclaims God's sovereignty and does not authorize anyone to force others' faith."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "受膏的塞鲁士",
+        "en": "Cyrus the Anointed"
+      },
+      "note": {
+        "zh": "神使用外邦王。",
+        "en": "God uses a foreign king."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "造光造暗",
+        "en": "Light and Darkness"
+      },
+      "note": {
+        "zh": "神的主权。",
+        "en": "God's sovereignty."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "与造他的主争论",
+        "en": "Quarreling with the Maker"
+      },
+      "note": {
+        "zh": "傲慢的挑战。",
+        "en": "Arrogant challenge."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23
+      ],
+      "title": {
+        "zh": "万膝必跪拜",
+        "en": "Every Knee Will Bow"
+      },
+      "note": {
+        "zh": "邀请万国。",
+        "en": "An invitation to all nations."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "所膏的",
+      "note": {
+        "zh": "原文 mashiach。",
+        "en": "Hebrew mashiach."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "塞鲁士",
+      "note": {
+        "zh": "波斯王居鲁士二世。",
+        "en": "Cyrus II of Persia."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "灾祸",
+      "note": {
+        "zh": "原文 ra，灾难。",
+        "en": "Hebrew ra, disaster."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "自隐",
+      "note": {
+        "zh": "原文 mistatter。",
+        "en": "Hebrew mistatter."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "起誓",
+      "note": {
+        "zh": "原文 tishava。",
+        "en": "Hebrew tishava."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神不受我们的预期所限。祂可以通过出乎意料的人成事；在不明白的时候，仍可以诚实地向祂发问，并转向祂。",
+    "en": "God is not limited by our expectations. He can work through unexpected people; when we do not understand we may still ask him honestly and turn to him."
+  }
+}

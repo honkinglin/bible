@@ -1,0 +1,250 @@
+{
+  "bookId": "isaiah",
+  "chapter": 42,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 42 章：我的仆人",
+    "en": "Isaiah 42: My Servant"
+  },
+  "subtitle": {
+    "zh": "压伤的芦苇，他不折断；将残的灯火，他不吹灭",
+    "en": "A bruised reed He will not break and a smoldering wick He will not extinguish"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "看哪，我的仆人，我所扶持、所拣选的，我已将灵赐给他，他必将公理传给外邦（1）。他不喧嚷，压伤的芦苇不折断，将残的灯火不吹灭（2–4）。神呼召他作众民的中保、外邦人的光，开瞎子的眼，领被囚的出牢狱（5–7）。万国当向耶和华唱新歌（8–12）。神要像勇士，又像产妇喊叫（13–17）。然而瞎眼耳聋的仆人以色列看见却不领会，被掳掠，是因为得罪了神（18–25）。",
+    "en": "Here is my servant, whom I uphold, my chosen one; I have put my Spirit on him and he will bring justice to the nations (1). He does not shout; a bruised reed he does not break and a smoldering wick he does not snuff out (2–4). God calls him as a covenant for the people and a light to the nations, to open blind eyes and free prisoners (5–7). All should sing a new song (8–12). God will go out like a warrior and cry out like a woman in labor (13–17). Yet the blind and deaf servant Israel sees much and does not take it in and is plundered because they sinned (18–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「仆人之歌」是什么？",
+        "en": "What are the 'Servant Songs'?"
+      },
+      "answer": {
+        "zh": "42:1–4（有人延伸到 7 节）、49:1–6、50:4–9、52:13–53:12 常被称为四首「仆人之歌」（凭记忆，需核对）。这一首讲到神所拣选、赐下灵、使公理传给外邦的仆人。仆人的身份有几种读法：以色列民族（41:8、49:3 直接称以色列为仆人）、其中忠心的余民、一位先知，以及将来的弥赛亚。基督教传统读为耶稣，马太福音 12:18–21 引用这几节（凭记忆，需核对）。",
+        "en": "Isaiah 42:1–4 (some extend to verse 7), 49:1–6, 50:4–9 and 52:13–53:12 are often called four 'Servant Songs' (from memory; to be checked). This one speaks of a servant chosen by God, given the Spirit, who brings justice to the nations. Readings of the servant's identity: the nation Israel (41:8 and 49:3 call Israel the servant), a faithful remnant, a prophet, or the future Messiah. Christian tradition reads Jesus, and Matthew 12:18–21 cites these verses (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「压伤的芦苇不折断」是什么意思？",
+        "en": "What does 'a bruised reed he will not break' mean?"
+      },
+      "answer": {
+        "zh": "2–3 节描绘一位不靠喧嚷与强力的仆人：他对已经折损的芦苇与将熄灭的灯火都不弃绝。这是温柔的公义：不碾压弱者，也不熄灭微弱的希望。「他凭真实将公理传开」，说明温柔不是软弱，4 节说他「不灰心，也不丧胆」，直到设立公理。对觉得自己快要垮的人，这是一幅安慰的图画。",
+        "en": "Verses 2–3 portray a servant who does not rely on shouting or force: he does not discard the broken reed or the dimming lamp. It is gentle justice: not crushing the weak or quenching faint hope. 'He faithfully brings forth justice' shows gentleness is not weakness, and verse 4 says he will not grow faint or be discouraged until justice is established. For those near collapse it is a comforting picture."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "6 节「众民的中保，外邦人的光」是什么意思？",
+        "en": "What does 'a covenant for the people, a light to the nations' mean in v. 6?"
+      },
+      "answer": {
+        "zh": "「中保」原文是「约」（berit）：这位仆人本身成为神与人之间的约。「外邦人的光」说明他的使命不限于以色列，而是及于万国，使瞎眼的得见、被囚的得释放（7）。这与 49:6 一样，成为后来基督教理解耶稣为世界之光的重要背景（凭记忆，需核对）。",
+        "en": "'Covenant' here is Hebrew berit: the servant himself becomes a covenant between God and the people. 'Light to the nations' shows his mission is not limited to Israel but reaches all nations, opening blind eyes and freeing prisoners (7). Like 49:6, it became important background for Christians seeing Jesus as light of the world (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "13–14 节神像勇士，又像产妇？",
+        "en": "God as warrior and as woman in labor in vv. 13–14?"
+      },
+      "answer": {
+        "zh": "13 节神像勇士，要大声喊叫攻击仇敌；14 节说「我许久闭口不言，……我要喊叫，像产难的妇人，急气而喘哮」。这是少见的女性意象：用生产的痛苦与用力描绘神终于出手的紧迫。这提醒我们，圣经用多种意象描写神，而不局限于一种。同时，15–17 节说祂的作为也有毁灭的一面，使倚靠偶像的蒙羞。",
+        "en": "Verse 13 pictures God as a warrior shouting against enemies; verse 14 says 'I have kept silent for a long time... now I cry out like a woman in labor, gasping and panting.' It is a rare female image using labor's pain and effort to show God's urgency at last acting. The Bible uses many images of God, not just one. Verses 15–17 add that his acts also bring ruin so that those trusting idols are shamed."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "18–20 节的瞎眼耳聋怎么读？",
+        "en": "How do we read the blind and deaf of vv. 18–20?"
+      },
+      "answer": {
+        "zh": "18–20 节指的是以色列：他们看见许多事却不领会，耳朵开通却不听见。这里的「瞎」「聋」是比喻，指灵性上的不察觉，而不是对真实残障者的评价。读者要小心：不能把残障与不信或罪连在一起。24–25 节说，他们被掳是因为得罪神，但他们仍不知道这事（25）。",
+        "en": "Verses 18–20 refer to Israel: they see many things and do not take them in, ears open but hearing nothing. 'Blind' and 'deaf' here are metaphors for spiritual unawareness, not evaluations of people with real disabilities. Readers must take care not to link disability with unbelief or sin. Verses 24–25 say they were plundered because they sinned against God, yet they still did not take it to heart (25)."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "我的仆人",
+        "en": "My Servant"
+      },
+      "note": {
+        "zh": "神所拣选所喜悦的。",
+        "en": "Chosen and delighted in by God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "压伤的芦苇",
+        "en": "A Bruised Reed"
+      },
+      "note": {
+        "zh": "温柔的公义。",
+        "en": "Gentle justice."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "外邦人的光",
+        "en": "A Light to the Nations"
+      },
+      "note": {
+        "zh": "使命及于万国。",
+        "en": "A mission reaching all nations."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        20
+      ],
+      "title": {
+        "zh": "看见却不领会",
+        "en": "Seeing but Not Taking In"
+      },
+      "note": {
+        "zh": "灵性上的不察觉。",
+        "en": "Spiritual unawareness."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "仆人",
+      "note": {
+        "zh": "原文 eved，也作臣仆。",
+        "en": "Hebrew eved, also 'servant'."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "公理",
+      "note": {
+        "zh": "原文 mishpat。",
+        "en": "Hebrew mishpat."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "灯火",
+      "note": {
+        "zh": "原文 pishtah，灯芯，将残的灯火。",
+        "en": "Hebrew pishtah, a flax wick, dimly burning."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "中保",
+      "note": {
+        "zh": "原文 berit，约。",
+        "en": "Hebrew berit, covenant."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "新歌",
+      "note": {
+        "zh": "原文 shir chadash。",
+        "en": "Hebrew shir chadash."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的方式常常不是喧嚷，而是温柔而坚定。他不折断压伤的芦苇，使我们对软弱的人，也能保持同样的温柔。",
+    "en": "God's way is often not loud but gentle and firm. He does not break the bruised reed, and so we too can keep the same gentleness toward the weak."
+  }
+}
