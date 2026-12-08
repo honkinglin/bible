@@ -1,0 +1,245 @@
+{
+  "bookId": "1john",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约翰一书 第 4 章：神就是爱",
+    "en": "1 John 4: God Is Love"
+  },
+  "subtitle": {
+    "zh": "没有爱心的，就不认识 神，因为 神就是爱。",
+    "en": "Whoever does not love does not know God, because God is love."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "信徒要试验灵，凡认耶稣基督成了肉身的是出于神（1–3），因在他们里面的比世上的更大（4–6）。要彼此相爱，因为爱是从神来的，神就是爱（7–8）。神差独生子为我们的罪作挽回祭，神先爱我们（9–11）。没有人见过神，若彼此相爱，神就住在我们里面（12–16）。完全的爱把惧怕除去，我们爱，因为神先爱我们（17–19）。不爱弟兄就不能爱神（20–21）。",
+    "en": "Test the spirits; those confessing Jesus come in the flesh are from God (1–3), for he who is in you is greater (4–6). Love one another because love is from God; God is love (7–8). God sent his only Son as propitiation; he loved us first (9–11). No one has seen God; if we love one another God abides in us (12–16). Perfect love casts out fear; we love because he first loved us (17–19). One cannot love God and hate a brother (20–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1 节「试验那些灵」要怎么做？",
+        "en": "How are the spirits to be tested (v. 1)?"
+      },
+      "answer": {
+        "zh": "约翰给出标准：是否承认耶稣基督是成了肉身来的。这是针对当时否认肉身的教导。试验是要谨慎分辨教导，而不是怀疑所有人。",
+        "en": "John gives a criterion: whether they confess Jesus Christ has come in the flesh, aimed at teaching denying the incarnation. It means careful discernment of teaching, not suspecting everyone."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「神就是爱」可以反过来说「爱就是神」吗？",
+        "en": "Can 'God is love' be reversed to 'love is God'?"
+      },
+      "answer": {
+        "zh": "不能。经文描述神的本性，并不是把任何感情都等同于神。约翰随即说明爱的内容：神差子为罪作挽回祭（9–10 节），爱由神定义。",
+        "en": "No. The text describes God's nature; it does not equate any sentiment with God. John at once defines love: God sending the Son as propitiation (vv. 9–10). God defines love."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "18 节说「爱里没有惧怕」，那有焦虑的人是不是爱不够？",
+        "en": "Does 'perfect love casts out fear' (v. 18) mean anxious people lack love?"
+      },
+      "answer": {
+        "zh": "不是。这里的惧怕指对神刑罚的惧怕，而不是一般的焦虑或恐惧症。有焦虑、恐惧或创伤的人不应因此自责，必要时寻求医疗或心理专业帮助。",
+        "en": "No. The fear is of God's punishment, not general anxiety or phobia. People with anxiety, fear or trauma should not blame themselves and may seek medical or psychological help."
+      },
+      "relatedVerses": [
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "20 节的「恨弟兄」可以用来指责别人吗？",
+        "en": "Can 'hate his brother' (v. 20) be used to accuse others?"
+      },
+      "answer": {
+        "zh": "不应轻易如此。它的目的是提醒自己：爱神与爱人不能分开，而不是评断别人的内心。对于有人伤害你，保持界线与追求公义并不等于恨。",
+        "en": "It should not be used lightly. It reminds oneself that loving God and loving people go together, not to judge others' hearts. Setting boundaries or seeking justice when harmed is not hatred."
+      },
+      "relatedVerses": [
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "12 节「没有人见过神」与旧约的显现矛盾吗？",
+        "en": "Does 'no one has seen God' (v. 12) contradict Old Testament appearances?"
+      },
+      "answer": {
+        "zh": "传统通常理解为没有人见过神的本体，旧约所见是神的显现或形象。这与约翰福音类似的说法对照（凭记忆，需核对：约 1:18）。",
+        "en": "Traditionally understood as no one has seen God's essence; Old Testament sightings are manifestations. Compare a similar line in John (from memory, to be checked: John 1:18)."
+      },
+      "relatedVerses": [
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "试验那些灵",
+        "en": "Test the Spirits"
+      },
+      "note": {
+        "zh": "不是什么都信，也不是什么都怀疑，而是用基督的标准辨别。",
+        "en": "Neither believing everything nor doubting everything, but discerning by Christ."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "爱的源头",
+        "en": "The Source of Love"
+      },
+      "note": {
+        "zh": "爱是从神来的，爱人是认识神的表现。",
+        "en": "Love comes from God; loving others shows knowing him."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "神先爱我们",
+        "en": "He First Loved Us"
+      },
+      "note": {
+        "zh": "爱的定义不是我们爱神，而是神差子为我们。",
+        "en": "Love is defined not by our love for God but by God sending his Son."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19
+      ],
+      "title": {
+        "zh": "爱除去惧怕",
+        "en": "Love Casts Out Fear"
+      },
+      "note": {
+        "zh": "在被爱中，人不必活在惧怕与刑罚里。",
+        "en": "In being loved, one need not live in fear of punishment."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "成了肉身",
+      "note": {
+        "zh": "指道成肉身，针对否认耶稣真实人性的教导。",
+        "en": "The incarnation, against teaching that denied Jesus' real humanity."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "神就是爱",
+      "note": {
+        "zh": "是对神本性的陈述，不是对每种情感的神化。",
+        "en": "A statement of God's nature, not divinization of every feeling."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "挽回祭",
+      "note": {
+        "zh": "与 2:2 同词，强调神主动解决罪的问题。",
+        "en": "Same word as 2:2, stressing God's initiative in dealing with sin."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "惧怕",
+      "note": {
+        "zh": "指对审判的惧怕，不是一般的焦虑。",
+        "en": "Fear of judgment, not ordinary anxiety."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "先爱",
+      "note": {
+        "zh": "我们的爱是回应，不是起点。",
+        "en": "Our love is a response, not the start."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你不需要用恐惧来赚取神的爱。在被爱的确据里，慢慢学习去爱人。若你长期被焦虑或恐惧困扰，这不是信心不足，请寻求医疗或心理专业的帮助。",
+    "en": "You need not earn God's love by fear. In the assurance of being loved, learn gradually to love others. If you are long troubled by anxiety or fear, it is not lack of faith; seek medical or psychological help."
+  }
+}

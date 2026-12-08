@@ -1,0 +1,248 @@
+{
+  "bookId": "1john",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约翰一书 第 2 章：住在主里与爱不爱世界",
+    "en": "1 John 2: Abiding in Christ and Not Loving the World"
+  },
+  "subtitle": {
+    "zh": "我小子们哪，我将这些话写给你们，是要叫你们不犯罪。",
+    "en": "My little children, I am writing these things to you so that you will not sin."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "作者写信是要人不犯罪；若有人犯罪，有义者耶稣基督作中保，是挽回祭（1–2）。遵守诫命证明认识神；说认识神却不遵守的是说谎（3–6）。命令是旧的也是新的：爱弟兄在光中，恨弟兄在黑暗里（7–11）。他向各个阶段的人写信（12–14），不要爱世界（15–17）。如今是末时，有敌基督的出来（18–23），务要常存所听见的，住在主里（24–29）。",
+    "en": "The author writes so that readers will not sin; if anyone does, Jesus Christ the Righteous is advocate and propitiation (1–2). Keeping commands shows knowing God (3–6). The commandment is old and new: love is light, hatred darkness (7–11). He writes to children, fathers and young men (12–14) and warns against loving the world (15–17). It is the last hour and many antichrists have come (18–23); remain in what you heard and abide in Christ (24–29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1 节说「不犯罪」又说「若有人犯罪」，矛盾吗？",
+        "en": "Is 'so that you may not sin' versus 'if anyone sins' contradictory?"
+      },
+      "answer": {
+        "zh": "不矛盾。目标是不犯罪，但现实中会有失败，所以提供了中保。这既不是放任，也不是要求无瑕。",
+        "en": "No. The goal is not sinning, but failure happens, so an advocate is provided. It neither excuses sin nor demands flawlessness."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "2 节「为普天下人的罪」是普遍得救吗？",
+        "en": "Does 'sins of the whole world' (v. 2) mean universal salvation?"
+      },
+      "answer": {
+        "zh": "传统解释不同：有人强调基督救赎的范围与邀请是普遍的，有人强调只为信他的人。无论哪种，这节表达的是救恩的广大，而不是限制。",
+        "en": "Traditions differ: some stress that the offer and scope are universal, others that it applies to those who believe. Either way the verse expresses the breadth of grace."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「不要爱世界」是要人逃离世界吗？",
+        "en": "Does 'do not love the world' mean escaping the world?"
+      },
+      "answer": {
+        "zh": "这里的「世界」指与神对立的价值体系，不是被造的世界，也不是世上的人（对照约 3:16，凭记忆，需核对）。16 节列出三个特征：肉体的情欲、眼目的情欲、今生的骄傲。",
+        "en": "'World' here means a value system opposed to God, not creation or people (compare John 3:16; from memory, to be checked). Verse 16 lists three marks: desires of the flesh, of the eyes, and pride in possessions."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「敌基督」是特定的人物吗？",
+        "en": "Is 'antichrist' a specific person?"
+      },
+      "answer": {
+        "zh": "约翰在这里说已经有许多敌基督出现，指否认耶稣为基督的教导与人。解经者对末世是否有一个特定人物有不同看法，不应以此指认任何现代人物、国家或团体。",
+        "en": "John says many antichrists have already appeared, meaning teachings and people denying Jesus as Christ. Interpreters differ on a future single figure; this should not be used to identify modern persons, nations or groups."
+      },
+      "relatedVerses": [
+        18,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "19 节说「他们从我们中间出去」，是说离开教会就是不属神吗？",
+        "en": "Does v. 19 mean anyone leaving a church doesn't belong to God?"
+      },
+      "answer": {
+        "zh": "不能这样推论。这节指的是特定的、否认基督的教师离开团体。把这节用来指责因受伤害、受操控而离开教会的人是错误的。",
+        "en": "No. It refers to specific teachers who denied Christ leaving the community. Using it to blame people who left a church because of harm or control would be a misuse."
+      },
+      "relatedVerses": [
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "中保与挽回祭",
+        "en": "Advocate and Propitiation"
+      },
+      "note": {
+        "zh": "犯罪后不是被抛弃，而是有义者在父那里为我们代求。",
+        "en": "After sin we are not abandoned; the Righteous One advocates for us before the Father."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "认识神的验证",
+        "en": "Test of Knowing God"
+      },
+      "note": {
+        "zh": "认识神不只是知识，也表现在生活与顺服中。",
+        "en": "Knowing God is not only knowledge but shows in life and obedience."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "爱与恨",
+        "en": "Love and Hatred"
+      },
+      "note": {
+        "zh": "对弟兄的态度反映人是在光中还是在黑暗里。",
+        "en": "How one treats a brother or sister shows whether one is in light or darkness."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "爱世界的陷阱",
+        "en": "The Trap of Loving the World"
+      },
+      "note": {
+        "zh": "世上的事会过去，遵行神旨意的永远常存。",
+        "en": "The world and its desires pass away, but those who do God's will live forever."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "中保",
+      "note": {
+        "zh": "原文有「在旁帮助的」之意，是法庭上的辩护者。",
+        "en": "Carries the sense of one called alongside, an advocate in court."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "挽回祭",
+      "note": {
+        "zh": "解经者对其含义有不同强调：平息神的义怒、或除去罪。",
+        "en": "Interpreters emphasize different aspects: satisfying divine justice or removing sin."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "新命令",
+      "note": {
+        "zh": "与约翰福音中的新命令呼应（凭记忆，需核对：约 13:34）。",
+        "en": "Echoes the new commandment in John (from memory, to be checked: John 13:34)."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "骄傲",
+      "note": {
+        "zh": "「今生的骄傲」指对财物和地位的夸耀。",
+        "en": "Boasting in possessions and status."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "恩膏",
+      "note": {
+        "zh": "指圣灵的内住，使信徒能辨别真理。",
+        "en": "Refers to the indwelling Spirit enabling discernment of truth."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "检视你所爱的：是在日常选择中，让神的爱居首位，还是被财物与名声拉走。对于曾在教会里受伤的人：离开不等于背离神，你的安全比任何团体更重要。",
+    "en": "Examine what you love: do daily choices put God's love first or get pulled by possessions and reputation? For those hurt in church: leaving is not abandoning God, and your safety matters more than any group."
+  }
+}

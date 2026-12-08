@@ -1,0 +1,248 @@
+{
+  "bookId": "1john",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约翰一书 第 3 章：神的儿女与彼此相爱",
+    "en": "1 John 3: Children of God and Loving One Another"
+  },
+  "subtitle": {
+    "zh": "你看父赐给我们是何等的慈爱，使我们得称为 神的儿女；我们也真是他的儿女。",
+    "en": "Behold what manner of love the Father has given to us, that we should be called children of God. And that is what we are!"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "我们是神的儿女，将来必要像他，因此洁净自己（1–3）。犯罪是违背律法，基督显现是要除去罪，住在他里面的就不犯罪（4–9）。从此显出谁是神的儿女：不行义、不爱弟兄的就不是（10）。要彼此相爱，不可像该隐（11–15）。基督为我们舍命，我们也当舍命，用行为相爱，而不只在言语（16–18）。心若责备我们，神比我们的心大（19–24）。",
+    "en": "We are God's children and will be like him, so purify ourselves (1–3). Sin is lawlessness; Christ appeared to take it away, and those who abide in him do not keep sinning (4–9). The children of God are revealed by righteousness and love (10). Love one another, unlike Cain (11–15). Christ laid down his life; we too should love in deed, not only in word (16–18). If our heart condemns us, God is greater than our heart (19–24)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "6、9 节说「不犯罪」，是信徒完全不犯罪吗？",
+        "en": "Do vv. 6 and 9 mean believers never sin at all?"
+      },
+      "answer": {
+        "zh": "这与 1:8–10 明显张力。解释包括：指持续、习惯性的犯罪，或指在理想与方向上的描述。多数传统认为这并不是要人对自己的软弱产生绝望，也不是对他人下定论。",
+        "en": "This is in tension with 1:8–10. Readings include continuing, habitual sin, or describing ideal and direction. Most traditions do not intend it to cause despair or to pass verdicts on others."
+      },
+      "relatedVerses": [
+        6,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "2 节「像他」是什么意思？",
+        "en": "What does 'we shall be like him' (v. 2) mean?"
+      },
+      "answer": {
+        "zh": "指将来被更新，在品格与荣耀上与基督相似。具体情形「还未显明」，经文也承认了未知。",
+        "en": "Future renewal into Christ's likeness in character and glory. The details are 'not yet revealed', and the text admits what is unknown."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "12 节该隐的例子要说明什么？",
+        "en": "What does the Cain example (v. 12) show?"
+      },
+      "answer": {
+        "zh": "恨可以发展为暴力。15 节「恨弟兄的就是杀人的」是说恨与杀人在本质上相连，不是说每次的愤怒等于犯了杀人罪，也不应让受伤的人觉得自己因负面情绪被定罪。",
+        "en": "Hatred can grow into violence. Verse 15 links hatred with murder in nature; it does not say every flash of anger is murder, nor should it condemn people for hurt or painful emotions."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "16 节「为弟兄舍命」要不要接受伤害？",
+        "en": "Does 'lay down our lives' (v. 16) mean accepting abuse?"
+      },
+      "answer": {
+        "zh": "不是。这是对基督榜样的回应，是主动的、自愿的付出，而不是被迫容忍暴力或虐待。受到家庭暴力或虐待的人，请优先考虑自身安全，并联络当地的求助机构。",
+        "en": "No. It responds to Christ's example as willing self-giving, not tolerating coercion or abuse. If you face domestic violence or abuse, prioritize your safety and contact local help agencies."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "20 节「心若责备我们」是什么意思？",
+        "en": "What does 'if our heart condemns us' (v. 20) mean?"
+      },
+      "answer": {
+        "zh": "指良心的自责。约翰安慰读者：神比我们的心更大、更知道一切。这节常被用来安慰焦虑的人，但也不是要忽视真实的亏欠，二者需要分辨。",
+        "en": "Refers to the accusing conscience. John comforts: God is greater and knows everything. It often comforts the anxious but does not dismiss real wrongs; the two need discernment."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "何等的慈爱",
+        "en": "What Manner of Love"
+      },
+      "note": {
+        "zh": "身份是恩赐：「我们也真是他的儿女」。",
+        "en": "Identity is a gift: 'and that is what we are'."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        8
+      ],
+      "title": {
+        "zh": "基督来是除去罪",
+        "en": "Christ Came to Take Away Sin"
+      },
+      "note": {
+        "zh": "罪是违背律法，基督来是为除灭魔鬼的作为。",
+        "en": "Sin is lawlessness; Christ came to destroy the devil's works."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "用行为相爱",
+        "en": "Love in Deed"
+      },
+      "note": {
+        "zh": "爱不只在言语，也在对穷乏之人的实际帮助。",
+        "en": "Love is not only words but practical help for the needy."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20
+      ],
+      "title": {
+        "zh": "神比我们的心大",
+        "en": "God Is Greater Than Our Heart"
+      },
+      "note": {
+        "zh": "在自责与不安中，真正的安稳来自神的知晓与恩典。",
+        "en": "In self-reproach and unease, true assurance rests in God's knowledge and grace."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "慈爱",
+      "note": {
+        "zh": "原文有「何等奇异的爱」之意。",
+        "en": "Carries the sense of astonishing, otherworldly love."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "违背律法",
+      "note": {
+        "zh": "原意是「无法」，对神的主权与旨意的背离。",
+        "en": "Literally 'without law', rejection of God's rule and will."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "不能犯罪",
+      "note": {
+        "zh": "动词形式暗示持续的状态，不是一次性行为。",
+        "en": "The verb form suggests continuing action, not an isolated act."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "出死入生",
+      "note": {
+        "zh": "「出死入生」是已经完成的转变。",
+        "en": "A completed transition."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "圣灵",
+      "note": {
+        "zh": "保证神住在信徒里面的凭据。",
+        "en": "The assurance that God abides in believers."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "爱是具体的：看见身边有需要的人，就用时间与资源做点什么。若你在家庭或关系中受到暴力或胁迫，请优先保护自己，联络当地的求助热线、庇护所或可信任的人。",
+    "en": "Love is concrete: when you see someone in need, do something with time and resources. If you face violence or coercion in a home or relationship, protect yourself first and contact a local helpline, shelter or someone you trust."
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "bookId": "1john",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约翰一书 第 1 章：在光中行，认罪蒙洗净",
+    "en": "1 John 1: Walking in the Light and Confessing Sin"
+  },
+  "subtitle": {
+    "zh": "我们若认自己的罪， 神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。",
+    "en": "If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "作者见证他们亲耳听见、亲眼看见、亲手摸过那生命之道，传给读者，使人与父和子相交，喜乐充足（1–4）。神就是光，毫无黑暗（5）。若说与神相交却在黑暗里行，就是说谎；若在光中行，彼此相交，耶稣的血洗净一切的罪（6–7）。若说自己无罪，是自欺；若认罪，神是信实公义的，必赦免我们的罪，洗净一切不义（8–10）。",
+    "en": "The author testifies to what was heard, seen and touched, the Word of life, so that readers share fellowship with the Father and Son and joy be complete (1–4). God is light with no darkness (5). To claim fellowship while walking in darkness is a lie; walking in the light brings fellowship and cleansing by Jesus' blood (6–7). Denying sin is self-deceit; confessing it meets a faithful and just God who forgives (8–10)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「亲手摸过」说明了什么？",
+        "en": "What does 'touched with our hands' show?"
+      },
+      "answer": {
+        "zh": "这强调耶稣的身体真实、可被感知，针对否认基督有真实肉身的教导（对照 4 章）。信仰建立在见证上，而非抽象观念。",
+        "en": "It stresses Jesus' real, tangible body, countering teaching that denied a true incarnation (compare ch. 4). Faith rests on witness, not abstraction."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「神就是光」是什么意思？",
+        "en": "What does 'God is light' mean?"
+      },
+      "answer": {
+        "zh": "光在圣经中常象征真实、纯净与启示。「毫无黑暗」是说神里面没有虚假与邪恶。它不是在比喻人一旦有软弱就不被神接纳（见 7–9 节）。",
+        "en": "Light in Scripture often symbolizes truth, purity and revelation. 'No darkness' means no falsehood or evil in God. It does not mean God rejects people for any weakness (see vv. 7–9)."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "若人说自己「没有罪」，错在哪里？",
+        "en": "What is wrong with claiming 'we have no sin'?"
+      },
+      "answer": {
+        "zh": "8–10 节指出这是自欺，也等于把神说成说谎的。信徒的健康状态不是完美，而是诚实面对罪并认罪。",
+        "en": "Verses 8–10 call it self-deception, and effectively calling God a liar. The healthy state of a believer is not perfection but honest acknowledgement and confession."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "9 节的「认罪」是对谁说的、要如何认？",
+        "en": "To whom and how is confession in v. 9 made?"
+      },
+      "answer": {
+        "zh": "经文只说向神认罪，并强调神信实公义。不同教会传统在是否向人告解上有不同做法，这里的重点是神的信实，不是仪式。",
+        "en": "The text speaks of confessing to God, emphasizing his faithfulness. Traditions differ on confessing to others; the point here is God's reliability, not a ritual."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么一再强调「与我们相交」？",
+        "en": "Why stress 'fellowship with us'?"
+      },
+      "answer": {
+        "zh": "相交是这封信的主题：与神相交，也与信徒群体相交。这并不是说离开某个团体就失去神，也不能被用作控制人的理由。",
+        "en": "Fellowship is a theme of the letter: with God and with believers. It does not mean leaving a group forfeits God, nor can it justify controlling people."
+      },
+      "relatedVerses": [
+        3,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "眼见手摸的见证",
+        "en": "Seen and Touched"
+      },
+      "note": {
+        "zh": "信仰的核心是真实历史中的耶稣，不是想象的理念。",
+        "en": "The heart of faith is a real historical Jesus, not an imagined idea."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "光与黑暗",
+        "en": "Light and Darkness"
+      },
+      "note": {
+        "zh": "宣称与神相交，生活却背道而驰，是自相矛盾。",
+        "en": "Claiming fellowship with God while living contrary is a contradiction."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "血洗净一切的罪",
+        "en": "Cleansed by the Blood"
+      },
+      "note": {
+        "zh": "在光中行不是毫无软弱，而是在神面前持续被洗净。",
+        "en": "Walking in the light is not having no weakness, but being continually cleansed before God."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "认罪的转折",
+        "en": "The Turn of Confession"
+      },
+      "note": {
+        "zh": "从自欺到坦白，是通向赦免的路。神的回应是信实与公义。",
+        "en": "From self-deceit to honesty is the road to forgiveness; God's response is faithfulness and justice."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "生命之道",
+      "note": {
+        "zh": "「道」与约翰福音序言相呼应（凭记忆，需核对：约 1:1）。",
+        "en": "Echoes the prologue of John's Gospel (from memory, to be checked: John 1:1)."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "相交",
+      "note": {
+        "zh": "原意是共同分享、同在，不只是聚会。",
+        "en": "Originally sharing in common, more than gathering."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "洗净",
+      "note": {
+        "zh": "动词表示持续的洗净，暗示是继续的、不间断的恩典。",
+        "en": "The verb suggests ongoing cleansing, a continuing grace."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "自欺",
+      "note": {
+        "zh": "自欺是人最容易落入的陷阱。",
+        "en": "Self-deception is among the easiest traps."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "信实",
+      "note": {
+        "zh": "神是可靠的，赦免不靠我们的表现，靠他的品格。",
+        "en": "God is reliable; forgiveness rests on his character, not our performance."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "不必假装完美。向神诚实，是恩典开始的地方。若罪咎感沉重到让你觉得无法承受，或有伤害自己的念头，请立刻联络可信的人或当地的危机求助热线。",
+    "en": "No need to pretend perfection. Honesty before God is where grace begins. If guilt feels overwhelming or you have thoughts of harming yourself, please contact someone you trust or a local crisis line right away."
+  }
+}
