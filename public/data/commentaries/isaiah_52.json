@@ -1,0 +1,246 @@
+{
+  "bookId": "isaiah",
+  "chapter": 52,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 52 章：报佳音的脚踪",
+    "en": "Isaiah 52: Beautiful Feet"
+  },
+  "subtitle": {
+    "zh": "这人的脚登山何等佳美",
+    "en": "How beautiful on the mountains are the feet of those who bring good news"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "锡安啊，兴起！披上能力，抖下尘土，解开颈项的锁链（1–2）。神说：你们是无价被卖的，也必无银被赎；我的名每日被亵渎（3–6）。报好信息的脚登山何等佳美，他说你的神作王了（7）。守望的人同声欢呼，神露出圣臂（8–10）。你们离开巴比伦，不要沾不洁净的物（11–12）。接着是第四首仆人之歌的开头：我的仆人必被高举，许多人因他惊奇，他的面貌比别人憔悴（13–15）。",
+    "en": "Zion, awake! Put on strength, shake off the dust and loose the chains from your neck (1–2). God says: you were sold for nothing and will be redeemed without money; my name is blasphemed all day (3–6). How beautiful on the mountains are the feet of the herald who says your God reigns (7). Watchmen shout together and God bares his holy arm (8–10). Leave Babylon, touch nothing unclean (11–12). Then begins the fourth servant song: my servant will be raised and exalted; many were appalled at him, his appearance disfigured (13–15)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "7 节为什么说脚「佳美」？",
+        "en": "Why are the feet 'beautiful' in v. 7?"
+      },
+      "answer": {
+        "zh": "古代的信使由远方跑上山，带来战争胜负或和平的消息，他的脚是到来的记号。这里的好消息是：「你的神作王了」。这被后来的信徒用来描述传福音的人（罗马书 10:15，凭记忆，需核对）。「佳美」不在于脚本身，而在于所带来的消息：神掌权，被掳的将回家。",
+        "en": "In the ancient world a messenger ran from afar over the mountains with news of victory or peace, his feet the sign of arrival. Here the good news is 'your God reigns'. Later believers used it of those who proclaim the gospel (Romans 10:15; from memory; to be checked). The beauty is not in the feet but in the message: God rules and the exiles will go home."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "3–5 节「无价被卖，无银被赎」是什么意思？",
+        "en": "What is 'sold for nothing, redeemed without money' in vv. 3–5?"
+      },
+      "answer": {
+        "zh": "神说百姓是「无价被卖」，所以不需要付钱就能被赎。这是一个比喻：神不欠巴比伦什么，也不需要向压迫者付赎金。后来基督教神学家对这个比喻有不同的使用（如赎价与「付给谁」的讨论，凭记忆，需核对）。在这里重点是：救赎出于神的主动，而不是交易。",
+        "en": "God says the people were 'sold for nothing' so they can be redeemed without money. It is a metaphor: God owes Babylon nothing and does not pay oppressors a ransom. Later Christian theologians used the image variously (e.g., debates about to whom a ransom is paid; from memory; to be checked). The point here is that redemption is God's initiative, not a transaction."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "11–12 节「从巴比伦出来」要「不沾不洁净的物」是什么意思？",
+        "en": "What does 'touch nothing unclean' in leaving Babylon in vv. 11–12 mean?"
+      },
+      "answer": {
+        "zh": "11 节是对回归者的吩咐，抬耶和华器皿的人（祭司与利未人）要洁净，这与 48:20 的「从巴比伦出来」相呼应。「不洁净的物」指礼仪与道德上的洁净。12 节与出埃及不同：「必不致急忙，也不致奔逃」，因为耶和华在前头行，也作后盾。这是被神带领的从容。",
+        "en": "Verse 11 is an instruction to returnees, those carrying the LORD's vessels (priests and Levites) must be clean, echoing 48:20's 'leave Babylon'. 'Unclean' refers to ritual and moral purity. Verse 12 differs from the exodus: 'you will not leave in haste or flight' because the LORD goes before and is your rear guard. It is the calm of being led by God."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "13–15 节第四首仆人之歌为什么这样开头？",
+        "en": "Why does the fourth servant song begin this way (vv. 13–15)?"
+      },
+      "answer": {
+        "zh": "13 节仆人「必被高举上升，且成为至高」，14 节却说许多人因他惊奇，他的面貌比别人憔悴。「惊奇」原指震惊：被高举的与被毁伤的是同一个人。这是下一章的预告：荣耀与苦难并存。15 节列国君王「闭口」，看见他们未曾听过的事。这个悖论是理解 53 章的起点。",
+        "en": "Verse 13 says the servant will be raised, lifted up and highly exalted, while verse 14 says many were appalled at him, his appearance marred. 'Appalled' means shocked: the exalted and the disfigured are the same person. It previews the next chapter: glory and suffering together. In verse 15 kings shut their mouths, seeing what they had not been told. This paradox is the entry to chapter 53."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "5 节「我的名每日被亵渎」是什么意思？",
+        "en": "What does 'my name is blasphemed all day' in v. 5 mean?"
+      },
+      "answer": {
+        "zh": "5 节说辖制百姓的人呼叫（可能是嘲笑），神的名被亵渎。被掳之民的受苦，连带神的名也受到轻视：压迫者会说，他们的神救不了他们。因此神要作为，使百姓知道祂的名（6 节）。这表明神与祂的百姓的荣辱相关：祂的名与他们的命运连在一起。",
+        "en": "Verse 5 says those who rule over them wail (or mock) and God's name is blasphemed. The exiles' suffering brings contempt on God's name too: oppressors say their God cannot save them. So God will act so his people know his name (verse 6). It shows God's honor tied to his people's fortunes: his name is linked to their fate."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "兴起！披上能力",
+        "en": "Awake! Put on Strength"
+      },
+      "note": {
+        "zh": "被掳之民起身。",
+        "en": "The exiles rise."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "你的神作王了",
+        "en": "Your God Reigns"
+      },
+      "note": {
+        "zh": "好消息的内容。",
+        "en": "The content of the good news."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "不致急忙",
+        "en": "Not in Haste"
+      },
+      "note": {
+        "zh": "被带领的从容。",
+        "en": "The calm of being led."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "高举与憔悴",
+        "en": "Exalted and Marred"
+      },
+      "note": {
+        "zh": "荣耀与苦难的悖论。",
+        "en": "The paradox of glory and suffering."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "锁链",
+      "note": {
+        "zh": "原文 moserei，颈上的锁。",
+        "en": "Hebrew moserei, neck bonds."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "佳音",
+      "note": {
+        "zh": "原文 mevasser。",
+        "en": "Hebrew mevasser."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "圣臂",
+      "note": {
+        "zh": "神的能力的比喻。",
+        "en": "A figure for God's power."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "智慧",
+      "note": {
+        "zh": "原文 yaskil，有智慧、亨通。",
+        "en": "Hebrew yaskil, to act wisely or prosper."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "憔悴",
+      "note": {
+        "zh": "原文 mishchat，毁坏。",
+        "en": "Hebrew mishchat, disfigured."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "好消息总是被带着来的：有人跑过山岭，说神作王了。被解开锁链的人，可以慢慢走，因为有人在前头引路。",
+    "en": "Good news always comes carried: someone runs over the mountains saying God reigns. Those whose chains are loosed can walk unhurried, for someone leads the way."
+  }
+}
