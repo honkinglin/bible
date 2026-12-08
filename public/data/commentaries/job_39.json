@@ -1,0 +1,269 @@
+{
+  "bookId": "job",
+  "chapter": 39,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 39 章：野性的生灵",
+    "en": "Job 39: The Wild Creatures"
+  },
+  "subtitle": {
+    "zh": "马的大力是你所赐的吗？它颈项上挓挲的鬃是你给它披上的吗",
+    "en": "Do you give strength to the horse or adorn his neck with a mane"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "神继续问约伯：山岩间的野山羊几时生产，你知道吗？它们的月数你能数算吗？（1–2）。谁放野驴出去自由？我使旷野作它的住处（5–6）。野牛岂肯服事你？岂可信靠它把你的粮食运到家？（9–12）。鸵鸟的翅膀欢然搧展；它把蛋留在地上，想不到被脚踹碎；因神使它没有智慧（13–17）。它几时挺身展翅，就嗤笑马和骑马的（18）。马的大力是你所赐的吗？它嗤笑可怕的事并不惊惶，闻着战气（19–25）。鹰雀飞翔、大鹰搭窝，岂是听你的吩咐吗？（26–27）。它的雏也咂血；被杀的人在哪里，它也在那里（30）。",
+    "en": "God continues: do you know when the mountain goats give birth? Can you count the months they fulfill (1–2)? Who set the wild donkey free? I gave him the wilderness for his home (5–6). Will the wild ox consent to serve you? Will you trust him to haul your grain (9–12)? The ostrich flaps her wings joyfully; she leaves her eggs on the ground, forgetting a foot may crush them, because God deprived her of wisdom (13–17). When she lifts herself up she laughs at horse and rider (18). Do you give strength to the horse? He laughs at fear and smells battle from afar (19–25). Is it by your understanding that the hawk soars, and the eagle builds his nest on high (26–27)? His young ones feast on blood; where the slain are, there he is (30)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么列举这么多野生动物？",
+        "en": "Why list so many wild animals?"
+      },
+      "answer": {
+        "zh": "这些动物——山羊、野驴、野牛、鸵鸟、战马、鹰——都是人无法驯服或控制的生灵。神以此表明：世界中有许多他所关怀却不受人掌控的领域。这使约伯反思：他想要神按他的标准行事，但神的世界远比人的设想广大。",
+        "en": "These animals, goats, wild donkey, wild ox, ostrich, war horse, hawk, are creatures man cannot tame or control. God shows the world holds many realms he cares for that are beyond human control. Job reflects: he wanted God to act by his standards, but God's world is far larger than human conceptions."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "17 节「神使它没有智慧」怎么读？",
+        "en": "How to read 'God deprived her of wisdom' in v. 17?"
+      },
+      "answer": {
+        "zh": "17 节说鸵鸟「没有智慧」，神没有赐它悟性。这是古代对鸵鸟的民间观察：它似乎不照顾自己的蛋。读者不必把它当作现代动物学的描述，重点是神所造的生灵各有其本性，有些看起来不合常理，神也有他的旨意。这对约伯是一个暗示：不是一切都能用「合理」来解释。",
+        "en": "Verse 17 says the ostrich has no wisdom, God did not give her understanding. It reflects ancient folk observation that she seems not to care for her eggs. It need not be taken as modern zoology; the point is that God's creatures have their natures, some seemingly unreasonable, with God's purposes. For Job it hints that not everything is explainable by 'reason'."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "战马的描写有什么特别？",
+        "en": "What is special about the war-horse passage?"
+      },
+      "answer": {
+        "zh": "19–25 节是全章最生动的一段：马嗤笑恐惧，听见号角就说「呵哈」，从远处闻着战气。这是对勇气与野性的赞美。神把这样的力量归于自己的创造，说明世界中有一种「不受恐惧辖制」的生命，它与约伯所经历的恐惧形成对照。",
+        "en": "Verses 19–25 are the chapter's most vivid: the horse laughs at fear, says 'Aha' at the trumpet, smells battle from afar. It praises courage and wildness. God attributes such strength to his creation, a life 'not ruled by fear', contrasting with the fear Job has known."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "30 节「咂血」是什么意思？",
+        "en": "What does 'feast on blood' in v. 30 mean?"
+      },
+      "answer": {
+        "zh": "30 节说鹰的雏也咂血，被杀的人在哪里，它也在那里。这描写了自然界中的暴力与死亡：神创造的世界并不只有美好，也有捕食与死亡。神没有回避这点，说明世界的复杂不是约伯可以简单评判的。",
+        "en": "Verse 30 says the eagle's young feast on blood and where the slain are, there he is. It portrays violence and death in nature: God's world is not only beautiful but includes predation and death. God does not avoid this, showing the world's complexity is not for Job to simply judge."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这一章如何回应约伯的问题？",
+        "en": "How does this chapter answer Job's question?"
+      },
+      "answer": {
+        "zh": "神没有为约伯的苦难提供原因，但他把约伯带到一个更广的视野：世界充满他所关怀却人所不能理解的生命。这并不是对苦难的「解答」，而是一个邀请：在无法明白时，也可以信靠一个创造并看顾所有生命的神。读者不必强行把这当成圆满的答案。",
+        "en": "God gives no cause for Job's suffering but brings Job to a wider view: a world full of life he cares for beyond human understanding. It is not an 'answer' to suffering but an invitation to trust a God who made and watches over all life even when we cannot understand. Readers need not force it into a complete answer."
+      },
+      "relatedVerses": [
+        1,
+        5,
+        9,
+        19,
+        26
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "野山羊几时生产",
+        "en": "When Do the Mountain Goats Bear"
+      },
+      "note": {
+        "zh": "你知道吗？",
+        "en": "Do you know?"
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "鸵鸟的愚昧",
+        "en": "The Ostrich's Folly"
+      },
+      "note": {
+        "zh": "不合常理的生灵。",
+        "en": "Creatures beyond reason."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "title": {
+        "zh": "战马",
+        "en": "The War Horse"
+      },
+      "note": {
+        "zh": "无惧的力量。",
+        "en": "Fearless strength."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27
+      ],
+      "title": {
+        "zh": "鹰与高处",
+        "en": "The Hawk and the Heights"
+      },
+      "note": {
+        "zh": "非人所能指挥。",
+        "en": "Beyond human command."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "野山羊",
+      "note": {
+        "zh": "原文 ya'el。",
+        "en": "Hebrew ya'el."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "野驴",
+      "note": {
+        "zh": "原文 pere。",
+        "en": "Hebrew pere."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "鸵鸟",
+      "note": {
+        "zh": "原文 renanim，翅膀的描述（凭记忆，需核对）。",
+        "en": "Hebrew renanim, a wing description (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "鬃",
+      "note": {
+        "zh": "原文 ra'amah，含义有争议（凭记忆，需核对）。",
+        "en": "Hebrew ra'amah, disputed meaning (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "鹰雀",
+      "note": {
+        "zh": "原文 netz。",
+        "en": "Hebrew netz."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神所创造的世界，比我们想象的更大、更野。承认自己不能掌控一切，是安息的开始。",
+    "en": "God's world is bigger and wilder than we imagine. Admitting we cannot control everything is where rest begins."
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "bookId": "job",
+  "chapter": 42,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 42 章：约伯的回应与结局",
+    "en": "Job 42: Job's Reply and Restoration"
+  },
+  "subtitle": {
+    "zh": "我从前风闻有你，现在亲眼看见你",
+    "en": "My ears had heard of You, but now my eyes have seen You"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "约伯回答耶和华：我知道你万事都能做，你的旨意不能拦阻（1–2）。谁用无知的言语使你的旨意隐藏呢？我所说的是我不明白的（3）。我从前风闻有你，现在亲眼看见你（5）。因此我厌恶自己，在尘土和炉灰中懊悔（6）。耶和华对约伯说话以后，就对以利法说：我的怒气向你和你两个朋友发作，因为你们议论我，不如我的仆人约伯说的是正确的（7）。你们要取七只公牛、七只公羊，到我仆人约伯那里去，他要为你们祈祷（8）。约伯为朋友祈祷，耶和华就使约伯从苦境转回，赐给他的比从前所有的加倍（10）。弟兄、姊妹、旧识都来看他（11）。他又有七个儿子，三个女儿（13）。女儿的名字：耶米玛、基洗亚、基连·哈朴；他使女儿与弟兄同得产业（14–15）。此后约伯又活了一百四十年，日子满足而死（16–17）。",
+    "en": "Job answers the LORD: I know you can do all things; no purpose of yours can be thwarted (1–2). Who is this who hides counsel without knowledge? I spoke of things I did not understand (3). My ears had heard of you, but now my eyes have seen you (5). Therefore I despise myself and repent in dust and ashes (6). After the LORD had spoken these words to Job, he said to Eliphaz: my anger burns against you and your two friends, for you have not spoken of me what is right, as my servant Job has (7). Take seven bulls and seven rams and go to my servant Job, and he will pray for you (8). When Job prayed for his friends the LORD restored his fortunes and gave him twice as much as before (10). His brothers, sisters and former acquaintances came to him (11). He had seven sons and three daughters (13). Their names were Jemimah, Keziah, Keren-happuch, and he gave them an inheritance among their brothers (14–15). After this Job lived 140 years and died old and full of days (16–17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "5–6 节：约伯「厌恶自己」是在认罪吗？",
+        "en": "Is Job's 'I despise myself' a confession of sin?"
+      },
+      "answer": {
+        "zh": "6 节原文可有几种读法：「我厌恶自己，在尘土炉灰中懊悔」，也可读为「我收回（我的话），并因尘土炉灰中的人而得安慰」（凭记忆，需核对）。学者对此有争论。无论如何，这里不是对朋友所指的「隐藏的罪」的认罪，因为神在 7 节说约伯说得「正确」。更稳妥的读法是：他对自己在神面前的位置有了新的认识，并因亲眼见神而放下争辩。",
+        "en": "Verse 6 can be read several ways: 'I despise myself and repent in dust and ashes', or 'I retract (my words) and am comforted concerning dust and ashes' (from memory; to be checked). Scholars dispute it. Either way it is not confession of the 'hidden sin' the friends charged, since God says in verse 7 that Job spoke rightly. The safer reading: he has a new sense of his place before God and lays down argument having seen him."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "7 节「说的是正确」怎么读？",
+        "en": "How to read 'spoken what is right' in v. 7?"
+      },
+      "answer": {
+        "zh": "7–8 节神说：你们议论我不如我的仆人约伯说的是「正确」，并要朋友献祭、由约伯代祷。这一句非常重要：神认可的是约伯的诚实（他向神说话，而不是对神说假话），而不是约伯所有的话都正确。「议论我」的原文可译为「对我说」或「关于我说」，这一点也有讨论。读者可以明白：神更看重诚实的呼求，而不是安全的说辞。",
+        "en": "In verses 7–8 God says the friends have not spoken of me what is right as my servant Job has, and tells them to offer sacrifices with Job praying. Crucially, God approves Job's honesty (he spoke to God and did not lie about God), not that all Job's words were correct. 'Of me' may also be 'to me', which is discussed. God values honest crying out over safe speeches."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "约伯的恢复说明苦难有「报偿」吗？",
+        "en": "Does Job's restoration mean suffering is 'compensated'?"
+      },
+      "answer": {
+        "zh": "10–17 节约伯得到加倍的家产、新的七子三女、长寿。这个结局不应被读为「忠心就会得福」的保证（也不应成为「成功神学」的依据）。全书的重点是苦难中与神的关系，而不是结局的奖赏。同时，新的儿女并不能「抵消」逝去的十个孩子，这一点也值得读者保持敏感：失去之痛不是被替换了。",
+        "en": "In verses 10–17 Job receives double property, seven sons and three daughters anew, long life. The ending should not be read as a guarantee that faithfulness brings blessing (nor as grounds for prosperity theology). The book's focus is relationship with God in suffering, not the final reward. New children do not 'cancel' the ten lost; readers should remain sensitive to this: loss is not replaced."
+      },
+      "relatedVerses": [
+        10,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "约伯为朋友祈祷有什么意义？",
+        "en": "What is the significance of Job praying for his friends?"
+      },
+      "answer": {
+        "zh": "8–10 节约伯为伤害过他的朋友祈祷，随后他得了恢复。在叙事上，这是和解的一个标志：他放下怨恨，与曾误判他的人关系重修。读者可以看到：关系的修复常常是恢复的一部分，但不能成为对受害者的要求，而是约伯自己的选择。",
+        "en": "In verses 8–10 Job prays for the friends who hurt him and is then restored. Narratively it is a sign of reconciliation: he lets go of grievance and mends relationship with those who misjudged him. Mending relationship is often part of restoration, but it should not be demanded of victims; it is Job's own choice."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "14–15 节女儿的名字与产业有什么特别？",
+        "en": "What is notable about the daughters' names and inheritance in vv. 14–15?"
+      },
+      "answer": {
+        "zh": "约伯的女儿有名字（耶米玛、基洗亚、基连·哈朴），而 15 节说她们「与她们的弟兄同得产业」。这在古代以色列并不常见（民数记 27 章的西罗非哈的女儿是例外，凭记忆，需核对）。这一细节显示约伯的家庭安排有超乎常规的慷慨，是故事结尾中一个温柔的笔触。",
+        "en": "Job's daughters have names (Jemimah, Keziah, Keren-happuch) and verse 15 says they received an inheritance with their brothers. This was uncommon in ancient Israel (Numbers 27 and Zelophehad's daughters are an exception; from memory; to be checked). The detail shows unusual generosity in Job's household, a tender stroke in the ending."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "亲眼看见你",
+        "en": "Now My Eyes See You"
+      },
+      "note": {
+        "zh": "与神面对面。",
+        "en": "Seeing God face to face."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "说的是正确",
+        "en": "Spoken What Is Right"
+      },
+      "note": {
+        "zh": "神对诚实的认可。",
+        "en": "God's approval of honesty."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "为朋友祈祷",
+        "en": "Praying for His Friends"
+      },
+      "note": {
+        "zh": "和解。",
+        "en": "Reconciliation."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "女儿同得产业",
+        "en": "Daughters Inherit"
+      },
+      "note": {
+        "zh": "温柔的笔触。",
+        "en": "A tender detail."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "拦阻",
+      "note": {
+        "zh": "原文 yibbatsar。",
+        "en": "Hebrew yibbatsar."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "风闻",
+      "note": {
+        "zh": "原文 shema ozen，「耳闻」。",
+        "en": "Hebrew shema ozen, 'hearing of the ear'."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "懊悔",
+      "note": {
+        "zh": "原文 nicham，也可译「得安慰」。",
+        "en": "Hebrew nicham, also 'be comforted'."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "仆人",
+      "note": {
+        "zh": "原文 eved。",
+        "en": "Hebrew eved."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "耶米玛",
+      "note": {
+        "zh": "意思「鸽子」（凭记忆，需核对）。",
+        "en": "Meaning 'dove' (from memory; to be checked)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "约伯记没有给出对苦难的解释，却给了一次与神的相遇。有时，我们要的不是答案，而是亲眼看见他。",
+    "en": "The book of Job gives no explanation of suffering but an encounter with God. Sometimes we need not an answer but to see him with our own eyes."
+  }
+}

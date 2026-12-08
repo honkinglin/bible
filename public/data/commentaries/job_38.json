@@ -1,0 +1,256 @@
+{
+  "bookId": "job",
+  "chapter": 38,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 38 章：神从旋风中回答",
+    "en": "Job 38: God Answers From the Whirlwind"
+  },
+  "subtitle": {
+    "zh": "我立大地根基的时候，你在哪里呢？你若有聪明，只管说吧",
+    "en": "Where were you when I laid the foundations of the earth? Tell Me, if you have understanding"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "耶和华从旋风中回答约伯说：谁用无知的言语使我的旨意暗昧不明？（1–2）。你要如勇士束腰，我问你，你可以指示我（3）。我立大地根基的时候，你在哪里呢？你若有聪明，只管说吧（4）。那时晨星一同歌唱，神的众子也都欢呼（7）。是谁将海关闭，为它定界限，说：你只可到这里，不可越过？（8–11）。你曾命定晨光，使它将恶人从地上驱逐吗？（12–15）。你曾进到海源，死亡的门曾向你显露吗？（16–17）。你曾进入雪库、雹仓吗？谁为雨水分道，使雨降在无人之地？（22–27）。你能系住昴星的结吗？（31）。谁将智慧放在怀中？（36）。乌鸦之雏因无食物，哀告神，谁为它预备食物呢？（41）。",
+    "en": "The LORD answers Job out of the whirlwind: who is this that darkens counsel with words without knowledge (1–2)? Gird up your loins like a man; I will question you, and you shall answer me (3). Where were you when I laid the foundations of the earth? Tell me, if you have understanding (4). When the morning stars sang together and all the sons of God shouted for joy (7). Who shut in the sea with doors and set its boundaries, saying: this far you may come and no farther (8–11)? Have you commanded the morning so it shakes the wicked out of the earth (12–15)? Have you entered the springs of the sea? Have the gates of death been shown to you (16–17)? Have you entered the storehouses of snow and hail? Who cuts a channel for the rain to water a land where no man lives (22–27)? Can you bind the chains of the Pleiades (31)? Who has put wisdom in the heart (36)? Who provides for the raven when its young cry to God (41)?"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "神为什么用提问回答？",
+        "en": "Why does God answer with questions?"
+      },
+      "answer": {
+        "zh": "神没有解释约伯受苦的原因，也没有提到撒但或 1–2 章的对话。他提出一系列关于创造与自然的问题，让约伯意识到自己对宇宙的认识极其有限。这既不是羞辱，也不是漠视：神亲自出现、亲自说话，本身就回答了约伯最深的渴望——与神面对面。",
+        "en": "God does not explain why Job suffers nor mention the Accuser or the dialogue of chapters 1–2. He asks a series of questions about creation and nature so Job realizes how little he knows. It is neither humiliation nor neglect: God's appearing and speaking answers Job's deepest wish, to meet God face to face."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "2 节的「无知的言语」指什么？",
+        "en": "What are the 'words without knowledge' of v. 2?"
+      },
+      "answer": {
+        "zh": "2 节「谁用无知的言语使我的旨意暗昧不明」，大意是约伯的话（也可能包括朋友的话）曲解了神的旨意。这不是在责备约伯的诚实，而是在指出他对神整体计划的了解有限。神最后（42:7）说约伯说的是「正当的话」，可见这里指的是他在某些方面的认知不足，而不是整体的错误。",
+        "en": "Verse 2, who darkens counsel with words without knowledge, says Job's words (and perhaps the friends') obscure God's purpose. It does not reproach Job's honesty but notes his limited grasp of God's overall plan. God's final verdict (42:7) is that Job spoke rightly, so this refers to limits of understanding in some respects, not wholesale error."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "7 节的「晨星」和「神的众子」是什么？",
+        "en": "What are the 'morning stars' and 'sons of God' in v. 7?"
+      },
+      "answer": {
+        "zh": "7 节说创造大地时，晨星歌唱、神的众子欢呼。这是诗歌中对天上的存在的描写，与 1:6 的「神的众子」用语相同（凭记忆，需核对）。它表明创造是一个被欢庆的事件，也说明约伯在创造的时候不在场。",
+        "en": "Verse 7 says when the earth was founded the morning stars sang and the sons of God shouted. It is a poetic picture of heavenly beings, using the same term as in 1:6 (from memory; to be checked). It shows creation celebrated and that Job was not there."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "12–15 节的晨光与恶人是什么意思？",
+        "en": "What do dawn and the wicked mean in vv. 12–15?"
+      },
+      "answer": {
+        "zh": "神问约伯是否曾命定晨光，使光「把恶人从地上驱逐」。这里的光是公义的象征：每一个黎明，都在提醒人，黑暗中的恶行不会永远隐藏。这对约伯有一点回应：神并没有放弃对恶的审判，只是不由约伯主持。",
+        "en": "God asks if Job commanded the morning so light 'shakes the wicked out of the earth'. Light symbolizes justice: each dawn reminds that evil in darkness will not stay hidden. It offers some answer to Job: God has not abandoned judgment on evil, though Job does not preside over it."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "25–27 节「降在无人之地」有什么意义？",
+        "en": "What is the significance of 'rain on uninhabited land' in vv. 25–27?"
+      },
+      "answer": {
+        "zh": "神问：谁使雨降在无人居住的旷野？这表明神的关怀不只围绕人类：他也照顾没有人看见的角落。这对约伯是一个重要的观点转换：他把自己的苦难当作宇宙的中心，神却提醒他，世界比他的处境要大得多。这并非贬低人，而是把人放进神创造的整体里。",
+        "en": "God asks who sends rain on a land where no man lives. It shows God's care is not only around humans: he tends hidden corners too. It shifts Job's view: he has treated his suffering as the center of the universe, and God reminds him the world is much bigger. Not a belittling of man but a placing of him within God's whole creation."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "从旋风中回答",
+        "en": "Out of the Whirlwind"
+      },
+      "note": {
+        "zh": "神亲自说话。",
+        "en": "God himself speaks."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "立大地根基",
+        "en": "The Foundations of the Earth"
+      },
+      "note": {
+        "zh": "你在哪里？",
+        "en": "Where were you?"
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "为海定界限",
+        "en": "Setting Limits for the Sea"
+      },
+      "note": {
+        "zh": "神的掌管。",
+        "en": "God's rule."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27
+      ],
+      "title": {
+        "zh": "降在无人之地",
+        "en": "Rain on Empty Land"
+      },
+      "note": {
+        "zh": "神的关怀超越人类。",
+        "en": "God's care beyond humanity."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "旋风",
+      "note": {
+        "zh": "原文 se'arah。",
+        "en": "Hebrew se'arah."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "束腰",
+      "note": {
+        "zh": "预备应战或回答。",
+        "en": "Prepare for battle or answer."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "晨星",
+      "note": {
+        "zh": "原文 kokevei voqer。",
+        "en": "Hebrew kokevei voqer."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "昴星",
+      "note": {
+        "zh": "原文 kimah。",
+        "en": "Hebrew kimah."
+      }
+    },
+    {
+      "verse": 36,
+      "word": "智慧",
+      "note": {
+        "zh": "原文 tuchot，含义有争议（凭记忆，需核对）。",
+        "en": "Hebrew tuchot, meaning disputed (from memory; to be checked)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的回答不是解释，而是同在。有时我们最需要的，不是答案，而是被神亲自对话。",
+    "en": "God's answer is not explanation but presence. Sometimes what we most need is not an answer but to be spoken to by God himself."
+  }
+}
