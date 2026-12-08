@@ -1,0 +1,247 @@
+{
+  "bookId": "jeremiah",
+  "chapter": 24,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "耶利米书 第 24 章：两筐无花果",
+    "en": "Jeremiah 24: Two Baskets of Figs"
+  },
+  "subtitle": {
+    "zh": "我要赐他们认识我的心，知道我是耶和华。",
+    "en": "I will give them a heart to know Me, that I am the LORD."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "在第一批人被掳到巴比伦后，神给耶利米看两筐无花果：一筐极好，一筐极坏（1–3）。好的代表被掳去的犹大人，神要眷顾他们，领他们回来，要建立、栽植、不拆毁不拔出（5–6），并赐他们认识神的心（7）。坏的代表西底家、剩下的余民与住在埃及的人，他们将被抛来抛去，遭灾（8–10）。这个比喻翻转了人们对「留下」与「被掳」的常识，说明神的眼光与人的判断不同。",
+    "en": "After the first deportation to Babylon, God shows Jeremiah two baskets of figs: one very good, one too bad to eat (1–3). The good ones are the exiles, whom God will watch over, bring back, build and plant, not tear down (5–6), and give a heart to know him (7). The bad ones are Zedekiah, the remnant in Jerusalem and those in Egypt, who will be scattered and suffer (8–10)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "被掳的人被说是「好无花果」，是因为他们更义吗？",
+        "en": "Are the exiles called 'good figs' because they were more righteous?"
+      },
+      "answer": {
+        "zh": "这个比喻的重点不是被掳者道德更好，而是神对他们的计划是好的：「我必看顾他们」。主要的对比是神的作为，而不是每个个人的优劣。这对读者很重要：不要把「被掳」读成惩罚，「留下」读成蒙福，也不要把这段话用来评判任何经历流离的人。",
+        "en": "The point is not that the exiles were morally better but that God's plan for them is good: 'I will look on them for good'. The contrast is about God's action, not each person's merit. Do not read exile as punishment and staying as blessing, nor use this to judge anyone who has been displaced."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这与 21 章的「出去归降的得存活」有什么关系？",
+        "en": "How does this relate to 21's 'those who go out will live'?"
+      },
+      "answer": {
+        "zh": "两章都在说：在耶路撒冷坚持抵抗的人不是希望所在。被掳到巴比伦的人，反而是神要重建的开始。这是对当时一般人的认知（认为留在耶路撒冷才是蒙福）的颠覆。",
+        "en": "Both chapters say those holding out in Jerusalem are not where hope lies. Those exiled to Babylon are the start of God's rebuilding. It overturns the common assumption that staying in Jerusalem meant blessing."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "7 节「赐他们认识我的心」预告了什么？",
+        "en": "What does 'a heart to know me' in v. 7 foreshadow?"
+      },
+      "answer": {
+        "zh": "这预告了 31 章的新约：神亲自改变人心，使人认识祂。人不是靠自己的努力建立关系，而是神赐下。「他们要一心归向我」是被神更新的结果。",
+        "en": "It foreshadows chapter 31's new covenant: God himself changes the heart so people know him. The relationship is not built by human effort but given. 'They will return with all their heart' is the result of divine renewal."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "8 节为什么提到埃及？",
+        "en": "Why mention Egypt in v. 8?"
+      },
+      "answer": {
+        "zh": "一些犹大人在巴比伦灭城时逃往埃及（耶利米书 42–44 章）。这里的预告说他们也会被「交出」，不会有安全。读者在读 42–44 章时可回顾这节。",
+        "en": "Some in Judah fled to Egypt around Babylon's destruction (Jeremiah 42–44). This predicts they too will be handed over, with no safety. Readers can revisit this verse when reading 42–44."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么先说「建立、栽植、不拆毁、不拔出」？",
+        "en": "Why 'build, plant, not tear down, not uproot' in v. 6?"
+      },
+      "answer": {
+        "zh": "这是 1:10 的六个动词的重现，但这次只用正面的：建立与栽植，并且特别说「不拆毁、不拔出」。这是对被掳者的应许，说明神对他们的下一步是重建。",
+        "en": "These echo the six verbs of 1:10 but only the positive ones, with explicit 'not tear down, not uproot'. It is a promise to the exiles: God's next step for them is rebuilding."
+      },
+      "relatedVerses": [
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "两筐无花果",
+        "en": "Two Baskets"
+      },
+      "note": {
+        "zh": "好的极好，坏的极坏。一个简单的画面让人理解复杂的历史局势。",
+        "en": "Very good and very bad. A simple picture makes a complex historical situation understood."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "被掳者的盼望",
+        "en": "Hope for the Exiles"
+      },
+      "note": {
+        "zh": "神说要看顾他们、领回来、建立栽植，表明被掳不是终点。",
+        "en": "God will watch over them, bring them back, build and plant: exile is not the end."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "赐他们认识我的心",
+        "en": "A Heart to Know Me"
+      },
+      "note": {
+        "zh": "神亲自给人认识祂的心。这指向新约的主题。",
+        "en": "God himself gives a heart to know him, pointing to the new covenant theme."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "剩下的人",
+        "en": "Those Who Remain"
+      },
+      "note": {
+        "zh": "西底家、余民与在埃及者将遭灾。这是反直觉的判断，也是对安全感的挑战。",
+        "en": "Zedekiah, the remnant and those in Egypt will suffer, a counterintuitive judgment challenging false security."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "耶哥尼雅",
+      "note": {
+        "zh": "即约雅斤，主前 597 年被掳（凭记忆，需核对）。与 22:24 的哥尼雅是同一人。",
+        "en": "Jehoiachin, exiled in 597 BC (from memory; to be checked). Same as Coniah in 22:24."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "初熟的",
+      "note": {
+        "zh": "初熟的无花果最甜，是珍品。这是对被掳者的评价：神视他们宝贵。",
+        "en": "First-ripe figs are the sweetest and prized, a sign God values the exiles."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "看顾",
+      "note": {
+        "zh": "原文有「看为好」的含义，意思是神对被掳者有善意的眼光。",
+        "en": "The Hebrew carries 'regard as good', meaning God looks on the exiles favorably."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "心",
+      "note": {
+        "zh": "在希伯来思想里，心是思想与意志的中心。给新心是神的更新。",
+        "en": "In Hebrew thought the heart is center of mind and will. A new heart is God's renewal."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "抛来抛去",
+      "note": {
+        "zh": "指被迫四处分散，成为他人的凌辱与笑柄。",
+        "en": "Forced dispersion, becoming a reproach and byword among others."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "外在的处境并不总是显示神的眼光。有时被「留下」的是安全感的幻象，被「带走」的却是神重建的起点。如果你正处在流离或失落中，这一章说：神的眼光仍在你身上。",
+    "en": "External circumstances do not always show God's view. Sometimes being 'left behind' is an illusion of safety and being 'taken away' is where God rebuilds. If you are in displacement or loss, this chapter says God's eye is still on you."
+  }
+}

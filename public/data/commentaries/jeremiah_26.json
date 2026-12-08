@@ -1,0 +1,271 @@
+{
+  "bookId": "jeremiah",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "耶利米书 第 26 章：圣殿审判",
+    "en": "Jeremiah 26: The Trial at the Temple"
+  },
+  "subtitle": {
+    "zh": "现在要改正你们的行动作为，听从耶和华—你们 神的话",
+    "en": "correct your ways and deeds, and obey the voice of the LORD your God"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "神再次吩咐耶利米在圣殿院内宣告：若不听从，这殿必如示罗（1–6）。祭司、先知和百姓抓住他说「你必要死」（8）。首领们赶来审理，祭司先知控告他，耶利米辩护：我是奉神差遣，若杀我就使无辜人的血归给你们（12–15）。首领与众民判他无罪（16），几位长老引用先知弥迦的先例（17–19）。另一位先知乌利亚却被约雅敬王杀害（20–23），耶利米因亚希甘的保护得以活命（24）。",
+    "en": "God again tells Jeremiah to proclaim in the temple court: if they do not listen, the temple will become like Shiloh (1–6). Priests, prophets and people seize him: 'You must die' (8). Officials come to hear the case; priests and prophets accuse him, and Jeremiah defends himself as sent by God and warns that killing him brings innocent blood on them (12–15). The officials and people rule he does not deserve death (16), and elders cite the precedent of Micah (17–19). Another prophet, Uriah, was killed by King Jehoiakim (20–23); Jeremiah lives through Ahikam's protection (24)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这是 7 章圣殿讲道的另一个版本吗？",
+        "en": "Is this another version of the temple sermon of chapter 7?"
+      },
+      "answer": {
+        "zh": "两章的内容相近，学者常认为 26 章是同一次讲道的历史叙述，7 章是讲道的内容（凭记忆，需核对）。26 章着重讲道的后果：他被抓、受审、几乎被处死。两章合读，可以看到信息的内容与付出的代价。",
+        "en": "The two share content, and scholars often take chapter 26 as the historical narrative of the same sermon and chapter 7 as its content (from memory; to be checked). Chapter 26 focuses on the consequences: arrest, trial, near execution. Read together they show both the message and the cost."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么祭司和先知要杀他？",
+        "en": "Why did priests and prophets want him dead?"
+      },
+      "answer": {
+        "zh": "他们认为说这殿必如示罗，是对圣殿与城的亵渎（9 节）。在他们看来，圣殿是神同在的保证，说它会毁就是叛逆。这是体制保护自己的反应，也说明说真话可能触犯既得利益者。",
+        "en": "They saw saying the temple would become like Shiloh as blasphemy against the temple and city (verse 9). To them the temple guaranteed God's presence, so predicting its ruin was treason. It is an institution protecting itself and shows that truth-telling can offend vested interests."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶利米的辩护有什么特点？",
+        "en": "What marks Jeremiah's defense?"
+      },
+      "answer": {
+        "zh": "他没有收回信息，也没有恳求怜悯，而是重申：我是奉神差遣，你们应改正行为。14 节说「我在你们手中，你们看怎样好就怎样待我」，同时提醒杀我就是杀无辜。这是对使命的信靠，也是对法庭的诚实提醒。",
+        "en": "He neither retracts nor begs, but repeats: I am sent by God, so reform your ways. Verse 14, 'I am in your hands; do with me as seems good', also warns that killing him means innocent blood. It shows trust in his mission and an honest reminder to the court."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "弥迦的例子说明什么？",
+        "en": "What does the example of Micah show?"
+      },
+      "answer": {
+        "zh": "长老引用弥迦书 3:12，说希西家没有杀弥迦，反而敬畏神、恳求恩典，神就后悔不降灾（18–19）。这是历史先例，说明听从先知的警告可以避免灾祸。这与 18:7–8 的原则一致：警告是有条件的。",
+        "en": "The elders cite Micah 3:12: Hezekiah did not kill Micah but feared the LORD and sought his favor, and God relented (18–19). It is historical precedent: heeding a prophet's warning can avert disaster, in line with the principle of 18:7–8 that warnings are conditional."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "乌利亚的遭遇为什么被写在这里？",
+        "en": "Why is Uriah's fate recorded here?"
+      },
+      "answer": {
+        "zh": "乌利亚也说了与耶利米相同的预言，却被杀害（20–23 节）。作者提醒读者，耶利米的脱险并不是必然的：王室有杀先知的权力，而亚希甘的保护是关键。圣经没有美化这一点，说明服事神不保证安全。读者不应把这类经文用来鼓励暴力，或对遭遇迫害的人说教。",
+        "en": "Uriah gave the same prophecy yet was killed (20–23). The narrator reminds us that Jeremiah's escape was not inevitable: the court could kill prophets and Ahikam's protection was key. Scripture does not glamorize this: serving God does not guarantee safety. It should not encourage violence or be used to lecture those persecuted."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "一字不可删减",
+        "en": "Not a Word Omitted"
+      },
+      "note": {
+        "zh": "神吩咐耶利米把话说全，目的是让人回头，使神后悔不降灾。",
+        "en": "God tells Jeremiah to say it all, so that people may turn and God relent."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "抓住他",
+        "en": "Seized"
+      },
+      "note": {
+        "zh": "听完信息，宗教领袖要处死他。信息触碰了他们安全感的根。",
+        "en": "After hearing the message, religious leaders want him executed; it touched the root of their security."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "首领的判决",
+        "en": "The Officials' Verdict"
+      },
+      "note": {
+        "zh": "首领与百姓判他无罪，因为他奉神之名说话。一种较为公正的程序显现。",
+        "en": "Officials and people rule he is not guilty since he speaks in God's name. A fairer process emerges."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "title": {
+        "zh": "弥迦与乌利亚",
+        "en": "Micah and Uriah"
+      },
+      "note": {
+        "zh": "两个先例，一个得到宽恕，一个被杀害。结局并不一致，信息却同样重要。",
+        "en": "Two precedents, one spared and one killed. Outcomes differ, yet the message matters equally."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "一字不可删减",
+      "note": {
+        "zh": "先知不能因为害怕而缓和信息。这是对使命诚实的要求。",
+        "en": "The prophet may not soften the message from fear, an honest demand of the mission."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "如示罗",
+      "note": {
+        "zh": "示罗的毁灭是历史警告，与 7:12–14 相同。",
+        "en": "Shiloh's destruction is the historical warning, as in 7:12–14."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "你必要死",
+      "note": {
+        "zh": "对假称神名的先知，律法规定可处死（申命记 18:20）。他们是据此判断。",
+        "en": "The law prescribed death for presuming to speak falsely in God's name (Deuteronomy 18:20); they judged by that."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "无辜人的血",
+      "note": {
+        "zh": "指无故流人血的罪。耶利米提醒他们，杀真先知就是杀无辜。",
+        "en": "The guilt of shedding blood unjustly. Jeremiah warns that killing a true prophet is killing the innocent."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "亚希甘",
+      "note": {
+        "zh": "沙番的儿子，其家族在约西亚改革中有影响（列王纪下 22 章，凭记忆，需核对）。他的保护使耶利米免死。",
+        "en": "Son of Shaphan, whose family was influential in Josiah's reform (2 Kings 22; from memory; to be checked). His protection saved Jeremiah."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "说真话可能要付代价，但也常有人在关键时刻站出来保护。你可以想想：我能否成为那个站出来的「亚希甘」？也想想，当权力人物想要沉默某个声音时，你是否愿意问「他说的是否有道理」。",
+    "en": "Telling the truth may cost, but often someone steps up at a critical moment. Ask whether you can be the 'Ahikam' who steps forward. And when the powerful want a voice silenced, ask whether what he says has merit."
+  }
+}
