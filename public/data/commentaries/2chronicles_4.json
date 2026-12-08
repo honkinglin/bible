@@ -1,0 +1,255 @@
+{
+  "bookId": "2chronicles",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志下 第 4 章：殿里的器具",
+    "en": "2 Chronicles 4: The Furnishings of the Temple"
+  },
+  "subtitle": {
+    "zh": "他又铸一个铜海，样式是圆的，高五肘，径十肘，围三十肘。",
+    "en": "He also made the Sea of cast metal. It was circular in shape, measuring ten cubits from rim to rim, five cubits in height, and thirty cubits in circumference."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "本章列出所罗门所造殿里殿外的各样器物：铜坛（1）、铜海及驮海的十二只铜牛（2–5）、十个盆（6）、十个金灯台和十张桌子（7–8）、祭司院和大院（9）。工匠户兰用光亮的铜造成柱子、盆座、铲子等（11–18），所罗门又造金坛、陈设饼的桌子、灯台和各样金器（19–22）。许多铜是在约旦平原疏割和撒利但之间用胶泥铸成的（17）。",
+    "en": "The chapter lists what Solomon made for inside and outside the temple: the bronze altar (1), the Sea with twelve oxen beneath it (2–5), ten basins (6), ten golden lampstands and ten tables (7–8), the priests' court and great court (9). The craftsman Huram makes pillars, stands, pots and shovels of burnished bronze (11–18); Solomon also makes the golden altar, tables for the bread of the Presence, lampstands and golden utensils (19–22). Much of the bronze was cast in clay molds in the Jordan plain between Succoth and Zeredah (17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "铜海有什么用？",
+        "en": "What is the Sea for?"
+      },
+      "answer": {
+        "zh": "2–5 节写铜海高五肘、径十肘、围三十肘，下有十二只牛，向四方，可容三千罢特。6 节说「海是为祭司沐浴的」，盆则是洗献燔祭所用之物。这表明在进入神的事奉之前，需要洁净。铜海的大小和牛的数目也象征十二支派的团结（凭记忆，需核对，经文没有明说）。",
+        "en": "Verses 2–5 describe the Sea ten cubits across, five high and thirty around, on twelve oxen facing the four directions, holding three thousand baths. Verse 6 says the Sea was for the priests to wash in, while basins rinsed the burnt offerings. Cleansing precedes service of God. The twelve oxen may symbolize the twelve tribes (from memory; to be checked; the text does not say)."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "三千罢特与列王纪上不同吗？",
+        "en": "Is 'three thousand baths' different from 1 Kings?"
+      },
+      "answer": {
+        "zh": "5 节说海可容三千罢特，列王纪上 7:26 作二千罢特（凭记忆，需核对）。常见的解释有：一处指「盛」的量，一处指「常用」的量，或抄写时的差异。经文没有说明，读者可以承认差异。",
+        "en": "Verse 5 says the Sea held three thousand baths, while 1 Kings 7:26 says two thousand (from memory; to be checked). Explanations: one gives the full capacity, the other the usual amount, or a scribal difference. The text does not explain and readers may acknowledge the discrepancy."
+      },
+      "relatedVerses": [
+        2,
+        5
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "十个盆、十个灯台、十张桌子有什么意义？",
+        "en": "What is the point of ten basins, lampstands and tables?"
+      },
+      "answer": {
+        "zh": "这与会幕里的一个灯台、一张桌子不同。殿比会幕大得多，器物也成倍增加。7–8 节说灯台和桌子各五个在右、五个在左。数目增加说明殿的规模，但每样器物的功用与会幕一致：光、饼、洁净。",
+        "en": "Unlike the single lampstand and table in the tabernacle, the temple is much larger and the furnishings multiply. Verses 7–8 place five lampstands and five tables on each side. The increase reflects the temple's scale while the function of each item matches the tabernacle: light, bread, cleansing."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "户兰是什么样的人？",
+        "en": "Who is Huram?"
+      },
+      "answer": {
+        "zh": "11、16 节称他为「巧匠户兰」（原文 Huram-abi）。2:13–14 说他是但支派妇人与泰尔人的儿子。这个人在建殿中承担铜器工程，说明建殿是混合不同民族之人的才能完成的。他的名字与泰尔王希兰相近，两者不同（凭记忆，需核对）。",
+        "en": "Verses 11 and 16 call him skilled Huram (Huram-abi). Chapter 2:13–14 says he is son of a Danite woman and a Tyrian father. His bronze works show the temple was completed through the skill of people of different nations. His name is close to Hiram king of Tyre but they are different (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        11,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么说铜的轻重「无法可查」？",
+        "en": "Why is the weight of the bronze 'beyond weighing'?"
+      },
+      "answer": {
+        "zh": "18 节说铜多得无法可查，说明所罗门制造的数量极大。这与历代志上 18:8 大卫夺来的铜呼应，后来所罗门用它造海、柱和器皿。作者要读者看到：大卫的预备与所罗门的工作连成一体。",
+        "en": "Verse 18 says the bronze was so much it could not be weighed, showing the vast quantity Solomon produced. It echoes the bronze David took in 1 Chronicles 18:8, later used for the Sea, pillars and vessels. The author wants readers to see David's preparation and Solomon's work as one."
+      },
+      "relatedVerses": [
+        11,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "铜坛",
+        "en": "The Bronze Altar"
+      },
+      "note": {
+        "zh": "长二十肘，宽二十肘。",
+        "en": "Twenty cubits square."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "铜海与十二只牛",
+        "en": "The Sea and Twelve Oxen"
+      },
+      "note": {
+        "zh": "祭司洁净的地方。",
+        "en": "Where the priests wash."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "灯台与桌子",
+        "en": "Lampstands and Tables"
+      },
+      "note": {
+        "zh": "光与饼。",
+        "en": "Light and bread."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        11,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "巧匠户兰",
+        "en": "The Craftsman Huram"
+      },
+      "note": {
+        "zh": "混合民族的才能。",
+        "en": "Skill from different nations."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "海",
+      "note": {
+        "zh": "大铜盆，约旦河谷铸成。",
+        "en": "A large bronze basin."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "罢特",
+      "note": {
+        "zh": "容量单位，约二十二公升（凭记忆，需核对）。",
+        "en": "A liquid measure, about twenty-two litres (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "祭司院",
+      "note": {
+        "zh": "殿前的内院。",
+        "en": "The inner court."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "胶泥",
+      "note": {
+        "zh": "铸铜用的泥模。",
+        "en": "Clay molds for casting."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "内殿",
+      "note": {
+        "zh": "至圣所。",
+        "en": "The most holy place."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "敬拜的器皿不是装饰，而是服事的工具。我们每天使用的东西，也可以是服事的器皿。",
+    "en": "The vessels of worship are tools of service, not decoration. What we use each day can be a vessel of service too."
+  }
+}
