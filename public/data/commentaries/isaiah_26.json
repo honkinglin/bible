@@ -1,0 +1,243 @@
+{
+  "bookId": "isaiah",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 26 章：十分平安",
+    "en": "Isaiah 26: Perfect Peace"
+  },
+  "subtitle": {
+    "zh": "你必保守他十分平安，因为他倚靠你",
+    "en": "You will keep in perfect peace the steadfast of mind, because he trusts in You"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "到那日，犹大人唱歌：我们有坚固的城，敞开城门，使守信的义民进入（1–2）。坚心倚赖的人，神必保守他十分平安（3–4）。高傲的城被拆平，被穷乏人践踏（5–6）。义人在审判的路上等候神，夜间心中渴慕祂（7–9）。恶人得恩惠仍不学习公义（10–11）。我们曾有别的主辖管，但专要倚靠你（12–15）。我们的痛苦徒然如风，但死人要复活，百姓要进内室隐藏片时（16–21）。",
+    "en": "On that day Judah sings: we have a strong city, open the gates for the righteous nation that keeps faith (1–2). The steadfast in mind are kept in perfect peace because they trust (3–4). The lofty city is leveled and trodden by the poor and needy (5–6). The righteous wait for God on the path of judgment and yearn for him at night (7–9). The wicked, shown favor, do not learn righteousness (10–11). Other lords ruled us but we trust you alone (12–15). Our labor brought only wind, yet the dead will live, and the people hide in their chambers a little while (16–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「十分平安」原文是什么？",
+        "en": "What is 'perfect peace' in Hebrew?"
+      },
+      "answer": {
+        "zh": "3 节原文是 shalom shalom，把「平安」说了两遍，表示充足完全。这平安的基础不是环境，而是「坚心」，也就是心思稳固地倚靠神。后半句说明原因：「因为他倚靠你」。这个应许是给不断把心放在神身上的人，不是说信靠的人不会遭遇困难，而是在困难中心也可以稳住。",
+        "en": "The Hebrew in verse 3 is shalom shalom, 'peace' said twice for fullness. Its basis is not circumstance but a 'steadfast mind', one that stays fixed on God. The second half gives the reason: because he trusts in you. The promise is for those who keep returning their mind to God; it does not say trusting people will avoid trouble but that the heart can stay steady in it."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么要唱「坚固的城」？",
+        "en": "Why sing of a strong city?"
+      },
+      "answer": {
+        "zh": "1–2 节的城墙不是石头，而是「救恩」。敞开的城门邀请的是「守信的义民」，不是以血统或国籍划分。这与 25 章的万民筵席相呼应。5–6 节骄傲的高城被拆平，被穷乏人的脚践踏，是正义的翻转。",
+        "en": "The walls in verses 1–2 are not stone but 'salvation'. The open gates welcome the 'righteous nation that keeps faith', not defined by blood or nationality, matching the banquet for all peoples in chapter 25. In verses 5–6 the proud city is leveled and trodden by the feet of the poor, a reversal of justice."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "14 节「必不能再活」与 19 节「死人要复活」矛盾吗？",
+        "en": "Do v. 14 'will not live again' and v. 19 'the dead will live' contradict?"
+      },
+      "answer": {
+        "zh": "14 节说压迫者的主「死了必不能再活」，19 节说「你的死人要复活」。两者对象不同：14 节是被审判的暴君，名号被除灭，不再有影响；19 节是属神的人。也有人认为前者是说他们的权势不再复起。读者宜注意区分对象，而不是把它们当作对所有人的统一教导。",
+        "en": "Verse 14 says the former lords, once dead, will not live again; verse 19 says 'your dead will live'. The subjects differ: verse 14 concerns tyrants judged and their name erased, with no more influence; verse 19 concerns God's people. Some read the former as their power never returning. Readers should notice the difference in subject rather than treat them as one teaching for everyone."
+      },
+      "relatedVerses": [
+        14,
+        19
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "19 节是讲死后复活吗？",
+        "en": "Is v. 19 about resurrection from the dead?"
+      },
+      "answer": {
+        "zh": "有两种主要读法：一是指犹大民族从被掳的「死亡」状态中复兴（类似以西结书 37 章的枯骨，凭记忆，需核对）；二是指真正的身体复活，这是旧约较早的明确说法之一（但以理书 12:2 常被一并提到，凭记忆，需核对）。「睡在尘埃的啊，要醒起歌唱」的措辞接近后一种。教会传统普遍采用后一种读法，但许多学者也承认两层意思可以并存。",
+        "en": "There are two main readings: national restoration of Judah from the 'death' of exile (like the dry bones of Ezekiel 37; from memory; to be checked), or true bodily resurrection, among the Old Testament's earlier clear statements (Daniel 12:2 is often mentioned alongside; from memory; to be checked). 'Awake and sing, you who dwell in the dust' sounds closer to the latter. Church tradition largely takes the latter, though many scholars allow both layers."
+      },
+      "relatedVerses": [
+        19
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "17–18 节的产痛比喻与 20–21 节的「内室」是什么意思？",
+        "en": "What do the labor imagery (17–18) and the 'chambers' (20–21) mean?"
+      },
+      "answer": {
+        "zh": "17–18 节说我们像孕妇产痛，所生的却像风，没有带来拯救：这是承认人自己无力救世。比喻是关于挫败的，不是对真实妇女或生育的评价。20–21 节邀请百姓进入内室、关门隐藏，等忿怒过去，因为耶和华要出来刑罚地上的罪孽，地也要露出被杀者的血。这是对那些受害的人的一个应许：他们不会被忘记。",
+        "en": "Verses 17–18 compare us to a woman in labor whose child turns out to be wind, no rescue brought: an admission that people cannot save the world by themselves. It is a metaphor of frustration, not a statement about real women or childbirth. Verses 20–21 invite the people to hide in their chambers until wrath passes, since the LORD comes to punish the earth's guilt and the earth will disclose the blood shed. It is a promise to victims: they will not be forgotten."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "十分平安",
+        "en": "Perfect Peace"
+      },
+      "note": {
+        "zh": "心稳固地倚靠神。",
+        "en": "A mind steadily trusting God."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "夜间渴慕你",
+        "en": "Yearning in the Night"
+      },
+      "note": {
+        "zh": "等候与寻求。",
+        "en": "Waiting and seeking."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "所产的竟像风",
+        "en": "Only Wind"
+      },
+      "note": {
+        "zh": "人无法自救。",
+        "en": "People cannot save themselves."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "死人要复活",
+        "en": "The Dead Will Live"
+      },
+      "note": {
+        "zh": "从尘埃中醒起歌唱。",
+        "en": "Awake and sing from the dust."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "救恩",
+      "note": {
+        "zh": "原文 yeshuah。",
+        "en": "Hebrew yeshuah."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "坚心",
+      "note": {
+        "zh": "原文 yetser samuk，指稳固的心思。",
+        "en": "Hebrew yetser samuk, a firmly supported mind."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "磐石",
+      "note": {
+        "zh": "原文 tsur olamim，永久的磐石。",
+        "en": "Hebrew tsur olamim, an everlasting rock."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "羡慕",
+      "note": {
+        "zh": "原文 avvah，渴想。",
+        "en": "Hebrew avvah, to long for."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "复活",
+      "note": {
+        "zh": "原文 yichyu，指活过来。",
+        "en": "Hebrew yichyu, will come to life."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "平安不是没有风浪，而是心有锚。在夜里渴慕神的人，白天也能稳住；而那些在尘土里睡着的人，也并没有被遗忘。",
+    "en": "Peace is not the absence of storms but an anchored heart. Those who yearn for God at night stand steady by day, and those asleep in the dust have not been forgotten."
+  }
+}
