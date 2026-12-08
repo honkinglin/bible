@@ -1,0 +1,263 @@
+{
+  "bookId": "job",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 5 章：以利法的劝勉",
+    "en": "Job 5: Eliphaz's Counsel"
+  },
+  "subtitle": {
+    "zh": "神所惩治的人是有福的！所以你不可轻看全能者的管教。",
+    "en": "Blessed indeed is the man whom God corrects; so do not despise the discipline of the Almighty."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "以利法接着说：你且呼求，有谁答应你？忿怒害死愚妄人（1–2）。他曾见愚妄人扎根，忽然咒诅他的住处，他的儿女在城门口被压（3–5）。祸患原不是从土中出来，人生在世必遇患难（6–7）。他自己必仰望神，神行大事不可测度，将卑微的安置在高处，破坏狡猾人的计谋，拯救穷乏人（8–16）。神所惩治的人是有福的，不可轻看全能者的管教；他打破又缠裹，击伤又医治（17–18）。你六次遭难他必救你，七次灾祸也无法害你；在饥荒与战争中救你；你必寿高年迈才归坟墓（19–26）。这理已考察，本是如此，你须要听，要知道是与自己有益（27）。",
+    "en": "Eliphaz continues: call out, who will answer? Anger kills the fool (1–2). He has seen a fool take root and suddenly cursed his dwelling; his children are crushed at the gate (3–5). Affliction does not come from the dust; man is born to trouble as sparks fly upward (6–7). As for himself, he would seek God, who does great and unsearchable things, lifts the lowly, frustrates the crafty and saves the needy (8–16). Blessed is the man whom God corrects; do not despise the Almighty's discipline; he wounds and binds up, strikes and heals (17–18). He will deliver you from six troubles and in seven no evil will touch you; in famine and war he will redeem you; you will come to the grave in ripe age (19–26). We have examined this and it is true; hear it and know it for your good (27)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "4–5 节为什么令人难受？",
+        "en": "Why are verses 4–5 hard to hear?"
+      },
+      "answer": {
+        "zh": "以利法说愚妄人的「儿女」在城门口被压，无人搭救。此时约伯刚刚失去了十个儿女，这句话即使并非有意，也像是暗示他们的死与父亲的愚妄有关。读者可以看到：未考虑对方处境的「一般真理」，可能成为沉重的伤害。",
+        "en": "Eliphaz says the fool's children are crushed at the gate with no one to rescue them. Job has just lost ten children, and even if unintended, the remark seems to imply their deaths relate to a father's folly. A 'general truth' spoken without regard for the hearer's situation can deal heavy harm."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「人生在世必遇患难」是什么意思？",
+        "en": "What does 'man is born to trouble' mean?"
+      },
+      "answer": {
+        "zh": "6–7 节说祸患不是从土里出来，人生来就遇患难，如火星飞腾。这是对人类处境的一个朴素观察，也是全书的一个共识。但他接下来的建议（8 节）是「仰望神」。这段话在单独看时有相当的智慧；问题在于他后来把这种一般观察转为对约伯个人处境的具体解释。",
+        "en": "Verses 6–7 say trouble does not spring from the ground but man is born to it as sparks fly upward. It is a plain observation about the human condition and a shared view in the book. His next advice (v. 8) is to seek God. Taken alone it has wisdom; the problem is that he applies this general observation to Job's particular situation."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神的「管教」怎么读？",
+        "en": "How to read God's 'discipline'?"
+      },
+      "answer": {
+        "zh": "17–18 节说神所惩治的人是有福的，因他「打破，又缠裹；击伤，用手医治」。这与箴言 3:11–12 的教训相近（凭记忆，需核对）。这句话本身在圣经中有位置，但被用在约伯身上，是要他承认自己有过犯。全书的发展会表明：约伯的苦难并不是对他某个罪的管教。读者要区分：苦难有时是管教，但不一定是。",
+        "en": "Verses 17–18 say blessed is the one God corrects, for he wounds and binds up. This is close to Proverbs 3:11–12 (from memory; to be checked). The line has a place in Scripture, but applied to Job it urges him to admit fault. The book's development shows Job's suffering is not discipline for some sin. Readers must distinguish: suffering is sometimes discipline but not always."
+      },
+      "relatedVerses": [
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "19–26 节的应许是真的吗？",
+        "en": "Are the promises in verses 19–26 true?"
+      },
+      "answer": {
+        "zh": "以利法承诺：必救你脱离灾祸，你必寿高年迈，后裔如青草。这些话在某种程度上听起来像约伯最后的结局（42 章），但它们是建立在「你若悔改」的前提上。整本圣经（包括箴言）有关于义人蒙福的一般规律，但也承认有例外。约伯记就是对这种简化的挑战。",
+        "en": "Eliphaz promises rescue from calamity, ripe old age and descendants like grass. They somewhat resemble Job's ending (ch. 42) but rest on the premise 'if you repent'. The Bible, including Proverbs, has general patterns of blessing for the righteous but also acknowledges exceptions. Job challenges such simplification."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这段话里有哪些真话？",
+        "en": "What truths are in this speech?"
+      },
+      "answer": {
+        "zh": "9–16 节关于神的描述（行大事、安置卑微、拯救穷乏、破坏狡猾）与旧约许多地方一致。13 节的「他叫有智慧的中了自己的诡计」后来被保罗引用（哥林多前书 3:19，凭记忆，需核对）。所以这段话中有真理，但被用来诊断约伯的处境，就不再合适。读圣经中朋友的话，需要既分辨内容，也分辨用法。",
+        "en": "Verses 9–16 about God (great deeds, raising the lowly, saving the needy, frustrating the crafty) match many places in the Old Testament. Verse 13, he catches the wise in their craftiness, is later quoted by Paul (1 Corinthians 3:19; from memory; to be checked). So the speech holds truth, but used to diagnose Job's situation it no longer fits. Reading the friends requires discerning both content and use."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "儿女被压",
+        "en": "Children Crushed"
+      },
+      "note": {
+        "zh": "对约伯的沉重一击。",
+        "en": "A heavy blow to Job."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "人生来遇患难",
+        "en": "Born to Trouble"
+      },
+      "note": {
+        "zh": "如火星飞腾。",
+        "en": "As sparks fly upward."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        18
+      ],
+      "title": {
+        "zh": "神的管教",
+        "en": "God's Discipline"
+      },
+      "note": {
+        "zh": "打破又缠裹。",
+        "en": "He wounds and binds up."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "悔改后的应许",
+        "en": "Promises After Repentance"
+      },
+      "note": {
+        "zh": "简化的报应观。",
+        "en": "A simplified retribution view."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "诸圣者",
+      "note": {
+        "zh": "指天上的存在。",
+        "en": "Heavenly beings."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "火星",
+      "note": {
+        "zh": "原文 benei reshef，「火焰之子」。",
+        "en": "Hebrew benei reshef, 'sons of flame'."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "诡计",
+      "note": {
+        "zh": "原文 'ormah。",
+        "en": "Hebrew 'ormah."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "管教",
+      "note": {
+        "zh": "原文 musar。",
+        "en": "Hebrew musar."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "六次……七次",
+      "note": {
+        "zh": "数字递进的修辞。",
+        "en": "A rhetorical numeric progression."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "真话若不看对象，就可能变成伤害。智慧是知道什么话在什么时候、对什么人说。",
+    "en": "Truth without regard for the hearer can become harm. Wisdom is knowing what to say, when, and to whom."
+  }
+}

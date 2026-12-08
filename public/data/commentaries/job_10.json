@@ -1,0 +1,252 @@
+{
+  "bookId": "job",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 10 章：约伯向神的呼求",
+    "en": "Job 10: Job's Plea to God"
+  },
+  "subtitle": {
+    "zh": "你将生命和慈爱赐给我；你也眷顾保全我的心灵。",
+    "en": "You have granted me life and loving devotion, and Your care has preserved my spirit."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "约伯说：我厌烦我的性命，要由着自己述说哀情（1）。他对神说：不要定我有罪，要指示我你为何与我争辩（2）。你手所造的，你又欺压、藐视？你的眼岂是肉眼？你的日子岂像人的日子，你竟追问我的罪孽？其实你知道我没有罪恶（3–7）。你的手创造了我，造就我如抟泥；你倒出我如奶，使我凝结如奶饼，用皮和肉为衣给我穿上，将生命和慈爱赐给我（8–12）。然而你心里藏着这些事：我若犯罪，你就察看我；我若为义，也不敢抬头（13–15）。你又为何使我出母胎？不如当时气绝（18–19）。求你停手，使我在往那不得返回之地以先稍得畅快；那地幽暗，死荫混沌（20–22）。",
+    "en": "Job says: I loathe my life, so I will give free utterance to my complaint (1). To God: do not condemn me; tell me why you contend with me (2). Is it good to oppress, to despise the work of your hands? Do you have eyes of flesh? Are your days like a man's that you inquire into my guilt, although you know I am not guilty (3–7)? Your hands shaped me like clay; you poured me out like milk and curdled me like cheese, clothed me with skin and flesh, granted me life and loving devotion (8–12). Yet you hid these things in your heart: if I sin you watch me; if I am righteous I cannot lift my head (13–15). Why did you bring me out of the womb? Would I had died (18–19). Withdraw, that I may find a little cheer before I go to the land of no return, a land of gloom and deep shadow (20–22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约伯为什么要求神「指示我」？",
+        "en": "Why does Job ask God to 'show me'?"
+      },
+      "answer": {
+        "zh": "2 节「要指示我，你为何与我争辩」，约伯要求神说明理由。这是全书的主要要求：不是要神拯救，而是要神解释。结局神回应了，但不是用他期望的方式（38 章起）。读者可以看到：很多受苦者的核心问题不是「请消除痛苦」，而是「请告诉我为什么」。",
+        "en": "Verse 2, show me why you contend with me, asks God to give reasons. It is the book's main demand: not rescue but explanation. God answers at the end but not as expected (from ch. 38). For many sufferers the core question is not 'remove the pain' but 'tell me why'."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "8–12 节的创造描绘有什么意义？",
+        "en": "What is the significance of the creation imagery in vv. 8–12?"
+      },
+      "answer": {
+        "zh": "约伯描绘神如何形成他：像陶匠抟泥，像奶凝成饼，披上皮肉，联络骨筋。这些是对生命形成的诗意描述，与诗篇 139 相近（凭记忆，需核对）。他用此来问：既然你如此用心造我，为何又毁灭我？12 节「你将生命和慈爱赐给我」是对神恩惠的肯定，说明他的控诉里仍有信靠。",
+        "en": "Job describes how God formed him: like a potter with clay, milk curdled into cheese, clothed with skin and flesh, knit with bones and sinews. It is a poetic description of formation, close to Psalm 139 (from memory; to be checked). He uses it to ask why God would destroy what he carefully made. Verse 12, you granted me life and loving devotion, affirms God's grace, showing trust within the complaint."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「你的眼岂是肉眼？」是什么意思？",
+        "en": "What does 'Do you have eyes of flesh?' mean?"
+      },
+      "answer": {
+        "zh": "4–6 节约伯问神是否像人那样看事情，需要追问、寻察。他的意思是：全知的神理应知道我没有罪，为何还要像人一样查问？这是一种反讽，也显示他对神的认知：神不是需要调查的审判官。",
+        "en": "In verses 4–6 Job asks whether God sees as humans do, needing to inquire and search. His point: an all-knowing God should know I am innocent, so why investigate like a man? It is irony and also shows his view that God is not a judge needing inquiry."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "13 节「早已藏在你心里」是什么意思？",
+        "en": "What does 'hidden in your heart' in v. 13 mean?"
+      },
+      "answer": {
+        "zh": "13 节约伯怀疑神一直暗藏着对他不利的计划。这是痛苦中的怀疑，不是神学的陈述。后来神的回应显示，神的心意并非如他所猜测的那样（42 章）。读者要注意：约伯对神的描述有些是在痛苦中的推测。",
+        "en": "In verse 13 Job suspects God has hidden plans against him. It is doubt in pain, not theological statement. God's later response shows his purposes are not as Job guessed (ch. 42). Some of Job's descriptions of God are guesses made in pain."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "21–22 节的「死荫之地」是什么？",
+        "en": "What is the 'land of deep shadow' in vv. 21–22?"
+      },
+      "answer": {
+        "zh": "约伯用阴间的意象：不得返回之地，幽暗、死荫混沌。这是旧约对死后状态的朴素想象，没有明确的盼望。后来约伯在 14 章和 19 章会有更多表达（凭记忆，需核对）。",
+        "en": "Job uses Sheol imagery: a land of no return, gloom and chaos. It is the Old Testament's plain imagining of the state after death, without clear hope. Job says more in chapters 14 and 19 (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        20,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "指示我为何争辩",
+        "en": "Tell Me Why"
+      },
+      "note": {
+        "zh": "要的是解释。",
+        "en": "He asks for explanation."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "造就我如抟泥",
+        "en": "Shaped Like Clay"
+      },
+      "note": {
+        "zh": "创造的诗意。",
+        "en": "Poetry of creation."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "生命和慈爱",
+        "en": "Life and Loving Devotion"
+      },
+      "note": {
+        "zh": "控诉里仍有信靠。",
+        "en": "Trust within complaint."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19
+      ],
+      "title": {
+        "zh": "不如当时气绝",
+        "en": "Would I Had Died"
+      },
+      "note": {
+        "zh": "痛苦的极处。",
+        "en": "The depth of pain."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "争辩",
+      "note": {
+        "zh": "原文 rib。",
+        "en": "Hebrew rib."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "肉眼",
+      "note": {
+        "zh": "指人的有限视野。",
+        "en": "A human's limited sight."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "抟泥",
+      "note": {
+        "zh": "陶匠的意象。",
+        "en": "A potter's image."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "慈爱",
+      "note": {
+        "zh": "原文 chesed。",
+        "en": "Hebrew chesed."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "死荫",
+      "note": {
+        "zh": "原文 tsalmavet。",
+        "en": "Hebrew tsalmavet."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "即使在控诉中，约伯仍承认生命与慈爱来自神。诚实的抱怨与信靠可以同时存在。",
+    "en": "Even in complaint Job acknowledges that life and loving devotion come from God. Honest complaint and trust can coexist."
+  }
+}

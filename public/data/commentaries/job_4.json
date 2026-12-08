@@ -1,0 +1,259 @@
+{
+  "bookId": "job",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 4 章：以利法的第一次发言",
+    "en": "Job 4: Eliphaz's First Speech"
+  },
+  "subtitle": {
+    "zh": "请你追想：无辜的人有谁灭亡？正直的人在何处剪除？",
+    "en": "Consider now, I plead: Who, being innocent, has ever perished? Or where have the upright been destroyed?"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "提幔人以利法开口，先说：人若想与你说话，你就厌烦吗？但谁能忍住不说（1–2）。他提醒约伯素来教导许多人，坚固软弱的手，如今祸患临到，自己却惊惶（3–5）。他问：你的倚靠不是在你敬畏神吗？你的盼望不是在你行事纯正吗？无辜的人有谁灭亡？（6–7）。他说耕罪孽、种毒害的，必照样收割（8–11）。他述说夜间的异象：有灵从面前经过，声音说：必死的人岂能比神公义吗？人岂能比造他的主洁净吗？（12–17）。主不信靠他的臣仆，指使者为愚昧，何况住在土房的人呢（18–21）。",
+    "en": "Eliphaz the Temanite begins gently: if one ventures a word, will you be impatient? Who can keep from speaking (1–2)? He reminds Job he has instructed many and strengthened weak hands, but now trouble comes and he is dismayed (3–5). He asks: is not your fear of God your confidence, the integrity of your ways your hope? Who being innocent has perished (6–7)? He says those who plow evil and sow trouble reap it (8–11). He recounts a night vision: a spirit passes before him and a voice says: can a mortal be more righteous than God, a man purer than his Maker (12–17)? God puts no trust in his servants and charges his angels with error, how much more those in houses of clay (18–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以利法的论点是什么？",
+        "en": "What is Eliphaz's argument?"
+      },
+      "answer": {
+        "zh": "7–8 节是核心：无辜的人不会灭亡，耕罪孽的必收割罪孽。这是一种「报应神学」：苦难是罪的结果。他没有直接指控约伯，但暗示了这个方向。这与全书的结局形成对比：神后来说三个朋友没有像约伯那样说关于神的正确话（42:7）。读者在读朋友的话时，要意识到其中有些话听起来合理，但并不能当作全书对神的看法。",
+        "en": "Verses 7–8 are the core: the innocent do not perish and those who plow iniquity reap it. It is retribution theology: suffering results from sin. He does not accuse Job outright but implies it. This contrasts with the book's end, where God says the three friends did not speak rightly of him as Job did (42:7). Readers should recognize that the friends' words sound reasonable but cannot be taken as the book's own view of God."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "以利法的态度有什么值得注意之处？",
+        "en": "What is notable about Eliphaz's tone?"
+      },
+      "answer": {
+        "zh": "2–5 节他语气温和，先肯定约伯过去曾帮助许多人。但 5 节转为「现在祸患临到你，你就昏迷」，实际上是在说：你过去教人，现在自己却不能做到。这样的话对受苦的人来说，像是在指出他的软弱。读者可以看到：礼貌的开场也可能带着评判。",
+        "en": "In verses 2–5 his tone is gentle, first affirming Job's past help to many. But verse 5, now trouble comes to you and you are dismayed, in effect says you taught others yet cannot do it yourself. To a sufferer this feels like pointing out his weakness. A courteous opening can carry judgment."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "夜间的异象是什么？",
+        "en": "What is the night vision?"
+      },
+      "answer": {
+        "zh": "12–16 节他描述恐惧、战兢，有灵经过，毫毛直立，有影像，然后一个声音。17 节的话是：必死的人岂能比神公义？在文学上，这样的神秘经验增加了话语的权威。但这是以利法自己的述说，没有被叙述者确认。读者宜保持谨慎：不要因为有「异象」，就把这段话当作神的直接教导。",
+        "en": "Verses 12–16 describe dread and trembling, a spirit passing, hair standing on end, a form, then a voice. The words of verse 17: can a mortal be more righteous than God? Literarily such a mystical experience adds authority, but it is Eliphaz's own report, unconfirmed by the narrator. Readers should be cautious not to take it as God's direct teaching just because it comes as a vision."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "18–19 节在说什么？",
+        "en": "What are verses 18–19 saying?"
+      },
+      "answer": {
+        "zh": "18–19 节说神连他的臣仆（天使）也不全然信靠，指他们为愚昧，何况住在土房、根基在尘土里的人。这是在强调人的有限与不洁。这些话在一般意义上有真理成分（人不能自称比神公义），但被以利法用来暗示约伯可能有隐藏的罪。同一段话的用法，决定了它是帮助还是伤害。",
+        "en": "Verses 18–19 say God does not fully trust his servants (angels) and charges them with error, how much more those in houses of clay with foundations in dust. It stresses human limitation and impurity. In general such words hold truth (one cannot claim to be more righteous than God), but Eliphaz uses them to imply Job may have hidden sin. How a passage is used decides whether it helps or hurts."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这一章对「安慰」有什么提醒？",
+        "en": "What does this chapter teach about comforting?"
+      },
+      "answer": {
+        "zh": "以利法在 6–7 节要约伯回想自己的敬畏与纯正，这本是安慰的话，但紧接着说「无辜的人有谁灭亡」，就把安慰变成了盘问。这提醒我们：对受苦的人，与其寻找「原因」，不如先陪伴；对「为什么」的回答，常常伤人大于帮助。",
+        "en": "In verses 6–7 Eliphaz asks Job to recall his fear of God and integrity, which could comfort, but immediately says 'who being innocent has perished', turning comfort into cross-examination. It reminds us: with the suffering, rather than seeking a cause, first be present; answers to 'why' often hurt more than help."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "无辜的人有谁灭亡？",
+        "en": "Who Being Innocent Has Perished?"
+      },
+      "note": {
+        "zh": "报应神学的核心。",
+        "en": "The core of retribution theology."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "你素来教导人",
+        "en": "You Have Instructed Many"
+      },
+      "note": {
+        "zh": "温和中的评判。",
+        "en": "Judgment within courtesy."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "夜间的异象",
+        "en": "The Night Vision"
+      },
+      "note": {
+        "zh": "神秘经验作为权威。",
+        "en": "Mystical experience as authority."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "人岂能比神公义？",
+        "en": "Can a Mortal Be More Righteous?"
+      },
+      "note": {
+        "zh": "一个正确却被误用的问题。",
+        "en": "A true question misused."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 6,
+      "word": "倚靠",
+      "note": {
+        "zh": "原文 kislah。",
+        "en": "Hebrew kislah."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "耕",
+      "note": {
+        "zh": "原文 charash。",
+        "en": "Hebrew charash."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "灵",
+      "note": {
+        "zh": "原文 ruach。",
+        "en": "Hebrew ruach."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "公义",
+      "note": {
+        "zh": "原文 tsadaq。",
+        "en": "Hebrew tsadaq."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "土房",
+      "note": {
+        "zh": "指人的身体。",
+        "en": "Refers to the human body."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "同样一句话，可以在受苦者耳中成为安慰，也可以成为指控。说话前先想：它在对方听来是什么。",
+    "en": "The same sentence can be comfort or accusation in a sufferer's ear. Before speaking, consider how it will sound to them."
+  }
+}

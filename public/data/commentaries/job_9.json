@@ -1,0 +1,250 @@
+{
+  "bookId": "job",
+  "chapter": 9,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 9 章：没有中保",
+    "en": "Job 9: No Mediator"
+  },
+  "subtitle": {
+    "zh": "我们中间没有听讼的人可以向我们两造按手。",
+    "en": "Nor is there a mediator between us, to lay his hand upon us both."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "约伯说：我真知道是这样，但人在神面前怎能成为义呢？（1–2）。若愿与他争辩，千中之一也不能回答（3）。神把山翻倒，使地震动，吩咐日头不出来，独自铺张苍天，造北斗、参星、昴星，行大事不可测度（4–10）。他从我旁边经过，我却不看见；他夺取，谁能阻挡？（11–12）。我怎敢回答他？我虽有义，也只能向审判我的恳求（14–16）。他用暴风折断我，无故加增我的损伤（17–18）。我虽完全，我的口要定我有罪；完全人和恶人他都灭绝（20–22）。世界交在恶人手中（24）。我若用雪水洗身，你还要扔我在坑里（30–31）。他本不像我是人；我们中间没有听讼的人可以按手（32–33）。愿他把杖离开我，我就说话，不惧怕他（34–35）。",
+    "en": "Job says: I know this is true, but how can a man be righteous before God (1–2)? If one wished to contend with him, he could not answer once in a thousand (3). God moves mountains, shakes the earth, commands the sun not to rise, stretches out the heavens alone, makes the Bear, Orion and the Pleiades, and does wonders beyond understanding (4–10). He passes by me and I do not see him; if he snatches, who can stop him (11–12)? How can I answer him? Even if righteous I could only plead with my judge (14–16). He crushes me with a tempest and multiplies my wounds without cause (17–18). Though I am blameless my own mouth would condemn me; he destroys both blameless and wicked (20–22). The earth is given into the hand of the wicked (24). If I wash with snow, you would plunge me into a pit (30–31). He is not a man like me; there is no mediator between us to lay his hand on us both (32–33). Let him remove his rod, and I would speak without fear (34–35)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「人在神面前怎能成为义」是什么意思？",
+        "en": "What does 'how can a man be righteous before God' mean?"
+      },
+      "answer": {
+        "zh": "2 节约伯重复了以利法的问题（4:17），但意思不同。以利法用它来暗示约伯必有罪，约伯则用它来说：在全能者面前，人无法在法庭上赢得官司。这里的「义」是法庭意义上的：胜诉。他的困境是：神太大，无法与他对质。",
+        "en": "Verse 2 repeats Eliphaz's question (4:17) with a different sense. Eliphaz used it to imply Job must be guilty; Job uses it to say that before the Almighty one cannot win in court. 'Righteous' is forensic: to be vindicated. His dilemma is that God is too great to confront."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "5–10 节对神的描述是赞美还是控诉？",
+        "en": "Is the description of God in vv. 5–10 praise or accusation?"
+      },
+      "answer": {
+        "zh": "这些经文本身像是对创造主的赞美诗（可对照诗篇 104，凭记忆，需核对），但约伯是用它们来说明神的能力使他无力辩论。同样的内容，在敬拜者口中是赞美，在受苦者口中成为压迫的象征。读者可以体会：神的大能既是安慰，也可能令受苦的人觉得无助。",
+        "en": "These verses sound like a hymn to the Creator (compare Psalm 104; from memory; to be checked), yet Job uses them to show God's power leaves him unable to argue. The same content is praise on a worshiper's lips and a sign of oppression on a sufferer's. God's power can comfort or leave the suffering feeling helpless."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「拉哈伯」是什么？",
+        "en": "What is 'Rahab'?"
+      },
+      "answer": {
+        "zh": "13 节的「拉哈伯」是古代近东神话里的海中混沌怪兽，在旧约中也用来象征被神制伏的混沌力量（凭记忆，需核对）。约伯说连这样的助手也在神面前屈身，何况他。注意：这是诗歌中的神话意象，不是说圣经承认这些神话中的神。",
+        "en": "'Rahab' in verse 13 is a chaos sea monster of ancient Near Eastern myth, used in the Old Testament as a symbol of chaotic forces subdued by God (from memory; to be checked). Job says even such helpers bow before God, how much more he. It is mythic imagery in poetry, not Scripture endorsing those myths."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "22–24 节怎么读？",
+        "en": "How to read verses 22–24?"
+      },
+      "answer": {
+        "zh": "22 节约伯说「完全人和恶人，他都灭绝」，24 节说世界交在恶人手中。这是他在痛苦中的观察，并不是全书的结论。后来神并不同意这个说法，但也没有因此责备他。读者要区分：约伯的话并不都是正确的神学，但他的诚实被神接纳（42:7）。",
+        "en": "In verse 22 Job says God destroys both blameless and wicked, and in verse 24 the earth is given to the wicked. It is his observation in pain, not the book's conclusion. God later does not agree but does not rebuke him for it. Job's words are not all correct theology, yet his honesty is accepted (42:7)."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "33 节「中保」是谁？",
+        "en": "Who is the 'mediator' in verse 33?"
+      },
+      "answer": {
+        "zh": "33 节约伯渴望一个能向神与自己两造按手的仲裁者。他说「没有」，是在表达无助。基督教传统常把这与基督作为人神中保联系起来（提摩太前书 2:5），但约伯本人并不知道这点。这是读者可以做的神学联想，不是经文的原意。",
+        "en": "In verse 33 Job longs for an arbiter who could lay a hand on both parties and says there is none, expressing helplessness. Christian tradition often connects this with Christ as mediator between God and men (1 Timothy 2:5), but Job himself does not know this. It is a theological association readers may make, not the text's original sense."
+      },
+      "relatedVerses": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "人怎能成为义？",
+        "en": "How Can a Man Be Righteous?"
+      },
+      "note": {
+        "zh": "法庭的困境。",
+        "en": "A courtroom dilemma."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "独自铺张苍天",
+        "en": "Stretching Out the Heavens"
+      },
+      "note": {
+        "zh": "大能的描述。",
+        "en": "A description of power."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22,
+        23,
+        24
+      ],
+      "title": {
+        "zh": "善恶无分",
+        "en": "No Difference"
+      },
+      "note": {
+        "zh": "痛苦中的观察。",
+        "en": "An observation in pain."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        33
+      ],
+      "title": {
+        "zh": "没有中保",
+        "en": "No Mediator"
+      },
+      "note": {
+        "zh": "渴望仲裁者。",
+        "en": "Longing for an arbiter."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "成为义",
+      "note": {
+        "zh": "原文 yitsdaq，法庭意义的「得直」。",
+        "en": "Hebrew yitsdaq, forensic 'be in the right'."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "北斗",
+      "note": {
+        "zh": "原文 'ash，星座（凭记忆，需核对）。",
+        "en": "Hebrew 'ash, a constellation (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "拉哈伯",
+      "note": {
+        "zh": "混沌海怪。",
+        "en": "A chaos sea monster."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "听讼的人",
+      "note": {
+        "zh": "原文 mokiach，仲裁者。",
+        "en": "Hebrew mokiach, an arbiter."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "杖",
+      "note": {
+        "zh": "惩罚的象征。",
+        "en": "A symbol of punishment."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的大能既是安慰也可能令人觉得无助。在苦难中，人常渴望一个能理解双方的中保。",
+    "en": "God's power can comfort or leave one helpless. In suffering people often long for a mediator who understands both sides."
+  }
+}

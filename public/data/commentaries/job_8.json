@@ -1,0 +1,250 @@
+{
+  "bookId": "job",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 8 章：比勒达的第一次发言",
+    "en": "Job 8: Bildad's First Speech"
+  },
+  "subtitle": {
+    "zh": "神岂能偏离公平？全能者岂能偏离公义？",
+    "en": "Does God pervert justice? Does the Almighty pervert what is right?"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "书亚人比勒达回答：这些话你要说到几时？口中的言语如狂风（1–2）。神岂能偏离公平？或者你的儿女得罪了他，他使他们受报应（3–4）。你若殷勤寻求神，若清洁正直，他必为你起来，你起初虽微小，终久必甚发达（5–7）。请你考问前代，追念列祖所查究的（8–10）。蒲草没有泥岂能发长？凡忘记神的人，景况也是这样，他所倚靠的是蜘蛛网（11–15）。他又以植物的繁茂和被拔出为喻（16–19）。神必不丢弃完全人，也不扶助邪恶人；他还要以喜笑充满你的口（20–22）。",
+    "en": "Bildad the Shuhite answers: how long will you say these things, your words a great wind (1–2)? Does God pervert justice? Perhaps your children sinned against him and he gave them over to their transgression (3–4). If you seek God earnestly and are pure and upright, he will rouse himself for you; your beginning was small but your latter days will flourish (5–7). Inquire of former generations and consider what their fathers found (8–10). Can papyrus grow without a marsh? So are the paths of all who forget God; his confidence is a spider's web (11–15). He then uses the image of a plant flourishing and being uprooted (16–19). God will not reject a blameless man nor uphold evildoers; he will fill your mouth with laughter (20–22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "4 节为什么如此伤人？",
+        "en": "Why is verse 4 so hurtful?"
+      },
+      "answer": {
+        "zh": "比勒达说「或者你的儿女得罪了他，他使他们受报应」。此时约伯刚丧失十个儿女，这句话暗示他们的死是因自己的罪。这也与 1 章约伯为儿女献祭的情形相对：他一向担心他们有过犯，但这并不能推出他们应得此结局。读者宜对此有清醒的认识：这是朋友的话，并不是神的话。",
+        "en": "Bildad says perhaps your children sinned against him and he gave them over to their transgression. Job has just lost ten children, and this implies their deaths were due to sin. It contrasts with chapter 1 where Job offered sacrifices for them out of worry about possible sin, which does not mean they deserved such an end. Readers should recognize these are the friend's words, not God's."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "比勒达的神学是什么？",
+        "en": "What is Bildad's theology?"
+      },
+      "answer": {
+        "zh": "3 节「神岂能偏离公平」是核心：神是公义的，所以义人蒙福、恶人受罚。这在一般意义上是圣经的教导，但他把它变成了一个公式，并反推：你受苦，所以你必有罪。约伯记后文会表明，这个公式过于简化。",
+        "en": "Verse 3, does God pervert justice?, is the core: God is just, so the righteous are blessed and the wicked punished. In general this is biblical teaching, but he turns it into a formula and reasons backward: you suffer, so you must have sinned. The rest of the book shows the formula is too simple."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「考问前代」是什么意思？",
+        "en": "What does 'inquire of former generations' mean?"
+      },
+      "answer": {
+        "zh": "8–10 节比勒达诉诸传统：祖先的智慧。这在古代近东是常见的权威来源。传统有价值，但约伯的经历正是对传统过于简单的挑战。读者可以看到：诉诸传统本身并不能判定一个说法对不对。",
+        "en": "Verses 8–10: Bildad appeals to tradition, the wisdom of ancestors, a common source of authority in the ancient Near East. Tradition has value, but Job's experience challenges its oversimplifications. Appeal to tradition does not by itself settle whether a claim is right."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "蒲草与蜘蛛网的比喻？",
+        "en": "What of the papyrus and spider's web?"
+      },
+      "answer": {
+        "zh": "11–15 节蒲草离了水就枯槁，不虔敬人的倚靠像蜘蛛网。这些意象说明：没有根基的信靠不能持久。对一般人这是真理，但对约伯则是不当的指控，因为约伯并没有忘记神。",
+        "en": "In verses 11–15 papyrus withers without water, and the godless man's confidence is like a spider's web. The images say trust without foundation cannot last. True in general, but an unjust charge against Job, who has not forgotten God."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "20–22 节的应许怎么看？",
+        "en": "How to view the promises of verses 20–22?"
+      },
+      "answer": {
+        "zh": "20 节「神必不丢弃完全人」，21 节「他还要以喜笑充满你的口」。这些话在全书结局中似乎应验（42 章），但不是以比勒达所说的方式：约伯没有悔改任何罪，却被恢复。比勒达说对了一部分结局，却错在原因。",
+        "en": "Verse 20, God will not reject a blameless man, and verse 21, he will fill your mouth with laughter. These seem fulfilled in the ending (ch. 42), but not as Bildad meant: Job repented of no sin yet was restored. Bildad was partly right about the end but wrong about the reason."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "神岂能偏离公平？",
+        "en": "Does God Pervert Justice?"
+      },
+      "note": {
+        "zh": "公式的出发点。",
+        "en": "The formula's starting point."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "你的儿女得罪了他",
+        "en": "Your Children Sinned"
+      },
+      "note": {
+        "zh": "最伤人的一句。",
+        "en": "The most hurtful line."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "蒲草与蜘蛛网",
+        "en": "Papyrus and Spider's Web"
+      },
+      "note": {
+        "zh": "无根基的倚靠。",
+        "en": "Rootless trust."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20
+      ],
+      "title": {
+        "zh": "神必不丢弃完全人",
+        "en": "God Will Not Reject the Blameless"
+      },
+      "note": {
+        "zh": "结局的预告。",
+        "en": "A preview of the ending."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "狂风",
+      "note": {
+        "zh": "原文 ruach kabbir。",
+        "en": "Hebrew ruach kabbir."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "公平",
+      "note": {
+        "zh": "原文 mishpat。",
+        "en": "Hebrew mishpat."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "蒲草",
+      "note": {
+        "zh": "原文 gome。",
+        "en": "Hebrew gome."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "蜘蛛网",
+      "note": {
+        "zh": "形容脆弱的倚靠。",
+        "en": "Describes fragile reliance."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "完全人",
+      "note": {
+        "zh": "原文 tam。",
+        "en": "Hebrew tam."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "以神的公义为出发点是对的，但不可把它变成公式，去断定他人的苦难因何而来。",
+    "en": "Starting from God's justice is right, but it must not become a formula to decide why another suffers."
+  }
+}
