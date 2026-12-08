@@ -1,0 +1,259 @@
+{
+  "bookId": "james",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "雅各书 第 4 章：与神亲近",
+    "en": "James 4: Draw Near to God"
+  },
+  "subtitle": {
+    "zh": "你们亲近 神， 神就必亲近你们",
+    "en": "Draw near to God, and He will draw near to you."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "雅各问：你们中间的争战斗殴是从哪里来的？不是从私欲来的吗？你们贪恋，杀害嫉妒，却不求，或妄求（1–3）。与世俗为友就是与神为敌（4–5）。神阻挡骄傲的，赐恩给谦卑的；要顺服神，抵挡魔鬼，亲近神，神就亲近你们，洁净手与心，在主面前自卑（6–10）。不可彼此批评论断（11–12）。那些说「今天明天我们要往某城做买卖」的人，不知道明天如何，生命如云雾，应当说「主若愿意」（13–16）。人若知道行善却不去行，这就是他的罪（17）。",
+    "en": "James asks: where do fights come from? From your desires; you covet and murder and quarrel, yet do not ask, or ask wrongly (1–3). Friendship with the world is enmity with God (4–5). God opposes the proud, gives grace to the humble; submit to God, resist the devil, draw near to God, cleanse hands and hearts, humble yourselves (6–10). Do not speak against one another (11–12). Those who say 'today or tomorrow we will go to such a town and make a profit' do not know tomorrow; life is a mist, so say 'if the Lord wills' (13–16). Whoever knows the right thing to do and fails to do it, sins (17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1–3 节的争斗是什么？",
+        "en": "What are the fights of vv. 1–3?"
+      },
+      "answer": {
+        "zh": "雅各说教会内的纷争来自私欲和贪恋。「杀害」可能是夸张，指心中的敌意。这是对群体冲突的诊断：根源在内心而不仅是外部的情况。",
+        "en": "James says church quarrels spring from desires and coveting; 'murder' may be hyperbole for inner hostility: a diagnosis of conflict rooted in the heart, not just circumstances."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "4 节「淫乱的人」是什么意思？",
+        "en": "What does 'adulteresses' (v. 4) mean?"
+      },
+      "answer": {
+        "zh": "这是旧约先知常用的比喻：背弃神就像婚姻中的不忠。这里不是在谈性行为，也不是对任何个人的性论断。读者不应借此羞辱他人。",
+        "en": "A common prophetic image: abandoning God is like marital unfaithfulness. It is not about sexual behavior nor a verdict on anyone's sexuality, and must not shame others."
+      },
+      "relatedVerses": [
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "7–10 节的几个命令怎么理解？",
+        "en": "How should the commands of vv. 7–10 be understood?"
+      },
+      "answer": {
+        "zh": "顺服神、抵挡魔鬼、亲近神、洁净手与心。「愁苦、哀哭」（9 节）是对悔改的邀请，不是要求人沉浸在悲伤中。对有抑郁或持续悲伤的人，请寻求专业帮助，不要把此节当作要求。",
+        "en": "Submit, resist the devil, draw near, cleanse. 'Grieve and weep' (v. 9) invites repentance, not wallowing in sorrow. Those with depression or ongoing sadness should seek professional help and not take this verse as a demand."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "11–12 节的「不可批评」是什么？",
+        "en": "What is the 'do not speak against' of vv. 11–12?"
+      },
+      "answer": {
+        "zh": "指贬低和论断弟兄的言语。这并不意味着不能指出不义或保护受害者，而是说不应以审判者自居。读者不应借此要求受害者沉默。",
+        "en": "Disparaging and judging speech about fellow believers. It does not forbid naming injustice or protecting victims but forbids assuming the judge's seat. It must not silence victims."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "13–16 节「主若愿意」是什么意思？",
+        "en": "What is 'if the Lord wills' (vv. 13–16)?"
+      },
+      "answer": {
+        "zh": "雅各提醒人：计划是好的，但生命如云雾。这不是反对计划与商业，而是反对狂妄的自信。读者也不必把它理解为不可制定计划。",
+        "en": "James reminds that plans are fine but life is a mist; not opposing planning or business but arrogant self-reliance. Planning need not be avoided."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "争斗的根源",
+        "en": "The Source of Conflict"
+      },
+      "note": {
+        "zh": "私欲、贪恋，求而不得，或妄求。",
+        "en": "Desires, coveting, not asking or asking wrongly."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "神阻挡骄傲的",
+        "en": "God Opposes the Proud"
+      },
+      "note": {
+        "zh": "与世俗为友就是与神为敌；神赐恩给谦卑的。",
+        "en": "Friendship with the world is enmity with God; he gives grace to the humble."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "亲近神",
+        "en": "Draw Near"
+      },
+      "note": {
+        "zh": "顺服、抵挡、亲近、洁净、自卑。",
+        "en": "Submit, resist, draw near, cleanse, humble yourselves."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "不可论断，主若愿意",
+        "en": "Do Not Judge; If the Lord Wills"
+      },
+      "note": {
+        "zh": "生命如云雾，知道行善而不行就是罪。",
+        "en": "Life is a mist; failing to do good you know is sin."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "私欲",
+      "note": {
+        "zh": "内心的欲望。",
+        "en": "Inner passions."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "世俗",
+      "note": {
+        "zh": "与神对立的价值体系。",
+        "en": "A value system opposed to God."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "亲近",
+      "note": {
+        "zh": "主动靠近。",
+        "en": "Move toward."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "云雾",
+      "note": {
+        "zh": "短暂的存在。",
+        "en": "A brief existence."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "知道行善",
+      "note": {
+        "zh": "知而不行。",
+        "en": "Knowing without doing."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "把「主若愿意」当作一个人的谦卑，而不是不能计划。你今天的计划里，有没有可以多一点交托？",
+    "en": "Take 'if the Lord wills' as humility, not a ban on planning. Is there something in today's plans you can commit more fully?"
+  }
+}

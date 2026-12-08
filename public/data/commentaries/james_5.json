@@ -1,0 +1,264 @@
+{
+  "bookId": "james",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "雅各书 第 5 章：忍耐与祷告",
+    "en": "James 5: Patience and Prayer"
+  },
+  "subtitle": {
+    "zh": "所以你们要彼此认罪，互相代求，使你们可以得医治",
+    "en": "confess your sins to each other and pray for each other so that you may be healed."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "雅各警告富足人：你们的财物坏了，金银长锈，亏欠工人的工钱已入万军之主的耳，你们定了义人的罪（1–6）。弟兄们要忍耐，直到主来，如农夫等候出产（7–9）。要以先知和约伯的忍耐为榜样（10–11）。不可起誓，是就说是，不是就说不是（12）。受苦的该祷告，喜乐的该歌颂；有病的请教会的长老来，奉主的名用油抹他，为他祷告（13–15）。要彼此认罪，互相代求，义人祈祷所发的力量大有功效；以利亚是与我们性情一样的人（16–18）。若有失迷真道的，有人使他回转，是救一个灵魂不死（19–20）。",
+    "en": "James warns the rich: your wealth has rotted, your gold corroded, wages kept back cry out to the Lord of hosts, you have condemned the righteous (1–6). Be patient until the Lord's coming, like a farmer awaiting the harvest (7–9). Take prophets and Job as examples of endurance (10–11). Do not swear oaths; let yes be yes and no be no (12). The suffering should pray, the cheerful sing; the sick should call the elders to pray and anoint with oil (13–15). Confess sins and pray for one another; the prayer of a righteous person is powerful; Elijah was a man like us (16–18). Whoever turns a wanderer back saves a soul from death (19–20)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1–6 节是在咒诅富人吗？",
+        "en": "Is vv. 1–6 a curse on the rich?"
+      },
+      "answer": {
+        "zh": "雅各针对的是用不义手段积聚财富、亏欠工人工钱、压迫义人的富人。这不是对所有有钱的人的指控，而是对不公义的指责。读者可以注意：拖欠工资、压榨工人在今天仍然是真实的问题。",
+        "en": "James targets rich people who gain by injustice, withhold wages and oppress the righteous, not everyone wealthy. Wage theft and exploitation of workers remain real problems today."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "7–9 节「主来的日子近了」怎么理解？",
+        "en": "How is 'the coming of the Lord is near' (vv. 7–9) understood?"
+      },
+      "answer": {
+        "zh": "早期教会对主再来有迫切的期待。雅各的重点是忍耐与不彼此埋怨，不是预测日期。读者不应借此推算时间。",
+        "en": "The early church lived with urgent expectation. James's emphasis is patience and not grumbling, not predicting dates, and it must not be used to compute times."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "14–15 节用油抹病人是什么意思？",
+        "en": "What is anointing the sick with oil (vv. 14–15)?"
+      },
+      "answer": {
+        "zh": "教会传统有不同的理解：有人认为是医疗性的、有人认为是象征性的祝福。「出于信心的祈祷要救那病人」不意味着所有病人都会立刻痊愈，也不意味着没有痊愈是因为信心不足或有罪。读者应继续寻求医疗，不放弃就医，也不要责备病人。",
+        "en": "Traditions differ: medicinal or symbolic blessing. 'Prayer of faith will save the sick' does not mean everyone is healed at once nor that lack of healing means weak faith or sin. Keep seeking medical care and never blame the sick."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "16 节「彼此认罪」是什么意思？",
+        "en": "What does 'confess to one another' (v. 16) mean?"
+      },
+      "answer": {
+        "zh": "是在信任的群体里坦诚，使人得医治。这需要安全的环境，不是要人向伤害自己的人认罪，也不是公开羞辱。受害者没有「认罪」的义务去面对施虐者；若你需要，请先寻求可信任的人或专业辅导。",
+        "en": "Honesty in a trusted community so people may be healed. It needs a safe setting; it does not mean confessing to those who harmed you or public shaming. Victims have no duty to 'confess' to abusers; seek a trusted person or professional first."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "以利亚的例子为什么与「我们一样」？",
+        "en": "Why is Elijah 'a man like us'?"
+      },
+      "answer": {
+        "zh": "雅各强调以利亚不是超人，而是与我们一样的人。他的祷告有力，是因为他是义人而祈求，不是因为他特别。这是对一般信徒祷告的鼓励。",
+        "en": "James stresses Elijah was no superhuman but a man like us; his prayer had power as a righteous man's, not because he was special: an encouragement for ordinary believers' prayer."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "对富人的警告",
+        "en": "Warning to the Rich"
+      },
+      "note": {
+        "zh": "亏欠工钱，积攒钱财，定了义人的罪。",
+        "en": "Withheld wages, hoarded wealth, condemned the righteous."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "忍耐",
+        "en": "Patience"
+      },
+      "note": {
+        "zh": "如农夫等候，以先知与约伯为榜样。",
+        "en": "Like a farmer, with prophets and Job as examples."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "祷告与医治",
+        "en": "Prayer and Healing"
+      },
+      "note": {
+        "zh": "受苦的祷告，有病的请长老祷告。",
+        "en": "The suffering pray; the sick call the elders to pray."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "彼此认罪、代求",
+        "en": "Confess and Intercede"
+      },
+      "note": {
+        "zh": "义人祈祷大有功效，使失迷的回转。",
+        "en": "The righteous person's prayer is powerful; turning back the wanderer."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "工钱",
+      "note": {
+        "zh": "亏欠工人的钱。",
+        "en": "Wages withheld from workers."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "忍耐",
+      "note": {
+        "zh": "耐心等候。",
+        "en": "Patient waiting."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "起誓",
+      "note": {
+        "zh": "不需要用誓言保证。",
+        "en": "No need for oaths to guarantee."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "抹油",
+      "note": {
+        "zh": "祝福与医治的行动。",
+        "en": "An act of blessing and healing."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "回转",
+      "note": {
+        "zh": "把人带回。",
+        "en": "Brings someone back."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "付出应得的，诚实说话，需要时求助祷告。今天，你对谁有欠的，是否可以现在还清？",
+    "en": "Pay what is due, speak honestly, ask for prayer when needed. Do you owe anyone something you could settle today?"
+  }
+}

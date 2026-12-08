@@ -1,0 +1,267 @@
+{
+  "bookId": "james",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "雅各书 第 1 章：试炼与行道",
+    "en": "James 1: Trials and Doing the Word"
+  },
+  "subtitle": {
+    "zh": "你们各人要快快地听，慢慢地说，慢慢地动怒",
+    "en": "Everyone should be quick to listen, slow to speak, and slow to anger"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "雅各向散住的十二支派问安，劝他们落在百般试炼中要以为大喜乐，因为信心经过试验就生忍耐（1–4）。缺少智慧的，应当向厚赐的神求，只要凭信心，不疑惑（5–8）。卑微的与富足的各当看自己的光景，富足的如草上的花要过去（9–11）。忍受试探的有福，试探不是从神来的，乃是被自己的私欲牵引（12–15）。各样美善的恩赐从上头来（16–18）。要快快地听，慢慢地说，慢慢地动怒，要行道，不要单单听道（19–25）。不勒住舌头的虔诚是虚的，纯洁的虔诚是看顾孤儿寡妇（26–27）。",
+    "en": "James greets the scattered twelve tribes and urges them to count trials all joy, since tested faith produces endurance (1–4). Anyone lacking wisdom should ask the generous God in faith without doubting (5–8). The lowly and the rich should each boast in their condition; the rich will fade like a flower (9–11). Blessed is the one who endures trial; temptation is not from God but from one's own desire (12–15). Every good gift is from above (16–18). Be quick to listen, slow to speak, slow to anger, and be doers of the word, not hearers only (19–25). Religion that does not bridle the tongue is worthless; pure religion is caring for orphans and widows (26–27)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "2 节「以为大喜乐」是要人假装快乐吗？",
+        "en": "Does 'count it all joy' (v. 2) mean pretending happiness?"
+      },
+      "answer": {
+        "zh": "不是。雅各说的是对试炼的看法：经过试验，信心生忍耐。这不是要求人对痛苦感到高兴，更不是对虐待、创伤或失去亲人时的要求。悲痛与哭泣是合宜的；若你正经历巨大的痛苦，请向可信任的人或专业人员求助。",
+        "en": "No. James speaks of how to see trials: tested faith yields endurance. It does not ask anyone to feel happy about pain, still less about abuse, trauma or bereavement. Grief and tears are fitting; if you face great pain, reach out to trusted people or professionals."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "5–8 节「疑惑的人」是不能求吗？",
+        "en": "Can't 'the doubter' (vv. 5–8) ask?"
+      },
+      "answer": {
+        "zh": "这里的「疑惑」指内心摇摆不定、「心怀二意」，不是偶尔的怀疑或心理上的焦虑。读者不应借此认为有疑问、有焦虑或抑郁的人祷告无用。神是「厚赐、也不斥责」的（5 节）。",
+        "en": "The 'doubt' is being divided and double-minded, not occasional questioning or anxiety. It must not suggest that those with doubts, anxiety or depression cannot be heard. God gives generously and does not reproach (v. 5)."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "13–15 节说试探从哪里来？",
+        "en": "Where does temptation come from (vv. 13–15)?"
+      },
+      "answer": {
+        "zh": "雅各说神不试探人，试探是被自己的私欲牵引。这并不是说所有的诱惑都只是个人的问题；它是对「是神让我这样」这类推卸的回应。关于苦难与考验的来源，聖经其他地方有更复杂的讨论。",
+        "en": "James says God does not tempt; temptation arises from one's own desire. It does not mean all temptation is purely personal; it answers shifting blame to God. Elsewhere Scripture discusses the source of suffering and testing more complexly."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「完全之律法」指什么？",
+        "en": "What is the 'law of liberty' (v. 25)?"
+      },
+      "answer": {
+        "zh": "「使人自由的律法」可能指神的话语或爱的律法，强调遵行是自由而不是负担。重点是「行出来」而不是只听。",
+        "en": "The 'perfect law of liberty' likely means God's word or the law of love, stressing obedience as freedom rather than burden. The emphasis is doing, not merely hearing."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "27 节「清洁没有玷污的虔诚」是什么？",
+        "en": "What is 'pure and undefiled religion' (v. 27)?"
+      },
+      "answer": {
+        "zh": "看顾患难中的孤儿寡妇，并保守自己不沾染世俗。信仰的实际表现是对弱势者的关怀。这与旧约先知的呼声一致。",
+        "en": "Caring for orphans and widows in distress and keeping oneself unstained by the world: faith's practical form is care for the vulnerable, consistent with the prophets."
+      },
+      "relatedVerses": [
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "试炼产生忍耐",
+        "en": "Trials Produce Endurance"
+      },
+      "note": {
+        "zh": "信心经过试验，就生忍耐，使人成全。",
+        "en": "Tested faith produces endurance that completes."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "求智慧",
+        "en": "Ask for Wisdom"
+      },
+      "note": {
+        "zh": "向厚赐、不斥责的神求，不要心怀二意。",
+        "en": "Ask the generous God who does not reproach; do not be double-minded."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "试探与恩赐",
+        "en": "Temptation and Gifts"
+      },
+      "note": {
+        "zh": "试探不是从神来，各样美善的恩赐从上头来。",
+        "en": "Temptation is not from God; every good gift is from above."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "行道",
+        "en": "Be Doers"
+      },
+      "note": {
+        "zh": "快快地听，慢慢地说，行道，看顾孤儿寡妇。",
+        "en": "Quick to hear, slow to speak, doing the word, caring for orphans and widows."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "试炼",
+      "note": {
+        "zh": "各样的考验。",
+        "en": "Tests of many kinds."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "成全",
+      "note": {
+        "zh": "成熟完备。",
+        "en": "Mature and whole."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "二意",
+      "note": {
+        "zh": "心里摇摆。",
+        "en": "Divided inwardly."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "改变的影儿",
+      "note": {
+        "zh": "神不变。",
+        "en": "God does not vary."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "虔诚",
+      "note": {
+        "zh": "信仰的实际表现。",
+        "en": "The practical expression of faith."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在试炼里不必假装。你可以老实告诉神：我很累，我需要智慧。今天，你需要求什么？",
+    "en": "In trials you need not pretend. You may honestly tell God: I am tired and need wisdom. What do you need to ask for today?"
+  }
+}
