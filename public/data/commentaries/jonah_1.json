@@ -1,0 +1,261 @@
+{
+  "bookId": "jonah",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约拿书 第 1 章：逃往他施",
+    "en": "Jonah 1: Fleeing to Tarshish"
+  },
+  "subtitle": {
+    "zh": "耶和华安排一条大鱼吞了约拿",
+    "en": "the LORD had appointed a great fish to swallow Jonah"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "耶和华吩咐亚米太的儿子约拿往尼尼微大城呼喊，因为他们的恶达到神面前（1–2）。约拿却逃往他施，躲避耶和华，下到约帕上了船（3）。耶和华使海中起大风，船几乎破坏，水手各自求告自己的神，约拿却在底舱沉睡（4–6）。众人掣签，掣出约拿；他说「我是希伯来人，我敬畏耶和华」，并承认在躲避神（7–10）。他说把我抛在海中，海就平静（11–12）。水手竭力荡桨不能，便求告耶和华，不要因这人的性命使他们死亡（13–14），才抬起约拿抛入海中，海就平息，他们敬畏耶和华献祭（15–16）。耶和华安排一条大鱼吞了约拿，三日三夜（17）。",
+    "en": "The LORD tells Jonah son of Amittai to go to Nineveh and cry out against it because its wickedness has come up before him (1–2). Jonah instead flees toward Tarshish, away from the LORD, going down to Joppa and boarding a ship (3). The LORD hurls a great wind; the ship nearly breaks up, sailors cry to their own gods and throw cargo overboard while Jonah sleeps in the hold (4–6). They cast lots and it falls on Jonah, who says 'I am a Hebrew and I fear the LORD' and admits he is fleeing (7–10). He says throw me into the sea and it will calm (11–12). The sailors row hard in vain, then pray to the LORD not to let them perish for this man's life or hold innocent blood against them (13–14). They throw him in, the sea calms, and they fear the LORD and offer sacrifice (15–16). The LORD appoints a great fish to swallow Jonah for three days and nights (17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约拿为什么逃跑？",
+        "en": "Why does Jonah flee?"
+      },
+      "answer": {
+        "zh": "1 章没有立即说明，要到 4:2 才揭示：他知道神有恩典、怜悯，怕神饶恕尼尼微。尼尼微是亚述的大城（凭记忆，需核对），亚述曾残暴对待以色列的邻邦，约拿对敌人得到怜悯难以接受。他的逃跑是对神的怜悯范围的抗拒。",
+        "en": "Chapter 1 does not say at once; 4:2 reveals he knew God is gracious and feared Nineveh would be forgiven. Nineveh was Assyria's great city (from memory; to be checked), whose brutality toward neighbors is well known; Jonah could not bear his enemies being shown mercy. His flight resists the breadth of God's mercy."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这是历史还是寓言？",
+        "en": "Is this history or parable?"
+      },
+      "answer": {
+        "zh": "学者有不同看法：有人视为历史叙述；有人视为带讽刺的寓言或教导性故事（凭记忆，需核对）。「一条大鱼」「三日三夜」「尼尼微全城悔改」等细节常被用来讨论。无论读法如何，信息的核心是神对列国的怜悯与对不愿宽恕的先知的挑战。",
+        "en": "Scholars differ: some read it as historical narrative; others as satirical parable or teaching story (from memory; to be checked). Details like the great fish, three days and nights and Nineveh's citywide repentance feature in debate. Either way the core is God's mercy toward nations and his challenge to a reluctant prophet."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        17
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "外邦水手比先知更虔诚吗？",
+        "en": "Are the foreign sailors more devout than the prophet?"
+      },
+      "answer": {
+        "zh": "经文做了对比：水手各自求告神、谨慎地不愿流无辜人的血（14 节）、最后敬畏耶和华献祭（16 节），而先知在底舱沉睡。作者在暗示：神的怜悯与敬畏之心并不只在先知之中。",
+        "en": "The text contrasts them: sailors pray to their gods, are careful not to shed innocent blood (verse 14) and finally fear the LORD with sacrifice (verse 16), while the prophet sleeps below. The author hints that reverence is not confined to the prophets."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        13,
+        14,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "把约拿抛下海是在鼓励人牺牲他人吗？",
+        "en": "Does throwing Jonah overboard encourage sacrificing a person?"
+      },
+      "answer": {
+        "zh": "不是。水手起初竭力荡桨想保全他（13 节），并祈求不要使无辜血的罪归与他们（14 节）。约拿自己提出让他们抛下他（12 节）。这是叙事，不是原则：不应把任何人当作平息灾难的祭物，也不应借此归咎于具体的某个人。",
+        "en": "No. The sailors first row hard to save him (verse 13) and pray not to be held guilty of innocent blood (verse 14); Jonah himself proposes it (verse 12). It is narrative, not principle: no one should be made a sacrifice to stop calamity nor blamed for disaster."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「躲避耶和华」可能吗？",
+        "en": "Is 'fleeing from the LORD' possible?"
+      },
+      "answer": {
+        "zh": "约拿自己说他敬畏创造沧海旱地的神（9 节），却想逃离神的面。这是一种幽默的矛盾，诗篇 139 的主题也与此相关（凭记忆，需核对）：无处可逃，因为神无处不在。",
+        "en": "Jonah himself says he fears the God who made sea and land (verse 9), yet tries to flee his presence: a humorous contradiction tied to Psalm 139's theme (from memory; to be checked): there is nowhere to flee because God is everywhere."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "被差与逃跑",
+        "en": "Sent and Fleeing"
+      },
+      "note": {
+        "zh": "往尼尼微去，约拿却往相反的方向逃。",
+        "en": "To Nineveh, but Jonah flees the other way."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "风浪与掣签",
+        "en": "Storm and Lots"
+      },
+      "note": {
+        "zh": "水手各求自己的神，约拿在沉睡，掣签掣出他。",
+        "en": "Sailors pray to their gods; Jonah sleeps; the lot falls on him."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "抛下海",
+        "en": "Thrown into the Sea"
+      },
+      "note": {
+        "zh": "水手恳求不要流无辜血，海就平息，他们敬畏耶和华。",
+        "en": "Sailors plead against innocent blood; the sea calms; they fear the LORD."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "大鱼",
+        "en": "The Great Fish"
+      },
+      "note": {
+        "zh": "耶和华安排大鱼吞了约拿，三日三夜。",
+        "en": "The LORD appoints a great fish; three days and nights."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "尼尼微",
+      "note": {
+        "zh": "亚述的大城。",
+        "en": "The great city of Assyria."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "他施",
+      "note": {
+        "zh": "在西方遥远之地，具体位置不确定。",
+        "en": "A distant western place; exact location uncertain."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "沉睡",
+      "note": {
+        "zh": "约拿的沉睡与水手的恐惧成对比。",
+        "en": "Jonah's sleep contrasts with the sailors' fear."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "希伯来人",
+      "note": {
+        "zh": "约拿向外邦人的自我介绍。",
+        "en": "Jonah's self-description to foreigners."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "安排",
+      "note": {
+        "zh": "同一个动词在 4 章中再三出现。",
+        "en": "The same verb recurs in chapter 4."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你是否也有一个「不想去的尼尼微」？也许是一个你不愿宽恕的人或群体。先诚实承认，神可以与诚实的抗拒同行。",
+    "en": "Do you have a Nineveh you do not want to go to: a person or group you do not wish to forgive? Admit it honestly; God can walk with honest resistance."
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "bookId": "jonah",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约拿书 第 4 章：约拿的怒气与神的反问",
+    "en": "Jonah 4: Jonah's Anger and God's Question"
+  },
+  "subtitle": {
+    "zh": "何况这尼尼微大城，其中不能分辨左手右手的有十二万多人",
+    "en": "should I not care about the great city of Nineveh"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "神后悔不降灾，约拿大大不悦，且甚发怒（1）。他祷告：我在本国就说过，我知道你是有恩典、怜悯的神，所以急速逃往他施；「求你取我的命吧，我死了比活着还好」（2–3）。神问：你这样发怒合乎理吗（4）？约拿出城坐在东边搭棚，要看看那城如何（5）。神安排一棵蓖麻遮荫，他大喜；次日神安排虫子咬枯，又安排炎热东风曝晒他，他又求死（6–8）。神问：你因这棵蓖麻发怒合乎理吗？他说发怒至死也合理（9）。神说：蓖麻不是你栽种的，你尚且爱惜；何况这尼尼微大城，有十二万多不能分辨左右手的人和许多牲畜，我岂能不爱惜呢（10–11）？",
+    "en": "God relents, and Jonah is displeased and angry (1). He prays: I knew you are gracious and compassionate, so I fled to Tarshish; 'take my life, for death is better than life' (2–3). God asks: is it right for you to be angry (4)? Jonah leaves the city, sits to the east in a booth to see what happens (5). God appoints a plant for shade and Jonah is glad; next day God appoints a worm to kill it and a hot east wind, and Jonah again asks to die (6–8). God asks: is it right to be angry about the plant? 'Angry enough to die', he says (9). God says: you cared for a plant you did not grow; should I not care about Nineveh, with over 120,000 who cannot tell right from left, and many cattle (10–11)?"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约拿为什么发怒？",
+        "en": "Why is Jonah angry?"
+      },
+      "answer": {
+        "zh": "2 节说得明白：他早就知道神有恩典、怜悯、不轻易发怒、有丰盛的慈爱，所以不愿去。他无法接受神把这些给予他的敌人。这是对民族、情感与神怜悯边界的挣扎，很多人在宽恕伤害过自己的人时也有类似的挣扎。",
+        "en": "Verse 2 says plainly: he knew God is gracious, compassionate, slow to anger and rich in love, so he did not want to go. He cannot accept those gifts given to his enemies, a struggle over ethnicity, feeling and the boundary of God's mercy; many have a similar struggle forgiving those who hurt them."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "约拿说「死了比活着还好」该怎么看？",
+        "en": "How should Jonah's 'better to die than live' be seen?"
+      },
+      "answer": {
+        "zh": "3、8 节的话是极度沮丧与愤怒的表达。神没有谴责，而是继续问他问题（4、9 节），关心他的状态。读者若有「死了比活着好」的念头，这不是软弱或信心不足，请联系信任的人、专业人员或当地危机求助热线，不要独自承担。",
+        "en": "Verses 3 and 8 express extreme despondency and anger. God does not condemn but keeps asking him questions (verses 4, 9), caring for his state. If you have thoughts that death is better than life, it is not weakness or lack of faith; contact a trusted person, a professional or a local crisis line, and do not carry it alone."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "蓖麻的比喻是什么意思？",
+        "en": "What does the plant parable mean?"
+      },
+      "answer": {
+        "zh": "约拿为一棵他没栽种的蓖麻动心，神就以此问：我岂不爱惜尼尼微的人与牲畜？重点在对比：约拿在乎自己的舒适，神在乎生命的宝贵。",
+        "en": "Jonah cares for a plant he did not grow, and God asks: should I not care about Nineveh's people and animals? The contrast: Jonah cares about his comfort, God about life's worth."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「不能分辨左手右手的」是谁？",
+        "en": "Who 'cannot tell right from left'?"
+      },
+      "answer": {
+        "zh": "11 节的这句话可以指幼儿，也可能指在道德上无知的人。解释有不同。无论如何，神的怜悯包括那些没有机会听到神的话的人。",
+        "en": "It may mean small children or those morally uninstructed; interpretations differ. Either way God's compassion includes those without the chance to hear his word."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "书的结局为什么是一个问题？",
+        "en": "Why does the book end with a question?"
+      },
+      "answer": {
+        "zh": "书以神的反问结束，没有写约拿的回答。作者留给读者去回答：你是否像约拿，还是愿意接受神的怜悯的宽广？这让这卷书一直延伸到每个读者的生活。",
+        "en": "The book ends on God's question without Jonah's reply, leaving the reader to answer: will you be like Jonah or accept the breadth of God's mercy? It extends the book into every reader's life."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "约拿的怒气",
+        "en": "Jonah's Anger"
+      },
+      "note": {
+        "zh": "他因神的怜悯而发怒，说死了比活着好。",
+        "en": "He is angry at God's mercy and says death is better."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "蓖麻的荫",
+        "en": "The Plant's Shade"
+      },
+      "note": {
+        "zh": "神安排蓖麻，使他大喜。",
+        "en": "God appoints a plant and Jonah is glad."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "虫与东风",
+        "en": "Worm and East Wind"
+      },
+      "note": {
+        "zh": "蓖麻枯槁，约拿再次求死。",
+        "en": "The plant withers; Jonah again asks to die."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        10,
+        11
+      ],
+      "title": {
+        "zh": "神的反问",
+        "en": "God's Question"
+      },
+      "note": {
+        "zh": "我岂能不爱惜尼尼微大城呢？",
+        "en": "Should I not care about Nineveh?"
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "有恩典、有怜悯",
+      "note": {
+        "zh": "出埃及记 34:6 的神自我启示。",
+        "en": "From God's self-revelation in Exodus 34:6."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "取我的命",
+      "note": {
+        "zh": "极度的沮丧。",
+        "en": "Extreme despondency."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "蓖麻",
+      "note": {
+        "zh": "种类不确定，是遮荫的植物。",
+        "en": "An uncertain species, a shade plant."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "合乎理",
+      "note": {
+        "zh": "约拿对神的反问回答「合理」。",
+        "en": "Jonah answers 'yes' to God's question."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "爱惜",
+      "note": {
+        "zh": "神的怜悯包括人与牲畜。",
+        "en": "God's compassion includes people and animals."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神问的是一个问题，不是责备：你怎样看待那些你觉得不配的人？先放慢，让这个问题在你心里停一停。",
+    "en": "God asks a question, not a rebuke: how do you view those you think undeserving? Slow down and let the question rest in you."
+  }
+}

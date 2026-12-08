@@ -1,0 +1,249 @@
+{
+  "bookId": "jonah",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约拿书 第 2 章：鱼腹中的祷告",
+    "en": "Jonah 2: Prayer from the Fish"
+  },
+  "subtitle": {
+    "zh": "救恩出于耶和华",
+    "en": "Salvation is from the LORD!"
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "约拿在鱼腹中祷告耶和华（1）。他回顾：我遭遇患难求告，你就应允；你将我投下深渊，海的深处，大水环绕，波浪洪涛漫过我身（2–3）。我说我从你眼前被驱逐，我仍要仰望你的圣殿（4）。诸水几乎淹没我，海草缠绕我的头，我下到山根，地的门似乎永远关住，你却将我的性命从坑中救出（5–6）。我心发昏时我想念耶和华，我的祷告达到你的圣殿（7）。信奉虚无之神的人离弃怜爱他们的主（8）。「我必用感谢的声音献祭与你，所许的愿，我必偿还。救恩出于耶和华」（9）。耶和华吩咐鱼，把约拿吐在旱地上（10）。",
+    "en": "Jonah prays to the LORD from the belly of the fish (1). He recalls: in distress I called and you answered; you cast me into the deep, waters surrounded me, your waves and billows passed over me (2–3). I said I am driven from your sight, yet I will look again toward your holy temple (4). Waters closed over me, seaweed wrapped my head, I went down to the roots of the mountains, the bars of the earth closing behind me forever, yet you brought my life up from the pit (5–6). When my life ebbed I remembered the LORD and my prayer reached your temple (7). Those who cling to worthless idols forsake their own mercy (8). 'With thanksgiving I will sacrifice; what I vowed I will pay. Salvation is from the LORD' (9). The LORD speaks to the fish and it vomits Jonah onto dry land (10)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首祷告为什么是感谢而不是悔改？",
+        "en": "Why is the prayer thanksgiving, not repentance?"
+      },
+      "answer": {
+        "zh": "祷告的语气是感谢得救：他在鱼腹中已经视自己为被救。祷告中没有认罪或承诺去尼尼微，后面的叙事也显示他的态度仍未完全改变（4 章）。读者可以看到：一个人可以真诚地感谢神的拯救，同时仍有尚未改变的偏见。",
+        "en": "The tone is thanks for rescue: inside the fish he already counts himself saved. There is no confession or promise to go to Nineveh, and later chapters show his attitude not fully changed (chapter 4). A person can sincerely thank God for rescue while still holding unchanged prejudices."
+      },
+      "relatedVerses": [
+        2,
+        6,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "2–6 节的深渊描写像什么？",
+        "en": "What do the depths of vv. 2–6 resemble?"
+      },
+      "answer": {
+        "zh": "与诗篇中的哀歌用语相近（如诗篇 42、69，凭记忆，需核对）：大水、深渊、坑、阴间的深处是死亡与绝望的象征。读者在经历抑郁、绝望或仿佛被淹没的感受时，可以在这首祷告里找到同感。如果这种感受很深或持续，请联系信任的人、专业人员或当地的危机求助热线。",
+        "en": "Close to psalmic lament language (as Psalms 42 and 69; from memory; to be checked): waters, deep, pit and the depths of Sheol symbolize death and despair. If you feel depressed, despairing or overwhelmed, this prayer may resonate. If the feeling is deep or persistent, contact a trusted person, a professional or a local crisis line."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "8 节「信奉虚无的」说的是谁？",
+        "en": "Who are those who 'cling to worthless idols' in v. 8?"
+      },
+      "answer": {
+        "zh": "这是约拿对偶像崇拜者的评论，带有他的民族观点，也与前面水手们求告各自的神（1:5）形成呼应。叙事后来表明，外邦人（水手、尼尼微人）也能敬畏神。这句话不应被用来贬低其他宗教的人。",
+        "en": "It is Jonah's comment on idol worshipers, carrying his ethnic outlook and echoing the sailors praying to their gods (1:5). The narrative later shows foreigners (sailors, Ninevites) can fear God. It must not be used to disparage people of other faiths."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「三日三夜」与耶稣有什么关系？",
+        "en": "How does 'three days and nights' relate to Jesus?"
+      },
+      "answer": {
+        "zh": "耶稣在马太福音 12:39–41 引用约拿的记号（凭记忆，需核对），作为自己将死而复活的预示，并以尼尼微人的悔改指责当时的听众。这是新约对约拿故事的一种应用。",
+        "en": "Jesus cites the sign of Jonah in Matthew 12:39–41 (from memory; to be checked), pointing to his own death and rising and rebuking his hearers by Nineveh's repentance. This is one New Testament application of the story."
+      },
+      "relatedVerses": [
+        1,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "9 节的「还愿」是什么？",
+        "en": "What is 'fulfilling vows' in v. 9?"
+      },
+      "answer": {
+        "zh": "感谢与还愿是诗篇中常见的结尾（诗篇 50、116，凭记忆，需核对）：得救的人以献祭和公开的感谢回应神。这里他的话语有些像未来的承诺：他会还愿，是否包含去尼尼微，经文没有说。",
+        "en": "Thanksgiving and paying vows is a common psalmic close (Psalms 50 and 116; from memory; to be checked): the rescued respond with sacrifice and public thanks. Here it sounds like a future pledge; whether it includes going to Nineveh the text does not say."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "从深处呼求",
+        "en": "Calling from the Depths"
+      },
+      "note": {
+        "zh": "在患难中求告，神应允。",
+        "en": "In distress he called and God answered."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "几乎淹没",
+        "en": "Nearly Drowned"
+      },
+      "note": {
+        "zh": "海草缠头，山根深处，神救出性命。",
+        "en": "Seaweed, mountain roots; God lifts him from the pit."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "想念与感谢",
+        "en": "Remembering and Thanking"
+      },
+      "note": {
+        "zh": "心发昏时想念耶和华，救恩出于祂。",
+        "en": "As life ebbs he remembers the LORD; salvation is his."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "吐在旱地",
+        "en": "On Dry Land"
+      },
+      "note": {
+        "zh": "神吩咐鱼，约拿重获自由。",
+        "en": "God commands the fish and Jonah is free."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "阴间的深处",
+      "note": {
+        "zh": "死亡领域的意象。",
+        "en": "Imagery of the realm of death."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "圣殿",
+      "note": {
+        "zh": "约拿的目光仍朝向神的居所。",
+        "en": "His gaze still turns toward God's dwelling."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "坑",
+      "note": {
+        "zh": "死亡与墓穴的比喻。",
+        "en": "A figure for death and the grave."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "虚无",
+      "note": {
+        "zh": "偶像。",
+        "en": "Idols."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "救恩",
+      "note": {
+        "zh": "整首祷告的中心。",
+        "en": "The center of the whole prayer."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在觉得自己沉到底的时候，约拿「想念耶和华」。你不需要说得漂亮，只需说一句：我在这里。若沉重持续，也请找人陪伴、寻求帮助。",
+    "en": "At the bottom, Jonah 'remembered the LORD'. You need not speak beautifully, only: I am here. If the weight persists, find company and seek help."
+  }
+}
