@@ -1,0 +1,241 @@
+{
+  "bookId": "ecclesiastes",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "传道书 第 11 章：撒种与欢乐",
+    "en": "Ecclesiastes 11: Sowing and Rejoicing"
+  },
+  "subtitle": {
+    "zh": "当将你的粮食撒在水面，因为日久必能得着",
+    "en": "Cast your bread upon the waters, for after many days you will find it again"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "当将你的粮食撒在水面，因为日久必能得着（1）。你要分给七人，或分给八人，因为你不知道将来有什么灾祸（2）。云若满了雨，就必倾倒在地上；树倒在何处，就存在何处（3）。看风的必不撒种，望云的必不收割（4）。风从何道来，胎中的骨头如何长成，你尚且不得知道；行万事之神的作为，你更不得知道（5）。早晨要撒你的种，晚上也不要歇你的手，因为你不知道哪一样发旺（6）。光本是佳美的，眼见日光也是可悦的（7）。人活多年，就当快乐多年，然而也当想到黑暗的日子（8）。少年人哪，你在幼年时当快乐，行你心所愿行的；却要知道，为这一切的事，神必审问你（9）。你当从心中除掉愁烦（10）。",
+    "en": "Cast your bread upon the waters, for after many days you will find it again (1). Give a portion to seven, or even eight, for you do not know what disaster may come upon the land (2). If clouds are full they pour rain; where a tree falls, there it lies (3). He who watches the wind will not sow; he who looks at the clouds will not reap (4). As you do not know the way of the wind or how bones form in the womb, so you do not know the work of God who makes all things (5). In the morning sow your seed and at evening do not withhold your hand, for you do not know which will succeed (6). Light is sweet and it is pleasant to see the sun (7). If a man lives many years let him rejoice in all of them, but remember the days of darkness will be many (8). Rejoice, young man, in your youth, and walk in the ways of your heart; but know that for all these God will bring you to judgment (9). Remove vexation from your heart (10)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1 节「撒在水面」是什么意思？",
+        "en": "What does 'cast your bread on the waters' mean?"
+      },
+      "answer": {
+        "zh": "这个比喻有几种读法：一说指海上贸易的投资（船载货物，日久才回），一说指慷慨施舍（不求回报，日后可能有回报）。两种读法都与 2 节「分给七人，或分给八人」相连，强调不要把鸡蛋放在一个篮子里，也要慷慨。读者宜两种意思都留意。",
+        "en": "The image has several readings: investing in sea trade (cargo sent out and returning after many days), or generous giving (without expecting return, though return may come). Both link with verse 2, 'give to seven or eight', stressing not putting all eggs in one basket and being generous. Keep both in view."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "4–6 节对「不确定」的建议是什么？",
+        "en": "What is the counsel on uncertainty in vv. 4–6?"
+      },
+      "answer": {
+        "zh": "传道者说：看风的不撒种，望云的不收割；你不知道神的作为，就早晚都要工作。意思是：因为不能预知未来，所以不要因等待完美时机而什么都不做。这是对「分析瘫痪」的一种古老回应。",
+        "en": "The Teacher says the one watching wind will not sow and the one watching clouds will not reap; since you cannot know God's work, work morning and evening. Since the future cannot be predicted, do not do nothing waiting for perfect timing: an ancient answer to analysis paralysis."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "5 节「胎中的骨头」是什么意思？",
+        "en": "What is 'bones in the womb' in v. 5?"
+      },
+      "answer": {
+        "zh": "5 节用风与胎儿的发育作为人类知识限度的例子：你不知道这些，更不知道神的全部作为。这反映古代对生命奥秘的敬畏，与诗篇 139:13–16 相呼应（凭记忆，需核对）。",
+        "en": "Verse 5 uses wind and fetal development as examples of the limits of human knowledge: you do not know these, much less all God's work. It reflects ancient awe at the mystery of life, echoing Psalm 139:13–16 (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "9 节「少年人当快乐」与「审问」如何并存？",
+        "en": "How do 'rejoice, young man' and 'judgment' coexist in v. 9?"
+      },
+      "answer": {
+        "zh": "9 节鼓励年轻人快乐，同时说神必审问一切事。这不是要消灭快乐，而是把快乐放在对神负责的框架里：享受青春，但不忘记行为有后果。12:1 随即说「当记念造你的主」。",
+        "en": "Verse 9 encourages young people to rejoice and also says God will bring all to judgment. It does not erase joy but places it within accountability to God: enjoy youth without forgetting that actions have consequences. Verse 12:1 follows: remember your Creator."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "8 节「黑暗的日子」是什么？",
+        "en": "What are 'the days of darkness' in v. 8?"
+      },
+      "answer": {
+        "zh": "8 节说人活多年就当快乐多年，但也当想到黑暗的日子，即老年、疾病与死亡。这不是要让人悲观，而是让喜乐更真实：不是否认黑暗的快乐，而是知道黑暗也会来而仍然快乐。",
+        "en": "Verse 8 says rejoice in many years but remember days of darkness: old age, illness, death. It is not meant to make one pessimistic but to make joy real: not joy that denies darkness but joy that knows it will come."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "撒在水面",
+        "en": "Cast on the Waters"
+      },
+      "note": {
+        "zh": "慷慨与分散风险。",
+        "en": "Generosity and spreading risk."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        6
+      ],
+      "title": {
+        "zh": "早晚不歇手",
+        "en": "Morning and Evening"
+      },
+      "note": {
+        "zh": "不确定中的行动。",
+        "en": "Action amid uncertainty."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "少年人当快乐",
+        "en": "Rejoice, Young Man"
+      },
+      "note": {
+        "zh": "快乐与审问并存。",
+        "en": "Joy alongside judgment."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "想到黑暗的日子",
+        "en": "Remember the Days of Darkness"
+      },
+      "note": {
+        "zh": "喜乐的现实性。",
+        "en": "The realism of joy."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "粮食",
+      "note": {
+        "zh": "原文 lechem。",
+        "en": "Hebrew lechem."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "灾祸",
+      "note": {
+        "zh": "原文 ra'ah。",
+        "en": "Hebrew ra'ah."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "风",
+      "note": {
+        "zh": "原文 ruach。",
+        "en": "Hebrew ruach."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "佳美",
+      "note": {
+        "zh": "原文 matoq。",
+        "en": "Hebrew matoq."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "审问",
+      "note": {
+        "zh": "原文 mishpat。",
+        "en": "Hebrew mishpat."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "因为不能预知未来，所以不要因等待完美而不行动；因为日子有限，所以不要吝惜喜乐。",
+    "en": "Because the future cannot be known, do not wait for perfection before acting; because days are limited, do not withhold joy."
+  }
+}

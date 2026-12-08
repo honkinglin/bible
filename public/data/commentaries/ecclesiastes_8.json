@@ -1,0 +1,245 @@
+{
+  "bookId": "ecclesiastes",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "传道书 第 8 章：权力与公义的疑惑",
+    "en": "Ecclesiastes 8: Power and the Puzzle of Justice"
+  },
+  "subtitle": {
+    "zh": "我就称赞快乐，原来人在日光之下，莫强如吃喝快乐",
+    "en": "So I commended the enjoyment of life, because there is nothing better for a man under the sun than to eat and drink and be merry"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "传道者说：谁如智慧人呢？人的智慧使他的脸发光（1）。我劝你遵守王的命令，不要急躁离开王的面前（2–3）。王的话本有权力，谁敢问他：你做什么？（4）。人不知道将来的事（7）。无人有权力掌管生命，将生命留住；无人能免死亡（8）。有时这人管辖那人，令人受害（9）。我见恶人埋葬，又见行正直事的在城中被人忘记（10）。因为断定罪名不立刻施刑，所以世人满心作恶（11）。罪人虽然作恶百次，倒享长久的年日；然而我知道，敬畏神的人终久必得福乐（12）。世上有一件虚空的事：义人所遭遇的反照恶人所行的（14）。我称赞快乐，人莫强如吃喝快乐（15）。神一切的作为，人查不出来（17）。",
+    "en": "The Teacher says: who is like the wise? Wisdom brightens a face (1). Keep the king's command; do not be hasty to leave his presence (2–3). The king's word is supreme; who can say to him, what are you doing (4)? No one knows what is to come (7). No one has power over the wind to retain it, or authority over the day of death (8). Man rules over man to his hurt (9). I saw the wicked buried, and those who acted rightly forgotten in the city (10). Because sentence is not carried out quickly the human heart is filled with evildoing (11). Though a sinner does evil a hundred times and lives long, I know it will go well with those who fear God (12). There is a futility on earth: the righteous get what the wicked deserve (14). So I commended enjoyment; nothing better than to eat, drink and be merry (15). No one can find out what goes on under the sun (17)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "2–5 节「遵守王的命令」怎么看？",
+        "en": "How to view 'keep the king's command' in vv. 2–5?"
+      },
+      "answer": {
+        "zh": "传道者给出一种宫廷智慧：在掌权者面前谨慎、不要鲁莽。这是对当时处境的实用建议，并不等于说一切命令都应无条件服从。圣经里也有拒绝不义命令的例子（如接生婆、但以理）。读者宜把这段话看作一个具体处境中的审慎，而不是绝对原则。",
+        "en": "The Teacher offers courtly wisdom: be careful before the powerful, do not be rash. It is practical advice for the context and does not mean all commands must be obeyed unconditionally. Scripture also has examples of refusing unjust orders (the midwives, Daniel). Read the passage as prudence in a specific setting, not an absolute rule."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "10–14 节的困惑是什么？",
+        "en": "What is the puzzle in vv. 10–14?"
+      },
+      "answer": {
+        "zh": "传道者看到：恶人有风光的葬礼，正直人却被遗忘（10）；因刑罚迟延，人更敢作恶（11）；罪人长寿，义人反遭灾（12–14）。他同时说「敬畏神的终久必得福乐」（12）。这是旧约智慧传统中的张力：他坚持信念，又诚实面对反例，与约伯记同类。",
+        "en": "He sees the wicked with honored burials while the upright are forgotten (v. 10); delayed sentence emboldens evil (v. 11); sinners live long and the righteous suffer (vv. 12–14). Yet he says it will go well with those who fear God (v. 12). It is the tension in Old Testament wisdom: holding conviction while facing counterexamples honestly, like Job."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "11 节为什么说人「满心作恶」？",
+        "en": "Why does v. 11 say hearts are 'filled with evildoing'?"
+      },
+      "answer": {
+        "zh": "11 节指出：审判迟延，人便以为没有后果，因此更敢作恶。这是对人性的观察，也是对「正义迟到」的社会后果的警告。它对理解今天许多制度性的问题也有启发，但文本本身的重点是神最终的审判。",
+        "en": "Verse 11 notes that delay of judgment leads people to think there are no consequences and so embolden evil. It is an observation of human nature and a warning of the social cost of justice delayed. It also illuminates many institutional problems today, though the text's focus is God's final judgment."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "8 节「这场争战无人能免」是什么意思？",
+        "en": "What does 'no discharge in the war' mean in v. 8?"
+      },
+      "answer": {
+        "zh": "8 节说无人能掌管生命、死期，「这场争战」指死亡，如同军队中没有人能请假。这是对死亡的普遍性与不可避免性的形象描述，不是在讲实际的战争。",
+        "en": "Verse 8 says no one has power over life or the day of death; 'the war' refers to death, like soldiers having no discharge. It is a vivid image of death's universality and inevitability, not about actual war."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "15 节的喜乐有什么用意？",
+        "en": "What is the point of joy in v. 15?"
+      },
+      "answer": {
+        "zh": "面对不公与未知，传道者再次称赞「快乐」：吃喝、享受劳碌。这不是对不公的逃避，而是在无法理解一切的情况下，仍然接受今天的恩赐。17 节承认人查不出神的作为，这使 15 节的喜乐成为一种信靠的态度。",
+        "en": "Facing injustice and the unknown, the Teacher again commends enjoyment: eating, drinking, enjoying toil. It is not escape from injustice but receiving today's gift when not everything can be understood. Verse 17 admits no one can find out God's work, making the joy of verse 15 an attitude of trust."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "智慧使脸发光",
+        "en": "Wisdom Brightens the Face"
+      },
+      "note": {
+        "zh": "智慧的外在果效。",
+        "en": "Wisdom's outward effect."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "无人能掌管死期",
+        "en": "No One Controls Death"
+      },
+      "note": {
+        "zh": "死亡的普遍性。",
+        "en": "Death's universality."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "刑罚迟延",
+        "en": "Sentence Delayed"
+      },
+      "note": {
+        "zh": "审判迟到的后果。",
+        "en": "The cost of delayed judgment."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "敬畏神的必得福乐",
+        "en": "It Goes Well With Those Who Fear God"
+      },
+      "note": {
+        "zh": "在疑惑中的信念。",
+        "en": "Conviction amid puzzlement."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "遵守",
+      "note": {
+        "zh": "原文 shamar。",
+        "en": "Hebrew shamar."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "争战",
+      "note": {
+        "zh": "原文 milchamah。",
+        "en": "Hebrew milchamah."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "断定罪名",
+      "note": {
+        "zh": "原文 pitgam。",
+        "en": "Hebrew pitgam."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "遭遇",
+      "note": {
+        "zh": "原文 maggia。",
+        "en": "Hebrew maggia."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "查不出",
+      "note": {
+        "zh": "原文 lo yimtsa。",
+        "en": "Hebrew lo yimtsa."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在不公面前，不放弃对神的信靠，也诚实承认自己看不明白。",
+    "en": "Before injustice, do not drop trust in God, and admit honestly that you do not understand."
+  }
+}

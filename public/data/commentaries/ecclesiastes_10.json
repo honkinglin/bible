@@ -1,0 +1,243 @@
+{
+  "bookId": "ecclesiastes",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "传道书 第 10 章：愚昧与智慧的细节",
+    "en": "Ecclesiastes 10: Folly and Wisdom in the Details"
+  },
+  "subtitle": {
+    "zh": "死苍蝇使做香的膏油发出臭气",
+    "en": "As dead flies bring a stench to the perfumer’s oil"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "死苍蝇使做香的膏油发出臭气；一点愚昧也能败坏智慧和尊荣（1）。智慧人的心居右，愚昧人的心居左（2）。掌权者向你发怒，不要离开你的本位，因为柔和能免大过（4）。我见日光之下有一件祸患：愚昧人立在高位，富足人坐在低位，仆人骑马，王子像仆人步行（5–7）。挖陷坑的自己必掉在其中（8）。铁器钝了不磨快，就多费气力；但得智慧指教，便有益处（10）。智慧人的口说出恩言，愚昧人的嘴吞灭自己（12）。愚昧人多有言语（14）。邦国啊，你的王若是孩童，群臣早晨宴乐，你就有祸了（16）。因人懒惰，房顶塌下（18）。你不可咒诅君王，空中的鸟必传扬这声音（20）。",
+    "en": "Dead flies make the perfumer's oil stink; a little folly outweighs wisdom and honor (1). The heart of the wise inclines to the right, the fool's to the left (2). If a ruler's anger rises against you do not leave your post, for calmness lays great offenses to rest (4). There is an evil under the sun: fools set in many high places while the rich sit in low places; slaves on horses and princes walking like slaves (5–7). He who digs a pit may fall into it (8). If the iron is dull and one does not sharpen the edge he must exert more strength; but wisdom helps one succeed (10). The words of a wise man's mouth win him favor, while a fool's lips consume him (12). A fool multiplies words (14). Woe to you, O land, when your king is a child and your princes feast in the morning (16). Through laziness the roof sinks in (18). Do not curse the king even in your thoughts, for a bird of the air may carry your voice (20)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章为什么像格言集？",
+        "en": "Why does this chapter read like proverbs?"
+      },
+      "answer": {
+        "zh": "第 10 章是一系列短小的格言，主题围绕愚昧与智慧在日常生活与政治中的表现，风格与箴言相近。许多格言没有严格的逻辑连接，读者可以逐条思考。传道书在这里展示：虽然人生有诸多不确定，实践上的智慧仍然有价值。",
+        "en": "Chapter 10 is a series of short sayings on folly and wisdom in daily and political life, close to Proverbs. Many have no strict logical connection; readers may reflect on each. It shows that though life is uncertain, practical wisdom still has value."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "1 节「死苍蝇」的比喻是什么？",
+        "en": "What is the 'dead flies' image in v. 1?"
+      },
+      "answer": {
+        "zh": "一只死苍蝇可以毁掉整瓶香油。比喻是：一小点愚昧，可以毁掉长期积累的智慧与名誉。这是对「小事」的提醒：品格与名声常因一个疏忽而受损。",
+        "en": "A single dead fly can ruin a whole jar of perfumed oil. The image: a little folly can ruin long-accumulated wisdom and reputation. It reminds of 'small things': character and name are often damaged by one lapse."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "5–7 节的颠倒是什么意思？",
+        "en": "What is the reversal in vv. 5–7?"
+      },
+      "answer": {
+        "zh": "传道者看到社会秩序的颠倒：愚昧人在高位，富足人在低位，仆人骑马，王子步行。他称之为「出于掌权者的错误」。这是对社会不公与能力错配的观察，并不意味着他赞成固定的阶级秩序。",
+        "en": "The Teacher sees social order reversed: fools in high places, the rich in low, slaves on horses, princes walking, and calls it an error from the ruler. It is an observation of injustice and mismatch of ability, not endorsement of a fixed class order."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "16–17 节「王若是孩童」是什么意思？",
+        "en": "What does 'a king who is a child' mean in vv. 16–17?"
+      },
+      "answer": {
+        "zh": "16 节「孩童」可指年幼或不成熟的统治者；群臣早晨宴乐表示治理的腐败与懈怠。17 节说王为贵胄之子、群臣按时吃喝以补力，国家就有福。这说明领导者的品格影响整个国家。读者可以从今天的角度理解为对治理者负责任的期望。",
+        "en": "'Child' in verse 16 can mean young or immature ruler; princes feasting in the morning signal corrupt, lax governance. Verse 17 says a nobly born king and princes who eat for strength bless the land. Leaders' character affects the whole nation, a call for responsible governance."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "20 节「不可咒诅君王」怎么看？",
+        "en": "How to view 'do not curse the king' in v. 20?"
+      },
+      "answer": {
+        "zh": "20 节劝人不要在心里或私下咒诅君王，因为「空中的鸟必传扬」（今天可说「隔墙有耳」）。这是在专制环境下的审慎建议，不等于圣经禁止对掌权者的批评。先知们也批评过不义的君王。",
+        "en": "Verse 20 advises not to curse the king even in thought or privately, for a bird may carry the voice ('walls have ears'). It is prudent counsel under autocracy, not a prohibition on criticizing rulers; the prophets also criticized unjust kings."
+      },
+      "relatedVerses": [
+        20
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "死苍蝇",
+        "en": "Dead Flies"
+      },
+      "note": {
+        "zh": "小愚昧的大破坏。",
+        "en": "Great damage from small folly."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "磨快铁器",
+        "en": "Sharpen the Iron"
+      },
+      "note": {
+        "zh": "智慧的实用性。",
+        "en": "Wisdom's practicality."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17
+      ],
+      "title": {
+        "zh": "孩童的王",
+        "en": "A Child King"
+      },
+      "note": {
+        "zh": "治理者的品格。",
+        "en": "Leaders' character."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "房顶塌下",
+        "en": "The Roof Sinks In"
+      },
+      "note": {
+        "zh": "懒惰的代价。",
+        "en": "The cost of laziness."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "愚昧",
+      "note": {
+        "zh": "原文 siklut。",
+        "en": "Hebrew siklut."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "柔和",
+      "note": {
+        "zh": "原文 marpe。",
+        "en": "Hebrew marpe."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "磨快",
+      "note": {
+        "zh": "原文 qilqal。",
+        "en": "Hebrew qilqal."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "孩童",
+      "note": {
+        "zh": "原文 na'ar。",
+        "en": "Hebrew na'ar."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "懒惰",
+      "note": {
+        "zh": "原文 atsaltayim。",
+        "en": "Hebrew atsaltayim."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "小小的愚昧能毁掉大的名誉，小小的预备能省下大的气力。智慧常藏在细节里。",
+    "en": "A little folly can ruin a great name; a little preparation can save great effort. Wisdom is often in the details."
+  }
+}
