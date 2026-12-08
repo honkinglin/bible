@@ -1,0 +1,271 @@
+{
+  "bookId": "1peter",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "彼得前书 第 2 章：活石与客旅",
+    "en": "1 Peter 2: Living Stones and Sojourners"
+  },
+  "subtitle": {
+    "zh": "惟有你们是被拣选的族类，是有君尊的祭司，是圣洁的国度",
+    "en": "you are a chosen people, a royal priesthood, a holy nation"
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "彼得劝信徒除去一切恶毒诡诈，爱慕纯净的灵奶（1–3）。耶稣是活石，被人所弃，却被神所拣选；信徒也像活石被建造成灵宫，作圣洁的祭司（4–8）。「惟有你们是被拣选的族类，是有君尊的祭司，是圣洁的国度」，要宣扬神的美德（9–10）。他们是客旅，要在外邦人中品行端正（11–12）。他劝他们顺服人的制度，尊敬众人（13–17）。作仆人的要顺服主人，为良心忍受冤屈（18–20）。基督为他们受苦，留下榜样，他被骂不还口，亲身担当了我们的罪（21–24）。你们如今归到灵魂的牧人了（25）。",
+    "en": "Peter urges putting away malice and deceit and craving pure spiritual milk (1–3). Jesus is the living stone, rejected by men but chosen by God; believers are living stones built into a spiritual house, a holy priesthood (4–8). 'You are a chosen race, a royal priesthood, a holy nation' to proclaim God's excellencies (9–10). They are sojourners with honorable conduct among the Gentiles (11–12). Submit to human institutions, honor everyone (13–17). Servants are to submit to masters, bearing unjust suffering for conscience (18–20). Christ suffered for them, leaving an example; he bore our sins (21–24). Now you have returned to the shepherd of your souls (25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「活石」「灵宫」是什么意思？",
+        "en": "What do 'living stones' and 'spiritual house' mean?"
+      },
+      "answer": {
+        "zh": "信徒不是各自孤立，而是一起被建造成神的居所。这是一个关于群体身份的比喻。彼得用旧约圣殿的语言称呼新的群体。",
+        "en": "Believers are not isolated but together built into God's dwelling, a metaphor of communal identity. Peter uses Old Testament temple language for the new community."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "8 节「他们这样绊跌也是预定的」怎么读？",
+        "en": "How is 'to which they were also appointed' (v. 8) read?"
+      },
+      "answer": {
+        "zh": "这是一节关于预定的难读经文。教会传统有不同理解：有人认为指不信者被预定灭亡，有人认为指「绊跌」这件事（对不信者而言基督成了绊脚石）是预先定好的。读者可以并列了解，也不应借此论断任何人的结局。",
+        "en": "A difficult verse on predestination. Traditions read it as unbelievers being appointed to destruction or as the stumbling itself (Christ becoming a stone of stumbling) being appointed. Readers may hold them side by side and must not judge anyone's end."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "9–10 节的称号有什么意义？",
+        "en": "What is the significance of the titles in vv. 9–10?"
+      },
+      "answer": {
+        "zh": "这些称号原是旧约对以色列的称呼（出埃及记 19 章，凭记忆，需核对），这里用于信徒群体。这并不是说以色列被取代，也不是任何群体优越的宣告；目的是「宣扬」神的美德。",
+        "en": "Titles first given to Israel (Exodus 19; from memory; to be checked) now used of the believing community. It is not a claim that Israel was replaced nor of any group's superiority; the purpose is to 'proclaim' God's excellencies."
+      },
+      "relatedVerses": [
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "13–17 节「顺服人的制度」怎么理解？",
+        "en": "How is 'submit to human institutions' (vv. 13–17) understood?"
+      },
+      "answer": {
+        "zh": "彼得是对在罗马帝国下的少数信徒说的，目的是以好行为堵住毁谤的口。这并不是要求人无条件服从不公义的权力，也不是不能对不公发声。教会历史上对政府与良心的关系有许多讨论。",
+        "en": "Peter addresses minority believers under Rome, aiming that good conduct silences slander. It does not demand unconditional obedience to unjust power nor forbid speaking against injustice. Church history discusses government and conscience at length."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "18–20 节对「仆人」说的话怎么看？",
+        "en": "How should the word to 'servants' in vv. 18–20 be seen?"
+      },
+      "answer": {
+        "zh": "这是对当时社会中的奴隶（家仆）说的，反映当时的处境，并不是对奴隶制的赞同。它也不能被用来要求任何受虐待、被剥削的人忍受不公。今日对任何形式的剥削、人口贩卖、家庭暴力或工作场所的虐待，请联络当地的求助机构或紧急服务。",
+        "en": "Addressed to household slaves of that setting, reflecting circumstances, not approving slavery. It must not be used to require anyone abused or exploited to endure injustice. For any exploitation, trafficking, domestic violence or workplace abuse today, contact local help agencies or emergency services."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "爱慕灵奶",
+        "en": "Crave Pure Milk"
+      },
+      "note": {
+        "zh": "除去恶毒诡诈，像婴孩爱慕奶一样。",
+        "en": "Put away malice and deceit; crave like newborns."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "活石与房角石",
+        "en": "Living Stones and the Cornerstone"
+      },
+      "note": {
+        "zh": "基督被弃而被神拣选，信徒被建造成灵宫。",
+        "en": "Christ rejected yet chosen; believers built into a spiritual house."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "被拣选的族类",
+        "en": "A Chosen People"
+      },
+      "note": {
+        "zh": "宣扬那召你们出黑暗入光明者的美德。",
+        "en": "Proclaim the excellencies of him who called you from darkness."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "基督的榜样",
+        "en": "Christ's Example"
+      },
+      "note": {
+        "zh": "被骂不还口，担当我们的罪。",
+        "en": "Reviled, he did not revile; he bore our sins."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "灵奶",
+      "note": {
+        "zh": "纯净的、属灵的滋养。",
+        "en": "Pure spiritual nourishment."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "灵宫",
+      "note": {
+        "zh": "由信徒组成的居所。",
+        "en": "A dwelling made of believers."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "君尊的祭司",
+      "note": {
+        "zh": "全体信徒的祭司身份。",
+        "en": "Priesthood of all believers."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "客旅",
+      "note": {
+        "zh": "寄居的人。",
+        "en": "Resident foreigners."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "监督",
+      "note": {
+        "zh": "照看者。",
+        "en": "One who watches over."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在被误会、被毁谤时，试着不还口，把事情交托给公义的主。今天有没有一件可以放下的争辩？",
+    "en": "When misunderstood or slandered, try not retaliating and entrust it to the just Lord. Is there an argument you could put down today?"
+  }
+}

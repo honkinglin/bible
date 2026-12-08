@@ -1,0 +1,272 @@
+{
+  "bookId": "1peter",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "彼得前书 第 1 章：活泼的盼望",
+    "en": "1 Peter 1: A Living Hope"
+  },
+  "subtitle": {
+    "zh": "他曾照自己的大怜悯，借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望",
+    "en": "He has given us new birth into a living hope through the resurrection of Jesus Christ from the dead"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "彼得写信给分散在小亚细亚各地寄居的信徒（1–2）。他颂赞神照着大怜悯借耶稣复活重生了我们，叫我们有活泼的盼望，有不能朽坏、存留在天上的基业（3–5）。如今在百般试炼中暂时忧愁，信心经过试验，比被火试验的金子更宝贵（6–9）。先知们曾考察这救恩，连天使也愿意察看（10–12）。因此要约束心思，专心盼望，不效法从前的私欲，要圣洁，因为神是圣洁的（13–16）。他们是凭基督的宝血得赎，如同无瑕疵的羔羊（17–21）。要从心里彼此切实相爱；人如草，惟有主的道永存（22–25）。",
+    "en": "Peter writes to exiles scattered across Asia Minor (1–2). He blesses God who by great mercy has given new birth into a living hope through Jesus' resurrection, to an inheritance kept in heaven (3–5). Now for a little while grieved by various trials, their tested faith is more precious than gold refined by fire (6–9). Prophets searched into this salvation and angels long to look (10–12). So prepare your minds, hope fully, do not conform to former desires but be holy as God is holy (13–16). They were ransomed by the precious blood of Christ, a lamb without blemish (17–21). Love one another earnestly from the heart; all flesh is like grass but the word of the Lord remains (22–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「寄居的」「分散的」是什么意思？",
+        "en": "What do 'exiles' and 'scattered' mean?"
+      },
+      "answer": {
+        "zh": "这既可以指实际散居各地的信徒，也可以指在世上作客旅的身份。他们在社会上多是少数、被边缘化。这封信是写给在压力下的小群体的。",
+        "en": "Either believers literally scattered or their identity as sojourners in the world; they were minorities, often marginalized. The letter is for small communities under pressure."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "6–7 节「暂时忧愁」是不是要人压抑悲伤？",
+        "en": "Does 'grieved for a little while' (vv. 6–7) mean suppressing sorrow?"
+      },
+      "answer": {
+        "zh": "彼得承认他们真的忧愁，「百般试炼」是真实的。他提供的是一个视角：这些试炼有目的，并且是暂时的。这不是要求人假装快乐，也不是说苦难是神所加的惩罚。",
+        "en": "Peter acknowledges real grief in 'various trials'. He offers a perspective: trials have purpose and are temporary. It does not ask pretending joy nor claim suffering is God's punishment."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "15–16 节「圣洁」是什么意思？",
+        "en": "What does 'holy' (vv. 15–16) mean?"
+      },
+      "answer": {
+        "zh": "原意是「分别出来」，归给神。引自利未记（凭记忆，需核对：利 11:44 等）。重点是行为与神的性情一致，不是追求外在的完美，也不是要人隔绝世界。",
+        "en": "Originally 'set apart' for God, quoted from Leviticus (from memory; to be checked: Lev 11:44 etc.). The emphasis is conduct matching God's character, not outward perfection nor isolation from the world."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "18–19 节「宝血」「羔羊」怎么理解？",
+        "en": "How are 'precious blood' and 'lamb' (vv. 18–19) understood?"
+      },
+      "answer": {
+        "zh": "这是借逾越节羔羊的意象来描述基督的死。教会内对赎罪有不同的理论，读者可以并列了解。这些话是比喻，不是对暴力的肯定。",
+        "en": "Borrowing the Passover lamb image for Christ's death. Churches hold different atonement theories; readers may hold them side by side. It is figurative language and no endorsement of violence."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "24–25 节为什么说人如草？",
+        "en": "Why is humanity like grass (vv. 24–25)?"
+      },
+      "answer": {
+        "zh": "引自以赛亚书 40 章（凭记忆，需核对）。人的荣华会过去，神的话却永存。这是对短暂与永恒的对比，也是在逼迫中的安慰。",
+        "en": "From Isaiah 40 (from memory; to be checked). Human glory passes, God's word endures: a contrast of the fleeting and the lasting, a comfort amid persecution."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "重生的盼望",
+        "en": "Born Again to Hope"
+      },
+      "note": {
+        "zh": "照大怜悯重生，有存留在天上不能朽坏的基业。",
+        "en": "Born again by great mercy, to an imperishable inheritance."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "试炼中的喜乐",
+        "en": "Joy in Trials"
+      },
+      "note": {
+        "zh": "信心经过试验，比火炼的金子更宝贵。",
+        "en": "Tested faith is more precious than gold refined by fire."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "圣洁的生活",
+        "en": "A Holy Life"
+      },
+      "note": {
+        "zh": "约束心思，专心盼望，行事圣洁。",
+        "en": "Prepare your minds, hope fully, live holy."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "宝血与永存的道",
+        "en": "Precious Blood and the Enduring Word"
+      },
+      "note": {
+        "zh": "凭基督的宝血得赎，主的道永存。",
+        "en": "Redeemed by Christ's precious blood; the Lord's word endures."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "寄居",
+      "note": {
+        "zh": "在世上作客旅。",
+        "en": "Sojourners in the world."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "重生",
+      "note": {
+        "zh": "新的生命。",
+        "en": "New life."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "试验",
+      "note": {
+        "zh": "如金子被火炼。",
+        "en": "Like gold refined."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "圣洁",
+      "note": {
+        "zh": "分别为圣。",
+        "en": "Set apart."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "宝血",
+      "note": {
+        "zh": "基督的死。",
+        "en": "Christ's death."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "盼望是活的。今天，想一件让你「还有盼望」的小事，并记下来。",
+    "en": "Hope is living. Today think of one small thing that gives you hope and write it down."
+  }
+}
