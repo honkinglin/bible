@@ -1,0 +1,279 @@
+{
+  "bookId": "acts",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 26 章：在亚基帕王面前",
+    "en": "Acts 26: Before King Agrippa"
+  },
+  "subtitle": {
+    "zh": "我向 神所求的，不但你一个人，就是今天一切听我的，都要像我一样，只是不要像我有这些锁链",
+    "en": "I wish to God that not only you but all who hear me this day may become what I am, except for these chains."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "保罗对亚基帕王说，他自幼是最严紧的法利赛人，受审是因指望神所应许祖宗的复活（1–8）。他承认自己曾攻击拿撒勒人耶稣，把圣徒囚在监里，用刑强逼他们说亵渎的话（9–11）。他述说大马士革路上的异象，主差他到外邦人那里去（12–18），他劝人悔改，所讲不外乎先知与摩西所说（19–23）。非斯都说他癫狂了，保罗说自己讲的是真实明白话，问亚基帕是否信先知（24–27）。亚基帕说你想少微一劝便叫我作基督徒，保罗说愿众人都像他，只是不要有这些锁链；他们退下，说他没有该死该绑的罪（28–32）。",
+    "en": "Paul tells King Agrippa he lived as a strict Pharisee and is on trial for hope in God's promise to the fathers, resurrection (1–8). He admits he opposed Jesus of Nazareth, jailed saints and forced them by punishment to blaspheme (9–11). He recounts the Damascus light and the Lord's word sending him to the Gentiles to open eyes from darkness to light (12–18). He obeyed the vision, urging repentance, saying nothing beyond what the Prophets and Moses foretold (19–23). Festus says he is mad; Paul says he speaks sober truth and asks Agrippa if he believes the prophets (24–27). Agrippa says he is almost persuaded; Paul wishes all might be as he is, except for the chains; they conclude he does nothing deserving death or chains (28–32)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这是第三次讲述归主的经历，有什么不同？",
+        "en": "This is the third telling; what is different?"
+      },
+      "answer": {
+        "zh": "这里面向的是有教养的罗马与希律的听众，强调「用脚踢刺是难的」这类希腊谚语（14 节），并强调使命（16–18 节）。同一个事件，因听众而有不同的重点。",
+        "en": "For a cultured Roman and Herodian audience, it includes the Greek-style proverb 'kick against the goads' (v. 14) and stresses the commission (vv. 16–18): one event told with different emphasis for different hearers."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "10–11 节保罗承认了什么？",
+        "en": "What does Paul admit in vv. 10–11?"
+      },
+      "answer": {
+        "zh": "他承认曾囚禁圣徒、投票定他们死罪、用刑强逼他们说亵渎的话，甚至追到外邦城邑。这是对自己曾行施暴力的坦白。读者不应美化这些行为；对受过宗教暴力或胁迫的人，请寻求安全与可信任的帮助。",
+        "en": "He admits imprisoning saints, voting for their deaths and forcing them by punishment to blaspheme, even pursuing them abroad: a confession of violence. It must not be glorified; those who suffered religious violence or coercion should seek safety and trusted help."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "非斯都说保罗「癫狂」怎么回应？",
+        "en": "How does Paul answer being called 'mad'?"
+      },
+      "answer": {
+        "zh": "保罗平静地说自己讲的是真实明白话。这里的「癫狂」是当时的指责，读者不应借此把有精神困扰的人污名化；对有精神困扰的人，应鼓励寻求医疗与心理支持。",
+        "en": "Paul calmly says he speaks sober truth. 'Mad' is an accusation of the time and must not stigmatize those with mental-health struggles; encourage them to seek medical and psychological support."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "亚基帕说「少微一劝」是什么意思？",
+        "en": "What did Agrippa mean by 'almost persuade'?"
+      },
+      "answer": {
+        "zh": "这句话的意思有不同读法：是认真的、讽刺的，还是委婉拒绝。保罗的回应是真诚的愿望：愿所有人都与他一样得着信仰的喜乐，而不要有锁链。",
+        "en": "Readings vary: sincere, ironic or a polite deflection. Paul's reply is a sincere wish that all share his faith's joy, without the chains."
+      },
+      "relatedVerses": [
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "18 节「从黑暗归向光明，从撒但权下归向神」怎么读？",
+        "en": "How is 'from darkness to light, from Satan's power to God' (v. 18) read?"
+      },
+      "answer": {
+        "zh": "这是对福音的使命的描述，语言是灵界的和象征的。读者不应把它用作对任何个人或群体贴标签（例如说他人「在黑暗中」）的依据。",
+        "en": "It describes gospel mission in spiritual and symbolic language. It must not be used to label any person or group as 'in darkness'."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "受审的原因",
+        "en": "Why He Is on Trial"
+      },
+      "note": {
+        "zh": "为神所应许的盼望，就是死人复活。",
+        "en": "For the hope of God's promise: resurrection of the dead."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "曾逼迫的人",
+        "en": "The Former Persecutor"
+      },
+      "note": {
+        "zh": "他承认曾攻击信徒，用刑强逼。",
+        "en": "He admits attacking believers and forcing them by punishment."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "天上的异象",
+        "en": "The Heavenly Vision"
+      },
+      "note": {
+        "zh": "主差他到外邦人那里，使人归向光明。",
+        "en": "The Lord sends him to the Gentiles to turn people to the light."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "title": {
+        "zh": "少微一劝",
+        "en": "Almost Persuaded"
+      },
+      "note": {
+        "zh": "保罗愿众人都像他，只不要有锁链。",
+        "en": "Paul wishes all might be as he is, without the chains."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "法利赛人",
+      "note": {
+        "zh": "最严紧的教门。",
+        "en": "The strictest sect."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "刺",
+      "note": {
+        "zh": "赶牲畜的刺棒。",
+        "en": "Ox-goad."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "光明",
+      "note": {
+        "zh": "与黑暗相对。",
+        "en": "Contrasted with darkness."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "真实明白话",
+      "note": {
+        "zh": "清醒真实的话。",
+        "en": "Words of truth and sound mind."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "锁链",
+      "note": {
+        "zh": "被囚的状态。",
+        "en": "His imprisonment."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "说出自己的经历，不必用夸张的话。你今天可以怎样用「真实明白话」谈谈你所相信的？",
+    "en": "You need no exaggeration to tell your story. How could you speak of what you believe in 'true and sober' words today?"
+  }
+}
