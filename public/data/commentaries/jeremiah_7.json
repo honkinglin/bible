@@ -1,0 +1,254 @@
+{
+  "bookId": "jeremiah",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "耶利米书 第 7 章：圣殿讲道",
+    "en": "Jeremiah 7: The Temple Sermon"
+  },
+  "subtitle": {
+    "zh": "你们当听从我的话，我就作你们的 神，你们也作我的子民。",
+    "en": "Obey Me, and I will be your God, and you will be My people."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "耶利米站在圣殿门口讲道：不要倚靠「这是耶和华的殿」这句话（1–4），要改正行为、公平待人，不欺压寄居的和孤儿寡妇（5–7）。他们却一面偷盗、杀害、起假誓，一面进殿说「我们可以自由了」（9–10）。神说这殿成了贼窝，会像示罗一样被毁（11–15）。百姓向天后献祭（18），在欣嫩子谷焚烧儿女（31）。神说祂要的是听从，不是祭物（22–23）。",
+    "en": "Jeremiah stands at the temple gate: do not trust the slogan 'the temple of the LORD' (1–4), but reform your ways, deal justly, and do not oppress the foreigner, orphan and widow (5–7). They steal, murder and swear falsely, then enter the temple saying 'we are safe' (9–10). God says it has become a den of robbers and will be destroyed like Shiloh (11–15). The people bake cakes for the queen of heaven (18) and burn their children in the Valley of Hinnom (31). God asks for obedience, not sacrifice (22–23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「这是耶和华的殿」为什么是「虚谎的话」？",
+        "en": "Why is 'this is the temple of the LORD' called a lie?"
+      },
+      "answer": {
+        "zh": "当时的人相信，神的殿在耶路撒冷，所以城不会被毁。先知说，这样的信心是把神的同在当成一种保证，却不改正生活。4 节的三次重复像一句口号。神的同在不是对不义的免责。",
+        "en": "Many believed that since God's temple stood in Jerusalem, the city could not fall. The prophet says this treats God's presence as a guarantee without changing life. The threefold repetition in verse 4 sounds like a slogan. God's presence is no exemption for injustice."
+      },
+      "relatedVerses": [
+        4,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "11 节的「贼窝」是什么意思？耶稣为什么引用？",
+        "en": "What does 'den of robbers' mean, and why did Jesus quote it?"
+      },
+      "answer": {
+        "zh": "「贼窝」不是说殿里有贼，而是说贼在行恶之后跑到窝里去躲避。耶利米说，他们做了恶事再进殿，把殿当作避风港。耶稣清洁圣殿时引用这节（马可福音 11:17，凭记忆，需核对），含义同样是：宗教场所不能为不义作掩护。",
+        "en": "A 'den' is where robbers retreat after their crimes, not where they rob. Jeremiah says they do evil and then flee into the temple as a hideout. Jesus quoted the line when cleansing the temple (Mark 11:17; from memory; to be checked), with the same sense: a religious place must not cover for injustice."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "示罗发生了什么事？",
+        "en": "What happened at Shiloh?"
+      },
+      "answer": {
+        "zh": "示罗曾是帐幕所在地（约书亚记 18:1，撒母耳记上 1–4 章）。在非利士人时代约柜被夺，示罗的圣所似乎被毁（诗篇 78:60；考古证据有争议，凭记忆，需核对）。耶利米提它是说：神的殿也不是不可毁的。14–15 节说明北国以法莲被赶出，同样的事也会发生在犹大。",
+        "en": "Shiloh housed the tabernacle (Joshua 18:1; 1 Samuel 1–4). In the Philistine era the ark was captured and the sanctuary evidently destroyed (Psalm 78:60; archaeological evidence is debated; from memory; to be checked). Jeremiah's point: even God's house is not indestructible. Verses 14–15 say as Ephraim was driven out, so will Judah."
+      },
+      "relatedVerses": [
+        12,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "16 节神说「不要为这百姓祈祷」，是否要求我们不为人祷告？",
+        "en": "Does 'do not pray for this people' (v. 16) mean we should not pray for others?"
+      },
+      "answer": {
+        "zh": "这是对耶利米的特定指示，针对当时已经定案的审判，并不是普遍原则。其他经文（如耶利米书 29:7）鼓励为城市祷告，新约也鼓励为人代求。读者不宜借此对任何人放弃祷告，也不宜用它来解释为何某人的祈祷没有得到想要的答案。",
+        "en": "This is a specific instruction to Jeremiah about a judgment already decided, not a general rule. Other texts (such as Jeremiah 29:7) encourage praying for the city, and the New Testament urges intercession. Do not use it to stop praying for anyone, or to explain why a particular prayer was not answered as hoped."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "31 节焚烧儿女的陀斐特是什么？",
+        "en": "What is the Topheth in v. 31 where children were burned?"
+      },
+      "answer": {
+        "zh": "陀斐特位于欣嫩子谷，是祭祀的地方。圣经（如列王纪下 23:10）说这里有人把儿女献给火（摩洛）。这是令人震惊的事，神说这不是祂所吩咐的，也不是祂心里所想的。这节经文无法被用来为任何暴力辩护，也不适合用来对经历失去孩子的家庭说教。",
+        "en": "Topheth lay in the Valley of Hinnom, a place of sacrifice. The Bible (e.g. 2 Kings 23:10) says children were given to the fire there (Molech). It is shocking, and God says he never commanded it nor did it enter his mind. It cannot justify any violence, nor be used to lecture families who have lost children."
+      },
+      "relatedVerses": [
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "不要倚靠口号",
+        "en": "Do Not Trust Slogans"
+      },
+      "note": {
+        "zh": "神的殿不是保险。要改正行为，才能继续住在这地。",
+        "en": "God's house is not insurance. Reform of conduct is what lets them stay in the land."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "改正行为的具体内容",
+        "en": "What Reform Looks Like"
+      },
+      "note": {
+        "zh": "诚然公平、不欺压寄居者、孤儿与寡妇、不流无辜人血。信仰的内容落在社会行为上。",
+        "en": "Practicing justice, not oppressing the foreigner, orphan and widow, shedding no innocent blood. Faith lands in social conduct."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "殿也可能被毁",
+        "en": "Even the Temple Can Fall"
+      },
+      "note": {
+        "zh": "示罗的例子打破了圣所永不倒的幻想。神要的是心，不是建筑。",
+        "en": "Shiloh breaks the illusion that the sanctuary cannot fall. God wants hearts, not buildings."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "听从胜过祭物",
+        "en": "Obedience Over Sacrifice"
+      },
+      "note": {
+        "zh": "神出埃及时只吩咐一件事：听从。祭祀只有在听从的基础上才有意义。",
+        "en": "When Israel left Egypt God commanded one thing: obey. Sacrifice has meaning only on the ground of obedience."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "虚谎的话",
+      "note": {
+        "zh": "「虚谎」指不可靠、骗人的话。口号性的重复并不能保证安全。",
+        "en": "'Deceptive' means unreliable words. Repeating a slogan cannot guarantee safety."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "贼窝",
+      "note": {
+        "zh": "原文指强盗躲藏的洞。耶稣在圣殿清洁时引用。",
+        "en": "The Hebrew refers to a cave where robbers hide. Jesus quoted it when cleansing the temple."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "天后",
+      "note": {
+        "zh": "一般认为指美索不达米亚的女神伊什塔尔（凭记忆，需核对）。妇女烤饼献祭，44 章再提及。",
+        "en": "Commonly identified with the Mesopotamian goddess Ishtar (from memory; to be checked). Women bake cakes for her; chapter 44 returns to it."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "没有提说",
+      "note": {
+        "zh": "22 节是先知的修辞：重点是神最看重的是听从，而不是否定祭祀律例本身。",
+        "en": "Verse 22 is prophetic rhetoric: what God most values is obedience, not a denial that sacrificial laws exist."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "陀斐特",
+      "note": {
+        "zh": "在欣嫩子谷的祭祀场所。后来「欣嫩子谷」（Gehenna）成为审判的象征，参 19 章。",
+        "en": "A cult site in the Valley of Hinnom. 'Hinnom' (Gehenna) later became a symbol of judgment; see chapter 19."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "宗教场所、仪式与话语不是安全保证。神问的是我们如何待人、如何听从。你可以问问自己：我是否把去教会当作心里的「保险」？神要的是改正的生活与公平的行动。",
+    "en": "Religious places, rituals and words are not security. God asks how we treat people and whether we obey. Ask yourself: do I treat church attendance as 'insurance'? God wants reformed living and just action."
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "bookId": "jeremiah",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "耶利米书 第 2 章：离弃活水的泉源",
+    "en": "Jeremiah 2: Forsaking the Fountain of Living Water"
+  },
+  "subtitle": {
+    "zh": "因为我的百姓做了两件恶事， 就是离弃我这活水的泉源， 为自己凿出池子， 是破裂不能存水的池子。",
+    "en": "they have forsaken Me, the fountain of living water, and they have dug their own cisterns — broken cisterns that cannot hold water."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "神回忆以色列幼年的爱情：在旷野跟随祂，如同新婚的新妇（2–3）。他们的祖先却离弃神，随从虚无的神（5–8）。神提出控诉：没有哪一国换过自己的神，我的百姓却换了（10–11），并犯了两件恶：离弃活水泉源，自凿破裂的池子（13）。他们向埃及与亚述寻求依靠（18），又向偶像说「你是我的父」（27），神说他们的罪痕洗不去（22）。",
+    "en": "God recalls Israel's early devotion, following him in the wilderness like a bride (2–3). Their ancestors forsook him for worthless things (5–8). God lays out the charge: no nation changes its gods, yet my people have (10–11). The two evils: they forsook the fountain of living water and dug broken cisterns (13). They seek help from Egypt and Assyria (18), call wood 'my father' (27), and their stain cannot be washed away (22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "2:2 的「新婚之爱」为什么要回忆？",
+        "en": "Why recall the bridal love in 2:2?"
+      },
+      "answer": {
+        "zh": "神用婚姻与新婚的爱来描绘以色列最初在旷野的信靠，那时他们没有土地与保障，只能依靠神。回忆的目的是对比：当初的忠诚与如今的离弃。「新妇」在这里是约的比喻，说明关系的亲密，并不是对女性的评价。",
+        "en": "God uses marriage and bridal love to picture Israel's first trust in the wilderness, when they had no land or security and depended on him. The memory serves as contrast with present abandonment. 'Bride' is a covenant metaphor for intimacy, not a statement about women."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "13 节的「活水泉源」与「破裂的池子」是什么比喻？",
+        "en": "What do the fountain and the broken cisterns mean?"
+      },
+      "answer": {
+        "zh": "在干旱的近东，活水泉源是不断涌出的水源，池子则靠积存雨水，破裂的池子留不住水。神是泉源，偶像与外国联盟是池子。比喻的重点是：人不是没有信靠，而是把信靠放在无法供给的东西上。这与约翰福音 4:14、7:38 的「活水」用法有联系，但此处原义是对背约的控诉。",
+        "en": "In the arid Near East a living spring flows continually, while a cistern collects rain, and a cracked one holds nothing. God is the spring; idols and foreign alliances are cisterns. The point is that people do trust, but in things that cannot supply. It is linked with 'living water' in John 4:14, 7:38, though here it is an indictment of covenant breach."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "20–25 节把以色列比作发情的骆驼、野驴，这不是侮辱吗？",
+        "en": "Isn't comparing Israel to a camel and wild donkey in heat insulting?"
+      },
+      "answer": {
+        "zh": "23–24 节确实用动物发情的粗朴形象描述崇拜巴力的狂热，包括当时与生育宗教有关的仪式（凭记忆，需核对）。这是先知的修辞，目标在偶像崇拜与背约，不是一般性别或身体的评价。读者不宜把这些形象用来羞辱任何人的性或身体。",
+        "en": "Verses 23–24 use blunt animal images of rut for the frenzy of Baal worship, including fertility-cult practices of the day (from memory; to be checked). This is prophetic rhetoric aimed at idolatry and covenant breach, not a general judgment on gender or bodies. These images should not be used to shame anyone's sexuality or body."
+      },
+      "relatedVerses": [
+        20,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "18 节说喝埃及与亚述的水是什么意思？",
+        "en": "What does drinking Egypt's and Assyria's water mean?"
+      },
+      "answer": {
+        "zh": "埃及与亚述是当时的强国，犹大常通过结盟寻求安全。「喝水」是向他们寻求保护的比喻。先知的立场是：靠外国联盟而不靠神，到头来仍会失望。36–37 节预言他们会因埃及蒙羞。",
+        "en": "Egypt and Assyria were the great powers, and Judah often sought safety through alliances. Drinking their water pictures seeking protection from them. The prophet's view is that relying on foreign alliances rather than God ends in disappointment; verses 36–37 say they will be put to shame by Egypt."
+      },
+      "relatedVerses": [
+        18,
+        36,
+        37
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "34–35 节说衣襟上有穷人的血，是什么罪？",
+        "en": "What is the sin of 'blood of the poor' on the skirts in vv. 34–35?"
+      },
+      "answer": {
+        "zh": "先知把宗教的背叛与社会的不义放在一起：他们一面说「我无辜」，一面伤害了无辜的穷人。神的控诉不只关乎拜谁，也关乎如何对待弱者。读者可以看到，自称无罪与实际行为的落差，是先知反复指出的问题。",
+        "en": "The prophet joins religious betrayal with social injustice: they say 'I am innocent' while having harmed innocent poor people. God's charge concerns not only whom they worship but how they treat the weak. Prophets repeatedly point to the gap between claimed innocence and actual conduct."
+      },
+      "relatedVerses": [
+        34,
+        35
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "初爱的回忆",
+        "en": "Remembering First Love"
+      },
+      "note": {
+        "zh": "神记得以色列在旷野的信靠。回忆不是为了羞辱，而是邀请他们回到最初的关系。",
+        "en": "God remembers Israel's trust in the wilderness. The memory is not to shame but to invite a return to the original relationship."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "换神的荒谬",
+        "en": "The Absurdity of Swapping Gods"
+      },
+      "note": {
+        "zh": "没有国家会换自己的神，以色列却把荣耀换成无益的。两件恶：离弃泉源与自凿破池。",
+        "en": "No nation swaps its gods, yet Israel exchanged its glory for something useless. Two evils: abandoning the spring and digging cracked cisterns."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        18,
+        19,
+        36,
+        37
+      ],
+      "title": {
+        "zh": "倚靠外邦的徒劳",
+        "en": "The Futility of Foreign Alliances"
+      },
+      "note": {
+        "zh": "犹大向埃及与亚述求助，神说这只会带来羞愧。真正的安全来自神，不来自政治算计。",
+        "en": "Judah turns to Egypt and Assyria, and God says it will bring shame. True security comes from God, not political calculation."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "遭难时才呼求",
+        "en": "Calling Only in Trouble"
+      },
+      "note": {
+        "zh": "他们平时对木头说「你是我的父」，患难时才说「起来拯救」。神反问：你们自己造的神在哪里？",
+        "en": "They call wood 'my father' in good times and cry 'save us' in trouble. God asks: where are the gods you made?"
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "恩爱",
+      "note": {
+        "zh": "希伯来文 hesed，指约中的忠诚之爱。神回忆以色列当初的 hesed，也是在暗示祂自己对约的忠诚始终没变。",
+        "en": "Hebrew hesed means covenant loyalty. God recalls Israel's early hesed, and implicitly his own loyalty to the covenant never wavered."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "破裂的池子",
+      "note": {
+        "zh": "池子是凿在岩石里蓄积雨水的坑，若有裂缝就留不住水。比喻人造的依靠看似可靠，到了干旱时刻就失效。",
+        "en": "Cisterns were rock-cut pits that stored rainwater; a crack made them useless. The image: man-made supports look reliable but fail in the dry season."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "上等的葡萄树",
+      "note": {
+        "zh": "葡萄树是以色列的常用比喻（也见以赛亚书 5 章）。神栽的是上等真种子，却长成了坏枝子，指的是行为与本来身份不符。",
+        "en": "The vine is a common image for Israel (also Isaiah 5). God planted a choice seed, yet it turned into a wild vine: conduct no longer matched identity."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "罪孽的痕迹",
+      "note": {
+        "zh": "「硷」与「肥皂」是当时的洗涤剂。他们用再多宗教仪式也洗不去，因为问题在心，不在表面。",
+        "en": "Lye and soap were the cleaning agents of the time. No amount of ritual washes it away, because the problem is the heart, not the surface."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "你是我的父",
+      "note": {
+        "zh": "对木头石头说这话是对偶像最直接的荒谬描写：把生命的来源归给死物。",
+        "en": "Saying this to wood and stone is the starkest absurdity: crediting dead things with being the source of life."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "人总要找依靠，问题是依靠的对象是否能供给。你可以问自己：我在把信靠放在哪些「破池子」上，是成就、关系、安全感，还是别的？神邀请你回到泉源，不是带着羞辱，而是带着邀请。",
+    "en": "People always lean on something; the question is whether it can supply. Ask yourself: which 'broken cisterns' am I trusting, such as achievement, relationships or security? God invites you back to the fountain, not with shame but with invitation."
+  }
+}

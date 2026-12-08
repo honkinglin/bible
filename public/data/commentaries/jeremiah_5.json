@@ -1,0 +1,248 @@
+{
+  "bookId": "jeremiah",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "耶利米书 第 5 章：寻找一个义人",
+    "en": "Jeremiah 5: Searching for One Just Person"
+  },
+  "subtitle": {
+    "zh": "看看有一人行公义求诚实没有？",
+    "en": "anyone who acts justly, anyone who seeks the truth"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "神叫耶利米在耶路撒冷街上寻找：若能找到一个行公义、求诚实的人，就赦免这城（1）。人们虽然起誓，却是假的（2），面对责打也不悔改（3）。先知本以为穷人无知，才发现大人物也一样（4–5）。他们富足却不为孤儿伸冤（26–28），假先知说谎话，祭司借此掌权，百姓也喜欢这样（30–31）。神说审判要来，但「也不将你们毁灭净尽」（18）。",
+    "en": "God sends Jeremiah through Jerusalem's streets: if one person who acts justly and seeks truth is found, the city will be forgiven (1). People swear oaths falsely (2) and refuse correction (3). He thought only the poor were foolish, then found the great were the same (4–5). The wealthy do not defend the orphan (26–28), prophets prophesy falsely, priests rule by them, and people love it (30–31). Judgment will come, yet 'I will not make a full end' (18)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "神真的在找一个义人吗？",
+        "en": "Is God really searching for one righteous person?"
+      },
+      "answer": {
+        "zh": "1 节的搜寻有点像创世记 18 章亚伯拉罕为所多玛代求。重点不是神不知道，而是用这个比喻说明城的败坏已到了怎样的程度：找不到一个。神在这里提出的条件很低，只要一个人，就愿意赦免。这显出审判并非神渴望的结果。",
+        "en": "The search recalls Abraham's intercession for Sodom (Genesis 18). It is not that God does not know; the image shows how deep corruption goes: not one can be found. The bar is low, a single person, and God is willing to forgive. It shows judgment is not what God longs for."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么说起誓是假的（2 节）？",
+        "en": "Why are their oaths called false (v. 2)?"
+      },
+      "answer": {
+        "zh": "他们口说「指着永生的耶和华起誓」，生活却不符。在古代起誓是对神的承诺，所以假誓是严重的。先知强调口头的宗教话语若无行动，神不接受。7 节也指出他们指着「不是神的」起誓。",
+        "en": "They say 'as the LORD lives', yet their lives do not match. Oaths were promises made before God, so false ones were serious. The prophet insists that religious speech without action is not accepted; verse 7 adds they swear by 'no-gods'."
+      },
+      "relatedVerses": [
+        2,
+        7
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "7–8 节的淫乱是字面还是比喻？",
+        "en": "Are the adultery charges in vv. 7–8 literal or figurative?"
+      },
+      "answer": {
+        "zh": "耶利米书里「淫乱」常指对神的背约，但这里「娼妓家」「邻舍之妻」更像是字面的社会罪行，二者并列在先知的控诉里。读者可以承认两种层面都存在。这些经文是对行为者的控诉，不能用来评断受害者，也不应将性问题简化为对女性的指责。",
+        "en": "In Jeremiah 'adultery' often means covenant betrayal, but 'brothels' and 'neighbor's wife' here sound literal, and both layers appear in the indictment. These texts accuse perpetrators; they should not be used to judge victims or to reduce sexual issues to blaming women."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "14 节「我使我的话在你口中为火」是什么意思？",
+        "en": "What does 'I will make my words in your mouth a fire' (v. 14) mean?"
+      },
+      "answer": {
+        "zh": "百姓说「灾祸必不临到我们」，神就让耶利米的话成为火，把他们烧尽。这说明先知的话不是个人意见，而是有实际果效的神的话。它也让耶利米感到沉重（20:9），因为话语带来的是他不愿见到的后果。",
+        "en": "The people say 'disaster will not come', so God makes Jeremiah's words a fire that consumes them. The prophet's words are not personal opinion but effective divine word. It weighs on Jeremiah (20:9), for the words bring consequences he does not want to see."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "22–24 节的海岸与秋雨说明什么？",
+        "en": "What do the sea boundary and the rains in vv. 22–24 show?"
+      },
+      "answer": {
+        "zh": "神用沙作海的界限，说明祂能使最强大的自然力量受约束，而他们却不敬畏祂。「秋雨春雨」是农业依赖的雨季，神叫雨按时降下，是白白的恩典。罪使他们看不到这些日常的供应。",
+        "en": "God set sand as the sea's boundary, showing he restrains the greatest natural forces, yet they do not fear him. The autumn and spring rains are the agricultural lifeline, given in season as grace. Sin blinds them to everyday provision."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "找不到义人",
+        "en": "No One Found"
+      },
+      "note": {
+        "zh": "神的标准不高，只求一人，却没有找到。这是对整座城道德状况的控诉。",
+        "en": "God's bar is low, only one, and none is found. It is an indictment of the whole city's moral condition."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "从穷人到大人物",
+        "en": "From the Poor to the Great"
+      },
+      "note": {
+        "zh": "先知先以为只有穷人愚昧，后来发现大人物也一样。罪不分地位。",
+        "en": "The prophet first thinks only the poor are foolish, then finds the powerful the same. Sin does not respect rank."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "富足却不伸冤",
+        "en": "Rich, Yet Not Defending the Weak"
+      },
+      "note": {
+        "zh": "他们因欺诈而富足，却不为孤儿与穷人伸冤。信仰的真假体现在对弱者的态度。",
+        "en": "They grow rich by deceit but do not defend the orphan or poor. True faith shows in how the weak are treated."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        30,
+        31
+      ],
+      "title": {
+        "zh": "百姓喜爱假预言",
+        "en": "People Love the False"
+      },
+      "note": {
+        "zh": "先知说谎，祭司掌权，百姓也喜爱这样。问题不只是领袖，也包括愿意听好话的人。",
+        "en": "Prophets lie, priests rule through them, and people love it. The problem is not only leaders but those who prefer pleasant words."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "行公义求诚实",
+      "note": {
+        "zh": "「公义」(mishpat) 与「诚实」(emunah) 是约中的基本要求。神找的不是完美的人，而是活出这两样的人。",
+        "en": "Mishpat (justice) and emunah (faithfulness) are basic covenant requirements. God looks not for perfection but for someone living these out."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "刚硬过于磐石",
+      "note": {
+        "zh": "形容拒绝受教。这个比喻也用在以西结书 3:9 等处。",
+        "en": "Describes refusing correction, a figure also used elsewhere, e.g. Ezekiel 3:9."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "火",
+      "note": {
+        "zh": "对比 23:29 神的话如火。神的话在先知口中带着能力。",
+        "en": "Compare 23:29, where God's word is like fire. God's word carries power in the prophet's mouth."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "沙为海的界限",
+      "note": {
+        "zh": "古人把海看作混乱的力量。神以沙为界，显示祂的主权。",
+        "en": "Ancients saw the sea as a chaotic force. God setting sand as its limit shows his sovereignty."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "到了结局",
+      "note": {
+        "zh": "先知问「结局你们怎样行呢」，把听众从当下的舒适推到后果面前。",
+        "en": "The prophet asks 'what will you do at the end?', pushing listeners from present comfort toward consequences."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "信仰的真假常在日常里显出来：诚实、公义、对弱者的态度。你可以问自己：在我的圈子里，我是否愿意做那「一个人」，说真话、不随波逐流？但也要记得，神的目标是赦免，不是找人定罪。",
+    "en": "Faith shows in everyday things: honesty, justice, treatment of the weak. Ask yourself: in my circle, am I willing to be that 'one person' who speaks truth and does not drift with the crowd? Remember that God's aim is forgiveness, not finding people to condemn."
+  }
+}
