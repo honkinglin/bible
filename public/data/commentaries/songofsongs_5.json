@@ -1,0 +1,247 @@
+{
+  "bookId": "songofsongs",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "雅歌 第 5 章：敲门的良人",
+    "en": "Song of Songs 5: The Beloved at the Door"
+  },
+  "subtitle": {
+    "zh": "我身睡卧，我心却醒",
+    "en": "I sleep, but my heart is awake"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "男子说：我妹子，我新妇，我进了我的园中，采了我的没药和香料（1）。女子说：我身睡卧，我心却醒（2）。他敲门说：求你给我开门（2）。她说：我脱了衣裳，怎能再穿上呢？（3）。他从门孔伸进手来，我便因他动了心（4）。我起来给良人开门，我的两手滴下没药（5）。我开了门，我的良人却已转身走了；我寻找他，竟寻不见（6）。巡逻看守的人遇见我，打了我，伤了我，夺去我的披肩（7）。我嘱咐你们：若遇见我的良人，要告诉他，我因思爱成病（8）。众女子问：你的良人比别人的有何强处？（9）。她描述他：白而且红，头如精金，眼如鸽子，腿如白玉石柱（10–15）。他全然可爱，这是我的良人，这是我的朋友（16）。",
+    "en": "He says: I have come into my garden, my sister, my bride; I gathered my myrrh and spice (1). She: I slept, but my heart was awake (2). He knocked: open to me (2). She: I have taken off my robe, must I put it on again? I have washed my feet, must I soil them (3)? He reached through the latch-opening and my heart was stirred (4). I rose to open for my beloved, and my hands dripped with myrrh (5). I opened to him but he had turned and gone; I sought him but did not find him (6). The watchmen found me, beat me and wounded me, and took my cloak (7). I charge you, daughters of Jerusalem: if you find my beloved tell him I am faint with love (8). They ask: how is your beloved better than others (9)? She describes him: radiant and ruddy, head like gold, eyes like doves, legs like marble pillars (10–15). He is altogether desirable; this is my beloved, this is my friend (16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "2–7 节这个情节怎么读？",
+        "en": "How to read the episode in vv. 2–7?"
+      },
+      "answer": {
+        "zh": "这是一场梦般的情节：爱人夜里敲门，她犹豫（3 节），终于起来开门，他却已离去；她出去寻找，却被看守者打伤。许多学者认为这表现爱情中的迟疑、错过与失落，也有人把它读为神人关系中的「隐藏」。读者可以看到：爱情不总是顺利，错过和痛苦也在其中。",
+        "en": "A dream-like episode: the beloved knocks at night; she hesitates (v. 3), finally rises to open, but he has gone; she goes out to seek and is beaten by the watchmen. Many see love's hesitation, missed moments and loss; others read the 'hiddenness' of God. Love is not always smooth; missed chances and pain belong to it."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "7 节看守者打她，怎么看？",
+        "en": "How to view the watchmen beating her in v. 7?"
+      },
+      "answer": {
+        "zh": "7 节巡逻者打了她、伤了她、夺去她的披肩。对比 3:3 他们只是被问路。这是文本中对一个夜间在街上的女子遭受暴力的描写，是诗中的一个不幸情节。读者不应把它看作应当如此的事，也不应从中推出女子「不该夜间外出」；更适合的读法是：它显示她为寻找爱人所付出的代价与所受的不公。",
+        "en": "In verse 7 the watchmen beat and wound her and take her cloak, unlike 3:3 where she only asks them. It depicts violence against a woman in the street at night, an unfortunate episode in the poem. It should not be taken as how things ought to be, nor as implying she 'should not go out at night'; better read as showing the cost and injustice she suffers seeking her beloved."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "3 节她的犹豫是什么意思？",
+        "en": "What does her hesitation in v. 3 mean?"
+      },
+      "answer": {
+        "zh": "3 节她说「我脱了衣裳，怎能再穿上呢？我洗了脚，怎能再玷污呢？」听起来是一种慵懒或迟疑。学者对这句话的含义有不同解读：有人读为玩笑式的拖延，也有人读为内心的迟疑与犹豫（凭记忆，需核对）。无论哪种，它为后面的错过埋下伏笔。",
+        "en": "In verse 3 she says: I have taken off my robe, must I put it on again; I have washed my feet, must I soil them? It sounds like drowsy reluctance. Scholars read it as playful delay or inner hesitation (from memory; to be checked). Either way it sets up the missed moment."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "10–16 节的描述有什么特别？",
+        "en": "What is special in the description in vv. 10–16?"
+      },
+      "answer": {
+        "zh": "这是雅歌中唯一由女子详细描述男子身体的段落，用了金、象牙、宝石、柱子等意象。它与 4 章男子对女子的赞美相对应。这显示：雅歌里的欣赏是双向的，不是单方面的凝视。",
+        "en": "It is the Song's only extended description of the man's body by the woman, using gold, ivory, jewels, pillars. It parallels his praise of her in chapter 4. The appreciation in the Song is mutual, not a one-sided gaze."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "16 节「我的朋友」有什么意义？",
+        "en": "What is the significance of 'my friend' in v. 16?"
+      },
+      "answer": {
+        "zh": "16 节结尾，她称他是「我的良人」，也是「我的朋友」。在炽热的赞美之后，这个朴素的词表明：爱情不只是吸引与渴望，也包括友谊。这是对婚姻与亲密关系中「友谊」的一个肯定。",
+        "en": "In verse 16 she calls him 'my beloved' and 'my friend'. After ardent praise this plain word shows love is not only attraction and desire but friendship. It affirms friendship in marriage and intimacy."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "进了我的园中",
+        "en": "I Have Come Into My Garden"
+      },
+      "note": {
+        "zh": "亲密的实现。",
+        "en": "Intimacy fulfilled."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "我身睡卧，我心却醒",
+        "en": "I Slept but My Heart Was Awake"
+      },
+      "note": {
+        "zh": "犹豫与渴慕。",
+        "en": "Hesitation and longing."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "寻不见，反被打伤",
+        "en": "Not Found, and Beaten"
+      },
+      "note": {
+        "zh": "失落与不公。",
+        "en": "Loss and injustice."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "我的良人，我的朋友",
+        "en": "My Beloved, My Friend"
+      },
+      "note": {
+        "zh": "爱情中的友谊。",
+        "en": "Friendship within love."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "心",
+      "note": {
+        "zh": "原文 libbi。",
+        "en": "Hebrew libbi."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "门孔",
+      "note": {
+        "zh": "原文 chor。",
+        "en": "Hebrew chor."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "神不守舍",
+      "note": {
+        "zh": "原文 yatse'ah nafshi。",
+        "en": "Hebrew yatse'ah nafshi."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "披肩",
+      "note": {
+        "zh": "原文 redid。",
+        "en": "Hebrew redid."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "朋友",
+      "note": {
+        "zh": "原文 re'i。",
+        "en": "Hebrew re'i."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "爱里有错过，也有伤害；但对爱人的描述，常常是在失去时才更清晰。",
+    "en": "Love includes missed moments and wounds; a lover's portrait is often clearest in loss."
+  }
+}

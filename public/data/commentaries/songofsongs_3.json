@@ -1,0 +1,250 @@
+{
+  "bookId": "songofsongs",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "雅歌 第 3 章：夜间的寻找",
+    "en": "Song of Songs 3: Seeking in the Night"
+  },
+  "subtitle": {
+    "zh": "我刚离开他们就遇见我心所爱的",
+    "en": "I had just passed them when I found the one I love"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "女子说：我夜间躺卧在床上，寻找我心所爱的，却寻不见（1）。我要起来，游行城中，在街市上寻找（2）。城中巡逻看守的人遇见我，我问他们：你们看见我心所爱的没有？（3）。我刚离开他们就遇见我心所爱的；我拉住他，不容他走，领他入我母家（4）。她再次嘱咐众女子：不要惊动、不要叫醒我所亲爱的（5）。那从旷野上来、如烟柱、以没药和乳香薰的是谁呢？（6）。看哪，是所罗门的轿，四围有六十个勇士（7–8）。所罗门用黎巴嫩木制造华轿，轿柱银做，轿底金做，坐垫紫色（9–10）。锡安的众女子啊，你们出去观看所罗门王，头戴冠冕，就是在他婚筵的日子、心中喜乐的时候（11）。",
+    "en": "She says: on my bed at night I sought the one my heart loves; I sought him but did not find him (1). I will rise and go about the city, in the streets and squares (2). The watchmen found me and I asked: have you seen the one my heart loves (3)? I had just passed them when I found him; I held him and would not let go until I brought him to my mother's house (4). Again she charges the daughters of Jerusalem not to stir love (5). Who is this coming up from the wilderness like a column of smoke, perfumed with myrrh and frankincense (6)? Behold Solomon's carriage, sixty mighty men around it (7–8). King Solomon made himself a carriage of Lebanon wood with silver posts, gold base and purple seat (9–10). Daughters of Zion, go out and look at King Solomon wearing the crown his mother placed on him on his wedding day, the day of his heart's gladness (11)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1–5 节是梦还是现实？",
+        "en": "Is vv. 1–5 a dream or reality?"
+      },
+      "answer": {
+        "zh": "女子夜间寻找爱人，在街市上遇见看守的人，又找到爱人，带他回母家。许多学者认为这是一场梦或幻想（因为「夜间」「躺卧」，以及场景的跳跃性），也有人认为这是一个诗意的叙事。无论哪种读法，主题是寻找与相聚：爱情中的渴慕与失而复得。",
+        "en": "The woman seeks her beloved at night, meets the watchmen, finds him and brings him to her mother's house. Many scholars see a dream or fantasy (given 'night', 'bed' and the scene's jumps), others a poetic narrative. In either reading the theme is seeking and reunion: longing and recovery in love."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "6–11 节「所罗门的轿」是什么？",
+        "en": "What is 'Solomon's carriage' in vv. 6–11?"
+      },
+      "answer": {
+        "zh": "这是一幅婚礼游行的画面：尘土中的烟柱、香料、勇士护卫、华丽的轿子。11 节「婚筵的日子」说明这是婚礼。一些学者认为所罗门在这里是对「理想的新郎」的描写；也有人认为这是对君王排场的写实。读者宜注意：它与前面女子寻找的私密场景形成对比：一个是公开的盛典，一个是内心的渴望。",
+        "en": "A wedding procession: a column of smoke, perfumes, mighty guards, a splendid carriage. 'Day of his wedding' in verse 11 marks it as a wedding. Some see Solomon as the 'ideal bridegroom'; others a realistic depiction of royal pomp. It contrasts with the woman's private seeking: a public ceremony versus inner longing."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么她问「看守的人」？",
+        "en": "Why does she ask the watchmen?"
+      },
+      "answer": {
+        "zh": "3 节她问巡逻的人是否见过她的爱人。这个情节在 5:7 会再次出现，但那一次看守的人打了她。这里的「寻找」在 3:4 得到圆满，而 5 章则以失败告终。读者可以对比两个场景，体会爱情中「得」与「失」的不同面。",
+        "en": "In verse 3 she asks the patrolling watchmen if they have seen her beloved. The scene recurs in 5:7, where the watchmen beat her. Here the 'seeking' ends in success in 3:4, while chapter 5 ends in loss. Comparing the scenes shows love's different faces of finding and losing."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「入我母家」有什么意义？",
+        "en": "What does 'my mother's house' signify?"
+      },
+      "answer": {
+        "zh": "4 节女子把爱人领到「母家」「怀我者的内室」。在古代近东，母亲的家常与婚姻安排、家族认可有关（创世记 24:28，凭记忆，需核对）。这暗示女子希望爱情得到家族的接纳，也表现她主动的角色。",
+        "en": "In verse 4 she brings her beloved to 'my mother's house', 'the chamber of her who conceived me'. In the ancient Near East the mother's house relates to marriage arrangements and family recognition (Genesis 24:28; from memory; to be checked). It hints she seeks family acceptance for the relationship and shows her initiative."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这一章如何被寓意解读？",
+        "en": "How is this chapter read allegorically?"
+      },
+      "answer": {
+        "zh": "在犹太与基督教传统中，女子的寻找常被读为灵魂寻找神：「寻找，却寻不见」「遇见」「不容他走」。这种读法有长久的传统，也有它的价值。但读者应同时尊重文本的字面意义：它首先是对人间爱情的歌唱。两种读法并不一定互相排斥。",
+        "en": "In Jewish and Christian tradition the woman's seeking is often read as the soul seeking God: 'sought but did not find', 'found', 'would not let go'. The reading has long tradition and value. Readers should also honor the literal sense: it first sings of human love. The two need not exclude each other."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "寻找，却寻不见",
+        "en": "I Sought but Did Not Find"
+      },
+      "note": {
+        "zh": "渴慕的追寻。",
+        "en": "The pursuit of longing."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "拉住他，不容他走",
+        "en": "I Held Him and Would Not Let Go"
+      },
+      "note": {
+        "zh": "相聚。",
+        "en": "Reunion."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "所罗门的轿",
+        "en": "Solomon's Carriage"
+      },
+      "note": {
+        "zh": "婚礼的游行。",
+        "en": "The wedding procession."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "婚筵的日子",
+        "en": "His Wedding Day"
+      },
+      "note": {
+        "zh": "喜乐的时候。",
+        "en": "The day of gladness."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "寻找",
+      "note": {
+        "zh": "原文 biqqashti。",
+        "en": "Hebrew biqqashti."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "看守的人",
+      "note": {
+        "zh": "原文 shomerim。",
+        "en": "Hebrew shomerim."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "母家",
+      "note": {
+        "zh": "原文 bet immi。",
+        "en": "Hebrew bet immi."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "华轿",
+      "note": {
+        "zh": "原文 appiryon，含义有争议（凭记忆，需核对）。",
+        "en": "Hebrew appiryon, disputed meaning (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "婚筵",
+      "note": {
+        "zh": "原文 chatunnah。",
+        "en": "Hebrew chatunnah."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "爱里有寻找，也有失而复得。不要因为暂时找不到，就放弃寻找。",
+    "en": "Love has seeking and finding again. Do not give up seeking just because you cannot find for now."
+  }
+}

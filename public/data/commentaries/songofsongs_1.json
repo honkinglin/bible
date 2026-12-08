@@ -1,0 +1,248 @@
+{
+  "bookId": "songofsongs",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "雅歌 第 1 章：爱情比酒更美",
+    "en": "Song of Songs 1: Your Love Is Better Than Wine"
+  },
+  "subtitle": {
+    "zh": "愿他用口与我亲嘴；因你的爱情比酒更美",
+    "en": "Let him kiss me with the kisses of his mouth! For your love is more delightful than wine"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "这是所罗门的歌，是歌中的雅歌（1）。女子开口：愿他用口与我亲嘴，因你的爱情比酒更美（2）。你的名如同倒出来的香膏，所以众童女都爱你（3）。愿你吸引我，我们就快跑跟随你；王带我进了内室（4）。她对耶路撒冷的众女子说：我虽然黑，却是秀美；不要因日头把我晒黑了就轻看我；我同母的弟兄使我看守葡萄园，我自己的葡萄园却没有看守（5–6）。她问爱人在何处牧羊（7）。他回答并赞美她：我的佳偶，你甚美丽，你的眼好像鸽子眼（8–10、15）。她也说：我的良人哪，你甚美丽可爱（16）。",
+    "en": "The Song of Songs, which is Solomon's (1). The woman speaks first: let him kiss me with the kisses of his mouth, for your love is better than wine (2). Your name is like perfume poured out, so the maidens love you (3). Draw me after you, let us run; the king has brought me into his chambers (4). She tells the daughters of Jerusalem: I am dark but lovely; do not stare at me because the sun has darkened me; my mother's sons were angry with me and made me keeper of the vineyards, but my own vineyard I have not kept (5–6). She asks where he pastures his flock (7). He answers and praises her: you are beautiful, my darling; your eyes are doves (8–10, 15). She replies: you are handsome, my beloved, and delightful (16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "雅歌是一本什么样的书？",
+        "en": "What kind of book is the Song of Songs?"
+      },
+      "answer": {
+        "zh": "雅歌是一组爱情诗，以对话与独白的方式，歌唱男女之间的爱与渴慕。「歌中的雅歌」意为「最美的歌」。书中从头到尾几乎没有直接提到神（只有 8:6 的「耶和华的烈焰」一说，凭记忆，需核对）。读者对它有几种主要读法：按字面是对爱情与婚姻的赞美；按寓意是神与以色列或基督与教会的爱；也有人综合两者。读者可以保留这个开放性。",
+        "en": "The Song is a collection of love poems in dialogue and monologue celebrating love and desire between a man and a woman. 'Song of Songs' means 'the finest song'. God is hardly mentioned directly (only perhaps 8:6, 'flame of the LORD'; from memory; to be checked). Main readings: literal praise of love and marriage; allegory of God and Israel or Christ and church; or a combination. Readers may keep this openness."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "5–6 节「我虽然黑」是什么意思？",
+        "en": "What does 'I am dark' mean in vv. 5–6?"
+      },
+      "answer": {
+        "zh": "女子说自己「黑，却是秀美」，并解释是因日晒（她在葡萄园劳作）。「基达的帐棚」是黑色的羊毛帐篷，「所罗门的幔子」是华美的宫廷帘幕（凭记忆，需核对）。这是一个对自己肤色先防御、后肯定的表述。读者宜注意：这里的「黑」是劳动的痕迹，不是低人一等；文本以「秀美」肯定了她。",
+        "en": "The woman says she is 'dark yet lovely' and explains it is from the sun (she worked in vineyards). 'Tents of Kedar' were black goat-hair tents and 'curtains of Solomon' splendid court hangings (from memory; to be checked). It is a defensive-then-affirming statement about her skin. 'Dark' here is a mark of labor, not inferiority; the text affirms her as lovely."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "6 节「我自己的葡萄园却没有看守」是什么意思？",
+        "en": "What does 'my own vineyard I have not kept' mean in v. 6?"
+      },
+      "answer": {
+        "zh": "在雅歌中，「葡萄园」常是女性自身与爱情的隐喻（如 8:12）。她被兄弟安排去看守别人的葡萄园，却顾不上自己的。这既是劳动的现实，也暗示她在家庭权力下的处境。这里已出现全书的一个张力：女子的自主与家庭的控制。",
+        "en": "In the Song, 'vineyard' is often a metaphor for the woman herself and her love (e.g., 8:12). Her brothers made her keeper of others' vineyards while she could not tend her own. It is both labor reality and a hint of her situation under family authority. A tension of the book appears: the woman's agency versus family control."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这些热烈的话怎么读？",
+        "en": "How to read these ardent words?"
+      },
+      "answer": {
+        "zh": "2–4 节是对亲吻、拥抱、亲密的直接渴望。圣经没有回避人类的性爱与情感，并把它看为创造中的美好部分（创世记 2:24–25，凭记忆，需核对）。同时，读者宜注意：雅歌是诗歌，其语言与意象并不是行为的准则或手册，而且应当放在尊重与相互的关系中来理解。",
+        "en": "Verses 2–4 directly express desire for kisses, embrace and intimacy. Scripture does not avoid human sexual love and affection and regards it as part of good creation (Genesis 2:24–25; from memory; to be checked). Yet the Song is poetry; its language and imagery are not rules or manuals, and should be read within a context of respect and mutuality."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "谁在说话？",
+        "en": "Who is speaking?"
+      },
+      "answer": {
+        "zh": "雅歌的说话者没有明确标示：女子、男子，以及「耶路撒冷的众女子」（合唱）。和合本在部分地方加了「新郎」「新娘」的标注，但这些是编者所加。读者可以通过语气与人称判断，也要留意不同译本的差异。",
+        "en": "The speakers are not labeled: the woman, the man, and 'the daughters of Jerusalem' (chorus). The CUV adds 'bridegroom' and 'bride' in some places, but these are editorial. Readers can tell by tone and pronouns, and should note differences among versions."
+      },
+      "relatedVerses": [
+        2,
+        4,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "歌中的雅歌",
+        "en": "The Song of Songs"
+      },
+      "note": {
+        "zh": "最美的歌。",
+        "en": "The finest song."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "爱情比酒更美",
+        "en": "Love Better Than Wine"
+      },
+      "note": {
+        "zh": "渴慕的开篇。",
+        "en": "An opening of desire."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "我虽黑却秀美",
+        "en": "Dark Yet Lovely"
+      },
+      "note": {
+        "zh": "对自己的肯定。",
+        "en": "Self-affirmation."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16
+      ],
+      "title": {
+        "zh": "彼此的赞美",
+        "en": "Mutual Praise"
+      },
+      "note": {
+        "zh": "你美丽，你可爱。",
+        "en": "You are beautiful; you are delightful."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "雅歌",
+      "note": {
+        "zh": "原文 shir ha-shirim，「歌中之歌」。",
+        "en": "Hebrew shir ha-shirim, 'the song of songs'."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "爱情",
+      "note": {
+        "zh": "原文 dodim，复数，常译「爱抚」。",
+        "en": "Hebrew dodim, plural, 'caresses'."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "基达",
+      "note": {
+        "zh": "阿拉伯的游牧部落。",
+        "en": "An Arabian nomadic tribe."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "葡萄园",
+      "note": {
+        "zh": "常为自身与爱情的隐喻。",
+        "en": "Often a metaphor for oneself and love."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "佳偶",
+      "note": {
+        "zh": "原文 ra'yati。",
+        "en": "Hebrew ra'yati."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "圣经里有一本书，专门歌颂爱情的美与渴望。它提醒我们：被爱与相爱，本身就是被造的美好的一部分。",
+    "en": "The Bible has a book devoted to the beauty and longing of love, reminding us that loving and being loved is part of the goodness of creation."
+  }
+}

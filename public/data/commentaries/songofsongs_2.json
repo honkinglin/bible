@@ -1,0 +1,242 @@
+{
+  "bookId": "songofsongs",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "雅歌 第 2 章：良人属我，我也属他",
+    "en": "Song of Songs 2: My Beloved Is Mine, and I Am His"
+  },
+  "subtitle": {
+    "zh": "良人属我，我也属他",
+    "en": "My beloved is mine and I am his"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "女子说：我是沙仑的玫瑰花，是谷中的百合花（1）。男子说：我的佳偶在女子中，好像百合花在荆棘内（2）。她说：我的良人在男子中，如同苹果树在树林中；我欢欢喜喜坐在他的荫下（3）。他带我入筵宴所，以爱为旗在我以上（4）。她因思爱成病，他的左手在她头下，右手将她抱住（5–6）。她嘱咐耶路撒冷的众女子：不要惊动、不要叫醒我所亲爱的，等他自己情愿（7）。听啊，是我良人的声音，他蹿山越岭而来（8–9）。他说：我的佳偶，我的美人，起来，与我同去！冬天已往，百花开放（10–13）。他请她露面（14）。给我们擒拿毁坏葡萄园的小狐狸（15）。良人属我，我也属他（16）。",
+    "en": "She says: I am a rose of Sharon, a lily of the valleys (1). He says: like a lily among thorns is my darling among women (2). She: like an apple tree among the trees is my beloved among men; I delight to sit in his shade (3). He has brought me to the banquet hall and his banner over me is love (4). I am faint with love; his left hand is under my head and his right arm embraces me (5–6). I charge you, daughters of Jerusalem, do not stir or awaken love until it pleases (7). Listen, my beloved! He comes leaping over the mountains (8–9). He says: arise, my darling, my beautiful one, come with me; the winter is past, the flowers appear (10–13). Show me your face (14). Catch for us the little foxes that ruin the vineyards (15). My beloved is mine and I am his (16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "7 节「不要惊动、不要叫醒」是什么意思？",
+        "en": "What does 'do not stir or awaken love' in v. 7 mean?"
+      },
+      "answer": {
+        "zh": "这句话在雅歌中重复三次（2:7、3:5、8:4）。「爱情」是被「惊动」或「叫醒」的对象，要「等他自己情愿」。多数学者读为：爱情不应被催促或强迫，要等待它自然成熟。在今天的读者看来，它强调同意、时机与自愿：爱不是可以被强行唤起的东西。",
+        "en": "This refrain appears three times (2:7; 3:5; 8:4). Love is something that can be 'stirred' or 'awakened' and should be left 'until it pleases'. Most scholars read it as: love should not be rushed or forced, but wait to ripen. For today's readers it stresses consent, timing and willingness: love cannot be forced awake."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "10–13 节为什么常被引用？",
+        "en": "Why are vv. 10–13 often quoted?"
+      },
+      "answer": {
+        "zh": "这是全书最著名的春天之歌：冬天已过、雨水止住、百花开放、斑鸠鸣叫、无花果成熟。男子邀请女子「起来，与我同去」。春天在这里象征爱的新生与苏醒。这一段也常在婚礼与诗歌中被引用。",
+        "en": "It is the book's best-known spring song: winter past, rains over, flowers appear, turtledove heard, figs ripening. The man invites her to 'arise and come away'. Spring symbolizes love's renewal. It is often quoted at weddings and in poetry."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "15 节「小狐狸」是什么意思？",
+        "en": "What are the 'little foxes' in v. 15?"
+      },
+      "answer": {
+        "zh": "15 节「擒拿毁坏葡萄园的小狐狸」，因为葡萄正在开花。狐狸象征悄悄破坏爱情的小事，如猜忌、疏忽或外来的干扰。读者可以把它看作对关系中「小问题」的提醒：在开花的时候要保护。",
+        "en": "Verse 15, catch the little foxes that ruin the vineyards, since the vines are in bloom. Foxes symbolize small things that quietly damage love: suspicion, neglect, outside interference. A reminder to protect a relationship's 'small problems' while it is in bloom."
+      },
+      "relatedVerses": [
+        15
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "16 节的互属宣告是什么意思？",
+        "en": "What does the declaration of belonging in v. 16 mean?"
+      },
+      "answer": {
+        "zh": "「良人属我，我也属他」是一种互相的宣告：不是单向的占有，而是彼此的归属。后来 6:3、7:10 中顺序有变化（7:10 为「我属我的良人，他也恋慕我」，强调她的归属与他的渴慕）。读者可以注意这几处措辞的细微变化。",
+        "en": "'My beloved is mine and I am his' is a mutual declaration: not one-way possession but belonging to each other. Later in 6:3 and 7:10 the order changes (7:10: 'I belong to my beloved, and his desire is for me'). Readers may note the subtle shifts."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "1 节「沙仑的玫瑰」是什么花？",
+        "en": "What is the 'rose of Sharon' in v. 1?"
+      },
+      "answer": {
+        "zh": "1 节的「玫瑰」原文 chavatselet，究竟是玫瑰、水仙还是番红花，学者不能确定（凭记忆，需核对）。沙仑是以色列沿海的平原。重点在于女子以一朵平常的野花形容自己，而男子在 2 节说她「在荆棘中如百合」，给予了更高的评价。",
+        "en": "The 'rose' in verse 1 is Hebrew chavatselet, whether rose, narcissus or crocus is uncertain (from memory; to be checked). Sharon is a coastal plain of Israel. She describes herself as an ordinary wildflower, and he in verse 2 elevates her as a lily among thorns."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "百合花在荆棘内",
+        "en": "A Lily Among Thorns"
+      },
+      "note": {
+        "zh": "彼此的赞美。",
+        "en": "Mutual praise."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "不要惊动、不要叫醒",
+        "en": "Do Not Stir or Awaken"
+      },
+      "note": {
+        "zh": "等他自己情愿。",
+        "en": "Until it pleases."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "冬天已往",
+        "en": "The Winter Is Past"
+      },
+      "note": {
+        "zh": "春天的邀请。",
+        "en": "A spring invitation."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "良人属我，我也属他",
+        "en": "My Beloved Is Mine"
+      },
+      "note": {
+        "zh": "互相的归属。",
+        "en": "Mutual belonging."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "玫瑰",
+      "note": {
+        "zh": "原文 chavatselet。",
+        "en": "Hebrew chavatselet."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "旗",
+      "note": {
+        "zh": "原文 degel。",
+        "en": "Hebrew degel."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "情愿",
+      "note": {
+        "zh": "原文 techpats。",
+        "en": "Hebrew techpats."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "羚羊",
+      "note": {
+        "zh": "原文 tsevi。",
+        "en": "Hebrew tsevi."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "狐狸",
+      "note": {
+        "zh": "原文 shu'alim。",
+        "en": "Hebrew shu'alim."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "爱需要时机，也需要保护。不催促，不强迫，也要守住那些会毁坏它的「小狐狸」。",
+    "en": "Love needs timing and protection. Do not rush or force it, and guard against the 'little foxes' that spoil it."
+  }
+}

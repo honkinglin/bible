@@ -1,0 +1,249 @@
+{
+  "bookId": "songofsongs",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "雅歌 第 4 章：关锁的园",
+    "en": "Song of Songs 4: A Garden Locked"
+  },
+  "subtitle": {
+    "zh": "我妹子，我新妇，你夺了我的心",
+    "en": "You have captured my heart, my sister, my bride"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "男子赞美女子：你甚美丽，你的眼在帕子内好像鸽子眼；你的头发如同山羊群，牙齿如洗净的母羊，唇如朱红线，颈项如大卫的高台，两乳如一对小鹿（1–5）。我要往没药山和乳香冈去（6）。我的佳偶，你全然美丽，毫无瑕疵（7）。我的新妇，求你与我一同离开黎巴嫩（8）。我妹子，我新妇，你夺了我的心（9）。你的爱情何其美，比酒更美（10）。你的嘴唇滴蜜（11）。我妹子，我新妇，乃是关锁的园，禁闭的井，封闭的泉源（12）。你园内所种的结了石榴，有各样香料（13–14）。你是园中的泉，活水的井（15）。女子说：北风啊，兴起！南风啊，吹来！吹在我的园内，愿我的良人进入自己园里，吃他佳美的果子（16）。",
+    "en": "He praises her: you are beautiful; your eyes behind the veil are doves; your hair like a flock of goats; your teeth like shorn ewes; your lips a scarlet thread; your neck like David's tower; your breasts like twin fawns (1–5). I will go to the mountain of myrrh and hill of frankincense (6). You are altogether beautiful, my darling, no flaw in you (7). Come with me from Lebanon, my bride (8). You have captured my heart, my sister, my bride (9). How delightful is your love, better than wine (10). Your lips drip honey (11). A garden locked is my sister, my bride; a spring enclosed, a sealed fountain (12). Your plants are an orchard of pomegranates with all choice fruits (13–14). You are a garden spring, a well of living water (15). She says: awake, north wind; come, south wind; blow on my garden, that its fragrance may spread; let my beloved come into his garden and eat its choice fruits (16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "身体的比喻怎么读？",
+        "en": "How to read the body similes?"
+      },
+      "answer": {
+        "zh": "1–5 节用古代近东的意象形容女子：山羊群象征头发的波浪，母羊象征整齐洁白的牙齿，塔与盾牌象征颈项的端庄。这些比喻对今天的读者可能陌生，甚至不太悦耳，但在当时是赞美。读者宜把它们看作诗意的赞颂，而不是字面的描写。",
+        "en": "Verses 1–5 use ancient Near Eastern imagery: goats for waving hair, ewes for even white teeth, tower and shields for a stately neck. They may sound strange to modern readers but were praise then. Read them as poetic praise, not literal description."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「我妹子，我新妇」是什么意思？",
+        "en": "What does 'my sister, my bride' mean?"
+      },
+      "answer": {
+        "zh": "「妹子」在古代近东情诗中是对爱人的亲昵称呼，并不是说两人有血缘关系（埃及情诗也有类似用法，凭记忆，需核对）。「新妇」则指婚姻的关系。读者不必从血缘去理解，而应把它看为表达亲密与珍爱的称呼。",
+        "en": "'Sister' is an endearment in ancient Near Eastern love poetry, not a statement of blood relation (Egyptian love poems use it similarly; from memory; to be checked). 'Bride' indicates the marriage relationship. Do not read it as kinship but as a term of intimacy and cherishing."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "12 节「关锁的园」是什么意思？",
+        "en": "What does 'a garden locked' mean in v. 12?"
+      },
+      "answer": {
+        "zh": "园、井、泉源在雅歌里是女性与爱情的隐喻。「关锁」「禁闭」「封闭」可读为：她的亲密是独属于爱人的、受保护的，只有她自愿才会向他敞开（16 节她说「愿我的良人进入自己园里」）。关键在于：门由她开，不是他强取。这一读法与 2:7 的「不要惊动」一致。",
+        "en": "Garden, well and spring are metaphors for the woman and love. 'Locked', 'shut', 'sealed' can mean her intimacy is exclusively her beloved's and protected, opened only by her willingness (v. 16: 'let my beloved come into his garden'). The key: the door is opened by her, not taken by him. It fits 2:7's 'do not stir'."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "16 节女子的回应有什么意义？",
+        "en": "What is the significance of the woman's response in v. 16?"
+      },
+      "answer": {
+        "zh": "在男子长长的赞美之后，女子回应：「吹在我的园内……愿我的良人进入自己园里」。这是她主动的邀请，说明她在亲密关系中不是被动的对象，而是有主动与意愿的一方。这是雅歌的一个特点：女性的声音占据了很大的篇幅。",
+        "en": "After his long praise she responds: blow on my garden... let my beloved come into his garden. It is her own invitation, showing she is not a passive object but an agent with initiative and will. It is a feature of the Song: the woman's voice has much space."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "7 节「毫无瑕疵」是什么意思？",
+        "en": "What does 'no flaw' in v. 7 mean?"
+      },
+      "answer": {
+        "zh": "7 节说女子「全然美丽，毫无瑕疵」，这是爱人眼中的赞美，是诗歌的夸张，而不是客观的评价。情人眼里的美，是爱的语言。读者可以把它看为接纳与珍惜的表达。",
+        "en": "Verse 7 says she is altogether beautiful with no flaw: praise in a lover's eyes, poetic hyperbole not objective assessment. Beauty in the eyes of love is love's language. Read it as an expression of acceptance and cherishing."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "赞美的画像",
+        "en": "A Portrait of Praise"
+      },
+      "note": {
+        "zh": "古代的意象。",
+        "en": "Ancient imagery."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "夺了我的心",
+        "en": "You Have Captured My Heart"
+      },
+      "note": {
+        "zh": "一眼的魅力。",
+        "en": "The power of a glance."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "关锁的园",
+        "en": "A Garden Locked"
+      },
+      "note": {
+        "zh": "受保护的亲密。",
+        "en": "Protected intimacy."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "愿我的良人进入",
+        "en": "Let My Beloved Come"
+      },
+      "note": {
+        "zh": "女子的主动邀请。",
+        "en": "Her own invitation."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "帕子",
+      "note": {
+        "zh": "原文 tsammah。",
+        "en": "Hebrew tsammah."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "夺了我的心",
+      "note": {
+        "zh": "原文 libbavtini。",
+        "en": "Hebrew libbavtini."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "园",
+      "note": {
+        "zh": "原文 gan，爱情的隐喻。",
+        "en": "Hebrew gan, a love metaphor."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "活水",
+      "note": {
+        "zh": "原文 mayim chayyim。",
+        "en": "Hebrew mayim chayyim."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "北风",
+      "note": {
+        "zh": "原文 tsafon。",
+        "en": "Hebrew tsafon."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "真正的亲密是被邀请的，不是被夺取的。门由爱的人自己打开。",
+    "en": "True intimacy is invited, not taken. The door is opened by the one who loves."
+  }
+}
