@@ -1,0 +1,279 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 48,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 48 章：耶和华的所在",
+    "en": "Ezekiel 48: THE LORD IS THERE"
+  },
+  "subtitle": {
+    "zh": "从此以后，这城的名字必称为「耶和华的所在」。",
+    "en": "from that day on the name of the city will be: THE LORD IS THERE."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "全书最后一章描写新地：十二支派的地从北到南平行分配，但在最北，接着是亚设、拿弗他利、玛拿西、以法莲、吕便、犹大（1–7）。中间是供地，包括祭司的圣地、利未人的地与城地，王地在两旁（8–22）。其余支派便雅悯、西缅、以萨迦、西布伦、迦得在南（23–29）。城有十二门，按以色列支派命名（30–34）。末句：「从此以后，这城的名字必称为『耶和华的所在』」（35）。",
+    "en": "The book's last chapter pictures the new land: tribal portions allotted in parallel strips, from the north Dan, Asher, Naphtali, Manasseh, Ephraim, Reuben, Judah (1–7). In the middle is the sacred portion with priests' holy land, Levites' land and the city, with the prince's land on both sides (8–22). The remaining tribes, Benjamin, Simeon, Issachar, Zebulun and Gad, lie south (23–29). The city has twelve gates named for Israel's tribes (30–34). The last line: 'from that day on the name of the city will be: THE LORD IS THERE' (35)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么书以土地分配结束？",
+        "en": "Why does the book end with land allocation?"
+      },
+      "answer": {
+        "zh": "土地与支派在旧约代表神的应许：每一支派各有其份。在流亡之后，这个分配象征全家重新被安置，没有被遗忘。书的最后焦点不是地界，而是那座城的名字：「耶和华的所在」。",
+        "en": "Land and tribes represent God's promise in the Old Testament: each tribe has its share. After exile this allotment symbolizes a whole family resettled and not forgotten. The book's final focus is not borders but the city's name: 'THE LORD IS THERE'."
+      },
+      "relatedVerses": [
+        1,
+        8,
+        29,
+        35
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么支派以平行带状划分？",
+        "en": "Why are tribes allotted in parallel strips?"
+      },
+      "answer": {
+        "zh": "从北到南各支派均分，与以色列旧日按历史形成的不规则地界不同。这是理想化的平等：每个支派得到同样宽度的土地，圣供地居中。这是一种象征性的秩序，不是地理上的真实划分。",
+        "en": "Tribes share equally from north to south, unlike Israel's historically irregular old boundaries. It is an idealized equality: each tribe gets a strip of the same width, with the sacred portion at the center. A symbolic order, not real geography."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这个划分是现代以色列国的蓝图吗？",
+        "en": "Is this division a blueprint for the modern state of Israel?"
+      },
+      "answer": {
+        "zh": "不是。这里是被掳者对新时代的理想蓝图，细节与历史上的实际分配并不一致，也未曾被一一实施。读者不宜以此为政治立场的直接依据，也不应对任何现代人群作出评判。",
+        "en": "No. It is the exiles' ideal blueprint for a new era, differing from historical allocations and never implemented point by point. Readers must not take it as direct warrant for a political stance or to judge any modern people."
+      },
+      "relatedVerses": [
+        1,
+        8,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "城的十二个门有什么意义？",
+        "en": "What is the meaning of the city's twelve gates?"
+      },
+      "answer": {
+        "zh": "每面三门，共十二门，以支派命名（31–34 节）。意味着每个支派都有进入之门，无人被排除。这也出现在启示录 21:12–13 的新耶路撒冷（凭记忆，需核对）。",
+        "en": "Three gates on each side, twelve in all, named for the tribes (verses 31–34), meaning each tribe has an entrance and none is excluded. A similar image appears in the New Jerusalem of Revelation 21:12–13 (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「耶和华的所在」为何是全书的终点？",
+        "en": "Why is 'THE LORD IS THERE' the book's end?"
+      },
+      "answer": {
+        "zh": "这句话（希伯来文 Yahweh Shammah）把全书的轨迹收束：荣光离开（10–11 章）、回来（43 章），现在神的同在成为那城的名字。流亡者最深的问题是「神在哪里」，答案是「祂在这里」。读者也可以把这句话带进日常：你所在之处，是否也成为神可以居住的地方？",
+        "en": "The phrase (Hebrew Yahweh Shammah) gathers the book's arc: glory departed (chapters 10–11), returned (chapter 43), and now God's presence becomes the city's name. The exiles' deepest question was 'where is God?' and the answer is 'he is here'. Readers may carry it into daily life: can the place where you are become somewhere God can dwell?"
+      },
+      "relatedVerses": [
+        35
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "北部的支派",
+        "en": "The Northern Tribes"
+      },
+      "note": {
+        "zh": "但、亚设、拿弗他利、玛拿西、以法莲、吕便、犹大。",
+        "en": "Dan, Asher, Naphtali, Manasseh, Ephraim, Reuben, Judah."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "居中的圣供地",
+        "en": "The Sacred Portion in the Middle"
+      },
+      "note": {
+        "zh": "祭司、利未人、城与王的地，圣地居中。",
+        "en": "Priests, Levites, city and prince, with the holy land at center."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "title": {
+        "zh": "南部的支派",
+        "en": "The Southern Tribes"
+      },
+      "note": {
+        "zh": "便雅悯、西缅、以萨迦、西布伦、迦得。",
+        "en": "Benjamin, Simeon, Issachar, Zebulun, Gad."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "title": {
+        "zh": "耶和华的所在",
+        "en": "THE LORD IS THERE"
+      },
+      "note": {
+        "zh": "十二门以支派命名，城的名字是「耶和华的所在」。",
+        "en": "Twelve gates named for the tribes; the city's name is THE LORD IS THERE."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "但",
+      "note": {
+        "zh": "在最北，是支派地中最北端。",
+        "en": "The northernmost tribal strip."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "撒督",
+      "note": {
+        "zh": "忠心的祭司家族，获得圣供地。",
+        "en": "The faithful priestly family granted holy land."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "俗用",
+      "note": {
+        "zh": "城与郊野是日常之地，不是圣地。",
+        "en": "The city and surroundings are ordinary land, not holy."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "门",
+      "note": {
+        "zh": "以支派为名，每面三门。",
+        "en": "Named for tribes, three on each side."
+      }
+    },
+    {
+      "verse": 35,
+      "word": "耶和华的所在",
+      "note": {
+        "zh": "Yahweh Shammah，全书的结语。",
+        "en": "Yahweh Shammah, the book's closing words."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "无论你被放在哪一个「角落」，都有一个名字等着你：耶和华的所在。你可以今天把这句话写在一处，提醒自己：我在的地方，神也在。",
+    "en": "Wherever you are placed, a name awaits: THE LORD IS THERE. Write it somewhere today to remind yourself: where I am, God is too."
+  }
+}

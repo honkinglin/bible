@@ -1,0 +1,263 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 42,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 42 章：圣屋与分别",
+    "en": "Ezekiel 42: The Chambers and Separation"
+  },
+  "subtitle": {
+    "zh": "为要分别圣地与俗地。",
+    "en": "to separate the holy from the common."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "向导带以西结出来向北，进入外院，来到祭司用的圣屋：长一百肘，宽五十肘，三层，有夹道（1–12）。他说，这些南屋北屋是圣屋，亲近神的祭司在那里吃至圣的物，也在那里放至圣的物（13）。祭司出圣所前，要把供职的圣衣放在圣屋，穿上别的衣服才可到属民的外院（14）。最后他量殿四围，四面各五百肘，有墙，「为要分别圣地与俗地」（15–20）。",
+    "en": "The guide brings Ezekiel north into the outer court and to the priests' chambers, 100 cubits long and 50 wide, three stories, with a passage (1–12). He says these north and south chambers are holy, where the priests who approach the LORD eat and store the most holy offerings (13). Priests leaving the sanctuary must leave their ministering garments in the chambers and put on other clothes before going to the people's court (14). He then measures the temple area, five hundred cubits on each side, walled 'to separate the holy from the common' (15–20)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「圣」与「俗」的分别有什么意义？",
+        "en": "What is the meaning of the distinction between holy and common?"
+      },
+      "answer": {
+        "zh": "20 节说墙的目的是「分别圣地与俗地」。「圣」的原意是被分别出来归给神，并不意味着其他事物「不好」。这是对被掳者的提醒：与神的相遇需要预备与尊重。圣俗之分不是对人的价值分级。",
+        "en": "Verse 20 says the wall is to 'separate the holy from the common'. 'Holy' means set apart for God, not that other things are bad. It reminds the exiles that meeting God calls for preparation and reverence. The distinction does not rank people's worth."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        20
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么祭司要换衣服？",
+        "en": "Why must priests change clothes?"
+      },
+      "answer": {
+        "zh": "14 节说祭司的供职衣是圣衣，出外院民中前必须脱下。这也见于 44:19「免得因圣衣使民成圣」。这是用具体行动表达圣的力量不可轻慢地传递，也说明祭司在民中的身份需要「回到日常」。",
+        "en": "Verse 14 calls the ministering garments holy and requires removing them before entering the people's court, as also in 44:19 'lest the people be consecrated by the garments'. A concrete act expressing that holiness is not casually transferred and that priests also return to ordinary life among the people."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这些建筑描写是否难以理解？",
+        "en": "Are these architectural descriptions hard to follow?"
+      },
+      "answer": {
+        "zh": "是的。2–12 节的描写，学者对层数、楼廊与夹道的关系有许多推测，经文的细节也有难解之处。读者不必被细节拖住，抓住整体：祭司专用的圣屋，与分隔的院。",
+        "en": "Yes. Scholars speculate widely on how stories, galleries and passages relate in verses 2–12, and details are difficult. Do not get stuck; catch the whole: priests' chambers and separated court."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "13 节祭司吃的「至圣的物」是什么？",
+        "en": "What are the 'most holy offerings' the priests eat in v. 13?"
+      },
+      "answer": {
+        "zh": "指素祭、赎罪祭、赎愆祭的肉（凭利未记的规定，凭记忆，需核对），只有祭司可在圣处吃。这是祭司的份，也提醒他们对此要谨慎处理。",
+        "en": "Grain offerings, sin offerings and guilt offerings (per Leviticus; from memory; to be checked), eaten only by priests in a holy place. It is the priests' share and reminds them to handle it with care."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "500 肘见方的院墙意味着什么？",
+        "en": "What does the 500-cubit square wall mean?"
+      },
+      "answer": {
+        "zh": "四面各五百肘，是完美的正方形，围绕殿区。这与 40–42 章所有的规格一样，表现整齐、对称与完整。正方形在古代也是圣地的象征（至圣所也是正方形）。",
+        "en": "A perfect square, five hundred cubits each side, encloses the temple area, like all measures here showing order, symmetry and completeness. A square also marked holy space in antiquity (the Most Holy Place is square)."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "祭司的圣屋",
+        "en": "The Priests' Chambers"
+      },
+      "note": {
+        "zh": "北屋与南屋，各有夹道与门。",
+        "en": "North and south chambers each with passages and doors."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13
+      ],
+      "title": {
+        "zh": "至圣的物",
+        "en": "Most Holy Offerings"
+      },
+      "note": {
+        "zh": "祭司在圣屋吃至圣的物，并放置祭物。",
+        "en": "Priests eat and store the most holy offerings in the chambers."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "圣衣",
+        "en": "Holy Garments"
+      },
+      "note": {
+        "zh": "出外院前要脱下圣衣，穿别的衣服。",
+        "en": "Holy garments are removed before entering the outer court."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "分别圣地与俗地",
+        "en": "Holy and Common Separated"
+      },
+      "note": {
+        "zh": "五百肘见方的墙，作为圣俗的界限。",
+        "en": "A 500-cubit square wall marks the boundary of holy and common."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "圣屋",
+      "note": {
+        "zh": "祭司使用的专门房间。",
+        "en": "Rooms reserved for priests."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "至圣的物",
+      "note": {
+        "zh": "素祭、赎罪祭、赎愆祭的肉。",
+        "en": "Meat of grain, sin and guilt offerings."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "圣衣",
+      "note": {
+        "zh": "供职时穿的衣服。",
+        "en": "Garments worn in service."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "分别",
+      "note": {
+        "zh": "hivdil，使成为分别为圣的。",
+        "en": "Hivdil: to set apart."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "俗地",
+      "note": {
+        "zh": "chol，日常的、非圣的，并非不好。",
+        "en": "Chol: ordinary, not holy, but not bad."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "日常与圣洁并不对立。你可以在平凡的一天中给神留一个小小的「分别」，比如一段安静的祷告时间。",
+    "en": "Daily life and holiness are not opposites. Reserve a small 'set-apart' space in an ordinary day, such as a quiet prayer time."
+  }
+}

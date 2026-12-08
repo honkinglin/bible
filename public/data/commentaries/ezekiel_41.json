@@ -1,0 +1,269 @@
+{
+  "bookId": "ezekiel",
+  "chapter": 41,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以西结书 第 41 章：殿与至圣所",
+    "en": "Ezekiel 41: The Temple and the Most Holy Place"
+  },
+  "subtitle": {
+    "zh": "这是至圣所。",
+    "en": "This is the Most Holy Place."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "向导继续量殿：外殿长四十肘，宽二十肘；内殿长二十肘、宽二十肘，他对以西结说：「这是至圣所」（1–4）。殿四围有三层旁屋，每层三十间（5–11），殿后西面有一座大房子（12–15）。殿内壁满了木板，墙上雕刻基路伯与棕树，每基路伯有两脸，一边是人脸，一边是狮子脸（16–20）。殿的门柱是方的，至圣所前有木头做的坛，称为「耶和华面前的桌子」（21–22）。殿门与至圣所的门各有两扇折叠的门，门上也刻着基路伯与棕树（23–26）。",
+    "en": "The guide keeps measuring: the nave 40 by 20 cubits; the inner room 20 by 20, which he says is the Most Holy Place (1–4). Side chambers rise in three stories of thirty rooms each around the temple (5–11), with a large building at the rear on the west (12–15). The walls are paneled and carved with cherubim and palm trees, each cherub with two faces, a man's and a lion's (16–20). The doorposts are square, and before the Most Holy Place stands a wooden altar called 'the table before the LORD' (21–22). Doors fold in two leaves and bear the same carvings (23–26)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么要给出这么多尺寸？",
+        "en": "Why so many measurements?"
+      },
+      "answer": {
+        "zh": "这些数字告诉读者：殿是有计划的、精确的，而不是模糊的理想。与被毁的旧殿相比，这是新的开始。对被掳者而言，尺寸给了他们一个可以「想象并期待」的蓝图。读者不必记住每个数字，而是看到秩序与圣洁。",
+        "en": "The numbers tell readers the temple is planned and precise, not a vague ideal. Compared with the ruined old temple it is a new start. For exiles the measures give a blueprint to imagine and expect. Readers need not memorize them but see order and holiness."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        4,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "至圣所里为什么没有约柜？",
+        "en": "Why is there no ark in the Most Holy Place?"
+      },
+      "answer": {
+        "zh": "经文没有提到约柜。古代约柜在巴比伦入侵时的下落不详（凭记忆，需核对）；耶利米书 3:16 也曾说将来人不再提起约柜。这里强调的是神自己的同在，而不是一件器物。",
+        "en": "The text does not mention the ark. Its fate at Babylon's invasion is unknown (from memory; to be checked), and Jeremiah 3:16 says people will no longer speak of it. The emphasis is God's own presence, not an object."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "基路伯「两脸」与 1 章的「四脸」为何不同？",
+        "en": "Why do the cherubim here have two faces, unlike the four in chapter 1?"
+      },
+      "answer": {
+        "zh": "18–19 节的基路伯一边是人脸，一边是狮子脸，雕刻在殿墙上，与 1 章、10 章空中的活物不完全相同。艺术雕刻表现的只是其中两张面孔，也可能反映了建筑装饰的惯例。解经者对差别有不同解释，经文没有说明。",
+        "en": "Verses 18–19 give cherubim with a man's face on one side and a lion's on the other, carved on walls, unlike the living creatures of chapters 1 and 10. Carving shows only two faces, perhaps architectural convention. Interpreters explain the difference variously; the text does not say."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "22 节「耶和华面前的桌子」是什么？",
+        "en": "What is 'the table before the LORD' in v. 22?"
+      },
+      "answer": {
+        "zh": "木头做的坛，高三肘，被称为桌子。可能指陈设饼的桌子或香坛（凭记忆，需核对），不同解经者有不同看法。它放在至圣所前，象征与神同席、亲近神。",
+        "en": "A wooden altar three cubits high called a table, perhaps the table for the bread of the Presence or the incense altar (from memory; to be checked); interpreters differ. Placed before the Most Holy Place, it symbolizes table fellowship and nearness to God."
+      },
+      "relatedVerses": [
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "旁屋、窗棂和棕树有什么象征？",
+        "en": "What do side chambers, windows and palm trees symbolize?"
+      },
+      "answer": {
+        "zh": "棕树与基路伯也出现在所罗门殿中（列王纪上 6，凭记忆，需核对），连结了旧殿与新殿；棕树常表示生命与荣耀，基路伯表示神的同在与守卫。这提醒读者：新殿并非全新的发明，而是圣洁与生命的恢复。",
+        "en": "Palm trees and cherubim also appeared in Solomon's temple (1 Kings 6; from memory; to be checked), linking old and new. Palms often suggest life and glory, cherubim God's presence and guard. The new temple is no invention but restoration of holiness and life."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "至圣所",
+        "en": "The Most Holy Place"
+      },
+      "note": {
+        "zh": "内殿二十肘见方，这是至圣所。",
+        "en": "The inner room is twenty cubits square: the Most Holy Place."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "旁屋与余地",
+        "en": "Side Chambers and Open Space"
+      },
+      "note": {
+        "zh": "三层旁屋、余地与西面大房子，显示秩序。",
+        "en": "Three-story chambers, open space and a rear building show order."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "基路伯与棕树",
+        "en": "Cherubim and Palms"
+      },
+      "note": {
+        "zh": "墙上雕着基路伯与棕树，人脸与狮子脸。",
+        "en": "Walls carved with cherubim and palms, man and lion faces."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "耶和华面前的桌子",
+        "en": "The Table Before the LORD"
+      },
+      "note": {
+        "zh": "木坛、折叠的门，门上也刻着基路伯与棕树。",
+        "en": "A wooden altar, folding doors carved with cherubim and palms."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "至圣所",
+      "note": {
+        "zh": "kodesh ha-kodashim，殿中最内、最圣的空间。",
+        "en": "Kodesh ha-kodashim: the innermost, holiest space."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "旁屋",
+      "note": {
+        "zh": "围着殿的三层小房。",
+        "en": "Three stories of small rooms around the temple."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "棕树",
+      "note": {
+        "zh": "生命与荣耀的象征。",
+        "en": "A symbol of life and glory."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "桌子",
+      "note": {
+        "zh": "指木坛，亲近神的象征。",
+        "en": "The wooden altar, a symbol of nearness to God."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "门",
+      "note": {
+        "zh": "殿与至圣所各有门，表示进入的层次。",
+        "en": "Temple and Most Holy Place each have doors, marking degrees of approach."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "亲近神需要分别与预备，但并非遥不可及。你生命中是否有一个「至圣所」，是你愿意为神特别预留的空间？",
+    "en": "Nearness to God involves setting apart and preparing, yet is not out of reach. Is there a 'most holy place' in your life you reserve for God?"
+  }
+}
