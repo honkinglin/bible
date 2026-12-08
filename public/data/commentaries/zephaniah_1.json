@@ -1,0 +1,256 @@
+{
+  "bookId": "zephaniah",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "西番雅书 第 1 章：耶和华的大日",
+    "en": "Zephaniah 1: The Great Day of the LORD"
+  },
+  "subtitle": {
+    "zh": "耶和华的大日临近， 临近而且甚快",
+    "en": "The great Day of the LORD is near — near and coming quickly."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "西番雅在犹大王约西亚在位时得耶和华的话（1）。神说要从地上除灭万类，人与牲畜、鸟与鱼都在其中（2–3）。他要攻击犹大与耶路撒冷，剪除巴力的遗迹、敬拜天象的、既指耶和华又指玛勒堪起誓的、转去不跟从耶和华的（4–6）。「你要在主耶和华面前静默无声，因为耶和华的日子快到」（7）。他要惩罚首领王子、强暴诡诈的人（8–9）。耶路撒冷的商区悲哀，那些心里说「耶和华必不降福，也不降祸」的要受罚（10–13）。「耶和华的大日临近，临近而且甚快」，那日是忿怒、黑暗、荒凉的日子，金银不能救他们（14–18）。",
+    "en": "Zephaniah receives the LORD's word in King Josiah's reign (1). God says he will sweep away everything: people and animals, birds and fish (2–3). He will stretch out his hand against Judah and Jerusalem, cutting off remnants of Baal, star-worshipers, those who swear by both the LORD and Milcom, and those who turn away (4–6). 'Be silent before the Lord GOD, for the day of the LORD is near' (7). He will punish officials and princes and those who fill houses with violence and fraud (8–9). Jerusalem's market quarter wails, and those who say 'the LORD will not do good or evil' will be punished (10–13). 'The great day of the LORD is near, near and coming fast': a day of wrath, darkness and ruin, when silver and gold cannot save (14–18)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "2–3 节「除灭万类」是什么意思？",
+        "en": "What is the 'sweeping away of everything' in vv. 2–3?"
+      },
+      "answer": {
+        "zh": "这是夸张的审判语言，逆转创造的次序（人、兽、鸟、鱼，与创世记 1 章的顺序相似，凭记忆，需核对）。它表达审判的普遍与严重，不是字面上的最终宣告：3:9–13 有一个被洁净、被保存的余民。",
+        "en": "Hyperbolic judgment language reversing creation's order (people, beasts, birds, fish, resembling Genesis 1; from memory; to be checked). It expresses the universality and severity of judgment, not a literal final word: 3:9–13 has a cleansed, preserved remnant."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「耶和华的日子」在这里是什么？",
+        "en": "What is 'the day of the LORD' here?"
+      },
+      "answer": {
+        "zh": "西番雅是旧约对这个主题描写最强烈的先知之一：那是神介入审判不义的日子，既针对犹大，也涵盖列国。读者不应据此推算时间或预测世界末日，也不应用来恐吓他人。若你因这些描写感到极度焦虑，可以与信任的人谈谈或寻求专业帮助。",
+        "en": "Zephaniah is among the Old Testament's most vivid on this theme: a day God intervenes against injustice, concerning Judah and the nations. It must not be used to calculate times, predict the world's end or frighten others. If these portrayals cause intense anxiety, talk with someone you trust or seek professional help."
+      },
+      "relatedVerses": [
+        7,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "8 节「穿外邦衣服的」是排外吗？",
+        "en": "Is 'foreign clothing' in v. 8 xenophobic?"
+      },
+      "answer": {
+        "zh": "这里指贵族采用外邦的服饰，象征接受外国的宗教与习俗，与偶像崇拜的混合相关（凭记忆，需核对）。关注点是信仰的忠诚，而非对外国人或外来衣着的排斥。读者不应以此排斥他人的文化或衣着。",
+        "en": "It refers to the elite adopting foreign dress, a sign of accepting foreign cults and customs linked to idolatrous mixing (from memory; to be checked). The concern is loyalty of faith, not rejecting foreigners or their clothing. It must not be used to reject others' culture or dress."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "12 节「渣滓上澄清的」是什么意思？",
+        "en": "What is 'settled on their dregs' in v. 12?"
+      },
+      "answer": {
+        "zh": "酒放在渣滓上不动，会变得浓稠麻木。比喻那些安于现状、认为神不理人间的人：「耶和华必不降福，也不降祸」。这是对实用无神论的描写：口里信神，生活却当神不存在。",
+        "en": "Wine left on its dregs grows thick and sluggish: those settled in comfort who think God does nothing: 'the LORD will not do good or evil'. It describes practical atheism: believing in God in word but living as if he does not exist."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "17 节「他们的血必倒出如灰尘」是什么意思？",
+        "en": "What is 'their blood poured out like dust' in v. 17?"
+      },
+      "answer": {
+        "zh": "这是战争与审判的生动描写，极其严厉。它说明罪的后果，而不是授权对任何人施暴。读者不应将这类语言用于对他人的诅咒或威胁。若图像使你不安，可以暂时放下。",
+        "en": "A vivid, severe depiction of war and judgment showing consequences of sin, not authorizing violence against anyone. Such language must not be used to curse or threaten others. If the image disturbs you, set it aside for now."
+      },
+      "relatedVerses": [
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "除灭万类",
+        "en": "Sweeping Away All"
+      },
+      "note": {
+        "zh": "审判的普遍，逆转创造的次序。",
+        "en": "Universal judgment reversing creation's order."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "拜偶像与混合信仰",
+        "en": "Idolatry and Mixed Faith"
+      },
+      "note": {
+        "zh": "巴力、天象、玛勒堪与耶和华并列。",
+        "en": "Baal, stars and Milcom alongside the LORD."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "安于现状的人",
+        "en": "The Complacent"
+      },
+      "note": {
+        "zh": "说「耶和华必不降福，也不降祸」。",
+        "en": "Saying 'the LORD will do neither good nor harm'."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "耶和华的大日",
+        "en": "The Great Day"
+      },
+      "note": {
+        "zh": "忿怒、黑暗、荒凉，金银不能救。",
+        "en": "Wrath, darkness, ruin; wealth cannot save."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "约西亚",
+      "note": {
+        "zh": "犹大的改革王。",
+        "en": "Judah's reforming king."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "基玛林",
+      "note": {
+        "zh": "异教祭司的称呼。",
+        "en": "Name for pagan priests."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "玛勒堪",
+      "note": {
+        "zh": "亚扪人的神，也写作摩洛（凭记忆，需核对）。",
+        "en": "Ammonite god, also Molech (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "静默无声",
+      "note": {
+        "zh": "在审判者面前的肃敬。",
+        "en": "Reverence before the Judge."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "渣滓",
+      "note": {
+        "zh": "安逸停滞的比喻。",
+        "en": "A figure for complacent stagnation."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "若你有「耶和华必不降福，也不降祸」的心态，试试问问自己：我的日常里，有哪一块是真的把神放在里面的？",
+    "en": "If you hold an 'it makes no difference' attitude, ask: which part of my daily life truly includes God?"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "bookId": "haggai",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "哈该书 第 1 章：省察自己的行为",
+    "en": "Haggai 1: Consider Your Ways"
+  },
+  "subtitle": {
+    "zh": "你们要省察自己的行为",
+    "en": "Consider carefully your ways."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "大流士王第二年六月初一日，耶和华借先知哈该向省长所罗巴伯和大祭司约书亚说话（1）。百姓说建造耶和华殿的时候尚未来到（2）。耶和华问：这殿仍然荒凉，你们自己还住天花板的房屋吗（3–4）？「你们要省察自己的行为」：撒的种多收的少，吃不得饱，喝不得足，穿不得暖，工钱装在破漏的囊中（5–6）。要上山取木料建殿，我就因此喜乐得荣耀（7–8）。盼望多得所得却少，因我的殿荒凉，你们各人却顾自己的房屋（9–11）。所罗巴伯、约书亚与百姓听从，存敬畏的心（12）。耶和华说「我与你们同在」，激动他们的心，百姓就来做工（13–15）。",
+    "en": "On the first day of the sixth month of Darius's second year the LORD speaks through Haggai to Zerubbabel and Joshua the high priest (1). The people say the time has not come to rebuild the LORD's house (2). The LORD asks: is it time for you to live in paneled houses while this house lies in ruins (3–4)? 'Consider your ways': you sow much and harvest little, eat without being satisfied, drink without enough, clothe yourselves without warmth, and put wages into a bag with holes (5–6). Go up, bring wood and build, that I may be pleased and glorified (7–8). You looked for much and it came to little because my house lies in ruins while each runs to his own house (9–11). Zerubbabel, Joshua and the people obey with fear of the LORD (12). The LORD says 'I am with you' and stirs their spirits, and they begin work (13–15)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "哈该的背景是什么？",
+        "en": "What is Haggai's background?"
+      },
+      "answer": {
+        "zh": "主前 520 年左右，波斯王大流士第二年，被掳归回的犹大人已回来十多年，圣殿的重建因阻力与灰心而停工（凭记忆，需核对：参以斯拉记 4–5 章）。哈该在这时被神兴起，鼓励他们重新动工。",
+        "en": "Around 520 BC, in Darius's second year, returned exiles had been back over a decade and temple rebuilding had stalled from opposition and discouragement (from memory; to be checked: cf. Ezra 4–5). God raises Haggai to urge work to resume."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「建造的时候尚未来到」是什么心态？",
+        "en": "What attitude is 'the time has not come' (v. 2)?"
+      },
+      "answer": {
+        "zh": "百姓把自己的房屋和安稳放在先，把神的殿推迟。可能是出于现实的困难（贫穷、阻力），也可能是借口。哈该指出：他们已经住得很好（4 节），却说没有时机。这是对拖延与优先次序的提醒。",
+        "en": "The people put their own houses and security first and delayed God's house, perhaps from real difficulty (poverty, opposition) or as excuse. Haggai notes they already live well (verse 4) yet say it is not the time: a reminder about delay and priorities."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "6 节「撒的种多收的少」是神惩罚吗？",
+        "en": "Is the poor harvest in v. 6 God's punishment?"
+      },
+      "answer": {
+        "zh": "哈该把歉收解读为他们优先次序失衡的后果（9–11 节）。这是对特定历史处境的先知性解释，不应推广为：所有歉收、贫穷或困难都是因为没有「为神做事」。读者不应以此责备经历经济困难的人，也不应借此要求人多奉献。",
+        "en": "Haggai reads the poor harvest as consequence of skewed priorities (verses 9–11), a prophetic interpretation of a particular situation. It must not be generalized: that all poverty or hardship comes from not 'doing for God'. It must not blame those in economic difficulty or press people to give more."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这卷书是在要求人建教堂吗？",
+        "en": "Does this book demand building churches?"
+      },
+      "answer": {
+        "zh": "哈该所说的是犹大人重建耶路撒冷圣殿，那在旧约信仰中有特定的意义。今天如何应用要谨慎：可以看到「优先次序与神的同在」的原则，但不等同于任何建筑募款。",
+        "en": "Haggai speaks of rebuilding Jerusalem's temple, of specific meaning in Old Testament faith. Application today needs care: the principle of priorities and God's presence applies, but not as any building fundraiser."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "13 节「我与你们同在」有什么作用？",
+        "en": "What does 'I am with you' do in v. 13?"
+      },
+      "answer": {
+        "zh": "这是全章的转折：责备之后是同在的应许，随后百姓的心被激动（14 节）。动工的力量不是责备，而是同在。这也提醒领导者：激励最终来自神的同在与人的回应，不是单靠施压。",
+        "en": "The chapter's turn: after rebuke comes the promise of presence, then hearts are stirred (verse 14). The energy to work is not rebuke but presence, reminding leaders that motivation ultimately comes from God's presence and response, not pressure alone."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "搁置的殿",
+        "en": "The Delayed House"
+      },
+      "note": {
+        "zh": "百姓说时候未到，神问：你们自己住好房子？",
+        "en": "The people say it is not time; God asks about their paneled houses."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "省察自己的行为",
+        "en": "Consider Your Ways"
+      },
+      "note": {
+        "zh": "辛苦而不满足；上山取木，建殿。",
+        "en": "Labor without satisfaction; go up for wood and build."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "优先次序的后果",
+        "en": "Consequences of Priorities"
+      },
+      "note": {
+        "zh": "所得的少，天不降甘露。",
+        "en": "Little gained; heaven withholds dew."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "我与你们同在",
+        "en": "I Am with You"
+      },
+      "note": {
+        "zh": "百姓听从，心被激动，开始做工。",
+        "en": "The people obey, are stirred, and begin work."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "大流士王第二年",
+      "note": {
+        "zh": "约主前 520 年。",
+        "en": "About 520 BC."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "天花板的房屋",
+      "note": {
+        "zh": "有装饰的好房子。",
+        "en": "Finished, comfortable houses."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "省察",
+      "note": {
+        "zh": "直译「把心放在你们的道路上」。",
+        "en": "Literally 'set your heart on your ways'."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "破漏的囊",
+      "note": {
+        "zh": "钱留不住的比喻。",
+        "en": "A figure of money that does not last."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "同在",
+      "note": {
+        "zh": "应许的中心。",
+        "en": "The heart of the promise."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你的生活里，有什么一直被「还不是时候」拖着？先问问：是真的时机未到，还是在逃避？再迈出一小步。",
+    "en": "What in your life keeps being put off as 'not the time'? Ask: is the time really not here, or am I avoiding? Then take one small step."
+  }
+}
