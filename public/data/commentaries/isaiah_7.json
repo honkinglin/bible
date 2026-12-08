@@ -1,0 +1,260 @@
+{
+  "bookId": "isaiah",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 7 章：以马内利的兆头",
+    "en": "Isaiah 7: The Sign of Immanuel"
+  },
+  "subtitle": {
+    "zh": "你们若是不信，定然不得立稳",
+    "en": "If you do not stand firm in your faith, then you will not stand at all"
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "亚哈斯作犹大王的时候，亚兰王利汛和以色列王比加联合上来攻打耶路撒冷（1）。王的心和百姓的心跳动，好像林中的树被风吹动（2）。耶和华叫以赛亚带着儿子施亚雅述去见亚哈斯，说：你要谨慎安静，不要因这两个冒烟的火把头惧怕（3–4）。他们的谋算必立不住（7）。你们若是不信，定然不得立稳（9）。耶和华叫亚哈斯求一个兆头，亚哈斯说：我不求，我不试探耶和华（10–12）。以赛亚说：主自己要给你们一个兆头，必有童女怀孕生子，给他起名叫以马内利（14）。到他晓得弃恶择善的时候，你所憎恶的那二王之地必致见弃（15–16）。耶和华必使亚述王的日子临到你和你的百姓（17）。那时苍蝇、蜂子、剃头刀（亚述王）要临到；遍地满了荆棘和蒺藜（18–25）。",
+    "en": "When Ahaz was king of Judah, Rezin king of Aram and Pekah king of Israel marched against Jerusalem (1). The hearts of the king and people shook as trees of the forest shake in the wind (2). The LORD sent Isaiah with his son Shear-jashub to meet Ahaz: be careful, keep calm, do not fear these two smoldering stubs of firebrands (3–4). Their plan will not stand (7). If you do not stand firm in your faith you will not stand at all (9). The LORD told Ahaz to ask for a sign; Ahaz said: I will not ask, I will not test the LORD (10–12). Isaiah said: the Lord himself will give you a sign: the virgin/young woman will conceive and bear a son and call him Immanuel (14). Before the boy knows to refuse evil and choose good the land of the two kings you dread will be abandoned (15–16). The LORD will bring on you the king of Assyria (17). Flies, bees and a razor (Assyria) will come; the land will be thorns and briers (18–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章的历史背景是什么？",
+        "en": "What is the historical background?"
+      },
+      "answer": {
+        "zh": "约主前 734 年，亚兰与以色列（北国）结盟，要强迫犹大加入反亚述同盟，并想另立一个王（6 节）。亚哈斯王惊慌，倾向向亚述求援（列王纪下 16 章，凭记忆，需核对）。以赛亚来劝他不要依靠人的联盟，而要信靠耶和华。这一章的核心是「信」与「不信」的选择，而不只是一个预言。",
+        "en": "About 734 BC Aram and Israel (the northern kingdom) allied to force Judah into an anti-Assyrian coalition and replace its king (v. 6). Ahaz panicked and leaned toward asking Assyria for help (2 Kings 16; from memory; to be checked). Isaiah urged him to trust the LORD rather than human alliances. The chapter's core is the choice of faith or unbelief, not only a prophecy."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "14 节的「童女」与「以马内利」怎么理解？",
+        "en": "How to understand 'virgin' and 'Immanuel' in v. 14?"
+      },
+      "answer": {
+        "zh": "这是圣经中最有争议的经文之一。原文 almah 指「年轻女子」，不特指处女（凭记忆，需核对）；七十士译本译为 parthenos（童女）。马太福音 1:22–23 引用这节来说明耶稣的诞生。许多学者认为这节有双重应验：在亚哈斯的时代有一个孩子作为兆头（15–16 节提到孩子长大前两国就会被弃），并在后来的历史中被基督教读为指向基督。读者可以承认原意与后来的读法之间存在复杂关系，而不必只接受单一解释。",
+        "en": "This is among the most disputed texts. The Hebrew almah means 'young woman' without specifying virginity (from memory; to be checked); the Septuagint renders parthenos ('virgin'). Matthew 1:22–23 cites it for Jesus' birth. Many scholars see a double fulfillment: a child in Ahaz's day as a sign (vv. 15–16 say the two lands will be abandoned before he grows up) and a later Christian reading pointing to Christ. Readers can acknowledge the complex relation between original sense and later readings without only one explanation."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "亚哈斯为什么说「我不求」？",
+        "en": "Why does Ahaz say 'I will not ask'?"
+      },
+      "answer": {
+        "zh": "11–12 节神鼓励亚哈斯求一个兆头，他回答「我不试探耶和华」，听起来很虔诚，实际是拒绝。他已经决定求助亚述，不想让神的信息干扰他的计划。以赛亚的回答（13 节）显示这种「谦虚」其实使神厌烦。读者可以看到：表面的虔诚可以是不信的掩饰。",
+        "en": "In verses 11–12 God invites Ahaz to ask for a sign and he replies 'I will not test the LORD', which sounds pious but is refusal. He has already decided to call on Assyria and does not want God's message to interfere. Isaiah's reply (v. 13) shows this 'humility' wearies God. Outward piety can disguise unbelief."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "4 节「冒烟的火把头」是什么意思？",
+        "en": "What are the 'smoldering stubs of firebrands' in v. 4?"
+      },
+      "answer": {
+        "zh": "这是对两位敌对王的蔑称：他们看似威胁，其实像快要熄灭的火把头，只冒烟而没有火力。以赛亚教导亚哈斯：不要被表面的威胁吓倒。8–9 节指出他们的力量不会持久。这提醒我们：真正的危险常常不是眼前最响的威胁。",
+        "en": "A contemptuous label for the two kings: they seem threatening but are like burnt-out torch stubs, all smoke and no fire. Isaiah teaches Ahaz not to be frightened by surface threats. Verses 8–9 say their power will not last. The truly dangerous is often not the loudest threat."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "17–25 节的审判是什么？",
+        "en": "What is the judgment in vv. 17–25?"
+      },
+      "answer": {
+        "zh": "神说亚述必临到犹大，并非因为亚哈斯所求助的亚述会为他赢得安全，而是亚述自己会成为威胁。「苍蝇」「蜂子」「剃头刀」都是对侵略与掠夺的比喻。这是一个讽刺：亚哈斯想依靠亚述，却要被亚述所伤。读者可以看到：依靠错的力量，会被它反过来伤害。",
+        "en": "God says Assyria will come upon Judah: not that the Assyria Ahaz sought will bring security but that Assyria itself becomes the threat. Flies, bees and a razor are metaphors of invasion and plunder. It is ironic: Ahaz wanted to rely on Assyria and will be hurt by it. Relying on the wrong power turns back to harm."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "心跳动如林中的树",
+        "en": "Hearts Shaking Like Trees"
+      },
+      "note": {
+        "zh": "恐惧的百姓。",
+        "en": "A frightened people."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "谨慎安静",
+        "en": "Be Careful, Keep Calm"
+      },
+      "note": {
+        "zh": "信靠的邀请。",
+        "en": "An invitation to trust."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "若是不信，不得立稳",
+        "en": "If You Do Not Believe"
+      },
+      "note": {
+        "zh": "信与立稳的双关。",
+        "en": "The wordplay of faith and standing."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "以马内利",
+        "en": "Immanuel"
+      },
+      "note": {
+        "zh": "神与我们同在。",
+        "en": "God with us."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "施亚雅述",
+      "note": {
+        "zh": "意思「余民必归」。",
+        "en": "Meaning 'a remnant will return'."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "立稳",
+      "note": {
+        "zh": "原文 ta'amenu，与「信」同根。",
+        "en": "Hebrew ta'amenu, same root as 'believe'."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "童女",
+      "note": {
+        "zh": "原文 almah。",
+        "en": "Hebrew almah."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "以马内利",
+      "note": {
+        "zh": "意思「神与我们同在」。",
+        "en": "Meaning 'God with us'."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "剃头刀",
+      "note": {
+        "zh": "象征羞辱与侵略。",
+        "en": "Symbol of humiliation and invasion."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在恐惧与联盟的算计中，先知的邀请是：安静，信靠。不信的人，连脚跟都站不稳。",
+    "en": "Amid fear and alliance calculations the prophet invites: be calm and trust. Those who do not believe cannot even stand firm."
+  }
+}

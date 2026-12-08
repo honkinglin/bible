@@ -1,0 +1,254 @@
+{
+  "bookId": "isaiah",
+  "chapter": 9,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 9 章：黑暗中的大光",
+    "en": "Isaiah 9: A Great Light in Darkness"
+  },
+  "subtitle": {
+    "zh": "在黑暗中行走的百姓看见了大光；住在死荫之地的人有光照耀他们",
+    "en": "The people walking in darkness have seen a great light; on those living in the land of the shadow of death, a light has dawned"
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "但那受过痛苦的必不再见幽暗；从前神使西布伦地和拿弗他利地被藐视，末后却使这沿海的路、约旦河外、外邦人的加利利得着荣耀（1）。在黑暗中行走的百姓看见了大光；住在死荫之地的人有光照耀他们（2）。你使这国民繁多，加增他们的喜乐，好像收割的欢喜（3）。他们所负的重轭，你都已折断，好像在米甸的日子（4）。战士的盔甲和染血的衣服都必当作火柴烧了（5）。因有一婴孩为我们而生，有一子赐给我们；政权必担在他的肩头上，他名称为「奇妙策士、全能的神、永在的父、和平的君」（6）。他的政权与平安必加增无穷，他必在大卫的宝座上，以公平公义使国坚定稳固，从今直到永远（7）。以下数段说明以色列因骄傲而受审判：「虽然如此，耶和华的怒气还未转消，他的手仍伸出来」（8–21）。",
+    "en": "But there will be no more gloom for those who were in distress; in the past he humbled the land of Zebulun and Naphtali, but in the future he will honor Galilee of the nations (1). The people walking in darkness have seen a great light; on those living in the land of deep darkness a light has dawned (2). You have enlarged the nation and increased their joy as with joy at harvest (3). The yoke that burdened them you have shattered as on the day of Midian (4). Every warrior's boot and garment rolled in blood will be burned as fuel for the fire (5). For to us a child is born, to us a son is given, and the government will be on his shoulders; his name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace (6). Of the increase of his government and peace there will be no end, on David's throne, establishing and upholding it with justice and righteousness from then on and forever (7). What follows shows Israel's pride and judgment, with the refrain: 'for all this his anger has not turned away, his hand is still upraised' (8–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1–2 节的「光」是在说什么？",
+        "en": "What is the 'light' of vv. 1–2?"
+      },
+      "answer": {
+        "zh": "这一段回应 8:22 的黑暗：从前被藐视的北方地区（西布伦、拿弗他利，即后来的加利利），亚述入侵后受创最深，现在要得到光。马太福音 4:12–16 引用这几节来说明耶稣在加利利开始事奉（凭记忆，需核对）。原意是对被亚述蹂躏的北方地区的盼望，后来基督教读者看到更完整的实现。",
+        "en": "This answers the darkness of 8:22: the once-despised northern regions (Zebulun, Naphtali, later Galilee), hit hardest by Assyrian invasion, will receive light. Matthew 4:12–16 cites these verses for Jesus beginning his ministry in Galilee (from memory; to be checked). The original sense is hope for the northern regions ravaged by Assyria; Christian readers later see fuller fulfillment."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "6 节的四个称号是什么意思？",
+        "en": "What do the four titles in v. 6 mean?"
+      },
+      "answer": {
+        "zh": "「奇妙策士」「全能的神」（el gibbor）「永在的父」「和平的君」。这些称号描述理想中大卫之子的王：有超凡的智慧、神圣的能力、父亲般的永久关怀、带来和平。犹太传统通常把它们读为神的作为（孩子被称为「神所命名的」），也有人视为希西家的称号；基督教传统读为弥赛亚耶稣，并强调「全能的神」的神性含义。读者可以看到：这些称号既有其古代的王权背景，也有后来被基督教视为对基督的预示。",
+        "en": "'Wonderful Counselor', 'Mighty God' (el gibbor), 'Everlasting Father', 'Prince of Peace'. These describe the ideal Davidic king: extraordinary wisdom, divine might, enduring fatherly care, bringer of peace. Jewish tradition often reads them as God's deeds (the child 'named' by God) or as titles of Hezekiah; Christian tradition reads them of the messiah Jesus, stressing the divine sense of 'Mighty God'. They have an ancient royal background and are seen in Christian tradition as pointing to Christ."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "4 节「米甸的日子」是什么意思？",
+        "en": "What does 'the day of Midian' in v. 4 mean?"
+      },
+      "answer": {
+        "zh": "指士师记 6–8 章基甸以三百人击败米甸的事（凭记忆，需核对）：神以弱小的力量战胜强大的敌人。这里用来说明：重轭的折断不是靠军事力量，而是神自己的作为。这与 5 节战争的武器被烧毁一起，说明和平是神所赐。",
+        "en": "It refers to Gideon's defeat of Midian with 300 men in Judges 6–8 (from memory; to be checked): God overcomes a powerful enemy with weak means. Here it shows the yoke is broken not by military force but by God himself. With verse 5 where weapons of war are burned, it shows peace is God's gift."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "8–21 节的重复是什么？",
+        "en": "What is the repetition in vv. 8–21?"
+      },
+      "answer": {
+        "zh": "这一大段四次重复同一句：「虽然如此，耶和华的怒气还未转消，他的手仍伸出来」（12、17、21 节，以及 10:4）。这是一首审判的诗歌，描写骄傲、领导者失败、社会互相吞噬（20–21 节）。盼望的光（1–7 节）与审判的黑暗（8–21 节）并置，说明弥赛亚的盼望是在现实的败落中被宣告的。",
+        "en": "This long section repeats the same line: 'for all this his anger has not turned away, his hand is still upraised' (vv. 12, 17, 21; and 10:4). It is a poem of judgment describing pride, failed leaders and society devouring itself (vv. 20–21). Light of hope (vv. 1–7) is juxtaposed with the darkness of judgment (vv. 8–21): messianic hope is proclaimed amid real collapse."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "7 节「公平公义」为什么重要？",
+        "en": "Why are 'justice and righteousness' in v. 7 important?"
+      },
+      "answer": {
+        "zh": "理想的王的标志不是军事胜利，而是以公平公义治理。这与第 1 章对犹大不义的控诉形成对照：神所预备的王，正是那制度所缺乏的。这也提醒读者：这个盼望有伦理的内容，而不是只有力量。",
+        "en": "The ideal king's mark is not military victory but governing with justice and righteousness. It contrasts with chapter 1's charge of Judah's injustice: the king God prepares is what the system lacks. The hope has ethical content, not just power."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "看见了大光",
+        "en": "Seen a Great Light"
+      },
+      "note": {
+        "zh": "黑暗中的盼望。",
+        "en": "Hope in darkness."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "折断重轭",
+        "en": "The Yoke Broken"
+      },
+      "note": {
+        "zh": "战争的终结。",
+        "en": "The end of war."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "因有一婴孩为我们而生",
+        "en": "A Child Is Born to Us"
+      },
+      "note": {
+        "zh": "弥赛亚的称号。",
+        "en": "Messianic titles."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12,
+        17,
+        21
+      ],
+      "title": {
+        "zh": "他的手仍伸出",
+        "en": "His Hand Is Still Upraised"
+      },
+      "note": {
+        "zh": "审判的叠句。",
+        "en": "The refrain of judgment."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "死荫",
+      "note": {
+        "zh": "原文 tsalmavet。",
+        "en": "Hebrew tsalmavet."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "奇妙策士",
+      "note": {
+        "zh": "原文 pele yo'etz。",
+        "en": "Hebrew pele yo'etz."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "全能的神",
+      "note": {
+        "zh": "原文 el gibbor。",
+        "en": "Hebrew el gibbor."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "和平的君",
+      "note": {
+        "zh": "原文 sar shalom。",
+        "en": "Hebrew sar shalom."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "公平公义",
+      "note": {
+        "zh": "原文 mishpat u-tsedaqah。",
+        "en": "Hebrew mishpat u-tsedaqah."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "黑暗里的盼望，不是对黑暗的否认，而是在其中看见一道光。而这光所预备的，是公平与公义的国度。",
+    "en": "Hope in darkness does not deny the darkness but sees a light within it, and what that light prepares is a kingdom of justice and righteousness."
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "bookId": "isaiah",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 1 章：耶和华的控诉",
+    "en": "Isaiah 1: The LORD's Indictment"
+  },
+  "subtitle": {
+    "zh": "你们的罪虽像朱红，必变成雪白；虽红如丹颜，必白如羊毛",
+    "en": "Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool"
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "亚摩斯的儿子以赛亚在乌西雅、约坦、亚哈斯、希西家作犹大王的时候得默示（1）。天地作见证：我养育儿女，他们竟悖逆我；牛认识主人，以色列却不认识（2–3）。国家满身伤痕，地土荒凉，城邑被焚；若不是耶和华稍留余种，早已像所多玛（4–9）。耶和华说：你们献的许多祭物与我何益？我心里恨恶你们的节期；你们的手满了血（11–15）。要洗濯自洁，学习行善，寻求公平，为孤儿伸冤，为寡妇辨屈（16–17）。你们来，我们彼此辩论；你们的罪虽像朱红，必变成雪白（18）。若甘心听从，必吃地上的美物；若悖逆，必被刀剑吞灭（19–20）。忠信的城变为妓女；官长与盗贼作伴，不为孤儿伸冤（21–23）。耶和华要炼尽渣滓，复还审判官，使锡安因公平得蒙救赎（24–27）。",
+    "en": "The vision of Isaiah son of Amoz concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz and Hezekiah (1). Heaven and earth are called as witnesses: I reared children and they rebelled; the ox knows its owner, but Israel does not know (2–3). The nation is covered with wounds, the land desolate, cities burned; had the LORD not left a remnant we would be like Sodom (4–9). Of what use to me are your many sacrifices? I hate your festivals; your hands are full of blood (11–15). Wash, make yourselves clean, learn to do right, seek justice, defend the fatherless, plead for the widow (16–17). Come, let us reason together; though your sins are like scarlet, they will be white as snow (18). If willing and obedient you will eat the good of the land; if you resist you will be devoured by the sword (19–20). The faithful city has become a prostitute; her rulers are rebels and companions of thieves, they do not defend the fatherless (21–23). The LORD will refine away the dross and restore judges; Zion will be redeemed by justice (24–27)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 1 章在全书中起什么作用？",
+        "en": "What role does chapter 1 play in the book?"
+      },
+      "answer": {
+        "zh": "这一章像是整卷书的序言：它陈述犹大的核心问题（悖逆、不义、虚假的敬拜），也预告了全书的两个主题——审判与洁净、毁灭与余种。以赛亚书共 66 章，学者常把它分为几个大段（1–39、40–55、56–66，凭记忆，需核对），本章的主题在后面反复出现。",
+        "en": "This chapter works as a preface: it states Judah's core problems (rebellion, injustice, false worship) and previews two themes: judgment and cleansing, ruin and remnant. The 66 chapters are often divided into major sections (1–39, 40–55, 56–66; from memory; to be checked), and this chapter's themes recur throughout."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "神为什么说恨恶他们的祭祀与节期？",
+        "en": "Why does God say he hates their sacrifices and festivals?"
+      },
+      "answer": {
+        "zh": "11–15 节并不是说神否定敬拜本身（这些祭物是律法所命定的），而是说：当敬拜的人手上有血、生活里有不义，敬拜就成了虚假的仪式。16–17 节给出补救：行善、寻求公平、保护孤儿寡妇。这是先知书的一个常见主题（如阿摩司书 5:21–24，凭记忆，需核对）：敬拜与公义不可分开。",
+        "en": "Verses 11–15 do not say God rejects worship itself (these sacrifices were commanded by the law) but that worship becomes empty ritual when the worshipers' hands are bloody and their lives unjust. Verses 16–17 offer the remedy: do good, seek justice, protect orphans and widows. A common prophetic theme (e.g., Amos 5:21–24; from memory; to be checked): worship and justice cannot be separated."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "18 节「我们彼此辩论」是什么意思？",
+        "en": "What does 'let us reason together' in v. 18 mean?"
+      },
+      "answer": {
+        "zh": "「辩论」原文 yakach 是法庭用语，指双方对质、理论。神不是在邀请随便聊天，而是在设定法庭场景：他提出控诉，也提出赦免的可能。「朱红」「丹颜」是难以洗去的染色，象征罪的深重；「雪白」「羊毛」表示彻底的洁净。这节常被引用，但应连同 19–20 节「甘心听从」与「悖逆」的选择一起读，而不应只当作无条件的保证。",
+        "en": "'Reason' is Hebrew yakach, a legal term for confronting and arguing the case. God is not inviting casual talk but setting a courtroom scene: he brings charges and offers the possibility of pardon. 'Scarlet' and 'crimson' are hard-to-wash dyes symbolizing deep sin; 'snow' and 'wool' mean thorough cleansing. The verse is often quoted but should be read with verses 19–20, the choice between willingness and rebellion, not as an unconditional guarantee alone."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "21 节为什么说城「变为妓女」？",
+        "en": "Why is the city 'a prostitute' in v. 21?"
+      },
+      "answer": {
+        "zh": "先知常用婚姻与不忠的比喻描述以色列与神的关系（如何西阿书，凭记忆，需核对）。「妓女」在这里指背弃对神的忠诚，同时也指社会的堕落：银子成了渣滓、官长受贿。这是比喻性语言，用来表达背叛的痛心，不是对具体人群的评判，读者也不应借此贬低从事性工作的人。",
+        "en": "Prophets often use marriage and unfaithfulness to describe Israel's relationship with God (as in Hosea; from memory; to be checked). 'Prostitute' here means abandoning loyalty to God and also social corruption: silver turned to dross, bribed officials. It is figurative language expressing the pain of betrayal, not a judgment on a group of people, and should not be used to demean those in sex work."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "24–27 节的「雪恨」「炼尽」怎么理解？",
+        "en": "How to understand 'vengeance' and 'refine' in vv. 24–27?"
+      },
+      "answer": {
+        "zh": "24 节神说要向对头「雪恨」，这是对不义的审判，不是情绪化的报复；25 节「炼尽你的渣滓」的比喻显示目的是洁净与恢复，26–27 节说审判官像起初一样，锡安因公平得蒙救赎。读者宜把这一段读为：审判的目的是恢复，而不是单纯毁灭。这一段也不应被用来为现代的暴力报复辩护。",
+        "en": "In verse 24 God speaks of 'vengeance' on his foes, judgment on injustice and not emotional revenge; the refining image in verse 25 shows the aim is cleansing and restoration, and verses 26–27 restore judges and redeem Zion through justice. Read it as judgment aimed at restoration, not mere destruction. It should not be used to justify modern violent retaliation."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "牛认识主人",
+        "en": "The Ox Knows Its Owner"
+      },
+      "note": {
+        "zh": "悖逆的子民。",
+        "en": "Rebellious children."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "虚假的敬拜",
+        "en": "Empty Worship"
+      },
+      "note": {
+        "zh": "手中有血。",
+        "en": "Hands full of blood."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17
+      ],
+      "title": {
+        "zh": "行善，寻求公平",
+        "en": "Learn to Do Right"
+      },
+      "note": {
+        "zh": "敬拜与公义。",
+        "en": "Worship and justice."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "朱红变雪白",
+        "en": "Scarlet to Snow"
+      },
+      "note": {
+        "zh": "赦免的邀请。",
+        "en": "An invitation to pardon."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "默示",
+      "note": {
+        "zh": "原文 chazon。",
+        "en": "Hebrew chazon."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "不认识",
+      "note": {
+        "zh": "原文 lo yada。",
+        "en": "Hebrew lo yada."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "余种",
+      "note": {
+        "zh": "原文 sarid。",
+        "en": "Hebrew sarid."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "公平",
+      "note": {
+        "zh": "原文 mishpat。",
+        "en": "Hebrew mishpat."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "辩论",
+      "note": {
+        "zh": "原文 yakach，法庭用语。",
+        "en": "Hebrew yakach, a legal term."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "敬拜若与公义分开，就成了空壳。神要的不是更多的仪式，而是改变的生活，并且他愿意洁净我们。",
+    "en": "Worship severed from justice is an empty shell. God wants not more ritual but a changed life, and he is willing to cleanse us."
+  }
+}
