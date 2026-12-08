@@ -1,0 +1,260 @@
+{
+  "bookId": "esther",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以斯帖记 第 1 章：瓦实提被废",
+    "en": "Esther 1: Vashti Deposed"
+  },
+  "subtitle": {
+    "zh": "永不更改，不准瓦实提再到王面前",
+    "en": "so that it cannot be repealed, that Vashti shall never again enter the presence of King Xerxes"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "亚哈随鲁王统管一百二十七省，在位第三年为权贵设筵，展示国的荣华一百八十日，又为书珊城的人民设筵七日（1–8）。王后瓦实提也为妇女设筵（9）。第七日王饮酒快乐，吩咐七个太监请王后戴冠冕来，让众人看她的美貌（10–11）。瓦实提不肯来，王大怒（12）。王问七个大臣怎么办，米母干说这事会传到众妇人耳中，使她们藐视丈夫，建议降旨废她，永不更改（13–19）。王照办，发诏书说为丈夫的要在家中作主（20–22）。",
+    "en": "Ahasuerus rules 127 provinces; in his third year he gives a banquet for nobles displaying his wealth for 180 days, then a seven-day feast for the people of Susa (1–8). Queen Vashti also holds a feast for women (9). On the seventh day, merry with wine, the king orders seven eunuchs to bring her wearing her crown to show her beauty (10–11). Vashti refuses and the king is furious (12). He asks seven advisers; Memucan says the news will reach all women and make them despise their husbands, and proposes a decree removing her, irrevocable (13–19). The king agrees and sends letters that every man should be master in his house (20–22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "瓦实提为什么拒绝？",
+        "en": "Why does Vashti refuse?"
+      },
+      "answer": {
+        "zh": "经文没有说明她的理由。11 节王要她「戴冠冕」在众人面前展示美貌，是在酒酣之时，人们对此有不同的读法：有人认为她是为了尊严或不愿被当作展品，有人推测她另有考虑。读者宜谨慎：经文只记她不肯，没有说她对错。不过，许多现代读者把她看为拒绝被物化的人，这是一种合理的读法，但并非经文明说。",
+        "en": "The text does not give her reason. In verse 11 the king, merry with wine, wants her to appear crowned to display her beauty before the men. Readings differ: dignity and refusing to be a display, or other unstated considerations. Readers should be cautious: the text records only that she refused, without judging her. Many modern readers see her as refusing to be objectified, a reasonable reading though not explicit."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这一章对君王的描写是什么基调？",
+        "en": "What tone does the chapter take toward the king?"
+      },
+      "answer": {
+        "zh": "1–8 节的铺陈极尽奢华：一百二十七省、一百八十日、白色蓝色的帐子、金银器皿、御酒无限量。接着是一个因被拒绝而大怒、需要七个大臣商议如何处理的君王。叙事带着讽刺：权力极大，却被一位妇人的拒绝搅乱，又被一个因恐惧而过度反应的建议所左右。",
+        "en": "Verses 1–8 pile up luxury: 127 provinces, 180 days, white and blue hangings, gold vessels, unlimited royal wine. Then comes a king furious at refusal who needs seven advisers to decide. The narrative is satirical: enormous power upset by one woman's refusal and swayed by an overreacting, fearful counsel."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "米母干的建议有什么问题？",
+        "en": "What is wrong with Memucan's advice?"
+      },
+      "answer": {
+        "zh": "16–18 节他把瓦实提的拒绝说成是对全国的威胁：所有的妇人都会藐视丈夫。这是把一件私人冲突夸大成国家问题，并用恐惧推动严厉的惩罚。20–22 节诏书要求「为丈夫的在家中作主」，是对此事的过度反应，叙事让读者看到它的荒谬。读者不必把这段当作经文对家庭关系的教导。",
+        "en": "Verses 16–18 turn Vashti's refusal into a national threat: all women will despise their husbands. It inflates a private conflict into a state issue and drives a harsh penalty by fear. The decree that every man be master in his house (vv. 20–22) is an overreaction the narrative lets readers see as absurd. Readers need not treat it as the text's teaching on family relations."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「波斯和米底亚人的例」是什么意思？",
+        "en": "What are 'the laws of Persia and Media'?"
+      },
+      "answer": {
+        "zh": "19 节说旨意「写在波斯和米底亚人的例中，永不更改」。波斯法律的不可更改性在这卷书中是重要的伏笔：哈曼的灭犹旨意（3 章）和末底改的反制旨意（8 章）都与这个特点相关。但书中用的是「同一个词、同一种逻辑」：一个愚蠢的旨意也无法撤销。",
+        "en": "Verse 19 says the decree is written in the laws of Persia and Media so it cannot be repealed. The irrevocability of Persian law becomes an important setup: Haman's decree against the Jews (ch. 3) and Mordecai's counter-decree (ch. 8) both hinge on it. The book uses the same logic throughout: even a foolish decree cannot be withdrawn."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么这卷书没有提到神？",
+        "en": "Why does this book not mention God?"
+      },
+      "answer": {
+        "zh": "以斯帖记全书没有出现「神」或「耶和华」的名。这使读者思考：神的作为是否隐藏在巧合与人的选择之中？有人读为「隐藏的护理」，有人认为作者有意让读者自己去看（凭记忆，需核对）。这一章可以先记住这个问题，随着情节推进，看看哪些「巧合」连在了一起。",
+        "en": "The book of Esther never uses 'God' or 'the LORD'. Readers wonder whether God's work is hidden in coincidences and human choices. Some read it as hidden providence, others as the author's intent that readers see for themselves (from memory; to be checked). Keep the question in mind from this chapter and watch which coincidences link up as the plot advances."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        12
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "一百八十日的炫耀",
+        "en": "180 Days of Display"
+      },
+      "note": {
+        "zh": "国的荣华。",
+        "en": "The kingdom's splendor."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        11,
+        12
+      ],
+      "title": {
+        "zh": "瓦实提不肯来",
+        "en": "Vashti Refuses"
+      },
+      "note": {
+        "zh": "尊严还是违令。",
+        "en": "Dignity or disobedience."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "夸大的恐惧",
+        "en": "An Inflated Fear"
+      },
+      "note": {
+        "zh": "把私事变成国事。",
+        "en": "A private matter made national."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "永不更改的旨意",
+        "en": "The Irrevocable Decree"
+      },
+      "note": {
+        "zh": "后面反复出现。",
+        "en": "A recurring motif."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "亚哈随鲁",
+      "note": {
+        "zh": "通常认为是薛西一世（凭记忆，需核对）。",
+        "en": "Usually identified with Xerxes I (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "一百二十七省",
+      "note": {
+        "zh": "从印度到古实。",
+        "en": "From India to Cush."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "冠冕",
+      "note": {
+        "zh": "原文 keter。",
+        "en": "Hebrew keter."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "七个大臣",
+      "note": {
+        "zh": "波斯王的近臣。",
+        "en": "The Persian king's close counselors."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "永不更改",
+      "note": {
+        "zh": "原文 lo' ya'avor。",
+        "en": "Hebrew lo' ya'avor."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当权者对被拒绝的反应，常常揭示权力有多脆弱。",
+    "en": "How those in power react to refusal often reveals how fragile that power is."
+  }
+}

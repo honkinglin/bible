@@ -1,0 +1,256 @@
+{
+  "bookId": "esther",
+  "chapter": 9,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以斯帖记 第 9 章：普珥日的由来",
+    "en": "Esther 9: The Origin of Purim"
+  },
+  "subtitle": {
+    "zh": "转忧为喜、转悲为乐的吉日",
+    "en": "the month in which their sorrow turned to joy and their mourning into a holiday."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "亚达月十三日，仇敌盼望辖制犹大人的日子，犹大人反倒辖制恨他们的人（1）。犹大人在各省聚集，击杀要害他们的人，各族因惧怕他们，官员也帮助他们（2–4）。在书珊城，他们杀了五百人，包括哈曼的十个儿子，没有夺取财物（5–10）。王告诉以斯帖，问她还要什么，她请准书珊的犹大人明日再照今日行，并把哈曼十个儿子的尸首挂在木架上，王允准（11–14）。十四日书珊的犹大人又杀了三百人，没有夺取财物（15）。各省其余的犹大人杀了七万五千个恨他们的人，也没有夺取财物（16）。十三日各省休息，十四日设宴欢乐；书珊则是十五日（17–19）。末底改写信，嘱咐每年守亚达月十四、十五日，设筵欢乐，彼此馈送礼物，周济穷人（20–22）。因哈曼掣普珥，这两日称「普珥日」；以斯帖和末底改又写第二封信，禁食呼求（23–32）。",
+    "en": "On the thirteenth of Adar, the day the Jews' enemies hoped to overpower them, the tables turn and the Jews overpower those who hate them (1). Jews assemble in the provinces and strike those seeking their harm, while officials fear Mordecai and help them (2–4). In Susa they kill five hundred, including Haman's ten sons, and do not take plunder (5–10). The king tells Esther and asks what more she wants; she asks that the Jews in Susa act again tomorrow and that Haman's ten sons be hanged, and he agrees (11–14). On the fourteenth the Jews in Susa kill three hundred more, without plunder (15). The rest of the Jews in the provinces kill 75,000 of those who hated them, also without plunder (16). They rest and feast on the fourteenth in the provinces and on the fifteenth in Susa (17–19). Mordecai writes that they should keep the fourteenth and fifteenth of Adar yearly, feasting, sending gifts and giving to the poor (20–22). Because Haman cast Pur, the days are called Purim; Esther and Mordecai write a second letter about fasting and lament (23–32)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章为什么令人不安？",
+        "en": "Why is this chapter disturbing?"
+      },
+      "answer": {
+        "zh": "6、15、16 节记录犹大人杀了五百人、三百人、七万五千人，13–14 节以斯帖还请准再杀一日，并把哈曼十个儿子的尸首挂起来。这些数字与场景使很多读者不安：是自卫，还是报复？经文把这些行动放在「保护性命」（16 节）和「没有夺取财物」（10、15、16 节）的框架里，但数字之大，以及以斯帖第二日的请求，不能被轻易略过。读者宜诚实面对这一点。",
+        "en": "Verses 6, 15 and 16 record the Jews killing five hundred, three hundred and 75,000; in verses 13–14 Esther asks for another day and that Haman's ten sons be hanged. The numbers and scenes disturb many readers: self-defense or revenge? The text frames them as protecting lives (v. 16) and not taking plunder (vv. 10, 15, 16), but the scale and Esther's second-day request cannot be lightly passed over. Readers should face this honestly."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        10,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "七万五千这个数字怎么理解？",
+        "en": "How to understand 75,000?"
+      },
+      "answer": {
+        "zh": "16 节说各省共杀了七万五千人。学者对这个数字有不同看法：它可能是夸张的叙事数字，与书中其他的大数目（如一百二十七省、五十肘的木架）一样，带有故事性；也有人把它与帝国的人口比较，认为它说明的是大规模冲突。这个数字在历史上没有外部印证（凭记忆，需核对）。读者可以把它放在这卷书的文学风格里理解。",
+        "en": "Verse 16 says 75,000 were killed in the provinces. Scholars differ: it may be a narrative exaggeration like the book's other large figures (127 provinces, a fifty-cubit gallows), or reflect large-scale conflict; there is no external corroboration (from memory; to be checked). Readers can read it within the book's literary style."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「没有夺取财物」为什么强调三次？",
+        "en": "Why stress 'no plunder' three times?"
+      },
+      "answer": {
+        "zh": "10、15、16 节三次说犹大人「没有下手夺取财物」。哈曼的原旨意（3:13）和末底改的旨意（8:11）都准许夺取财物。这一强调似乎是要显示：他们的行动是出于自卫，而不是贪财。这也与撒母耳记上 15 章扫罗没有彻底执行对亚玛力人的命令（含夺取财物）形成对照（凭记忆，需核对）。",
+        "en": "Verses 10, 15 and 16 say three times that the Jews took no plunder, though both Haman's decree (3:13) and Mordecai's (8:11) allowed it. The stress seems to show their actions were self-defense, not greed. It also contrasts with Saul's failure in 1 Samuel 15 to carry out the Amalekite command, including taking plunder (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        10,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "普珥节的意义是什么？",
+        "en": "What is the meaning of Purim?"
+      },
+      "answer": {
+        "zh": "20–22 节末底改嘱咐每年守这两日，「转忧为喜、转悲为乐」，并「彼此馈送礼物，周济穷人」。普珥节至今在犹太社群中庆祝。它的重点是拯救的记念、友谊、与对穷人的关怀。读者可以注意：节期的精神包括「周济穷人」，而不仅是庆祝胜利。",
+        "en": "Verses 20–22 have Mordecai instruct them to keep the two days yearly as days when sorrow turned to joy and mourning to celebration, sending gifts to one another and to the poor. Purim is still kept in Jewish communities. Its focus is remembering rescue, friendship and care for the poor. Note that the festival's spirit includes caring for the poor and not merely celebrating victory."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这一章应该怎样负责任地使用？",
+        "en": "How should this chapter be used responsibly?"
+      },
+      "answer": {
+        "zh": "这一章描述的是一个特定的历史事件，在一个犹大人面临灭族威胁的背景下，叙事者把它读为拯救。但它不是今日对任何民族、宗教或群体行使暴力的范例，也不应被用来为报复辩护。读者可以从中看到：被威胁者的求生、对不义的反转，同时也要留意叙事中「报复」的阴影，并与耶稣对仇敌的教导一并思考（马太福音 5:43–48，凭记忆，需核对）。",
+        "en": "This chapter describes a specific historical event in which the Jews faced annihilation, which the narrator reads as rescue. It is not a model for violence against any people, religion or group today and must not be used to justify revenge. Readers can see survival under threat and the reversal of injustice while noting the shadow of retaliation in the narrative, and think of it together with Jesus' teaching on enemies (Matthew 5:43–48; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        16
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "日子反转",
+        "en": "The Day Turns"
+      },
+      "note": {
+        "zh": "盼辖制的人反被辖制。",
+        "en": "Those who hoped to rule are ruled."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "没有夺取财物",
+        "en": "No Plunder"
+      },
+      "note": {
+        "zh": "三次强调。",
+        "en": "Stressed three times."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "第二日的请求",
+        "en": "The Second Day's Request"
+      },
+      "note": {
+        "zh": "令人不安。",
+        "en": "Troubling."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22
+      ],
+      "title": {
+        "zh": "转忧为喜",
+        "en": "Sorrow Turned to Joy"
+      },
+      "note": {
+        "zh": "设筵、馈赠、周济穷人。",
+        "en": "Feasting, gifts and giving to the poor."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "辖制",
+      "note": {
+        "zh": "原文 shalat。",
+        "en": "Hebrew shalat."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "财物",
+      "note": {
+        "zh": "原文 bizzah。",
+        "en": "Hebrew bizzah."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "挂",
+      "note": {
+        "zh": "原文 talah。",
+        "en": "Hebrew talah."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "馈送礼物",
+      "note": {
+        "zh": "原文 mishloach manot。",
+        "en": "Hebrew mishloach manot."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "普珥日",
+      "note": {
+        "zh": "原文 Purim，「签」的复数。",
+        "en": "Hebrew Purim, plural of 'lot'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "拯救的故事值得纪念，但纪念的方式也要包括周济穷人，并诚实面对其中的暴力。",
+    "en": "A story of rescue deserves remembrance, and the way of remembering should include caring for the poor and honestly facing its violence."
+  }
+}

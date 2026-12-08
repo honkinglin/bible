@@ -1,0 +1,252 @@
+{
+  "bookId": "esther",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以斯帖记 第 2 章：以斯帖被立为王后",
+    "en": "Esther 2: Esther Becomes Queen"
+  },
+  "subtitle": {
+    "zh": "王爱以斯帖过于爱众女",
+    "en": "And the king loved Esther more than all the other women"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "王想念瓦实提，侍臣建议为王寻找美貌的处女（1–4）。书珊城有个犹大人末底改，抚养他叔叔的女儿哈大沙（后名以斯帖），她没有父母，容貌俊美（5–7）。以斯帖被送入王宫，交给希该，得到恩待，末底改嘱咐她不可说出籍贯宗族（8–10）。众女子先洁净十二个月，然后挨次见王（12–14）。第七年十月，以斯帖入宫见王，王爱她过于众女，立她为王后（15–18）。末底改坐朝门，得知两个守门的太监辟探和提列想要害王，告诉以斯帖，以斯帖奉他的名报告王，查实后二人被挂在木头上，写入历史（19–23）。",
+    "en": "The king remembers Vashti, and his attendants propose gathering beautiful young virgins (1–4). In Susa lives a Jew, Mordecai, who has raised his cousin Hadassah (Esther), an orphan of fine form and beauty (5–7). Esther is taken into the palace under Hegai, who favors her; Mordecai tells her not to reveal her people or family (8–10). The women undergo twelve months of beauty treatments before each goes to the king (12–14). In the seventh year Esther goes to the king, who loves her more than all the others and makes her queen (15–18). Mordecai, sitting at the king's gate, learns that two gatekeeping eunuchs, Bigthan and Teresh, plan to harm the king; he tells Esther, who reports it in his name, and after investigation they are hanged and it is recorded in the annals (19–23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "选美这件事怎么读？",
+        "en": "How to read the beauty selection?"
+      },
+      "answer": {
+        "zh": "2–4 节与 8–14 节描述的是一个把女子集中到王宫、按美貌挑选的过程。女子们没有选择，是被「招聚」的，一年的整容之后只被召见一夜，除非王喜爱就不再被召（14 节）。这是在古代宫廷里对女性的剥夺，叙事没有为它加上赞美。读者宜诚实面对：以斯帖在这个体制里没有真正的自主，这使她后来的行动更显分量。",
+        "en": "Verses 2–4 and 8–14 describe gathering women to the palace and choosing by beauty. The women do not choose but are collected; after a year of preparation each is called for one night and not again unless the king delights in her (v. 14). It is the stripping of women's agency in an ancient court, and the narrative does not praise it. Readers should face it honestly: Esther has no real autonomy in this system, which gives her later actions more weight."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        8,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "以斯帖的两个名字有什么含义？",
+        "en": "What do Esther's two names mean?"
+      },
+      "answer": {
+        "zh": "7 节她原名哈大沙（意思可能是「香桃木」），后名以斯帖，可能与波斯语的「星」有关，也有人认为与亚述女神的名字相近，或与希伯来文「隐藏」（hester）相关（凭记忆，需核对）。学者对这些含义有不同看法。「隐藏」的联想与全书神的隐藏、她隐藏身份相呼应，但这属于推测。",
+        "en": "In verse 7 her original name is Hadassah (perhaps 'myrtle') and her later name Esther, possibly linked to a Persian word for 'star', or to an Assyrian goddess's name, or to Hebrew 'hester' (hidden) (from memory; to be checked). Scholars differ. The association with hiddenness echoes God's hiddenness and her concealed identity, but it is speculation."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么末底改叫她不要说出身份？",
+        "en": "Why does Mordecai tell her to conceal her identity?"
+      },
+      "answer": {
+        "zh": "10、20 节末底改嘱咐她不可叫人知道籍贯宗族。经文没有说明原因，一般理解为保护她，因为身为被掳之民的犹大人，在宫廷里可能处于不利，后来 3 章哈曼灭犹旨意也说明这种担忧并非无据。这样做也有代价：她在异国宫廷里要把自己的一部分隐藏起来。读者可以留意这种「隐藏」带来的张力。",
+        "en": "In verses 10 and 20 Mordecai tells her not to reveal her people or family. The text gives no reason; it is generally read as protection, since as a Jew from the exiled people she might be disadvantaged at court, and chapter 3's decree shows the worry was not baseless. It has a cost: she hides part of herself in a foreign court. Readers may note the tension this concealment brings."
+      },
+      "relatedVerses": [
+        10,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "末底改救王有什么作用？",
+        "en": "What role does Mordecai's saving the king play?"
+      },
+      "answer": {
+        "zh": "21–23 节末底改发现阴谋，通过以斯帖报告王，事被写进历史，但他没有得到赏赐。这件事看似无关紧要，却是 6 章王夜里睡不着、翻开历史的伏笔。叙事用一个被遗忘的善行，埋下之后翻转的种子。",
+        "en": "In verses 21–23 Mordecai uncovers the plot and reports it through Esther; it is recorded in the annals but he gets no reward. It seems trivial but sets up chapter 6 when the king cannot sleep and has the annals read. The narrative plants a forgotten good deed as the seed of later reversal."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "以斯帖为什么能被立为王后？",
+        "en": "How does Esther come to be queen?"
+      },
+      "answer": {
+        "zh": "15 节她只要希该所派定的，说明她谦逊；17 节王爱她过于众女，立她为王后。经文用「蒙恩」的话（9、15、17 节）：希该、众人、王都喜悦她。这样的叙述可以读为神的隐秘安排，也可以读为她的品格。下一章末底改会说，她得王后之位，也许就是「为现今的机会」。",
+        "en": "In verse 15 she asks for nothing beyond what Hegai assigns, showing modesty, and in verse 17 the king loves her more than all others and makes her queen. The text uses favor language (vv. 9, 15, 17): Hegai, others and the king are pleased with her. It can be read as hidden arrangement or her character. In chapter 4 Mordecai will suggest she came to royal position perhaps 'for such a time as this'."
+      },
+      "relatedVerses": [
+        9,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "招聚美貌的处女",
+        "en": "Gathering the Young Women"
+      },
+      "note": {
+        "zh": "没有选择的女子。",
+        "en": "Women without choice."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "哈大沙，后名以斯帖",
+        "en": "Hadassah, Later Esther"
+      },
+      "note": {
+        "zh": "孤女被收养。",
+        "en": "An orphan taken in."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "不可叫人知道",
+        "en": "Not to Reveal"
+      },
+      "note": {
+        "zh": "隐藏的身份。",
+        "en": "A concealed identity."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "末底改救王",
+        "en": "Mordecai Saves the King"
+      },
+      "note": {
+        "zh": "被写进历史的善行。",
+        "en": "A deed written in the annals."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "便雅悯人",
+      "note": {
+        "zh": "与扫罗同支派。",
+        "en": "Of Saul's tribe."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "哈大沙",
+      "note": {
+        "zh": "希伯来名，可能是「香桃木」。",
+        "en": "Hebrew name, perhaps 'myrtle'."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "没药油",
+      "note": {
+        "zh": "整容的香料。",
+        "en": "A beauty-treatment spice."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "蒙宠爱",
+      "note": {
+        "zh": "原文 chen ve-chesed。",
+        "en": "Hebrew chen ve-chesed."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "木头",
+      "note": {
+        "zh": "原文 'ets，也译「木架」。",
+        "en": "Hebrew 'ets, also 'gallows'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "许多人在没有自主的体制里生活。我们既不必美化它，也要看见其中仍有人做出有分量的选择。",
+    "en": "Many people live inside systems with no real autonomy. We need not romanticize them, and we can see that people in them still make weighty choices."
+  }
+}

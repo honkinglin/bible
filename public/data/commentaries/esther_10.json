@@ -1,0 +1,241 @@
+{
+  "bookId": "esther",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以斯帖记 第 10 章：末底改的升迁",
+    "en": "Esther 10: Mordecai's Standing"
+  },
+  "subtitle": {
+    "zh": "为本族的人求好处，向他们说和平的话",
+    "en": "seeking the good of his people and speaking peace to all his countrymen."
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "亚哈随鲁王使旱地和海岛的人民都进贡（1）。他以权柄能力所行的，并抬举末底改的事，都写在米底亚和波斯王的历史上（2）。犹大人末底改作王的宰相，在犹大人中为大，得众弟兄的喜悦，为本族的人求好处，向他们说和平的话（3）。",
+    "en": "King Ahasuerus imposes tribute on land and sea (1). All his acts of power and might and the account of Mordecai's high rank are written in the annals of the kings of Media and Persia (2). Mordecai the Jew is second only to the king, great among the Jews and well liked by his many kinsmen, seeking the good of his people and speaking peace to all his countrymen (3)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么结尾这样短？",
+        "en": "Why such a short ending?"
+      },
+      "answer": {
+        "zh": "全章只有三节，用简短的话收束全卷。1 节王的进贡与 2 节的历史记录，使故事回到一个帝国的日常；3 节则把焦点放在末底改。这样的结尾既把故事放回历史，又留下一个领袖的形象，而不是胜利的欢呼。",
+        "en": "The chapter has just three verses closing the book briefly. Verses 1–2 return to an empire's routine, and verse 3 focuses on Mordecai. The ending places the story back in history and leaves an image of a leader rather than a cry of triumph."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "末底改作为领袖有什么特点？",
+        "en": "What marks Mordecai as a leader?"
+      },
+      "answer": {
+        "zh": "3 节说他「为本族的人求好处，向他们说和平的话」。在经历了如此剧烈的冲突之后，他的特点不是报复的口号，而是为同胞的好处、带来和平。这为全卷读到 9 章的暴力之后，留下一个有分量的平衡。",
+        "en": "Verse 3 says he sought the good of his people and spoke peace to all. After such fierce conflict, his mark is not a slogan of revenge but the good of his kin and peace. After the violence of chapter 9 it leaves a weighty counterbalance."
+      },
+      "relatedVerses": [
+        3
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「在历史上」是什么意思？",
+        "en": "What does 'written in the annals' mean?"
+      },
+      "answer": {
+        "zh": "2 节提到米底亚和波斯王的历史，这与 2:23、6:1–2 的「历史」呼应。全书的转折都与「被写下的记录」有关：末底改的善行被写进历史，后来被念出来，使整个局势翻转。这使读者看到：被记录、被记念，本身是这卷书的一个主题。",
+        "en": "Verse 2 mentions the annals of the kings of Media and Persia, echoing 'the annals' in 2:23 and 6:1–2. The book's reversals revolve around written records: Mordecai's deed recorded, later read aloud, turns the whole situation. Being recorded and remembered is itself a theme."
+      },
+      "relatedVerses": [
+        2
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这卷书最后有没有提到神？",
+        "en": "Does the book mention God even at the end?"
+      },
+      "answer": {
+        "zh": "没有。全书从头到尾没有「神」或「耶和华」的字样，包括最后一章。这是这卷书在正典中的独特之处，也是读者长久讨论的问题：它是在说神隐藏，还是在说人的责任、勇气与智慧才是故事的主角？两者都不必排除。希腊文译本（七十士译本）加添了祷告和神的名，这些加添属于次经部分，新教正典不收（凭记忆，需核对）。",
+        "en": "No. The book from start to end, including this last chapter, has no 'God' or 'the LORD'. It is a distinctive feature in the canon and a long-discussed question: does it speak of hidden God, or of human responsibility, courage and wisdom as the story's protagonists? Neither needs to be excluded. The Greek translation (Septuagint) adds prayers and the divine name; these additions belong to the apocrypha, which the Protestant canon does not include (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "整卷书读下来的重点是什么？",
+        "en": "What is the book's overall point?"
+      },
+      "answer": {
+        "zh": "读者可以从几个角度看：一，身处异乡的人如何在权力体制中保存身份与尊严；二，个人在关键时刻的勇气（4 章）；三，被叙述为「巧合」的神的护理；四，反转：弱者被拯救，欺压者陷入自己所设的陷阱；五，暴力的阴影与对周济穷人的纪念。读者宜把这几层并置，而不简化为单一的教训。",
+        "en": "Readers can look from several angles: how people abroad keep identity and dignity within power structures; individual courage at the critical moment (ch. 4); providence narrated as 'coincidence'; reversal, with the weak rescued and the oppressor caught in his own trap; and the shadow of violence alongside remembering the poor. Readers should hold these layers together without reducing them to a single lesson."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "回到帝国的日常",
+        "en": "Back to the Empire's Routine"
+      },
+      "note": {
+        "zh": "进贡与历史。",
+        "en": "Tribute and annals."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "为本族求好处",
+        "en": "Seeking His People's Good"
+      },
+      "note": {
+        "zh": "领袖的样子。",
+        "en": "What a leader looks like."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "说和平的话",
+        "en": "Speaking Peace"
+      },
+      "note": {
+        "zh": "冲突之后。",
+        "en": "After the conflict."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "历史上的记录",
+        "en": "In the Annals"
+      },
+      "note": {
+        "zh": "被记念。",
+        "en": "Being remembered."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "海岛",
+      "note": {
+        "zh": "原文 'iyyim。",
+        "en": "Hebrew 'iyyim."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "历史",
+      "note": {
+        "zh": "原文 sefer divrei ha-yamim。",
+        "en": "Hebrew sefer divrei ha-yamim."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "宰相",
+      "note": {
+        "zh": "原文 mishneh la-melekh。",
+        "en": "Hebrew mishneh la-melekh."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "求好处",
+      "note": {
+        "zh": "原文 doresh tov。",
+        "en": "Hebrew doresh tov."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "和平",
+      "note": {
+        "zh": "原文 shalom。",
+        "en": "Hebrew shalom."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一个故事的结尾不必是欢呼，也可以是一个人持续地为同胞求好处，并说和平的话。",
+    "en": "A story's end need not be a cheer; it can be a person steadily seeking his people's good and speaking peace."
+  }
+}

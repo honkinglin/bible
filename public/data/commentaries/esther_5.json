@@ -1,0 +1,247 @@
+{
+  "bookId": "esther",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以斯帖记 第 5 章：以斯帖的筵席",
+    "en": "Esther 5: Esther's Banquet"
+  },
+  "subtitle": {
+    "zh": "王见王后以斯帖站在院内，就施恩于她",
+    "en": "As soon as the king saw Queen Esther standing in the court, she found favor in his sight."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "第三日，以斯帖穿上朝服站在内院，王向她伸出金杖，她就摸杖头（1–2）。王问她要什么，国的一半也必赐给她，她只请王带着哈曼赴她预备的筵席（3–5）。酒席上王又问，她说明日再请王与哈曼赴筵，她必说明（6–8）。哈曼欢喜出来，却见末底改不起立，满心恼怒（9）。他回家向朋友和妻子细利斯夸耀财富、儿女和尊荣，又说末底改使这一切无益（10–13）。他们劝他立一个五丈高的木架，明早求王把末底改挂在上面，然后欢欢喜喜赴席，他就照办（14）。",
+    "en": "On the third day Esther puts on royal robes and stands in the inner court; the king extends the gold scepter and she touches its tip (1–2). He asks what she wants, up to half the kingdom, and she asks only that he and Haman come to a banquet she has prepared (3–5). At the wine the king asks again; she asks them to come again tomorrow and she will tell (6–8). Haman leaves joyful but sees Mordecai not rising and is filled with rage (9). At home he boasts to his friends and wife Zeresh of wealth, sons and honor, but says it all means nothing while Mordecai sits at the gate (10–13). They advise him to build a gallows fifty cubits high, ask the king in the morning to hang Mordecai, and go joyfully to the banquet; he does so (14)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以斯帖为什么不直接说出请求？",
+        "en": "Why does Esther not state her request at once?"
+      },
+      "answer": {
+        "zh": "3–8 节王两次问她要什么，她两次只请他和哈曼再赴筵。经文没有说明原因。常见的读法有：她在等待合适的时机；她在让哈曼放松戒心；也有人认为是她在建立与王的关系，使请求更有分量。叙事也制造悬念。读者宜承认这里的动机未写明。",
+        "en": "In verses 3–8 the king twice asks what she wants and twice she asks only that he and Haman come to another banquet. The text gives no reason. Common readings: waiting for the right moment, lowering Haman's guard, or building her relationship with the king so the request carries weight. The narrative also builds suspense. Readers should acknowledge the motive is unstated."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "金杖场面有什么意义？",
+        "en": "What is the significance of the scepter scene?"
+      },
+      "answer": {
+        "zh": "1–2 节她走进内院，王见她，向她伸出金杖。4:11 说不蒙召擅入的必被治死，所以这一刻是转折。经文用「施恩」（原文 nasa' chen）表示这一刻。她三日的禁食与这一刻之间有联系，但经文没有直接说明因果。",
+        "en": "In verses 1–2 she enters the inner court, the king sees her and extends the golden scepter. Esther 4:11 said unsummoned entry meant death, so this is the turning moment. The text calls it favor (Hebrew nasa' chen). It connects with her three-day fast though the text does not state the causal link."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "哈曼的矛盾心理说明什么？",
+        "en": "What does Haman's inner conflict show?"
+      },
+      "answer": {
+        "zh": "9–13 节哈曼因受邀欢喜，但一见末底改不起立就满心恼怒，回家后夸耀一切却说「也与我无益」。这描绘了一个被虚荣掌控的人：拥有一切，却因一个人的不尊敬而不得安宁。这也是对权力与荣耀的一个讽刺。",
+        "en": "In verses 9–13 Haman is glad at the invitation but filled with rage on seeing Mordecai not rise, and at home boasts of everything yet says it all means nothing. It portrays a man ruled by vanity: having everything yet not at peace because of one man's lack of respect. It is also a satire on power and honor."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "五丈高的木架是什么？",
+        "en": "What is the fifty-cubit gallows?"
+      },
+      "answer": {
+        "zh": "14 节木架高五十肘（约二十多米，凭记忆，需核对）。这是一个夸张的数字，用来凸显哈曼的怨恨与炫耀：他要让末底改的下场被全城看见。经文用同一个词「木头」，可以指绞架或刺穿的木桩。这个夸张的建筑，后来成了他自己的下场。",
+        "en": "Verse 14 gives the gallows as fifty cubits (about twenty-plus meters; from memory; to be checked). It is an exaggerated figure highlighting Haman's grudge and display: he wants Mordecai's end seen by all. The word 'wood' can mean gallows or an impaling stake. The monstrous structure becomes his own end."
+      },
+      "relatedVerses": [
+        14
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么这一章结尾是悬念？",
+        "en": "Why does the chapter end in suspense?"
+      },
+      "answer": {
+        "zh": "14 节哈曼欢喜地让人立木架。读者知道他的计划，也知道以斯帖的计划，却不知道会怎样交汇。叙事的节奏在这里放慢：两场筵席、一夜的等待。这提示后面的转折会发生在夜里（6 章），而且依赖看似偶然的事。",
+        "en": "In verse 14 Haman gladly has the gallows built. Readers know his plan and Esther's but not how they will meet. The pace slows: two banquets and a night of waiting. It prepares the turn that happens at night (ch. 6) and depends on a seemingly chance event."
+      },
+      "relatedVerses": [
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "金杖伸出",
+        "en": "The Scepter Extended"
+      },
+      "note": {
+        "zh": "三日之后。",
+        "en": "After three days."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        8
+      ],
+      "title": {
+        "zh": "请王与哈曼赴筵",
+        "en": "Inviting the King and Haman"
+      },
+      "note": {
+        "zh": "先不说出请求。",
+        "en": "Not yet stating the request."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9,
+        13
+      ],
+      "title": {
+        "zh": "一个人的不起立",
+        "en": "One Man Not Rising"
+      },
+      "note": {
+        "zh": "满心恼怒。",
+        "en": "Filled with rage."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "五丈高的木架",
+        "en": "The Fifty-Cubit Gallows"
+      },
+      "note": {
+        "zh": "夸大的怨恨。",
+        "en": "An exaggerated grudge."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "朝服",
+      "note": {
+        "zh": "原文 malkhut。",
+        "en": "Hebrew malkhut."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "金杖",
+      "note": {
+        "zh": "王施恩的象征。",
+        "en": "Sign of the king's favor."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "国的一半",
+      "note": {
+        "zh": "夸张的惯用语。",
+        "en": "A figure of speech."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "尊荣",
+      "note": {
+        "zh": "原文 kavod。",
+        "en": "Hebrew kavod."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "五丈",
+      "note": {
+        "zh": "约二十多米（凭记忆，需核对）。",
+        "en": "About twenty-plus meters (from memory; to be checked)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一个人拥有一切，却被一个人的不尊敬困住，这是最小的内心如何变成最大的灾难。",
+    "en": "A man who has everything yet is trapped by one person's disrespect shows how the smallest heart can become the greatest disaster."
+  }
+}
