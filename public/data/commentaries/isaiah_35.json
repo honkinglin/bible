@@ -1,0 +1,244 @@
+{
+  "bookId": "isaiah",
+  "chapter": 35,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 35 章：旷野欢喜",
+    "en": "Isaiah 35: The Wilderness Rejoices"
+  },
+  "subtitle": {
+    "zh": "你们要使软弱的手坚壮，无力的膝稳固",
+    "en": "Strengthen the limp hands and steady the feeble knees"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "旷野与干旱之地欢喜，沙漠像玫瑰开花，人必看见耶和华的荣耀（1–2）。先知嘱咐：使软弱的手坚壮，对胆怯的人说不要惧怕，你们的神必来拯救（3–4）。瞎子的眼睁开，聋子的耳开通，瘸子跳跃像鹿，哑巴歌唱，旷野有水涌出（5–7）。有一条大道称为圣路，污秽人不得经过，只有赎民行走（8–9）。耶和华救赎的民歌唱归回锡安，忧愁叹息尽都逃避（10）。",
+    "en": "Wilderness and dry land rejoice and the desert blooms like a crocus; people see the LORD's glory (1–2). The prophet urges: strengthen weak hands, tell the fearful 'be strong, do not fear, your God will come and save' (3–4). The blind see, the deaf hear, the lame leap like deer, the mute sing, and water breaks out in the wilderness (5–7). A highway called the Way of Holiness appears, which the unclean do not travel but only the redeemed walk (8–9). The redeemed of the LORD return to Zion with singing and sorrow and sighing flee (10)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "沙漠开花象征什么？",
+        "en": "What does the blooming desert symbolize?"
+      },
+      "answer": {
+        "zh": "1–2、6–7 节写旷野、沙漠、干渴之地变为水池与泉源。这是对 34 章荒废景象的反转，也是被掳之民回归时「新出埃及」的图景（比较 43:19、48:21，凭记忆，需核对）。创造被更新，伤痕累累之地被医治，说明神的救恩不止于人，也涉及大地。",
+        "en": "Verses 1–2 and 6–7 show wilderness, desert and parched land becoming pools and springs. It reverses chapter 34's desolation and pictures a 'new exodus' for exiles returning (compare 43:19, 48:21; from memory; to be checked). Creation renewed and wounded land healed show God's salvation includes the earth, not only people."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "5–6 节的医治怎么理解？",
+        "en": "How do we read the healings of vv. 5–6?"
+      },
+      "answer": {
+        "zh": "瞎子看见、聋子听见、瘸子跳跃、哑巴歌唱，描写神国降临时的全面复原。耶稣回答施洗约翰的门徒时引用了相似的话（马太福音 11:5，凭记忆，需核对）。需要谨慎：这不是说残障者「需要被治好才完整」，也不是说有残疾的人信心不足。经文的重点是神的临在带来更新与欢乐，每个人都被邀请进入。",
+        "en": "The blind seeing, deaf hearing, lame leaping and mute singing describe full restoration when God's reign comes. Jesus used similar words in answer to John the Baptist's disciples (Matthew 11:5; from memory; to be checked). Caution: it does not mean disabled people 'need to be healed to be whole' or that disability reflects weak faith. The point is that God's presence brings renewal and joy, and everyone is invited in."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "4 节「神必来报仇」与安慰怎么并存？",
+        "en": "How do 'God will come with vengeance' and comfort coexist in v. 4?"
+      },
+      "answer": {
+        "zh": "4 节对胆怯的人说：不要惧怕，你们的神必来报仇，施行报应，「他必来拯救你们」。「报仇」在这里是为受害者伸冤、纠正不义，而不是个人泄愤。对软弱的人，神的公义是好消息：祂会为他们站出来。这与 34 章为锡安伸冤之年相呼应。",
+        "en": "Verse 4 tells the fearful: do not fear, your God comes with vengeance and retribution, 'he will come to save you'. 'Vengeance' here is vindication of the wronged and the correction of injustice, not personal spite. For the weak, God's justice is good news: he stands up for them. It echoes chapter 34's year of vindication for Zion."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "8 节「污秽人不得经过」是排斥吗？",
+        "en": "Is 'the unclean will not travel' in v. 8 exclusion?"
+      },
+      "answer": {
+        "zh": "「圣路」是为赎民行走的道路，「污秽人」在旧约语境是礼仪或道德上不洁的人；经文的重点是这路是圣洁的，通向锡安。8 节同时说「行路的人虽愚昧，也不致失迷」，说明路是神所预备的，不靠行路者的聪明。这不能被用来排斥任何群体或贬低人。9 节也说那里没有狮子，是安全的。",
+        "en": "The 'Way of Holiness' is a road for the redeemed; 'unclean' in the Old Testament context means ritually or morally unclean; the point is that the road is holy and leads to Zion. Verse 8 also says even fools will not stray, showing the road is God's provision and not dependent on the traveler's cleverness. It cannot be used to exclude or demean any group. Verse 9 adds that no lion is there; it is safe."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "10 节的归回与歌唱有什么意义？",
+        "en": "What is the meaning of the return and singing in v. 10?"
+      },
+      "answer": {
+        "zh": "10 节是全章也是 28–35 章的高潮：救赎的民歌唱归回，欢喜快乐在他们头上，忧愁叹息逃避。「救赎」不是人自己的成就，而是神亲自赎回。这句话在 51:11 几乎原文重现（凭记忆，需核对），说明先知的盼望是一再被重提的主题。",
+        "en": "Verse 10 is the climax of chapter 35 and of chapters 28–35: the redeemed return singing, with joy on their heads while sorrow and sighing flee. 'Redeemed' is not human achievement but God buying back. The words reappear almost verbatim in 51:11 (from memory; to be checked), showing the prophet's hope as a repeated theme."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "沙漠开花",
+        "en": "The Desert Blooms"
+      },
+      "note": {
+        "zh": "创造被更新。",
+        "en": "Creation renewed."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "不要惧怕",
+        "en": "Do Not Fear"
+      },
+      "note": {
+        "zh": "神必来拯救。",
+        "en": "God comes to save."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "全面复原",
+        "en": "Full Restoration"
+      },
+      "note": {
+        "zh": "眼耳口足的更新。",
+        "en": "Renewal of eyes, ears, tongues and legs."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        8,
+        10
+      ],
+      "title": {
+        "zh": "圣路与赎民",
+        "en": "The Way of Holiness"
+      },
+      "note": {
+        "zh": "救赎的民欢呼归回。",
+        "en": "The redeemed return rejoicing."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "玫瑰",
+      "note": {
+        "zh": "原文 chavatselet，一种野花。",
+        "en": "Hebrew chavatselet, a wildflower."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "软弱的手",
+      "note": {
+        "zh": "指灰心无力。",
+        "en": "Discouraged and weak."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "报仇",
+      "note": {
+        "zh": "原文 naqam。",
+        "en": "Hebrew naqam."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "圣路",
+      "note": {
+        "zh": "原文 derekh haqodesh。",
+        "en": "Hebrew derekh haqodesh."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "赎民",
+      "note": {
+        "zh": "原文 peduyei，被赎回者。",
+        "en": "Hebrew peduyei, those bought back."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "给软弱的手加力，给胆怯的人说不要惧怕，是我们今天仍能做的事。神的盼望不只是个人的，也是大地与社群的更新。",
+    "en": "Strengthening weak hands and telling the fearful 'do not fear' are things we can still do. God's hope is not only personal but a renewal of land and community."
+  }
+}

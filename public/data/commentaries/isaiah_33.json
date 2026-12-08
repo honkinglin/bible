@@ -1,0 +1,243 @@
+{
+  "bookId": "isaiah",
+  "chapter": 33,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 33 章：耶和华必兴起",
+    "en": "Isaiah 33: Now I Will Arise"
+  },
+  "subtitle": {
+    "zh": "耶和华是审判我们的；耶和华是给我们设律法的；耶和华是我们的王",
+    "en": "the LORD is our Judge, the LORD is our lawgiver, the LORD is our King"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "祸哉毁灭人的，自己倒不被毁灭（1）。百姓祈求：耶和华啊，求你施恩，每早晨作我们的膀臂（2–6）。使臣哭泣，大路荒凉，敌人背约（7–9）。耶和华说：现在我要起来（10–12）。锡安的罪人惧怕：谁能与吞灭的火同住？答案是行事公义、说话正直、不受贿赂的人（13–16）。你的眼必见王的荣美，耶和华是审判者、设律法者、王，他必拯救我们（17–24）。",
+    "en": "Woe to the destroyer who is not destroyed (1). The people pray: be gracious, be our strength every morning (2–6). Envoys weep, highways are empty, the enemy breaks treaties (7–9). The LORD says: now I will arise (10–12). Sinners in Zion tremble: who can live with the consuming fire? The answer: one who walks righteously, speaks uprightly and refuses bribes (13–16). Your eyes will see the King in his beauty; the LORD is judge, lawgiver, king, and he saves us (17–24)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1 节的「毁灭人的」是谁？",
+        "en": "Who is 'the destroyer' in v. 1?"
+      },
+      "answer": {
+        "zh": "1 节的「毁灭人的」「行事诡诈的」多被认为指亚述，它背约（8 节），毁灭又不被毁灭。可能与 36–37 章亚述围攻事件有关（凭记忆，需核对）。先知宣告的原则是：行诡诈的终将被诡诈对待，毁灭者终有被毁的日子。",
+        "en": "The 'destroyer' and 'betrayer' of verse 1 is often taken to be Assyria, who broke treaties (verse 8), destroyed and was not destroyed. It may relate to the Assyrian siege in chapters 36–37 (from memory; to be checked). The prophet declares a principle: the treacherous will be treated treacherously, and destroyers will in time be destroyed."
+      },
+      "relatedVerses": [
+        1,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "2 节的祷告有什么特点？",
+        "en": "What marks the prayer of v. 2?"
+      },
+      "answer": {
+        "zh": "2 节是危机中的祷告：「求你施恩于我们；我们等候你。求你每早晨作我们的膀臂，遭难的时候为我们的拯救。」它简短，承认自己的无力，把等候与求助放在一起，也包含「每早晨」的日常依靠。5–6 节回答说，耶和华被尊崇，祂「作你一生一世的安稳」，而敬畏耶和华是锡安的至宝。",
+        "en": "Verse 2 is a prayer in crisis: be gracious, we wait for you, be our strength every morning and our salvation in trouble. It is brief, admits weakness, joins waiting with asking, and includes daily reliance in 'every morning'. Verses 5–6 answer that the LORD is exalted and is the sure foundation of your times, and that the fear of the LORD is Zion's treasure."
+      },
+      "relatedVerses": [
+        2,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "14–16 节「谁能与吞灭的火同住」怎么回答？",
+        "en": "How is 'who can dwell with the consuming fire' answered in vv. 14–16?"
+      },
+      "answer": {
+        "zh": "14 节罪人战兢地问，15–16 节回答：行事公义、说话正直、憎恶欺压的财利、不受贿赂、不听流血的话。这些都是社会伦理，而不是仪式。这类问答与诗篇 15、24 篇相似（凭记忆，需核对）。与神同住的人，是在生活中诚实公义的人，而不是单靠宗教表现。",
+        "en": "In verse 14 sinners tremble and ask; verses 15–16 answer: one who walks righteously, speaks uprightly, despises gain from oppression, refuses bribes and shuts ears to plots of bloodshed. These are social ethics, not ritual. Such question-and-answer resembles Psalms 15 and 24 (from memory; to be checked). Those who live with God are honest and just in life, not merely religiously performing."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "17–23 节的锡安图景是什么？",
+        "en": "What is the picture of Zion in vv. 17–23?"
+      },
+      "answer": {
+        "zh": "17 节「你的眼必见王的荣美，必见辽阔之地」，是从被围困的窘迫到辽阔的转变。21 节说耶和华像宽阔的江河，但那里没有划桨的船和大船：不需要战船，因为神自己是保护。22 节是全章的高峰：祂是审判者，是设律法者，是王，必拯救我们。23 节船的绳索松开则是敌船无力的画面。",
+        "en": "Verse 17, 'your eyes will see the King in his beauty and a land that stretches afar', turns from siege confinement to spaciousness. Verse 21 says the LORD is like broad rivers where no galley or great ship sails: no warship is needed because God himself protects. Verse 22 is the peak: he is judge, lawgiver, king and saves us. Verse 23's slack rigging pictures an enemy ship helpless."
+      },
+      "relatedVerses": [
+        17,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "24 节「没有人说我病了」是说病与罪有关吗？",
+        "en": "Does 'no one will say I am ill' in v. 24 link illness and sin?"
+      },
+      "answer": {
+        "zh": "24 节说居民「不说：我病了」，因为「罪孽都赦免了」。这是对将来完全医治与赦免的盼望，不是说一切疾病都由个人的罪造成。《圣经》别处（如约伯记、约翰福音 9:1–3，凭记忆，需核对）明确反对这种简单的联系。对正在生病的人，请不要把这节经文读成责备。",
+        "en": "Verse 24 says no inhabitant will say 'I am ill' because 'the people are forgiven their iniquity'. It is hope for full healing and forgiveness, not a claim that every illness is caused by personal sin. Elsewhere (Job, John 9:1–3; from memory; to be checked) the Bible explicitly rejects such a simple link. For those now sick, please do not read this verse as blame."
+      },
+      "relatedVerses": [
+        24
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "每早晨作我们的膀臂",
+        "en": "Our Strength Every Morning"
+      },
+      "note": {
+        "zh": "日常的倚靠。",
+        "en": "Daily reliance."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "现在我要起来",
+        "en": "Now I Will Arise"
+      },
+      "note": {
+        "zh": "神的时刻到了。",
+        "en": "God's moment has come."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16
+      ],
+      "title": {
+        "zh": "谁能与火同住",
+        "en": "Who Can Dwell with the Fire"
+      },
+      "note": {
+        "zh": "行公义的人。",
+        "en": "The one who does justice."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22
+      ],
+      "title": {
+        "zh": "审判者、设律法者、王",
+        "en": "Judge, Lawgiver, King"
+      },
+      "note": {
+        "zh": "耶和华是我们的王。",
+        "en": "The LORD is our King."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "诡诈",
+      "note": {
+        "zh": "原文 bagad，背约、行诡诈。",
+        "en": "Hebrew bagad, to betray."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "等候",
+      "note": {
+        "zh": "原文 qivvinu。",
+        "en": "Hebrew qivvinu."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "至宝",
+      "note": {
+        "zh": "原文 otsar，宝库。",
+        "en": "Hebrew otsar, storehouse."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "吞灭的火",
+      "note": {
+        "zh": "原文 esh okhelah。",
+        "en": "Hebrew esh okhelah."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "设律法的",
+      "note": {
+        "zh": "原文 mechoqeqenu。",
+        "en": "Hebrew mechoqeqenu."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在危机中，我们可以用简短的祷告求助：每早晨向神说「我们等候你」。与神同住不靠宗教表现，而靠日常的诚实与公义。",
+    "en": "In crisis we can pray briefly: every morning say 'we wait for you'. Dwelling with God depends not on religious show but on daily honesty and justice."
+  }
+}

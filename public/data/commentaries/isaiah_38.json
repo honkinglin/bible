@@ -1,0 +1,245 @@
+{
+  "bookId": "isaiah",
+  "chapter": 38,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 38 章：希西家的病",
+    "en": "Isaiah 38: Hezekiah's Illness"
+  },
+  "subtitle": {
+    "zh": "我听见了你的祷告，看见了你的眼泪",
+    "en": "I have heard your prayer; I have seen your tears"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "希西家病得要死，以赛亚告诉他当留遗命，因为他必死（1）。他转脸朝墙，流泪祷告（2–3）。耶和华听见了，要加增他十五年的寿数，并救这城脱离亚述王的手，以日影后退十度为兆头（4–8）。希西家痊愈后作诗，说在中年必进入阴间的门，痛苦、呻吟，但神因爱救他脱离败坏的坑，把他的罪扔在背后（9–17）。阴间不能称谢神，只有活人（18–20）。以赛亚命人用无花果饼贴在疮上（21–22）。",
+    "en": "Hezekiah becomes mortally ill and Isaiah tells him to put his house in order for he will die (1). He turns his face to the wall and prays with tears (2–3). The LORD hears and adds fifteen years, promises to deliver the city from Assyria and gives the shadow going back ten steps as a sign (4–8). After recovery he writes a poem: he thought he would go to the gates of Sheol in mid-life, in anguish and moaning, but God in love saved him from the pit and cast his sins behind his back (9–17). Sheol cannot thank God; only the living do (18–20). Isaiah has a fig poultice applied to the boil (21–22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "神为什么改变了说话？",
+        "en": "Why did God change what he said?"
+      },
+      "answer": {
+        "zh": "1 节神说他必死，5 节却说加增十五年，这让人疑惑。比较合理的理解：先知的警告是有条件的，目的是引出悔改与祷告，如约拿对尼尼微（约拿书 3 章，凭记忆，需核对）与耶利米书 18:7–10（凭记忆，需核对）所说。「听见祷告，看见眼泪」说明神回应人的恳求。这并不意味着所有的祷告都会得到同样的结果；这只是对希西家的一次个别回应。",
+        "en": "Verse 1 says he will die and verse 5 adds fifteen years, which puzzles. A reasonable reading is that prophetic warnings can be conditional, aiming to evoke repentance and prayer, as with Jonah and Nineveh (Jonah 3; from memory; to be checked) and Jeremiah 18:7–10 (from memory; to be checked). 'I have heard your prayer and seen your tears' shows God responding to pleas. It does not mean every prayer receives the same result; this is one particular response to Hezekiah."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "日影后退十度是什么？",
+        "en": "What is the shadow going back ten steps?"
+      },
+      "answer": {
+        "zh": "8 节神给希西家一个兆头：亚哈斯的日晷上日影后退十度。具体机制不清楚，是日晷（或台阶）上影子的移动，列王纪下 20:8–11 有平行记载（凭记忆，需核对）。对读者而言，要紧的不是解释机制，而是神以可见的兆头确认祂的应许。",
+        "en": "In verse 8 God gives a sign: the shadow on Ahaz's stairway (sundial) goes back ten steps. The mechanism is unclear: shadows moving on the dial or steps; 2 Kings 20:8–11 has a parallel (from memory; to be checked). What matters is not explaining how but that God confirms his promise with a visible sign."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "希西家的诗在说什么？",
+        "en": "What does Hezekiah's poem say?"
+      },
+      "answer": {
+        "zh": "9–20 节的诗真实地描写面对死亡的感受：以为中年就要进入阴间（10），不能再见耶和华（11），像帐棚被拆、织布被卷起（12），像燕子呢喃、鸽子哀鸣（14）。16–17 节转折：苦难最终使他得平安，神因爱救他，把他的罪「扔在背后」。对病人或曾面对死亡的人，这首诗承认恐惧与悲伤是真实的，不需要掩饰。",
+        "en": "The poem in verses 9–20 honestly describes facing death: thinking he would go to Sheol in mid-life (10), not see the LORD again (11), a tent pulled up, a weaving rolled up (12), moaning like a swallow or mourning like a dove (14). Verses 16–17 turn: the anguish finally brought welfare, God saved him in love and cast his sins behind his back. For the sick or those who have faced death the poem admits fear and grief are real and need not be hidden."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        14,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "18–19 节「阴间不能称谢你」是什么意思？",
+        "en": "What does 'Sheol cannot thank you' mean in vv. 18–19?"
+      },
+      "answer": {
+        "zh": "这反映旧约较早期对死亡的看法：阴间是沉寂之地，人在那里不能赞美神。这不是后来圣经对复活盼望的完整说法（比较 26:19，凭记忆，需核对）。诗中的重点是：活着的目的是称谢神，并把祂的信实告诉儿女（19）。读者不需要用它来推断死后的状态，应把它看成诗歌里在痛苦中的诚实说法。",
+        "en": "This reflects an earlier Old Testament view of death: Sheol is silent and one cannot praise God there. It is not the fuller biblical hope of resurrection (compare 26:19; from memory; to be checked). The poem's point is that the purpose of life is to thank God and tell the next generation of his faithfulness (19). Do not use it to infer the state of the dead; take it as honest speech in pain."
+      },
+      "relatedVerses": [
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "无花果饼是什么？",
+        "en": "What is the fig poultice?"
+      },
+      "answer": {
+        "zh": "21 节以赛亚命人取一块无花果饼贴在疮上。这是古代常见的外敷疗法，经文把神的医治与人的方法并置：神应许医治，也使用普通的方法（凭记忆，需核对）。这并不是说求医就是缺乏信心，也不是说人的医疗在神之外。",
+        "en": "In verse 21 Isaiah has a cake of figs applied to the boil, a common ancient poultice. The text places God's healing next to a human means: God promises healing and also uses an ordinary remedy (from memory; to be checked). It does not mean seeking medical care shows lack of faith, nor that human medicine is apart from God."
+      },
+      "relatedVerses": [
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "当留遗命",
+        "en": "Put Your House in Order"
+      },
+      "note": {
+        "zh": "面对死亡的消息。",
+        "en": "News of death."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "转脸朝墙",
+        "en": "Face to the Wall"
+      },
+      "note": {
+        "zh": "眼泪中的祷告。",
+        "en": "Prayer through tears."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "看见了你的眼泪",
+        "en": "I Have Seen Your Tears"
+      },
+      "note": {
+        "zh": "神回应。",
+        "en": "God responds."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "罪扔在背后",
+        "en": "Sins Cast Behind"
+      },
+      "note": {
+        "zh": "赦免与医治。",
+        "en": "Pardon and healing."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "留遗命",
+      "note": {
+        "zh": "原文 tsav lebeitekha。",
+        "en": "Hebrew tsav lebeitekha."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "十五年",
+      "note": {
+        "zh": "加增的寿数。",
+        "en": "The added years."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "日晷",
+      "note": {
+        "zh": "原文 maalot，台阶或日晷。",
+        "en": "Hebrew maalot, steps or dial."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "阴间",
+      "note": {
+        "zh": "原文 sheol。",
+        "en": "Hebrew sheol."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "背后",
+      "note": {
+        "zh": "罪被除去不再提起。",
+        "en": "Sins removed and no longer recalled."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "面对死亡的消息，真实地哭、真实地祷告，是被允许的。神听见祷告，也看见眼泪；医疗与祷告并不对立。",
+    "en": "Facing news of death, honest tears and honest prayer are allowed. God hears the prayer and sees the tears; medicine and prayer are not opposed."
+  }
+}

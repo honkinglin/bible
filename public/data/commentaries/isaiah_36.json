@@ -1,0 +1,245 @@
+{
+  "bookId": "isaiah",
+  "chapter": 36,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以赛亚书 第 36 章：拉伯沙基的恐吓",
+    "en": "Isaiah 36: The Rabshakeh's Threats"
+  },
+  "subtitle": {
+    "zh": "你到底倚靠谁才背叛我呢",
+    "en": "In whom are you now trusting, that you have rebelled against me"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "希西家王十四年，亚述王西拿基立攻取犹大的坚固城（1）。他从拉吉差遣拉伯沙基带大军到耶路撒冷，站在上池水沟旁（2）。拉伯沙基对希西家的官员说：你倚靠什么？埃及是压伤的苇杖（3–6）。你说倚靠耶和华，希西家不是废了祂的邱坛吗？耶和华吩咐我上来毁灭这地（7–10）。他用犹大话向城上百姓喊话，劝他们投降，并说列国的神都不能救他们（11–20）。百姓静默不言，官员撕裂衣服回报（21–22）。",
+    "en": "In Hezekiah's fourteenth year Sennacherib of Assyria captures Judah's fortified cities (1). From Lachish he sends the Rabshakeh with a large army to Jerusalem, standing by the upper pool's conduit (2). He tells Hezekiah's officials: what do you trust? Egypt is a splintered reed (3–6). If you say you trust the LORD, did Hezekiah not remove his high places? The LORD told me to destroy this land (7–10). He shouts in Judean to the people on the wall, urging surrender and claiming no nation's god has saved it (11–20). The people stay silent and the officials tear their clothes and report (21–22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章在整本书中的位置是什么？",
+        "en": "Where does this chapter sit in the book?"
+      },
+      "answer": {
+        "zh": "36–39 章是以赛亚书中的历史段落，与列王纪下 18–20 章大致平行（凭记忆，需核对）。它既是前面 1–35 章（亚述威胁与对埃及联盟的警告）的实例验证，也是后面 40–66 章（巴比伦被掳）的桥梁。希西家十四年约相当于主前 701 年（凭记忆，需核对），亚述记录中也有西拿基立围困耶路撒冷的记载。",
+        "en": "Chapters 36–39 are the book's historical section, roughly parallel to 2 Kings 18–20 (from memory; to be checked). They both test chapters 1–35 (Assyrian threat and warnings against Egyptian alliance) and bridge to chapters 40–66 (Babylonian exile). Hezekiah's fourteenth year is about 701 BC (from memory; to be checked), and Assyrian records also mention Sennacherib besieging Jerusalem."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "拉伯沙基的话术有什么特点？",
+        "en": "What marks the Rabshakeh's rhetoric?"
+      },
+      "answer": {
+        "zh": "他的话是一场心理战：先质疑信心（4–5）、否定盟友（6）、挑拨内部（7）、嘲讽军力（8–9）、宣称神也站在他那边（10）。随后直接对城上百姓喊话，许诺和平与五谷新酒之地（16–17），再说一切神明都不能救（18–20）。这是帝国宣传的典型：恐吓与诱惑并用，以削弱人的抵抗意志。",
+        "en": "His words are psychological warfare: question confidence (4–5), dismiss the ally (6), sow division (7), mock military strength (8–9), claim the god is on his side (10). He then speaks directly to the people on the wall, promising peace and a land of grain and wine (16–17), and says no god can save (18–20). It is typical imperial propaganda: threat and temptation together to weaken the will to resist."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        10,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "7 节说希西家废了邱坛，是什么意思？",
+        "en": "What does v. 7, 'Hezekiah removed his high places', mean?"
+      },
+      "answer": {
+        "zh": "拉伯沙基把希西家废除邱坛的改革，说成得罪了耶和华（7）。他显然不了解犹大的信仰：希西家的改革是集中敬拜、除去偶像，正是忠于耶和华的表现（凭记忆，需核对；见列王纪下 18:4）。敌人用对方的信仰来混淆，常有半真半假之处。读者要分辨：并非所有听起来「属灵」的话都是真话。",
+        "en": "The Rabshakeh frames Hezekiah's removal of high places as offending the LORD (7). He clearly misunderstands Judah's faith: Hezekiah's reforms centralized worship and removed idols, which is loyalty to the LORD (from memory; to be checked; see 2 Kings 18:4). Enemies often twist the other side's faith with half-truths. Readers must discern that not everything that sounds 'spiritual' is true."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "10 节「耶和华吩咐我上来」是真话吗？",
+        "en": "Is 'the LORD told me to destroy this land' in v. 10 true?"
+      },
+      "answer": {
+        "zh": "这是拉伯沙基的宣称，没有证据。他并不认识耶和华，只是借神的名使自己的攻击显得有正当性。读者在这里要警惕：任何用神的名义为暴力或征服辩护的话，都需要特别的审慎。拉伯沙基的话与 37 章先知的回应形成鲜明对比。",
+        "en": "This is the Rabshakeh's claim with no evidence. He does not know the LORD and uses God's name to give his attack legitimacy. Readers should be wary: any use of God's name to justify violence or conquest needs special scrutiny. His words contrast sharply with the prophet's answer in chapter 37."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "11–13、21 节为什么在语言和静默上这么讲究？",
+        "en": "Why do language and silence matter in vv. 11–13 and 21?"
+      },
+      "answer": {
+        "zh": "官员请他用亚兰话（外交语言）说，不要让城上百姓听懂，他却故意用犹大话大声喊（11–13），目的就是让百姓恐惧。希西家吩咐百姓不要回答（21），在这样的挑衅里，沉默是智慧：不回应恐吓，也不被引入辩论。这提醒我们：不是每个挑衅都需要立刻回击。",
+        "en": "The officials ask him to speak Aramaic, the diplomatic language, so the people on the wall will not understand, but he deliberately shouts in Judean to frighten them (11–13). Hezekiah orders the people not to answer (21); in such provocation silence is wisdom, refusing to respond to intimidation or be drawn into debate. Not every provocation needs an immediate reply."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "你倚靠谁",
+        "en": "In Whom Do You Trust"
+      },
+      "note": {
+        "zh": "信心被直接挑战。",
+        "en": "Faith directly challenged."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "压伤的苇杖",
+        "en": "A Splintered Reed"
+      },
+      "note": {
+        "zh": "埃及不可靠。",
+        "en": "Egypt cannot be relied on."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17
+      ],
+      "title": {
+        "zh": "投降的诱惑",
+        "en": "The Lure of Surrender"
+      },
+      "note": {
+        "zh": "和平的承诺是陷阱。",
+        "en": "The promise of peace is a trap."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21
+      ],
+      "title": {
+        "zh": "静默不言",
+        "en": "Silence"
+      },
+      "note": {
+        "zh": "不回应恐吓。",
+        "en": "Not answering intimidation."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "拉伯沙基",
+      "note": {
+        "zh": "亚述的官职名，意为「首席酒政」或高官。",
+        "en": "An Assyrian title, perhaps 'chief cupbearer' or senior officer."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "苇杖",
+      "note": {
+        "zh": "压伤的苇杖，指不可靠的帮助。",
+        "en": "A splintered reed, unreliable help."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "亚兰话",
+      "note": {
+        "zh": "当时的外交语言。",
+        "en": "The diplomatic language of the day."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "犹大话",
+      "note": {
+        "zh": "即希伯来语。",
+        "en": "Hebrew."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "西法瓦音",
+      "note": {
+        "zh": "被亚述征服的城。",
+        "en": "A city conquered by Assyria."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "恐吓与诱惑常常同时出现。面对夸大的话，不必急着回应；先问：谁是我真正倚靠的？",
+    "en": "Intimidation and temptation often come together. Facing inflated words we need not rush to reply; first ask: whom do I truly rely on?"
+  }
+}
