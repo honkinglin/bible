@@ -1,0 +1,258 @@
+{
+  "bookId": "1samuel",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 4 章：约柜被掳",
+    "en": "1 Samuel 4: The Ark Captured"
+  },
+  "subtitle": {
+    "zh": "荣耀离开以色列了！",
+    "en": "The glory has departed from Israel!"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "以色列与非利士人交战，在以便以谢败了，死约四千人（1–2）。长老说把约柜抬来，好救他们，何弗尼和非尼哈与约柜同来，众人大声欢呼（3–5）。非利士人听到，起初惧怕，随后互相鼓励，大战后以色列败了，死三万步兵，约柜被掳，何弗尼和非尼哈都被杀（6–11）。一个便雅悯人带来消息，九十八岁的以利听到约柜被掳，从位上往后跌倒，折断颈项而死（12–18）。非尼哈的妻听到噩耗，早产，临死给孩子取名「以迦博」，说「荣耀离开以色列了」（19–22）。",
+    "en": "Israel fights the Philistines and loses about 4,000 at Aphek (1–2). The elders send for the ark from Shiloh to save them; Hophni and Phinehas accompany it and Israel shouts (3–5). The Philistines first fear, then rally; Israel is routed, 30,000 foot soldiers fall, the ark is captured and Hophni and Phinehas die (6–11). A Benjamite brings the news; ninety-eight-year-old Eli falls backward from his seat at the mention of the ark and breaks his neck (12–18). Phinehas' wife, in labor, hears and names her son Ichabod, \"The glory has departed from Israel\" (19–22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以色列人为什么抬约柜上战场？",
+        "en": "Why did Israel bring the ark to battle?"
+      },
+      "answer": {
+        "zh": "3 节长老问「耶和华今日为何使我们败」，却没有先问自己的罪，反而决定把约柜当作取胜的工具。这是把神的同在当成可以操纵的物件。耶利米书 7 章对圣殿的类似心态也有批评。他们把约柜当护身符，而没有悔改。",
+        "en": "In v. 3 the elders ask why the LORD defeated them but do not examine their own sin; they use the ark as a victory tool. Treating God's presence as something to manipulate is criticized in Jeremiah 7 regarding the temple. They treat the ark as a charm rather than repent."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "非利士人的反应有什么讽刺？",
+        "en": "What irony lies in the Philistine reaction?"
+      },
+      "answer": {
+        "zh": "7–9 节非利士人比以色列人更记得出埃及的神迹：「从前在旷野用各样灾殃击打埃及人的，就是这些神」。他们的认识并不精确，却有敬畏，然后鼓起勇气打胜了。以色列的欢呼是空虚的，对手的恐惧反而有些真实。",
+        "en": "In vv. 7–9 the Philistines recall the Exodus plagues more than Israel does, though inaccurately (\"these gods\"). They fear, then steel themselves and win. Israel's shout is empty while the enemy's fear has some reality."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "约柜被掳是否表示神被打败了？",
+        "en": "Does the ark's capture mean God was defeated?"
+      },
+      "answer": {
+        "zh": "不是。10–11 节的失败是神审判以色列的方式，应验了 2:34 对何弗尼和非尼哈的预言。神没有被人的手拿走，是他允许约柜被拿走，要让以色列看见：没有顺服，神的同在不是保证。下一章也会显示神自己在非利士人的地上彰显他的权能。",
+        "en": "No. The defeat in vv. 10–11 is God's judgment on Israel, fulfilling the prophecy against Hophni and Phinehas (2:34). God is not taken by human hands; he permits the ark's capture to show Israel that without obedience his presence is no guarantee. The next chapter shows him displaying power in Philistine territory."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "以利的死与「以迦博」说明了什么？",
+        "en": "What do Eli's death and \"Ichabod\" show?"
+      },
+      "answer": {
+        "zh": "18 节以利为约柜而不是为儿子的死而倒下，说明他对神的约柜是真心关切。21–22 节他的儿媳也说荣耀离开，是因约柜被掳。有一个时代结束，是整个祭司体系的崩溃。要注意：荣耀的离开，是因罪，而不是物件的消失。",
+        "en": "Eli falls at the news of the ark, not his sons, showing real concern for it (v. 18). His daughter-in-law likewise grieves the ark (vv. 21–22). An era ends with the collapse of the priestly order. The glory departs because of sin, not merely an object's loss."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "示罗后来怎样了？",
+        "en": "What became of Shiloh?"
+      },
+      "answer": {
+        "zh": "本章没有直接记载示罗被毁，但耶利米书 7:12–14、26:6 提到示罗的毁灭作为警告：神的居所也会因罪被废弃。许多学者认为非利士人此后攻取了示罗，考古也显示约在这一时期有毁坏的迹象，我凭记忆写出，可再核对。",
+        "en": "This chapter does not record Shiloh's destruction, but Jeremiah 7:12–14 and 26:6 cite it as a warning that God's dwelling can be abandoned for sin. Many think the Philistines took Shiloh afterward, and archaeology is said to show destruction around this period; I write this from memory, worth checking."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "败了，却不问为什么",
+        "en": "Defeat Without Self-Examination"
+      },
+      "note": {
+        "zh": "把约柜当成工具。",
+        "en": "Using the ark as a tool."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "非利士人的恐惧",
+        "en": "The Philistines' Fear"
+      },
+      "note": {
+        "zh": "他们记得埃及的灾殃。",
+        "en": "They remember the plagues on Egypt."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11
+      ],
+      "title": {
+        "zh": "约柜被掳",
+        "en": "The Ark Taken"
+      },
+      "note": {
+        "zh": "何弗尼和非尼哈一日同死。",
+        "en": "Hophni and Phinehas die together."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "title": {
+        "zh": "以迦博",
+        "en": "Ichabod"
+      },
+      "note": {
+        "zh": "荣耀离开以色列了。",
+        "en": "The glory has departed from Israel."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "以便以谢",
+      "note": {
+        "zh": "「帮助的石头」，7:12 同名之处是另一次的纪念。",
+        "en": "\"Stone of help\"; 7:12 gives another commemoration."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "二基路伯上",
+      "note": {
+        "zh": "约柜是神施恩座的象征，不是神自己。",
+        "en": "The ark is the seat of God's mercy, not God himself."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "担忧",
+      "note": {
+        "zh": "原文说他「心为约柜战兢」。",
+        "en": "Hebrew says his heart trembled for the ark."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "士师",
+      "note": {
+        "zh": "以利也作士师四十年。",
+        "en": "Eli also judged forty years."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "以迦博",
+      "note": {
+        "zh": "意思是「没有荣耀」。",
+        "en": "Meaning \"no glory.\""
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的同在不是我们可以随意调用的护身符。真正的问题不是「神为什么让我们败」，而是「我们与神的关系出了什么问题」。",
+    "en": "God's presence is not a charm to use at will. The real question is not why God let us lose but what is wrong in our relationship with him."
+  }
+}

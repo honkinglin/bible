@@ -1,0 +1,245 @@
+{
+  "bookId": "1samuel",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 6 章：约柜送回",
+    "en": "1 Samuel 6: The Return of the Ark"
+  },
+  "subtitle": {
+    "zh": "谁能在耶和华这圣洁的神面前侍立呢？",
+    "en": "Who is able to stand before the LORD, this holy God?"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "约柜在非利士人之地七个月，他们问祭司和占卜的人怎样送回（1–2）。他们说要送赔罪的礼物：五个金痔疮和五个金老鼠，对应五个首领，并要归荣耀给以色列的神（3–5）。又要造新车，用两只未负轭的母牛拉车，若直行到伯·示麦，就说明灾难是耶和华降的（6–9）。母牛果然直行（10–12）。伯·示麦人看见欢喜，把车劈了，母牛献为燔祭（13–15）。因伯·示麦人擅观约柜，神击杀了他们七十人（19）。百姓哀哭，说谁能在这圣洁的神面前侍立，就打发人请基列·耶琳人接约柜（19–21）。",
+    "en": "The ark has been seven months in Philistine land; they ask priests and diviners how to send it back (1–2). They are told to send a guilt offering of five golden tumors and five golden mice for the five lords, giving glory to Israel's God (3–5), and to make a new cart with two unyoked milk cows: if they go straight to Beth-shemesh, the plague is the LORD's doing (6–9). The cows go straight (10–12). Beth-shemesh rejoices, splits the cart and offers the cows as a burnt offering (13–15). Because some looked into the ark, God strikes seventy men (19). The people mourn, ask who can stand before this holy God, and send to Kiriath-jearim (19–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "非利士人的占卜与试验说明了什么？",
+        "en": "What do the Philistine diviners and the test show?"
+      },
+      "answer": {
+        "zh": "3–9 节外邦的祭司提出用母牛作试验：如果母牛违反本能，丢下小牛直奔以色列境内，就证明是耶和华的作为。母牛「一面走一面叫，不偏左右」（12 节），这是对异教智慧的一次反驳，连他们的试验也被用来见证耶和华。",
+        "en": "In vv. 3–9 the pagan priests propose a cow test: if the cows defy instinct and go straight to Israel, it is the LORD's doing. They go lowing, turning neither way (v. 12). Even their own test is used to witness to the LORD."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "赔罪礼物为什么是金痔疮和金老鼠？",
+        "en": "Why golden tumors and mice?"
+      },
+      "answer": {
+        "zh": "4–5 节是按交感巫术的想法：造出灾害的像，作为赔偿。这是外邦人的做法，但「归荣耀给以色列的神」（5 节）说明他们开始承认耶和华。叙事也带着一点幽默与讽刺。",
+        "en": "Verses 4–5 follow a sympathetic-magic idea: images of the affliction as compensation. It is a pagan practice, but \"give glory to the God of Israel\" (v. 5) shows they begin acknowledging the LORD. The narrative carries mild humor and irony."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "伯·示麦人为什么被击杀？",
+        "en": "Why were the people of Beth-shemesh struck?"
+      },
+      "answer": {
+        "zh": "19 节说是因为他们「擅观」约柜。民数记 4:5–20 规定约柜必须由祭司遮盖，利未人抬，不可观看或触摸。他们的喜乐之中缺乏敬畏。死亡的数字，希伯来文经文有特别的表达，「七十人」和「五万人」的表达方式各版本有不同解释，我凭记忆写出，可再核对。",
+        "en": "Verse 19 says they looked into the ark. Numbers 4:5–20 requires priests to cover it and Levites to carry it, with no looking or touching. Their joy lacked reverence. The Hebrew phrasing of the numbers (seventy and fifty thousand) is explained differently across versions; this is from memory and worth checking."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「谁能在耶和华这圣洁的神面前侍立呢」是什么意思？",
+        "en": "What does \"who can stand before this holy God?\" mean?"
+      },
+      "answer": {
+        "zh": "20 节伯·示麦人认识到神的圣洁不是随便可以接近的。这个问题贯穿圣经，答案在新约中指向基督的中保（希伯来书 10:19–22）。他们的反应是把约柜送走，却也是敬畏的开始。",
+        "en": "In v. 20 Beth-shemesh recognizes God's holiness cannot be approached carelessly. The question runs through Scripture, answered in the New Testament by Christ's mediation (Hebrews 10:19–22). Sending the ark away is also the beginning of reverence."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "赔罪的礼物",
+        "en": "The Guilt Offering"
+      },
+      "note": {
+        "zh": "承认灾难出于耶和华。",
+        "en": "Acknowledging the plague is from the LORD."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        12
+      ],
+      "title": {
+        "zh": "母牛的试验",
+        "en": "The Cow Test"
+      },
+      "note": {
+        "zh": "违反本能，直行以色列。",
+        "en": "Defying instinct, straight to Israel."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "伯·示麦的欢喜",
+        "en": "Joy at Beth-shemesh"
+      },
+      "note": {
+        "zh": "割麦时迎接约柜。",
+        "en": "They welcome the ark in the harvest."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20
+      ],
+      "title": {
+        "zh": "圣洁的神",
+        "en": "The Holy God"
+      },
+      "note": {
+        "zh": "擅观约柜，击杀七十人。",
+        "en": "Looking into the ark brings death."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "赔罪",
+      "note": {
+        "zh": "原文 asham，对神的亏欠的赔偿。",
+        "en": "Hebrew asham, restitution for wrongs against God."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "未曾负轭",
+      "note": {
+        "zh": "没有被使用过的牲畜适合圣用。",
+        "en": "Unused animals suited holy use."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "一面走一面叫",
+      "note": {
+        "zh": "母牛想念小牛，却仍向前走。",
+        "en": "The cows long for calves yet keep going."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "擅观",
+      "note": {
+        "zh": "违反了对约柜的规矩。",
+        "en": "A violation of the rules for the ark."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "基列·耶琳",
+      "note": {
+        "zh": "约柜后来在此地存放二十年（7:2）。",
+        "en": "The ark stays here about twenty years (7:2)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "对神的认识，既要有喜乐，也要有敬畏。接近神，需要按着他所定的方式。",
+    "en": "Knowing God involves both joy and reverence. We draw near in the way he appoints."
+  }
+}

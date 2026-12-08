@@ -1,0 +1,272 @@
+{
+  "bookId": "1samuel",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 2 章：哈拿之歌与以利家的败落",
+    "en": "1 Samuel 2: Hannah's Song and the Fall of Eli's House"
+  },
+  "subtitle": {
+    "zh": "尊重我的，我必重看他；藐视我的，他必被轻视。",
+    "en": "Those who honor me I will honor, and those who despise me shall be lightly esteemed."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "哈拿献上感恩的诗歌：耶和华使人死也使人活，使富的贫、贫的富，从灰尘中抬举贫寒人，并要将力量赐给所立的王、高举受膏者的角（1–10）。撒母耳在以利面前事奉（11）。与此相对，以利的两个儿子何弗尼和非尼哈是恶人，抢夺祭肉，藐视祭物，还与会幕前伺候的妇人苟合（12–17、22）。哈拿每年为撒母耳做小外袍，又生了三子二女（18–21）。以利责备儿子，他们不听（23–25）。一位神人向以利宣告：因为他尊重儿子过于尊重神，他家必败落，两个儿子要一日同死，神必另立忠心的祭司（27–36）。",
+    "en": "Hannah sings: the LORD kills and makes alive, brings low and raises, lifts the poor from the dust, and will give strength to his king and exalt the horn of his anointed (1–10). Samuel serves before Eli (11). By contrast Eli's sons Hophni and Phinehas are worthless men who seize the sacrificial meat, despise the offering, and lie with the women at the tent's entrance (12–17, 22). Hannah brings Samuel a robe each year and bears three sons and two daughters (18–21). Eli rebukes his sons but they do not listen (23–25). A man of God tells Eli that because he honored his sons above God, his house will fall, his sons die the same day, and God will raise up a faithful priest (27–36)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "哈拿之歌的主题是什么？",
+        "en": "What is the theme of Hannah's song?"
+      },
+      "answer": {
+        "zh": "1–10 节的核心是「翻转」：强弱、贫富、生死都在耶和华手中，他抬举卑微者，使骄傲者衰败。这是一首把个人的蒙恩放大到整个世界秩序的诗，也是路加福音 1:46–55 马利亚尊主颂的回响。结尾（10 节）提到「王」和「受膏者」，是在以色列还没有君王时的前瞻。",
+        "en": "The song's core is reversal: strong and weak, rich and poor, life and death are in the LORD's hand; he lifts the lowly and brings down the proud. It enlarges personal mercy to the world's order and echoes Mary's Magnificat (Luke 1:46–55). Verse 10's \"king\" and \"anointed\" look ahead before Israel has a king."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "何弗尼和非尼哈的罪是什么？",
+        "en": "What were the sins of Hophni and Phinehas?"
+      },
+      "answer": {
+        "zh": "13–17 节他们违反律法对祭肉的规定（利未记 3、7 章：脂油先烧给神），用叉子强取，甚至要生肉。22 节还有与妇人苟合的行为。经文说他们「不认识耶和华」（12 节），是在位却不敬神的祭司，这是整个以色列敬拜腐败的象征。",
+        "en": "In vv. 13–17 they violate the rules for sacrificial meat (Leviticus 3 and 7: fat burned first to the LORD), seizing it with forks and demanding raw meat. Verse 22 adds sexual misconduct. They \"did not know the LORD\" (v. 12): priests in office without reverence, a symbol of corrupt worship."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「因为耶和华想要杀他们」（25 节）是什么意思？",
+        "en": "What does \"for it was the LORD's will to put them to death\" mean?"
+      },
+      "answer": {
+        "zh": "25 节让一些读者不安：是神使他们不听劝，所以才罚他们吗？常见的解释是：他们长期拒绝悔改，已到了神决定审判的地步，圣经有时把这种「顽梗后的定案」写成神的旨意（参出埃及记 7–14 章法老的故事）。经文同时清楚地把他们的罪归于他们自己（17、22 节）。",
+        "en": "Verse 25 troubles some: did God make them deaf so he could punish? A common explanation is that after persistent refusal to repent they reached the point where God decreed judgment; Scripture sometimes frames hardening this way (cf. Pharaoh, Exodus 7–14). The text plainly puts the guilt on them (vv. 17, 22)."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "以利的错误在哪里？",
+        "en": "What was Eli's failing?"
+      },
+      "answer": {
+        "zh": "22–25 节他只说了几句责备，没有使用祭司和士师的权柄来制止。29 节神说他「尊重你的儿子过于尊重我」。3:13 又说他「知道儿子作孽，自招咒诅，却不禁止」。读者可以看到，温和的话语如果没有行动，就是纵容。",
+        "en": "In vv. 22–25 he gives mild words without using his authority as priest and judge to stop them. In v. 29 God says he honored his sons above God, and 3:13 says he knew yet did not restrain them. Gentle words without action become indulgence."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25,
+        29
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「忠心的祭司」是指谁？",
+        "en": "Who is the \"faithful priest\"?"
+      },
+      "answer": {
+        "zh": "35 节的应许在历史上有几种应验：撒母耳（先知兼祭司）、撒督（所罗门时代代替亚比亚他，列王纪上 2:26–27、35），而在新约中，许多解经家认为最终指向基督，他是真正忠心的大祭司（希伯来书 2:17）。这些联系是解释，不是经文明说。",
+        "en": "Verse 35's promise has several historical fulfillments: Samuel, and Zadok who replaced Abiathar under Solomon (1 Kings 2:26–27, 35); many interpreters see its ultimate end in Christ, the truly faithful high priest (Hebrews 2:17). These are interpretations, not explicit in the text."
+      },
+      "relatedVerses": [
+        35,
+        36
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "耶和华为圣",
+        "en": "The LORD Alone Is Holy"
+      },
+      "note": {
+        "zh": "没有磐石像我们的神。",
+        "en": "No rock like our God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "翻转",
+        "en": "The Great Reversal"
+      },
+      "note": {
+        "zh": "从灰尘里抬举贫寒人。",
+        "en": "He lifts the poor from the dust."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "祭司的败坏",
+        "en": "The Priests' Corruption"
+      },
+      "note": {
+        "zh": "藐视耶和华的祭物。",
+        "en": "They despised the LORD's offering."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "title": {
+        "zh": "神人的宣告",
+        "en": "The Man of God's Word"
+      },
+      "note": {
+        "zh": "「尊重我的，我必重看他」。",
+        "en": "\"Those who honor me I will honor.\""
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "角",
+      "note": {
+        "zh": "原文 qeren，象征力量与尊荣，如公牛的角。",
+        "en": "Hebrew qeren, a symbol of strength and honor."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "受膏者",
+      "note": {
+        "zh": "原文 mashiach，「弥赛亚」一词的来源，这里指以色列的君王。",
+        "en": "Hebrew mashiach, source of \"Messiah\"; here Israel's king."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "恶人",
+      "note": {
+        "zh": "原文 bene beliyya'al，「无用之人」，与士师记 19:22 同词。",
+        "en": "Hebrew bene beliyya'al, as in Judges 19:22."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "以弗得",
+      "note": {
+        "zh": "撒母耳穿的是细麻布的小以弗得，表示在耶和华面前事奉。",
+        "en": "Samuel's linen ephod marks service before the LORD."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "重看",
+      "note": {
+        "zh": "原文 kabad，「使有分量」，与「藐视」相对。",
+        "en": "Hebrew kabad, \"give weight,\" opposite of \"despise.\""
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "尊重神，不是口头的事，而是生活与职分的实际。在家庭与教会里，爱不可以变成纵容。",
+    "en": "Honoring God is not words but the practice of life and office. In family and church, love must not become indulgence."
+  }
+}

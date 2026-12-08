@@ -1,0 +1,232 @@
+{
+  "bookId": "1samuel",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 11 章：扫罗解救基列·雅比",
+    "en": "1 Samuel 11: Saul Rescues Jabesh-gilead"
+  },
+  "subtitle": {
+    "zh": "今日耶和华在以色列中施行拯救。",
+    "en": "Today the LORD has worked salvation in Israel."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "亚扪王拿辖围攻基列·雅比，雅比人愿意归顺，拿辖要剜出每人的右眼来凌辱以色列（1–2）。雅比长老请求七天宽限，打发使者到以色列（3）。使者到基比亚，百姓哭泣（4）。扫罗正赶牛回来，被神的灵大大感动，甚是发怒，将一对牛切成块子，送到各境，说不出来跟随的，也必这样（5–7）。百姓如同一人出来，在比色数点，以色列有三十万，犹大三万（7–8）。第二日清晨扫罗分三队击杀亚扪人（9–11）。百姓要杀那些不拥护扫罗的人，扫罗说今日耶和华施行拯救，不可杀人（12–13）。撒母耳召集众人到吉甲，更新王权，献平安祭（14–15）。",
+    "en": "Nahash the Ammonite besieges Jabesh-gilead; the men offer to serve him, but he demands to gouge out every right eye as a disgrace to Israel (1–2). The elders ask seven days and send messengers through Israel (3). At Gibeah the people weep (4). Saul, coming from the field behind his oxen, is seized by the Spirit of God and burns with anger, cuts a yoke of oxen in pieces and sends them out, threatening the same to those who do not follow (5–7). The people come out as one man; at Bezek Israel numbers 300,000 and Judah 30,000 (7–8). Next morning Saul divides them in three companies and routs the Ammonites (9–11). The people want to kill those who doubted Saul, but he says, \"Today the LORD has worked salvation\" (12–13). Samuel gathers them at Gilgal to renew the kingdom and offer peace offerings (14–15)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这一章与士师记 19–21 章有什么联系？",
+        "en": "How does this connect to Judges 19–21?"
+      },
+      "answer": {
+        "zh": "扫罗切牛传送各境，类似利未人切妾的尸体（士师记 19:29），但这次召集的结果是救援而不是内战。基列·雅比曾在士师记 21 章被灭，只剩四百处女，扫罗又是便雅悯人，他救的是与自己支派有渊源的城。这个故事展示：神兴起的领袖可以把分裂的以色列重新聚集。",
+        "en": "Saul's cutting of oxen to summon the tribes recalls the Levite's cutting of his concubine (Judges 19:29), but this time the result is rescue, not civil war. Jabesh-gilead was destroyed in Judges 21 save 400 virgins, and Saul, a Benjamite, rescues a city tied to his tribe. God-raised leadership can reunite a divided Israel."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "拿辖要求剜右眼是什么意思？",
+        "en": "What is the point of Nahash's demand?"
+      },
+      "answer": {
+        "zh": "2 节剜右眼是为了使人无法作战（盾牌遮住左眼，只用右眼瞄准）并作为羞辱。这是古代战争中的残酷手段，经文是如实描写敌人的残忍，也是对扫罗愤怒的理由。",
+        "en": "Verse 2: gouging the right eye disables a warrior (the shield covers the left, the right aims) and humiliates. It is a cruel ancient war practice; the text depicts the enemy's brutality and motivates Saul's anger."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "扫罗在这一章的表现怎样？",
+        "en": "How does Saul fare here?"
+      },
+      "answer": {
+        "zh": "这是扫罗最好的时刻：灵感动他（6 节），他有决断，组织严密，行动迅速，得胜之后不报复（13 节），也把荣耀归给神。这一章呈现他可能成为的好王，也使后来的失败更显得可惜。",
+        "en": "This is Saul's best moment: the Spirit moves him (v. 6), he is decisive, organized and swift, and after victory refuses revenge (v. 13) and gives glory to God. It shows the good king he might have been, making his later failure sadder."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么要在吉甲「更新」王权？",
+        "en": "Why \"renew\" the kingdom at Gilgal?"
+      },
+      "answer": {
+        "zh": "14–15 节在得胜之后，百姓在耶和华面前正式立扫罗为王。之前的膏立是私下的，掣签是公开的，这一次是在军事成功之后得到百姓的认可。吉甲也是以色列进入应许地的第一个营地（约书亚记 4–5 章），有象征意义。",
+        "en": "In vv. 14–15 after victory the people confirm Saul as king before the LORD. The anointing was private, the lot public, and now the people ratify after military success. Gilgal, Israel's first camp in the land (Joshua 4–5), carries symbolic weight."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "拿辖的威胁",
+        "en": "Nahash's Threat"
+      },
+      "note": {
+        "zh": "剜右眼的羞辱。",
+        "en": "The humiliation of the right eye."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "神的灵与召集",
+        "en": "The Spirit and the Summons"
+      },
+      "note": {
+        "zh": "扫罗被神的灵感动。",
+        "en": "Saul is seized by the Spirit."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "得胜与不报复",
+        "en": "Victory Without Vengeance"
+      },
+      "note": {
+        "zh": "「今日耶和华施行拯救」。",
+        "en": "\"Today the LORD has worked salvation.\""
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15
+      ],
+      "title": {
+        "zh": "在吉甲更新",
+        "en": "Renewal at Gilgal"
+      },
+      "note": {
+        "zh": "众人欢喜。",
+        "en": "All rejoice."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "拿辖",
+      "note": {
+        "zh": "亚扪王，名字意为「蛇」。",
+        "en": "The Ammonite king; the name means \"serpent.\""
+      }
+    },
+    {
+      "verse": 2,
+      "word": "右眼",
+      "note": {
+        "zh": "使人无法持盾作战。",
+        "en": "Disables a fighter's aim with the shield."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "大大感动",
+      "note": {
+        "zh": "与参孙、耶弗他得力的用语相同。",
+        "en": "Same term used of Samson and Jephthah."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "比色",
+      "note": {
+        "zh": "集合点，靠近约旦河。",
+        "en": "A mustering point near the Jordan."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "施行拯救",
+      "note": {
+        "zh": "把功劳归给耶和华。",
+        "en": "Gives credit to the LORD."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "好的领导，在成功时也记得把荣耀归给神，并对反对过自己的人宽容。",
+    "en": "Good leadership gives God the glory in success and shows generosity to those who opposed it."
+  }
+}

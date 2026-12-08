@@ -1,0 +1,234 @@
+{
+  "bookId": "1samuel",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 5 章：约柜在非利士人之地",
+    "en": "1 Samuel 5: The Ark in Philistine Land"
+  },
+  "subtitle": {
+    "zh": "以色列神的约柜不可留在我们这里。",
+    "en": "The ark of the God of Israel must not remain with us."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "非利士人把约柜抬到亚实突，放在大衮庙里大衮神像旁（1–2）。次日大衮仆倒在约柜前，再次日头和两手折断（3–4）。耶和华的手重重加在亚实突人身上，使他们生痔疮（5–6）。亚实突人要求将约柜运走，运到迦特，迦特人也大大惊慌，生痔疮（7–9）。再运到以革伦，以革伦人喊说要害他们，要求送回（10–11）。城中有人因惊慌而死，没死的都生痔疮，合城呼号上达于天（11–12）。",
+    "en": "The Philistines carry the ark to Ashdod and set it in Dagon's temple beside Dagon (1–2). The next day Dagon is fallen on his face before the ark; the day after, his head and hands are broken off (3–4). The LORD's hand is heavy on Ashdod with tumors (5–6). Ashdod sends it to Gath, which suffers panic and tumors (7–9). It goes to Ekron, whose people cry out that it will kill them and demand its return (10–11). Many die of panic, the rest have tumors, and the city's cry goes up to heaven (11–12)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "大衮倒下的意义是什么？",
+        "en": "What is the point of Dagon falling?"
+      },
+      "answer": {
+        "zh": "3–4 节大衮向耶和华的约柜「仆倒、脸伏于地」，像在敬拜，随后头和两手折断，象征无力。作者以此宣告：神不是被俘虏，他在敌人的圣所里照样掌权。大衮是非利士人的神（参士师记 16:23）。",
+        "en": "In vv. 3–4 Dagon falls face down before the ark as if worshiping, then his head and hands are broken, signifying powerlessness. The narrator declares God is no captive but reigns even in the enemy's sanctuary. Dagon is the Philistines' god (cf. Judges 16:23)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「痔疮」是什么？",
+        "en": "What were the \"tumors\"?"
+      },
+      "answer": {
+        "zh": "6 节原文 'ophalim 指「肿瘤」「肿块」，常被译为痔疮。有人推测可能与淋巴腺鼠疫有关，因为 6:4–5 提到金老鼠，但经文没有明说疾病的名称。这类推测只是推测，经文强调的是这是耶和华的手。",
+        "en": "The Hebrew 'ophalim in v. 6 means swellings or tumors, often rendered hemorrhoids. Some guess bubonic plague because 6:4–5 mentions golden mice, but the text names no disease. The text emphasizes it as the LORD's hand."
+      },
+      "relatedVerses": [
+        6,
+        9,
+        12
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么约柜被送到三个城？",
+        "en": "Why was the ark sent to three cities?"
+      },
+      "answer": {
+        "zh": "8–11 节非利士人试图找一个「安全」的地方，但灾祸跟着约柜走，说明灾难不是巧合。每一次送到新的城，那里的人更加惊恐。这是一个关于「无法驯服神」的叙事。",
+        "en": "In vv. 8–11 the Philistines look for a safe place but calamity follows the ark, showing it is no coincidence. Each new city is more terrified. It is a narrative about being unable to tame God."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这一章对「神的同在」有什么教导？",
+        "en": "What does this chapter say about God's presence?"
+      },
+      "answer": {
+        "zh": "4 章显示神不会因敬拜形式被操纵；5 章显示神不会因被敌人俘获而失去权能。两章合起来是一个平衡：既不可以把神当作护身符，也不可以以为神需要人的保护。",
+        "en": "Chapter 4 shows God cannot be manipulated by worship forms; ch. 5 shows he does not lose power by capture. Together they balance: do not treat God as a charm, nor think he needs human protection."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "大衮庙里的约柜",
+        "en": "The Ark in Dagon's Temple"
+      },
+      "note": {
+        "zh": "战利品被放在神像旁。",
+        "en": "A trophy set beside an idol."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "大衮仆倒",
+        "en": "Dagon Falls"
+      },
+      "note": {
+        "zh": "头和手折断。",
+        "en": "Head and hands broken off."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        9
+      ],
+      "title": {
+        "zh": "耶和华的手",
+        "en": "The LORD's Hand"
+      },
+      "note": {
+        "zh": "灾殃随约柜而行。",
+        "en": "Plague follows the ark."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "送回的呼声",
+        "en": "The Cry to Send It Back"
+      },
+      "note": {
+        "zh": "非利士人不敢留下约柜。",
+        "en": "The Philistines dare not keep it."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "亚实突",
+      "note": {
+        "zh": "非利士五城之一，靠近海岸。",
+        "en": "One of the five Philistine cities, near the coast."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "仆倒",
+      "note": {
+        "zh": "原文 naphal，如敬拜的姿势。",
+        "en": "Hebrew naphal, like a posture of worship."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "门槛",
+      "note": {
+        "zh": "此后祭司不踏门槛，成为习俗。",
+        "en": "Priests thereafter avoided the threshold as a custom."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "重重加在",
+      "note": {
+        "zh": "原文「手」为神权能的象征。",
+        "en": "\"Hand\" is a symbol of God's power."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "上达于天",
+      "note": {
+        "zh": "呼号极大。",
+        "en": "An exceedingly great cry."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神不需要我们保护，也不会被我们利用。他在人看似失败的地方，仍然掌权。",
+    "en": "God needs no protection from us and cannot be used by us. Where we see defeat he is still sovereign."
+  }
+}

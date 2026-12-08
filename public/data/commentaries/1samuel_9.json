@@ -1,0 +1,237 @@
+{
+  "bookId": "1samuel",
+  "chapter": 9,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 9 章：扫罗寻驴",
+    "en": "1 Samuel 9: Saul Seeks the Donkeys"
+  },
+  "subtitle": {
+    "zh": "明日这时候，我必使一个人从便雅悯地到你这里来，你要膏他作我民以色列的君。",
+    "en": "About this time tomorrow I will send you a man from the land of Benjamin, and you shall anoint him to be prince over my people Israel."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "便雅悯人基士有个儿子扫罗，又健壮又俊美，身体比众民高过一头（1–2）。基士丢了驴，扫罗带仆人去找，走遍几个地方都没找到（3–4）。仆人建议去问神人，以四分之一舍客勒银子作礼物（5–10）。他们遇见打水的女子，得知先见撒母耳今日在城里（11–13）。耶和华前一日已告诉撒母耳要膏一个人作君（15–16）。撒母耳见扫罗，神说「这人就是」（17）。撒母耳说驴已找着，又说以色列所仰慕的是扫罗（19–20）。扫罗说自己是至小的便雅悯人（21）。撒母耳请他坐首位，把特别存留的腿放在他面前（22–24）。次日清晨，撒母耳要他让仆人先走，要传神的话给他（25–27）。",
+    "en": "Kish of Benjamin has a son Saul, handsome and head-and-shoulders taller than anyone (1–2). Kish's donkeys are lost and Saul searches with a servant without success (3–4). The servant suggests asking a man of God, with a quarter-shekel gift (5–10). Girls drawing water tell them the seer is in town for a sacrifice (11–13). The day before, the LORD told Samuel he would send a man to anoint as prince (15–16). When Samuel sees Saul the LORD says, \"This is the man\" (17). Samuel says the donkeys are found and Israel's desire is for Saul (19–20). Saul says he is from the least tribe and clan (21). Samuel seats him at the head of the feast and gives him the reserved leg (22–24). The next morning Samuel asks him to send the servant ahead so he may tell him God's word (25–27)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这个故事说明了什么样的护理？",
+        "en": "What kind of providence does the story show?"
+      },
+      "answer": {
+        "zh": "一次找驴的普通行程，使扫罗遇见撒母耳，而神早已预备（15–16 节）。这与路得记 2:3 的「恰巧」相似：神使用日常的小事成全他的计划。他们三次几乎放弃（5–6 节），却被引向那位神人。",
+        "en": "An ordinary donkey search brings Saul to Samuel, with God's preparation beforehand (vv. 15–16). Like \"happened\" in Ruth 2:3, God uses small daily events. They nearly give up (vv. 5–6) but are led to the man of God."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "神怎样描述立扫罗的目的？",
+        "en": "How does God describe the purpose of raising Saul?"
+      },
+      "answer": {
+        "zh": "16 节说「他必救我民脱离非利士人的手，因我民的哀声上达于我」。神立王的动机是怜悯，而不是认可百姓的要求。这与 8 章形成对照：人要求立王，神却因怜悯而回应。",
+        "en": "Verse 16 says he will save my people from the Philistines because their cry has come to me. God's motive is compassion, not endorsing their request, contrasting ch. 8: they demand a king and God answers from mercy."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「先见」与「先知」有什么不同？",
+        "en": "How does \"seer\" differ from \"prophet\"?"
+      },
+      "answer": {
+        "zh": "9 节是一个后来的编者注：先前称「先见」，现在称「先知」。这个说明显示这卷书写成时，称呼已有变化。两个词在这里指同类人物，即从神领受并传达信息的人。",
+        "en": "Verse 9 is a later editorial note: formerly \"seer,\" now \"prophet.\" It shows terms shifted by the time of writing. Both denote those who receive and relay God's messages."
+      },
+      "relatedVerses": [
+        6,
+        9,
+        11,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "扫罗的形象有什么暗示？",
+        "en": "What does Saul's portrayal hint?"
+      },
+      "answer": {
+        "zh": "2 节强调他外貌出众，21 节他说自己是「至小」的支派。他看起来是理想的王，但后来的历史显示，神看人的标准不同（撒母耳记上 16:7）。这里已经有些微妙的伏笔：他对神人的反应很谦卑，但他的内心尚待考验。",
+        "en": "Verse 2 stresses his stature, v. 21 his claim of least tribe. He looks like an ideal king, yet later history shows God judges differently (1 Samuel 16:7). There is subtle foreshadowing: his humility is real but his heart is yet to be tested."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "出众的扫罗",
+        "en": "Remarkable Saul"
+      },
+      "note": {
+        "zh": "俊美，身高过人。",
+        "en": "Handsome, head and shoulders taller."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "找驴与神人",
+        "en": "Donkeys and the Man of God"
+      },
+      "note": {
+        "zh": "平常的事成了转机。",
+        "en": "An ordinary errand becomes a turning point."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "神的预备",
+        "en": "God's Preparation"
+      },
+      "note": {
+        "zh": "神先告诉撒母耳。",
+        "en": "God tells Samuel first."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        21
+      ],
+      "title": {
+        "zh": "至小的人",
+        "en": "The Least"
+      },
+      "note": {
+        "zh": "扫罗的谦卑回应。",
+        "en": "Saul's humble response."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "大能的勇士",
+      "note": {
+        "zh": "或指「有财有势的人」。",
+        "en": "Or \"a man of wealth and standing.\""
+      }
+    },
+    {
+      "verse": 2,
+      "word": "高过一头",
+      "note": {
+        "zh": "外貌出众，被百姓看重。",
+        "en": "Outstanding stature, admired by the people."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "先见",
+      "note": {
+        "zh": "原文 ro'eh，「看见的人」。",
+        "en": "Hebrew ro'eh, \"one who sees.\""
+      }
+    },
+    {
+      "verse": 16,
+      "word": "君",
+      "note": {
+        "zh": "原文 nagid，「领袖」，不是 melek「王」，强调神才是真正的王。",
+        "en": "Hebrew nagid, \"leader,\" not melek, stressing God as true King."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "腿",
+      "note": {
+        "zh": "特别留给贵宾的部分。",
+        "en": "A portion reserved for an honored guest."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的计划常藏在平凡的事里。我们要学会在日常中留心神的预备。",
+    "en": "God's plan often hides in the ordinary. Learn to watch for his preparation in daily life."
+  }
+}
