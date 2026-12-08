@@ -1,0 +1,286 @@
+{
+  "bookId": "hebrews",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "希伯来书 第 11 章：信心的见证人",
+    "en": "Hebrews 11: By Faith"
+  },
+  "subtitle": {
+    "zh": "人非有信，就不能得 神的喜悦",
+    "en": "without faith it is impossible to please God."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "「信就是所望之事的实底，是未见之事的确据」，古人在这信上得了美好的证据（1–3）。作者列举：亚伯、以诺、挪亚的信（4–7）；亚伯拉罕与撒拉等候那座有根基的城，承认自己是客旅寄居的，也将以撒献上（8–19）；以撒、雅各、约瑟的祝福与遗命（20–22）；摩西不肯称为法老女儿之子，宁可与神的百姓同受苦害（23–28）；红海、耶利哥城墙、喇合（29–31）。又提到基甸、大卫等，有人制伏敌国，有人忍受酷刑、被石头打死，他们都未得应许，因为神预备了更美的事，叫他们与我们同得完全（32–40）。",
+    "en": "'Faith is the assurance of things hoped for, the certainty of things not seen'; by it the ancients were commended (1–3). Examples: Abel, Enoch, Noah (4–7); Abraham and Sarah awaiting the city with foundations, strangers on earth, Abraham offering Isaac (8–19); Isaac, Jacob, Joseph's blessings and instructions (20–22); Moses refusing Pharaoh's daughter's household and choosing ill-treatment with God's people (23–28); the Red Sea, Jericho, Rahab (29–31). Others conquered kingdoms, others were tortured, stoned, sawn in two; none received the promise, God having provided something better so that they would not be made perfect without us (32–40)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1 节「信」是怎样定义的？",
+        "en": "How is faith defined in v. 1?"
+      },
+      "answer": {
+        "zh": "「实底」与「确据」强调信心是对尚未看见的事的确信与根基，不是自我催眠。读者不应借此把怀疑视为罪；这一章所列的人物也有恐惧与失败。",
+        "en": "'Assurance' and 'certainty' stress faith as a confident basis for what is unseen, not self-persuasion. Doubt must not be treated as sin; those listed also had fears and failures."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "亚伯拉罕献以撒（17–19 节）说明了什么？",
+        "en": "What does Abraham offering Isaac (vv. 17–19) show?"
+      },
+      "answer": {
+        "zh": "作者的解读是亚伯拉罕相信神能使人从死里复活。这是对一个特殊故事的神学阐释，不是对献祭儿童的肯定，也不是对任何形式的虐待或伤害的辩护。创世记 22 章本身难读，读者可参考相关章节的讨论。",
+        "en": "The author reads Abraham as trusting God could raise the dead: a theological reading of a special story, not approval of child sacrifice or any abuse or harm. Genesis 22 is itself difficult; see related chapters."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "13–16 节「客旅寄居」是什么意思？",
+        "en": "What does 'strangers and exiles' (vv. 13–16) mean?"
+      },
+      "answer": {
+        "zh": "这些人活在应许之中，却没有看到应许全部的实现。「更美的家乡」是对神所预备的城的盼望。这并不是鼓励人逃避现世责任，而是对今世有一个不被其局限的眼光。",
+        "en": "They lived in promise without seeing it fully fulfilled; the 'better country' is hope in the city God prepares. It does not urge escape from present duties but a vision not limited by this age."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "31 节喇合为什么被列入？",
+        "en": "Why is Rahab included (v. 31)?"
+      },
+      "answer": {
+        "zh": "她是外邦人、被称为妓女，却因信接待探子而得救。这表示信心的榜样不限于出身、身份或过去。读者不应用这个称呼贬低任何人，也不应对有类似经历的人轻看；对曾被迫从事性交易或被剥削的人，请寻求可信任的帮助。",
+        "en": "A foreigner called a prostitute, she is saved through faith welcoming the spies: faith's examples are not limited by origin, status or past. It must not demean anyone or look down on those with similar histories; those coerced into sex work or exploited should seek trusted help."
+      },
+      "relatedVerses": [
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "35–38 节为什么描写那么多苦难？",
+        "en": "Why so much suffering in vv. 35–38?"
+      },
+      "answer": {
+        "zh": "作者特意说：有的人得胜，有的人被石头打死、被锯锯死，他们同样是信心的榜样。信心不保证没有苦难，更不意味着苦难是缺乏信心的结果。这与「有信心就必健康富足」的说法相反。",
+        "en": "Some triumph, others are stoned or sawn in two, yet all are models of faith. Faith does not guarantee freedom from suffering, nor is suffering a result of lacking faith, in contrast to claims that faith brings health and wealth."
+      },
+      "relatedVerses": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "信的定义",
+        "en": "What Faith Is"
+      },
+      "note": {
+        "zh": "所望之事的实底，未见之事的确据。",
+        "en": "The assurance of things hoped for, the certainty of things unseen."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "亚伯、以诺、挪亚",
+        "en": "Abel, Enoch, Noah"
+      },
+      "note": {
+        "zh": "人非有信，就不能得神喜悦。",
+        "en": "Without faith it is impossible to please God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "亚伯拉罕与撒拉",
+        "en": "Abraham and Sarah"
+      },
+      "note": {
+        "zh": "遵命出去，作客旅，等候有根基的城。",
+        "en": "Obeying, living as strangers, awaiting the city with foundations."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "title": {
+        "zh": "摩西与后来的人",
+        "en": "Moses and Those After"
+      },
+      "note": {
+        "zh": "有人得胜，有人受苦，世界不配有他们。",
+        "en": "Some triumph, some suffer; the world was not worthy of them."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "实底",
+      "note": {
+        "zh": "根基。",
+        "en": "A foundation."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "赏赐",
+      "note": {
+        "zh": "神回应寻求的人。",
+        "en": "God responds to seekers."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "有根基的城",
+      "note": {
+        "zh": "神所建造的。",
+        "en": "Built by God."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "客旅",
+      "note": {
+        "zh": "世上的寄居者。",
+        "en": "Sojourners in the world."
+      }
+    },
+    {
+      "verse": 38,
+      "word": "世界不配有的人",
+      "note": {
+        "zh": "指受苦的信徒。",
+        "en": "Suffering believers."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "信心不一定带来你想要的结果，却能带你走到下一步。你今天有哪一小步，是在不确定中仍可踏出的？",
+    "en": "Faith may not bring the result you want but takes you to the next step. What small step can you take today despite uncertainty?"
+  }
+}
