@@ -1,0 +1,294 @@
+{
+  "bookId": "daniel",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "但以理书 第 11 章：南北二王",
+    "en": "Daniel 11: The Kings of South and North"
+  },
+  "subtitle": {
+    "zh": "惟独认识 神的子民必刚强行事。",
+    "en": "the people who know their God will firmly resist him."
+  },
+  "readingTime": "11 min",
+  "funOverview": {
+    "zh": "这章是天使对但以理的详细预言，叙述波斯诸王与希腊王的兴起，大能的王兴起又被折断，国分四方（1–4）。接着是「南方王」与「北方王」的长篇争战、联姻、背约与进攻（5–20）。后来有一个卑鄙的人兴起，用巧计夺国，攻击圣约，亵渎圣所，除掉常献的燔祭，设立行毁坏可憎的（21–31）。有人要用谄媚诱惑背约的人，惟独认识神的子民必刚强行事；智慧人要教训多人，却遭逼迫，人要因此被试炼、炼净、洁白（32–35）。后面一位自高的王，终必走到尽头，无人帮助他（36–45）。",
+    "en": "This chapter is the angel's detailed prophecy: Persian kings and a Greek king arise, a mighty king is broken and his realm divided to the four winds (1–4). Then a long account of wars, marriages, broken treaties and invasions between the king of the South and the king of the North (5–20). A contemptible person arises, seizes power by intrigue, attacks the covenant, defiles the sanctuary, ends the daily offering and sets up an abomination (21–31). He corrupts covenant-breakers with flattery, yet 'the people who know their God will firmly resist'; the wise instruct many but are persecuted, refined and purified (32–35). A self-exalting king comes to his end with no one to help (36–45)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这章为什么这么具体？",
+        "en": "Why is this chapter so detailed?"
+      },
+      "answer": {
+        "zh": "许多学者认为 5–35 节对应托勒密王朝（南方王）与塞琉古王朝（北方王）的历史，直到安提阿古四世（凭记忆，需核对）。也有传统读者认为这是对将来的预言。这是争议问题。读者可以了解不同看法，不必要求对每一处作精确对应。",
+        "en": "Many scholars see verses 5–35 as the history of the Ptolemies (South) and Seleucids (North) down to Antiochus IV (from memory; to be checked). Some traditional readers see prediction of the future. It is contested. Readers can learn the views without insisting on exact correspondences everywhere."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「南方王」「北方王」是谁？",
+        "en": "Who are the 'king of the South' and 'king of the North'?"
+      },
+      "answer": {
+        "zh": "从以色列的位置看，南方是埃及（托勒密），北方是叙利亚（塞琉古，凭记忆，需核对）。圣地夹在两大势力之间，成为争战的舞台。这些名称不应被用来指认现代国家，更不是对现今事件的预言。",
+        "en": "From Israel's viewpoint the South is Egypt (Ptolemies) and the North Syria (Seleucids; from memory; to be checked). The land lay between two powers, a stage for their wars. The names must not be used to identify modern states, nor as prophecy of present events."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「行毁坏可憎的」是什么？",
+        "en": "What is 'the abomination that makes desolate'?"
+      },
+      "answer": {
+        "zh": "31 节说他们「亵渎圣所，除掉常献的燔祭，设立行毁坏可憎的」。许多学者认为这是指安提阿古四世在主前 167 年前后在圣殿设立偶像（凭记忆，需核对）。后来耶稣也提及类似的话（马太福音 24:15，凭记忆，需核对），所以也有后续应验的读法。",
+        "en": "Verse 31 says they defile the sanctuary, end the daily offering and set up the abomination. Many scholars see Antiochus IV placing an idol in the temple about 167 BC (from memory; to be checked). Jesus later alludes to similar words (Matthew 24:15; from memory; to be checked), so some see further fulfillments."
+      },
+      "relatedVerses": [
+        28,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "32 节「认识神的子民必刚强行事」有什么意义？",
+        "en": "What does verse 32 mean?"
+      },
+      "answer": {
+        "zh": "在逼迫与谄媚的双重压力下，真正使人站稳的是「认识神」（32 节）。接着 33–35 节写智慧人受苦、被试炼，这表明刚强并不总意味着得胜或避开苦难。这段不是说受苦的人信心不够。",
+        "en": "Under both persecution and flattery, what holds people firm is 'knowing their God' (verse 32). Verses 33–35 show the wise suffering and tried, so strength does not always mean winning or avoiding suffering. It does not say the suffering lack faith."
+      },
+      "relatedVerses": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "36–45 节说的是谁？",
+        "en": "Who is spoken of in verses 36–45?"
+      },
+      "answer": {
+        "zh": "这段描写一位自高、不顾诸神、尊荣军神的王。解释有两派：有学者认为仍指安提阿古四世（但某些细节与史实不完全相符，凭记忆，需核对）；传统读者多认为转向末世的人物。这是难读经文，不应据此指认现代人物，更不应作为敌视特定群体的依据。",
+        "en": "This describes a self-exalting king who disregards the gods and honors a god of fortresses. Two lines: some scholars still see Antiochus IV (though some details do not match history; from memory; to be checked); traditional readers often turn to an end-time figure. It is a difficult text and must not identify modern persons nor ground hostility toward groups."
+      },
+      "relatedVerses": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        45
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "希腊王的兴起与分裂",
+        "en": "Rise and Division of the Greek King"
+      },
+      "note": {
+        "zh": "大能的王兴起又被折断，国分四方。",
+        "en": "A mighty king rises and is broken; the realm is divided."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "南北二王的争战",
+        "en": "Wars of South and North"
+      },
+      "note": {
+        "zh": "两方联姻、背约、争战，圣地夹在其中。",
+        "en": "Marriages, broken pacts and wars, with the land caught between."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "title": {
+        "zh": "卑鄙的人",
+        "en": "The Contemptible One"
+      },
+      "note": {
+        "zh": "用巧计夺国，攻击圣约，亵渎圣所。",
+        "en": "He takes power by intrigue, attacks the covenant, defiles the sanctuary."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "title": {
+        "zh": "认识神的子民",
+        "en": "The People Who Know Their God"
+      },
+      "note": {
+        "zh": "在逼迫与谄媚中，认识神的子民刚强行事，智慧人教导多人。",
+        "en": "Under persecution and flattery those who know God stand firm and teach many."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "希腊",
+      "note": {
+        "zh": "原文雅完（Javan）。",
+        "en": "Hebrew Yavan."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "联婚",
+      "note": {
+        "zh": "南北二王以婚姻结盟，却以失败收场。",
+        "en": "The kings ally by marriage but it fails."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "行毁坏可憎的",
+      "note": {
+        "zh": "对圣所的亵渎。",
+        "en": "Desecration of the sanctuary."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "刚强行事",
+      "note": {
+        "zh": "原文含「坚持并行动」之意。",
+        "en": "Original: 'be strong and act'."
+      }
+    },
+    {
+      "verse": 35,
+      "word": "炼净",
+      "note": {
+        "zh": "受苦中被炼净，不是惩罚的标志。",
+        "en": "Being refined in suffering, not a sign of punishment."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "历史的大浪里，你的力量不在预测局势，而在「认识神」。若局势使你恐惧，不妨放下对未来的计算，把注意力放回今天可做的智慧、诚实与关怀。",
+    "en": "In history's great waves, your strength is not predicting events but 'knowing God'. If events frighten you, put down the calculating and return to today's wisdom, honesty and care."
+  }
+}

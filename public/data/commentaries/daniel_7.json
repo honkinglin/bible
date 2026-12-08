@@ -1,0 +1,277 @@
+{
+  "bookId": "daniel",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "但以理书 第 7 章：四兽与人子",
+    "en": "Daniel 7: Four Beasts and the Son of Man"
+  },
+  "subtitle": {
+    "zh": "见有一位像人子的， 驾着天云而来， 被领到亘古常在者面前",
+    "en": "I saw One like the Son of Man coming with the clouds of heaven."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "伯沙撒元年，但以理在梦中看见四风搅动大海，四只大兽从海中上来：狮子长鹰翅、熊、豹有四翼四头、第四兽极其强壮有铁牙十角（1–8）。又有小角长出，有眼如人眼，口说夸大的话（8）。接着宝座设立，亘古常在者坐着，审判官坐下，案卷展开，第四兽被杀（9–12）。有一位像人子的驾天云而来，得着权柄、荣耀、国度，万民都侍奉他，权柄永不废去（13–14）。天使解释：四兽是四王，至高者的圣民终必得国，小角要攻击圣民一时、二时、半时（15–28）。",
+    "en": "In Belshazzar's first year Daniel dreams of four great beasts rising from a sea stirred by four winds: a lion with eagle's wings, a bear, a leopard with four wings and heads, and a terrifying fourth beast with iron teeth and ten horns (1–8). A little horn with human eyes and a boastful mouth appears (8). Thrones are set, the Ancient of Days sits, books are opened, and the fourth beast is slain (9–12). One like a son of man comes with the clouds and receives dominion, glory and a kingdom that will never pass away (13–14). An attendant explains: the beasts are kingdoms, the holy ones of the Most High will receive the kingdom, and the horn will oppress them for a time, times and half a time (15–28)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "四只兽代表什么？",
+        "en": "What do the four beasts represent?"
+      },
+      "answer": {
+        "zh": "17 节说它们是「四王」，将从地上兴起；23 节又称第四兽为「第四国」。具体指哪些帝国，有不同看法：巴比伦、玛代、波斯、希腊（学术常见看法）；或巴比伦、玛代波斯、希腊、罗马（传统常见看法，凭记忆，需核对）。读者可以并列了解，不必强求唯一答案。",
+        "en": "Verse 17 calls them 'four kings' rising from the earth, and verse 23 calls the fourth beast a 'fourth kingdom'. Which empires is debated: Babylon, Media, Persia, Greece (a common scholarly view); or Babylon, Medo-Persia, Greece, Rome (a common traditional view; from memory; to be checked). Hold both without forcing a single answer."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        17,
+        23
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「像人子的」是谁？",
+        "en": "Who is the 'one like a son of man'?"
+      },
+      "answer": {
+        "zh": "原文「像人子的」带有人的形象，与前面的兽形成对比。解释有多种：基督教传统多视为弥赛亚（耶稣常自称「人子」，凭记忆，需核对）；犹太传统有视为以色列、天使（如米迦勒）或弥赛亚的读法；27 节把国度赐给「至高者的圣民」。经文把个人与群体的主题相连。",
+        "en": "The phrase 'like a son of man' gives a human figure in contrast to the beasts. Readings vary: Christian tradition largely sees the Messiah (Jesus often calls himself 'Son of Man'; from memory; to be checked); Jewish readings include Israel, an angel such as Michael, or the Messiah; verse 27 gives the kingdom to the 'holy ones of the Most High'. The text links individual and community."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        18,
+        22,
+        27
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「亘古常在者」是什么意思？",
+        "en": "What does 'Ancient of Days' mean?"
+      },
+      "answer": {
+        "zh": "这是对神的称呼，描写祂年岁久远、永恒（9、13、22 节）。白衣、白发、火焰般的宝座（9 节）表达圣洁与审判的威严。图像是诗意的，不是对神外貌的字面描述。",
+        "en": "A title for God, depicting age and eternity (verses 9, 13, 22). White garment and hair and a fiery throne (verse 9) express holiness and judicial majesty. The imagery is poetic, not a literal description of God's appearance."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        13,
+        22
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "小角是谁？",
+        "en": "Who is the little horn?"
+      },
+      "answer": {
+        "zh": "8、20–25 节描写它说夸大的话、攻击圣民、想改变节期与律法。解释有多种：许多学者认为是安提阿古四世（主前二世纪，凭记忆，需核对）；传统另有罗马帝国的某位统治者或末世的敌基督等读法。这类经文不应被用来指认现代的某个国家、民族或个人，更不能作为敌视的依据。",
+        "en": "Verses 8 and 20–25 describe it speaking arrogantly, attacking the holy ones and trying to change times and law. Many scholars see Antiochus IV (second century BC; from memory; to be checked); traditions also read a Roman ruler or an end-time antichrist. Such texts must not be used to identify a modern nation or person, nor as a basis for hostility."
+      },
+      "relatedVerses": [
+        8,
+        20,
+        21,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「一时、二时、半时」是多长？",
+        "en": "How long is 'a time, times and half a time'?"
+      },
+      "answer": {
+        "zh": "25 节的说法常被理解为三年半（凭记忆，需核对），也有人认为是象征性的有限期间。无论如何，重点是：逼迫有限度，被神设定。不应据此推算现代事件的日期。",
+        "en": "Verse 25's phrase is often read as three and a half years (from memory; to be checked), or a symbolic limited period. Either way the point is that oppression is limited and set by God. It should not be used to calculate dates of modern events."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "四只大兽",
+        "en": "The Four Beasts"
+      },
+      "note": {
+        "zh": "从海中上来的四兽与小角，代表兴起的国度。",
+        "en": "Four beasts and a little horn rise from the sea as kingdoms."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "宝座与审判",
+        "en": "Throne and Judgment"
+      },
+      "note": {
+        "zh": "亘古常在者坐着审判，兽被除掉。",
+        "en": "The Ancient of Days sits in judgment and the beast is removed."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "像人子的",
+        "en": "One Like a Son of Man"
+      },
+      "note": {
+        "zh": "驾天云而来，得着永不废去的国度。",
+        "en": "He comes with the clouds and receives an everlasting kingdom."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "天使的解释",
+        "en": "The Interpretation"
+      },
+      "note": {
+        "zh": "圣民终必得国；但以理仍惊惶、变色。",
+        "en": "The holy ones receive the kingdom; Daniel remains troubled and pale."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "大海",
+      "note": {
+        "zh": "在圣经里常象征混乱与诸国。",
+        "en": "In Scripture often a symbol of chaos and nations."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "亘古常在者",
+      "note": {
+        "zh": "对神永恒与威严的描写。",
+        "en": "A portrayal of God's eternity and majesty."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "人子",
+      "note": {
+        "zh": "原文泛指「人」，后成为重要称号。",
+        "en": "Generally 'a human being', later an important title."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "至高者的圣民",
+      "note": {
+        "zh": "得国的是圣民，而不是兽。",
+        "en": "The holy ones, not the beasts, receive the kingdom."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "心里却把这事存记",
+      "note": {
+        "zh": "但以理没有立即讲出，仍在思考。",
+        "en": "Daniel did not speak at once but kept pondering."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "权势看起来像凶猛的兽，但最终坐宝座的是神。当世界的喧嚣令你不安，可以像但以理一样，把事「存记在心里」，在祷告中等候。若你因恐惧而难以入眠或心神不宁，也请告诉信任的人或寻求专业帮助。",
+    "en": "Power may look like a fierce beast, but in the end God sits on the throne. When the world's noise unsettles you, you can 'keep the matter in your heart' like Daniel and wait in prayer. If fear keeps you from sleep or peace, tell someone you trust or seek professional help."
+  }
+}

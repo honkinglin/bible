@@ -1,0 +1,269 @@
+{
+  "bookId": "daniel",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "但以理书 第 5 章：墙上的字",
+    "en": "Daniel 5: The Writing on the Wall"
+  },
+  "subtitle": {
+    "zh": "提客勒，就是你被称在天平里，显出你的亏欠。",
+    "en": "TEKEL means that you have been weighed on the scales and found deficient."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "伯沙撒为一千大臣设筵，用圣殿器皿饮酒，赞美偶像（1–4）。忽有指头在墙上写字，王惊惶，哲士无人能读，太后提议请但以理（5–12）。但以理拒绝赠品，责备王明知尼布甲尼撒的遭遇却不自卑（13–23）。文字「弥尼，弥尼，提客勒，乌法珥新」：数算、称、分。当夜王被杀，米底亚人大流士取了迦勒底国，帝国更替（24–31）。",
+    "en": "Belshazzar holds a great feast for a thousand nobles, using vessels taken from the Jerusalem temple and praising gods of gold, silver, bronze, iron, wood and stone (1–4). Suddenly fingers of a human hand write on the plaster; the king is terrified and summons wise men, none can read it (5–9). The queen mother suggests Daniel (10–12). The king promises purple, a gold chain and third rank (13–16); Daniel refuses gifts and reminds him that Nebuchadnezzar was stripped of his throne for pride and that Belshazzar knew this yet did not humble himself, drinking from temple vessels (17–23). The writing: 'Mene, Mene, Tekel, Parsin': God numbered his kingdom's days, he was weighed and found deficient, his kingdom is divided to Medes and Persians (24–28). That night Belshazzar is killed and Darius takes the kingdom (29–31)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「弥尼，弥尼，提客勒，乌法珥新」是什么意思？",
+        "en": "What do 'Mene, Mene, Tekel, Parsin' mean?"
+      },
+      "answer": {
+        "zh": "这是亚兰文的度量单位与文字游戏：弥尼是「数算」，提客勒是「称」，乌法珥新（毗勒斯）是「分」或「波斯」（25–28 节）。每个词既是重量单位，又暗含动词的意思。这是对帝国的判语：数算完毕、被称不足、被分给他人。",
+        "en": "These are Aramaic units of weight with wordplay: mene 'numbered', tekel 'weighed', parsin (peres) 'divided' or 'Persia' (verses 25–28). Each is both a weight and a verb, forming a verdict on the empire: numbered, weighed and found short, divided to others."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "伯沙撒是谁？他是尼布甲尼撒的儿子吗？",
+        "en": "Who was Belshazzar? Was he Nebuchadnezzar's son?"
+      },
+      "answer": {
+        "zh": "经文称尼布甲尼撒为伯沙撒的「父」（2、11、18 节）。在古代近东，「父」「子」可指祖先与后裔或继承者。历史上，伯沙撒是末代王拿波尼度的儿子，与父共同摄政（凭记忆，需核对）。因此经文用语是否字面是学者讨论的问题。",
+        "en": "The text calls Nebuchadnezzar Belshazzar's 'father' (verses 2, 11, 18). In the ancient Near East 'father' and 'son' can mean ancestor, descendant or predecessor. Historically Belshazzar was son of the last king Nabonidus and co-regent (from memory; to be checked), so how literal the language is is discussed by scholars."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        11,
+        13,
+        18,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么用圣殿器皿饮酒这么严重？",
+        "en": "Why is drinking from temple vessels so serious?"
+      },
+      "answer": {
+        "zh": "圣殿器皿是献给神的圣物。伯沙撒用它们来为偶像的赞美助兴（4 节），是对神的蔑视。但以理指出：他知道尼布甲尼撒的遭遇，却仍不自卑（22–23 节）。重点是「明知故犯」的骄傲。",
+        "en": "Temple vessels were consecrated to God. Belshazzar used them for praising idols (verse 4), contempt for God. Daniel points out that he knew Nebuchadnezzar's fate yet did not humble himself (verses 22–23). The point is knowing pride."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "但以理为什么拒绝赠品？",
+        "en": "Why does Daniel refuse the gifts?"
+      },
+      "answer": {
+        "zh": "17 节「你的赠品可以归你自己」。他不是为酬劳而讲解，所讲的也不会因酬劳而改变。这是先知的诚实：在一个即将被审判的政权里，他不愿被收买。后来他还是接受了紫袍和位列第三（29 节），是遵命，而非求取。",
+        "en": "Verse 17: 'keep your gifts for yourself'. He does not interpret for pay, nor would payment change his words. A prophet's integrity: in a regime about to be judged he will not be bought. Later he accepts the robe and rank (verse 29) as an order, not a request."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        29
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "31 节的「米底亚人大流士」是谁？",
+        "en": "Who is 'Darius the Mede' in v. 31?"
+      },
+      "answer": {
+        "zh": "历史上不见有「米底亚人大流士」的明确记载，学者有多种推测：可能是塞鲁士手下的总督（如古巴鲁，凭记忆，需核对），或是塞鲁士本人的另一称呼。这是争议问题。读者可以保持开放，不必因此怀疑全书信息。",
+        "en": "No clear historical record names a 'Darius the Mede'. Scholars propose he was a governor under Cyrus (such as Gubaru; from memory; to be checked) or another name for Cyrus himself. It is contested. Readers may stay open without doubting the book's message."
+      },
+      "relatedVerses": [
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "盛筵与圣器",
+        "en": "The Feast and the Sacred Vessels"
+      },
+      "note": {
+        "zh": "用圣殿器皿饮酒，赞美偶像。",
+        "en": "Drinking from temple vessels, praising idols."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "墙上的指头",
+        "en": "The Fingers on the Wall"
+      },
+      "note": {
+        "zh": "忽然有人的指头写字，王战栗，哲士无能。",
+        "en": "Fingers write; the king trembles; wise men are helpless."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "但以理的责备",
+        "en": "Daniel's Rebuke"
+      },
+      "note": {
+        "zh": "你明知尼布甲尼撒的遭遇，却不自卑。",
+        "en": "You knew Nebuchadnezzar's fate yet did not humble yourself."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "title": {
+        "zh": "数算、称、分",
+        "en": "Numbered, Weighed, Divided"
+      },
+      "note": {
+        "zh": "当夜王被杀，国归米底亚人和波斯人。",
+        "en": "That night the king is killed and the kingdom goes to Medes and Persians."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "伯沙撒",
+      "note": {
+        "zh": "巴比伦末期的共同摄政（凭记忆，需核对）。",
+        "en": "Co-regent late in Babylon (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "指头",
+      "note": {
+        "zh": "神的介入，与出埃及记 31:18 的「神的指头」相呼应（凭记忆，需核对）。",
+        "en": "God's intervention, echoing 'finger of God' in Exodus 31:18 (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "弥尼",
+      "note": {
+        "zh": "「数算」。",
+        "en": "'Numbered'."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "提客勒",
+      "note": {
+        "zh": "「称」，与 tekel 的 shekel 同源。",
+        "en": "'Weighed', related to shekel."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "毗勒斯",
+      "note": {
+        "zh": "「分开」，也与「波斯」谐音。",
+        "en": "'Divided', also sounding like 'Persia'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你若被放在天平上，会显出什么亏欠？这不是要使你恐惧，而是邀请你在还有时间时，谦卑、回转。",
+    "en": "If weighed on the scales, what shortfall would show? Not to frighten but to invite humility and turning while there is time."
+  }
+}

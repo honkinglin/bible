@@ -1,0 +1,269 @@
+{
+  "bookId": "daniel",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "但以理书 第 3 章：烈火窑",
+    "en": "Daniel 3: The Fiery Furnace"
+  },
+  "subtitle": {
+    "zh": "即或不然，王啊，你当知道我们决不事奉你的神，也不敬拜你所立的金像。",
+    "en": "But even if He does not, let it be known to you, O king, that we will not serve your gods or worship the golden statue you have set up."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "尼布甲尼撒造了一座高六十肘的金像，召集各级官员行开光礼，命令听见乐声就俯伏敬拜，否则扔进烈火窑（1–7）。迦勒底人控告沙得拉、米煞、亚伯尼歌不敬拜（8–12）。王大怒，给他们再一次机会，问：「有何神能救你们脱离我手呢？」（13–15）三人回答：我们所事奉的神能救我们；「即或不然……我们决不事奉你的神」（16–18）。窑被烧热七倍，三人被捆着扔进去，抬他们的人被烧死（19–23）。王见有四个人在火中游行，没有受伤，第四个像神子（24–25）。三人出来毫无烧伤，王称颂他们的神，并降旨保护他们（26–30）。",
+    "en": "Nebuchadnezzar makes a golden statue sixty cubits high and gathers officials for its dedication, decreeing that all must bow at the sound of music or be thrown into a fiery furnace (1–7). Chaldeans accuse Shadrach, Meshach and Abednego of not worshiping (8–12). The king rages and gives a second chance, asking: 'what god can rescue you from my hands?' (13–15). The three answer: our God is able to rescue us; 'but even if he does not… we will not serve your gods' (16–18). The furnace is heated sevenfold, the three are bound and thrown in, and their escorts are killed by flames (19–23). The king sees four men walking in the fire, unharmed, the fourth like a son of the gods (24–25). They come out untouched, the king blesses their God and decrees his protection (26–30)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「即或不然」说明了什么？",
+        "en": "What does 'even if he does not' show?"
+      },
+      "answer": {
+        "zh": "三人对神有信心（17 节「能救我们」），却不把这信心变成对结果的要求：「即或不然」（18 节）。信仰的忠诚不取决于神是否按我们的方式拯救。这对经历苦难与不被拯救的人尤其重要：未被拯救并不表示信心不够。",
+        "en": "The three trust God ('he is able', verse 17) yet do not make that trust a demand about outcome: 'even if not' (verse 18). Faith's loyalty does not depend on God rescuing in our way. It matters especially for those who suffer and are not rescued: not being rescued does not mean insufficient faith."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第四个「像神子」的是谁？",
+        "en": "Who is the fourth 'like a son of the gods'?"
+      },
+      "answer": {
+        "zh": "尼布甲尼撒的话（25 节）按他的理解称为「神子」（或译「众神之子」），28 节他又说神「差遣使者」救了他们。许多解经者认为是天使，也有基督教传统认为是基督在旧约中的显现。经文没有进一步说明。",
+        "en": "Nebuchadnezzar's words (verse 25), in his own idiom, call him 'a son of the gods', and verse 28 says God 'sent his angel'. Many interpreters see an angel; some Christian traditions see a pre-incarnate appearance of Christ. The text says no more."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        28
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "这是在教人对抗政府吗？",
+        "en": "Does this teach resisting government?"
+      },
+      "answer": {
+        "zh": "不是一概而论。三人在其他事上顺服（如 2:49 他们在巴比伦省供职），只在被命令敬拜偶像一事上拒绝。这是对「国家命令违背敬拜神」的有限度的不服从，并非对一切权威的反抗。读者应根据具体情境，用智慧与祷告判断，而不是简单套用。",
+        "en": "Not across the board. The three served in Babylon's administration (2:49) and refused only the order to worship an idol. It is limited disobedience when a state order contradicts worshiping God, not rebellion against all authority. Readers should judge by wisdom and prayer in specific situations, not apply it simplistically."
+      },
+      "relatedVerses": [
+        12,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "19–22 节抬人的士兵被烧死怎么看？",
+        "en": "How should the soldiers killed while carrying them (vv. 19–22) be viewed?"
+      },
+      "answer": {
+        "zh": "这些士兵是执行王命的人，因窑火太热而死。叙事没有评论他们，只说明王的命令何等紧急与暴烈。读者可以注意：专制命令不仅伤害被指控者，也伤害执行者。",
+        "en": "The soldiers who carried them died from the furnace's heat while obeying the king. The narrative offers no comment, only showing how urgent and violent the command was. Tyrannical orders harm not only the accused but also those who carry them out."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么金像要「各方、各国、各族」都敬拜？",
+        "en": "Why must 'peoples, nations and languages' all worship the image?"
+      },
+      "answer": {
+        "zh": "4–7 节描写帝国对统一的崇拜的要求：用乐声与威胁使所有人一致。这是政治与宗教合一的象征。对今天的读者，这提醒我们：任何要求绝对效忠、不容异议的权力，都值得警惕。",
+        "en": "Verses 4–7 show the empire demanding unified worship with music and threat, a union of politics and religion. For us it warns against any power demanding absolute loyalty and no dissent."
+      },
+      "relatedVerses": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "金像与禁令",
+        "en": "The Image and the Decree"
+      },
+      "note": {
+        "zh": "听见乐声就要敬拜，否则被扔进窑中。",
+        "en": "Bow at the sound of music or be thrown in the furnace."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "被控告",
+        "en": "Accused"
+      },
+      "note": {
+        "zh": "迦勒底人控告三人不敬拜，王质问「有何神能救你们」。",
+        "en": "Chaldeans accuse them; the king asks 'what god can rescue you?'"
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "即或不然",
+        "en": "But Even If Not"
+      },
+      "note": {
+        "zh": "信心不是要求结果，而是忠诚到底。",
+        "en": "Faith is not demanding outcomes but faithful loyalty to the end."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "title": {
+        "zh": "火中的第四人",
+        "en": "The Fourth in the Fire"
+      },
+      "note": {
+        "zh": "四个人在火中游行，三人毫无损伤。",
+        "en": "Four walk in the fire and the three are unharmed."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "金像",
+      "note": {
+        "zh": "高六十肘、宽六肘，比例特别。",
+        "en": "Sixty cubits high, six wide, an unusual proportion."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "俯伏敬拜",
+      "note": {
+        "zh": "对帝国与其神的服从行为。",
+        "en": "An act of submission to empire and its gods."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "能",
+      "note": {
+        "zh": "三人确信神有能力，但不强求。",
+        "en": "They are sure of God's power without insisting."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "神子",
+      "note": {
+        "zh": "尼布甲尼撒按自己的词汇的称呼。",
+        "en": "Nebuchadnezzar's phrase in his own vocabulary."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "至高神",
+      "note": {
+        "zh": "外邦王也用这称呼。",
+        "en": "A title even the foreign king uses."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你的「即或不然」是什么？在你深信神能做的事之外，你是否也预备好了在祂不照你期待行事时依然忠心？",
+    "en": "What is your 'even if not'? Beyond what you believe God can do, are you ready to remain faithful when he does not act as you hope?"
+  }
+}

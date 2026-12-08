@@ -1,0 +1,285 @@
+{
+  "bookId": "daniel",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "但以理书 第 2 章：大像之梦",
+    "en": "Daniel 2: The Dream of the Great Statue"
+  },
+  "subtitle": {
+    "zh": "神的名是应当称颂的！从亘古直到永远，因为智慧能力都属乎他。",
+    "en": "Blessed be the name of God forever and ever, for wisdom and power belong to Him."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "尼布甲尼撒做梦心烦，要术士说出梦和讲解，否则凌迟，众人无能，王下令灭绝哲士，包括但以理（1–13）。但以理求宽限，与同伴祈求，奥秘夜间显明，他称颂神（14–23）。大像金头、银胸、铜腹、铁腿、半铁半泥的脚，被非人手凿出的石头打碎，石头变成大山（24–35）。讲解：金头是王，其后有三国，神要另立永不败坏的国。王俯伏，高抬但以理（36–49）。",
+    "en": "Nebuchadnezzar has a troubling dream and summons magicians to tell the dream and its meaning or be torn limb from limb (1–9). They say no one can, the king rages and orders all wise men killed, Daniel included (10–13). Daniel asks for time, prays with friends, and the mystery is revealed at night; he blesses God (14–23). He tells the king the secret is from the God of heaven, not his own wisdom (24–30). The dream: a statue with gold head, silver chest and arms, bronze belly and thighs, iron legs, feet part iron part clay; a stone cut without hands strikes it and becomes a mountain filling the earth (31–35). Interpretation: the head of gold is Nebuchadnezzar, three kingdoms follow, then God sets up a kingdom that will never be destroyed (36–45). The king falls before Daniel, calls his God God of gods, and promotes him (46–49)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "四个国度指什么？",
+        "en": "What are the four kingdoms?"
+      },
+      "answer": {
+        "zh": "传统解释是：金头巴比伦，银为玛代波斯，铜为希腊，铁为罗马（凭记忆，需核对）。另一种学术看法是：金头巴比伦，银为玛代，铜为波斯，铁为希腊。两种解释都有支持者，经文本身只明确说金头是尼布甲尼撒（38 节）。读者可以保持开放。",
+        "en": "Tradition reads gold as Babylon, silver Medo-Persia, bronze Greece, iron Rome (from memory; to be checked). Another scholarly view: Babylon, Media, Persia, Greece. Both have defenders; the text only names the gold head as Nebuchadnezzar (verse 38). Stay open."
+      },
+      "relatedVerses": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「非人手凿出来的石头」是什么？",
+        "en": "What is the 'stone cut without hands'?"
+      },
+      "answer": {
+        "zh": "44–45 节解释：这是天上的神另立的国，永不败坏，也不归别国的人，要打碎灭绝一切国，存到永远。「非人手」表示它来自神而不是人的政治力量。许多基督教传统把它与基督的国联系起来，犹太传统则有不同的弥赛亚解释。",
+        "en": "Verses 44–45 explain it as a kingdom God sets up, never destroyed nor left to others, crushing all kingdoms and enduring forever. 'Not by human hands' means it comes from God, not human political power. Many Christian traditions link it to Christ's kingdom; Jewish traditions offer other messianic readings."
+      },
+      "relatedVerses": [
+        34,
+        35,
+        44,
+        45
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "王为什么要术士说出梦？",
+        "en": "Why does the king demand the dream be told?"
+      },
+      "answer": {
+        "zh": "王说「梦我已经忘了」（5 节），要术士先说出梦，才能证明讲解可信（9 节）。这是对术士的试探，也暴露了他们的局限：他们只能讲解，不能启示（10–11 节）。这样的安排使神的作为更加显明。",
+        "en": "The king says 'the dream is gone from me' (verse 5) and demands the dream first as proof the interpretation is trustworthy (verse 9), a test exposing their limits: they can interpret, not reveal (verses 10–11). It makes God's work stand out."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "王下令杀所有哲士是正当的吗？",
+        "en": "Is the king's order to kill all the wise men justified?"
+      },
+      "answer": {
+        "zh": "不是。经文叙述的是暴君的怒气，而不是赞同。12–13 节的屠杀令威胁了无辜的人，包括但以理与同伴。但以理用「婉言」回应（14 节），为他们争取时间，并先祷告。读者不应从这个情节中为任何暴力的惩罚辩护。",
+        "en": "No. The text narrates a tyrant's rage, not approval. The decree of verses 12–13 threatens innocents including Daniel and friends. Daniel answers with tact (verse 14), gains time and prays first. It must not be used to justify violent punishment."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        24
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "但以理为什么说「并非因我的智慧」？",
+        "en": "Why does Daniel say 'not because of wisdom I have'?"
+      },
+      "answer": {
+        "zh": "30 节：奥秘显明给他，「并非因我的智慧胜过一切活人」。这是谦卑的典范：成就来自神的赐予（20–23 节）。他不借此抬高自己，而把荣耀归给那位「改变时候、日期，废王，立王」的神（21 节）。",
+        "en": "Verse 30: the mystery is revealed 'not because I have greater wisdom than any living'. A model of humility: achievement comes from God (verses 20–23). He does not exalt himself but gives glory to the God who 'changes times and seasons, removes and sets up kings' (verse 21)."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        23,
+        30
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "无人能解的梦",
+        "en": "A Dream No One Could Interpret"
+      },
+      "note": {
+        "zh": "王忘了梦，术士无法说出，王大怒。",
+        "en": "The king forgets the dream, magicians cannot tell it, the king rages."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "夜间的显明与赞美",
+        "en": "Night Revelation and Praise"
+      },
+      "note": {
+        "zh": "同伴祈求，奥秘显明，但以理称颂智慧能力属神。",
+        "en": "Friends pray, the mystery is revealed, Daniel praises God for wisdom and power."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "title": {
+        "zh": "大像与石头",
+        "en": "The Statue and the Stone"
+      },
+      "note": {
+        "zh": "金银铜铁泥的大像被非人手凿出的石头打碎。",
+        "en": "A statue of gold, silver, bronze, iron and clay is smashed by a stone cut without hands."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "title": {
+        "zh": "讲解与永远的国",
+        "en": "Interpretation and the Everlasting Kingdom"
+      },
+      "note": {
+        "zh": "四个国度之后，神要另立永不败坏的国。",
+        "en": "After four kingdoms God sets up one that never ends."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "亚兰的言语",
+      "note": {
+        "zh": "从这里到 7 章结束，原文用亚兰语书写。",
+        "en": "From here to the end of chapter 7 the original is Aramaic."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "天上的神",
+      "note": {
+        "zh": "亚兰语书写的但以理书常用的称呼。",
+        "en": "A frequent title in Daniel's Aramaic section."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "改变时候",
+      "note": {
+        "zh": "神掌管历史的节奏。",
+        "en": "God governs history's rhythm."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "非人手",
+      "note": {
+        "zh": "来自神而非人的力量。",
+        "en": "From God, not human power."
+      }
+    },
+    {
+      "verse": 44,
+      "word": "永不败坏",
+      "note": {
+        "zh": "与 7:14 对读。",
+        "en": "Read with 7:14."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当局势超出你的掌控，先与信任的人一起祷告，再开口。但以理没有一个人扛起一切：他让同伴一起祈求。",
+    "en": "When circumstances exceed your control, pray first with trusted people, then speak. Daniel did not carry all himself: he had friends pray with him."
+  }
+}
