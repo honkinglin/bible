@@ -1,0 +1,247 @@
+{
+  "bookId": "nehemiah",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "尼希米记 第 7 章：守城与家谱",
+    "en": "Nehemiah 7: Guarding the City and the Registry"
+  },
+  "subtitle": {
+    "zh": "哈拿尼雅是忠信的，又敬畏神过于众人",
+    "en": "he was a faithful man who feared God more than most."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "城墙修完，尼希米安了门扇，派定守门的、歌唱的和利未人（1）。他派哈拿尼和哈拿尼雅管理耶路撒冷，因哈拿尼雅忠信又敬畏神过于众人，并吩咐太阳上升后才开城门（2–3）。城里地广人稀，房屋未建（4）。神感动尼希米招聚众人照家谱计算，他找到第一次上来之人的家谱（5）。接下来（6–72）是归回者名册，与以斯拉记 2 章大体平行，包括族长、祭司、利未人、歌唱的、守门的、尼提宁，以及找不到家谱的人。会众共四万二千三百六十名（66）。族长们为工程捐助（70–72）。以色列人各住各城（73）。",
+    "en": "With the wall done Nehemiah sets the doors and appoints gatekeepers, singers and Levites (1). He puts his brother Hanani and Hananiah the fortress commander in charge, since Hananiah was faithful and feared God more than most, and orders the gates opened only after sunrise (2–3). The city is large and sparsely populated with no houses built (4). God puts it in Nehemiah's heart to gather the people to register by genealogy, and he finds the register of the first returnees (5). Verses 6–72 give the list, largely parallel to Ezra 2, with families, priests, Levites, singers, gatekeepers, temple servants, and those unable to prove ancestry. The assembly totals 42,360 (66). Family heads contribute to the work (70–72). The Israelites settle in their towns (73)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么选哈拿尼雅管理？",
+        "en": "Why choose Hananiah to govern?"
+      },
+      "answer": {
+        "zh": "2 节理由有两个：他「忠信」，又「敬畏神过于众人」。这是选用人的标准：品格先于能力或关系。尼希米还任命自己的弟兄哈拿尼，也许是因为信任，但经文强调的是哈拿尼雅的品质。",
+        "en": "Verse 2 gives two reasons: he was faithful and feared God more than most. It is a standard for appointing leaders: character before skill or connection. Nehemiah also appoints his brother Hanani, perhaps from trust, but the text stresses Hananiah's quality."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么城门要晚开？",
+        "en": "Why open the gates late?"
+      },
+      "answer": {
+        "zh": "3 节规定太阳上升后才开城门，天黑前关门上闩，居民按班次守望。这是对城市安全的务实安排：在敌人仍有威胁时，防备不能松懈。城墙虽然建好，守护仍要有人持续负责。",
+        "en": "Verse 3 sets that the gates open only after the sun is up, are shut and barred before dark, and residents keep watch by turn. It is a practical safety arrangement: while enemies remain a threat, guarding cannot slacken. A finished wall still needs people responsible for guarding it."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么又列一遍名册？",
+        "en": "Why list the register again?"
+      },
+      "answer": {
+        "zh": "6–72 节与以斯拉记 2 章几乎相同，但有一些数字和名字的差异（凭记忆，需核对）。这里的作用是：城墙修完，下一步是让人口充实城内，要先知道谁是第一批归回者。这份名册为 11 章的抽签迁居打下基础。",
+        "en": "Verses 6–72 nearly match Ezra 2 with some differences in numbers and names (from memory; to be checked). Its function here: with the wall done, the next step is filling the city with people, requiring knowledge of the first returnees. The register prepares for the lot-drawing resettlement in chapter 11."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        66,
+        67
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「神感动」是什么意思？",
+        "en": "What does 'God put it in my heart' mean?"
+      },
+      "answer": {
+        "zh": "5 节尼希米说「我的神感动我心」。这个说法与 2:12 相似：计划是在他心里生出的，他把它理解为神的引导。读者可以注意：他的领导中，思考与祷告、规划与信靠并不对立。",
+        "en": "In verse 5 Nehemiah says my God put it into my heart, similar to 2:12: the plan arose in his heart and he understood it as God's guidance. Readers may note that in his leadership, thought and prayer, planning and trust are not opposed."
+      },
+      "relatedVerses": [
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "族长的捐助说明什么？",
+        "en": "What do the family heads' gifts show?"
+      },
+      "answer": {
+        "zh": "70–72 节省长（尼希米）、族长和百姓捐助金子、碗、祭司礼服和银子。尼希米自己也是捐助者之一。群体的工程由群体的奉献完成，领袖带头。",
+        "en": "In verses 70–72 the governor (Nehemiah), family heads and people give gold, bowls, priestly garments and silver. Nehemiah himself is among the givers. A communal project is completed by communal giving, with leaders first."
+      },
+      "relatedVerses": [
+        70,
+        71,
+        72,
+        73
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "安门扇，派人",
+        "en": "Doors Set, Officers Appointed"
+      },
+      "note": {
+        "zh": "守护的开始。",
+        "en": "The start of guarding."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "忠信，敬畏神",
+        "en": "Faithful, Feared God"
+      },
+      "note": {
+        "zh": "用人的标准。",
+        "en": "The standard for appointments."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "城大人少",
+        "en": "A Large City, Few People"
+      },
+      "note": {
+        "zh": "下一步是充实城内。",
+        "en": "The next step is filling it."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "照家谱计算",
+        "en": "Registering by Genealogy"
+      },
+      "note": {
+        "zh": "找到第一批归回者的名册。",
+        "en": "Finding the first returnees' register."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "守门的",
+      "note": {
+        "zh": "原文 sho'arim。",
+        "en": "Hebrew sho'arim."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "忠信",
+      "note": {
+        "zh": "原文 ne'eman。",
+        "en": "Hebrew ne'eman."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "上闩",
+      "note": {
+        "zh": "原文 'achaz。",
+        "en": "Hebrew 'achaz."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "家谱",
+      "note": {
+        "zh": "原文 hityachas。",
+        "en": "Hebrew hityachas."
+      }
+    },
+    {
+      "verse": 66,
+      "word": "四万二千三百六十",
+      "note": {
+        "zh": "与以斯拉记 2:64 相同。",
+        "en": "Same as Ezra 2:64."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一个城需要的不只是墙，还有可靠的人。品格是第一个被问的问题。",
+    "en": "A city needs more than walls: it needs reliable people. Character is the first question asked."
+  }
+}

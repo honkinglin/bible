@@ -1,0 +1,256 @@
+{
+  "bookId": "nehemiah",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "尼希米记 第 3 章：修筑城墙的人",
+    "en": "Nehemiah 3: The Builders of the Wall"
+  },
+  "subtitle": {
+    "zh": "从马门往上，众祭司各对自己的房屋修造。",
+    "en": "Above the Horse Gate, each of the priests made repairs in front of his own house."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章列出各城门和城墙段落的修造者。大祭司以利亚实和众祭司修羊门（1），各家族、各地人民、各行业的人依次修造各段（2–32）。有的修造自己房屋对面（10、23、28–30 节），有的多修一段（11、19–21 节）。提哥亚人修造了，但他们的贵胄不肯屈身做工（5）。名单从北面的羊门开始，绕城一周，回到羊门（1、32）。",
+    "en": "The chapter lists who repaired each gate and stretch of wall. The high priest Eliashib and the priests rebuild the Sheep Gate (1), and families, townspeople and tradesmen repair section after section (2–32). Some repair in front of their own houses (vv. 10, 23, 28–30), some take a second section (vv. 11, 19–21). The Tekoites repair, but their nobles will not stoop to the work (5). The list starts at the Sheep Gate in the north and circles the city back to it (1, 32)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么要列这么长的名单？",
+        "en": "Why such a long list?"
+      },
+      "answer": {
+        "zh": "这份名单显示重建是群体的工作：祭司、首领、金匠、香料商、妇女的父亲（12 节说「他和他的女儿们」）、各地的居民一起动手。每个人只修一小段，往往是自己房屋对面的一段。名单把无名的努力记入圣经。",
+        "en": "The list shows rebuilding as a group task: priests, officials, goldsmiths, perfumers, and a leader with his daughters (v. 12), and residents from various towns. Each repairs a small stretch, often opposite his own house. The list records otherwise unnamed effort in Scripture."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        12,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "提哥亚的贵胄为什么不做工？",
+        "en": "Why do the Tekoite nobles not work?"
+      },
+      "answer": {
+        "zh": "5 节说「他们的贵胄不用肩担他们主的工作」。字面是「不肯把颈项放进主的轭里」。这是整份名单中唯一的负面评价，并且与同一章 27 节提哥亚平民又多修了一段形成对比。这个对比显示：有地位的人不一定最愿意付出。",
+        "en": "Verse 5 says their nobles would not put their necks to the work of their lords, literally refusing the yoke. It is the only negative note in the list, contrasted with verse 27 where common Tekoites repair a second section. Status does not guarantee willingness to serve."
+      },
+      "relatedVerses": [
+        5,
+        27
+      ],
+      "tag": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "城门的名字有什么意义？",
+        "en": "What do the gate names signify?"
+      },
+      "answer": {
+        "zh": "羊门（1）、鱼门（3）、古门（6）、谷门（13）、粪厂门（14）、泉门（15）、水门（26）、马门（28）、东门（29）。这些名字反映城市的日常生活：牲畜、渔获、水源、垃圾。圣城的重建并不只是圣殿，也包括日常生活的入口。",
+        "en": "Sheep Gate (1), Fish Gate (3), Old Gate (6), Valley Gate (13), Dung Gate (14), Fountain Gate (15), Water Gate (26), Horse Gate (28), East Gate (29). The names reflect everyday city life: livestock, fish, water, refuse. Rebuilding the holy city involved not only the temple but daily-life entrances."
+      },
+      "relatedVerses": [
+        1,
+        3,
+        6,
+        13,
+        14,
+        15,
+        26,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "从羊门开始有什么意义？",
+        "en": "What is the significance of starting at the Sheep Gate?"
+      },
+      "answer": {
+        "zh": "1 节说大祭司和众祭司起来建立羊门，「分别为圣」。羊门靠近圣殿，是献祭用的羊进城的地方（凭记忆，需核对）。工程以敬拜的入口开始，也以它结束（32 节），表示整个工作被放在神面前。",
+        "en": "Verse 1 says the high priest and priests rebuild the Sheep Gate and consecrate it. It lay near the temple, where sacrificial sheep entered (from memory; to be checked). The work begins with an entrance for worship and ends there (v. 32), placing the whole work before God."
+      },
+      "relatedVerses": [
+        1,
+        32
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么修造自己房屋对面的一段？",
+        "en": "Why repair opposite one's own house?"
+      },
+      "answer": {
+        "zh": "10、23、28–30 节说各人修造「对着自己房屋」的一段。这是一种务实的分工：每个人保护离自己最近的地方。同时也是一种责任感：看到的缺口，就从自己负责的地方开始。",
+        "en": "Verses 10, 23 and 28–30 say people repair opposite their own houses. It is a practical division: each protects what is nearest. It is also a sense of responsibility: start with the gap you can see from where you live."
+      },
+      "relatedVerses": [
+        10,
+        23,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "以祭司开始",
+        "en": "Starting with the Priests"
+      },
+      "note": {
+        "zh": "羊门分别为圣。",
+        "en": "The Sheep Gate consecrated."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "不肯屈身的人",
+        "en": "Those Who Would Not Stoop"
+      },
+      "note": {
+        "zh": "贵胄与工作。",
+        "en": "The nobles and the work."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "他和他的女儿们",
+        "en": "He and His Daughters"
+      },
+      "note": {
+        "zh": "一家一起修造。",
+        "en": "A family builds together."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        28,
+        29,
+        30
+      ],
+      "title": {
+        "zh": "对着自己的房屋",
+        "en": "Opposite His Own House"
+      },
+      "note": {
+        "zh": "从身边开始。",
+        "en": "Starting from nearby."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "羊门",
+      "note": {
+        "zh": "靠近圣殿，北面。",
+        "en": "Near the temple, on the north."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "贵胄",
+      "note": {
+        "zh": "原文 adirim。",
+        "en": "Hebrew adirim."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "他和他的女儿们",
+      "note": {
+        "zh": "原文 hu uvenotav。",
+        "en": "Hebrew hu uvenotav."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "粪厂门",
+      "note": {
+        "zh": "耶路撒冷南面的门。",
+        "en": "A gate on the south."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "水门",
+      "note": {
+        "zh": "靠近基训泉。",
+        "en": "Near the Gihon spring."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "伟大的工程常由许多人各修一小段完成，每一段都要有人负责。",
+    "en": "Great projects are often finished by many people each repairing a small stretch, and every stretch needs someone responsible."
+  }
+}
