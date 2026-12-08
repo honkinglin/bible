@@ -1,0 +1,255 @@
+{
+  "bookId": "ecclesiastes",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "传道书 第 5 章：敬畏、财富与知足",
+    "en": "Ecclesiastes 5: Reverence, Wealth and Contentment"
+  },
+  "subtitle": {
+    "zh": "你在神面前不可冒失开口，也不可心急发言",
+    "en": "Do not be quick to speak, and do not be hasty in your heart to utter a word before God"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "你到神的殿要谨慎脚步，近前听，胜过愚昧人献祭（1）。你在神面前不可冒失开口，因神在天上，你在地下，所以你的言语要寡少（2）。言语多，就显出愚昧（3）。你向神许愿，偿还不可迟延；许愿不还，不如不许（4–5）。你若在一省之中见穷人受欺压，不要因此诧异；因有一位高过居高位的鉴察（8）。贪爱银子的，不因得银子知足（10）。劳碌的人睡得香甜；富足人的丰满却不容他睡觉（12）。财主积存资财反害自己（13）。他怎样从母胎赤身而来，也必照样赤身而去（15）。人在神赐他一生的日子吃喝享受，这乃是神的恩赐（18–19）。",
+    "en": "Guard your steps when you go to the house of God; to draw near and listen is better than the sacrifice of fools (1). Do not be quick to speak before God, for God is in heaven and you on earth; let your words be few (2). A fool's voice comes with many words (3). When you make a vow to God do not delay; it is better not to vow than to vow and not pay (4–5). If you see the oppression of the poor and denial of justice in a province, do not be amazed, for one higher than the high watches, and there are higher still (8). Whoever loves money never has enough (10). The sleep of a laborer is sweet; the abundance of the rich permits no sleep (12). Wealth hoarded to the harm of its owner (13). As he came from his mother's womb he will go again, naked (15). To eat, drink and enjoy the fruit of one's toil under the days God gives is a gift of God (18–19)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1–7 节对敬拜的教导是什么？",
+        "en": "What is the teaching on worship in vv. 1–7?"
+      },
+      "answer": {
+        "zh": "这是传道书里关于敬拜的一小段：到神面前要谨慎、多听少说、许愿要还。重点是对神的敬畏与诚实：不要说空话，不要随便承诺。读者可以看到，这是对「宗教形式」的提醒：重要的是心，而不是祭物或言语的多少。",
+        "en": "A short section on worship: approach God carefully, listen more than speak, pay vows. The focus is reverence and honesty: no empty words or casual promises. It reminds that form is not what matters: the heart is, not the quantity of sacrifices or words."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「许愿」为什么要谨慎？",
+        "en": "Why be careful with vows?"
+      },
+      "answer": {
+        "zh": "4–5 节许愿是对神的承诺，不履行比不许更糟。6 节警告不要在祭司面前说「是错许了」。这与申命记 23:21–23 的教导一致（凭记忆，需核对）。它提醒读者：在宗教生活中，话语是有分量的。",
+        "en": "Verses 4–5: a vow is a promise to God, and not paying is worse than not vowing. Verse 6 warns against telling the priest it was a mistake. It matches Deuteronomy 23:21–23 (from memory; to be checked). Words in religious life carry weight."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "8–9 节为何说「不要诧异」？",
+        "en": "Why 'do not be amazed' in vv. 8–9?"
+      },
+      "answer": {
+        "zh": "8 节说在一省之中见穷人受欺压，不要因此诧异，因为有一位高过居高位的鉴察。这既可读为对官僚体系层层剥削的描述，也可读为对神最终鉴察的盼望。它不是说欺压是正常的、应当接受，而是说：不要因为看到不公就失去对神的信心。",
+        "en": "Verse 8 says if you see oppression of the poor in a province, do not be amazed, for one higher than the high is watching. It can describe layered bureaucratic exploitation and also hope in God's final watching. It does not say oppression is normal and to be accepted but that seeing injustice should not erode trust in God."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "10–17 节对财富的观察是什么？",
+        "en": "What does vv. 10–17 observe about wealth?"
+      },
+      "answer": {
+        "zh": "贪爱银子的不会知足；货物增添，吃的人也增添；富足人睡不着；资财会因灾祸消灭；人赤身而来、赤身而去。这与提摩太前书 6:7 的类似话相呼应（凭记忆，需核对）。传道者说的不是金钱本身的错，而是对金钱的贪爱使人不得安息。",
+        "en": "Those who love money are never satisfied; as goods increase so do those who consume them; the rich cannot sleep; wealth perishes in misfortune; man comes naked and goes naked. It parallels 1 Timothy 6:7 (from memory; to be checked). The problem is not money itself but love of it, which robs rest."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "18–20 节的积极建议是什么？",
+        "en": "What is the positive counsel in vv. 18–20?"
+      },
+      "answer": {
+        "zh": "传道者再次回到：吃喝、享受劳碌的好处，是神的恩赐，是人的「分」。20 节说他「不多思念自己一生的年日」，因神使他心中喜乐。这不是逃避现实，而是在不能掌控的世界里，接受每天的恩赐。",
+        "en": "The Teacher returns to eating, drinking and enjoying the fruit of toil as God's gift, a person's 'portion'. Verse 20 says he does not dwell on the days of his life because God keeps him occupied with joy. It is not escape but receiving each day's gift in a world one cannot control."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "谨慎脚步，言语寡少",
+        "en": "Guard Your Steps, Few Words"
+      },
+      "note": {
+        "zh": "敬畏的态度。",
+        "en": "An attitude of reverence."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "许愿要还",
+        "en": "Pay Your Vows"
+      },
+      "note": {
+        "zh": "话语的分量。",
+        "en": "The weight of words."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10
+      ],
+      "title": {
+        "zh": "贪爱银子的不知足",
+        "en": "The Lover of Money Is Never Satisfied"
+      },
+      "note": {
+        "zh": "财富的陷阱。",
+        "en": "The trap of wealth."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19
+      ],
+      "title": {
+        "zh": "神赐的分",
+        "en": "The Portion God Gives"
+      },
+      "note": {
+        "zh": "恩赐的喜乐。",
+        "en": "Joy as gift."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "谨慎脚步",
+      "note": {
+        "zh": "原文 shemor raglekha。",
+        "en": "Hebrew shemor raglekha."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "寡少",
+      "note": {
+        "zh": "原文 me'attim。",
+        "en": "Hebrew me'attim."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "许愿",
+      "note": {
+        "zh": "原文 neder。",
+        "en": "Hebrew neder."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "知足",
+      "note": {
+        "zh": "原文 sava。",
+        "en": "Hebrew sava."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "恩赐",
+      "note": {
+        "zh": "原文 mattat。",
+        "en": "Hebrew mattat."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在神面前少说多听，在财富面前学会知足，在日常里接受恩赐。",
+    "en": "Say less and listen more before God, learn contentment before wealth, and receive the gift in the everyday."
+  }
+}

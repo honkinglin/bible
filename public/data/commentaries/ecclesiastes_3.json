@@ -1,0 +1,251 @@
+{
+  "bookId": "ecclesiastes",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "传道书 第 3 章：凡事都有定期",
+    "en": "Ecclesiastes 3: A Time for Everything"
+  },
+  "subtitle": {
+    "zh": "神造万物，各按其时成为美好，又将永生安置在世人心里",
+    "en": "He has made everything beautiful in its time. He has also set eternity in the hearts of men"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "凡事都有定期，天下万务都有定时（1）。生有时，死有时；栽种有时，拔出有时；杀戮有时，医治有时；哭有时，笑有时；静默有时，言语有时；喜爱有时，恨恶有时；争战有时，和好有时（2–8）。做事的人在他的劳碌上有什么益处呢？（9）。神造万物，各按其时成为美好，又将永生安置在世人心里，然而神从始至终的作为，人不能参透（11）。人莫强如终身喜乐行善，吃喝享福是神的恩赐（12–13）。神一切所做的都必永存，是要人敬畏他（14）。在审判之处有奸恶，神必审判义人和恶人（16–17）。人与兽遭遇一样，气息都是一样，谁知道人的灵是往上升（18–21）。",
+    "en": "There is a time for everything and a season for every activity under heaven (1). A time to be born and to die, to plant and uproot, to kill and heal, to weep and laugh, to be silent and speak, to love and hate, a time for war and a time for peace (2–8). What gain has the worker from his toil (9)? He has made everything beautiful in its time; he has set eternity in the human heart, yet no one can fathom what God has done from beginning to end (11). Nothing is better than to be joyful and do good while alive; eating and drinking is God's gift (12–13). Whatever God does endures forever, so that people fear him (14). In the place of justice there is wickedness; God will judge the righteous and the wicked (16–17). Humans and animals share the same fate, one breath; who knows whether the spirit of man goes upward (18–21)?"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「凡事都有定期」是什么意思？",
+        "en": "What does 'a time for everything' mean?"
+      },
+      "answer": {
+        "zh": "2–8 节列出十四对相反的事：生死、栽拔、杀医、哭笑、拆建、静言、爱恨、战和。这些对应不是说每件事都「应该」发生，而是说人生有各种季节，每一种都有它的时间。这首诗既安慰人（痛苦也有时），也提醒人（欢乐也会过去）。读者宜注意：「杀戮有时」「争战有时」是对现实的描述，不是对暴力的认可。",
+        "en": "Verses 2–8 list fourteen pairs of opposites: birth/death, planting/uprooting, killing/healing, weeping/laughing, tearing/mending, silence/speech, love/hate, war/peace. They do not say every thing 'should' happen but that life has seasons, each with its time. It both comforts (pain has its time) and warns (joy passes). 'A time to kill' and 'a time for war' describe reality, not endorse violence."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「永生安置在世人心里」是什么意思？",
+        "en": "What does 'eternity in the human heart' mean?"
+      },
+      "answer": {
+        "zh": "11 节「永生」原文 olam，意思是「永远」「久远」，也可译为「永恒的意识」「对时间的整体感」（凭记忆，需核对）。大意是：人天然渴望超越眼前的时间，想知道整体，却又无法参透神的作为。这个张力是传道书的核心：渴望永恒，却受限于时间。",
+        "en": "'Eternity' in verse 11 is Hebrew olam, 'forever', 'long duration', also translated 'a sense of time as a whole' (from memory; to be checked). People naturally long to go beyond the present and know the whole, yet cannot fathom God's work. The tension is central: longing for eternity but bound by time."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "18–21 节人与兽相同吗？",
+        "en": "Are humans and animals the same in vv. 18–21?"
+      },
+      "answer": {
+        "zh": "19–20 节传道者观察到，人和兽都死、气息一样、都归于尘土。21 节问：「谁知道人的灵是往上升，兽的魂是下入地呢？」这是对「死后」的问句，而不是否定。后来 12:7 说灵归于赐灵的神。读者宜注意：这里是一个「日光之下」的观察，不是教义陈述。",
+        "en": "Verses 19–20 observe that human and beast both die, share one breath, return to dust. Verse 21 asks who knows whether man's spirit goes upward and the beast's down. It is a question about the afterlife, not a denial. Later 12:7 says the spirit returns to God who gave it. This is an 'under the sun' observation, not a doctrinal statement."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "16–17 节怎么看审判？",
+        "en": "How to view justice in vv. 16–17?"
+      },
+      "answer": {
+        "zh": "16 节传道者看到审判之处也有奸恶，17 节他信神必审判义人和恶人。这是对世界不公的诚实观察，与对神终必审判的信心并存。这与约伯记的主题相近：现实中看不到公义，但不放弃对神公义的信靠。",
+        "en": "In verse 16 the Teacher sees wickedness even in the place of justice, and in verse 17 trusts God will judge righteous and wicked. It is an honest observation of injustice alongside confidence that God will judge, close to Job's theme: justice not seen yet trust in God's justice not abandoned."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "12–14 节的态度是什么？",
+        "en": "What attitude is in vv. 12–14?"
+      },
+      "answer": {
+        "zh": "传道者的建议是：喜乐、行善、吃喝享福，承认这是神的恩赐，并敬畏神。他没有给出人生的完整解释，但给出一种生活的方式：在有限中接受礼物，在神面前谦卑。",
+        "en": "The Teacher's advice: rejoice, do good, eat and drink as God's gift, and fear God. He gives no complete explanation of life but a way to live: receiving gifts within limits and humility before God."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "凡事都有定期",
+        "en": "A Time for Everything"
+      },
+      "note": {
+        "zh": "全章的主题。",
+        "en": "The chapter's theme."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "生死、哭笑",
+        "en": "Birth and Death, Weeping and Laughing"
+      },
+      "note": {
+        "zh": "人生的季节。",
+        "en": "Seasons of life."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "各按其时成为美好",
+        "en": "Beautiful in Its Time"
+      },
+      "note": {
+        "zh": "永恒的意识。",
+        "en": "A sense of eternity."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "人与兽",
+        "en": "Humans and Animals"
+      },
+      "note": {
+        "zh": "日光之下的观察。",
+        "en": "An observation under the sun."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "定期",
+      "note": {
+        "zh": "原文 zeman。",
+        "en": "Hebrew zeman."
+      }
+    },
+    {
+      "verse": 1,
+      "word": "定时",
+      "note": {
+        "zh": "原文 et。",
+        "en": "Hebrew et."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "永生",
+      "note": {
+        "zh": "原文 olam。",
+        "en": "Hebrew olam."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "敬畏",
+      "note": {
+        "zh": "原文 yare。",
+        "en": "Hebrew yare."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "气息",
+      "note": {
+        "zh": "原文 ruach。",
+        "en": "Hebrew ruach."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "不必急着让每个季节都变成喜乐。认识「现在是什么时候」，也是智慧。",
+    "en": "No need to rush every season into joy. Knowing what time it is is also wisdom."
+  }
+}

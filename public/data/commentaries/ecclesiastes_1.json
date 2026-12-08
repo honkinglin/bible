@@ -1,0 +1,248 @@
+{
+  "bookId": "ecclesiastes",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "传道书 第 1 章：虚空的虚空",
+    "en": "Ecclesiastes 1: Futility of Futilities"
+  },
+  "subtitle": {
+    "zh": "已有的事后必再有；已行的事后必再行。日光之下并无新事",
+    "en": "What has been will be again, and what has been done will be done again; there is nothing new under the sun"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "传道者自称是在耶路撒冷作王、大卫的儿子（1）。他开宗明义：虚空的虚空，凡事都是虚空（2）。人一切的劳碌有什么益处？一代过去，一代又来，地却永远长存（3–4）。日头出来落下，风往南刮又向北转，江河都往海里流，海却不满（5–7）。已有的事后必再有，日光之下并无新事（9）。他专心用智慧查究天下所做的一切事，乃知神叫世人所经练的是极重的劳苦，都是捕风（13–14）。弯曲的不能变直，缺少的不能足数（15）。他得了大智慧，却知道这也是捕风；多有智慧就多有愁烦，加增知识就加增忧伤（16–18）。",
+    "en": "The Teacher, son of David, king in Jerusalem, speaks (1). Futility of futilities, everything is futile (2). What does man gain from all his labor under the sun? One generation goes and another comes, but the earth remains (3–4). The sun rises and sets, the wind turns, all streams run to the sea yet the sea is never full (5–7). What has been will be again; there is nothing new under the sun (9). He applied his mind to seek and explore by wisdom all that is done under heaven, a grievous task God has given, all a pursuit of the wind (13–14). What is crooked cannot be straightened; what is lacking cannot be counted (15). He gained great wisdom yet found this too a chasing of the wind; with much wisdom comes much sorrow, and increasing knowledge increases grief (16–18)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「虚空」是什么意思？",
+        "en": "What does 'vanity/futility' mean?"
+      },
+      "answer": {
+        "zh": "「虚空」原文 hevel，本义是「气息」「水汽」，指短暂、转瞬即逝、抓不住。它不一定等于「毫无价值」，更像是在说：人生的许多事像呼出的一口气，难以把握。传道书用这个词来描述日光之下一切无法持久、无法掌控的事物。读者宜把它理解为对人生局限性的诚实观察，而不是虚无主义的宣告。",
+        "en": "'Futility' is Hebrew hevel, literally 'breath' or 'vapor': brief, fleeting, ungraspable. It need not mean 'worthless' but that many things in life are like a breath, hard to grasp. Ecclesiastes uses it for all under the sun that does not last or cannot be mastered. Read it as an honest observation of life's limits, not as a nihilist proclamation."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「传道者」是谁？",
+        "en": "Who is 'the Teacher'?"
+      },
+      "answer": {
+        "zh": "1 节「传道者」原文 Qohelet，意为「召集会众的人」或「教导者」。他自称是大卫的儿子、耶路撒冷的王，传统上认为是所罗门。但全书并没有直接提到所罗门的名字，一些学者认为这是文学上的「所罗门式的人物」，书的成书时间也有讨论（凭记忆，需核对）。读者可以接受传统，也可以注意到这个问题。",
+        "en": "'The Teacher' is Hebrew Qohelet, meaning 'one who assembles' or 'teacher'. He calls himself a son of David, king in Jerusalem, traditionally Solomon. The book never names Solomon, and some scholars see a literary 'Solomonic figure' and discuss the date of writing (from memory; to be checked). Readers may accept tradition while noting the question."
+      },
+      "relatedVerses": [
+        1,
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「日光之下」是什么意思？",
+        "en": "What does 'under the sun' mean?"
+      },
+      "answer": {
+        "zh": "「日光之下」是传道书的标志性用语，指人在今生、在地上所能观察到的世界。传道者的观察多限于这个范围：看不到神的全部计划，也看不到死后。这是理解全书的钥匙：他不是说一切都无意义，而是说「仅凭日光之下所见」，人无法找到最终的意义。",
+        "en": "'Under the sun' is a signature phrase of the book, meaning life on earth as observable. The Teacher's observations stay within this range: he cannot see God's whole plan or beyond death. It is a key to the book: he is not saying all is meaningless but that 'from what is seen under the sun' humans cannot find ultimate meaning."
+      },
+      "relatedVerses": [
+        3,
+        9,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "4–11 节的自然循环说明什么？",
+        "en": "What do the natural cycles in vv. 4–11 show?"
+      },
+      "answer": {
+        "zh": "一代又一代、日出日落、风向、江河入海，这些循环说明一种「重复」：没有终点，没有积累的进步。传道者不是在否定自然的美，而是在指出：人的一生放在这样的循环中，显得短暂而渺小。这是他对人生意义的第一个追问。",
+        "en": "Generation after generation, sunrise and sunset, wind, rivers to the sea: these cycles show repetition: no end, no cumulative progress. The Teacher does not deny nature's beauty but notes that a human life within such cycles seems brief and small. It is his first probing of life's meaning."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「多有智慧就多有愁烦」是在贬低智慧吗？",
+        "en": "Does 'much wisdom, much sorrow' belittle wisdom?"
+      },
+      "answer": {
+        "zh": "18 节不是在反对智慧，而是在指出：知道得越多，越能看见世界的破碎与自己的有限，这会带来忧伤。全书后面传道者仍然说智慧胜过愚昧（2:13，凭记忆，需核对）。所以这句话是一个诚实的观察，而不是对学习的否定。",
+        "en": "Verse 18 does not oppose wisdom but notes that the more one knows, the more one sees the world's brokenness and one's own limits, bringing sorrow. Later the Teacher still says wisdom excels folly (2:13; from memory; to be checked). It is an honest observation, not a rejection of learning."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "虚空的虚空",
+        "en": "Futility of Futilities"
+      },
+      "note": {
+        "zh": "全书的主调。",
+        "en": "The book's keynote."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "有什么益处",
+        "en": "What Does Man Gain"
+      },
+      "note": {
+        "zh": "第一个追问。",
+        "en": "The first question."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "日光之下并无新事",
+        "en": "Nothing New Under the Sun"
+      },
+      "note": {
+        "zh": "重复与循环。",
+        "en": "Repetition and cycle."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18
+      ],
+      "title": {
+        "zh": "多有智慧就多有愁烦",
+        "en": "More Wisdom, More Sorrow"
+      },
+      "note": {
+        "zh": "诚实的观察。",
+        "en": "An honest observation."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "传道者",
+      "note": {
+        "zh": "原文 Qohelet。",
+        "en": "Hebrew Qohelet."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "虚空",
+      "note": {
+        "zh": "原文 hevel，「气息」。",
+        "en": "Hebrew hevel, 'breath'."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "益处",
+      "note": {
+        "zh": "原文 yitron。",
+        "en": "Hebrew yitron."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "捕风",
+      "note": {
+        "zh": "原文 re'ut ruach。",
+        "en": "Hebrew re'ut ruach."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "弯曲的",
+      "note": {
+        "zh": "形容无法修正的事。",
+        "en": "Describes what cannot be mended."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "承认人生的短暂与局限，不是悲观，而是智慧的开始。",
+    "en": "Admitting life's brevity and limits is not pessimism but the start of wisdom."
+  }
+}

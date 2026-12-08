@@ -1,0 +1,258 @@
+{
+  "bookId": "ecclesiastes",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "传道书 第 2 章：享乐与劳碌",
+    "en": "Ecclesiastes 2: Pleasure and Toil"
+  },
+  "subtitle": {
+    "zh": "人莫强如吃喝，且在劳碌中享福",
+    "en": "Nothing is better for a man than to eat and drink and enjoy his work"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "传道者说：我以喜乐试试你，谁知这也是虚空（1）。他以酒使肉体舒畅，却以智慧引导（3）。他动大工程：建房屋、种葡萄园、修园囿、挖水池，买仆婢，积蓄金银、歌唱的男女和许多妃嫔，日见昌盛，胜过以前在耶路撒冷的众人（4–9）。凡眼所求的，他没有不给；但后来察看，都是虚空，都是捕风，毫无益处（10–11）。他看出智慧胜过愚昧，如同光明胜过黑暗，但智慧人与愚昧人都必遇见同样的结局，都被忘记（13–16）。他因此恨恶劳碌，因所得的要留给不知是智慧是愚昧的后人（17–21）。人莫强如吃喝，且在劳碌中享福，这也是出于神的手（24）。",
+    "en": "The Teacher says: I will test you with pleasure; but this too is futile (1). He cheered his body with wine while his mind was guided by wisdom (3). He undertook great projects: houses, vineyards, gardens, pools; bought servants; gathered silver, gold, singers and many concubines; he became greater than all before him in Jerusalem (4–9). He denied himself nothing his eyes desired; yet on reflection all was futile, a chasing of the wind, with nothing gained (10–11). He saw wisdom excels folly as light excels darkness, yet one fate comes to both; both are forgotten (13–16). So he hated toil, for he must leave it to one who comes after, wise or foolish, who knows (17–21). There is nothing better than to eat and drink and enjoy one's work; this is from the hand of God (24)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "传道者的「试验」为什么一一失败？",
+        "en": "Why does each of the Teacher's 'experiments' fail?"
+      },
+      "answer": {
+        "zh": "他尝试享乐（1–3 节）、大工程（4–6 节）、财富（7–8 节）、智慧（12–16 节），结论都是「虚空，捕风」。这是一个系统的探索：如果任何人类追求能带来最终的满足，他都有条件找到。他的结论是：这些东西都是好的，但没有一样能成为终极的依靠。",
+        "en": "He tries pleasure (vv. 1–3), great projects (4–6), wealth (7–8), wisdom (12–16); each ends 'futile, chasing wind'. It is a systematic exploration: if any human pursuit could satisfy ultimately, he had the means to find it. His conclusion: these things are good, but none can be an ultimate foundation."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "8 节提到的妃嫔怎么看？",
+        "en": "How to view the concubines in v. 8?"
+      },
+      "answer": {
+        "zh": "8 节「许多的妃嫔」是传道者所拥有的享乐之一，与所罗门的后宫（列王纪上 11:3，凭记忆，需核对）相呼应。这是对古代君王特权的描述，并不是圣经对此的认可。读者可以看到：即使拥有一切，他仍觉得虚空，这使这段话成为对这种生活方式的反思，而不是示范。",
+        "en": "The 'many concubines' in verse 8 are among the Teacher's pleasures, echoing Solomon's harem (1 Kings 11:3; from memory; to be checked). It describes ancient royal privilege, not Scripture's endorsement. Even having everything he finds it futile, making the passage a reflection on this lifestyle rather than a model."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "智慧与愚昧的比较怎么看？",
+        "en": "How to view the comparison of wisdom and folly?"
+      },
+      "answer": {
+        "zh": "13–14 节传道者承认智慧胜过愚昧，如光明胜过黑暗。但 14–16 节指出：死亡对两者一视同仁，都被忘记。这不是否定智慧的价值，而是说智慧不能解决死亡的问题。这也预示了全书后面关于「敬畏神」的结论。",
+        "en": "Verses 13–14 affirm wisdom excels folly as light excels darkness. But verses 14–16 note death treats both alike and both are forgotten. It does not deny wisdom's value but says wisdom cannot solve death, anticipating the book's later conclusion about 'fearing God'."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「恨恶生命」是什么意思？",
+        "en": "What does 'I hated life' mean?"
+      },
+      "answer": {
+        "zh": "17、18、20 节传道者说「我恨恶生命」「恨恶一切的劳碌」，甚至「心便绝望」。这是对强烈失望的诚实表达，圣经里同样有约伯、耶利米这样的话。如果你有类似的感受，请不要独自承受，寻求信任的人与专业协助。",
+        "en": "In verses 17, 18 and 20 the Teacher says 'I hated life', 'hated all my toil', even 'my heart despaired'. It is honest expression of deep disappointment, as with Job and Jeremiah. If you feel similarly, do not carry it alone; seek trusted people and professional help."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "24–26 节的转折是什么？",
+        "en": "What is the turn in vv. 24–26?"
+      },
+      "answer": {
+        "zh": "24 节第一次出现一个积极的结论：吃喝、在劳碌中享福，这是出于神的手。这个主题会在全书中反复出现（3:12–13、5:18–19、9:7–9，凭记忆，需核对）。它不是对享乐主义的支持，而是承认日常的喜乐是神的恩赐。",
+        "en": "Verse 24 gives the first positive conclusion: eating, drinking and enjoying one's work is from God's hand. The theme recurs (3:12–13; 5:18–19; 9:7–9; from memory; to be checked). It is not hedonism but recognition that everyday joy is God's gift."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "以喜乐试试你",
+        "en": "Test Pleasure"
+      },
+      "note": {
+        "zh": "享乐的试验。",
+        "en": "The pleasure experiment."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "大工程与财宝",
+        "en": "Great Works and Treasure"
+      },
+      "note": {
+        "zh": "一切俱备。",
+        "en": "Having everything."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "同样的结局",
+        "en": "The Same Fate"
+      },
+      "note": {
+        "zh": "智慧不能免死。",
+        "en": "Wisdom cannot avoid death."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24
+      ],
+      "title": {
+        "zh": "神手中的喜乐",
+        "en": "Joy From God's Hand"
+      },
+      "note": {
+        "zh": "第一次的积极结论。",
+        "en": "The first positive conclusion."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "试试",
+      "note": {
+        "zh": "原文 nasah。",
+        "en": "Hebrew nasah."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "妃嫔",
+      "note": {
+        "zh": "原文 shiddah。",
+        "en": "Hebrew shiddah."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "分",
+      "note": {
+        "zh": "原文 cheleq。",
+        "en": "Hebrew cheleq."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "遇见",
+      "note": {
+        "zh": "原文 miqreh。",
+        "en": "Hebrew miqreh."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "享福",
+      "note": {
+        "zh": "原文 tov。",
+        "en": "Hebrew tov."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "日常的饮食与工作里的喜乐，是神的恩赐，不必等到完成一件大事才拥有。",
+    "en": "The joy in everyday food and work is God's gift; you need not wait for some great achievement to have it."
+  }
+}
