@@ -1,0 +1,277 @@
+{
+  "bookId": "acts",
+  "chapter": 14,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 14 章：路司得的误会",
+    "en": "Acts 14: Mistaken for Gods at Lystra"
+  },
+  "subtitle": {
+    "zh": "我们进入 神的国，必须经历许多艰难",
+    "en": "We must endure many hardships to enter the kingdom of God"
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "保罗和巴拿巴在以哥念传道，信的人很多，但有人煽动外邦人，众人分了党，要用石头打他们，二人逃走（1–7）。在路司得，保罗医好一个生来瘸腿的人，众人以为是神降临，称巴拿巴为宙斯，保罗为希耳米，祭司牵牛来献祭（8–13）。二人撕衣喊着说：我们也是人，要你们归向创造万物的永生神（14–18）。有犹太人从别处来挑唆，用石头打保罗，以为他死了（19）。他起来，次日往特庇去，回头坚固门徒，说必须经历许多艰难，选立长老，回安提阿述说神怎样为外邦人开了门（20–28）。",
+    "en": "At Iconium Paul and Barnabas preach and many believe, but opponents stir the Gentiles and a plot to stone them forms; they flee (1–7). At Lystra Paul heals a man lame from birth; the crowd calls Barnabas Zeus and Paul Hermes and the priest brings oxen to sacrifice (8–13). They tear their clothes: 'We are also men; turn to the living God who made all things' (14–18). Jews from elsewhere persuade the crowd, who stone Paul and drag him out for dead (19). He rises, goes to Derbe, then returns strengthening disciples, saying we must endure many hardships, appoints elders, and reports at Antioch how God opened the door to the Gentiles (20–28)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "路司得的人为什么把他们当作神？",
+        "en": "Why did Lystra take them for gods?"
+      },
+      "answer": {
+        "zh": "当地有宙斯与希耳米下凡的传说（凭记忆，需核对：与奥维德所述巴乌西斯和腓利门的故事相似），所以看见神迹就这样解释。使徒没有接受崇拜，而是撕衣阻止，并指向造物的神。",
+        "en": "A local tale of Zeus and Hermes visiting (from memory; to be checked: like Ovid's Baucis and Philemon) shaped how they read the sign. The apostles refuse worship, tear their clothes and point to the Creator."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "15–17 节对外邦人讲话有什么不同？",
+        "en": "How does the speech in vv. 15–17 differ for Gentiles?"
+      },
+      "answer": {
+        "zh": "他们没有引用旧约，而是从创造与日常的恩惠（雨、丰年、饮食）讲起。这是向没有圣经背景的人传讲的一种方式。保罗在雅典也类似（徒 17，凭记忆，需核对）。",
+        "en": "Without citing the Old Testament they start from creation and everyday gifts (rain, harvests, food), a way to speak to those without a biblical background; Paul does similarly at Athens (Acts 17; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "19 节保罗被打后的复原怎么看？",
+        "en": "How should Paul's recovery after the stoning (v. 19) be viewed?"
+      },
+      "answer": {
+        "zh": "路加只说门徒围着他，他就起来。有人认为是神迹，有人认为他只是昏迷。路加没有细说。读者不必在这里作定论，也不应把它当作苦难可以被忽视的理由。",
+        "en": "Luke says only that disciples gathered and he rose. Some call it a miracle, others he was only stunned; Luke does not detail. We need not decide and must not take it as a reason to ignore suffering."
+      },
+      "relatedVerses": [
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "22 节「必须经历许多艰难」是什么意思？",
+        "en": "What does 'must endure many hardships' (v. 22) mean?"
+      },
+      "answer": {
+        "zh": "这是对刚信主的人的实际提醒：跟随基督常伴随压力与反对。这并不意味着所有的苦难都是神所愿的，也不是要求人忍受虐待。若你正受到伤害，请寻求安全与帮助。",
+        "en": "A practical reminder to new believers that following Christ often brings pressure and opposition. It does not mean all suffering is God's wish nor ask anyone to endure abuse. If you are being harmed, seek safety and help."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "23 节选立长老有什么意义？",
+        "en": "What does appointing elders (v. 23) show?"
+      },
+      "answer": {
+        "zh": "他们没有只传福音就离开，而是回头坚固，并在各教会选立长老，祷告禁食交托主。这说明宣教包括长期的牧养与建立。",
+        "en": "They do not just preach and leave but return to strengthen and appoint elders, committing them to the Lord in prayer and fasting. Mission includes lasting care and building up."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "以哥念的分党",
+        "en": "Division at Iconium"
+      },
+      "note": {
+        "zh": "信的人很多，反对者也煽动，他们逃往别处。",
+        "en": "Many believe, opponents stir trouble; they flee."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "误当作神",
+        "en": "Mistaken for Gods"
+      },
+      "note": {
+        "zh": "保罗医好瘸子，众人要献祭，使徒阻止并指向创造主。",
+        "en": "After the healing the crowd wants to sacrifice; they refuse and point to the Creator."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19,
+        20
+      ],
+      "title": {
+        "zh": "被石头打",
+        "en": "Stoned"
+      },
+      "note": {
+        "zh": "保罗被打，起来仍往前去。",
+        "en": "Paul is stoned, rises and goes on."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "回头坚固",
+        "en": "Strengthening the Disciples"
+      },
+      "note": {
+        "zh": "选立长老，回安提阿述说神开了信道的门。",
+        "en": "Elders appointed; report to Antioch that God opened the door."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 11,
+      "word": "吕高尼的话",
+      "note": {
+        "zh": "当地的方言。",
+        "en": "The local dialect."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "宙斯",
+      "note": {
+        "zh": "希腊众神之首。",
+        "en": "Chief of the Greek gods."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "我们也是人",
+      "note": {
+        "zh": "使徒拒绝被崇拜。",
+        "en": "The apostles refuse worship."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "艰难",
+      "note": {
+        "zh": "压力与反对。",
+        "en": "Pressure and opposition."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "长老",
+      "note": {
+        "zh": "教会的领袖。",
+        "en": "Church leaders."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "当别人把荣耀给你，试试把它转给真正配得的。你今天可以向谁指出「这不是我的功劳」？",
+    "en": "When others give you glory, pass it on to whom it belongs. To whom could you say today, 'this was not my doing'?"
+  }
+}

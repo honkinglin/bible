@@ -1,0 +1,308 @@
+{
+  "bookId": "acts",
+  "chapter": 13,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 13 章：差派",
+    "en": "Acts 13: Sent Out"
+  },
+  "subtitle": {
+    "zh": "要为我分派巴拿巴和扫罗，去做我召他们所做的工",
+    "en": "Set apart for Me Barnabas and Saul for the work to which I have called them."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "安提阿教会中，众人禁食事奉时，圣灵说：要为我分派巴拿巴和扫罗，于是禁食祷告、按手差遣他们（1–3）。二人到塞浦路斯，遇见行法术的以吕马阻挡方伯，保罗说他要暂时瞎眼，方伯就信了（4–12）。约翰离开回耶路撒冷（13）。在彼西底的安提阿，保罗在会堂讲道，回顾以色列历史，讲耶稣复活，劝人信他得赦罪（14–41）。下安息日全城的人来聚集，犹太人嫉妒反驳，保罗说神的道先讲给你们，现在转向外邦人（42–48）。他们被赶出境，门徒仍满心喜乐（49–52）。",
+    "en": "At Antioch, as the believers worship and fast, the Spirit says to set apart Barnabas and Saul; they fast, pray, lay hands and send them off (1–3). In Cyprus the sorcerer Elymas opposes them; Paul says he will be blind for a time and the proconsul believes (4–12). John leaves for Jerusalem (13). At Pisidian Antioch Paul preaches in the synagogue, retells Israel's story and proclaims Jesus' resurrection and forgiveness (14–41). The next Sabbath much of the city gathers; some Jews are jealous and contradict; Paul says God's word was first to them but now they turn to the Gentiles (42–48). They are driven out, yet the disciples are full of joy (49–52)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "教会是怎样差派的？",
+        "en": "How did the church send them?"
+      },
+      "answer": {
+        "zh": "他们在禁食事奉中听见圣灵的话，随后以祷告、按手差派。这是教会宣教的开始：由圣灵发动，群体确认。差派者本身就是先知和教师，说明差遣不是一个人独断的。",
+        "en": "Amid worship and fasting they hear the Spirit, then send with prayer and laying on of hands: mission begins by the Spirit and is confirmed by the community. The senders are prophets and teachers; sending is not one person's decision."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "10–11 节对以吕马的话怎么读？",
+        "en": "How is Paul's word to Elymas (vv. 10–11) read?"
+      },
+      "answer": {
+        "zh": "这是对一个阻挠方伯听福音的人的严厉言辞，并有暂时失明的后果，目的是使方伯相信。这是一个特殊的记载，不是信徒可以随意诅咒他人或对异见者使用的模式。",
+        "en": "Severe words to a man blocking the proconsul from the gospel, with temporary blindness so that he believes: a special episode, not a pattern for believers to curse others or those who disagree."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "保罗的讲道与司提反的讲道有何相似？",
+        "en": "How does Paul's sermon resemble Stephen's?"
+      },
+      "answer": {
+        "zh": "两者都回顾以色列的历史，指向耶稣。保罗特别强调大卫的应许（22–23 节）与复活（30–37 节）。27 节说耶路撒冷的人因不认识基督而定他死罪，不应用于任何今日的犹太人或族群。",
+        "en": "Both retell Israel's history to point to Jesus; Paul stresses David's promise (vv. 22–23) and the resurrection (vv. 30–37). Verse 27 says Jerusalem's people condemned him through not knowing him; it must not be applied to any Jews or people today."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "46 节「转向外邦人」是否意味着放弃犹太人？",
+        "en": "Does 'turn to the Gentiles' (v. 46) mean abandoning the Jews?"
+      },
+      "answer": {
+        "zh": "保罗在这个城市这样说，但在下一个城市他仍先去会堂（14:1）。这是一个地方性的转向，不是对犹太人的最终弃绝。教会历史上曾误用此节，是错误的。",
+        "en": "Paul says this in this city, but in the next he again goes first to the synagogue (14:1): a local turn, not a final rejection of Jews. Church history has misused the verse wrongly."
+      },
+      "relatedVerses": [
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "48 节「预定得永生」怎么理解？",
+        "en": "How is 'appointed to eternal life' (v. 48) understood?"
+      },
+      "answer": {
+        "zh": "这节是神学传统中讨论预定的重要经文之一。有的读为神的拣选，有的读为「安排好、预备好」，有的强调他们是因着人的回应。读者可以并列了解，并保持谦卑。",
+        "en": "A key verse in discussions of predestination. Some read God's election, some 'were disposed or set', some stress human response. Readers may hold these side by side with humility."
+      },
+      "relatedVerses": [
+        46,
+        47,
+        48
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "圣灵的差派",
+        "en": "Sent by the Spirit"
+      },
+      "note": {
+        "zh": "禁食祷告，按手差遣巴拿巴和扫罗。",
+        "en": "Fasting, prayer and laying on of hands send Barnabas and Saul."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "塞浦路斯",
+        "en": "Cyprus"
+      },
+      "note": {
+        "zh": "以吕马阻挡，方伯信了。",
+        "en": "Elymas opposes; the proconsul believes."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "title": {
+        "zh": "彼西底安提阿的讲道",
+        "en": "Sermon at Pisidian Antioch"
+      },
+      "note": {
+        "zh": "回顾历史，宣告耶稣复活与赦罪。",
+        "en": "Retells history; proclaims the resurrection and forgiveness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "title": {
+        "zh": "转向外邦人",
+        "en": "Turning to the Gentiles"
+      },
+      "note": {
+        "zh": "遭拒绝后赶出境，门徒仍喜乐。",
+        "en": "Rejected and driven out, the disciples are still joyful."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "分派",
+      "note": {
+        "zh": "为一项工作分别出来。",
+        "en": "Separated for a task."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "保罗",
+      "note": {
+        "zh": "扫罗又名保罗，此后叙述改用此名。",
+        "en": "Saul, also called Paul; the narrative now uses this name."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "合我心意",
+      "note": {
+        "zh": "大卫的描述。",
+        "en": "A description of David."
+      }
+    },
+    {
+      "verse": 47,
+      "word": "外邦人的光",
+      "note": {
+        "zh": "引自以赛亚书 49:6（凭记忆，需核对）。",
+        "en": "Quoted from Isaiah 49:6 (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 48,
+      "word": "预定",
+      "note": {
+        "zh": "有不同的神学理解。",
+        "en": "Understood differently by theological traditions."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "被差派往往始于一次静默的事奉。今天你可以留出一小段安静的时间，只是听。",
+    "en": "Being sent often begins with a quiet time of worship. Today set aside a short quiet time just to listen."
+  }
+}

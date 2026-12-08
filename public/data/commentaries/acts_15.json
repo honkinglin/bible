@@ -1,0 +1,287 @@
+{
+  "bookId": "acts",
+  "chapter": 15,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 15 章：耶路撒冷会议",
+    "en": "Acts 15: The Jerusalem Council"
+  },
+  "subtitle": {
+    "zh": "我们得救乃是因主耶稣的恩，和他们一样",
+    "en": "we believe it is through the grace of the Lord Jesus that we are saved, just as they are."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "有人从犹太下来教训说，不受割礼不能得救，保罗、巴拿巴与他们争论，被派往耶路撒冷（1–5）。使徒和长老聚会，彼得说神借信洁净外邦人的心，得救乃是因主耶稣的恩（6–11）。巴拿巴、保罗述说神迹，雅各引用先知书，建议不要为难外邦人，只要禁戒偶像的污秽、奸淫、勒死的牲畜和血（12–21）。会议写信给安提阿的外邦弟兄，说不将别的重担放在你们身上（22–35）。后来保罗与巴拿巴为是否带马可同去起了争论，二人分开，各自出发（36–41）。",
+    "en": "Some from Judea teach that without circumcision one cannot be saved; Paul and Barnabas dispute and are sent to Jerusalem (1–5). Apostles and elders meet; Peter says God cleansed Gentile hearts by faith and we are saved by the Lord Jesus' grace (6–11). Barnabas and Paul recount signs; James cites the prophets and proposes not troubling Gentiles but asking them to abstain from idol pollution, sexual immorality, strangled meat and blood (12–21). A letter says no further burden is laid on them (22–35). Later Paul and Barnabas dispute over taking Mark and part ways (36–41)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "会议要解决什么问题？",
+        "en": "What did the council need to settle?"
+      },
+      "answer": {
+        "zh": "外邦人信主，是否必须先受割礼、遵守摩西律法。彼得、保罗、巴拿巴和雅各一起回顾神的作为，并以先知书为依据，结论是：得救是靠主耶稣的恩，不是靠成为犹太人。",
+        "en": "Whether Gentile believers must be circumcised and keep Moses' law. Peter, Paul, Barnabas and James recount what God did and cite the prophets, concluding that salvation is by the Lord Jesus' grace, not by becoming Jewish."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "20、29 节的几项禁戒是什么意思？",
+        "en": "What do the abstentions in vv. 20, 29 mean?"
+      },
+      "answer": {
+        "zh": "禁戒偶像的污秽、奸淫、勒死的牲畜和血。学者对这是礼仪性要求（便于犹太与外邦信徒同桌）还是伦理性要求有不同的理解。读者不必把它当作今天的饮食规定；关键是要为合一而互相体谅。",
+        "en": "Abstaining from idol pollution, sexual immorality, strangled meat and blood. Scholars differ on whether these are ritual (to allow shared tables) or ethical. It need not be a dietary rule today; the key is considerate unity."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "雅各为什么引用阿摩司书？",
+        "en": "Why does James cite Amos?"
+      },
+      "answer": {
+        "zh": "他引用阿摩司书 9 章（凭记忆，需核对），说神要重建大卫的帐幕，使外邦人也来寻求主。这显示外邦人的加入是先知早就说过的，而不是新计划。",
+        "en": "He cites Amos 9 (from memory; to be checked): God will rebuild David's tent so Gentiles seek the Lord, showing their inclusion was foretold rather than new."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "10 节的「轭」是什么？",
+        "en": "What is the 'yoke' of v. 10?"
+      },
+      "answer": {
+        "zh": "这指律法的负担，连犹太人自己也难以背负。这不是贬低律法本身，而是说得救不靠遵行律法。读者不应由此贬低犹太人或犹太教。",
+        "en": "The burden of the law, hard even for Jews to bear. It does not belittle the law itself but says salvation does not rest on observance. It must not be used to disparage Jews or Judaism."
+      },
+      "relatedVerses": [
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "36–41 节保罗与巴拿巴的分歧怎么看？",
+        "en": "How to see Paul and Barnabas's dispute (vv. 36–41)?"
+      },
+      "answer": {
+        "zh": "路加坦率地记载了两位事奉者的尖锐争论，结果是分成两队。后来马可与保罗和好了（凭记忆，需核对：歌罗西书 4:10；提摩太后书 4:11）。这说明善意的人也会有分歧，教会不必掩盖。",
+        "en": "Luke frankly records a sharp dispute ending in two teams. Mark and Paul later reconciled (from memory; to be checked: Colossians 4:10; 2 Timothy 4:11). Well-meaning people can disagree; the church need not hide it."
+      },
+      "relatedVerses": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "割礼之争",
+        "en": "The Circumcision Dispute"
+      },
+      "note": {
+        "zh": "有人说不受割礼不能得救，保罗、巴拿巴与他们争论。",
+        "en": "Some say uncircumcised cannot be saved; Paul and Barnabas dispute."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "彼得的话",
+        "en": "Peter's Word"
+      },
+      "note": {
+        "zh": "借信洁净了他们的心，得救是因主耶稣的恩。",
+        "en": "God cleansed hearts by faith; salvation is by the Lord Jesus' grace."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "雅各的建议",
+        "en": "James's Proposal"
+      },
+      "note": {
+        "zh": "不难为外邦人，只要几件禁戒。",
+        "en": "Do not trouble Gentiles; only a few abstentions."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35
+      ],
+      "title": {
+        "zh": "会议的信",
+        "en": "The Council's Letter"
+      },
+      "note": {
+        "zh": "不将别的重担放在你们身上，众人欢喜。",
+        "en": "No further burden; the believers rejoice."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "割礼",
+      "note": {
+        "zh": "犹太人的约的记号。",
+        "en": "A sign of the Jewish covenant."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "洁净",
+      "note": {
+        "zh": "借着信洁净人心。",
+        "en": "Hearts cleansed by faith."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "轭",
+      "note": {
+        "zh": "沉重的负担。",
+        "en": "A heavy burden."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "勒死的牲畜",
+      "note": {
+        "zh": "没有放血的肉。",
+        "en": "Meat from animals not drained of blood."
+      }
+    },
+    {
+      "verse": 39,
+      "word": "争论",
+      "note": {
+        "zh": "强烈的分歧。",
+        "en": "A sharp disagreement."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "教会曾为得救是否需要多一样条件而争论，结论是「靠恩」。你今天有没有在无形中为人添加条件？",
+    "en": "The church once debated adding a condition to salvation and concluded 'by grace'. Are you adding conditions for anyone today?"
+  }
+}

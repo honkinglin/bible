@@ -1,0 +1,272 @@
+{
+  "bookId": "acts",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 12 章：彼得出监",
+    "en": "Acts 12: Peter Freed from Prison"
+  },
+  "subtitle": {
+    "zh": "彼得被囚在监里；教会却为他切切地祷告 神",
+    "en": "Peter was kept in prison, but the church was fervently praying to God for him."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "希律王杀了约翰的哥哥雅各，见犹太人喜欢，又捉拿彼得，交给四班兵丁看守（1–4）。教会为他切切祷告（5）。前一夜，彼得睡在两个兵丁当中，天使使铁链脱落，带他出监，铁门自己开了（6–10）。彼得到马可的母亲马利亚家，使女罗大喜得顾不得开门，聚会的人却说她疯了（11–16）。他述说经过后离去，希律杀了看守的兵丁（17–19）。后来希律在凯撒利亚接受百姓称颂，不归荣耀给神，被主的使者击打而死；神的道日见兴旺（20–25）。",
+    "en": "Herod kills James the brother of John and, seeing Jews pleased, arrests Peter, guarded by four squads (1–4). The church prays fervently (5). The night before the trial Peter sleeps between two soldiers; an angel makes the chains fall off and leads him out; the iron gate opens by itself (6–10). At Mary's house, the servant girl Rhoda is so joyful she forgets to open the door, and the gathered say she is mad (11–16). He tells them and leaves; Herod has the guards executed (17–19). Later Herod accepts the crowd's acclaim as a god, does not give God glory and is struck down; the word of God spreads (20–25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么雅各被杀，彼得却被救？",
+        "en": "Why is James killed but Peter rescued?"
+      },
+      "answer": {
+        "zh": "路加没有解释。这是难以回答的问题，不应用来推论谁的信心更大或祷告更有效。读者可以承认：神的作为有时我们无法完全了解，也要对失去亲人或同伴的人保持敏感，不作任何指责。",
+        "en": "Luke does not explain. It is a hard question and must not be used to infer whose faith or prayer was greater. We may admit God's ways are sometimes beyond us and be gentle with those who lost loved ones, blaming no one."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "教会的祷告与他们的反应有什么意思？",
+        "en": "What of the church's prayer and their reaction?"
+      },
+      "answer": {
+        "zh": "他们为彼得切切祷告，却不相信他真的来到门前（15 节）。这是一个诚实而带幽默的细节：信心常常混杂着惊讶。读者不必因自己的怀疑而自责。",
+        "en": "They pray fervently yet do not believe he is at the door (v. 15), an honest and gently humorous detail: faith often mixes with surprise. We need not condemn ourselves for doubt."
+      },
+      "relatedVerses": [
+        5,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "19 节兵丁被杀怎么看？",
+        "en": "How should the executed guards (v. 19) be viewed?"
+      },
+      "answer": {
+        "zh": "这是权力残暴的写照：看守的人因犯人逃脱而被处死。路加没有赞同，也没有评论。读者应为无辜的牺牲者保持同情，而不是只关注得救的人。",
+        "en": "A picture of brutal power: guards executed for a prisoner's escape. Luke neither approves nor comments. Readers should feel for the innocent victims, not only the one rescued."
+      },
+      "relatedVerses": [
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "希律之死怎么理解？",
+        "en": "How is Herod's death understood?"
+      },
+      "answer": {
+        "zh": "路加把它描述为不归荣耀给神的后果（23 节）。历史家约瑟夫斯也有类似的记载（凭记忆，需核对）。读者不应借此幸灾乐祸，也不应以疾病与死亡来论断某人的灵性。",
+        "en": "Luke presents it as a consequence of not giving God glory (v. 23). Josephus has a similar account (from memory; to be checked). It is no cause for gloating, nor a way to judge anyone's spirituality by illness or death."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「他的天使」是什么意思？",
+        "en": "What does 'it must be his angel' mean?"
+      },
+      "answer": {
+        "zh": "这反映当时有人相信每个人有守护天使（15 节）。路加只是记载他们的反应，不是在教导这一点。",
+        "en": "It reflects a belief of the time that each person has a guardian angel (v. 15). Luke records their reaction rather than teaching it."
+      },
+      "relatedVerses": [
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "希律的逼迫",
+        "en": "Herod's Persecution"
+      },
+      "note": {
+        "zh": "雅各被杀，彼得被囚。",
+        "en": "James is killed and Peter jailed."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "天使领出监",
+        "en": "The Angel Leads Him Out"
+      },
+      "note": {
+        "zh": "教会祷告，铁链脱落，铁门自己开了。",
+        "en": "The church prays; chains fall; the gate opens."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "罗大与敲门",
+        "en": "Rhoda at the Door"
+      },
+      "note": {
+        "zh": "使女欢喜，众人却说她疯了。",
+        "en": "The servant is overjoyed; the others say she is mad."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "希律之死",
+        "en": "Herod's Death"
+      },
+      "note": {
+        "zh": "不归荣耀给神，神的道却日见兴旺。",
+        "en": "He gives God no glory; the word grows."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "雅各",
+      "note": {
+        "zh": "约翰的哥哥，十二使徒之一。",
+        "en": "John's brother, one of the Twelve."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "切切地",
+      "note": {
+        "zh": "持续恳切。",
+        "en": "Persistently."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "铁链脱落",
+      "note": {
+        "zh": "神的释放。",
+        "en": "God's deliverance."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "罗大",
+      "note": {
+        "zh": "使女的名字，意为玫瑰。",
+        "en": "The servant's name, 'rose'."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "不归荣耀",
+      "note": {
+        "zh": "希律接受了神的荣耀。",
+        "en": "Herod took glory belonging to God."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "被神拯救与被神的沉默都是真的。今天你可以为一件至今还没有答案的事，诚实地祷告。",
+    "en": "Being rescued and being met with silence are both real. Today pray honestly about something still unanswered."
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "bookId": "acts",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 11 章：安提阿的教会",
+    "en": "Acts 11: The Church at Antioch"
+  },
+  "subtitle": {
+    "zh": "看见 神所赐的恩就欢喜，劝勉众人，立定心志，恒久靠主",
+    "en": "he rejoiced and encouraged them all to abide in the Lord with all their hearts."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "彼得回耶路撒冷，奉割礼的门徒质问他为何与未受割礼的人一同吃饭，他依次讲述异象与哥尼流之事，大家就不言语，归荣耀与神（1–18）。因司提反之事分散的门徒到了安提阿，有人向希腊人传主耶稣，信的人很多（19–21）。耶路撒冷教会差巴拿巴去，他看见神的恩就欢喜，又去大数找扫罗，一同教导一年；门徒称为基督徒是从安提阿起首（22–26）。先知亚迦布预言大饥荒，门徒定意各按力量捐钱，托巴拿巴和扫罗送去（27–30）。",
+    "en": "Peter returns to Jerusalem where circumcised believers question his eating with the uncircumcised; he recounts the vision and Cornelius, and they glorify God (1–18). Scattered disciples reach Antioch, some speak to Greeks, and many believe (19–21). Jerusalem sends Barnabas, who rejoices at God's grace and fetches Saul; for a year they teach, and believers are first called Christians at Antioch (22–26). Agabus foretells a famine; the disciples decide to send relief according to ability by Barnabas and Saul (27–30)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么耶路撒冷的信徒质问彼得？",
+        "en": "Why do Jerusalem believers question Peter?"
+      },
+      "answer": {
+        "zh": "他们的关切是彼得与未受割礼的人一同吃饭，这涉及洁净与身份的界线，而不是对外邦人得救本身的反对。彼得没有以权威压人，而是把整件事依次讲出来，用神的作为作为论据。这是处理分歧的好榜样。",
+        "en": "Their concern was Peter eating with the uncircumcised, a matter of purity and identity boundaries, not opposition to Gentiles being saved. Peter does not use authority but narrates the events in order, pointing to what God did: a good model for handling disagreement."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "安提阿教会有什么特别？",
+        "en": "What is special about Antioch's church?"
+      },
+      "answer": {
+        "zh": "它由无名的分散门徒开始，有塞浦路斯和古利奈的人向希腊人传福音，是第一个有明显外邦人的教会。它成为后来宣教的基地（13 章）。教会的成长常来自没有头衔的人。",
+        "en": "It began with unnamed scattered disciples, Cypriots and Cyrenians speaking to Greeks, the first church with many Gentiles, and became the base for later mission (ch. 13). Growth often comes from people without titles."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「基督徒」这名称怎么来的？",
+        "en": "How did the name 'Christian' arise?"
+      },
+      "answer": {
+        "zh": "这名称在安提阿开始，可能最初是外人所起，用来称呼属基督的人（凭记忆，需核对）。这里「称为」的主语学者有不同看法。新约中只出现几次。",
+        "en": "The name began at Antioch, perhaps first given by outsiders to those belonging to Christ (from memory; to be checked). Scholars differ on the subject of 'were called'. It appears only a few times in the New Testament."
+      },
+      "relatedVerses": [
+        26
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "巴拿巴为什么去找扫罗？",
+        "en": "Why does Barnabas seek Saul?"
+      },
+      "answer": {
+        "zh": "巴拿巴看到工作需要，也记得扫罗被接纳时的恩赐（徒 9），就去大数找他（25–26 节）。这是一个把更适合的人带进来的无私榜样。",
+        "en": "Barnabas sees the need and remembers Saul's gifting (Acts 9) and goes to Tarsus (vv. 25–26): an unselfish bringing in of a fitter person."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "28–30 节的救济怎么理解？",
+        "en": "How is the relief in vv. 28–30 understood?"
+      },
+      "answer": {
+        "zh": "安提阿的外邦信徒主动按各人的力量帮助犹太的弟兄。这既是爱，也是教会之间合一的表现。「按各人的力量」说明是自愿，不是强迫。亚迦布所说的饥荒与克劳第年间的关联，是路加的说明（凭记忆，需核对）。",
+        "en": "Antioch's largely Gentile believers voluntarily help Judean believers according to ability, an expression of love and unity between churches. 'According to ability' signals voluntariness. Luke ties the famine to Claudius's reign (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "title": {
+        "zh": "彼得的解释",
+        "en": "Peter Explains"
+      },
+      "note": {
+        "zh": "依次讲述，以神的作为回应质疑，大家就归荣耀与神。",
+        "en": "He recounts events and answers doubts by what God did; they glorify God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "向希腊人传讲",
+        "en": "Speaking to Greeks"
+      },
+      "note": {
+        "zh": "无名的门徒向希腊人传主耶稣，信的人很多。",
+        "en": "Unnamed disciples speak to Greeks; many believe."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "title": {
+        "zh": "巴拿巴与扫罗",
+        "en": "Barnabas and Saul"
+      },
+      "note": {
+        "zh": "巴拿巴欢喜，找扫罗同教导，基督徒之名始于此。",
+        "en": "Barnabas rejoices, fetches Saul; the name Christian begins here."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "title": {
+        "zh": "救济犹太的弟兄",
+        "en": "Relief for Judea"
+      },
+      "note": {
+        "zh": "门徒按各人的力量捐钱，托巴拿巴和扫罗送去。",
+        "en": "Disciples give according to ability, sent by Barnabas and Saul."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "奉割礼的",
+      "note": {
+        "zh": "犹太背景的信徒。",
+        "en": "Believers of Jewish background."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "悔改得生命",
+      "note": {
+        "zh": "神也赐给外邦人。",
+        "en": "God grants it to Gentiles too."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "恩",
+      "note": {
+        "zh": "神所赐的恩典。",
+        "en": "God's gift of grace."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "基督徒",
+      "note": {
+        "zh": "属基督的人。",
+        "en": "Belonging to Christ."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "大饥荒",
+      "note": {
+        "zh": "克劳第年间的饥荒。",
+        "en": "Famine in Claudius's time."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "遇到分歧，先把事情依次说清，再让神的作为说话。你下次面对不同的看法，可否先问「发生了什么」？",
+    "en": "Facing disagreement, first lay out what happened and let God's work speak. Next time, could you start by asking 'what happened?'"
+  }
+}
