@@ -1,0 +1,253 @@
+{
+  "bookId": "2kings",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪下 第 1 章：亚哈谢与以利亚",
+    "en": "2 Kings 1: Ahaziah and Elijah"
+  },
+  "subtitle": {
+    "zh": "岂因以色列中没有神吗？",
+    "en": "Is it because there is no God in Israel?"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "亚哈死后摩押背叛以色列（1）。亚哈谢从楼上栏杆掉下来病了，差人去问以革伦的神巴力·西卜他的病能不能好（2）。耶和华的使者叫以利亚去拦截使者：岂因以色列中没有神吗？你必定要死（3–8）。王先后派两个五十夫长带五十人去捉以利亚，以利亚两次求火从天降下烧灭他们（9–12）。第三个五十夫长跪下哀求，天使叫以利亚同他下去，以利亚当面向王重述那话，亚哈谢果然死了，由兄弟约兰接续（13–18）。",
+    "en": "After Ahab's death Moab rebels (1). Ahaziah falls through the lattice of his upper room, is injured and sends messengers to ask Baal-zebub, god of Ekron, whether he will recover (2). The LORD's angel sends Elijah to intercept: is it because there is no God in Israel? You shall surely die (3–8). The king sends a captain with fifty men twice to seize Elijah, and Elijah calls fire from heaven to consume them (9–12). A third captain begs on his knees; the angel tells Elijah to go down with him, and Elijah repeats the word to the king, who dies; his brother Joram succeeds (13–18)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「巴力·西卜」是谁？",
+        "en": "Who is Baal-zebub?"
+      },
+      "answer": {
+        "zh": "这是以革伦（非利士城）的神的名字，可能原意是「巴力王子」或类似的称呼，希伯来人故意改读为「苍蝇之主」，是一种嘲讽，这是凭记忆提到的常见解释，需要核对。新约里的「别西卜」（Beelzebul）与此相关，是对魔鬼之首的称呼（太 12:24）。亚哈谢向外邦神求问，等于说「以色列没有神」，这就是以利亚责问的重点。",
+        "en": "The name of the god of Ekron, a Philistine city, probably originally 'Baal the prince' or similar, which Hebrew readers deliberately altered to 'lord of flies' in mockery (a common explanation from memory; to be checked). The New Testament 'Beelzebul' (Matthew 12:24) is related, a title for the chief of demons. Inquiring of a foreign god implies 'there is no God in Israel', exactly Elijah's charge."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "以利亚为什么求火烧灭五十夫长？",
+        "en": "Why does Elijah call fire on the captains?"
+      },
+      "answer": {
+        "zh": "五十夫长对以利亚说「神人哪，王吩咐你下来」（9、11 节），这里的「神人」被用作命令式的称呼。以利亚的回答「我若是神人，愿火从天上降下来」把问题变成对神的话的考验：王派兵去抓神的先知，等于对神的话动武。这件事很让人不安，读者可以保留：(1) 经文没有说这是先知的日常做法，而是在对抗王权与巴力崇拜的特殊情境中；(2) 路加福音 9:54–55 里耶稣拒绝门徒求火降下；(3) 第三个五十夫长的谦卑得了不同的结果（13–15 节）。",
+        "en": "The captains say 'man of God, the king says come down' (vv. 9, 11), using 'man of God' as a command. Elijah's reply 'if I am a man of God, let fire come down' turns it into a test of God's word: sending soldiers to seize God's prophet is violence toward that word. It is unsettling, and we may hold: (1) the text does not present this as ordinary prophetic practice but as a special confrontation with royal power and Baal worship; (2) in Luke 9:54–55 Jesus rejects the disciples' request for fire; (3) the third captain's humility meets a different outcome (vv. 13–15)."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "第三个五十夫长有什么不同？",
+        "en": "What is different about the third captain?"
+      },
+      "answer": {
+        "zh": "他「双膝跪在以利亚面前，哀求他说：愿我的性命……在你眼前看为宝贵」（13 节）。他没有命令，而是请求；他承认前两队的遭遇，把自己放在先知面前谦卑。天使叫以利亚「同着他下去，不要怕他」（15 节）。这个对比表明：对神的差遣者，态度决定结果。",
+        "en": "He kneels before Elijah and begs that his life be precious in his sight (v. 13). He does not command but asks, acknowledges what befell the others and humbles himself. The angel tells Elijah to go with him and not fear (v. 15). The contrast shows that attitude toward God's messenger determines the outcome."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "以利亚的「毛衣」是什么意思？",
+        "en": "What is Elijah's \"hairy garment\"?"
+      },
+      "answer": {
+        "zh": "8 节使者说那人「身穿毛衣，腰束皮带」，亚哈谢立刻知道是以利亚。这样的穿着是先知朴素苦修的标志（参亚 13:4；太 3:4 约翰的衣着）。原文也可以指他是个「毛发浓密的人」，学者有两种解读，这是凭记忆提到的不确定点。",
+        "en": "In v. 8 the messengers describe a man in a garment of hair with a leather belt, and Ahaziah knows it is Elijah. Such dress marks austere prophets (cf. Zechariah 13:4; John the Baptist, Matthew 3:4). The Hebrew can also mean a 'hairy man'; scholars read it both ways, an uncertainty cited from memory."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么以色列王还要问外邦神？",
+        "en": "Why does the king still consult a foreign god?"
+      },
+      "answer": {
+        "zh": "亚哈的家继续巴力崇拜，亚哈谢「行他父母的恶」（王上 22:52–53）。他遇到危机时第一反应是去问外邦神，而不是耶和华，这表现出他的信仰方向。以利亚的话「岂因以色列中没有神吗？」是整个北国历史的缩影：有神，却去求别的神。",
+        "en": "Ahab's house continues Baal worship; Ahaziah did evil like his parents (1 Kings 22:52–53). In crisis his first reflex is to ask a foreign god, not the LORD, showing his orientation. Elijah's question sums up the north's history: there is a God, yet they seek others."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "去问巴力·西卜",
+        "en": "Asking Baal-zebub"
+      },
+      "note": {
+        "zh": "危机中的方向。",
+        "en": "Direction in crisis."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "岂因没有神吗",
+        "en": "Is There No God"
+      },
+      "note": {
+        "zh": "先知的质问。",
+        "en": "The prophet's question."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        12
+      ],
+      "title": {
+        "zh": "天上降下的火",
+        "en": "Fire from Heaven"
+      },
+      "note": {
+        "zh": "难读的审判。",
+        "en": "A hard judgment."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "谦卑的请求",
+        "en": "A Humble Plea"
+      },
+      "note": {
+        "zh": "第三个五十夫长。",
+        "en": "The third captain."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "以革伦",
+      "note": {
+        "zh": "非利士的城邑。",
+        "en": "A Philistine city."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "巴力·西卜",
+      "note": {
+        "zh": "「苍蝇之主」是嘲讽性的读法（需核对）。",
+        "en": "'Lord of flies' is a mocking reading (to be checked)."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "毛衣",
+      "note": {
+        "zh": "先知的朴素衣着。",
+        "en": "Prophetic austere dress."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "五十夫长",
+      "note": {
+        "zh": "带领五十人的军官。",
+        "en": "An officer leading fifty men."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "约兰",
+      "note": {
+        "zh": "亚哈谢的兄弟，与犹大王约沙法的儿子同名。",
+        "en": "Ahaziah's brother, same name as Jehoshaphat's son in Judah."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "人在危机里会去哪里求问，显示他真正信靠谁。「岂因没有神吗？」这句问话也在问今天的我们。",
+    "en": "Where we turn in crisis shows whom we really trust. 'Is it because there is no God?' also asks us today."
+  }
+}

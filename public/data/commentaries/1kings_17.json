@@ -1,0 +1,264 @@
+{
+  "bookId": "1kings",
+  "chapter": 17,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪上 第 17 章：以利亚与撒勒法的寡妇",
+    "en": "1 Kings 17: Elijah and the Widow of Zarephath"
+  },
+  "subtitle": {
+    "zh": "坛内的面必不减少，瓶里的油必不缺短。",
+    "en": "The jar of flour shall not be spent, and the jug of oil shall not be empty."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "提斯比人以利亚突然出现，向亚哈宣告：他不祷告，就不降露不下雨（1）。耶和华叫他藏在基立溪旁，乌鸦早晚给他叼饼和肉；溪水干了（2–7）。耶和华又差他到西顿的撒勒法，一个寡妇在那里供养他。她只剩一把面和一点油，要为自己和儿子做最后一顿饭；以利亚吩咐她先给他做一个小饼，面和油就不缺了（8–16）。后来寡妇的儿子病死，以利亚抱他上楼，三次伏在他身上求告耶和华，孩子活了。妇人说：「现在我知道你是神人，耶和华借你口所说的话是真的」（17–24）。",
+    "en": "Elijah the Tishbite appears suddenly and tells Ahab there will be neither dew nor rain except by his word (1). The LORD hides him at the brook Cherith, where ravens bring him bread and meat morning and evening until the brook dries up (2–7). He is sent to Zarephath in Sidon, where a widow with a handful of flour and a little oil, preparing a last meal for herself and her son, is told to make him a small cake first; the flour and oil do not run out (8–16). Later her son dies; Elijah carries him upstairs, stretches over him three times and cries to the LORD, and the boy lives. The woman says, now I know you are a man of God and the LORD's word in your mouth is truth (17–24)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以利亚为什么宣告不降雨？",
+        "en": "Why does Elijah announce no rain?"
+      },
+      "answer": {
+        "zh": "申命记 11:16–17 和 28:23–24 说，若百姓离弃耶和华去事奉别神，天要闭塞不下雨。亚哈和耶洗别在 16 章推行巴力崇拜，而巴力被当作掌管雨水与丰收的神。所以这个宣告是对巴力的直接挑战：到底是谁掌管雨露？以利亚强调他是「所事奉永生耶和华」的仆人（1 节），他的话是按神的话说的。",
+        "en": "Deuteronomy 11:16–17 and 28:23–24 say that if the people turn to other gods the heavens will be shut up. Ahab and Jezebel promote Baal worship (ch. 16), and Baal was seen as lord of rain and fertility. The announcement challenges Baal directly: who governs the dew and rain? Elijah stresses he serves the living LORD (v. 1) and speaks by his word."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "乌鸦养活以利亚是怎么回事？",
+        "en": "What about the ravens feeding Elijah?"
+      },
+      "answer": {
+        "zh": "4–6 节说耶和华吩咐乌鸦供养他，早晚叼饼和肉。乌鸦是不洁净的鸟（利 11:15），却被神使用。有学者指出，「乌鸦」与「阿拉伯人」的希伯来辅音相近，提出另一种读法，这是凭记忆提到的少数说法，需要核对；经文的整体意思是：神以出人意料的方式供应。溪水也会干（7 节），神的供应有时会改变形式。",
+        "en": "Verses 4–6 say the LORD commands ravens to feed him bread and meat morning and evening. Ravens were unclean birds (Leviticus 11:15), yet God uses them. Some scholars note the Hebrew consonants for 'ravens' and 'Arabs' are close and suggest another reading, a minority view from memory to be checked; the overall sense is that God provides in unexpected ways. The brook also dries up (v. 7); God's provision sometimes changes form."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么神差他到撒勒法？",
+        "en": "Why does God send him to Zarephath?"
+      },
+      "answer": {
+        "zh": "撒勒法在西顿境内（9 节），而西顿正是耶洗别父亲谒巴力的国家，是巴力崇拜的中心。神让他的先知到巴力的地盘去，由一个外邦的寡妇供养。这是一个有力的对比：在巴力应当掌管丰收之处，是耶和华使面和油不缺。路加福音 4:25–26 里耶稣也提到这件事，说明这位外邦妇人得到了以色列许多寡妇所没有的恩惠。",
+        "en": "Zarephath lies in Sidon (v. 9), the home of Jezebel's father Ethbaal and a center of Baal worship. God sends his prophet into Baal's territory to be fed by a foreign widow, a sharp contrast: where Baal should rule fertility, the LORD keeps flour and oil from running out. In Luke 4:25–26 Jesus mentions this, noting the foreign woman received what many Israelite widows did not."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "寡妇的信心怎么理解？",
+        "en": "How should we understand the widow's faith?"
+      },
+      "answer": {
+        "zh": "她只有一把面一点油，准备吃完就等死（12 节）。以利亚对她说「不要惧怕」，又要求先给他做饼。这是一个很大的要求。她照做了（15 节）。经文没有说她很有信心，只是说她「照以利亚的话去行」。后来她儿子死了，她第一个反应是以为这是对她罪的惩罚（18 节）。这表明信心是在挣扎中一步一步长大的。",
+        "en": "She has a handful of flour and a little oil, expecting to eat and die (v. 12). Elijah says 'do not fear' and asks for his cake first, a heavy request. She obeys (v. 15). The text does not call her faith great; she 'did as Elijah said'. When her son dies she first assumes it is punishment for her sin (v. 18). Faith grows step by step amid struggle."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "孩子复活的记载有什么意义？",
+        "en": "What is the significance of the child's revival?"
+      },
+      "answer": {
+        "zh": "这是圣经里第一个死人复活的记载。以利亚为这个孩子哭求（20–21 节），耶和华应允，孩子活了（22 节）。妇人的话是全章的总结：「现在我知道你是神人，耶和华借你口所说的话是真的」（24 节）。这指向的不是奇迹本身，而是神的话的可靠。后来以利沙也做了类似的事（王下 4 章）。",
+        "en": "This is the first account of a dead person raised in the Bible. Elijah cries for the boy (vv. 20–21) and the LORD answers (v. 22). The woman's words sum up the chapter: now I know the LORD's word in your mouth is truth (v. 24). The focus is not the miracle itself but the reliability of God's word. Elisha later does something similar (2 Kings 4)."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "我所事奉的永生的神",
+        "en": "The Living God I Serve"
+      },
+      "note": {
+        "zh": "对巴力的直接挑战。",
+        "en": "A direct challenge to Baal."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "溪旁的供应",
+        "en": "Provision by the Brook"
+      },
+      "note": {
+        "zh": "乌鸦叼饼和肉。",
+        "en": "Ravens bring bread and meat."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "一把面，一点油",
+        "en": "A Handful of Flour"
+      },
+      "note": {
+        "zh": "信心的第一步。",
+        "en": "The first step of faith."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22
+      ],
+      "title": {
+        "zh": "孩子活了",
+        "en": "The Boy Lives"
+      },
+      "note": {
+        "zh": "求告耶和华，神垂听。",
+        "en": "He cries, and God hears."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "提斯比人",
+      "note": {
+        "zh": "提斯比的位置不详，可能在基列。",
+        "en": "The location of Tishbe is uncertain, perhaps in Gilead."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "基立溪",
+      "note": {
+        "zh": "约旦河东的溪，具体位置不详。",
+        "en": "A brook east of the Jordan, exact location unknown."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "撒勒法",
+      "note": {
+        "zh": "西顿境内的城。",
+        "en": "A town in Sidonian territory."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "神人",
+      "note": {
+        "zh": "寡妇称以利亚为「神人」。",
+        "en": "The widow calls Elijah 'man of God'."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "伏在",
+      "note": {
+        "zh": "原文 madad，意为「度量」，三次伏在孩子身上。",
+        "en": "Hebrew madad, 'measured'; he stretched over the child three times."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的供应常常不是一次给够，而是每天给，使我们每天依靠。在资源最少的时候，信心的第一步常是先把手里仅有的拿出来。",
+    "en": "God's provision is often not all at once but daily, so we depend on him daily. When resources are least, the first step of faith is often to offer what little we have."
+  }
+}

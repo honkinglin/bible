@@ -1,0 +1,276 @@
+{
+  "bookId": "1kings",
+  "chapter": 22,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪上 第 22 章：米该雅与亚哈之死",
+    "en": "1 Kings 22: Micaiah and the Death of Ahab"
+  },
+  "subtitle": {
+    "zh": "耶和华对我说什么，我就说什么。",
+    "en": "Whatever the LORD says to me, that I will speak."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "以色列与亚兰三年无战事，犹大王约沙法来访，亚哈提议同攻基列的拉末（1–4）。约沙法要先求问耶和华，亚哈招聚约四百先知，都说可以上去，西底家造铁角预言得胜（5–12）。约沙法再问有没有别的先知，亚哈说只有音拉的儿子米该雅，只是他恨他，因他不说吉语（7–9）。使者劝米该雅说吉言，他先照说，被追问后说出真话：以色列散在山上如无牧人的羊（13–18）。他又述异象：耶和华坐在宝座上，一个灵愿意在众先知口中作谎言的灵（19–23）。西底家打他，亚哈下令把他下监（24–28）。亚哈改装上阵，被随意射出的一箭射中，傍晚死去，狗舔他的血（29–40）。最后简记约沙法与亚哈谢（41–53）。",
+    "en": "After three years of peace, Judah's Jehoshaphat visits and Ahab proposes joining forces to take Ramoth-gilead (1–4). Jehoshaphat asks first to inquire of the LORD; Ahab gathers about four hundred prophets who say go up, and Zedekiah makes iron horns (5–12). Jehoshaphat asks for another prophet; Ahab says there is Micaiah son of Imlah, but he hates him because he never prophesies good (7–9). Urged to speak favorably, Micaiah first mocks agreement, then under pressure tells the truth: Israel scattered like sheep without a shepherd (13–18). He describes a vision of the LORD on his throne and a spirit offering to be a lying spirit in the prophets' mouths (19–23). Zedekiah strikes him and Ahab has him jailed (24–28). Ahab disguises himself, is hit by a random arrow, dies at evening, and dogs lick his blood (29–40). A summary of Jehoshaphat and Ahaziah follows (41–53)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "四百个先知为什么都错了？",
+        "en": "Why are the four hundred prophets all wrong?"
+      },
+      "answer": {
+        "zh": "他们说的话顺着王的心意，「可以上去，必然得胜」（6、12 节），还用耶和华的名说。这些人是否都是故意说谎，经文没有说。米该雅的异象解释说，神允许一个「谎言的灵」进入他们口中（21–23 节）。读者可以看到：当一群人只说王想听的话时，真话就成了稀少的。约沙法能分辨出这点（7 节），他问：「这里不是还有耶和华的先知吗？」",
+        "en": "They say what suits the king, 'go up and prosper' (vv. 6, 12), using the LORD's name. Whether they all lie deliberately the text does not say. Micaiah's vision explains that a 'lying spirit' was allowed in their mouths (vv. 21–23). When a crowd says only what the king wants to hear, truth becomes rare. Jehoshaphat senses it (v. 7): is there not another prophet of the LORD?"
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「谎言的灵」怎么理解？",
+        "en": "How should we understand the \"lying spirit\"?"
+      },
+      "answer": {
+        "zh": "这是圣经里最难理解的段落之一。19–23 节描写耶和华坐在宝座上，天上万军侍立，一个灵自愿去作谎言的灵，耶和华说「你去如此行吧」。常见的解读有：(1) 这是异象的语言，用天庭会议的形象表示神的主权，包括对审判的使用（参伯 1–2；赛 6）；(2) 它说明神可以使用人自己选择的谎言来执行审判（参帖后 2:11）；(3) 经文没有说神是谎言的源头，而是神允许和使用，圣经他处也说神不能说谎（民 23:19）。读者可以承认有未解之处。",
+        "en": "This is one of the Bible's hardest passages. Verses 19–23 depict the LORD on his throne with the host of heaven, a spirit volunteering to be a lying spirit and the LORD saying 'go and do so'. Common readings: (1) vision language using a heavenly council image to express God's sovereignty, including use in judgment (cf. Job 1–2; Isaiah 6); (2) God may use lies people have chosen to execute judgment (cf. 2 Thessalonians 2:11); (3) the text does not say God is the source of lies but that he permits and uses, while elsewhere Scripture says God cannot lie (Numbers 23:19). We can admit unresolved questions."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "米该雅的第一次回答为什么奇怪？",
+        "en": "Why is Micaiah's first answer odd?"
+      },
+      "answer": {
+        "zh": "15 节米该雅说「可以上去，必然得胜」，与众先知相同，亚哈却立即反问：「我当嘱咐你几次，你才奉耶和华的名向我说实话呢？」（16 节）这表明米该雅的语气显然带着讽刺，亚哈听出来了。他早就知道真话是什么，却想要吉语。这一幕也显示：人有时并不是不知道真相，而是不想听。",
+        "en": "In v. 15 Micaiah says 'go up and prosper', as the others did, and Ahab immediately asks how many times he must make him swear to tell the truth (v. 16). Micaiah's tone is plainly ironic and Ahab hears it. He already knows the truth but wants good news. People are sometimes not ignorant of the truth but unwilling to hear it."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "亚哈的改装与「随便开弓」的一箭说明什么？",
+        "en": "What do Ahab's disguise and the random arrow show?"
+      },
+      "answer": {
+        "zh": "亚哈改装，让约沙法穿王服（30 节）；亚兰人转而追约沙法，发现不是以色列王便离开（32–33 节）。「有一人随便开弓，恰巧射入以色列王的甲缝里」（34 节）。从人的眼光看是偶然，但整个叙事表明：神的话没有一句落空（参 21:19；22:28）。人可以改装、避开，却躲不过神的话。",
+        "en": "Ahab disguises himself and has Jehoshaphat wear royal robes (v. 30); the Syrians chase Jehoshaphat, then turn back on seeing he is not Israel's king (vv. 32–33). 'A certain man drew his bow at random and struck the king between the scale armor' (v. 34). To human eyes chance, yet the narrative shows God's word does not fail (cf. 21:19; 22:28). One can disguise and dodge but not escape God's word."
+      },
+      "relatedVerses": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "约沙法这样的好王为什么与亚哈同行？",
+        "en": "Why does a good king like Jehoshaphat go with Ahab?"
+      },
+      "answer": {
+        "zh": "经文说约沙法行他父亲亚撒所行的，行耶和华眼中看为正的事（43 节），他也坚持先求问耶和华（5 节）。但他与亚哈结盟、同上战场，几乎丢了性命。历代志下 19:2 记载先知耶户责备他：「你岂当帮助恶人、爱那恨恶耶和华的人呢？」，这是凭记忆提到的补充，需要核对。好人也会在错误的联盟中陷入危险。",
+        "en": "Verse 43 says Jehoshaphat did what was right as Asa had, and he insisted on inquiring of the LORD (v. 5). Yet allied with Ahab he goes to battle and nearly loses his life. 2 Chronicles 19:2 records Jehu rebuking him for helping the wicked (from memory; to be checked). Good people can be endangered in wrong alliances."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        29,
+        30,
+        31,
+        32,
+        33,
+        43,
+        44
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "请先求问耶和华",
+        "en": "Inquire First of the LORD"
+      },
+      "note": {
+        "zh": "约沙法的第一反应。",
+        "en": "Jehoshaphat's first instinct."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "只说耶和华所说的",
+        "en": "Only What the LORD Says"
+      },
+      "note": {
+        "zh": "米该雅对四百人的坚持。",
+        "en": "Micaiah against four hundred."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "天庭的异象",
+        "en": "The Heavenly Vision"
+      },
+      "note": {
+        "zh": "难读的神学。",
+        "en": "A difficult theology."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        34,
+        35
+      ],
+      "title": {
+        "zh": "偶然的一箭",
+        "en": "The Random Arrow"
+      },
+      "note": {
+        "zh": "神的话没有落空。",
+        "en": "God's word does not fail."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 8,
+      "word": "凶言",
+      "note": {
+        "zh": "原文 ra'，「坏事」，亚哈说米该雅专说坏话。",
+        "en": "Hebrew ra', 'bad'; Ahab says Micaiah only prophesies bad."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "铁角",
+      "note": {
+        "zh": "象征性的行动，宣告得胜。",
+        "en": "A symbolic act proclaiming victory."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "万军",
+      "note": {
+        "zh": "天上侍立的众灵。",
+        "en": "The heavenly beings standing by."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "谎言的灵",
+      "note": {
+        "zh": "原文 ruach sheqer。",
+        "en": "Hebrew ruach sheqer."
+      }
+    },
+    {
+      "verse": 38,
+      "word": "池旁",
+      "note": {
+        "zh": "车在池旁洗，狗舔血，应验 21:19。",
+        "en": "The chariot washed at the pool, fulfilling 21:19."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "真话不总是受欢迎，说真话的人也不总是有好结局。但我们要问：我们周围有多少人只说我们想听的话？愿我们也有米该雅那样的勇气和约沙法那样的辨别。",
+    "en": "The truth is not always welcome and truth-tellers do not always fare well. But ask how many around us say only what we want to hear. May we have Micaiah's courage and Jehoshaphat's discernment."
+  }
+}
