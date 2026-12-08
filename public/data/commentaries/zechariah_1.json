@@ -1,0 +1,264 @@
+{
+  "bookId": "zechariah",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒迦利亚书 第 1 章：转向我，我就转向你们",
+    "en": "Zechariah 1: Return to Me and I Will Return to You"
+  },
+  "subtitle": {
+    "zh": "你们要转向我，我就转向你们",
+    "en": "Return to Me, declares the LORD of Hosts, and I will return to you"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "大流士王第二年八月，耶和华的话临到先知撒迦利亚：耶和华曾向你们列祖大大发怒，所以你们要转向我，我就转向你们，不要效法列祖（1–6）。十一月，他夜间见一人骑红马站在番石榴树中间，身后有红马、黄马、白马，是奉耶和华差遣在遍地走来走去的，说全地安息平静（7–11）。耶和华的使者问：你恼恨耶路撒冷已经七十年，不施怜悯要到几时？耶和华用美善的话安慰（12–13）。神为锡安心里火热，必回到耶路撒冷施怜悯，殿必重建（14–17）。又有四个角打散犹大，和四个匠人要来打掉它们（18–21）。",
+    "en": "In Darius's second year, eighth month, the LORD's word comes to Zechariah: the LORD was angry with your fathers, so return to me and I will return to you; do not be like your fathers (1–6). In the eleventh month he sees at night a man on a red horse among myrtle trees, with red, brown and white horses behind, sent to patrol the earth, reporting all is at rest (7–11). The angel of the LORD asks: how long will you withhold mercy from Jerusalem, angry these seventy years? The LORD answers with comforting words (12–13). God is zealous for Zion, returns to Jerusalem with compassion and the temple will be rebuilt (14–17). Four horns scatter Judah, and four craftsmen come to terrify and throw them down (18–21)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "撒迦利亚的背景是什么？",
+        "en": "What is Zechariah's background?"
+      },
+      "answer": {
+        "zh": "他与哈该同时代（主前 520 年左右，大流士第二年），出身祭司家庭（凭记忆，需核对：参尼希米记 12:16）。他的任务是鼓励归回的人重建圣殿并回转归向神。书中有许多异象，象征语言较多，解释常有分歧。",
+        "en": "He is contemporary with Haggai (about 520 BC, Darius's second year) and of priestly family (from memory; to be checked: cf. Nehemiah 12:16). His task is to encourage returned exiles to rebuild the temple and turn to God. The book has many visions with symbolic language and interpretations often differ."
+      },
+      "relatedVerses": [
+        1,
+        7
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "3 节为什么重要？",
+        "en": "Why is v. 3 important?"
+      },
+      "answer": {
+        "zh": "「你们要转向我，我就转向你们」概括全书的信息：神的关系性。它不是说神的爱要靠人的转向来赚取，而是邀请人回应祂已开始的怜悯（16 节）。雅各书 4:8 有类似的话（凭记忆，需核对）。",
+        "en": "'Return to me and I will return to you' sums up the book's relational message. It is not earning God's love but an invitation to respond to the mercy he has begun (verse 16). James 4:8 has a similar line (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        6,
+        16
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "骑马的使者是什么？",
+        "en": "What are the horsemen?"
+      },
+      "answer": {
+        "zh": "他们是神差遣在遍地巡视的使者，回报「全地都安息平静」。这似乎是好消息，但对被掳归回、仍受压的犹大人却不是安慰，所以使者追问「要到几时」（12 节）。这是对列国安逸而神的百姓仍困苦的质问。",
+        "en": "They are God's patrols reporting 'the whole earth is at rest', which sounds good but is no comfort to returned Judeans still oppressed, so the angel asks 'how long' (verse 12), questioning the nations' ease while God's people suffer."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "七十年是什么？",
+        "en": "What are the seventy years?"
+      },
+      "answer": {
+        "zh": "12 节的七十年呼应耶利米书（25:11、29:10，凭记忆，需核对）与但以理书 9 章。从圣殿被毁（主前 586 年）到重建圣殿（主前 516 年）约七十年，是一种常见的算法；也有从被掳开始算的读法。",
+        "en": "The seventy years echo Jeremiah (25:11, 29:10; from memory; to be checked) and Daniel 9. From the temple's destruction (586 BC) to its rebuilding (516 BC) is a common reckoning; others count from the exile's beginning."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "四角与四个匠人是什么意思？",
+        "en": "What are the four horns and craftsmen?"
+      },
+      "answer": {
+        "zh": "角代表打散犹大的列国势力，匠人是神所差，要打掉它们。「四」可能象征四方、全面（凭记忆，需核对）。不必勉强对应具体的帝国，读者也不应据此指认现代国家。",
+        "en": "Horns stand for the powers that scattered Judah; craftsmen are those God sends to cut them down. 'Four' may symbolize the four directions, completeness (from memory; to be checked). There is no need to force exact empires, nor identify modern states."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "转向与转向",
+        "en": "Return and Return"
+      },
+      "note": {
+        "zh": "转向我，我就转向你们；不要效法列祖。",
+        "en": "Return to me and I will return to you; do not be like your fathers."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "番石榴树中的骑士",
+        "en": "Riders Among the Myrtles"
+      },
+      "note": {
+        "zh": "遍地巡视，回报全地安息。",
+        "en": "Patrolling the earth, reporting all at rest."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "要到几时",
+        "en": "How Long"
+      },
+      "note": {
+        "zh": "神为锡安火热，回来施怜悯，殿要重建。",
+        "en": "God is zealous for Zion and returns in mercy; the temple will be rebuilt."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "title": {
+        "zh": "角与匠人",
+        "en": "Horns and Craftsmen"
+      },
+      "note": {
+        "zh": "打散犹大的角，被神所差的匠人打掉。",
+        "en": "The horns that scattered Judah are cast down by craftsmen God sends."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "易多",
+      "note": {
+        "zh": "撒迦利亚的祖父。",
+        "en": "Zechariah's grandfather."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "转向",
+      "note": {
+        "zh": "希伯来文 shuv，悔改、回转。",
+        "en": "Hebrew shuv, repent, turn."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "番石榴树",
+      "note": {
+        "zh": "洼地里常绿的树。",
+        "en": "Evergreen trees in the hollow."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "火热",
+      "note": {
+        "zh": "对锡安的热心爱护。",
+        "en": "Passionate zeal for Zion."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "角",
+      "note": {
+        "zh": "象征强权。",
+        "en": "Symbolizing powers."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "转向神不是一次性的大决定，而是每天向祂迈出的一小步。今天，你可以向祂走近哪怕一步？",
+    "en": "Turning to God is not one big decision but a small step toward him daily. Can you step closer today, even one step?"
+  }
+}
