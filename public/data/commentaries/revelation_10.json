@@ -1,0 +1,244 @@
+{
+  "bookId": "revelation",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "启示录 第 10 章：小书卷",
+    "en": "Revelation 10: The Little Scroll"
+  },
+  "subtitle": {
+    "zh": "神的奥秘就成全了，正如 神所传给他仆人众先知的佳音。",
+    "en": "the mystery of God will be fulfilled, just as He proclaimed to His servants the prophets."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "一位大力的天使披着云彩从天降下，右脚踏海，左脚踏地，手里拿着展开的小书卷（1–2）。七雷发声，约翰要写，却被禁止（3–4）。天使指着创造者起誓说「不再有时日了」，第七号吹响时神的奥秘就成全（5–7）。约翰取过小书卷吃了，口中甜如蜜，肚子发苦，并被吩咐再向多民多国说预言（8–11）。这一章是第六号与第七号之间的插曲。",
+    "en": "A mighty angel wrapped in a cloud descends, one foot on sea, one on land, holding an open little scroll (1–2). Seven thunders speak but John is forbidden to write (3–4). The angel swears by the Creator that there will be no more delay, and when the seventh trumpet sounds the mystery of God is fulfilled (5–7). John eats the scroll, sweet in the mouth, bitter in the stomach, and is told to prophesy again to many peoples (8–11)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "七雷说了什么？",
+        "en": "What did the seven thunders say?"
+      },
+      "answer": {
+        "zh": "没有人知道，因为约翰被禁止写下。这说明启示有所保留，也提醒读者不要自称知道一切。",
+        "en": "No one knows, since John was forbidden to write it. It shows revelation has limits and warns readers against claiming to know everything."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「不再有时日了」是什么意思？",
+        "en": "What does 'no more delay' (v. 6) mean?"
+      },
+      "answer": {
+        "zh": "另有译本作「不再耽延」，意思是神所定的计划不会再被拖延；也有读作「不再有时间」。不管哪种，这句话不是用来推算末日日期的。",
+        "en": "Some translations read 'no more delay', meaning God's plan will not be postponed; others 'time shall be no more'. Either way, it is not for calculating the date of the end."
+      },
+      "relatedVerses": [
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "吃书卷象征什么？",
+        "en": "What does eating the scroll symbolize?"
+      },
+      "answer": {
+        "zh": "呼应以西结书（凭记忆，需核对：结 2:8–3:3）：先知把神的话吞下，成为自己的一部分。甜是因话语是神的，苦是因为信息涉及审判与苦难。",
+        "en": "It echoes Ezekiel (from memory, to be checked: Ezek 2:8–3:3): the prophet absorbs God's word. Sweet because it is God's word, bitter because the message involves judgment and suffering."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这个天使是谁？",
+        "en": "Who is this angel?"
+      },
+      "answer": {
+        "zh": "有人认为是基督的显现，有人认为是一位强大的天使，因为形象与 1 章的人子有相似处，也有区别。经文没有明说。",
+        "en": "Some think a manifestation of Christ, others a mighty angel; the imagery resembles the Son of Man in ch. 1 yet differs. The text does not say."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「再说预言」是什么意思？",
+        "en": "What does 'prophesy again' (v. 11) mean?"
+      },
+      "answer": {
+        "zh": "约翰的使命没有完结，信息继续向多民多国传讲。这是对所有传讲神话语之人的提醒：这条路上既有甜，也有苦。",
+        "en": "John's mission is not finished; the message goes to many peoples and nations. It reminds all who speak God's word that the path has both sweetness and bitterness."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "大力的天使",
+        "en": "A Mighty Angel"
+      },
+      "note": {
+        "zh": "踏海踏地，象征神的权柄遍及全地。",
+        "en": "Standing on sea and land signifies God's authority over all the earth."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "被封的七雷",
+        "en": "The Sealed Thunders"
+      },
+      "note": {
+        "zh": "有些事是神没有让人知道的。",
+        "en": "Some things God has not let people know."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "奥秘成全",
+        "en": "The Mystery Fulfilled"
+      },
+      "note": {
+        "zh": "神所应许的将要完成。",
+        "en": "What God promised will be completed."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "甜与苦",
+        "en": "Sweet and Bitter"
+      },
+      "note": {
+        "zh": "神的话既甜又苦，两者并存。",
+        "en": "God's word is both sweet and bitter."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "虹",
+      "note": {
+        "zh": "呼应 4:3 宝座周围的虹，象征神的约与怜悯。",
+        "en": "Echoes the rainbow around the throne in 4:3, a sign of covenant and mercy."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "封上",
+      "note": {
+        "zh": "呼应但以理书（凭记忆，需核对：但 12:4）。",
+        "en": "Echoes Daniel (from memory, to be checked: Dan 12:4)."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "起誓",
+      "note": {
+        "zh": "指着创造者起誓，强调其可靠。",
+        "en": "Swearing by the Creator stresses reliability."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "苦",
+      "note": {
+        "zh": "信息涉及审判与苦难。",
+        "en": "The message includes judgment and suffering."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "多民、多国",
+      "note": {
+        "zh": "信息的范围是普世的。",
+        "en": "The message's reach is universal."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的话有甜也有苦，不必只追求甜。对于自己不明白的事，可以谦卑承认「还未被说明」。若你背负沉重的信息或责任，请记得你不必独自承受。",
+    "en": "God's word is both sweet and bitter; do not seek only the sweet. For what you do not understand, humbly admit it has not been explained. If you carry a heavy message or burden, remember you need not carry it alone."
+  }
+}
