@@ -1,0 +1,250 @@
+{
+  "bookId": "ezra",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以斯拉记 第 6 章：圣殿落成",
+    "en": "Ezra 6: The Temple Completed"
+  },
+  "subtitle": {
+    "zh": "耶和华使他们欢喜，又使亚述王的心转向他们，坚固他们的手",
+    "en": "because the LORD had made them joyful and turned the heart of the king of Assyria toward them to strengthen their hands"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "大流士降旨查考典籍库，在亚马他宫里找到塞鲁士的诏书：建殿、费用出于王库、归还器皿（1–5）。大流士命令河西总督远离，不可拦阻，并从贡银中拨款供他们的费用和祭牲，使他们为王祈祷；违者必受重罚（6–12）。总督遵行（13）。在先知劝勉下，殿于大流士第六年亚达月初三修成（14–15）。众人欢欢喜喜行奉献礼，献牲、设立班次（16–18）。正月十四日守逾越节，祭司利未人自洁，又有除去外邦污秽、归附他们寻求耶和华的人一同吃（19–21）。他们欢喜守除酵节七日，因耶和华使亚述王的心转向他们（22）。",
+    "en": "Darius orders a search of the archives and in Ecbatana a scroll is found with Cyrus's decree: build the temple, expenses from the royal treasury, return the vessels (1–5). Darius commands the governors to stay away, not hinder, and to provide funds from tribute and daily offerings so they may pray for the king; violators face severe penalty (6–12). The governors comply (13). Under the prophets' encouragement the temple is finished on the third of Adar in Darius's sixth year (14–15). They dedicate it joyfully with offerings and set up the divisions (16–18). On the fourteenth of the first month they keep Passover, priests and Levites purified, with those who separated from the pollution of the nations to seek the LORD eating with them (19–21). They keep Unleavened Bread seven days with joy because the LORD turned the king of Assyria's heart toward them (22)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么在亚马他找到诏书？",
+        "en": "Why is the decree found in Ecbatana?"
+      },
+      "answer": {
+        "zh": "2 节说大流士命人先查巴比伦，最后在米底亚省亚马他城的宫内找到一卷。亚马他是波斯王的夏宫，文件可能因此存放在那里。这一细节显示作者对官方文书保存情况的了解，说明塞鲁士的诏书是真实存在的行政记录。",
+        "en": "Verse 2 says after searching Babylon the scroll is found in the palace at Ecbatana in Media, a Persian royal summer residence where records may have been kept. The detail shows the writer's familiarity with how official documents were stored and presents Cyrus's decree as a real administrative record."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "大流士为什么愿意资助？",
+        "en": "Why does Darius fund the project?"
+      },
+      "answer": {
+        "zh": "8–10 节大流士命令从河西的贡银中拨款，供给祭牲，好使他们「为王和王众子的寿命祈祷」。对波斯王来说，支持各民族的神庙有政治意义：稳定、感恩与祝福。这并不削弱经文的神学判断：22 节仍把王的心转向读为神所做的。",
+        "en": "Verses 8–10 have Darius order funds from the Trans-Euphrates revenues and supplies for offerings so they may pray for the king and his sons. For a Persian king, supporting peoples' sanctuaries had political value: stability, goodwill and blessing. This does not weaken the text's theological reading: verse 22 still sees the king's turned heart as God's doing."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "11 节的咒诅怎么读？",
+        "en": "How to read the penalty in verse 11?"
+      },
+      "answer": {
+        "zh": "11–12 节大流士规定：谁更改这命令，要从他房屋拆出一根梁，把他举起悬在其上。这是波斯王对违令者的威吓，近东诏书常有类似语句（凭记忆，需核对）；具体刑罚的方式，学者有「钉」「悬」等不同理解。这里是外邦王的话，不是圣经对刑罚的教导。",
+        "en": "Verses 11–12 have Darius decree that anyone altering the order will have a beam pulled from his house and be lifted up on it. It is a Persian king's threat against violators, with similar phrases in Near Eastern decrees (from memory; to be checked); scholars differ on whether the penalty is impaling or hanging. These are a foreign king's words, not biblical teaching on punishment."
+      },
+      "relatedVerses": [
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「亚述王」是谁？",
+        "en": "Who is 'the king of Assyria'?"
+      },
+      "answer": {
+        "zh": "22 节称「亚述王的心转向他们」，但当时的统治者是波斯王大流士。常见的解释是：波斯王继承了亚述、巴比伦的帝国，所以也可称亚述王；也有人认为是某种文学性的称呼。无论哪种，作者的意思是：神使统治者的心转向他们（凭记忆，需核对）。",
+        "en": "Verse 22 says the heart of the king of Assyria was turned toward them, but the ruler then was Darius of Persia. A common explanation is that the Persian king inherited the Assyrian and Babylonian empire and could be so called; others see a literary title. Either way the writer means God turned the ruler's heart toward them (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "逾越节上谁可以吃？",
+        "en": "Who may eat at the Passover?"
+      },
+      "answer": {
+        "zh": "21 节说归回的以色列人和「一切除掉所染外邦人污秽、归附他们、要寻求耶和华的」都可以吃。可见社群的界线不只是血统，而是寻求耶和华、并与外邦污秽分别。这与后面第 9–10 章的婚姻问题形成对照，读者宜两处并读，看出这个社群怎样定义归属。",
+        "en": "Verse 21 says the returned Israelites and all who had separated themselves from the pollution of the nations to seek the LORD ate. The community's boundary is not only descent but seeking the LORD and separation from the nations' pollution. It contrasts with the marriage issue in chapters 9–10, and the two are best read together to see how this community defines belonging."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "找到诏书",
+        "en": "The Decree Found"
+      },
+      "note": {
+        "zh": "亚马他的卷轴。",
+        "en": "The scroll at Ecbatana."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10
+      ],
+      "title": {
+        "zh": "王的资助",
+        "en": "The King's Funding"
+      },
+      "note": {
+        "zh": "经费出于王库。",
+        "en": "Expenses from the royal treasury."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16
+      ],
+      "title": {
+        "zh": "殿修成",
+        "en": "The Temple Finished"
+      },
+      "note": {
+        "zh": "大流士第六年。",
+        "en": "Darius's sixth year."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21,
+        22
+      ],
+      "title": {
+        "zh": "逾越节的喜乐",
+        "en": "Joy at Passover"
+      },
+      "note": {
+        "zh": "连外邦归附者也有分。",
+        "en": "Even adherents share."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "亚马他",
+      "note": {
+        "zh": "米底亚的城，波斯王的夏宫。",
+        "en": "A city in Media, a Persian royal summer residence."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "肘",
+      "note": {
+        "zh": "长度单位，约四十五厘米（凭记忆，需核对）。",
+        "en": "A length unit, about 45 cm (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "凡事亨通",
+      "note": {
+        "zh": "原文 matslechin。",
+        "en": "Aramaic matslechin."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "亚达月",
+      "note": {
+        "zh": "犹太历的十二月。",
+        "en": "The twelfth Jewish month."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "亚述王",
+      "note": {
+        "zh": "指统治当地的波斯王。",
+        "en": "Refers to the Persian king ruling the region."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的计划常借着档案、行政与耐心的程序前进。看似平常的事，也可能是祂的手。",
+    "en": "God's plans often move through archives, administration and patient process. Ordinary things may be his hand."
+  }
+}

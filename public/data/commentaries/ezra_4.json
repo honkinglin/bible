@@ -1,0 +1,259 @@
+{
+  "bookId": "ezra",
+  "chapter": 4,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以斯拉记 第 4 章：敌人的阻挠",
+    "en": "Ezra 4: Opposition"
+  },
+  "subtitle": {
+    "zh": "我们建造神的殿与你们无干",
+    "en": "You have no part with us in building a house for our God"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "邻近的敌人听说归回者建殿，来求参与，说自从亚述王以撒哈顿带他们来此，他们也常祭祀神（1–2）。所罗巴伯、耶书亚拒绝了，说照塞鲁士的吩咐只有他们自己建造（3）。那地的民就使他们手发软，扰乱他们，贿买谋士，从塞鲁士年间直到大流士登基（4–5）。6–23 节记后来亚哈随鲁和亚达薛西年间的控告：他们上本说耶路撒冷是反叛的城，若建成就不再进贡（6–16）。亚达薛西回谕，命令停工（17–22）。他们急忙去用势力强迫停工（23）。于是殿工停止，直到大流士第二年（24）。",
+    "en": "Neighboring adversaries hear of the temple and ask to join, claiming they have sacrificed since Esarhaddon of Assyria brought them here (1–2). Zerubbabel, Jeshua and the family heads refuse, saying they alone build as Cyrus commanded (3). The people of the land weaken their hands, frighten them and bribe counselors from Cyrus's time until Darius (4–5). Verses 6–23 record later accusations under Ahasuerus and Artaxerxes: Jerusalem is a rebellious city that will stop paying tribute if rebuilt (6–16). Artaxerxes replies ordering a halt (17–22), and they force the Jews to stop by power (23). So work on the temple ceases until the second year of Darius (24)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么拒绝对方的帮助？",
+        "en": "Why refuse their offer?"
+      },
+      "answer": {
+        "zh": "2–3 节对方说「我们寻求你们的神，与你们一样」，所罗巴伯等人拒绝，理由是「照塞鲁士所吩咐的」，只有他们建造。这一幕很难读：从字面看，对方愿意合作。学者对这些「敌人」是谁、动机如何有不同看法；2 节提到以撒哈顿所迁来的人，后来常与撒马利亚人联系（凭记忆，需核对）。读者宜注意，4 节说他们随后就设法使工程受阻，所以犹大人的疑虑有一定背景。但这一段也不宜被拿来为任何排外的态度辩护。",
+        "en": "In verses 2–3 they say 'we seek your God as you do', and Zerubbabel and the leaders refuse, citing Cyrus's commission that only they build. The scene is hard: on its face the offer is cooperative. Scholars differ on who these adversaries were and their motives; verse 2 mentions those Esarhaddon settled, later often linked with the Samaritans (from memory; to be checked). Verse 4 shows they then worked to obstruct the project, so the Jews' suspicion had some basis. Still, the passage should not be used to justify any exclusionary attitude."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "6–23 节的次序为什么看起来不对？",
+        "en": "Why does the order of verses 6–23 seem off?"
+      },
+      "answer": {
+        "zh": "本章 1–5 节讲塞鲁士到大流士时期，6 节跳到亚哈随鲁（薛西），7–23 节讲亚达薛西，24 节又回到大流士第二年。亚哈随鲁和亚达薛西是在大流士之后的王。常见的解释是：作者按主题而不是按年代编排，把一类「反对」的事例放在一起，包括后来阻挠重建城墙的事（凭记忆，需核对）。读者宜留意，这一段并不是在说殿工被亚达薛西停止。",
+        "en": "Verses 1–5 cover Cyrus to Darius, verse 6 jumps to Ahasuerus (Xerxes), verses 7–23 to Artaxerxes, and verse 24 returns to Darius's second year, though Ahasuerus and Artaxerxes reigned after Darius. A common explanation is that the writer arranged by theme, gathering examples of opposition, including later obstruction of rebuilding the city wall (from memory; to be checked). Readers should note this section is not saying the temple work was halted by Artaxerxes."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么从 8 节开始改用亚兰文？",
+        "en": "Why does the text switch to Aramaic?"
+      },
+      "answer": {
+        "zh": "8 节到 6:18 以及 7:12–26 用亚兰文写成，这是波斯帝国西部的外交与行政语言。内容是官方信件，所以保留原来的语言。读者不必在意翻译上的差异，但可以知道：这卷书引用了真实的官方往来文书。",
+        "en": "From verse 8 to 6:18 and in 7:12–26 the text is in Aramaic, the diplomatic and administrative language of the western Persian empire. These are official letters, so the original language is kept. Readers need not worry about translation but can know the book quotes actual official correspondence."
+      },
+      "relatedVerses": [
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "控告信里说了什么？",
+        "en": "What does the accusation letter say?"
+      },
+      "answer": {
+        "zh": "12–16 节信中说耶路撒冷是「反叛恶劣的城」，若重建，城墙完毕就不再进贡、交课、纳税，王必受亏损；又请王考察先王的实录。这封信以王的利益为话语，隐藏了写信人自己的动机。亚达薛西查考之后，也承认耶路撒冷古来有强大君王，但仍命令停工（19–22 节）。",
+        "en": "Verses 12–16 call Jerusalem a rebellious and wicked city that will stop paying tribute and taxes once its walls are done, to the king's loss, and ask him to search the records. The letter speaks in terms of the king's interest, concealing the writers' own motives. After searching, Artaxerxes concedes that Jerusalem once had powerful kings but still orders a halt (vv. 19–22)."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "工程停止意味着什么？",
+        "en": "What does the halt mean?"
+      },
+      "answer": {
+        "zh": "24 节说殿工停了十几年，直到大流士第二年。这是一段失望的时期：他们已经立了根基，却因为外力而停下。下一章先知哈该和撒迦利亚兴起来，使工程重新开始。读者可以看到，被阻挠不等于被神放弃。",
+        "en": "Verse 24 says work on the temple stopped until the second year of Darius, over a decade. It is a time of disappointment: the foundation laid, then halted by outside forces. In the next chapter the prophets Haggai and Zechariah rise and work resumes. Being obstructed is not being abandoned by God."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        24
+      ],
+      "tag": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "帮助被拒绝",
+        "en": "The Offer Declined"
+      },
+      "note": {
+        "zh": "难读的一幕。",
+        "en": "A difficult scene."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5
+      ],
+      "title": {
+        "zh": "使手发软",
+        "en": "Weakening Their Hands"
+      },
+      "note": {
+        "zh": "持续的阻挠。",
+        "en": "Continuing obstruction."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "控告信",
+        "en": "The Accusation Letter"
+      },
+      "note": {
+        "zh": "以王的利益为包装。",
+        "en": "Dressed in the king's interest."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24
+      ],
+      "title": {
+        "zh": "工程停止",
+        "en": "Work Ceases"
+      },
+      "note": {
+        "zh": "直到大流士第二年。",
+        "en": "Until Darius's second year."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "以撒哈顿",
+      "note": {
+        "zh": "亚述王，主前七世纪（凭记忆，需核对）。",
+        "en": "King of Assyria, seventh century BC (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "手发软",
+      "note": {
+        "zh": "原文 raphah，使人气馁。",
+        "en": "Hebrew raphah, to discourage."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "亚兰文",
+      "note": {
+        "zh": "波斯帝国西部的行政语言。",
+        "en": "Administrative language of the western Persian empire."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "实录",
+      "note": {
+        "zh": "原文 sefer divrei ha-zikronot。",
+        "en": "Hebrew sefer divrei ha-zikronot."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "停止",
+      "note": {
+        "zh": "原文 betel。",
+        "en": "Aramaic betel."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "善意和恶意常常用同样的语言说话，需要智慧辨别。同时也要小心，不要让警惕变成对所有人的怀疑。",
+    "en": "Goodwill and malice often speak the same language, and discernment is needed. Yet guard against letting caution turn into suspicion of everyone."
+  }
+}

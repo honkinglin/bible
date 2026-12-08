@@ -1,0 +1,256 @@
+{
+  "bookId": "ezra",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "以斯拉记 第 2 章：归回者名册",
+    "en": "Ezra 2: The List of Returnees"
+  },
+  "subtitle": {
+    "zh": "不可吃至圣的物，直到有用乌陵和土明决疑的祭司兴起来。",
+    "en": "not to eat the most holy things until there was a priest to consult the Urim and Thummim."
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "这一章是归回者的名册。从巴比伦掳到的人的子孙，同着所罗巴伯、耶书亚、尼希米、末底改等人回耶路撒冷和犹大（1–2）。名册按家族（3–35）、祭司（36–39）、利未人（40–42）、尼提宁和所罗门仆人后裔（43–58）排列。有人不能指明谱系，有三个祭司家族因找不到族谱被算为不洁，不得供祭司职任，直到有祭司用乌陵土明决疑（59–63）。会众共四万二千三百六十名，另有仆婢与歌唱男女（64–67）。族长们甘心献礼物，众人各住各城（68–70）。",
+    "en": "Descendants of those Nebuchadnezzar exiled return to Jerusalem and Judah, each to his town, with Zerubbabel, Jeshua, Nehemiah, Mordecai and others (1–2). The list gives families (3–35), priests (36–39), Levites (40–42), temple servants and Solomon's servants' descendants (43–58). Some cannot show their ancestry, and three priestly families whose records are not found are excluded until a priest can consult the Urim and Thummim (59–63). The assembly totals 42,360, with servants and singers (64–67). Some family heads give freewill offerings, and all settle in their towns (68–70)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么圣经要记这么长的名单？",
+        "en": "Why record such a long list?"
+      },
+      "answer": {
+        "zh": "名册表明归回不是抽象的口号，而是具体的家族、有名有姓的人。每个名字都是延续：被掳的人没有被神忘记，他们的后代回到了应许之地。读者可以把这些名字当作神信实的见证，而不必记住每一个。",
+        "en": "The list shows return is not an abstract slogan but concrete families of named people. Each name is continuity: the exiled were not forgotten, and their descendants return to the promised land. Readers can take the names as testimony to God's faithfulness without memorizing each."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        64,
+        70
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "数字与尼希米记第 7 章为什么有出入？",
+        "en": "Why do numbers differ from Nehemiah 7?"
+      },
+      "answer": {
+        "zh": "本章名册与尼希米记 7 章几乎平行，但个别数字和名字有差异（凭记忆，需核对）。常见的解释有：抄写时的流传差异、不同时间点的登记，或两处各自的取舍。64 节总数四万二千三百六十，与分项相加也有出入，学者常提出这是计入了未列出的人。读者宜承认差异，不勉强调和。",
+        "en": "This list nearly parallels Nehemiah 7 but differs in some numbers and names (from memory; to be checked). Common explanations: copying differences, registration at different moments, or each text's own selection. The total of 42,360 in verse 64 also differs from the sum of items, often explained as including unlisted people. Readers can acknowledge the differences without forcing harmony."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        64,
+        65,
+        66,
+        67
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "尼提宁是谁？",
+        "en": "Who are the Nethinim?"
+      },
+      "answer": {
+        "zh": "43–54 节的「尼提宁」意思是「被给予的人」，是在圣殿里做服务工作的人，传统上与大卫和众首领安排的人（8:20）有关，一些名字来自外族。他们和「所罗门仆人的后裔」（55–58 节）一起回来，说明归回的群体里也有在社会边缘的人。",
+        "en": "The Nethinim in verses 43–54, meaning 'those given', served in the temple and are linked in tradition with those David and the officials appointed (8:20); some names are of foreign origin. Together with the descendants of Solomon's servants (vv. 55–58), they show that the returning community included people on society's margins."
+      },
+      "relatedVerses": [
+        43,
+        55,
+        58
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么找不到族谱的祭司被排除？",
+        "en": "Why are priests without records excluded?"
+      },
+      "answer": {
+        "zh": "61–62 节说有三个祭司家族找不到族谱，因此「算为不洁」，不准供祭司职任。祭司的职分在律法里以血统为根据（民数记 3、18 章，凭记忆，需核对），所以谱系成了资格。63 节省长说，要等到有乌陵土明的祭司，再作决断，说明这个决定被保留，没有一概否定。读者可以看到：对职分的严谨，与对人的保留余地并存。",
+        "en": "Verses 61–62 say three priestly families who could not find their genealogies were 'unclean' for priesthood and barred from priestly duty. The law grounds priesthood in descent (Numbers 3 and 18; from memory; to be checked), so ancestry became qualification. Verse 63 has the governor defer until a priest can consult the Urim and Thummim, leaving the decision open rather than final. Strictness about office coexists with leaving room for the people."
+      },
+      "relatedVerses": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "族长的奉献说明什么？",
+        "en": "What do the family heads' gifts show?"
+      },
+      "answer": {
+        "zh": "68–69 节有些族长到了殿的地方，便甘心为殿献礼物：金子六万一千达利克、银子五千弥拿、祭司礼服一百件。重建还没开始，他们已经愿意付出。这与出埃及时百姓为帐幕乐意献上相似（出 35 章，凭记忆，需核对）。",
+        "en": "In verses 68–69 some family heads, on reaching the temple site, give freewill offerings: 61,000 darics of gold, 5,000 minas of silver and a hundred priestly garments. Before rebuilding begins they are willing to give, resembling the people's willing gifts for the tabernacle (Exodus 35; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        68,
+        69,
+        70
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "各归本城",
+        "en": "Each to His Own Town"
+      },
+      "note": {
+        "zh": "被掳者的后代回来。",
+        "en": "The exiles' descendants return."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        43,
+        55
+      ],
+      "title": {
+        "zh": "边缘者也回来",
+        "en": "The Marginal Return Too"
+      },
+      "note": {
+        "zh": "尼提宁与所罗门仆人。",
+        "en": "The Nethinim and Solomon's servants."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        61,
+        62,
+        63
+      ],
+      "title": {
+        "zh": "谱系与资格",
+        "en": "Genealogy and Qualification"
+      },
+      "note": {
+        "zh": "暂缓的决断。",
+        "en": "A decision deferred."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        68,
+        69
+      ],
+      "title": {
+        "zh": "甘心的奉献",
+        "en": "Freewill Gifts"
+      },
+      "note": {
+        "zh": "工程还没开始。",
+        "en": "Before the work begins."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "所罗巴伯",
+      "note": {
+        "zh": "大卫的后裔，省长。",
+        "en": "A descendant of David, governor."
+      }
+    },
+    {
+      "verse": 43,
+      "word": "尼提宁",
+      "note": {
+        "zh": "原文 netinim，「被给予的」。",
+        "en": "Hebrew netinim, 'given ones'."
+      }
+    },
+    {
+      "verse": 63,
+      "word": "乌陵和土明",
+      "note": {
+        "zh": "大祭司用来求问神的物件（凭记忆，需核对）。",
+        "en": "Objects the high priest used to inquire of God (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 64,
+      "word": "四万二千三百六十",
+      "note": {
+        "zh": "会众总数。",
+        "en": "The assembly's total."
+      }
+    },
+    {
+      "verse": 69,
+      "word": "达利克",
+      "note": {
+        "zh": "波斯金币。",
+        "en": "A Persian gold coin."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "每一个名字都有分量。在神的故事里，没有哪个人只是数字。",
+    "en": "Every name carries weight. In God's story no one is only a number."
+  }
+}
