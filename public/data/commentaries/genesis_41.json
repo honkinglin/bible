@@ -2,83 +2,118 @@
   "bookId": "genesis",
   "chapter": 41,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 41 章：约瑟升为宰相",
-    "en": "Genesis 41: Joseph Rises to Power"
+    "zh": "创世记 第 41 章：约瑟为法老解梦",
+    "en": "Genesis 41: Joseph Interprets Pharaoh's Dreams"
   },
   "subtitle": {
-    "zh": "约瑟为法老解七肥牛七瘦牛的梦，献策储粮，被立为埃及宰相。",
-    "en": "Joseph interprets Pharaoh's dreams of cows and grain, advises storing food, and is made ruler over Egypt."
+    "zh": "这不在乎我， 神必将平安的话回答法老。",
+    "en": "but God will give Pharaoh a sound answer."
   },
-  "readingTime": "11 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "过了两年，法老做了两个梦：七只肥牛被七只瘦牛吞吃，七个饱满的穗子被七个细弱的穗子吞吃。博士和术士都不能解。酒政想起约瑟，法老就叫人把他从监里召来。约瑟说：「这不在乎我，神必将平安的话回答法老。」他解说梦是一个：七个好年之后有七个荒年，神已定意要这样做，并建议法老选一个聪明智慧的人，管理全地，在丰年积蓄五谷。法老说：「像这样有神的灵在他里头的人，我们岂能找得着呢？」就立约瑟治理埃及，赐他戒指、细麻衣和金链，改名撒发那忒巴内亚，又给他娶亚西纳。约瑟三十岁。丰年他生了玛拿西与以法莲，荒年来临，各国人都来埃及向约瑟买粮。",
-    "en": "Two years later Pharaoh dreams of seven sleek cows eaten by seven thin ones, and seven plump heads of grain swallowed by seven thin ones. No magician or wise man can interpret. The cupbearer remembers Joseph, who is quickly brought from the dungeon. 'I cannot do it,' he says, 'but God will give Pharaoh a favorable answer.' He explains the dreams are one: seven years of plenty followed by seven of famine, which God has determined, and advises Pharaoh to appoint a discerning and wise man to store grain. Pharaoh says, 'Can we find anyone like this man, in whom is the spirit of God?' and sets Joseph over Egypt with signet ring, fine linen, and gold chain, renaming him Zaphenath-paneah and giving him Asenath. Joseph is thirty. During the plenty he has Manasseh and Ephraim; when the famine comes all lands come to Joseph to buy grain."
+    "zh": "两年后，法老梦见七只肥母牛被七只瘦母牛吃掉，又梦见七个饱满的穗子被七个细弱的穗子吞了，埃及的术士都不能解（1–8）。酒政这才想起约瑟，法老召他出监（9–14）。约瑟说「这不在乎我，神必将平安的话回答法老」，解明七个丰年之后有七个荒年，并建议选派有聪明智慧的人储粮（15–36）。法老立约瑟治理埃及全地，赐他印戒、新名和妻子亚西纳（37–45）。三十岁的约瑟在丰年积蓄粮食，生了玛拿西和以法莲（46–52）。荒年来到，各国都到埃及向约瑟买粮（53–57）。",
+    "en": "Two years later Pharaoh dreams of seven fat cows eaten by seven thin cows, and seven full ears of grain swallowed by seven thin ears; none of Egypt's magicians can interpret (1–8). The cupbearer finally remembers Joseph, and Pharaoh summons him from prison (9–14). Joseph says, 'It is not in me; God will give Pharaoh an answer', explains seven years of plenty followed by seven of famine, and advises appointing a wise man to store grain (15–36). Pharaoh sets Joseph over all Egypt, giving him his signet ring, a new name and a wife, Asenath (37–45). At thirty Joseph stores grain in the good years and has sons Manasseh and Ephraim (46–52). Famine comes, and all lands come to Joseph to buy grain (53–57)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "两个梦为什么是同一个意思？",
-        "en": "Why do the two dreams have the same meaning?"
+        "zh": "约瑟为什么说「这不在乎我」？",
+        "en": "Why did Joseph say 'It is not in me'?"
       },
       "answer": {
-        "zh": "约瑟说，法老的梦是一个，神把要做的事指示法老（41:25）。梦重复两次，是因为这事已经由神决定，而且快要成就（41:32）。这强调了事情的确定与紧迫。",
-        "en": "Joseph says Pharaoh's dreams are one: God has shown what he is about to do (41:25). The dream is doubled because the matter is firmly decided by God and will soon be carried out (41:32). It stresses certainty and urgency."
+        "zh": "在掌握自己命运的关键时刻，约瑟没有抬高自己，而是把能力归给神。这与他在监里对酒政说的话一致（40:8）。经过十三年的苦难，约瑟的谦卑与信靠更加成熟。",
+        "en": "At the moment that could decide his fate, Joseph did not promote himself but credited God, as he had told the cupbearer (40:8). Thirteen years of hardship had matured his humility and trust."
       },
       "relatedVerses": [
-        25,
-        28,
-        32
+        16
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "约瑟除了解梦，还提出什么？",
-        "en": "Beyond interpreting, what does Joseph propose?"
+        "zh": "约瑟娶埃及祭司的女儿，合适吗？",
+        "en": "Was it right for Joseph to marry an Egyptian priest's daughter?"
       },
       "answer": {
-        "zh": "约瑟建议找一个聪明智慧的人，设立官员，在丰年收取五分之一的粮食，储存起来供荒年使用（41:33-36）。他把属灵的启示转化为实际可行的方案。法老被说服，并任命约瑟本人。",
-        "en": "Joseph advises finding a discerning and wise man to appoint commissioners to collect a fifth of the harvest in the plenty and store it for famine (41:33-36). He turns spiritual revelation into a practical plan. Pharaoh is convinced and appoints Joseph himself."
+        "zh": "亚西纳是安城祭司的女儿，这是法老安排的婚姻，也是约瑟被纳入埃及上层的表示。经文没有批评这段婚姻，他们的儿子以法莲和玛拿西后来成为以色列的两个支派。这显示神的家庭也纳入了外邦人。",
+        "en": "Asenath was daughter of the priest of On, a marriage Pharaoh arranged, marking Joseph's entry into Egypt's elite. The text does not criticize it, and their sons Ephraim and Manasseh became two tribes of Israel. God's family includes foreigners."
       },
       "relatedVerses": [
-        33,
-        34,
-        35,
-        39
+        45,
+        50
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "两个儿子的名字有什么意思？",
-        "en": "What do the sons' names mean?"
+        "zh": "约瑟的储粮计划对今天有什么启发？",
+        "en": "What does Joseph's storage plan teach today?"
       },
       "answer": {
-        "zh": "玛拿西意为「使我忘记」，约瑟说神使他忘了一切苦楚和父家（41:51）。以法莲意为「使我昌盛」，因为神使他在受苦之地昌盛（41:52）。名字表达他对神的感恩。",
-        "en": "Manasseh means 'making to forget': God has made him forget all his hardship and his father's house (41:51). Ephraim means 'fruitful': God made him fruitful in the land of his affliction (41:52). The names express his gratitude to God."
+        "zh": "约瑟不只是解梦，也提出了具体可行的管理方案：在丰年储备，为荒年预备。这显示信仰与实际的智慧、规划并不冲突。今天的个人理财、公共政策中，也可以学习这种未雨绸缪的智慧。",
+        "en": "Joseph not only interpreted the dream but proposed a practical plan: store in plenty, prepare for famine. Faith and practical wisdom and planning do not conflict. Personal finance and public policy today can learn from such foresight."
       },
       "relatedVerses": [
-        50,
+        33,
+        34,
+        35,
+        36
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "埃及真的有过七年饥荒吗？",
+        "en": "Did Egypt really have a seven-year famine?"
+      },
+      "answer": {
+        "zh": "古埃及的农业依赖尼罗河的泛滥，河水不足就会造成饥荒。埃及文献中有关于多年饥荒的记载，如「饥荒碑」（凭记忆，需核对，其年代较晚）。目前没有考古证据能直接确认约瑟的这次饥荒。",
+        "en": "Egyptian agriculture depended on the Nile's flooding; low floods meant famine. Egyptian texts mention multi-year famines, such as the 'Famine Stele' (from memory, to be checked; it is late). No archaeological evidence directly confirms Joseph's famine."
+      },
+      "relatedVerses": [
+        30,
+        54
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "约瑟给儿子起的名字说明什么？",
+        "en": "What do the names of Joseph's sons show?"
+      },
+      "answer": {
+        "zh": "「玛拿西」意为「使我忘了一切的困苦和我父的全家」，「以法莲」意为「神使我在受苦的地方昌盛」。约瑟承认过去的痛苦，也看见神在痛苦之地赐下的祝福。医治不是假装没有受过伤。",
+        "en": "'Manasseh' means 'God has made me forget all my hardship and my father's house'; 'Ephraim', 'God has made me fruitful in the land of my affliction'. Joseph acknowledges past pain and sees God's blessing in the place of suffering. Healing does not pretend the wounds never happened."
+      },
+      "relatedVerses": [
         51,
         52
       ],
       "tag": {
-        "zh": "字词解释",
-        "en": "Word Study"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     }
   ],
@@ -86,52 +121,120 @@
     {
       "id": "h1",
       "verses": [
-        16
+        14
       ],
       "title": {
-        "zh": "这不在乎我，神必回答",
-        "en": "It Is Not in Me; God Will Answer"
+        "zh": "从监里出来",
+        "en": "Out of Prison"
       },
       "note": {
-        "zh": "约瑟将荣耀归给神。",
-        "en": "Joseph gives glory to God."
+        "zh": "等待十三年后，约瑟在一天之内被提拔。",
+        "en": "After thirteen years, Joseph is raised up in one day."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     },
     {
       "id": "h2",
       "verses": [
+        16
+      ],
+      "title": {
+        "zh": "这不在乎我",
+        "en": "It Is Not in Me"
+      },
+      "note": {
+        "zh": "约瑟把荣耀归给神，而不是自己。",
+        "en": "Joseph gives glory to God, not himself."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
         38
       ],
       "title": {
         "zh": "有神的灵在他里头",
-        "en": "A Man in Whom Is the Spirit of God"
+        "en": "The Spirit of God in Him"
       },
       "note": {
-        "zh": "法老对约瑟的评价。",
-        "en": "Pharaoh's verdict on Joseph."
+        "zh": "连外邦的法老也看见神在约瑟身上的工作。",
+        "en": "Even a foreign Pharaoh sees God at work in Joseph."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        52
+      ],
+      "title": {
+        "zh": "在受苦的地方昌盛",
+        "en": "Fruitful in Affliction"
+      },
+      "note": {
+        "zh": "神在苦难之地赐下祝福。",
+        "en": "God brings blessing in the place of suffering."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
+      "verse": 8,
+      "word": "术士",
+      "note": {
+        "zh": "埃及宫廷中掌管占卜和宗教文献的人。",
+        "en": "Court specialists in divination and sacred texts."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "剃头",
+      "note": {
+        "zh": "埃及人习惯剃须，约瑟按埃及礼仪见王。",
+        "en": "Egyptians were clean-shaven; Joseph follows court custom."
+      }
+    },
+    {
+      "verse": 42,
+      "word": "打印的戒指",
+      "note": {
+        "zh": "代表王的权柄，可以盖印发令。",
+        "en": "Royal authority to seal decrees."
+      }
+    },
+    {
       "verse": 45,
       "word": "撒发那忒巴内亚",
       "note": {
-        "zh": "法老给约瑟的埃及名字，具体意思学者有不同看法。",
-        "en": "Joseph's Egyptian name from Pharaoh; scholars differ on its meaning."
+        "zh": "埃及名，意思不确定，可能是「神说话，他就活着」。",
+        "en": "An Egyptian name of uncertain meaning, possibly 'God speaks and he lives'."
+      }
+    },
+    {
+      "verse": 46,
+      "word": "三十岁",
+      "note": {
+        "zh": "距被卖的十七岁已过了十三年。",
+        "en": "Thirteen years after being sold at seventeen."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "从监狱到宫廷，约瑟始终把荣耀归给神。把得到的位置视为服事人的机会。",
-    "en": "From prison to palace Joseph gives God the glory. Treat any position you gain as an opportunity to serve others."
+    "zh": "十三年的等待之后，约瑟在一天之内被提拔，但他没有忘记把荣耀归给神。今天可以想一想：在等待中我们如何保持忠心？在成功时又如何保持谦卑？",
+    "en": "After thirteen years of waiting, Joseph was raised up in a day, yet he did not forget to give glory to God. Today consider how we stay faithful in waiting and humble in success."
   }
 }

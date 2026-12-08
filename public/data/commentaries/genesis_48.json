@@ -2,38 +2,57 @@
   "bookId": "genesis",
   "chapter": 48,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 48 章：雅各为约瑟的儿子祝福",
-    "en": "Genesis 48: Jacob Blesses Joseph's Sons"
+    "zh": "创世记 第 48 章：雅各祝福以法莲和玛拿西",
+    "en": "Genesis 48: Jacob Blesses Ephraim and Manasseh"
   },
   "subtitle": {
-    "zh": "雅各收约瑟的两个儿子为己子，交叉双手，把右手按在次子以法莲头上。",
-    "en": "Jacob adopts Joseph's two sons and, crossing his hands, puts his right hand on the younger, Ephraim."
+    "zh": "就是一生牧养我直到今日的 神",
+    "en": "the God who has been my shepherd all my life to this day"
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "约瑟听说父亲病了，就带着玛拿西和以法莲去见他。雅各坐起来，说起神在路斯向他显现，赐福应许，又说约瑟在埃及所生的两个儿子，要归自己，如同流便和西缅。他提到拉结在回来路上死去。以色列年老眼昏，看不清，约瑟把两个儿子带到跟前，玛拿西在雅各的右边，以法莲在左边。但以色列却交叉双手，右手按在次子以法莲头上，为约瑟祝福：「愿我祖亚伯拉罕、我父以撒所事奉的神……救赎我脱离一切患难的使者，赐福与这两个童子。」约瑟不悦，想要更换，雅各说：「我知道，我儿，我知道。」最后他说，神必与他们同在，并把示剑地给约瑟。",
-    "en": "Hearing his father is ill, Joseph takes Manasseh and Ephraim to him. Jacob sits up and recalls God Almighty's appearance at Luz and promise, then declares Joseph's two Egyptian-born sons his own, like Reuben and Simeon. He recalls Rachel's death on the way. Israel's eyes are dim; Joseph brings the boys, Manasseh at Jacob's right and Ephraim at his left. But Israel crosses his hands, putting his right on the younger Ephraim, and blesses: 'May the God before whom my fathers Abraham and Isaac walked... the angel who has redeemed me from all harm, bless these boys.' Joseph objects, but Jacob says, 'I know, my son, I know.' God will be with them, and he gives Joseph a ridge of land at Shechem."
+    "zh": "雅各病重，约瑟带两个儿子来看他（1–2）。雅各回顾神在路斯向他显现的应许，宣布以法莲和玛拿西要归他，如同流便和西缅一样（3–7）。雅各眼睛昏花，约瑟让两个儿子靠近，雅各亲吻抱住他们，说「我想不到得见你的面，不料神又使我得见你的儿子」（8–11）。约瑟把玛拿西放在雅各右手、以法莲在左手，雅各却交叉双手，把右手按在弟弟以法莲头上，并为他们祝福（12–16）。约瑟不悦，想挪开父亲的手，雅各说「我知道……他的兄弟将来比他还大」（17–20）。最后雅各应许神必领他们回到列祖之地（21–22）。",
+    "en": "Jacob is ill, and Joseph brings his two sons (1–2). Jacob recalls God's promise at Luz and declares Ephraim and Manasseh his own, like Reuben and Simeon (3–7). Nearly blind, Jacob embraces and kisses them: 'I never expected to see your face, and now God has let me see your children' (8–11). Joseph places Manasseh at Jacob's right and Ephraim at his left, but Jacob crosses his hands, putting his right hand on the younger Ephraim, and blesses them (12–16). Joseph objects and tries to move his father's hand; Jacob says, 'I know… his younger brother will be greater' (17–20). Jacob promises God will bring them back to their fathers' land (21–22)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么雅各把右手放在次子身上？",
-        "en": "Why does Jacob put his right hand on the younger son?"
+        "zh": "雅各为什么交叉双手？",
+        "en": "Why did Jacob cross his hands?"
       },
       "answer": {
-        "zh": "雅各说「我知道」，意思是这是有意的（48:19）。这再次体现圣经中神不依照长幼次序拣选的主题：以撒胜过以实玛利，雅各胜过以扫，以法莲胜过玛拿西。重点在神的主权，而不是人的次序。",
-        "en": "Jacob says 'I know,' showing it is deliberate (48:19). It repeats the biblical theme that God does not choose by birth order: Isaac over Ishmael, Jacob over Esau, Ephraim over Manasseh. The emphasis is on God's sovereignty."
+        "zh": "右手代表较大的祝福，通常给长子。雅各故意把右手按在弟弟以法莲头上，再次显示神的拣选常颠覆长幼次序（亚伯、以撒、雅各、约瑟都不是长子）。后来以法莲确实成为北国最强大的支派，「以法莲」甚至成为北国的代称。",
+        "en": "The right hand signified the greater blessing, usually for the firstborn. Jacob deliberately placed it on younger Ephraim, again showing God's choice often overturns birth order (Abel, Isaac, Jacob, Joseph were not firstborn). Ephraim did become the northern kingdom's strongest tribe, even its byname."
       },
       "relatedVerses": [
-        13,
         14,
-        19
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「一生牧养我」的神是什么意思？",
+        "en": "What does 'the God who has shepherded me all my life' mean?"
+      },
+      "answer": {
+        "zh": "这是圣经第一次用「牧者」形容神。身为牧人的雅各，回顾一生——欺骗、逃亡、被欺骗、失去与重逢——看见神始终像牧人一样带领、保护他。诗篇 23 篇「耶和华是我的牧者」延续这个形象。",
+        "en": "This is the Bible's first use of 'shepherd' for God. Jacob, himself a shepherd, looks back on deceit, flight, being deceived, loss and reunion and sees God leading and protecting him like a shepherd throughout. Psalm 23, 'The LORD is my shepherd', continues the image."
+      },
+      "relatedVerses": [
+        15,
+        16
       ],
       "tag": {
         "zh": "核心教导",
@@ -41,42 +60,58 @@
       }
     },
     {
-      "id": "q2",
-      "question": {
-        "zh": "「收为己子」有什么意义？",
-        "en": "What does adopting the sons mean?"
-      },
-      "answer": {
-        "zh": "雅各说玛拿西和以法莲「要归我」，如同流便和西缅（48:5）。这使他们各自成为一个支派，约瑟因此得到双份的产业，这也是长子的权利。流便因罪失去了长子的权利（35:22；49:4）。",
-        "en": "Jacob says Ephraim and Manasseh are his, like Reuben and Simeon (48:5). Each becomes a tribe, giving Joseph a double portion, the firstborn's right. Reuben had lost this through sin (35:22; 49:4)."
-      },
-      "relatedVerses": [
-        5,
-        6,
-        22
-      ],
-      "tag": {
-        "zh": "历史背景",
-        "en": "Background"
-      }
-    },
-    {
       "id": "q3",
       "question": {
-        "zh": "雅各的祝福中有什么特别的称呼？",
-        "en": "What is distinctive in Jacob's blessing?"
+        "zh": "「救赎我脱离一切患难的那使者」指谁？",
+        "en": "Who is 'the angel who has redeemed me from all harm'?"
       },
       "answer": {
-        "zh": "他称神为「一生牧养我的神」，又称「救赎我脱离一切患难的使者」（48:15-16）。这是对自己一生的总结：在苦难与失败中，神一直引导、拯救他。这与 47:9 中「又少又苦」的话相呼应。",
-        "en": "He calls God 'the God who has been my shepherd all my life' and 'the angel who has redeemed me from all harm' (48:15-16). It summarizes his life: through trouble and failure God guided and rescued him, balancing 47:9's 'few and hard.'"
+        "zh": "雅各在这里把「神」与「使者」并列，可能指他在毗努伊勒摔跤的那位（32 章）。这是圣经第一次用「救赎」（go'el）一词，这个词后来用于至近的亲属赎回者（如路得记的波阿斯）。基督徒有人认为这是对基督的预示。",
+        "en": "Jacob sets 'God' and 'the angel' in parallel, perhaps recalling the one he wrestled at Peniel (ch. 32). It is the first use of 'redeem' (go'el), later used for the kinsman-redeemer (like Boaz in Ruth). Some Christians see a foreshadowing of Christ."
       },
       "relatedVerses": [
-        15,
         16
       ],
       "tag": {
-        "zh": "字词解释",
-        "en": "Word Study"
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "雅各收养孙子有什么意义？",
+        "en": "What does Jacob adopting his grandsons mean?"
+      },
+      "answer": {
+        "zh": "雅各宣布以法莲和玛拿西「是我的」，使他们与雅各的儿子同等，各自成为一个支派。这使约瑟实际上得到双份产业，相当于长子的名分（历代志上 5:1–2）。",
+        "en": "Jacob declares Ephraim and Manasseh 'mine', equal to his sons, each becoming a tribe. Joseph thus effectively receives a double portion, the firstborn's share (1 Chronicles 5:1–2)."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "雅各提起拉结的死是为了什么？",
+        "en": "Why does Jacob mention Rachel's death?"
+      },
+      "answer": {
+        "zh": "在谈到约瑟的儿子时，雅各突然想起他心爱的拉结死在路上（7 节）。这可能解释他为什么特别看重约瑟的儿子：他们是拉结的后代。几十年后，雅各对拉结的思念仍然深切。",
+        "en": "Speaking of Joseph's sons, Jacob suddenly recalls beloved Rachel dying on the road (v. 7). It may explain why he values Joseph's sons so: they are Rachel's descendants. Decades later his longing for her remains."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -84,19 +119,19 @@
     {
       "id": "h1",
       "verses": [
-        15
+        11
       ],
       "title": {
-        "zh": "一生牧养我的神",
-        "en": "The God Who Shepherded Me All My Life"
+        "zh": "不料又得见你的儿子",
+        "en": "Now I See Your Children Too"
       },
       "note": {
-        "zh": "雅各对神的见证。",
-        "en": "Jacob's testimony of God."
+        "zh": "雅各的盼望超过了他的想象。",
+        "en": "Jacob's hopes are exceeded beyond imagining."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
@@ -109,27 +144,96 @@
         "en": "Crossed Hands"
       },
       "note": {
-        "zh": "次子得到长子的福分。",
-        "en": "The younger gets the firstborn's blessing."
+        "zh": "神的祝福常颠覆人的次序与期待。",
+        "en": "God's blessing often overturns human order and expectation."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16
+      ],
+      "title": {
+        "zh": "一生牧养我的神",
+        "en": "The God Who Shepherded Me"
+      },
+      "note": {
+        "zh": "回顾一生，雅各看见神始终是他的牧者。",
+        "en": "Looking back, Jacob sees God has always been his shepherd."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21
+      ],
+      "title": {
+        "zh": "神必领你们回去",
+        "en": "God Will Bring You Back"
+      },
+      "note": {
+        "zh": "临终前，雅各仍坚信神的应许。",
+        "en": "At death's door Jacob still trusts God's promise."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 16,
-      "word": "使者",
+      "verse": 3,
+      "word": "路斯",
       "note": {
-        "zh": "这里与「神」并列，可能指神的显现或同在（参创世记 32:24-30）。",
-        "en": "Paralleled with 'God,' possibly pointing to God's manifestation or presence (cf. Genesis 32:24-30)."
+        "zh": "伯特利的旧名（28:19）。",
+        "en": "Bethel's old name (28:19)."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "以法莲",
+      "note": {
+        "zh": "约瑟的次子，后成为北国的主要支派。",
+        "en": "Joseph's younger son, later the northern kingdom's leading tribe."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "眼睛昏花",
+      "note": {
+        "zh": "与以撒年老眼花（27:1）呼应，但这次没有欺骗。",
+        "en": "Echoes Isaac's dim eyes (27:1), but this time without deceit."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "指着你们祝福",
+      "note": {
+        "zh": "至今犹太人在安息日仍用这句话为儿子祝福（凭记忆，需核对）。",
+        "en": "Jews still bless sons with these words on the Sabbath (from memory, to be checked)."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "一块地",
+      "note": {
+        "zh": "希伯来文 shekem，与示剑同音。",
+        "en": "Hebrew shekem, sounding like Shechem."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "年老回顾，雅各看到的是神一生的牧养。我们也可以回顾自己的人生，认出神的同在。",
-    "en": "Looking back in old age, Jacob sees God's lifelong shepherding. We too can look back and recognize God's presence."
+    "zh": "回顾一生，雅各看见神一直是牧养他的那一位，即使在他犯错和受苦的时候。今天可以花一点时间回顾：神在哪些时候牧养了我们？也可以为下一代祝福，把信仰传承下去。",
+    "en": "Looking back, Jacob saw God had always shepherded him, even through his wrongs and sufferings. Today take time to recall when God has shepherded us, and bless the next generation, passing on the faith."
   }
 }

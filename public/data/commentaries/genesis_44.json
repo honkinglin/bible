@@ -2,8 +2,8 @@
   "bookId": "genesis",
   "chapter": 44,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
@@ -11,47 +11,84 @@
     "en": "Genesis 44: The Silver Cup and Judah's Plea"
   },
   "subtitle": {
-    "zh": "约瑟把银杯放入便雅悯口袋，借此试验哥哥们；犹大愿代替便雅悯为奴。",
-    "en": "Joseph puts his cup in Benjamin's sack to test his brothers; Judah offers himself as a slave in Benjamin's place."
+    "zh": "现在求你容仆人住下，替这童子作我主的奴仆，叫童子和他哥哥们一同上去。",
+    "en": "Now please let your servant stay here as my lord’s slave in place of the boy."
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "约瑟吩咐管家，把粮食装满他们的口袋，把银子放在各人口里，又把他的银杯放在最小的口袋里。天一亮，他们起行，走不远，约瑟叫管家去追，指控他们偷了杯。他们说，若在谁身上搜出来，谁就死，其余的作奴隶。搜查，杯在便雅悯的口袋中。他们撕裂衣服，回到城里。约瑟说只留下偷杯的人为奴。犹大上前，详细地陈述父亲爱便雅悯，若不带他回去，父亲必死。他说：「求你容仆人留下，代替这童子作我主的奴仆，让童子与他哥哥们同上去。我若不带他回去，怎能见我的父呢？」",
-    "en": "Joseph has his steward fill the men's sacks with food, put each man's silver in his sack, and place his silver cup in the youngest's sack. At dawn they leave; soon the steward overtakes them and accuses them of stealing the cup. They declare that whoever has it shall die and the rest become slaves. The search finds it in Benjamin's sack. They tear their clothes and return. Joseph says only the one who stole it will be his slave. Judah steps forward and recounts how their father loves Benjamin and would die if he did not return, then pleads, 'Let your servant remain as my lord's slave in place of the boy, and let the boy go back with his brothers. How can I go back to my father without the boy?'"
+    "zh": "约瑟吩咐家宰把银杯放在便雅悯的口袋里（1–2）。弟兄们出城不远，家宰追上，指控他们偷了银杯，结果在便雅悯的口袋里搜出（3–12）。他们撕裂衣服，一同回城，在约瑟面前俯伏（13–14）。犹大说「神已经查出仆人的罪孽了」，愿意全体作奴仆；约瑟说只要拿杯的人作奴仆，其他人可以平平安安回去（15–17）。犹大近前恳求，述说父亲对便雅悯的爱，若失去他，父亲必悲惨地下阴间；他愿意代替便雅悯作奴仆（18–34）。",
+    "en": "Joseph has his steward put his silver cup in Benjamin's sack (1–2). Shortly after the brothers leave, the steward overtakes them and accuses them of theft; the cup is found in Benjamin's sack (3–12). They tear their clothes, return together and fall before Joseph (13–14). Judah says, 'God has uncovered your servants' guilt', offering all as slaves; Joseph says only the one with the cup must stay and the rest may go in peace (15–17). Judah steps forward and pleads, describing their father's love for Benjamin and that losing him would bring his father down to Sheol in sorrow; he offers to be a slave in Benjamin's place (18–34)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "约瑟为什么设下银杯的考验？",
-        "en": "Why does Joseph set up the cup test?"
+        "zh": "约瑟为什么要设这个局？",
+        "en": "Why did Joseph set this trap?"
       },
       "answer": {
-        "zh": "约瑟想看哥哥们对待便雅悯的态度：当有机会抛下受宠的弟弟，只求自己安全时，他们会不会重蹈卖约瑟的覆辙（44:17）。犹大的回应显示，他们真的变了。",
-        "en": "Joseph wants to see how the brothers treat Benjamin: given a chance to abandon the favored brother and save themselves, will they repeat selling Joseph (44:17)? Judah's response shows they have really changed."
+        "zh": "这是对哥哥们最后的考验：他们会像当年抛弃约瑟一样，为了自保而抛弃便雅悯吗？约瑟给了他们一个「平平安安回去」的机会。哥哥们的回答显示他们已经改变。",
+        "en": "It is the final test: would they abandon Benjamin to save themselves as they once abandoned Joseph? Joseph gives them a way to 'go in peace'. Their response shows they have changed."
       },
       "relatedVerses": [
         2,
-        12,
         17
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "犹大的恳求为什么重要？",
-        "en": "Why is Judah's plea important?"
+        "zh": "「神已经查出仆人的罪孽了」指的是什么罪？",
+        "en": "What guilt does 'God has uncovered your servants' guilt' refer to?"
       },
       "answer": {
-        "zh": "犹大放弃自己的自由，愿代替便雅悯为奴（44:33）。这是第 37 章的反转：当年他提议卖弟弟，如今他愿意卖自己。这种代替的爱使整个故事走向和好。",
-        "en": "Judah gives up his own freedom, offering to be a slave in Benjamin's place (44:33). It reverses chapter 37: once he proposed selling a brother, now he offers himself. Such substitutionary love moves the story toward reconciliation."
+        "zh": "他们并没有偷银杯，所以犹大说的罪孽很可能是当年卖约瑟的事。在他们看来，这是神追讨他们过去的罪。这显示他们的良心已被唤醒。",
+        "en": "They had not stolen the cup, so the guilt Judah speaks of is likely selling Joseph. They see it as God calling their past sin to account, showing their awakened conscience."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "约瑟用银杯「占卜」，这合适吗？",
+        "en": "Was it right for Joseph to 'divine' with the cup?"
+      },
+      "answer": {
+        "zh": "5 节和 15 节提到占卜，后来的律法禁止占卜（申命记 18:10）。约瑟可能是在扮演埃及官员的角色，用这话增加压力，未必真的用杯占卜。经文没有说约瑟真的这样做，他之前一再说解梦出于神。",
+        "en": "Verses 5 and 15 mention divination, which later law forbids (Deuteronomy 18:10). Joseph may be playing the Egyptian official, using the claim to add pressure, not actually divining. The text does not say he did, and he repeatedly credited God with interpretation."
+      },
+      "relatedVerses": [
+        5,
+        15
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "犹大的恳求为什么如此重要？",
+        "en": "Why is Judah's plea so important?"
+      },
+      "answer": {
+        "zh": "这是创世记中最长的一篇讲话。曾提议卖弟弟的犹大，现在愿意以自己代替弟弟作奴仆，只因不忍看父亲受苦。他甚至平静地接受父亲偏爱拉结的儿子的事实（27–29 节）。这种舍己的爱，基督徒常看作基督代替罪人的预表；犹大的后代也成为王室支派。",
+        "en": "It is the longest speech in Genesis. Judah, who proposed selling his brother, now offers himself as a slave in his brother's place because he cannot bear his father's pain. He even calmly accepts his father's favoritism toward Rachel's sons (vv. 27–29). Christians often see this self-giving love as foreshadowing Christ's substitution; Judah's line becomes the royal tribe."
       },
       "relatedVerses": [
         18,
+        30,
         33,
         34
       ],
@@ -61,21 +98,21 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q5",
       "question": {
-        "zh": "「占卜」的杯指什么？",
-        "en": "What is the 'divination' cup?"
+        "zh": "为什么全体弟兄都回城？",
+        "en": "Why did all the brothers return?"
       },
       "answer": {
-        "zh": "管家说这杯是约瑟用来占卜的（44:5）。这可能是约瑟扮作埃及官员的说法，经文没有说约瑟真的行占卜，他早就把解梦归功于神（40:8；41:16）。",
-        "en": "The steward says the cup is one by which Joseph practices divination (44:5). This may be part of his role as an Egyptian official; the text does not say Joseph truly divines, and he has always credited God for interpretation (40:8; 41:16)."
+        "zh": "约瑟只要求便雅悯留下，其他人可以离开，但他们「都撕裂衣服」，一同回城。二十年前他们抛弃了一个弟弟，现在没有人愿意抛下便雅悯。这是全家关系修复的关键时刻。",
+        "en": "Joseph required only Benjamin to stay, but they all tore their clothes and returned together. Twenty years earlier they abandoned a brother; now none will leave Benjamin. A key moment of family repair."
       },
       "relatedVerses": [
-        5
+        13
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -83,15 +120,33 @@
     {
       "id": "h1",
       "verses": [
+        13
+      ],
+      "title": {
+        "zh": "一同回城",
+        "en": "They All Returned"
+      },
+      "note": {
+        "zh": "这一次，没有一个兄弟被抛弃。",
+        "en": "This time no brother is abandoned."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
         16
       ],
       "title": {
-        "zh": "神查出了仆人的罪孽",
-        "en": "God Has Found Out Your Servants' Guilt"
+        "zh": "神查出了罪孽",
+        "en": "God Has Uncovered Our Guilt"
       },
       "note": {
-        "zh": "犹大把眼前的遭遇看作神对旧罪的追讨。",
-        "en": "Judah sees the present trouble as God's reckoning for old sin."
+        "zh": "哥哥们的良心终于面对过去的罪。",
+        "en": "The brothers' conscience faces their past sin."
       },
       "badge": {
         "zh": "核心教导",
@@ -99,36 +154,87 @@
       }
     },
     {
-      "id": "h2",
+      "id": "h3",
+      "verses": [
+        30,
+        31
+      ],
+      "title": {
+        "zh": "父亲的命与童子相连",
+        "en": "His Life Is Bound Up with the Boy's"
+      },
+      "note": {
+        "zh": "犹大真切地顾念父亲的痛苦。",
+        "en": "Judah genuinely cares about his father's pain."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
       "verses": [
         33
       ],
       "title": {
-        "zh": "求你容仆人代替",
-        "en": "Let Your Servant Remain Instead"
+        "zh": "替这童子作奴仆",
+        "en": "A Slave in the Boy's Place"
       },
       "note": {
-        "zh": "犹大的舍己。",
-        "en": "Judah's self-sacrifice."
+        "zh": "犹大以自己代替弟弟，展现舍己的爱。",
+        "en": "Judah offers himself in his brother's place, showing self-giving love."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
+      "verse": 2,
+      "word": "银杯",
+      "note": {
+        "zh": "约瑟个人的珍贵物品。",
+        "en": "Joseph's personal valuable."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "占卜",
+      "note": {
+        "zh": "古代近东有用杯中液体占卜的做法。",
+        "en": "Ancient Near Eastern divination by liquid in a cup."
+      }
+    },
+    {
       "verse": 13,
       "word": "撕裂衣服",
       "note": {
-        "zh": "悲痛与绝望的表示。",
-        "en": "A sign of grief and despair."
+        "zh": "表示极度悲痛，与雅各当年为约瑟撕衣（37:34）呼应。",
+        "en": "Deep grief, echoing Jacob's tearing his clothes for Joseph (37:34)."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "年老所生的",
+      "note": {
+        "zh": "同样的话曾用来形容约瑟（37:3）。",
+        "en": "The same phrase once described Joseph (37:3)."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "作保",
+      "note": {
+        "zh": "犹大履行在 43:9 的承诺。",
+        "en": "Judah fulfills his pledge of 43:9."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "真正的改变常在压力下显明。愿意为别人付出代价，是爱的明证。",
-    "en": "Real change shows under pressure. Willingness to pay a cost for others is proof of love."
+    "zh": "犹大从出卖兄弟到愿意代替弟弟受苦，显示真正的悔改会改变行为。今天可以想一想：我们是否愿意为了别人的益处，放下自己的利益？人的过去不一定决定他的将来。",
+    "en": "Judah went from selling a brother to offering himself in a brother's place: true repentance changes behavior. Today consider whether we will set aside our interests for another's good. A person's past need not determine their future."
   }
 }

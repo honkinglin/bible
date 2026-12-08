@@ -2,82 +2,117 @@
   "bookId": "genesis",
   "chapter": 47,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 47 章：歌珊地与饥荒的政策",
-    "en": "Genesis 47: Goshen and the Famine Policy"
+    "zh": "创世记 第 47 章：雅各见法老与约瑟的饥荒政策",
+    "en": "Genesis 47: Jacob Before Pharaoh and Joseph's Famine Policy"
   },
   "subtitle": {
-    "zh": "雅各见法老，一家安居歌珊；约瑟在饥荒中为法老收购土地；雅各嘱咐葬在迦南。",
-    "en": "Jacob meets Pharaoh and the family settles in Goshen; Joseph acquires Egypt's land for Pharaoh in the famine; Jacob asks to be buried in Canaan."
+    "zh": "我平生的年日又少又苦",
+    "en": "My years have been few and hard"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "约瑟引五个哥哥见法老，他们说自己是牧人，法老叫他们住在歌珊地。约瑟又带父亲雅各见法老，法老问他多大年纪，雅各说：「我寄居的年日是一百三十岁，我平生的年日又少又苦。」雅各为法老祝福。饥荒越发严重，埃及和迦南的人先拿银子买粮，再卖牲畜，最后卖了田地和自身给法老。约瑟为法老买了全地，只有祭司的地没有买。约瑟定下规矩：收成的五分之一归法老。百姓说：「你救了我们的命。」雅各在埃及住了十七年，活到一百四十七岁。他叫约瑟起誓，要把他葬在祖先的墓地，约瑟应许了，以色列在床头上敬拜。",
-    "en": "Joseph presents five brothers to Pharaoh, who say they are shepherds, and Pharaoh settles them in Goshen. Joseph brings Jacob before Pharaoh, who asks his age: 'The years of my sojourn are 130; few and hard have been the years of my life.' Jacob blesses Pharaoh. As the famine worsens, Egyptians and Canaanites spend their silver, then livestock, then land and themselves for food. Joseph acquires all Egypt's land for Pharaoh except the priests' land and sets a law that a fifth belongs to Pharaoh. The people say, 'You have saved our lives.' Jacob lives seventeen years in Egypt, to 147. He makes Joseph swear to bury him with his fathers, and Israel bows in worship at the head of his bed."
+    "zh": "约瑟带五个兄弟见法老，他们说自己是牧人，求住在歌珊，法老答应（1–6）。约瑟带雅各见法老，雅各为法老祝福，说「我平生的年日又少又苦」（7–10）。约瑟照法老的吩咐，把兰塞地给家人居住，并供养他们（11–12）。饥荒加重，埃及人先用银子、再用牲畜、最后用田地和自身向约瑟换粮，土地都归法老，人民成为法老的佃农，收成的五分之一归法老（13–26）。以色列人在歌珊生养众多（27）。雅各临终前要约瑟起誓，把他葬在祖坟（28–31）。",
+    "en": "Joseph presents five brothers to Pharaoh; they say they are shepherds and ask to live in Goshen, and Pharaoh agrees (1–6). Joseph brings Jacob before Pharaoh; Jacob blesses Pharaoh and says, 'My years have been few and hard' (7–10). Joseph settles his family in the land of Rameses and provides for them (11–12). As famine deepens, Egyptians trade silver, then livestock, then land and themselves for grain; the land becomes Pharaoh's, the people his tenants, owing a fifth of the harvest (13–26). Israel grows numerous in Goshen (27). Near death, Jacob makes Joseph swear to bury him with his fathers (28–31)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "雅各为什么说自己的年日「又少又苦」？",
-        "en": "Why does Jacob call his years 'few and hard'?"
+        "zh": "约瑟的饥荒政策是智慧还是压迫？",
+        "en": "Was Joseph's famine policy wise or oppressive?"
       },
       "answer": {
-        "zh": "雅各活了一百三十岁，仍觉得比祖先短，也经历了逃亡、欺骗、丧亲等苦难（47:9）。这是诚实的自我评价。但他同时是一个被神祝福并有权给法老祝福的人（47:7,10），这显示属灵地位与生活艰难并不矛盾。",
-        "en": "At 130 Jacob still feels his life is shorter than his fathers' and marked by flight, deceit and bereavement (47:9). It is an honest self-assessment. Yet he is the one who blesses Pharaoh (47:7, 10), showing that spiritual stature and hardship coexist."
+        "zh": "这是有争议的问题。有人认为约瑟在危机中拯救了全国，人民自己说「你救了我们的性命」，五分之一的税在古代算温和（凭记忆，需核对）。也有人认为这使埃及人失去土地与自由，集中了法老的权力，为后来以色列人被奴役埋下伏笔。经文如实记载，没有直接评价，读者可以思考危机中权力与公义的关系。",
+        "en": "This is contested. Some see Joseph saving the nation in crisis; the people say, 'You have saved our lives', and a one-fifth tax was moderate by ancient standards (from memory, to be checked). Others see Egyptians losing land and freedom, concentrating Pharaoh's power and foreshadowing Israel's later enslavement. The text records without direct evaluation, inviting reflection on power and justice in crisis."
       },
       "relatedVerses": [
-        7,
-        9,
-        10
+        19,
+        21,
+        25,
+        26
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "约瑟的土地政策该怎么看？",
-        "en": "How should we view Joseph's land policy?"
+        "zh": "雅各为法老祝福有什么意义？",
+        "en": "What does Jacob blessing Pharaoh signify?"
       },
       "answer": {
-        "zh": "约瑟用储存的粮食换取百姓的银子、牲畜、土地与人身，使一切归法老（47:20-21）。人民说「你救了我们的命」（47:25），显示他们是感激的。这个政策也使埃及人成为附属，后来也为以色列在埃及的奴役埋下背景。经文没有评价它是否公义，读者需要自己思考。",
-        "en": "Joseph exchanges stored grain for the people's silver, livestock, land, and persons, putting all under Pharaoh (47:20-21). The people say 'You have saved our lives' (47:25), showing gratitude. The policy made Egyptians dependent and also forms background to Israel's later servitude. The text does not judge its justice; readers must reflect."
+        "zh": "一个年老的外族牧人，为世上最有权势的君王祝福。按希伯来书 7:7「位分大的给位分小的祝福」，这显示雅各在属灵上的地位，也部分应验了「地上的万族都要因你得福」（12:3）。",
+        "en": "An aged foreign shepherd blesses the world's most powerful king. Following Hebrews 7:7, 'the lesser is blessed by the greater', it shows Jacob's spiritual standing and partly fulfills 'all families of the earth will be blessed through you' (12:3)."
       },
       "relatedVerses": [
-        20,
-        21,
-        25
+        7,
+        10
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "雅各为什么要葬在迦南？",
-        "en": "Why does Jacob want burial in Canaan?"
+        "zh": "雅各说「又少又苦」，是在抱怨吗？",
+        "en": "Was Jacob complaining with 'few and hard'?"
       },
       "answer": {
-        "zh": "雅各要求不要葬在埃及，而是葬在祖先的墓地（47:29-30）。这表明他对神应许之地的信心：虽然住在埃及，他的归属仍在迦南。希伯来书 11:21 提到他倚着杖头敬拜。",
-        "en": "Jacob asks not to be buried in Egypt but with his fathers (47:29-30). It expresses faith in the promised land: though living in Egypt, he belongs in Canaan. Hebrews 11:21 mentions his worship leaning on his staff."
+        "zh": "一百三十岁的雅各与亚伯拉罕（175 岁）、以撒（180 岁）相比确实较短，而他一生经历欺骗、逃亡、失去爱妻、以为失去爱子。这是诚实的回顾，而不只是抱怨。信仰允许我们诚实地承认人生的艰难。",
+        "en": "At 130 Jacob is younger than Abraham (175) and Isaac (180), and his life included deceit, flight, losing his beloved wife and thinking he had lost his son. It is honest reflection, not mere complaint. Faith allows us to admit life's hardship."
+      },
+      "relatedVerses": [
+        9
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么祭司的地没有被卖？",
+        "en": "Why was the priests' land not sold?"
+      },
+      "answer": {
+        "zh": "22 节说祭司从法老那里得到固定的口粮，所以不需要卖地。这反映古埃及神庙拥有大量土地和特权（凭记忆，需核对）。",
+        "en": "Verse 22 says the priests received a fixed allowance from Pharaoh, so they did not sell land. It reflects Egyptian temples' extensive land and privilege (from memory, to be checked)."
+      },
+      "relatedVerses": [
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "雅各为什么坚持要葬在迦南？",
+        "en": "Why did Jacob insist on burial in Canaan?"
+      },
+      "answer": {
+        "zh": "埋葬在祖坟（麦比拉洞）表示他相信神的应许：迦南地终将属于他的后裔。即使身在埃及，他的盼望仍在应许之地。",
+        "en": "Burial in the ancestral tomb (Machpelah) expressed faith in God's promise that Canaan would belong to his descendants. Though in Egypt, his hope remained in the promised land."
       },
       "relatedVerses": [
         29,
-        30,
-        31
+        30
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -85,52 +120,120 @@
     {
       "id": "h1",
       "verses": [
-        9
+        7
       ],
       "title": {
-        "zh": "我寄居的年日",
-        "en": "The Years of My Sojourn"
+        "zh": "雅各为法老祝福",
+        "en": "Jacob Blesses Pharaoh"
       },
       "note": {
-        "zh": "雅各对人生的总结。",
-        "en": "Jacob's summary of his life."
-      },
-      "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        30
-      ],
-      "title": {
-        "zh": "葬在祖先的墓地",
-        "en": "Bury Me with My Fathers"
-      },
-      "note": {
-        "zh": "对应许之地的盼望。",
-        "en": "Hope in the promised land."
+        "zh": "年老的牧人为最有权势的君王祝福。",
+        "en": "An aged shepherd blesses the most powerful king."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9
+      ],
+      "title": {
+        "zh": "又少又苦",
+        "en": "Few and Hard"
+      },
+      "note": {
+        "zh": "雅各诚实地回顾自己艰难的一生。",
+        "en": "Jacob honestly reviews his hard life."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21
+      ],
+      "title": {
+        "zh": "人民成为佃农",
+        "en": "The People Become Tenants"
+      },
+      "note": {
+        "zh": "危机中的政策带来权力集中，引人深思。",
+        "en": "Crisis policy concentrates power, inviting reflection."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27
+      ],
+      "title": {
+        "zh": "生养众多",
+        "en": "Fruitful and Numerous"
+      },
+      "note": {
+        "zh": "在外邦之地，神的应许继续成就。",
+        "en": "In a foreign land God's promise continues."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 6,
-      "word": "歌珊",
+      "verse": 9,
+      "word": "寄居",
       "note": {
-        "zh": "埃及东北部的肥沃牧地。",
-        "en": "Fertile pastureland in the northeast of Egypt."
+        "zh": "雅各把人生看作寄居的旅程。",
+        "en": "Jacob views life as a sojourn."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "兰塞",
+      "note": {
+        "zh": "歌珊地区的另一个名称。",
+        "en": "Another name for the Goshen region."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "五分之一",
+      "note": {
+        "zh": "人民把收成的五分之一交给法老。",
+        "en": "The people paid a fifth of the harvest to Pharaoh."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "一百四十七岁",
+      "note": {
+        "zh": "雅各在埃及又活了十七年。",
+        "en": "Jacob lived seventeen more years in Egypt."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "床头",
+      "note": {
+        "zh": "七十士译本作「杖头」，希伯来书 11:21 采用此读法。",
+        "en": "The Septuagint reads 'staff', followed by Hebrews 11:21."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "我们的身份不在于居住何处，而在于属于谁。即使在异乡，也可以保持对神应许的盼望。",
-    "en": "Our identity lies not in where we live but whose we are. Even in a foreign land we can keep hope in God's promise."
+    "zh": "雅各诚实地说自己的一生「又少又苦」，却仍然为法老祝福，也把盼望放在神的应许上。今天可以诚实面对人生的艰难，同时思考：在危机中，我们如何行使手中的权力，才能既有效又公义？",
+    "en": "Jacob honestly called his life 'few and hard', yet he blessed Pharaoh and set his hope on God's promise. Today we can face life's hardships honestly and consider how to use whatever power we hold in crisis, effectively and justly."
   }
 }

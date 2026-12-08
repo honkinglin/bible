@@ -1,156 +1,240 @@
 {
   "bookId": "john",
   "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
   "title": {
-    "zh": "约翰福音 第 1 章：太初有道·光照进黑暗",
-    "en": "John Chapter 1: The Word Made Flesh & Light in the Darkness"
+    "zh": "约翰福音 第 1 章：道成了肉身",
+    "en": "John 1: The Word Became Flesh"
   },
   "subtitle": {
-    "zh": "超越哲学的伟大奥秘：宇宙的源头亲自披上肉身走入人群",
-    "en": "Beyond Philosophy: The Cosmic Architect Stepped Into Human History"
+    "zh": "道成了肉身，住在我们中间",
+    "en": "The Word became flesh and made His dwelling among us."
   },
-  "readingTime": "4 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "马太和路加讲耶稣降生，从马槽和家谱讲起；而约翰一落笔，直接把镜头拉回到比创世记还要深远的永恒！约翰借用了希腊哲学家苦思冥想的'道'（Logos，意为宇宙理性与终极秩序），然后掷地有声地说：'这个道不是冷冰冰的哲学概念，祂成了有血有肉的人，住在我们中间！'",
-    "en": "While Matthew and Luke begin with genealogies and a manger, John zooms out to eternity before time itself! He borrows the ultimate concept of Greek philosophy—'Logos' (the underlying logic and reason of the universe)—and declares something mind-bending: This Logos is not a distant abstract theory, but a person who entered human history to pitch His tent among us!"
+    "zh": "约翰福音以「太初有道」开始：道与神同在，道就是神，万物借着他造成，他是照亮人的光（1–5）。施洗约翰为光作见证（6–8）。真光来到世间，世人却不认识他，凡接待他的，就赐他们权柄作神的儿女（9–13）。「道成了肉身，住在我们中间」，充满恩典和真理（14–18）。施洗约翰向耶路撒冷来的祭司和利未人说明自己不是基督，又指着耶稣说「看哪，神的羔羊」（19–34）。安得烈、彼得、腓力、拿但业相继跟从耶稣，耶稣应许他们要看见更大的事（35–51）。",
+    "en": "John's Gospel opens, 'In the beginning was the Word': the Word was with God and was God; all things were made through him; he is the light of humanity (1–5). John the Baptist bears witness to the light (6–8). The true light came into the world, but the world did not know him; to all who received him he gave the right to become children of God (9–13). 'The Word became flesh and dwelt among us', full of grace and truth (14–18). John tells priests and Levites from Jerusalem he is not the Christ, then points to Jesus: 'Look, the Lamb of God' (19–34). Andrew, Peter, Philip and Nathanael follow Jesus, who promises they will see greater things (35–51)."
   },
   "qaList": [
     {
-      "id": "jq1",
+      "id": "q1",
       "question": {
-        "zh": "什么是'道'（Logos）？为什么约翰用这个词来指耶稣？",
-        "en": "What does 'Logos' (The Word) mean, and why did John use it to describe Jesus?"
+        "zh": "「道」是什么意思？",
+        "en": "What does 'the Word' mean?"
       },
       "answer": {
-        "zh": "在当时希腊哲学（如斯多葛学派）里，'Logos'是维系宇宙运转的最高理性和法则；而在犹太人文化中，'神的话'代表造天地的无上能力。约翰把两者的精髓融合在一起，向当时全世界的人宣告：无论你们寻找的是宇宙的终极真理，还是至高者的权柄，都在耶稣基督身上完全体现！",
-        "en": "For ancient Greeks, 'Logos' was the supreme cosmic reason holding the universe together. For Jews, God's 'Word' (Dabar) was the unstoppable creative force. John masterfully bridge both worlds: whoever seeks the deepest ultimate truth of the cosmos, it is fully revealed and personified in Jesus Christ!"
+        "zh": "希腊文 logos 有「话语」「理性」的意思。对犹太读者，它让人想起创世记 1 章神借话语创造，以及旧约中神的智慧；对希腊读者，它让人想起贯穿宇宙的理性原则。约翰用这个词说：那创造并维系万物的，已经成为一个人，就是耶稣。",
+        "en": "Greek logos means 'word' or 'reason'. For Jewish readers it recalls God creating by speech in Genesis 1 and God's wisdom in the Old Testament; for Greek readers, the rational principle running through the cosmos. John uses it to say that the one who created and sustains all things has become a human being: Jesus."
+      },
+      "relatedVerses": [
+        1,
+        3,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「道就是神」又「与神同在」，不矛盾吗？",
+        "en": "Isn't 'the Word was God' yet 'with God' contradictory?"
+      },
+      "answer": {
+        "zh": "这两句同时说明道与神有区别（「同在」，表示关系），又本质相同（「就是神」）。基督教后来以「三位一体」的教义表达这一点：一位神，有父、子、圣灵三个位格。耶和华见证人等团体把它译为「道是一个神」，主流基督教学者认为这不符合希腊文的语法和上下文。",
+        "en": "The two lines say the Word is distinct from God ('with', a relationship) and of the same nature ('was God'). Christianity later expressed this as the Trinity: one God in three persons, Father, Son and Spirit. Groups like Jehovah's Witnesses translate 'the Word was a god'; mainstream scholars consider this inconsistent with Greek grammar and context."
       },
       "relatedVerses": [
         1,
         2,
+        18
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「住在我们中间」有什么特别的意义？",
+        "en": "What is special about 'dwelt among us'?"
+      },
+      "answer": {
+        "zh": "希腊文直译是「搭帐棚」，让人想起旷野中神同在的会幕和充满会幕的荣耀（出埃及记 40:34）。约翰说，神的同在不再住在帐幕或圣殿里，而是在耶稣这个人身上。",
+        "en": "Literally 'tabernacled', recalling the wilderness tabernacle where God's glory dwelt (Exodus 40:34). John says God's presence now dwells not in tent or temple but in the person of Jesus."
+      },
+      "relatedVerses": [
         14
       ],
       "tag": {
-        "zh": "文化哲学",
-        "en": "Philosophy Bridge"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
-      "id": "jq2",
+      "id": "q4",
       "question": {
-        "zh": "第 5 节说'光照在黑暗里，黑暗却没有胜过光'，为什么说黑暗赢不了？",
-        "en": "Verse 5 says 'The light shines in the darkness, and the darkness has not overcome it'—why can't darkness win?"
+        "zh": "约翰福音中的「犹太人」是指所有犹太民族吗？",
+        "en": "Does 'the Jews' in John mean all Jewish people?"
       },
       "answer": {
-        "zh": "物理常识告诉我们：黑暗从来不是一种实体力量，黑暗仅仅是'光的缺失'！在最漆黑的房间里，只要擦亮一根微小的火柴，黑暗就必须后退。这就是福音书对人生的宣告：不论世间的苦难、邪恶与内心的阴霾看似多么庞大，在真光面前，黑暗没有反抗的能力。",
-        "en": "Basic physics teaches us that darkness has no substance; it is merely the absence of light. In a pitch-black cavern, a single match instantly conquers the dark. John's message is clear: no matter how overwhelming grief, suffering, or confusion appear, darkness has zero power to snuff out the True Light."
+        "zh": "约翰福音中的「犹太人」常指耶路撒冷的宗教领袖（如 19 节差派祭司和利未人的那些人），而不是整个民族；耶稣和门徒自己都是犹太人。历史上这些经文曾被误用来煽动反犹太主义，造成可怕的伤害。这绝不能成为仇视或歧视犹太人的依据。",
+        "en": "'The Jews' in John often refers to Jerusalem's religious authorities (as those who sent priests and Levites in v. 19), not the whole people; Jesus and his disciples were themselves Jewish. Historically these texts were misused to fuel antisemitism with terrible harm. They can never justify hostility toward or discrimination against Jewish people."
       },
       "relatedVerses": [
-        4,
-        5,
-        9
+        11,
+        19
       ],
       "tag": {
-        "zh": "生命启发",
-        "en": "Life Truth"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
-      "id": "jq3",
+      "id": "q5",
       "question": {
-        "zh": "第 46 节拿但业说的'拿撒勒还能出什么好的吗？'反映了什么心态？",
-        "en": "In verse 46, Nathanael asks: 'Can anything good come from Nazareth?' What does this reveal?"
+        "zh": "「神的羔羊」是什么意思？",
+        "en": "What does 'the Lamb of God' mean?"
       },
       "answer": {
-        "zh": "拿撒勒在当时是个微不足道、甚至被名门正派鄙视的偏僻小村庄，拿但业脱口而出的是典型的地域偏见。但腓力的回答绝了，他没有长篇大论争辩，只说了一句：'你来看！'（Come and see!）。圣经从来不怕你的怀疑与好奇，只要你亲自来看。",
-        "en": "Nazareth was an obscure, rugged border town often looked down upon with prejudice. Nathanael's snarky comment reflects raw skepticism. But Philip's response is legendary: he doesn't debate, he simply invites: 'Come and see!' Authentic faith welcomes honest questions and invites direct personal encounter."
+        "zh": "这个称号可能联系几个旧约背景：逾越节的羔羊（出埃及记 12 章）、以赛亚书 53:7 被牵到宰杀之地的羊羔，以及创世记 22:8「神必自己预备羊羔」。约翰宣告耶稣就是神预备的那一位，要「除去世人罪孽」。",
+        "en": "The title may draw on several Old Testament backgrounds: the Passover lamb (Exodus 12), the lamb led to slaughter in Isaiah 53:7, and 'God will provide the lamb' in Genesis 22:8. John declares Jesus is the one God provided to 'take away the sin of the world'."
       },
       "relatedVerses": [
-        45,
-        46
+        29,
+        36
       ],
       "tag": {
-        "zh": "接地气日常",
-        "en": "Real Talk"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
   "keyHighlights": [
     {
-      "id": "jh1",
+      "id": "h1",
       "verses": [
         1
       ],
       "title": {
-        "zh": "太初有道，神圣宣言",
-        "en": "The Eternal Word"
+        "zh": "太初有道",
+        "en": "In the Beginning Was the Word"
       },
       "note": {
-        "zh": "『太初有道，道与神同在，道就是神。』约翰回响了创世记的起初，但直接揭示了造物源头与基督的神性。",
-        "en": "'In the beginning was the Word, and the Word was with God, and the Word was God.' An echo of Genesis pointing to the eternal majesty of Christ."
+        "zh": "约翰福音从创造之先开始讲述耶稣。",
+        "en": "John begins Jesus' story before creation."
       },
       "badge": {
-        "zh": "巅峰金句",
-        "en": "Masterpiece"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
-      "id": "jh2",
+      "id": "h2",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "作神的儿女",
+        "en": "Children of God"
+      },
+      "note": {
+        "zh": "凡接待他、信他名的人，都得着成为神儿女的权柄。",
+        "en": "All who receive him and believe receive the right to become God's children."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
       "verses": [
         14
       ],
       "title": {
-        "zh": "道成了肉身，搭帐棚在我们中间",
+        "zh": "道成了肉身",
         "en": "The Word Became Flesh"
       },
       "note": {
-        "zh": "希腊文'住在我们中间'字面意思是'搭起帐棚'（Tabernacled）。神不是高高在上的遥远审判者，祂亲自涉足尘世的尘土与眼泪。",
-        "en": "The Greek word for 'dwelt among us' literally means 'pitched His tent'. God is not an unapproachable spectator; He stepped into our messy, dusty human reality."
+        "zh": "永恒的神进入人类的历史与身体。",
+        "en": "The eternal God enters human history and flesh."
       },
       "badge": {
-        "zh": "核心救赎",
-        "en": "Incarnation"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     },
     {
-      "id": "jh3",
+      "id": "h4",
       "verses": [
-        39
+        29
       ],
       "title": {
-        "zh": "来，你们来看！",
-        "en": "'Come, and you will see'"
+        "zh": "神的羔羊",
+        "en": "The Lamb of God"
       },
       "note": {
-        "zh": "门徒问耶稣'你在哪里住？'，耶稣没有给哲理答卷，而是温和邀请他们共度时光。信仰是一场真实的同行，而非纸上谈兵。",
-        "en": "When seekers asked where Jesus was staying, He didn't hand out a dry lecture. He warmly invited: 'Come and see.' Faith is about living relationship and presence."
+        "zh": "施洗约翰指出耶稣就是除去世人罪孽的那一位。",
+        "en": "John the Baptist points to Jesus as the one who takes away the world's sin."
       },
       "badge": {
-        "zh": "亲切邀请",
-        "en": "Warm Invitation"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 1,
-      "word": "道 / Logos",
+      "verse": 5,
+      "word": "不接受",
       "note": {
-        "zh": "跨越古希腊与希伯来思想的桥梁概念，指向宇宙的终极意志与表达。",
-        "en": "The divine bridge uniting Hebrew revelation and Greek yearning for ultimate cosmic reason."
+        "zh": "希腊文可译作「不明白」或「胜不过」。",
+        "en": "Greek can mean 'comprehend' or 'overcome'."
       }
     },
     {
-      "verse": 29,
-      "word": "看哪，神的羔羊",
+      "verse": 18,
+      "word": "独生子",
       "note": {
-        "zh": "施洗约翰借用了逾越节羔羊与以赛亚苦难仆人的意象。",
-        "en": "Evoking the Passover lamb and the Suffering Servant who bears the world's weight."
+        "zh": "希腊文 monogenēs，强调独特无二。",
+        "en": "Greek monogenēs, stressing uniqueness."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "那先知",
+      "note": {
+        "zh": "指申命记 18:15 所应许像摩西的先知。",
+        "en": "The prophet like Moses promised in Deuteronomy 18:15."
+      }
+    },
+    {
+      "verse": 42,
+      "word": "矶法",
+      "note": {
+        "zh": "亚兰文「石头」，希腊文即彼得。",
+        "en": "Aramaic 'rock', Greek Peter."
+      }
+    },
+    {
+      "verse": 46,
+      "word": "拿撒勒",
+      "note": {
+        "zh": "加利利一个不起眼的小村庄。",
+        "en": "An obscure village in Galilee."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "你曾经觉得自己无人在意，或者心中的疑问被宗教规条驳回吗？约翰福音第一章告诉我们：真理是满有恩典的（'充充满满有恩典有真理'）。面对怀疑者，耶稣从不训斥，而是说：'你来看！'带着你真实的疑问和疲惫，来看一看祂的人生和话语，你会发现光正温柔地照亮每一个角落。",
-    "en": "Have you ever felt misunderstood or thought your doubts were unwelcomed? John 1 announces that grace and truth walk hand in hand. Jesus doesn't push doubters away with dogma; He welcomes you to 'Come and see.' Bring your authentic questions, and let the gentle Light illuminate your path."
+    "zh": "永恒的神成为人，住在我们中间，充满恩典和真理。这意味着神理解我们的软弱和日常。今天可以像腓力邀请拿但业一样，对身边的人说「你来看」，用真诚的生命而不是辩论，分享你所认识的耶稣。",
+    "en": "The eternal God became human and dwelt among us, full of grace and truth, meaning God understands our weakness and ordinary days. Today, like Philip inviting Nathanael, we can say 'Come and see', sharing the Jesus we know through a genuine life rather than argument."
   }
 }

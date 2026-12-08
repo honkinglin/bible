@@ -2,33 +2,33 @@
   "bookId": "genesis",
   "chapter": 42,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 42 章：约瑟的哥哥们第一次下埃及",
-    "en": "Genesis 42: Joseph's Brothers Go to Egypt"
+    "zh": "创世记 第 42 章：哥哥们第一次下埃及",
+    "en": "Genesis 42: The Brothers' First Journey to Egypt"
   },
   "subtitle": {
-    "zh": "饥荒中十个哥哥下埃及买粮，约瑟认出他们，指控他们是奸细，扣留西缅，要他们带便雅悯来。",
-    "en": "In the famine ten brothers go to Egypt; Joseph recognizes them, accuses them of spying, keeps Simeon, and demands they bring Benjamin."
+    "zh": "我们在兄弟身上实在有罪。",
+    "en": "Surely we are being punished because of our brother."
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "雅各听说埃及有粮，就打发十个儿子下去买粮，只留下便雅悯。约瑟是埃及的宰相，他认出哥哥们，哥哥们却认不出他，向他俯伏。约瑟想起从前的梦，说：「你们是奸细！」他们说自己是诚实人，是一人的儿子，家里还有一个最小的，一个没有了。约瑟要他们证明，把他们关了三日，第三天说：「我是敬畏神的。」要他们留一人为质，其余带粮回去，把小弟弟带来。他们彼此说：「我们在弟弟身上有罪。」流便说：「我岂不对你们说过不可伤害那孩子吗？」约瑟转身哭了，扣留西缅，吩咐人把银子放回他们的口袋。回到父亲那里，雅各说：「你们使我丧失了儿子。」不肯让便雅悯去。",
-    "en": "Jacob sends ten sons to Egypt for grain, keeping Benjamin home. Joseph, ruler of the land, recognizes his brothers, who do not recognize him and bow to him. Remembering his dreams, he accuses them: 'You are spies!' They say they are honest men, twelve sons of one man, the youngest at home and one gone. Joseph imprisons them three days, then says, 'I fear God,' and demands one stay while the rest bring the youngest brother. They say to each other, 'Surely we are being punished because of our brother,' and Reuben recalls, 'Didn't I tell you not to sin against the boy?' Joseph turns away and weeps, binds Simeon, and has their silver returned in their sacks. Jacob mourns: 'You have deprived me of my sons,' and refuses to send Benjamin."
+    "zh": "迦南也遭饥荒，雅各打发十个儿子下埃及买粮，却留下便雅悯（1–5）。哥哥们来到约瑟面前俯伏下拜，约瑟认出他们，他们却认不出他；约瑟想起从前的梦，故意说他们是奸细（6–14）。约瑟把他们关押三天，后来只留下西缅，要他们把小弟弟带来证明自己诚实（15–20）。哥哥们彼此说「我们在兄弟身上实在有罪」，约瑟听懂了，转身哭泣（21–24）。回家路上，他们发现银子在口袋里，心中惊惧（25–28）。雅各听了经过，拒绝让便雅悯下去，说「这些事都归到我身上了」（29–38）。",
+    "en": "Famine strikes Canaan too; Jacob sends ten sons to Egypt for grain but keeps Benjamin home (1–5). The brothers bow before Joseph; he recognizes them but they do not know him. Remembering his dreams, he accuses them of spying (6–14). He holds them three days, then keeps only Simeon and demands they bring their youngest brother to prove their honesty (15–20). The brothers say, 'Surely we are guilty concerning our brother'; Joseph understands, turns away and weeps (21–24). On the way home they find their silver in their sacks and are terrified (25–28). Hearing everything, Jacob refuses to let Benjamin go: 'Everything is against me!' (29–38)"
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "约瑟为什么不立刻表明身份？",
-        "en": "Why doesn't Joseph reveal himself immediately?"
+        "zh": "约瑟为什么这样严厉对待哥哥们？是报复吗？",
+        "en": "Why was Joseph so harsh with his brothers? Was it revenge?"
       },
       "answer": {
-        "zh": "经文说约瑟想起他的梦（42:9），并通过试验，了解哥哥们是否有所改变，以及便雅悯与父亲是否安好。他的严厉不是单纯报复，他暗中哭泣（42:24）。这是一个有分寸的考验。",
-        "en": "He remembers his dreams (42:9) and tests whether his brothers have changed and whether Benjamin and his father are well. His harshness is not mere revenge; he weeps in private (42:24). It is a measured test."
+        "zh": "解经者看法不一。有人认为约瑟在试验哥哥们是否已经改变，特别是如何对待另一个受父亲偏爱的弟弟便雅悯；也有人认为他心中仍有伤痛，需要时间处理。他「转身哭泣」，显示他的严厉背后有深深的情感，而不是单纯的报复。",
+        "en": "Interpreters differ. Some think Joseph was testing whether his brothers had changed, especially toward Benjamin, another favored son; others think he still carried pain and needed time. His turning away to weep shows deep emotion behind the harshness, not mere revenge."
       },
       "relatedVerses": [
         7,
@@ -36,47 +36,83 @@
         24
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "哥哥们的话显示了什么？",
-        "en": "What do the brothers' words reveal?"
+        "zh": "「我们在兄弟身上实在有罪」显示什么？",
+        "en": "What does 'we are guilty concerning our brother' reveal?"
       },
       "answer": {
-        "zh": "他们在困境中说「我们在弟弟身上有罪」（42:21），说明二十多年来良心上的愧疚仍在。流便也提到他曾劝阻（42:22）。患难使隐藏的罪被想起。",
-        "en": "In distress they say, 'We are guilty concerning our brother' (42:21), showing guilt had stayed with them for over twenty years. Reuben recalls he had urged restraint (42:22). Hardship brings hidden sin to mind."
+        "zh": "二十多年后，哥哥们仍记得约瑟在坑里哀求的样子。罪疚感从未离开他们，困境使他们面对过去。流便说「我岂不是对你们说过」，显示这件事一直压在他们心中。这是悔改的开始。",
+        "en": "Over twenty years later the brothers still remember Joseph pleading from the pit. Guilt never left them, and hardship made them face the past. Reuben's 'Didn't I tell you?' shows it weighed on them. It is the beginning of repentance."
       },
       "relatedVerses": [
         21,
         22
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "为什么约瑟把银子放回他们的口袋？",
-        "en": "Why does Joseph return their silver?"
+        "zh": "约瑟的梦在这里应验了吗？",
+        "en": "Are Joseph's dreams fulfilled here?"
       },
       "answer": {
-        "zh": "经文没有说明约瑟的动机。可能是出于善意，也可能是让他们更加惊恐（42:28），促使他们反思。无论如何，这让他们发出「这是神向我们做的是什么事呢？」的疑问。",
-        "en": "The text gives no motive. It may be kindness or a way to deepen their unease (42:28) and prompt reflection. Either way it makes them ask, 'What is this that God has done to us?'"
+        "zh": "哥哥们「脸伏于地」向他下拜（6 节），正应验了 37 章禾捆下拜的梦。经文特别说约瑟「想起从前所做的那两个梦」。人想消灭的梦，神仍然成就了。",
+        "en": "The brothers bow 'with their faces to the ground' (v. 6), fulfilling the sheaves dream of chapter 37. The text notes Joseph 'remembered his dreams'. The dreams people tried to destroy, God fulfilled."
       },
       "relatedVerses": [
-        25,
-        27,
-        28
+        6,
+        9
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么约瑟留下西缅？",
+        "en": "Why did Joseph keep Simeon?"
+      },
+      "answer": {
+        "zh": "经文没有说明。有人认为西缅是屠杀示剑的主谋之一（34 章），也可能是当年主张杀约瑟的人；流便是长子但曾想救约瑟，所以约瑟选了排行第二的西缅（凭推测）。",
+        "en": "The text does not say. Some suggest Simeon led the Shechem massacre (ch. 34) and perhaps pushed to kill Joseph; Reuben, the eldest, had tried to save Joseph, so Joseph chose the second-born (speculative)."
+      },
+      "relatedVerses": [
+        24
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "雅各说「这些事都归到我身上了」，该怎么理解？",
+        "en": "How should we read Jacob's 'Everything is against me'?"
+      },
+      "answer": {
+        "zh": "雅各已失去拉结和约瑟，现在西缅也被扣留，他害怕再失去便雅悯。他的话充满绝望。讽刺的是，这些看似都在与他作对的事，正是神要使全家重聚的过程。在当下我们往往看不见全貌。",
+        "en": "Jacob has lost Rachel and Joseph, now Simeon is held, and he fears losing Benjamin. His words are full of despair. Ironically, what seems to be against him is God's way of reuniting the family. In the moment we often cannot see the whole picture."
+      },
+      "relatedVerses": [
+        36,
+        38
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -84,18 +120,18 @@
     {
       "id": "h1",
       "verses": [
-        9
+        6
       ],
       "title": {
-        "zh": "约瑟想起他的梦",
-        "en": "Joseph Remembered His Dreams"
+        "zh": "脸伏于地下拜",
+        "en": "Bowing to the Ground"
       },
       "note": {
-        "zh": "第 37 章的梦开始应验。",
-        "en": "The dreams of chapter 37 begin to be fulfilled."
+        "zh": "二十年前的梦在此刻应验。",
+        "en": "The dream of twenty years ago is fulfilled."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
       }
     },
@@ -105,31 +141,99 @@
         21
       ],
       "title": {
-        "zh": "我们在弟弟身上有罪",
-        "en": "We Are Guilty Concerning Our Brother"
+        "zh": "我们实在有罪",
+        "en": "We Are Guilty"
       },
       "note": {
-        "zh": "哥哥们的良心苏醒。",
-        "en": "The brothers' conscience awakens."
+        "zh": "隐藏多年的罪疚终于被说出来。",
+        "en": "Long-hidden guilt is finally spoken."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        24
+      ],
+      "title": {
+        "zh": "约瑟转身哭泣",
+        "en": "Joseph Wept"
+      },
+      "note": {
+        "zh": "严厉的外表下，是约瑟深深的伤痛与爱。",
+        "en": "Behind the harsh exterior lie Joseph's deep pain and love."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        36
+      ],
+      "title": {
+        "zh": "都归到我身上了",
+        "en": "Everything Is Against Me"
+      },
+      "note": {
+        "zh": "在绝望中，雅各看不见神正在工作。",
+        "en": "In despair Jacob cannot see God at work."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
     }
   ],
   "verseNotes": [
     {
+      "verse": 6,
+      "word": "宰相",
+      "note": {
+        "zh": "掌管全国粮食分配的高官。",
+        "en": "The official over national grain distribution."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "奸细",
+      "note": {
+        "zh": "迦南是埃及边境，外人入境可能被怀疑窥探。",
+        "en": "Canaan bordered Egypt; foreigners might be suspected of spying."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "我是敬畏神的",
+      "note": {
+        "zh": "约瑟暗示他的公正，哥哥们却不明白。",
+        "en": "Joseph hints at his integrity, which the brothers miss."
+      }
+    },
+    {
       "verse": 23,
       "word": "通事",
       "note": {
-        "zh": "传译的人，哥哥们不知道约瑟听得懂他们的话。",
-        "en": "An interpreter; the brothers did not know Joseph understood them."
+        "zh": "约瑟用翻译，哥哥们以为他听不懂希伯来话。",
+        "en": "Joseph used an interpreter, so they thought he did not understand Hebrew."
+      }
+    },
+    {
+      "verse": 37,
+      "word": "两个儿子",
+      "note": {
+        "zh": "流便以自己儿子的性命担保，显示他的急切。",
+        "en": "Reuben pledges his sons' lives, showing his urgency."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "过去的亏欠，不会因时间而消失。真正的和好需要面对它、承认它。",
-    "en": "Past wrongs do not vanish with time. Real reconciliation requires facing and admitting them."
+    "zh": "哥哥们二十年后仍背负罪疚，直到困境让他们说出来。若你心中也有未面对的过错，可以诚实地带到神面前，也可以在合适的时候向受伤的人道歉。神在我们看不清的时候仍在工作。",
+    "en": "The brothers carried guilt for twenty years until hardship made them speak. If you carry an unfaced wrong, bring it honestly to God and, when appropriate, apologize to the one you hurt. God works even when we cannot see clearly."
   }
 }

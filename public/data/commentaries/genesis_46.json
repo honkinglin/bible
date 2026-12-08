@@ -2,82 +2,116 @@
   "bookId": "genesis",
   "chapter": 46,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 46 章：雅各下埃及",
-    "en": "Genesis 46: Jacob Goes Down to Egypt"
+    "zh": "创世记 第 46 章：雅各全家下埃及",
+    "en": "Genesis 46: Jacob's Family Goes to Egypt"
   },
   "subtitle": {
-    "zh": "神在别是巴向雅各显现，应许同在；雅各全家七十人下埃及，与约瑟重逢。",
-    "en": "God appears to Jacob at Beersheba promising his presence; Jacob's family of seventy goes to Egypt and meets Joseph."
+    "zh": "我要和你同下埃及去，也必定带你上来",
+    "en": "I will go down with you to Egypt, and I will surely bring you back."
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "以色列带着一切所有的起行，到别是巴，向他父亲以撒的神献祭。夜间神在异象中说：「雅各，雅各！……我是神，是你父亲的神。你下埃及去不要害怕，因为我必使你在那里成为大国。我必与你同下埃及，我也必定带你上来。」雅各和全家带着牲畜财物下了埃及。本章列出了雅各的子孙名册，来到埃及的共七十人。雅各打发犹大先去见约瑟，请示往歌珊的路。约瑟套车去迎接父亲，一见面就抱着父亲的颈项，哭了许久。以色列说：「我既见了你的面，又知道你还活着，我就是死也甘心了。」约瑟吩咐兄弟们见法老时，说自己是牧人，这样可以住在歌珊。",
-    "en": "Israel sets out with all he has, and at Beersheba offers sacrifices to the God of his father Isaac. God speaks in a night vision: 'Jacob, Jacob! I am God, the God of your father. Do not be afraid to go down to Egypt, for I will make you a great nation there. I will go down with you, and I will surely bring you up again.' Jacob and his family go down with livestock and goods. The chapter lists the sons and grandsons, seventy in all who came to Egypt. Jacob sends Judah ahead to Joseph for directions to Goshen. Joseph prepares his chariot and meets his father, embracing and weeping a long while. Israel says, 'Now I am ready to die, since I have seen your face and know you are still alive.' Joseph tells his brothers to tell Pharaoh they are shepherds, so they can settle in Goshen."
+    "zh": "以色列带着一切所有的启程，到了别是巴献祭给神（1）。神在夜间的异象中对他说：「你下埃及去不要害怕……我要和你同下埃及去，也必定带你上来。」（2–4）雅各和全家都下了埃及（5–7）。经文列出雅各的子孙，共七十人（8–27）。雅各打发犹大先去，约瑟套车到歌珊迎接父亲，伏在父亲颈项上哭了许久，雅各说「我既得见你的面，知道你还在，就是死我也甘心」（28–30）。约瑟教兄弟们向法老说自己是牧人，好住在歌珊（31–34）。",
+    "en": "Israel sets out with all he has and offers sacrifices to God at Beersheba (1). In a night vision God says, 'Do not be afraid to go down to Egypt… I will go down with you and will surely bring you back' (2–4). Jacob and his whole family go down to Egypt (5–7). Jacob's descendants are listed, seventy in all (8–27). Jacob sends Judah ahead; Joseph drives to Goshen to meet his father, falls on his neck and weeps a long time; Jacob says, 'Now I can die, since I have seen your face' (28–30). Joseph coaches his brothers to tell Pharaoh they are shepherds so they can live in Goshen (31–34)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么神要说「不要害怕」？",
-        "en": "Why does God say 'do not be afraid'?"
+        "zh": "雅各为什么害怕下埃及？",
+        "en": "Why was Jacob afraid to go to Egypt?"
       },
       "answer": {
-        "zh": "离开应许之地，对雅各来说是一件重大的事。他的祖父亚伯拉罕、父亲以撒都被告知不要离开迦南（创世记 26:2）。神在别是巴特别向他显现，应许与他同行，也应许带他回来（46:3-4），使他放心。",
-        "en": "Leaving the promised land is momentous for Jacob. His father Isaac had been told not to leave Canaan (Genesis 26:2). God appears specially at Beersheba, promising to go with him and bring him back (46:3-4) to reassure him."
+        "zh": "离开应许之地是重大的决定：亚伯拉罕下埃及曾出问题（12 章），神也曾禁止以撒下埃及（26:2）。神在别是巴向雅各显现，应许与他同去，也必带他回来。神的同在不局限在一个地方。",
+        "en": "Leaving the promised land was momentous: Abraham's trip to Egypt went badly (ch. 12), and God forbade Isaac to go (26:2). God appears at Beersheba, promising to go with him and bring him back. God's presence is not confined to one place."
       },
       "relatedVerses": [
-        1,
+        2,
         3,
         4
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「七十人」是怎么算的？",
+        "zh": "「七十人」的数字怎么算？",
         "en": "How is the number 'seventy' counted?"
       },
       "answer": {
-        "zh": "本章说来到埃及的是七十人（46:27），与出埃及记 1:5 相同。不同计算方式会有出入，七十士译本与使徒行传 7:14 说七十五人，这与计算方式不同（是否包含约瑟的孙子等）有关。七十常有象征完整的意义。",
-        "en": "The chapter says seventy came to Egypt (46:27), matching Exodus 1:5. Counting methods vary; the Septuagint and Acts 7:14 give seventy-five, depending on whether Joseph's grandsons are included. Seventy often symbolizes completeness."
+        "zh": "经文列出的名单加上约瑟和他的两个儿子共七十人（27 节）。使徒行传 7:14 说七十五人，可能是根据希腊文七十士译本，包括约瑟的孙子（凭记忆，需核对）。七十也象征完整，呼应第 10 章的七十个民族。",
+        "en": "The list plus Joseph and his two sons totals seventy (v. 27). Acts 7:14 says seventy-five, likely following the Greek Septuagint, which includes Joseph's grandsons (from memory, to be checked). Seventy also symbolizes completeness, echoing chapter 10's seventy nations."
       },
       "relatedVerses": [
         26,
         27
       ],
       "tag": {
-        "zh": "常见疑问",
-        "en": "Common Question"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "约瑟为什么要他们说自己是牧人？",
-        "en": "Why does Joseph tell them to say they are shepherds?"
+        "zh": "「约瑟必给你送终」是什么意思？",
+        "en": "What does 'Joseph's own hands will close your eyes' mean?"
       },
       "answer": {
-        "zh": "约瑟说，凡牧羊的都是埃及人所厌恶的（46:34）。这样做可以让他们住在歌珊，与埃及人保持分隔，保存自己的身份与信仰。这是一个务实的安排。",
-        "en": "Joseph says every shepherd is detestable to Egyptians (46:34). Saying so lets them settle in Goshen, separate from the Egyptians, preserving their identity and faith. It is a practical arrangement."
+        "zh": "直译是「约瑟必用手合上你的眼睛」，表示约瑟会在雅各临终时陪伴在旁。对以为儿子已死二十多年的雅各，这是极大的安慰。",
+        "en": "Literally 'Joseph will put his hand on your eyes', meaning Joseph will be with Jacob at death. For a father who thought his son dead over twenty years, a great comfort."
       },
       "relatedVerses": [
-        31,
-        32,
-        33,
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么牧羊的是埃及人所厌恶的？",
+        "en": "Why were shepherds detestable to Egyptians?"
+      },
+      "answer": {
+        "zh": "原因不确定。可能与埃及农耕社会对游牧民族的偏见有关，也可能与牲畜的宗教意义有关（凭记忆，需核对）。约瑟巧妙地利用这一点，使家人住在歌珊，与埃及人保持距离，保存他们的身份。",
+        "en": "The reason is uncertain, perhaps agrarian prejudice against nomads, or religious associations of livestock (from memory, to be checked). Joseph uses it wisely to settle his family in Goshen, apart from Egyptians, preserving their identity."
+      },
+      "relatedVerses": [
         34
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Background"
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "雅各说「就是死我也甘心」，表达了什么？",
+        "en": "What does Jacob's 'now I can die' express?"
+      },
+      "answer": {
+        "zh": "雅各曾说要悲哀着下阴间（37:35），现在他说可以安然离世了。这显示重聚带来的深度满足与医治。人生最大的安慰往往来自关系的修复。",
+        "en": "Jacob once said he would go down to Sheol mourning (37:35); now he can die in peace. Reunion brings deep satisfaction and healing. Life's greatest comfort often comes from restored relationships."
+      },
+      "relatedVerses": [
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -85,53 +119,120 @@
     {
       "id": "h1",
       "verses": [
-        3,
-        4
+        3
       ],
       "title": {
-        "zh": "我必与你同下埃及",
-        "en": "I Will Go Down with You to Egypt"
+        "zh": "不要害怕",
+        "en": "Do Not Be Afraid"
       },
       "note": {
-        "zh": "神的同在与应许。",
-        "en": "God's presence and promise."
+        "zh": "在人生的重大转折中，神先安慰雅各。",
+        "en": "At a major turning point, God first comforts Jacob."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h2",
       "verses": [
-        30
+        4
       ],
       "title": {
-        "zh": "我死也甘心了",
-        "en": "Now I Am Ready to Die"
+        "zh": "我要和你同下埃及",
+        "en": "I Will Go Down with You"
       },
       "note": {
-        "zh": "父子重逢的满足。",
-        "en": "The fulfillment of reunion."
+        "zh": "神的同在不受地域限制。",
+        "en": "God's presence is not bound to a place."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        27
+      ],
+      "title": {
+        "zh": "七十人",
+        "en": "Seventy People"
+      },
+      "note": {
+        "zh": "一个家庭下埃及，将来要成为一个民族。",
+        "en": "A family goes down to Egypt and will become a nation."
+      },
+      "badge": {
+        "zh": "关键转折",
         "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        29
+      ],
+      "title": {
+        "zh": "伏在颈项上哭了许久",
+        "en": "Weeping on His Neck"
+      },
+      "note": {
+        "zh": "父子二十多年后重逢。",
+        "en": "Father and son reunite after over twenty years."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
+      "verse": 1,
+      "word": "别是巴",
+      "note": {
+        "zh": "以撒曾在此筑坛，迦南南端的边界。",
+        "en": "Where Isaac built an altar; Canaan's southern edge."
+      }
+    },
+    {
       "verse": 2,
       "word": "雅各，雅各",
       "note": {
-        "zh": "重复呼唤，在圣经中常表示神亲切而郑重的呼召（参创世记 22:11）。",
-        "en": "The repeated name expresses God's intimate, solemn call (cf. Genesis 22:11)."
+        "zh": "神叫名字两次，表示郑重与亲切。",
+        "en": "God calling twice signals solemnity and intimacy."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "珥和俄南",
+      "note": {
+        "zh": "在迦南地死了（参 38 章）。",
+        "en": "Died in Canaan (cf. ch. 38)."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "安城",
+      "note": {
+        "zh": "即后来的希利奥波里，太阳神崇拜中心。",
+        "en": "Later Heliopolis, center of sun worship."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "犹大",
+      "note": {
+        "zh": "此时已是兄弟中受信任的领袖。",
+        "en": "By now the trusted leader among the brothers."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "面对未知的迁移或转折，可以先在神面前停下来，寻求祂的同在与引导。",
-    "en": "Facing an unknown move or transition, pause before God and seek his presence and guidance."
+    "zh": "在人生的重大转折中，神说「不要害怕，我要和你同去」。若你正面对搬迁、转换或未知的旅程，愿你知道神的同在不受地点限制。今天也可以珍惜与家人重聚或联系的机会。",
+    "en": "At major turning points God says, 'Do not be afraid; I will go with you.' If you face a move, transition or unknown journey, may you know God's presence is not bound to a place. Today treasure a chance to reconnect with family."
   }
 }

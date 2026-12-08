@@ -2,80 +2,114 @@
   "bookId": "genesis",
   "chapter": 43,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 43 章：带便雅悯再下埃及",
+    "zh": "创世记 第 43 章：带着便雅悯再下埃及",
     "en": "Genesis 43: The Second Journey with Benjamin"
   },
   "subtitle": {
-    "zh": "犹大担保便雅悯，雅各勉强允许；约瑟见到弟弟，设宴款待，对便雅悯格外优待。",
-    "en": "Judah pledges for Benjamin and Jacob reluctantly agrees; Joseph sees his brother, hosts a feast, and gives Benjamin special portions."
+    "zh": "约瑟爱弟之情发动，就急忙寻找可哭之地",
+    "en": "Joseph hurried out because he was moved to tears for his brother"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "饥荒仍然严重，家里的粮食吃完了，雅各叫儿子们再去买粮。犹大说，那人已严严地警告：「你们的兄弟若不与你们同来，你们就不得见我的面。」雅各埋怨他们为什么多嘴说还有兄弟。犹大说：「你让孩子与我同去，我自己担保，若不带他回来，我情愿永远担罪。」雅各让步，叫他们带上礼物和加倍的银子，并说：「愿全能的神使你们在那人面前蒙怜悯。」约瑟见便雅悯，叫管家预备筵席。哥哥们很害怕，向管家解释银子的事，管家说：「平安，不要惧怕，是你们的神赐给你们财宝。」约瑟看见便雅悯，心里急躁，进屋里哭了。他们一同吃饭，便雅悯所得的比别人多五倍。",
-    "en": "The famine remains severe and the grain runs out, so Jacob tells his sons to go again. Judah says the man warned, 'You will not see my face unless your brother is with you.' Israel complains they told the man about another brother. Judah says, 'Send the boy with me... I myself will be surety. If I do not bring him back, let me bear the blame forever.' Jacob yields, sending gifts and double silver: 'May God Almighty grant you mercy before the man.' Joseph sees Benjamin and orders a feast. Frightened, the brothers explain the silver to the steward, who says, 'Peace, do not be afraid. Your God... has given you treasure.' Joseph, moved at seeing Benjamin, weeps in private. At the meal Benjamin's portion is five times larger."
+    "zh": "饥荒越来越重，粮食吃尽，犹大劝父亲让便雅悯同去，愿意为他作保（1–10）。雅各终于同意，叫他们带上礼物和加倍的银子，说「我若丧了儿子，就丧了吧」（11–14）。他们到埃及，约瑟吩咐家宰带他们进自己的家；他们害怕被指控偷银子，家宰却说「你们放心」，并把西缅带出来（15–25）。约瑟回家，问候父亲安好，看见便雅悯就爱弟之情发动，进屋里哭了一场（26–31）。宴席上，他们按长幼排座，便雅悯得的食物比别人多五倍（32–34）。",
+    "en": "As the famine worsens and food runs out, Judah urges his father to send Benjamin, offering himself as surety (1–10). Jacob finally agrees, sending gifts and double silver: 'If I am bereaved, I am bereaved' (11–14). In Egypt Joseph has his steward bring them to his house; they fear accusation over the silver, but the steward reassures them and brings out Simeon (15–25). Joseph comes home, asks after their father, sees Benjamin and, overcome, goes to his room to weep (26–31). At the meal they are seated by age, and Benjamin's portion is five times larger (32–34)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "犹大的担保有什么意义？",
-        "en": "What is the significance of Judah's pledge?"
+        "zh": "犹大有什么改变？",
+        "en": "How has Judah changed?"
       },
       "answer": {
-        "zh": "第 37 章犹大提议卖掉约瑟；现在他愿意亲自担保便雅悯（43:9）。这是他转变的开始，第 44 章他将进一步提出代替便雅悯为奴。犹大从自私走向舍己，成为后来作领袖的支派。",
-        "en": "In chapter 37 Judah proposed selling Joseph; now he personally pledges for Benjamin (43:9). It is the start of his transformation, which reaches fuller expression in chapter 44 when he offers to be a slave in Benjamin's place. Judah moves from selfishness to self-sacrifice, preparing the tribe's leadership."
+        "zh": "二十年前犹大提议卖约瑟（37:26–27），在 38 章他承认他玛比他更有义。现在他愿意为便雅悯作保：「我若不带他回来交在你面前，我情愿永远担罪」。这是他转变的又一步，44 章将达到顶点。",
+        "en": "Twenty years earlier Judah proposed selling Joseph (37:26–27); in chapter 38 he admitted Tamar was more righteous. Now he offers himself as surety for Benjamin: 'If I do not bring him back, I will bear the blame forever.' Another step in his transformation, culminating in chapter 44."
       },
       "relatedVerses": [
         8,
         9
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "管家说「你们的神赐给你们财宝」是什么意思？",
-        "en": "What does the steward mean by 'your God has given you treasure'?"
+        "zh": "「我若丧了儿子，就丧了吧」是绝望还是信心？",
+        "en": "Is 'if I am bereaved, I am bereaved' despair or faith?"
       },
       "answer": {
-        "zh": "管家让他们不要害怕，把银子的事归于他们的神（43:23）。他是约瑟的仆人，这话可能受约瑟影响，显示约瑟家中对以色列的神有所认识。经文没有说明更多，只让读者感到神在暗中工作。",
-        "en": "The steward tells them not to fear and attributes the silver to their God (43:23). As Joseph's servant, his words may reflect Joseph's influence and some knowledge of Israel's God in the household. The text says no more, leaving a sense of God at work behind the scenes."
+        "zh": "两者都有。雅各先祈求「全能的神使你们在那人面前蒙怜悯」，然后接受自己无法掌控结果。这是一种放手的信心：尽了本分，把结果交给神，同时诚实承认可能的痛苦。",
+        "en": "Both. Jacob first prays that God Almighty grant mercy, then accepts he cannot control the outcome. It is a releasing faith: doing what one can, entrusting the result to God, and honestly admitting possible pain."
       },
       "relatedVerses": [
-        21,
-        22,
-        23
+        14
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "为什么便雅悯得的比别人多五倍？",
-        "en": "Why does Benjamin receive five times more?"
+        "zh": "为什么埃及人不和希伯来人一同吃饭？",
+        "en": "Why did Egyptians not eat with Hebrews?"
       },
       "answer": {
-        "zh": "约瑟给便雅悯五倍的份（43:34），既表示偏爱，也可能是试探哥哥们是否会嫉妒，像从前嫉妒约瑟那样。他们没有显出嫉妒，反而与他一同喝酒欢乐。",
-        "en": "Joseph gives Benjamin a portion five times larger (43:34), showing favor and possibly testing whether the brothers will be jealous as they once were of Joseph. They show no envy and drink and are merry with him."
+        "zh": "32 节说这是「埃及人所厌恶的」。古埃及人可能对外族人、特别是牧羊人有偏见（参 46:34）。约瑟分开坐，既是因他身份高，也是遵循埃及的习俗。经文如实记录这种民族隔阂。",
+        "en": "Verse 32 calls it 'detestable to the Egyptians'. Egyptians may have been prejudiced against foreigners, especially shepherds (cf. 46:34). Joseph sat apart for his rank and Egyptian custom. The text records the ethnic divide plainly."
+      },
+      "relatedVerses": [
+        32
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "约瑟为什么按长幼排座、给便雅悯五倍食物？",
+        "en": "Why seat them by age and give Benjamin five portions?"
+      },
+      "answer": {
+        "zh": "按长幼排座让哥哥们「彼此诧异」，暗示有人知道他们的秘密。给便雅悯五倍的份，可能是在试验哥哥们会不会像当年嫉妒约瑟那样嫉妒便雅悯。这为 44 章的最后考验作铺垫。",
+        "en": "Seating them in birth order made the brothers 'look at one another in astonishment', hinting that someone knew their secrets. Benjamin's fivefold portion may test whether they would envy him as they once envied Joseph, preparing for chapter 44's final test."
       },
       "relatedVerses": [
         33,
         34
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "家宰说「你们的神赐给你们财宝」是什么意思？",
+        "en": "What did the steward mean by 'your God has given you treasure'?"
+      },
+      "answer": {
+        "zh": "家宰可能受约瑟指示，用这话安慰他们，不让他们因银子惊慌。这句话也带出更深的真理：神在他们不知道的时候已经在照顾他们。",
+        "en": "The steward, likely instructed by Joseph, reassures them so they will not panic over the silver. The line carries a deeper truth: God was caring for them without their knowing."
+      },
+      "relatedVerses": [
+        23
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -86,15 +120,15 @@
         9
       ],
       "title": {
-        "zh": "我自己担保",
-        "en": "I Myself Will Be Surety"
+        "zh": "我情愿永远担罪",
+        "en": "I Will Bear the Blame Forever"
       },
       "note": {
-        "zh": "犹大转变的开始。",
-        "en": "The beginning of Judah's change."
+        "zh": "曾出卖兄弟的犹大，现在愿意为弟弟负责。",
+        "en": "Judah, who once sold his brother, now takes responsibility for another."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
       }
     },
@@ -104,31 +138,99 @@
         14
       ],
       "title": {
-        "zh": "愿全能的神使你们蒙怜悯",
-        "en": "May God Almighty Grant You Mercy"
+        "zh": "我若丧了儿子",
+        "en": "If I Am Bereaved"
       },
       "note": {
-        "zh": "雅各把他们交托给神。",
-        "en": "Jacob entrusts them to God."
+        "zh": "雅各在无法掌控中把结果交给神。",
+        "en": "Unable to control the outcome, Jacob entrusts it to God."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        23
+      ],
+      "title": {
+        "zh": "你们放心",
+        "en": "Peace to You"
+      },
+      "note": {
+        "zh": "惧怕中的哥哥们得到出乎意料的安慰。",
+        "en": "The fearful brothers receive unexpected comfort."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        30
+      ],
+      "title": {
+        "zh": "寻找可哭之地",
+        "en": "Looking for a Place to Weep"
+      },
+      "note": {
+        "zh": "约瑟见到同母的弟弟，压抑多年的情感涌出。",
+        "en": "Seeing his full brother, Joseph's long-suppressed emotion overflows."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 30,
-      "word": "动了爱弟之情",
+      "verse": 3,
+      "word": "犹大",
       "note": {
-        "zh": "原文意为内心激动，显示约瑟的深情。",
-        "en": "The Hebrew expresses deep inner emotion, showing Joseph's affection."
+        "zh": "此后成为兄弟中的代言人。",
+        "en": "From here on the brothers' spokesman."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "乳香、蜂蜜",
+      "note": {
+        "zh": "迦南的特产，即使在饥荒中仍可作礼物。",
+        "en": "Canaanite products, still giftable in famine."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "加倍的银子",
+      "note": {
+        "zh": "连同上次口袋里的银子一起带回，表示诚实。",
+        "en": "Returning the earlier silver too, to show honesty."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "晌午",
+      "note": {
+        "zh": "约瑟要与他们一同吃午饭。",
+        "en": "Joseph would dine with them at midday."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "五倍",
+      "note": {
+        "zh": "可能是试验哥哥们是否会嫉妒。",
+        "en": "Possibly testing whether they would be envious."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "勇于为他人承担责任，是成熟的表现。同时，把无法控制的事交托给神。",
-    "en": "Taking responsibility for others is a mark of maturity. And entrust to God what you cannot control."
+    "zh": "犹大从出卖弟弟的人，变成愿意为弟弟担保的人。人是可以改变的。今天可以想一想：我们愿意为谁负起责任？在无法掌控的事上，也可以像雅各一样，尽本分后把结果交给神。",
+    "en": "Judah went from selling his brother to standing surety for another. People can change. Today consider for whom we will take responsibility, and in what we cannot control, do our part and entrust the outcome to God."
   }
 }

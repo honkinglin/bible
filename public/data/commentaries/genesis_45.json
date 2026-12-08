@@ -2,81 +2,116 @@
   "bookId": "genesis",
   "chapter": 45,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 45 章：约瑟认弟兄",
+    "zh": "创世记 第 45 章：约瑟与兄弟相认",
     "en": "Genesis 45: Joseph Reveals Himself"
   },
   "subtitle": {
-    "zh": "约瑟表明身份，说明是神差他先来保全生命；法老邀请雅各全家迁来埃及。",
-    "en": "Joseph reveals himself, saying God sent him ahead to preserve life; Pharaoh invites Jacob's family to Egypt."
+    "zh": "这是 神差我在你们以先来，为要保全生命。",
+    "en": "because it was to save lives that God sent me before you."
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "约瑟在左右的人面前再也不能忍住，叫众人都出去，放声大哭，说：「我是约瑟，我的父亲还在吗？」弟兄们惊惶，不能回答。约瑟说：「请你们近前来。……我是你们的兄弟约瑟，就是你们卖到埃及的。现在不要为卖了我自忧自恨，因为神差我在你们以先来，为要保全生命。……所以差我到这里来的不是你们，是神。」他嘱咐他们回去请父亲下来，住在歌珊地。他与便雅悯和众弟兄抱头痛哭，彼此亲嘴。法老听说，也邀请他们全家搬来。雅各的儿子们带着车辆、礼物回去。雅各听说约瑟还活着，心里发昏，不信，但后来说：「够了，我儿约瑟还活着，趁我未死以先，我要去见他。」",
-    "en": "Joseph can no longer control himself, sends everyone out, weeps aloud, and says, 'I am Joseph! Is my father still alive?' His brothers are terrified. 'Please come near me... I am your brother Joseph, whom you sold into Egypt. Do not be distressed or angry with yourselves... for God sent me ahead of you to preserve life... So then, it was not you who sent me here, but God.' He tells them to bring Jacob to settle in Goshen. He embraces Benjamin and kisses all his brothers. Pharaoh also invites the family to Egypt. They return with wagons and provisions. Jacob's heart is numb at first, but then he says, 'Enough! My son Joseph is still alive. I will go and see him before I die.'"
+    "zh": "约瑟再也忍不住，叫埃及人都出去，放声大哭，对兄弟们说「我就是约瑟」，他们惊惶不能回答（1–3）。约瑟说：「不要因为把我卖到这里自忧自恨，这是神差我在你们以先来，为要保全生命。」（4–8）他叫他们速速回去，接父亲和全家下来住在歌珊地（9–13）。约瑟抱着便雅悯哭，又与众兄弟亲嘴（14–15）。法老得知后很高兴，供给车辆和物品（16–20）。约瑟送他们回去，嘱咐「你们不要在路上相争」（21–24）。雅各起初不信，看见车辆才苏醒，说「我要趁我未死以先去见他一面」（25–28）。",
+    "en": "Unable to hold back, Joseph sends out the Egyptians, weeps loudly and tells his brothers, 'I am Joseph'; they are too terrified to answer (1–3). He says, 'Do not be distressed or angry with yourselves for selling me here, for God sent me before you to preserve life' (4–8). He tells them to hurry and bring their father and households to live in Goshen (9–13). Joseph embraces Benjamin and weeps and kisses all his brothers (14–15). Pharaoh is pleased and provides wagons and goods (16–20). Joseph sends them off, saying, 'Do not quarrel on the way' (21–24). Jacob is stunned and disbelieving until he sees the wagons; his spirit revives: 'I will go and see him before I die' (25–28)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「差我来的不是你们，是神」是什么意思？",
-        "en": "What does 'it was not you who sent me here, but God' mean?"
+        "zh": "约瑟说「差我到这里来的不是你们，乃是神」，是否免除了哥哥们的责任？",
+        "en": "Does 'it was not you who sent me, but God' excuse the brothers?"
       },
       "answer": {
-        "zh": "约瑟把兄弟们的恶行放在神更大的计划中看（45:5-8）。这不是说兄弟们没有责任，他们仍然有罪（50:20 也说「你们的意思是要害我」），而是说神能使恶事成为拯救生命的途径。这就是圣经中「神的护理」的经典表达。",
-        "en": "Joseph views his brothers' evil within God's larger plan (45:5-8). This does not remove their responsibility; Genesis 50:20 says 'you meant to harm me.' It says God can turn evil into a means of saving lives. It is a classic expression of divine providence."
+        "zh": "不是。约瑟没有否认他们的恶行（「你们把我卖到这里」），而是在更大的图画中看见神的作为。人的恶仍然是恶，但神能在其中成就保全生命的计划。这种视角帮助约瑟饶恕，但不是要求受害者淡化所受的伤害。",
+        "en": "No. Joseph does not deny their wrong ('you sold me here') but sees God's work in the larger picture. Human evil remains evil, yet God can work through it to preserve life. This perspective helped Joseph forgive, but it does not require victims to minimize their harm."
       },
       "relatedVerses": [
+        4,
         5,
-        7,
         8
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "为什么要住在歌珊？",
-        "en": "Why settle in Goshen?"
+        "zh": "约瑟为什么叫埃及人都出去？",
+        "en": "Why did Joseph send the Egyptians out?"
       },
       "answer": {
-        "zh": "歌珊地在尼罗河三角洲东部，适合放牧（45:10；46:34），而且离约瑟近。这使雅各一家在埃及可以保持相对独立的生活，为日后成为一个民族提供空间。",
-        "en": "Goshen lies in the eastern Nile delta, good for grazing (45:10; 46:34) and near Joseph. It lets Jacob's family keep a relatively distinct life in Egypt, providing room to grow into a nation."
+        "zh": "约瑟要在私下与兄弟们相认，保护他们免于在外人面前蒙羞，也给彼此留下空间面对过去。这是一种细腻的体贴：饶恕不需要公开羞辱对方。",
+        "en": "Joseph wanted to reveal himself privately, sparing his brothers public shame and giving space to face the past. A sensitive kindness: forgiveness does not require public humiliation."
       },
       "relatedVerses": [
-        10,
-        11
+        1
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Background"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "雅各为什么「心里发昏」？",
-        "en": "Why is Jacob's heart 'numb'?"
+        "zh": "「不要在路上相争」是什么意思？",
+        "en": "What does 'do not quarrel on the way' mean?"
       },
       "answer": {
-        "zh": "二十多年来雅各以为约瑟已死，听到他还活着，一时难以相信（45:26）。直到他看见约瑟送来的车辆，才精神复苏（45:27）。这显示失望之深，也显示神的恩典出乎意料。",
-        "en": "For over twenty years Jacob believed Joseph dead; hearing he lives, he cannot at first believe it (45:26). Only when he sees the wagons Joseph sent does his spirit revive (45:27). It shows the depth of his despair and the surprise of God's grace."
+        "zh": "约瑟可能预料到哥哥们会互相指责当年的事（像 42:22 流便所说）。他提醒他们不要再争吵，而是平安地回去。和好之后，旧伤仍可能引起冲突，需要彼此包容。",
+        "en": "Joseph may have anticipated mutual blame over the past (as Reuben in 42:22). He urges them not to quarrel but go in peace. After reconciliation old wounds can still spark conflict, needing mutual forbearance."
       },
       "relatedVerses": [
-        26,
-        27,
-        28
+        24
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "约瑟饶恕哥哥们容易吗？",
+        "en": "Was it easy for Joseph to forgive?"
+      },
+      "answer": {
+        "zh": "从 42 章到 45 章，约瑟多次哭泣，经历了漫长的试验和情感挣扎。饶恕是一个过程，而不是一时的决定。他的饶恕建立在看见神的主权、也看见哥哥们真实悔改的基础上。",
+        "en": "From chapters 42 to 45 Joseph wept repeatedly through a long process of testing and emotional struggle. Forgiveness is a process, not a moment. His rested on seeing God's sovereignty and his brothers' genuine repentance."
+      },
+      "relatedVerses": [
+        2,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "歌珊地在哪里？",
+        "en": "Where was Goshen?"
+      },
+      "answer": {
+        "zh": "一般认为在尼罗河三角洲东部，适合放牧（凭记忆，需核对）。这块地让雅各家可以保持牧人的生活，也与埃及人有一定的隔离，后来成为以色列人在埃及寄居的地方。",
+        "en": "Generally placed in the eastern Nile Delta, suitable for grazing (from memory, to be checked). It let Jacob's family keep their shepherd life with some separation from Egyptians, later Israel's home in Egypt."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -84,52 +119,121 @@
     {
       "id": "h1",
       "verses": [
-        5
+        3
       ],
       "title": {
-        "zh": "神差我在你们以先",
-        "en": "God Sent Me Ahead of You"
+        "zh": "我就是约瑟",
+        "en": "I Am Joseph"
       },
       "note": {
-        "zh": "约瑟以信心重新诠释过去。",
-        "en": "Joseph reinterprets the past in faith."
+        "zh": "二十二年的分离，在一句话中结束。",
+        "en": "Twenty-two years of separation end in one sentence."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     },
     {
       "id": "h2",
       "verses": [
-        3
+        5
       ],
       "title": {
-        "zh": "我是约瑟",
-        "en": "I Am Joseph"
+        "zh": "为要保全生命",
+        "en": "To Preserve Life"
       },
       "note": {
-        "zh": "身份揭晓的一刻。",
-        "en": "The moment of revelation."
+        "zh": "约瑟在苦难中看见神更大的计划。",
+        "en": "Joseph sees God's larger purpose in his suffering."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "与众兄弟亲嘴",
+        "en": "Kissing All His Brothers"
+      },
+      "note": {
+        "zh": "饶恕带来真实的拥抱与对话。",
+        "en": "Forgiveness brings real embrace and conversation."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28
+      ],
+      "title": {
+        "zh": "雅各的心苏醒了",
+        "en": "Jacob's Spirit Revived"
+      },
+      "note": {
+        "zh": "多年的悲伤，在好消息中得着更新。",
+        "en": "Years of grief are renewed by good news."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
+      "verse": 3,
+      "word": "惊惶",
+      "note": {
+        "zh": "哥哥们担心约瑟会报复。",
+        "en": "The brothers feared Joseph's revenge."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "两年",
+      "note": {
+        "zh": "七年荒年才过了两年。",
+        "en": "Only two of the seven famine years had passed."
+      }
+    },
+    {
       "verse": 7,
       "word": "余种",
       "note": {
-        "zh": "「余民」之意，神保存一群人，以延续应许。",
-        "en": "'Remnant': God preserves a people to continue the promise."
+        "zh": "圣经中「余民」主题的早期出现。",
+        "en": "An early appearance of the 'remnant' theme."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "歌珊",
+      "note": {
+        "zh": "尼罗河三角洲东部的牧场。",
+        "en": "Pasture in the eastern Nile Delta."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "五套衣服",
+      "note": {
+        "zh": "衣服在约瑟的故事中一再出现，这次是恩典的礼物。",
+        "en": "Garments recur in Joseph's story; this time as a gift of grace."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "回顾受伤的经历，可以学着从神的角度看：祂能在其中带来拯救。同时，不必否认伤害，也能选择饶恕。",
-    "en": "Looking back at wounds, learn to see from God's perspective: he can bring rescue through them. You need not deny the hurt to choose forgiveness."
+    "zh": "约瑟的饶恕不是否认伤害，而是在更大的图画中看见神的作为。饶恕往往是一个过程，需要时间。若你曾受伤，不必急于原谅或淡化伤害；愿你在神里面逐渐得着医治的力量。",
+    "en": "Joseph's forgiveness did not deny the harm but saw God's work in the larger picture. Forgiveness is often a process that takes time. If you have been hurt, you need not rush to forgive or minimize it; may you gradually find healing strength in God."
   }
 }
