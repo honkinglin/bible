@@ -1,0 +1,249 @@
+{
+  "bookId": "2kings",
+  "chapter": 24,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪下 第 24 章：犹大被掳",
+    "en": "2 Kings 24: Judah Taken into Exile"
+  },
+  "subtitle": {
+    "zh": "因此耶和华的怒气在耶路撒冷和犹大发作，以致将人民从自己面前赶出。",
+    "en": "For because of the anger of the LORD, all this happened in Jerusalem and Judah, until He finally banished them from His presence."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "约雅敬年间，巴比伦王尼布甲尼撒上来，约雅敬服事他三年，然后背叛（1）。耶和华使迦勒底军、亚兰军、摩押军和亚扪军攻击犹大，归因于玛拿西的罪（2–4）。约雅敬死后，约雅斤作王三个月，尼布甲尼撒围城，约雅斤出城投降（8–12）。巴比伦王把殿里和王宫的宝物拿走，把一万人（或七千加一千）掳去（13–16）。他立约雅斤的叔叔玛探雅为王，改名西底家，西底家也行恶，并背叛巴比伦王（17–20）。",
+    "en": "In Jehoiakim's days Nebuchadnezzar of Babylon comes up; Jehoiakim serves him three years, then rebels (1). The LORD sends Chaldean, Aramean, Moabite and Ammonite raiders against Judah, and the text ties this to Manasseh's sins (2–4). After Jehoiakim's death, Jehoiachin reigns three months; Nebuchadnezzar besieges the city and Jehoiachin surrenders (8–12). The temple and palace treasures are taken and ten thousand are deported (or seven thousand plus one thousand) (13–16). Nebuchadnezzar makes Jehoiachin's uncle Mattaniah king, renaming him Zedekiah, who also does evil and rebels (17–20)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这是怎样的政治背景？",
+        "en": "What is the political background?"
+      },
+      "answer": {
+        "zh": "7 节提到埃及王不再出国，因为巴比伦夺走了埃及小河（Wadi of Egypt，埃及与迦南的分界）到幼发拉底河之间的地。这反映当时强权更替：亚述衰落，埃及短暂扩张（23:29），最后巴比伦成为主导（凭记忆，需核对，如迦基米施之战约在主前 605 年）。约雅敬先服事巴比伦，后背叛，是在两大强权夹缝中的赌博。",
+        "en": "Verse 7 says Egypt's king no longer came out of his land because Babylon had taken all from the Brook of Egypt to the Euphrates. It reflects shifting powers: Assyria declines, Egypt briefly expands (23:29), then Babylon dominates (from memory; to be checked, e.g., the battle of Carchemish around 605 BC). Jehoiakim first serves Babylon, then rebels, gambling between two great powers."
+      },
+      "relatedVerses": [
+        1,
+        7
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「耶和华使」军队攻击犹大，怎么理解？",
+        "en": "How to read 'the LORD sent' the raiders?"
+      },
+      "answer": {
+        "zh": "2 节说耶和华使这几国的军队来攻击，3 节说这是「耶和华所命的」。这是列王纪作者的神学解读：把历史事件视为神的审判。但同时，这些军队有各自的政治动机。读者可以同时承认两个层面：从人的角度，是国际政治与军事；从作者的角度，是神对犹大背约的回应。需要注意，这样的解释是对这一历史事件的回顾性神学判断，不能随便套用在今天的灾难上。",
+        "en": "Verse 2 says the LORD sent these armies and verse 3 says it came on Judah 'at the command of the LORD'. This is the author's theological reading, seeing events as divine judgment. These armies also had their own political motives. Readers can hold both levels: human politics and warfare, and the author's view of God's response to covenant breach. Note that this is a retrospective theological judgment on this event and should not be casually applied to today's disasters."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么又提玛拿西？",
+        "en": "Why mention Manasseh again?"
+      },
+      "answer": {
+        "zh": "3–4 节说这祸临到犹大，是因玛拿西所犯的一切罪，又因他流无辜人的血。这回应王下 21:10–15。这意味着：灭亡的根由不只在最后几个王，而在积累已久的罪。约西亚的改革（王下 23）延缓了审判，但没有取消。读者不必把这看作神不公义，而是当作对「罪的后果会持续」的描述。",
+        "en": "Verses 3–4 say this came on Judah because of all Manasseh's sins and the innocent blood he shed. It answers 2 Kings 21:10–15. The root of ruin lies not only in the last few kings but in long-accumulated sin. Josiah's reform (2 Kings 23) delayed judgment but did not cancel it. This need not be read as God being unjust; it describes sin's lasting consequences."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "一万人、七千人和一千人，数字为什么不同？",
+        "en": "Why do the numbers differ (ten thousand versus seven thousand plus one thousand)?"
+      },
+      "answer": {
+        "zh": "14 节说掳去「一万人」，包括众首领、勇士、木匠、铁匠；16 节分列「勇士七千人」「木匠、铁匠一千人」。这两个数字的关系有几种解释：一万可能是总数的概括，包括官员和其他人，而七千加一千只是其中的军事与技术人员（凭记忆，需核对）。耶利米书 52:28 记载的是另一个数字：三千零二十三人，这可能是另一次或另一种统计方式（凭记忆，需核对）。经文没有解释差异，读者不必强行调和。",
+        "en": "Verse 14 says ten thousand were taken, including officials, warriors, craftsmen and smiths; verse 16 breaks down seven thousand warriors and a thousand craftsmen and smiths. Explanations include ten thousand as a round total including officials and others, with seven thousand plus one thousand the military and skilled workers (from memory; to be checked). Jeremiah 52:28 gives 3,023, perhaps another deportation or counting method (from memory; to be checked). The text does not explain the difference and readers need not force a harmonization."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "西底家的结局预示什么？",
+        "en": "What does Zedekiah foreshadow?"
+      },
+      "answer": {
+        "zh": "17–20 节写尼布甲尼撒立玛探雅为王并改名西底家，他行恶并背叛巴比伦（20）。这一章的结尾句停在背叛上，预告下一章耶路撒冷被毁。20 节再次说明：这是「耶和华的怒气」所致。西底家名字的意思是「耶和华是我的公义」（凭记忆，需核对），与他行恶形成反差。",
+        "en": "Verses 17–20 describe Nebuchadnezzar installing Mattaniah as king, renamed Zedekiah, who does evil and rebels (v. 20). The chapter ends on rebellion, foreshadowing Jerusalem's destruction in the next chapter. Verse 20 again names the LORD's anger as the cause. Zedekiah's name means 'the LORD is my righteousness' (from memory; to be checked), in contrast to his conduct."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "服事三年后背叛",
+        "en": "Served Three Years, Then Rebelled"
+      },
+      "note": {
+        "zh": "夹在两强之间的赌博。",
+        "en": "A gamble between two powers."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "追溯到玛拿西",
+        "en": "Traced Back to Manasseh"
+      },
+      "note": {
+        "zh": "罪的后果持续。",
+        "en": "Sin's consequences persist."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "约雅斤出降，殿器被取",
+        "en": "Jehoiachin Surrenders, Temple Treasures Taken"
+      },
+      "note": {
+        "zh": "第一次被掳（约主前 597 年，凭记忆，需核对）。",
+        "en": "The first deportation (about 597 BC; from memory, to be checked)."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "title": {
+        "zh": "西底家与背叛",
+        "en": "Zedekiah and Rebellion"
+      },
+      "note": {
+        "zh": "下一章的毁灭在此预告。",
+        "en": "The next chapter's destruction is foreshadowed."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "尼布甲尼撒",
+      "note": {
+        "zh": "巴比伦王，在位约主前 605–562 年（凭记忆，需核对）。",
+        "en": "King of Babylon, reigning about 605–562 BC (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "迦勒底军",
+      "note": {
+        "zh": "巴比伦的统治族群。",
+        "en": "The ruling group of Babylon."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "埃及小河",
+      "note": {
+        "zh": "埃及与迦南的分界，今西奈北部的干谷（凭记忆，需核对）。",
+        "en": "The boundary between Egypt and Canaan, a wadi in northern Sinai (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "第八年",
+      "note": {
+        "zh": "尼布甲尼撒在位的第八年，约主前 597 年（凭记忆，需核对）。",
+        "en": "Nebuchadnezzar's eighth year, about 597 BC (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "改名",
+      "note": {
+        "zh": "改名象征宗主国的权柄。",
+        "en": "Renaming signals the overlord's authority."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "历史的后果常常比一个人的一生更长。读到被掳的故事，不只是看到失败，也要看到「神的话终将成就」的严肃。",
+    "en": "The consequences of history often outlast a single life. Reading the exile, we see not only failure but the seriousness of God's word being fulfilled."
+  }
+}

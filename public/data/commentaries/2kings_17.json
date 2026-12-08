@@ -1,0 +1,257 @@
+{
+  "bookId": "2kings",
+  "chapter": 17,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪下 第 17 章：北国的灭亡与反思",
+    "en": "2 Kings 17: The Fall of the North and Its Reflection"
+  },
+  "subtitle": {
+    "zh": "他们却不听从，竟硬着颈项，效法他们列祖，不信服耶和华—他们的神。",
+    "en": "But they would not listen, and they stiffened their necks like their fathers, who did not believe the LORD their God."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "何细亚在位九年，向亚述进贡，后来背叛，求助埃及王梭，被亚述王撒缦以色囚禁（1–4）。撒马利亚被围三年后陷落，居民被掳到亚述和米底亚（5–6）。7–23 节是全书最长的神学反思，说明北国灭亡是因为敬拜别神、不听先知（13–14）。24–41 节写亚述迁入外族人，他们遭狮子咬，就让一位被掳的祭司回来教导，结果是「又惧怕耶和华，又事奉自己的神」（33、41）。",
+    "en": "Hoshea reigns nine years, pays tribute to Assyria, then rebels and turns to 'So, king of Egypt', and Shalmaneser imprisons him (1–4). Samaria falls after a three-year siege and Israel is deported to Assyria and the cities of the Medes (5–6). Verses 7–23 form the book's longest theological reflection, tracing the fall to worship of other gods and refusal to heed the prophets (13–14). Verses 24–41 tell of foreigners resettled in Samaria, lions attacking them, an exiled priest sent back to teach them, and the result: they 'feared the LORD and served their own gods' (vv. 33, 41)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "北国灭亡的原因，经文怎么说？",
+        "en": "What reason does the text give for the north's fall?"
+      },
+      "answer": {
+        "zh": "7 节开宗明义：「这是因以色列人得罪那领他们出埃及的耶和华。」随后列出一连串罪：随从外邦人的风俗（8），在各处建邱坛、立柱像和木偶（9–10），事奉偶像（12），铸两个牛犊像、拜天上万象、事奉巴力（16），使儿女经火、占卜行法术（17）。经文强调这不是突然的灾难，而是长期的、公开的背约，神借先知屡次劝戒（13）。",
+        "en": "Verse 7 states it plainly: this happened because Israel sinned against the LORD who brought them out of Egypt. A list follows: adopting the nations' customs (8), building high places, pillars and Asherah poles everywhere (9–10), serving idols (12), making two calf images, worshipping the host of heaven and serving Baal (16), making children pass through fire, divination and sorcery (17). The text stresses a long, open breach of covenant, with God warning repeatedly through the prophets (13)."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        12,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「硬着颈项」是什么意思？",
+        "en": "What does 'stiffened their necks' mean?"
+      },
+      "answer": {
+        "zh": "14 节用了像不肯低头的牛的比喻。这个意象来自出埃及记 32:9（金牛犊事件）和申命记 9:6，意思是拒绝顺服、不肯转向。经文指出这种态度是代代相传的：「效法他们列祖」。也就是说，问题不是一时的软弱，而是习惯性的拒绝。",
+        "en": "The image is of an ox that will not bow its head. It echoes Exodus 32:9 (the golden calf) and Deuteronomy 9:6: refusal to submit or turn. The text says this attitude was handed down, 'like their fathers'. The problem is not a momentary weakness but habitual refusal."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么说「犹大也不遵守」？",
+        "en": "Why does it say Judah also did not keep the commandments?"
+      },
+      "answer": {
+        "zh": "18–19 节说神只留下犹大一个支派，但随即补一句：犹大人也不遵守神的诫命，随从以色列人的条规。这是对南国的预警：读北国灭亡的故事，不能只当别人的悲剧。作者在这里已经埋下后面犹大也要被掳的线索（王下 24–25）。",
+        "en": "Verses 18–19 say only Judah was left, then add immediately that Judah also did not keep the commandments and followed Israel's practices. This is a warning to the south: Israel's fall is not someone else's tragedy. The author has already planted the thread that Judah too will go into exile (2 Kings 24–25)."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "迁入撒马利亚的外族人遇到什么问题？",
+        "en": "What problem do the resettled foreigners face?"
+      },
+      "answer": {
+        "zh": "24–28 节写亚述从巴比伦等地迁人到撒马利亚，他们不敬畏耶和华，就有狮子咬死人。他们理解为「不知道那地之神的规矩」，所以亚述王派一个被掳的祭司回来教导。这反映出古代对神明与土地的联系的想法：每个地方有自己的神。经文并没有断言狮子是否真是神的审判，只是转述当时人的理解（26 节是他们对亚述王的说法），读者需区分叙述者的评论和人物的说法。",
+        "en": "Verses 24–28 say Assyria resettles people from Babylon and elsewhere, they do not fear the LORD, and lions kill some. They conclude they do not know 'the custom of the god of the land', so Assyria sends back an exiled priest to teach them. This reflects the ancient assumption that each land has its own god. Verse 25 states the LORD sent the lions, while verse 26 is the report to the king; readers should distinguish the narrator's comment from what characters say."
+      },
+      "relatedVerses": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「又惧怕耶和华，又事奉自己的神」为什么是个问题？",
+        "en": "Why is 'fearing the LORD and serving their own gods' a problem?"
+      },
+      "answer": {
+        "zh": "33、41 节两次重复这句话。这些人在形式上敬拜耶和华，却同时保留自己的神明，甚至从自己中间立邱坛的祭司（32）。35–39 节借旧约的话重申：「不可敬畏别神」。这里的责备不是针对外族人的出身，而是针对混合的敬拜：把耶和华当作诸神之一。",
+        "en": "Verses 33 and 41 repeat the phrase. They honor the LORD in form while keeping their own gods, even appointing priests for the high places from among themselves (v. 32). Verses 35–39 recall the covenant: 'You shall not fear other gods.' The rebuke is not about their foreign origin but about mixed worship that treats the LORD as one god among many."
+      },
+      "relatedVerses": [
+        32,
+        33,
+        34,
+        35,
+        38,
+        39,
+        41
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "撒马利亚陷落",
+        "en": "Samaria Falls"
+      },
+      "note": {
+        "zh": "约主前 722 年（凭记忆，需核对）。",
+        "en": "About 722 BC (from memory; to be checked)."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        13,
+        14
+      ],
+      "title": {
+        "zh": "先知被拒",
+        "en": "The Prophets Refused"
+      },
+      "note": {
+        "zh": "神屡次劝戒，他们不听。",
+        "en": "God warned repeatedly; they would not listen."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "犹大的警戒",
+        "en": "A Warning to Judah"
+      },
+      "note": {
+        "zh": "犹大也随从。",
+        "en": "Judah follows too."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        33,
+        41
+      ],
+      "title": {
+        "zh": "混合的敬拜",
+        "en": "Mixed Worship"
+      },
+      "note": {
+        "zh": "又惧怕耶和华，又事奉自己的神。",
+        "en": "Fearing the LORD and serving their own gods."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "梭",
+      "note": {
+        "zh": "埃及王的名字，身份有争议（凭记忆，需核对）。",
+        "en": "Name of Egypt's king; identity debated (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "哈博河",
+      "note": {
+        "zh": "在今叙利亚东北部一带。",
+        "en": "In today's northeastern Syria region."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "硬着颈项",
+      "note": {
+        "zh": "见出埃及记 32:9。",
+        "en": "See Exodus 32:9."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "虚无",
+      "note": {
+        "zh": "原文 hebel，与传道书「虚空」同字，意思是气息。",
+        "en": "Hebrew hebel, the 'vanity' of Ecclesiastes, meaning breath."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "直到如今",
+      "note": {
+        "zh": "作者写作时的视角，书可能在被掳期间成书。",
+        "en": "The author's viewpoint; the book may have taken shape during the exile."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "信仰不是点缀，也不是和别的忠诚并排的一个选项。常常提醒自己：我究竟敬畏谁，又同时事奉什么？",
+    "en": "Faith is neither decoration nor one loyalty beside others. We may ask ourselves: whom do I really fear, and what else do I serve alongside?"
+  }
+}

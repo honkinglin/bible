@@ -1,0 +1,258 @@
+{
+  "bookId": "2kings",
+  "chapter": 18,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪下 第 18 章：希西家与拉伯沙基的喊话",
+    "en": "2 Kings 18: Hezekiah and the Rabshakeh's Speech"
+  },
+  "subtitle": {
+    "zh": "希西家倚靠耶和华—以色列的神，在他前后的犹大列王中没有一个及他的。",
+    "en": "Hezekiah trusted in the LORD, the God of Israel. No king of Judah was like him, either before him or after him."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "希西家登基后废邱坛、毁柱像、打碎摩西所造的铜蛇（1–4），倚靠耶和华，也背叛亚述（5–7）。撒马利亚的陷落再被简述（9–12）。第十四年，亚述王西拿基立攻取犹大诸坚固城，希西家认罪并交出大量金银，包括刮下殿门上的金子（13–16）。接着亚述派拉伯沙基率大军到耶路撒冷城下，用犹大言语向城上百姓喊话，劝他们不要信靠耶和华和希西家（17–35）。百姓静默不答，使者回去禀告（36–37）。",
+    "en": "Hezekiah removes high places, smashes the pillars and the bronze serpent Moses made (1–4), trusts the LORD and rebels against Assyria (5–7). The fall of Samaria is briefly retold (9–12). In his fourteenth year Sennacherib takes Judah's fortified cities; Hezekiah confesses and pays heavily, stripping gold even from the temple doors (13–16). Assyria then sends the Rabshakeh with a great army to stand outside Jerusalem and shout in the language of Judah, urging the people not to trust the LORD or Hezekiah (17–35). The people answer nothing, and the envoys report back (36–37)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么要打碎铜蛇？",
+        "en": "Why does Hezekiah break the bronze serpent?"
+      },
+      "answer": {
+        "zh": "4 节说，摩西所造的铜蛇（民数记 21 章）到那时仍被以色列人烧香，希西家称它为「铜块」（原文 Nehushtan，「一块铜」的意思）。原本是神拯救的记号，却变成偶像。这个故事说明，宗教物品、传统本身没有神圣性，一旦取代了神，就应除去。这里的重点是希西家敢于对付一件曾经由神所命的东西。",
+        "en": "Verse 4 says Moses' bronze serpent (Numbers 21) was still being burned incense to, and Hezekiah called it Nehushtan, 'a piece of bronze'. What began as a sign of God's rescue became an idol. Religious objects and traditions have no holiness in themselves; once they replace God they must go. The point is that Hezekiah dared to deal with something God once commanded."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "希西家为什么先认罪、交贡，又后来抵抗？",
+        "en": "Why does Hezekiah first pay tribute, then resist?"
+      },
+      "answer": {
+        "zh": "13–16 节写亚述攻取犹大诸城，希西家说「我有罪了，求你离开我」，并交出银三百他连得、金三十他连得，连殿门的金子也刮下。这是一个不理想的做法：他把殿里的东西送给亚述。后面他对拉伯沙基不再让步，改为祷告（王下 19 章）。这显示一个好王也会在压力下犯错，经文没有掩饰。",
+        "en": "Verses 13–16 show Assyria taking Judah's cities; Hezekiah says 'I have done wrong; withdraw from me', and pays three hundred talents of silver and thirty of gold, even stripping the temple doors. It is not an ideal move: he hands temple wealth to Assyria. Later he yields nothing to the Rabshakeh and prays (2 Kings 19). A good king too can err under pressure, and the text does not hide it."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "拉伯沙基的话里有哪些策略？",
+        "en": "What strategies are in the Rabshakeh's speech?"
+      },
+      "answer": {
+        "zh": "他先质疑希西家所倚靠的：埃及是「压伤的苇杖」（21）；再说希西家废了邱坛，惹神不悦（22）；再讥讽犹大没有骑兵（23–24）；甚至说是耶和华叫他来的（25）。接着转向百姓，说希西家欺哄他们，投降能保平安（29–32），最后说列国的神都救不了，耶和华也一样（33–35）。他的话半真半假，把政治宣传和宗教话语混在一起。",
+        "en": "He questions what Hezekiah relies on: Egypt, a 'broken reed' (v. 21); says Hezekiah removed the LORD's high places (v. 22); mocks Judah's lack of horsemen (vv. 23–24); even claims the LORD sent him (v. 25). Then he turns to the people: Hezekiah is deceiving them, surrender brings peace (vv. 29–32), and no nation's gods have saved them, so neither will the LORD (vv. 33–35). His speech mixes truth and falsehood, propaganda and religious language."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        33,
+        34,
+        35
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「犹大言语」与「亚兰言语」有什么意义？",
+        "en": "What is the significance of 'Judean' versus 'Aramaic'?"
+      },
+      "answer": {
+        "zh": "26 节希西家的官员请拉伯沙基用亚兰言语说话，因为亚兰语是当时的国际外交语言，而犹大言语是普通百姓听得懂的（凭记忆，需核对）。拉伯沙基故意改用犹大言语，直接对城上的百姓喊话（28）。这说明他的目的不是谈判，而是动摇民心。27 节他还以围城的惨状威胁他们。",
+        "en": "In verse 26 Hezekiah's officials ask him to speak Aramaic, the diplomatic language of the time, while Judean was understood by ordinary people (from memory; to be checked). He deliberately shouts in Judean to those on the wall (v. 28). His aim is not negotiation but to shake morale; verse 27 adds the horrors of a siege as a threat."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "百姓为什么静默不答？",
+        "en": "Why do the people stay silent?"
+      },
+      "answer": {
+        "zh": "36 节说百姓静默，因为王吩咐不要回答。这是一个很有意思的细节：面对强大的话语攻势，希西家选择不回应，而是把事情带到神面前（下一章）。有时沉默并不是软弱，而是不让对方定义局面。37 节官员撕裂衣服，是悲痛的表现。",
+        "en": "Verse 36 says the people were silent because the king had commanded no answer. It is a telling detail: faced with a forceful verbal assault, Hezekiah chooses not to reply but to take the matter before God (next chapter). Silence is not always weakness; it can refuse to let the other side set the terms. Verse 37 shows the officials tearing their clothes in distress."
+      },
+      "relatedVerses": [
+        36,
+        37
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "打碎铜蛇",
+        "en": "Breaking the Bronze Serpent"
+      },
+      "note": {
+        "zh": "敢于除去变成偶像的圣物。",
+        "en": "Daring to remove a sacred object turned idol."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "没有一个及他的",
+        "en": "None Like Him"
+      },
+      "note": {
+        "zh": "希西家的专靠。",
+        "en": "Hezekiah's exclusive trust."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "认罪与交金",
+        "en": "Confession and Payment"
+      },
+      "note": {
+        "zh": "好王的软弱。",
+        "en": "A good king's weakness."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        29,
+        30,
+        33,
+        34,
+        35
+      ],
+      "title": {
+        "zh": "围城的宣传战",
+        "en": "The Propaganda War"
+      },
+      "note": {
+        "zh": "说神无能，劝人投降。",
+        "en": "Claiming God is powerless, urging surrender."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 4,
+      "word": "铜蛇",
+      "note": {
+        "zh": "出自民数记 21:8–9。",
+        "en": "From Numbers 21:8–9."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "拉吉",
+      "note": {
+        "zh": "犹大西南的重要要塞，后来亚述的浮雕记载攻陷此城（凭记忆，需核对）。",
+        "en": "A major fortress in southwest Judah; Assyrian reliefs later depict its fall (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "拉伯沙基",
+      "note": {
+        "zh": "官衔，意思是「酒政」或「高级军官」，不是人名（凭记忆，需核对）。",
+        "en": "A title, perhaps 'chief cupbearer' or high officer, not a personal name (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "压伤的苇杖",
+      "note": {
+        "zh": "比喻埃及靠不住。",
+        "en": "An image of Egypt's unreliability."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "亚兰言语",
+      "note": {
+        "zh": "当时国际外交通用语言。",
+        "en": "The diplomatic language of the time."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "最大的攻击往往不是刀剑，而是质疑我们所信靠的根基。在喧嚣中，沉默祷告有时比任何回应都有力。",
+    "en": "The greatest attacks are often not swords but doubts about what we trust. In noise, silent prayer can be stronger than any reply."
+  }
+}

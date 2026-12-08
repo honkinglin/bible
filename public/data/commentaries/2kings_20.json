@@ -1,0 +1,254 @@
+{
+  "bookId": "2kings",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪下 第 20 章：希西家的病与巴比伦使者",
+    "en": "2 Kings 20: Hezekiah's Illness and the Babylonian Envoys"
+  },
+  "subtitle": {
+    "zh": "我听见了你的祷告，看见了你的眼泪，我必医治你。",
+    "en": "\"I have heard your prayer; I have seen your tears. I will surely heal you.\""
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "希西家病得要死，以赛亚说他必死（1）。希西家转脸向墙祷告，痛哭（2–3）。神差以赛亚回去，应许医治，加增十五年寿数，并救这城脱离亚述（4–6）。以赛亚用无花果饼贴在疮上，王便痊愈（7）。希西家求一个兆头，日影后退十度（8–11）。之后巴比伦王的使者来访，希西家把全部宝物给他们看（12–13）。以赛亚预告这些都要被掳到巴比伦，连王的子孙也要被带去为太监（14–18）。希西家只说「若在我的年日中有太平，岂不是好吗？」（19）。",
+    "en": "Hezekiah is mortally ill and Isaiah says he will die (1). Hezekiah turns to the wall, prays and weeps (2–3). God sends Isaiah back with a promise of healing, fifteen more years and deliverance from Assyria (4–6). A poultice of figs heals him (7). He asks for a sign and the shadow goes back ten steps (8–11). Then envoys from the king of Babylon come and he shows them all his treasures (12–13). Isaiah foretells that all of it will be carried to Babylon, and some of Hezekiah's own sons will be made eunuchs there (14–18). Hezekiah says only, 'Will there not be peace and security in my days?' (19)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "神为什么改变了话？",
+        "en": "Why does God change his word?"
+      },
+      "answer": {
+        "zh": "1 节说「你必死」，5–6 节却说「我必医治你」。这有两种常见读法：一是神的预告带有条件，像约拿书里对尼尼微的警告，对悔改和祷告的回应可以改变结果；二是神的旨意没有改变，是借祷告成就更深的计划。经文本身没有给理论，只说神「听见了你的祷告，看见了你的眼泪」（5）。读者可以保留这两种看法，而不必强行归为一种。",
+        "en": "Verse 1 says 'you will die' and verses 5–6 say 'I will heal you'. Two common readings: the announcement is conditional, as with Nineveh in Jonah, and may change in response to prayer and repentance; or God's purpose is unchanged and works through prayer. The text gives no theory, only that God heard the prayer and saw the tears (v. 5). Readers may hold both without forcing one."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "无花果饼是什么？",
+        "en": "What is the fig poultice?"
+      },
+      "answer": {
+        "zh": "7 节以赛亚吩咐取一块无花果饼贴在疮上。这是当时常见的药用方法（凭记忆，需核对）。经文没有把医治只归给药，也没有只归给祷告：两者并置，说明神可以使用日常的手段。「疮」可能是脓疮或感染（原文 shechin），具体病症不详。",
+        "en": "In verse 7 Isaiah orders a fig cake applied to the boil. This was a known medicinal practice (from memory; to be checked). The text does not credit healing only to the medicine or only to prayer; it places them side by side, suggesting God works through ordinary means. The Hebrew shechin means a boil or inflammation; the exact disease is unknown."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "日影后退是怎么回事？",
+        "en": "What happened with the shadow?"
+      },
+      "answer": {
+        "zh": "9–11 节希西家选择更难的记号：日影后退十度。经文说耶和华使亚哈斯的日晷（原文 ma'alot，「台阶」）后退。这个词可以指台阶或刻度，因此有人理解为一座台阶上的影子，有人理解为日晷（凭记忆，需核对）。经文没有解释这是怎样发生的，只是记载，这个记号的重点是证明神的应许。",
+        "en": "In verses 9–11 Hezekiah picks the harder sign: the shadow goes back ten steps. The text says the LORD made the shadow go back on the 'steps of Ahaz' (Hebrew ma'alot). The word can mean steps or graduations, so some picture a staircase shadow and others a sundial (from memory; to be checked). The text does not explain the mechanism; the sign's point is to confirm God's promise."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "给巴比伦使者看宝物有什么不对？",
+        "en": "What is wrong with showing the envoys the treasures?"
+      },
+      "answer": {
+        "zh": "13 节说他没有一样不给看的。经文没有直接说他的动机，历代志下 32:25、31 提到他的心骄傲，且神试验他（凭记忆，需核对）。巴比伦当时还只是一个反亚述的盟友，希西家向他们展示力量，可能想结盟。以赛亚的责备是：这一切后来都要被掳走（17）。这是全书一个转折点：从亚述的威胁转向巴比伦的威胁。",
+        "en": "Verse 13 says there was nothing he did not show them. The text does not state his motive; 2 Chronicles 32:25, 31 speaks of pride and of God testing him (from memory; to be checked). Babylon was then a prospective ally against Assyria, so he may have been displaying strength to seek an alliance. Isaiah's rebuke: all of it will be carried off (v. 17). This is a pivot in the book, from the Assyrian threat to the Babylonian one."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "希西家的回答该怎么看？",
+        "en": "How should Hezekiah's reply be read?"
+      },
+      "answer": {
+        "zh": "19 节说「你所说耶和华的话甚好」，又说只要他在世有太平就好。有人读为他谦卑接受，有人读为只顾自己、对后代漠不关心。经文没有评论，留给读者判断。把它放在下一章的玛拿西之前阅读，读者会多一层不安：希西家的善没有自动传给下一代。",
+        "en": "Verse 19 says the word of the LORD is good, then adds that peace and security in his days would be good. Some read this as humble acceptance, others as self-concern and indifference to the future. The text offers no comment. Read just before Manasseh in the next chapter, it carries unease: Hezekiah's goodness does not pass automatically to the next generation."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        5
+      ],
+      "title": {
+        "zh": "祷告与眼泪",
+        "en": "Prayer and Tears"
+      },
+      "note": {
+        "zh": "神听见，神看见。",
+        "en": "God hears and sees."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "十五年",
+        "en": "Fifteen Years"
+      },
+      "note": {
+        "zh": "加增寿数并保护这城。",
+        "en": "Added years and the city defended."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13
+      ],
+      "title": {
+        "zh": "没有一样不给看",
+        "en": "Nothing Withheld"
+      },
+      "note": {
+        "zh": "把财宝全部展示给人看。",
+        "en": "Displaying everything to outsiders."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "预告被掳",
+        "en": "Exile Foretold"
+      },
+      "note": {
+        "zh": "从亚述转向巴比伦。",
+        "en": "From Assyria to Babylon."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "留遗命",
+      "note": {
+        "zh": "原文意思是「吩咐你的家」。",
+        "en": "Literally 'command your house'."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "完全的心",
+      "note": {
+        "zh": "可译「全心」，不等于没有过失。",
+        "en": "Means wholehearted devotion, not sinlessness."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "无花果饼",
+      "note": {
+        "zh": "当时的药用敷料（凭记忆，需核对）。",
+        "en": "A known medicinal dressing (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "米罗达·巴拉但",
+      "note": {
+        "zh": "巴比伦王，曾反抗亚述（凭记忆，需核对）。",
+        "en": "A Babylonian king who resisted Assyria (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "挖池、挖沟",
+      "note": {
+        "zh": "指希西家引水入城的工程，可能就是西罗亚水道（凭记忆，需核对）。",
+        "en": "Hezekiah's water works, often identified with the Siloam tunnel (from memory; to be checked)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "得医治、得保护的人，也要面对如何使用这份恩典。你得到的恩典，是给人看的炫耀，还是为将来担责？",
+    "en": "Those healed and protected must also ask how to use that grace. Is what you have received something to display, or something to steward for the future?"
+  }
+}

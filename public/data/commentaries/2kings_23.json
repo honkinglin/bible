@@ -1,0 +1,261 @@
+{
+  "bookId": "2kings",
+  "chapter": 23,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪下 第 23 章：约西亚的改革与终局",
+    "en": "2 Kings 23: Josiah's Reform and End"
+  },
+  "subtitle": {
+    "zh": "在约西亚以前没有王像他尽心、尽性、尽力地归向耶和华，遵行摩西的一切律法；在他以后也没有兴起一个王像他。",
+    "en": "Neither before nor after Josiah was there any king like him, who turned to the LORD with all his heart and with all his soul and with all his strength, according to all the Law of Moses."
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "约西亚召聚众人，把约书念给他们听，王在耶和华面前立约，众民都服从（1–3）。他清除殿中为巴力、亚舍拉和天上万象所造的器皿，废去拜偶像的祭司，拆毁娈童的屋子，污秽陀斐特，使人不再把儿女献给摩洛（4–14）。他拆毁伯特利的坛，并按从前神人的预言处理坟墓里的骸骨（15–18），在撒马利亚的城邑也清除邱坛（19–20）。随后守了空前的逾越节（21–23），除去交鬼的和偶像（24）。但神对犹大的怒气不息（26–27）。约西亚在米吉多被法老尼哥所杀（29–30）。随后约哈斯被废，约雅敬被立为王，向埃及进贡（31–37）。",
+    "en": "Josiah gathers the people, reads the book of the covenant and makes a covenant before the LORD, to which all the people agree (1–3). He removes from the temple the vessels made for Baal, Asherah and the host of heaven, deposes idolatrous priests, tears down the houses of the male cult prostitutes, defiles Topheth so none make children pass through fire to Molech (4–14). He demolishes the altar at Bethel and deals with the tombs as the man of God foretold (15–18), and clears the high places of Samaria's towns (19–20). He then keeps a Passover unlike any before (21–23) and removes mediums and household idols (24). Yet God's anger against Judah is not turned (26–27). Josiah is killed at Megiddo by Pharaoh Necho (29–30). Jehoahaz is deposed and Jehoiakim made king, paying tribute to Egypt (31–37)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约西亚的改革有多彻底？",
+        "en": "How thorough is Josiah's reform?"
+      },
+      "answer": {
+        "zh": "经文列出：清除殿里的偶像用具（4）、废去拜偶像的祭司（5）、焚烧亚舍拉（6）、拆娈童屋（7）、污秽邱坛（8）、污秽陀斐特（10）、废去日车马（11）、拆毁历代诸王的坛（12）、污秽所罗门所建的邱坛（13）、毁坏伯特利的坛（15）。24 节说他除去交鬼的、行巫术的、家中的神像。这是整部列王纪中最彻底的一次清理。但 26–27 节话锋一转：神对犹大的怒气仍未止息。",
+        "en": "The text lists removing idolatrous vessels from the temple (4), deposing idolatrous priests (5), burning the Asherah (6), tearing down the cult houses (7), defiling the high places (8), defiling Topheth (10), removing the sun-horses and chariots (11), breaking the kings' altars (12), defiling Solomon's high places (13), destroying the Bethel altar (15), and removing mediums, sorcerers and household idols (24). It is the most thorough cleansing in Kings. Yet verses 26–27 turn: God's anger against Judah has not abated."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        15,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "陀斐特和摩洛是什么？",
+        "en": "What are Topheth and Molech?"
+      },
+      "answer": {
+        "zh": "10 节说约西亚污秽欣嫩子谷的陀斐特，使人不能再把儿女经火献给摩洛。摩洛是亚扪人的神，这种献祭在摩西律法里被明令禁止（利未记 18:21、20:2–5）。「陀斐特」的字义不确定，一般理解为焚烧祭的地点（凭记忆，需核对）。欣嫩子谷后来成为「地狱」（Gehenna）一词的来源，但这一联系是后世的，不是本节的说法。",
+        "en": "Verse 10 says he defiled Topheth in the Valley of Ben-hinnom so no one could make a son or daughter pass through the fire to Molech. Molech was an Ammonite deity, and such sacrifice is expressly forbidden in the Law (Leviticus 18:21, 20:2–5). The meaning of 'Topheth' is uncertain; it is usually taken as the site of the burnt offering (from memory; to be checked). The valley later gives rise to the word 'Gehenna', but that link is later and not made in this verse."
+      },
+      "relatedVerses": [
+        10,
+        13
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "20 节杀祭司、烧人骨怎么看？",
+        "en": "How to read killing priests and burning bones in verse 20?"
+      },
+      "answer": {
+        "zh": "20 节说约西亚把邱坛的祭司杀在坛上，并在坛上烧人的骨头。这与 16–18 节焚烧坟墓里的骸骨一样，是极强烈的「污秽」行为，目的是使这些地方永不能再用于敬拜。读者需要清楚区分：这是针对偶像敬拜的特定历史行动，与一个王在约书里的立约有关，不能引为今日对不同信仰的人使用暴力的依据。新约中耶稣和使徒的教导指向爱仇敌，不拿刀剑（马太福音 5:44，约翰福音 18:36）。同时，经文本身没有对此行为加以评价，只是记载。",
+        "en": "Verse 20 says he slaughtered the priests of the high places on their altars and burned human bones on them. Like the burning of bones from tombs in verses 16–18, it is an intense act of defilement meant to ensure these places could never again be used for worship. We should be clear: this is a specific historical act against idol worship tied to a king's covenant, not a warrant for violence against people of other faiths today. The New Testament points to love of enemies and no sword (Matthew 5:44; John 18:36). The text itself passes no explicit verdict on the act and simply records it."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "伯特利的坛与「神人」的墓是什么故事？",
+        "en": "What is the story of the Bethel altar and the man of God's tomb?"
+      },
+      "answer": {
+        "zh": "15–18 节回应王上 13 章：当年犹大来的神人预言，大卫家一个名叫约西亚的王要在伯特利的坛上烧祭司的骨头（王上 13:2）。约西亚做了，并看见一块碑，得知那是神人的墓，吩咐不要动他的骸骨（17–18）。这是列王纪里一个预言跨越三百多年应验的例子（凭记忆，需核对年代）。同时，神人的墓被保存，说明预言者的话没有被忘。",
+        "en": "Verses 15–18 answer 1 Kings 13, where the man of God from Judah foretold that a Davidic king named Josiah would burn priests' bones on the Bethel altar (1 Kings 13:2). Josiah does so, sees a monument, learns it is the man of God's tomb and orders his bones left alone (vv. 17–18). It is an example of a prophecy fulfilled across more than three centuries (from memory; dates to be checked). The preserved tomb shows the prophet's word was not forgotten."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么这样的改革仍没有挽回？",
+        "en": "Why does such reform not avert judgment?"
+      },
+      "answer": {
+        "zh": "25 节给了最高的评语：前无古人，后无来者。26 节却说，因玛拿西所行，神的怒气仍不止息。这看似矛盾，其实是列王纪的核心张力：个人的忠心真实，但整个民族的积重难返。约西亚的改革主要是由上而下的，经文没有说百姓内心也同样转向。耶利米书记载当时人民仍有表面的敬拜与内在的背离（凭记忆，需核对）。",
+        "en": "Verse 25 gives the highest praise: none like him before or after. Verse 26 says God's anger is still not turned because of Manasseh's deeds. This seems contradictory but expresses Kings' central tension: personal fidelity is real, yet a nation's accumulated sin is heavy. The reform is largely top-down, and the text does not say the people's hearts turned equally. Jeremiah describes surface devotion alongside inner departure (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "读约书立约",
+        "en": "Reading the Book and Covenant"
+      },
+      "note": {
+        "zh": "王亲自立约，百姓服从。",
+        "en": "The king renews the covenant and the people agree."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        13,
+        15
+      ],
+      "title": {
+        "zh": "清除偶像",
+        "en": "Clearing Idols"
+      },
+      "note": {
+        "zh": "陀斐特、高处、伯特利。",
+        "en": "Topheth, high places, Bethel."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21,
+        22,
+        23
+      ],
+      "title": {
+        "zh": "空前的逾越节",
+        "en": "An Unparalleled Passover"
+      },
+      "note": {
+        "zh": "重新记念出埃及。",
+        "en": "Remembering the Exodus again."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        29
+      ],
+      "title": {
+        "zh": "怒气未息，王死米吉多",
+        "en": "Wrath Unabated, Josiah Dies at Megiddo"
+      },
+      "note": {
+        "zh": "盼望之后的沉重。",
+        "en": "Weight after hope."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "立约",
+      "note": {
+        "zh": "参申命记的立约结构。",
+        "en": "Compare covenant renewal in Deuteronomy."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "陀斐特",
+      "note": {
+        "zh": "欣嫩子谷里的祭祀地点。",
+        "en": "A cultic site in the Valley of Ben-hinnom."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "没有守过这样的逾越节",
+      "note": {
+        "zh": "指规模与认真程度，不是说此前从未守过。",
+        "en": "Refers to scale and seriousness, not that none had ever been kept."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "尼哥",
+      "note": {
+        "zh": "埃及法老尼哥二世（凭记忆，需核对）。",
+        "en": "Pharaoh Necho II (from memory; to be checked)."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "改名",
+      "note": {
+        "zh": "立人改名表示权柄，如 24:17。",
+        "en": "Renaming shows authority, as also in 24:17."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "一个人的忠心可以大有作为，却不一定能挽回整个时代的下滑。我们能做的，是在自己能影响的范围里忠心到底。",
+    "en": "One person's faithfulness can accomplish much but may not reverse a whole era's decline. What we can do is remain faithful within our own sphere of influence."
+  }
+}
