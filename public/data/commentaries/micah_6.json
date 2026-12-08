@@ -1,0 +1,256 @@
+{
+  "bookId": "micah",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "弥迦书 第 6 章：神与百姓的争辩",
+    "en": "Micah 6: The LORD's Case Against His People"
+  },
+  "subtitle": {
+    "zh": "只要你行公义，好怜悯， 存谦卑的心，与你的 神同行",
+    "en": "to act justly, to love mercy, and to walk humbly with your God"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "耶和华向山岭与地的根基提起诉讼，与以色列争辩：我向你做了什么？我从埃及救赎你，差遣摩西、亚伦、米利暗（1–5）。百姓问：我朝见耶和华当献什么？一岁牛犊？千千公羊？万万油河？甚至长子吗（6–7）？答案：「世人哪，耶和华已指示你何为善。他向你所要的是什么呢？只要你行公义，好怜悯，存谦卑的心，与你的神同行」（8）。城中富户满行强暴，用诡诈的天平（9–12）。所以神击打，他们吃不饱，撒种不收，因守暗利的恶规（13–16）。",
+    "en": "The LORD brings a case before mountains and the foundations of the earth against Israel: what have I done to you? I brought you out of Egypt and sent Moses, Aaron and Miriam (1–5). The people ask what to bring: calves, thousands of rams, rivers of oil, even a firstborn (6–7)? The answer: 'He has shown you, O man, what is good; what does the LORD require but to do justice, love mercy and walk humbly with your God' (8). The city's wealthy are violent and use false scales (9–12). So God strikes: they eat and are not satisfied, sow and do not reap, because they follow Omri's statutes (13–16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "8 节为什么这么出名？",
+        "en": "Why is v. 8 so famous?"
+      },
+      "answer": {
+        "zh": "它把信仰简洁地归纳为三件事：行公义（对人公平）、好怜悯（热爱忠诚的爱）、存谦卑的心与神同行（关系）。这三者并置，说明宗教与社会正义不能分开。",
+        "en": "It sums up faith in three: do justice (fairness to people), love mercy (loyal love) and walk humbly with God (relationship). Placed together, they show religion and social justice cannot be separated."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "7 节「献我的长子」是在鼓励人祭吗？",
+        "en": "Is 'offer my firstborn' in v. 7 encouraging human sacrifice?"
+      },
+      "answer": {
+        "zh": "不是。这是一连串夸张的问句，层层加码，最后以长子作结，目的是显出任何献祭都无法抵偿的荒谬，神要的不是更多的祭物，而是 8 节所说的。旧约明确禁止人祭（申命记 12:31，凭记忆，需核对）。",
+        "en": "No. It is a series of escalating hyperbolic questions ending with a firstborn to show no offering could suffice; God wants not more sacrifices but what verse 8 says. The Old Testament explicitly forbids child sacrifice (Deuteronomy 12:31; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「摩西、亚伦、米利暗」为什么都提？",
+        "en": "Why name Moses, Aaron and Miriam?"
+      },
+      "answer": {
+        "zh": "4 节提到米利暗，是旧约罕见的女性领袖被明确列为神所差遣的人（出埃及记 15:20，凭记忆，需核对）。这显示女性在以色列救赎中的位置。",
+        "en": "Verse 4 names Miriam, a rare explicit listing of a woman leader among those God sent (Exodus 15:20; from memory; to be checked), showing women's place in Israel's redemption."
+      },
+      "relatedVerses": [
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "10–12 节的商业不义是什么？",
+        "en": "What commercial injustice is in vv. 10–12?"
+      },
+      "answer": {
+        "zh": "非义之财、可恶的小升斗、不公道的天平、诡诈的法码，与阿摩司书 8:5 相似（凭记忆，需核对）。这是对日常买卖欺诈的指责。",
+        "en": "Ill-gotten wealth, short measures, unjust scales, deceitful weights, like Amos 8:5 (from memory; to be checked): a charge against everyday trade fraud."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "16 节「暗利的恶规」是什么？",
+        "en": "What are 'Omri's statutes' (v. 16)?"
+      },
+      "answer": {
+        "zh": "暗利是北国的王，与亚哈家一同代表偶像崇拜与社会不义（列王纪上 16、21，凭记忆，需核对）。犹大跟随了这样的做法，所以也要承受结果。",
+        "en": "Omri was a northern king whose house with Ahab stands for idolatry and social injustice (1 Kings 16, 21; from memory; to be checked). Judah followed such ways and bears the result."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "神的诉讼",
+        "en": "The LORD's Lawsuit"
+      },
+      "note": {
+        "zh": "向山岭陈明案情，回顾救赎的恩典。",
+        "en": "He presents his case to the mountains, recalling redemption."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "献什么才够？",
+        "en": "What Would Be Enough?"
+      },
+      "note": {
+        "zh": "牛犊、公羊、油河，乃至长子，夸张的问句。",
+        "en": "Calves, rams, rivers of oil, even a firstborn: hyperbolic questions."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "何为善",
+        "en": "What Is Good"
+      },
+      "note": {
+        "zh": "行公义、好怜悯、存谦卑的心与神同行。",
+        "en": "Do justice, love mercy, walk humbly."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "城中的不义",
+        "en": "Injustice in the City"
+      },
+      "note": {
+        "zh": "诡诈的天平，强暴，种而不收。",
+        "en": "False scales, violence, sowing without reaping."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "争辩",
+      "note": {
+        "zh": "法庭用语，神提起诉讼。",
+        "en": "A courtroom term; God files suit."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "米利暗",
+      "note": {
+        "zh": "摩西与亚伦的姊妹，女先知。",
+        "en": "Sister of Moses and Aaron, a prophetess."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "公义",
+      "note": {
+        "zh": "原文 mishpat，行公道。",
+        "en": "Hebrew mishpat, doing right."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "朝见",
+      "note": {
+        "zh": "百姓问如何朝见神。",
+        "en": "The people ask how to come before God."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "天平",
+      "note": {
+        "zh": "商业的公正。",
+        "en": "Fairness in trade."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "公义、怜悯、谦卑：三件事，不多不少。今天选一件，做一个具体的小动作。",
+    "en": "Justice, mercy, humility: three things, no more. Pick one today and do one concrete small act."
+  }
+}

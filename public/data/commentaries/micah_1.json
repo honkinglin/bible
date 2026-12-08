@@ -1,0 +1,258 @@
+{
+  "bookId": "micah",
+  "chapter": 1,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "弥迦书 第 1 章：耶和华出了他的居所",
+    "en": "Micah 1: The LORD Comes Out of His Dwelling"
+  },
+  "subtitle": {
+    "zh": "万民哪，你们都要听！ 地和其上所有的，也都要侧耳而听",
+    "en": "Hear, O peoples, all of you; listen, O earth, and everyone in it!"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "摩利沙人弥迦在犹大王约坦、亚哈斯、希西家的时候得默示，论撒马利亚与耶路撒冷（1）。万民都要听：耶和华从圣殿出来，降临步行地的高处，众山消化如蜡（2–4）。这都因雅各的罪过，撒马利亚的偶像，犹大的邱坛在耶路撒冷（5）。撒马利亚要变为乱堆，偶像被打碎（6–7）。先知因此哀号，赤脚露体而行，如野狗与鸵鸟（8）。伤痕无法医治，延及耶路撒冷的城门（9）。接着沿着一串城镇名（迦特、沙斐、拉吉等）发出哀叹，用谐音表达灾祸（10–15）。犹大要剪发哀悼被掳的儿女（16）。",
+    "en": "Micah of Moresheth receives a vision in the days of Jotham, Ahaz and Hezekiah concerning Samaria and Jerusalem (1). All peoples must hear: the LORD comes from his temple and treads the earth's heights; mountains melt like wax (2–4). All because of Jacob's transgression: Samaria's idols and Judah's high places in Jerusalem (5). Samaria will become a heap, idols shattered (6–7). The prophet wails, going barefoot and naked, howling like jackals and ostriches (8). The wound is incurable and reaches Jerusalem's gate (9). A string of town names (Gath, Shaphir, Lachish and others) is lamented with wordplay on disaster (10–15). Judah must shave her head for exiled children (16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "弥迦是谁？",
+        "en": "Who is Micah?"
+      },
+      "answer": {
+        "zh": "弥迦来自犹大的摩利沙（凭记忆，需核对），是乡间的先知，与以赛亚同时代，对象是撒马利亚与耶路撒冷。他关注的是社会不义与偶像，关怀受压的农民。",
+        "en": "Micah came from Moresheth in Judah (from memory; to be checked), a rural prophet contemporary with Isaiah, addressing Samaria and Jerusalem. He focuses on social injustice and idolatry with concern for oppressed peasants."
+      },
+      "relatedVerses": [
+        1,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "10–15 节的地名是什么意思？",
+        "en": "What are the place names in vv. 10–15 doing?"
+      },
+      "answer": {
+        "zh": "这是一串双关语：许多城镇的名字与灾祸发音相近（如「伯·亚弗拉」意为「灰尘之家」，「沙斐」意为「美丽」却要蒙羞，凭记忆，需核对）。这是对亚述入侵路线的描写：灾祸沿着城镇一路逼近耶路撒冷。",
+        "en": "A string of puns: town names sound like their doom ('Beth-leaphrah' means 'house of dust'; 'Shaphir' means 'beautiful' yet is put to shame; from memory; to be checked). It describes the Assyrian invasion route as disaster approaches Jerusalem town by town."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "7 节「妓女雇价」是什么意思？",
+        "en": "What is the 'wages of a prostitute' in v. 7?"
+      },
+      "answer": {
+        "zh": "这是在批评偶像崇拜（可能伴随崇拜中的仪式）与靠偶像获取的财物，与用于偶像的钱财一样的下场。这是对宗教不忠的比喻，不是对性工作者的评判。",
+        "en": "It criticizes idolatry (perhaps with cultic rites) and wealth gathered through it, fated like their source. It is a figure of religious unfaithfulness, not a judgment on sex workers."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "8 节先知为什么赤脚露体而行？",
+        "en": "Why does the prophet go barefoot and naked in v. 8?"
+      },
+      "answer": {
+        "zh": "这是表达哀悼的行动：先知将即将来的灾难在自己身上演示。「露体」在这里指脱去外衣，是被掳者的样子。这是象征行动，不是教导任何仪式。",
+        "en": "An act of mourning: the prophet enacts the coming disaster on himself. 'Naked' here means stripped of outer garments like captives. It is symbolic action, not teaching any ritual."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么神从圣殿来审判自己的百姓？",
+        "en": "Why does God come from the temple to judge his own people?"
+      },
+      "answer": {
+        "zh": "2 节说神从圣殿做见证，对万民指控他们的不是。选民不能免于审判：他们居住在圣殿所在地，不等于神的同在不会反过来指责他们。",
+        "en": "Verse 2 says God from his holy temple bears witness against them before all peoples. The chosen are not exempt; living where the temple stands does not mean God's presence will not testify against them."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2
+      ],
+      "title": {
+        "zh": "万民都要听",
+        "en": "All Peoples Hear"
+      },
+      "note": {
+        "zh": "弥迦论撒马利亚与耶路撒冷，神作见证。",
+        "en": "Micah speaks of Samaria and Jerusalem; God bears witness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "耶和华降临",
+        "en": "The LORD Comes Down"
+      },
+      "note": {
+        "zh": "众山消化，偶像被打碎。",
+        "en": "Mountains melt; idols are shattered."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9
+      ],
+      "title": {
+        "zh": "先知的哀号",
+        "en": "The Prophet's Wail"
+      },
+      "note": {
+        "zh": "赤脚露体，伤痕无法医治。",
+        "en": "Barefoot and bare; the wound incurable."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "一串城镇的哀歌",
+        "en": "A Lament over Towns"
+      },
+      "note": {
+        "zh": "沿城镇逼近耶路撒冷，犹大要剪发。",
+        "en": "Disaster draws near town by town; Judah shaves her head."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "摩利沙",
+      "note": {
+        "zh": "弥迦的家乡，在犹大低地。",
+        "en": "Micah's hometown in Judah's lowlands."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "高处",
+      "note": {
+        "zh": "山岭，也与邱坛呼应。",
+        "en": "Hills, also echoing shrines."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "哀号",
+      "note": {
+        "zh": "先知的哀悼。",
+        "en": "The prophet's mourning."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "灰尘",
+      "note": {
+        "zh": "哀悼时滚于灰尘中。",
+        "en": "Rolling in dust in mourning."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "光秃",
+      "note": {
+        "zh": "哀悼的表示。",
+        "en": "A sign of mourning."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "先知先为将临的苦难哀号，才宣告审判。当你面对别人的错，也先问：我有没有为这件事流过泪？",
+    "en": "The prophet wept for the coming suffering before announcing judgment. When facing others' wrongs, ask first: have I wept over this?"
+  }
+}
