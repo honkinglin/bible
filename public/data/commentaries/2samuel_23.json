@@ -1,0 +1,255 @@
+{
+  "bookId": "2samuel",
+  "chapter": 23,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记下 第 23 章：大卫末了的话与勇士",
+    "en": "2 Samuel 23: David's Last Words and His Mighty Men"
+  },
+  "subtitle": {
+    "zh": "那以公义治理人民的，敬畏神执掌权柄，他必像日出的晨光。",
+    "en": "He who rules justly over men, ruling in the fear of God, dawns on them like the morning light."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "本章开头是「大卫末了的话」：他自称是雅各神所膏的、以色列的美歌者，耶和华的灵借他说话（1–2）。他说以公义治理、敬畏神的君王如日出晨光（3–4），自己的家虽不完美，神却与他立了永远的约（5）。匪类如荆棘被烧（6–7）。后半章列出大卫勇士的名字：前三勇士的事迹（8–12）、三人冒死打水而大卫不肯喝、将水奠在耶和华面前（13–17）、亚比筛与比拿雅的事迹（18–23）、三十勇士的名单，最后一名是赫人乌利亚，共三十七人（24–39）。",
+    "en": "The chapter opens with 'the last words of David': anointed of the God of Jacob, sweet psalmist of Israel, the Spirit of the LORD speaking through him (1–2). A ruler who is just and fears God is like morning light (3–4); his house is not so, yet God made an everlasting covenant with him (5); the worthless are like thorns burned (6–7). The second half lists David's mighty men: the three (8–12), three who risk their lives for water that David pours out to the LORD (13–17), Abishai and Benaiah (18–23), and thirty names ending with Uriah the Hittite, thirty-seven in all (24–39)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "第 5 节是什么意思？",
+        "en": "What does verse 5 mean?"
+      },
+      "answer": {
+        "zh": "大卫说：「我家在神面前并非如此；神却与我立永远的约。」一种读法是：我的家不像那理想的君王那样完美，却蒙神立约。另一种读法是疑问句：「我家岂不是这样吗？」意思是神与他的家的约是稳固的。不论哪种，重点都在恩典：约的稳固不是靠大卫的完美，而是靠神的信实。读者可以回想拿单的预言（7 章）。",
+        "en": "David says his house is not so before God, yet God made an everlasting covenant with him. One reading: my house is not as ideal as that ruler, yet is covenanted. Another takes it as a question: 'Is not my house so with God?', affirming the covenant's firmness. Either way the point is grace: the covenant stands on God's faithfulness, not David's perfection. Recall Nathan's promise (ch. 7)."
+      },
+      "relatedVerses": [
+        5
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "大卫为什么不肯喝伯利恒的水？",
+        "en": "Why does David refuse to drink the water from Bethlehem?"
+      },
+      "answer": {
+        "zh": "三个勇士闯过非利士人的营盘取来水（16 节）。大卫说这水「好像他们的血一般」，不敢喝，就把它奠在耶和华面前（17 节）。他把别人冒死的勇气当作神圣的事，不允许它被用来满足自己的欲望。这是他掌权者品格的一面：他明白人的生命比自己的渴望更重要，这与 11 章他对乌利亚所做的形成鲜明对比。",
+        "en": "Three warriors break through the Philistine camp to fetch water (v. 16). David says it is like their blood, will not drink it, and pours it out to the LORD (v. 17). He treats their risked lives as holy and will not use them to satisfy his appetite. It shows a facet of his character: that lives matter more than his longing, in sharp contrast to what he did to Uriah in ch. 11."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "名单里为什么最后是乌利亚？",
+        "en": "Why does the list end with Uriah the Hittite?"
+      },
+      "answer": {
+        "zh": "39 节说「赫人乌利亚，共有三十七人」。乌利亚是 11 章被大卫设计害死的人。叙事把他放在名单最后，没有加评论，却让读者无法忽视：大卫身边最忠诚的勇士之一，被他自己害死。也有人注意到，名单里的其他名字（如伊勒哈难、亚希多弗的儿子以连）也与其他章节的人物相关，这是读者会留意的小细节。",
+        "en": "Verse 39 ends 'Uriah the Hittite, thirty-seven in all.' Uriah is the man David had killed in ch. 11. Placed last without comment, the narrator makes readers face it: one of David's most loyal warriors was destroyed by David himself. Other names (e.g. Eliam son of Ahithophel, v. 34) also connect with other chapters, small details readers may notice."
+      },
+      "relatedVerses": [
+        34,
+        39
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "勇士名单在讲什么？",
+        "en": "What is the point of the mighty-men list?"
+      },
+      "answer": {
+        "zh": "这一单元给出勇士们的事迹和名字，表明大卫的王国靠许多人的忠诚和勇气建立，而不是只靠他一人。这些故事里有「耶和华使以色列人大获全胜」（10、12 节）的说法，强调得胜归于耶和华。有些名字和数字与历代志上 11 章有差异，这是凭记忆提到的，读者可以对照。",
+        "en": "This unit gives deeds and names, showing David's kingdom rested on many people's loyalty and courage, not on him alone. Statements like 'the LORD brought about a great victory' (vv. 10, 12) credit the LORD. Some names and numbers differ from 1 Chronicles 11 (from memory; readers can compare)."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「匪类像荆棘被丢弃」是什么意思？",
+        "en": "What does \"worthless men are like thorns\" mean?"
+      },
+      "answer": {
+        "zh": "6–7 节把行恶的人比作荆棘：人不敢用手拿，必须带铁器和枪杆，终久被火焚烧。这与 3–4 节理想君王的光明形成对比：公义的治理使地发生嫩草，不义的人被清除。它是一种对公义的盼望，而不是政治上消灭异己的许可。",
+        "en": "Verses 6–7 compare the wicked to thorns: no one handles them bare-handed but with iron and a spear shaft, and they are burned. It contrasts with the bright ideal king of vv. 3–4: just rule makes grass grow, while the unjust are cleared. It is hope for justice, not permission to eliminate opponents politically."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "理想的君王",
+        "en": "The Ideal Ruler"
+      },
+      "note": {
+        "zh": "公义与敬畏神，如日出晨光。",
+        "en": "Justice and fear of God, like the sunrise."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "永远的约",
+        "en": "Everlasting Covenant"
+      },
+      "note": {
+        "zh": "约的稳固在于神。",
+        "en": "The covenant stands on God."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17
+      ],
+      "title": {
+        "zh": "不肯喝的水",
+        "en": "The Water Poured Out"
+      },
+      "note": {
+        "zh": "把别人的勇气当作圣洁。",
+        "en": "Treating others' courage as holy."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        39
+      ],
+      "title": {
+        "zh": "赫人乌利亚",
+        "en": "Uriah the Hittite"
+      },
+      "note": {
+        "zh": "名单里无声的提醒。",
+        "en": "A silent reminder in the list."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "美歌者",
+      "note": {
+        "zh": "字面为「以色列的歌之甘美者」。",
+        "en": "Literally 'the pleasant one of the songs of Israel'."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "灵",
+      "note": {
+        "zh": "原文 ruach，耶和华的灵借他说话。",
+        "en": "Hebrew ruach, the LORD's Spirit speaking through him."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "约",
+      "note": {
+        "zh": "原文 berit，指 7 章与大卫立的约。",
+        "en": "Hebrew berit, the covenant of ch. 7."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "勇士",
+      "note": {
+        "zh": "原文 gibborim，大卫的精锐勇士。",
+        "en": "Hebrew gibborim, David's elite warriors."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "奠",
+      "note": {
+        "zh": "原文 nasak，常用于献祭中的奠祭。",
+        "en": "Hebrew nasak, often of drink offerings."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "好的领导，是能把别人的牺牲当作神圣，并且不为自己的欲望使用。读名单的时候，也记得每一个名字背后是一个真实的人。",
+    "en": "Good leadership treats others' sacrifices as holy and does not use them for one's own desires. When reading a list, remember each name is a real person."
+  }
+}

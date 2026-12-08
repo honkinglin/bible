@@ -1,0 +1,257 @@
+{
+  "bookId": "1kings",
+  "chapter": 6,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪上 第 6 章：建造圣殿",
+    "en": "1 Kings 6: Building the Temple"
+  },
+  "subtitle": {
+    "zh": "我必住在以色列人中间，并不丢弃我民以色列。",
+    "en": "I will dwell among the children of Israel and will not forsake my people Israel."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "以色列人出埃及后四百八十年，所罗门在位第四年二月开工建殿（1）。殿长六十肘、宽二十肘、高三十肘，有廊子、窗棂、三层旁屋（2–10）。建殿的石头在采石场凿好，工地听不到锤子斧子的响声（7）。中间耶和华的话临到所罗门：若遵行律例，必应验对大卫的应许，住在以色列人中间（11–13）。内部用香柏木板贴墙，至圣所长宽高各二十肘，贴上精金，安置两个橄榄木基路伯，各高十肘（14–30）。门扇雕刻基路伯、棕树和初开的花（31–35）。第七年完工，共用七年（36–38）。",
+    "en": "In the 480th year after the exodus, in the fourth year of Solomon's reign, in the second month, he begins to build the LORD's house (1). It is sixty cubits long, twenty wide and thirty high, with a porch, windows and three tiers of side chambers (2–10). The stones are prepared at the quarry so no hammer or axe is heard at the site (7). Midway the LORD speaks: if Solomon walks in his statutes, he will fulfill his word to David and dwell among Israel (11–13). The interior is paneled with cedar; the inner sanctuary is twenty cubits each way, overlaid with gold, holding two olivewood cherubim ten cubits high (14–30). Doors are carved with cherubim, palms and flowers (31–35). It is finished in the eleventh year, seven years in all (36–38)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「四百八十年」是什么意思？",
+        "en": "What does \"480 years\" mean?"
+      },
+      "answer": {
+        "zh": "1 节把建殿与出埃及联系起来。按字面计算，出埃及约在主前 1446 年，这是「早期出埃及」说的依据；也有人认为 480 年是 12 代乘以 40 年的象征性数字，实际历史时间较短；七十士译本读作 440 年。这是凭记忆提到的学术争论，需要核对。无论哪种，此节要强调的是：圣殿是出埃及救赎之后一个新的阶段。",
+        "en": "Verse 1 links temple and exodus. Taken literally this points to an exodus around 1446 BC, the basis of the early-date view; others take 480 as a symbolic twelve generations of forty, with actual time shorter; the Septuagint reads 440. This is a scholarly debate cited from memory and needs checking. Whichever, the verse stresses that the temple is a new stage after the exodus redemption."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "圣殿有多大？",
+        "en": "How large is the temple?"
+      },
+      "answer": {
+        "zh": "殿长六十肘、宽二十肘、高三十肘（2 节）。按约 45 厘米一肘估算，约长 27 米、宽 9 米、高 13.5 米，仅为估算。这比今天的大教堂小得多，其荣耀不在于大小，而在于华丽的建材与神的同在（11–13 节）。至圣所是正方体，二十肘见方（20 节），与帐幕的至圣所形制相近。",
+        "en": "The house is sixty cubits long, twenty wide and thirty high (v. 2). At about 45 cm a cubit, roughly 27 by 9 by 13.5 meters, an estimate only. It is much smaller than a modern cathedral; its glory lies in its materials and God's presence (vv. 11–13). The inner sanctuary is a cube of twenty cubits (v. 20), like the tabernacle's holy of holies."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        16,
+        17,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么「没有听见锤子斧子的声音」？",
+        "en": "Why is no hammer or axe heard?"
+      },
+      "answer": {
+        "zh": "7 节说石头在采石场凿好才运来，工地上没有铁器的响声。这可能与出埃及记 20:25 对祭坛不许用铁器凿石有关，也可能是表示工程的肃穆。这是解经家的推论，经文没有说明理由。",
+        "en": "Verse 7 says stones are prepared at the quarry, so no iron tool is heard at the site. It may relate to Exodus 20:25's rule about altar stones, or show the work's solemnity. This is interpretive; the text gives no reason."
+      },
+      "relatedVerses": [
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "11–13 节的话为什么插在建殿的中间？",
+        "en": "Why is the word of 11–13 inserted mid-construction?"
+      },
+      "answer": {
+        "zh": "耶和华的话临到所罗门：圣殿本身不是保证。神说「你若遵行我的律例……我必住在以色列人中间」（12–13 节）。也就是说，建筑不能代替顺服。这是整卷书的主线之一：一座华丽的殿，也不能保护不顺服的人。后来的先知（如耶利米 7 章）也反复讲这一点。",
+        "en": "The LORD's word to Solomon: the temple itself is no guarantee. If you walk in my statutes, I will dwell among Israel (vv. 12–13). A building cannot replace obedience. This runs through the book: a splendid house cannot protect the disobedient, a point later prophets (e.g. Jeremiah 7) press."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "基路伯与金子有什么象征？",
+        "en": "What do cherubim and gold symbolize?"
+      },
+      "answer": {
+        "zh": "基路伯在伊甸园（创 3:24）和约柜（出 25:18–20）出现，是守护神圣之处的受造者。内殿的两个基路伯高十肘，翅膀展开，覆盖着约柜（23–28 节）。棕树和初开的花让人联想到伊甸园的意象。这是解释者的联想，经文没有直接说。圣殿成了一个让人回想起神与人同住的地方。",
+        "en": "Cherubim appear in Eden (Genesis 3:24) and on the ark (Exodus 25:18–20) as guardians of the holy place. The inner sanctuary's two cherubim, ten cubits high with outspread wings, cover the ark (vv. 23–28). Palm trees and flowers evoke Eden, an association interpreters draw, not stated in the text. The temple becomes a place recalling God dwelling with humanity."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "第四年二月",
+        "en": "Fourth Year, Second Month"
+      },
+      "note": {
+        "zh": "圣殿工程的起点。",
+        "en": "The start of the temple project."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "静静的工地",
+        "en": "A Silent Site"
+      },
+      "note": {
+        "zh": "没有锤子的声音。",
+        "en": "No sound of hammer."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "若遵行，我必住在",
+        "en": "If You Walk, I Will Dwell"
+      },
+      "note": {
+        "zh": "建筑不能代替顺服。",
+        "en": "A building cannot replace obedience."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19,
+        20,
+        23
+      ],
+      "title": {
+        "zh": "内殿与基路伯",
+        "en": "Inner Sanctuary and Cherubim"
+      },
+      "note": {
+        "zh": "神同在之处。",
+        "en": "The place of God's presence."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "四百八十年",
+      "note": {
+        "zh": "年代问题有早期与晚期出埃及之争。",
+        "en": "Chronology debated between early and late exodus views."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "肘",
+      "note": {
+        "zh": "约 45 厘米，仅为估算。",
+        "en": "About 45 cm, an estimate only."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "至圣所",
+      "note": {
+        "zh": "原文 debir，内殿。",
+        "en": "Hebrew debir, the inner sanctuary."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "野瓜",
+      "note": {
+        "zh": "原文 peqa'im，一种雕刻的图案。",
+        "en": "Hebrew peqa'im, a carved motif."
+      }
+    },
+    {
+      "verse": 38,
+      "word": "七年",
+      "note": {
+        "zh": "第四年二月到第十一年八月，共约七年。",
+        "en": "From the fourth year's second month to the eleventh year's eighth month, about seven years."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神喜欢与人同住，但他所看重的不是殿宇本身，而是百姓的顺服。我们的建造，无论是教会还是生活，都需要回到「遵行我的律例」。",
+    "en": "God delights to dwell with people, but what he values is not the building but his people's obedience. Whatever we build, church or life, must return to 'walk in my statutes'."
+  }
+}

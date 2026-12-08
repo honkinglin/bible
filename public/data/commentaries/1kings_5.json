@@ -1,0 +1,251 @@
+{
+  "bookId": "1kings",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪上 第 5 章：希兰与建殿的预备",
+    "en": "1 Kings 5: Hiram and Preparing the Temple"
+  },
+  "subtitle": {
+    "zh": "我定意要为耶和华我神的名建殿。",
+    "en": "I intend to build a house for the name of the LORD my God."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "泰尔王希兰向来爱大卫，听说所罗门接位，就差使者问候（1）。所罗门回话，说大卫因争战未能建殿，现在四围平安，要照耶和华的应许为他的名建殿，请希兰派人砍伐黎巴嫩的香柏木（2–6）。希兰称颂耶和华，答应供应香柏木和松木，所罗门每年送麦子和油作交换（7–11）。耶和华照所应许赐智慧给所罗门，两人立约（12）。所罗门从以色列人中挑取三万服苦的人轮流上黎巴嫩，亚多尼兰掌管（13–14）。又有七万扛抬的、八万凿石的、三千三百督工（15–16）。工匠凿出石头预备建殿（17–18）。",
+    "en": "Hiram king of Tyre, always a friend of David, sends envoys to Solomon (1). Solomon replies that David could not build because of wars but now there is rest, and he intends to build as the LORD promised; he asks for cedar from Lebanon (2–6). Hiram blesses the LORD and agrees to supply cedar and cypress, with Solomon sending wheat and oil yearly (7–11). The LORD gives Solomon wisdom as promised, and the two make a treaty (12). Solomon raises a levy of thirty thousand Israelites for work in Lebanon in shifts under Adoniram (13–14), with seventy thousand carriers, eighty thousand stonecutters and 3,300 overseers (15–16). Craftsmen prepare stone and timber (17–18)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么是所罗门而不是大卫建殿？",
+        "en": "Why Solomon and not David build the temple?"
+      },
+      "answer": {
+        "zh": "所罗门在 3–5 节解释：大卫因四围的争战不能建殿，等耶和华使仇敌服在他脚下；现在四围平安，建殿的时机到了，也是照耶和华向大卫的应许（撒下 7:12–13）。这里没有提到历代志里补充的说法（代上 22:8，大卫曾流许多血），那是凭记忆提到的补充，需要核对。",
+        "en": "Solomon explains (vv. 3–5): David could not build because of wars until the LORD put enemies under his feet; now there is rest and the time has come, fulfilling the promise to David (2 Samuel 7:12–13). The text here does not mention the Chronicles supplement that David had shed much blood (1 Chronicles 22:8; from memory, to be checked)."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "希兰的话说明什么？",
+        "en": "What do Hiram's words show?"
+      },
+      "answer": {
+        "zh": "希兰是外邦人，却说「今日应当称颂耶和华；因他赐给大卫一个有智慧的儿子」（7 节）。这表明耶和华的名在列国中已经被知晓，也表明所罗门与外邦的关系有积极的一面：合作、互利、立约（12 节）。",
+        "en": "Hiram, a foreigner, says 'Blessed be the LORD today, who has given David a wise son' (v. 7). It shows the LORD's name known among the nations and a positive side of Solomon's foreign relations: cooperation, mutual benefit, a treaty (v. 12)."
+      },
+      "relatedVerses": [
+        1,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「服苦的人」三万是怎么回事？",
+        "en": "What about the thirty thousand forced laborers?"
+      },
+      "answer": {
+        "zh": "13–14 节说所罗门从以色列人中挑取三万人，每月一万人轮流上黎巴嫩，一个月在黎巴嫩，两个月在家里，由亚多尼兰掌管。这是一种徭役制度。9:20–22 说所罗门没有使以色列人为奴，而是使他们作战士和官长，使剩下的外族人作苦工，这与此处的说法看起来有张力。这是凭记忆提到的对照，需要核对。有人认为徭役与奴役有区别，也有人认为这是不同时期的情况。无论如何，它为 12 章的民怨埋下伏笔。",
+        "en": "Verses 13–14 say Solomon levies thirty thousand Israelites, ten thousand a month in rotation, one month in Lebanon and two at home, under Adoniram. This is a corvée system. 1 Kings 9:20–22 says he did not make Israelites slaves but used the remaining foreigners as laborers, which seems in tension with this (from memory; to be checked). Some distinguish corvée from slavery; others see different periods. Either way it prepares the grievances of ch. 12."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "七万和八万的数字怎么理解？",
+        "en": "How to understand the seventy and eighty thousand?"
+      },
+      "answer": {
+        "zh": "15 节的七万扛抬的、八万凿石的是很大的数字。历代志下 2:17–18 说这些人来自境内的外族人，这是凭记忆提到的补充，需要核对。古代数字的规模有时用来表示宏大，读者可以保留这个张力：既不必否认数字，也不必当作精确的统计。",
+        "en": "Seventy thousand carriers and eighty thousand stonecutters (v. 15) are huge numbers. 2 Chronicles 2:17–18 says these were foreigners resident in the land (from memory; to be checked). Ancient numbers sometimes convey grandeur, and readers can hold the tension: neither deny them nor treat them as precise statistics."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么要「立约」？",
+        "en": "Why a treaty?"
+      },
+      "answer": {
+        "zh": "12 节说希兰与所罗门「彼此立约」。这是当时国与国之间常见的做法，规范贸易与资源的往来。圣经没有批评这个约。但后来所罗门更多的外邦联盟与联姻，则变成了试探（11 章）。读者可以问：什么样的合作是健康的，什么样的合作使人偏离？",
+        "en": "Verse 12 says they made a treaty, a common practice regulating trade and resources. Scripture does not criticize this treaty, but Solomon's later foreign alliances and marriages become a temptation (ch. 11). Readers may ask what kind of cooperation is healthy and what leads astray."
+      },
+      "relatedVerses": [
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "时候到了",
+        "en": "The Time Has Come"
+      },
+      "note": {
+        "zh": "四围平安，建殿的时机。",
+        "en": "Rest on all sides; the time to build."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "希兰称颂耶和华",
+        "en": "Hiram Blesses the LORD"
+      },
+      "note": {
+        "zh": "外邦人也称颂。",
+        "en": "Even a foreigner blesses."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "徭役",
+        "en": "The Labor Levy"
+      },
+      "note": {
+        "zh": "宏大工程的代价。",
+        "en": "The cost of great projects."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "智慧与和约",
+        "en": "Wisdom and Treaty"
+      },
+      "note": {
+        "zh": "神所赐的智慧在行动中。",
+        "en": "God's wisdom in action."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "希兰",
+      "note": {
+        "zh": "泰尔王，后来与所罗门有长期合作。",
+        "en": "King of Tyre, a long-time partner of Solomon."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "名",
+      "note": {
+        "zh": "「耶和华的名」是圣殿神学的重要词。",
+        "en": "'The LORD's name' is a key word in temple theology."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "香柏木",
+      "note": {
+        "zh": "黎巴嫩著名的建材。",
+        "en": "Lebanon's famed building timber."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "服苦的人",
+      "note": {
+        "zh": "原文 mas。",
+        "en": "Hebrew mas."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "迦巴勒人",
+      "note": {
+        "zh": "来自腓尼基沿海的工匠。",
+        "en": "Craftsmen from the Phoenician coast."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "为神做大事，也要小心用什么方式去做。热心的工程里，也不要忽略参与者的代价。",
+    "en": "Doing great things for God also requires care in how it is done. Even zealous projects must not overlook the cost borne by those who work on them."
+  }
+}

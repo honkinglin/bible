@@ -1,0 +1,280 @@
+{
+  "bookId": "1kings",
+  "chapter": 2,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪上 第 2 章：大卫的遗嘱与所罗门的清算",
+    "en": "1 Kings 2: David's Charge and Solomon's Reckoning"
+  },
+  "subtitle": {
+    "zh": "你当刚强，作大丈夫，遵守耶和华你神所吩咐的。",
+    "en": "Be strong and show yourself a man, and keep the charge of the LORD your God."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "大卫临终嘱咐所罗门：要刚强，遵守摩西的律法，就必亨通（1–4）。又嘱咐他处置约押、善待巴西莱的众子、处理示每（5–9）。大卫去世，在位四十年（10–12）。亚多尼雅托拔示巴向所罗门求娶亚比煞，所罗门认为这是谋国，下令杀了他（13–25）。所罗门革除亚比亚他的祭司职分，应验了示罗论以利家的话（26–27）。约押逃到坛前，比拿雅奉命杀了他（28–35）。所罗门命示每住在耶路撒冷不得出去，示每三年后去迦特，被杀（36–46）。末句说这样坚定了所罗门的国位。",
+    "en": "Dying, David charges Solomon: be strong and keep the Law of Moses so you prosper (1–4). He also instructs him to deal with Joab, show kindness to Barzillai's sons, and handle Shimei (5–9). David dies after forty years (10–12). Adonijah asks Bathsheba to request Abishag for him; Solomon sees a bid for the throne and has him killed (13–25). He removes Abiathar from the priesthood, fulfilling the word about Eli's house (26–27). Joab flees to the altar and Benaiah kills him at Solomon's order (28–35). Solomon confines Shimei to Jerusalem; after three years Shimei goes to Gath and is executed (36–46). The chapter ends: the kingdom was established in Solomon's hand."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "大卫的遗言有两个部分吗？",
+        "en": "Does David's charge have two parts?"
+      },
+      "answer": {
+        "zh": "有。第一部分（2–4 节）是属灵的嘱咐：刚强、遵守摩西律法，神就成就应许，使子孙不断坐在王位上；这是申命记式的语言（参书 1:7–8）。第二部分（5–9 节）是政治性的：如何处理约押、巴西莱的儿子和示每。两部分放在一起，读者感受到张力：一位以律法为先的王，同时带着未了的恩怨。",
+        "en": "Yes. Part one (vv. 2–4) is spiritual: be strong, keep Moses' law, and God will keep the promise of an enduring throne, Deuteronomic language (cf. Joshua 1:7–8). Part two (vv. 5–9) is political: Joab, Barzillai's sons, Shimei. Together they create tension: a king who puts law first yet carries unfinished grievances."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "所罗门杀亚多尼雅、约押、示每，合理吗？",
+        "en": "Is Solomon's killing of Adonijah, Joab and Shimei justified?"
+      },
+      "answer": {
+        "zh": "读者有不同的看法。一种读法认为，这是巩固国位、执行公义的举动：约押确实杀了无辜的押尼珥与亚玛撒（31–33 节），示每违反了誓约（42–43 节）。另一种读法认为叙事带着含蓄的批评：所罗门以大卫的遗命为借口，用一切手段清除对手，对亚多尼雅的处置尤其严苛（23–25 节）。末句「坚定了所罗门的国位」（46 节）也可以有两种听法。经文没有给出裁决；读者应保持谨慎，既不简单赞许，也不简单谴责。",
+        "en": "Readers differ. One reading sees consolidation and justice: Joab truly killed the innocent Abner and Amasa (vv. 31–33), and Shimei broke his oath (vv. 42–43). Another sees implicit criticism: Solomon uses David's charge as pretext to remove rivals by any means, Adonijah's case being especially harsh (vv. 23–25). The closing line about establishing the kingdom (v. 46) can be heard both ways. The text gives no verdict, and readers should be cautious, neither simply approving nor condemning."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        29,
+        30,
+        31,
+        32,
+        33,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "亚多尼雅要娶亚比煞，为什么就是死罪？",
+        "en": "Why is Adonijah's request for Abishag treated as a capital offense?"
+      },
+      "answer": {
+        "zh": "在古代近东，占有前王的妃嫔常被看作对王位的宣告（参撒下 3:7、16:21–22）。所罗门的回答「也可以为他求国吧！」（22 节）表明他把这看作夺位的企图。这是常见的解读，但经文没有直接说明亚多尼雅的动机，也有人认为他可能是真诚的。",
+        "en": "In the ancient Near East, taking a former king's concubine often asserted a claim to the throne (cf. 2 Samuel 3:7, 16:21–22). Solomon's reply, 'ask for the kingdom also!' (v. 22), shows he reads it as a bid for the throne. This is the common reading, though the text does not state Adonijah's motive and some think he may have been sincere."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "约押逃到坛前为什么还被杀？",
+        "en": "Why is Joab killed even at the altar?"
+      },
+      "answer": {
+        "zh": "约押「虽然没有归从押沙龙，却归从了亚多尼雅」（28 节）。他逃到帐幕抓住坛角，却被比拿雅杀死（29–34 节）。所罗门说这是让约押所流的无辜人血归到他自己头上（31–33 节）。这里的背景可能是出埃及记 21:14：蓄意杀人者即使在坛前也不得逃脱，这是凭记忆提到的联系，需要核对。",
+        "en": "Joab had not followed Absalom but followed Adonijah (v. 28). He flees to the tent and holds the altar's horns, yet Benaiah kills him (vv. 29–34). Solomon says this puts the innocent blood Joab shed on his own head (vv. 31–33). The background may be Exodus 21:14: a premeditated killer cannot find refuge even at the altar (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "亚比亚他被革职与以利家有什么关系？",
+        "en": "How does Abiathar's dismissal connect with Eli's house?"
+      },
+      "answer": {
+        "zh": "所罗门说「便应验耶和华在示罗论以利家所说的话」（27 节），指撒母耳记上 2:27–36 神人对以利家的预言。亚比亚他是以利家的后代，被革除后由撒督代替（35 节）。这是圣经里一种很明确的联系：先前的预言在多年后得到应验。",
+        "en": "Verse 27 says it fulfills the word at Shiloh about Eli's house, referring to the man of God's oracle in 1 Samuel 2:27–36. Abiathar descended from Eli's house and is replaced by Zadok (v. 35). It is a clear biblical link: an earlier prophecy fulfilled years later."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        35
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "刚强，遵守律法",
+        "en": "Be Strong, Keep the Law"
+      },
+      "note": {
+        "zh": "大卫给儿子的第一要务。",
+        "en": "David's first charge to his son."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        9
+      ],
+      "title": {
+        "zh": "未了的恩怨",
+        "en": "Unfinished Business"
+      },
+      "note": {
+        "zh": "遗命中的政治部分。",
+        "en": "The political part of the charge."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "亚多尼雅之死",
+        "en": "Adonijah's Death"
+      },
+      "note": {
+        "zh": "争议很大的清除。",
+        "en": "A disputed removal."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        46
+      ],
+      "title": {
+        "zh": "国位坚定",
+        "en": "The Kingdom Established"
+      },
+      "note": {
+        "zh": "一句话两种听法。",
+        "en": "A line that can be heard two ways."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "大丈夫",
+      "note": {
+        "zh": "原文 ish，「作个有担当的人」。",
+        "en": "Hebrew ish, 'show yourself a man'."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "律法",
+      "note": {
+        "zh": "指摩西的律法，申命记式的用语。",
+        "en": "The law of Moses, Deuteronomic language."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "亚拿突",
+      "note": {
+        "zh": "位于便雅悯境内，后来先知耶利米出生于此。",
+        "en": "In Benjamin; the prophet Jeremiah later came from here."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "坛角",
+      "note": {
+        "zh": "求庇护之处。",
+        "en": "A place of refuge."
+      }
+    },
+    {
+      "verse": 37,
+      "word": "汲沦溪",
+      "note": {
+        "zh": "耶路撒冷东面的溪谷，示每出界的标志。",
+        "en": "The valley east of Jerusalem, the boundary for Shimei."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "属灵的嘱咐与现实的恩怨往往同时出现在人生的末了。读这章时，不必把每一个王的行动都当作榜样，叙事常常把「做了」与「做对了」分开。",
+    "en": "Spiritual charges and worldly grudges often meet at life's end. When reading, we need not treat every king's act as a model; narrative often separates what was done from what was right."
+  }
+}

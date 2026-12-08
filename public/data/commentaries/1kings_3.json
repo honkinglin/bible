@@ -1,0 +1,263 @@
+{
+  "bookId": "1kings",
+  "chapter": 3,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "列王纪上 第 3 章：所罗门求智慧",
+    "en": "1 Kings 3: Solomon Asks for Wisdom"
+  },
+  "subtitle": {
+    "zh": "求你赐我智慧，可以判断你的民，能辨别是非。",
+    "en": "Give your servant an understanding mind to govern your people, that I may discern between good and evil."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "所罗门与埃及法老联姻，百姓仍在邱坛献祭，他虽爱耶和华，也在邱坛献祭（1–4）。他在基遍献一千牺牲，夜间耶和华在梦中问他要什么（4–5）。他说自己是幼童，不知如何出入，求赐智慧判断百姓（6–9）。耶和华喜悦，应许智慧，又加给富足和尊荣，并以顺从为条件应许长寿（10–15）。后半章是两个妓女争孩子的故事：所罗门吩咐拿刀劈开孩子，借真母亲的反应断明（16–27）。以色列人敬畏他，因见他有神的智慧（28）。",
+    "en": "Solomon allies with Pharaoh by marriage; the people still sacrifice at high places and he loves the LORD yet also sacrifices there (1–4). At Gibeon he offers a thousand burnt offerings and the LORD asks in a dream what he wants (4–5). He calls himself a child who does not know how to go out or come in and asks for wisdom to govern (6–9). The LORD is pleased, grants wisdom and adds riches and honor, with long life if he obeys (10–15). The second half tells of two women disputing a baby; Solomon calls for a sword and the real mother's reaction reveals the truth (16–27). Israel stands in awe, seeing God's wisdom in him (28)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "所罗门的开头有什么好与不好？",
+        "en": "What is good and not good about Solomon's start?"
+      },
+      "answer": {
+        "zh": "1–3 节同时写了两面：他爱耶和华，遵行大卫的律例（3 节）；但又与埃及法老结亲（1 节），并在邱坛献祭香（3 节）。「只是」两个字是叙事者的提醒：他的敬虔里已经有隐患。后来 11 章说他的外邦妻子使他心偏离耶和华，这里是伏笔。邱坛的问题要等圣殿建成才能解决（2 节）。",
+        "en": "Verses 1–3 show both sides: he loves the LORD and walks in David's statutes (v. 3), yet marries Pharaoh's daughter (v. 1) and sacrifices at high places (v. 3). 'Only' is the narrator's warning: his devotion already has flaws. Chapter 11 says foreign wives turned his heart; this foreshadows it. The high places question awaits the temple (v. 2)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "所罗门为什么说自己是「幼童」？",
+        "en": "Why does Solomon call himself a child?"
+      },
+      "answer": {
+        "zh": "他不是说年龄（他当时已是成年人），而是说自己缺乏经验、不知道「怎样出入」（7 节），这是领导和行事的习惯用语。他的祷告以大卫的恩典开头，承认自己的限度，求的是「能辨别是非」的心（9 节）。原文的「智慧」直译是「听的心」（lev shomea'），这是凭记忆提到的字面义，需要核对；意思是愿意听神也听百姓。",
+        "en": "He is not speaking of age but of inexperience, not knowing how to go out or come in (v. 7), an idiom for leading and acting. His prayer begins with David's grace and admits limits, asking for a heart that can discern good and evil (v. 9). The Hebrew for 'wisdom' is literally a 'hearing heart' (lev shomea'; literal sense from memory, to be checked), a heart willing to listen to God and the people."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神为什么喜悦这个请求？",
+        "en": "Why is God pleased with the request?"
+      },
+      "answer": {
+        "zh": "11 节说他没有为自己求长寿、富足，也没有求灭绝仇敌，而是为百姓的治理求智慧。神就给了他所求的，还加上所没有求的（13 节）。圣经没有说求智慧就必然得到富足，而是说：把别人的益处放在自己的前面，是一种值得称赞的态度。14 节还有一个条件：「你若效法你父亲大卫」，应许是附带顺从的。",
+        "en": "Verse 11 says he did not ask for long life, riches or the death of enemies but wisdom to govern. God gives what he asked and adds what he did not (v. 13). Scripture does not say asking for wisdom guarantees riches; it commends putting others' good before one's own. Verse 14 adds a condition, 'if you walk in my ways as David', so the promise comes with obedience."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "所罗门的审判是怎样进行的？",
+        "en": "How does Solomon's judgment work?"
+      },
+      "answer": {
+        "zh": "两个妇人都说活孩子是自己的。所罗门下令拿刀劈开孩子（25 节），真母亲因爱而放弃：「求我主将活孩子给那妇人吧，万不可杀他！」（26 节）。所罗门由此断定谁是母亲（27 节）。这个故事的重点不是技巧，而是对人性的洞察：智慧在于看透人心。读者可以注意，两个妇人都被称为「妓女」，在社会上都是没有保护的人，王仍然认真听她们的案子。",
+        "en": "Both women claim the living child. Solomon orders the child cut in two (v. 25) and the true mother yields out of love (v. 26), so he identifies her (v. 27). The point is not a trick but insight into the human heart: wisdom sees through people. Both women are called prostitutes, unprotected in society, yet the king listens seriously to their case."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「一千牺牲」与「邱坛」怎么理解？",
+        "en": "How to read the thousand offerings and the high places?"
+      },
+      "answer": {
+        "zh": "基遍有「极大的邱坛」（4 节），帐幕当时在那里（代下 1:3，凭记忆提到，需核对）。因此在当时的情况下，这不一定被看作对神的背弃。经文却用「只是」一词（3 节），表明这是一个有保留的评价。这样的处理表现了圣经叙事的特点：在称赞中保留警惕。",
+        "en": "Gibeon had the great high place (v. 4) and the tent was there at the time (2 Chronicles 1:3; from memory, to be checked), so it need not be taken as apostasy then. Yet the text's 'only' (v. 3) makes a qualified assessment. This shows a feature of biblical narrative: praise that keeps a caution."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "只是",
+        "en": "Only"
+      },
+      "note": {
+        "zh": "爱耶和华，却仍有保留。",
+        "en": "Loving the LORD, yet with a reservation."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "求一颗听的心",
+        "en": "Asking for a Hearing Heart"
+      },
+      "note": {
+        "zh": "谦卑地承认自己的限度。",
+        "en": "Humbly admitting limits."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "所求与所没有求的",
+        "en": "What He Asked and Did Not"
+      },
+      "note": {
+        "zh": "神加添更多。",
+        "en": "God adds more."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28
+      ],
+      "title": {
+        "zh": "劈孩子的判决",
+        "en": "The Judgment"
+      },
+      "note": {
+        "zh": "智慧是看透人心。",
+        "en": "Wisdom sees the heart."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "结亲",
+      "note": {
+        "zh": "政治婚姻，后来成为他心偏离的原因之一（11 章）。",
+        "en": "A political marriage, later one cause of his heart turning (ch. 11)."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "基遍",
+      "note": {
+        "zh": "有大邱坛，当时帐幕所在地之一。",
+        "en": "A great high place and, at the time, a site of the tent."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "智慧",
+      "note": {
+        "zh": "原文 shomea' lev，「听的心」。",
+        "en": "Hebrew lev shomea', 'a hearing heart'."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "妓女",
+      "note": {
+        "zh": "原文 zonot，社会地位低下的妇女。",
+        "en": "Hebrew zonot, women of low social standing."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "敬畏",
+      "note": {
+        "zh": "原文 yare'，「敬畏、惧怕」。",
+        "en": "Hebrew yare', 'fear, awe'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "智慧的第一步是承认自己不知道。真正的智慧不只是聪明，而是有一颗愿意听神也听人的心，并且愿意为边缘的人认真断案。",
+    "en": "Wisdom begins by admitting we do not know. True wisdom is not just cleverness but a heart willing to listen to God and people, and to judge carefully even for those on the margins."
+  }
+}

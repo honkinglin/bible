@@ -1,0 +1,262 @@
+{
+  "bookId": "2samuel",
+  "chapter": 22,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记下 第 22 章：大卫的感恩诗",
+    "en": "2 Samuel 22: David's Song of Thanksgiving"
+  },
+  "subtitle": {
+    "zh": "耶和华是我的岩石，我的山寨，我的救主。",
+    "en": "The LORD is my rock and my fortress and my deliverer."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "这是大卫在耶和华救他脱离仇敌和扫罗之手的日子所唱的诗（1）。他以岩石、盾牌、山寨称颂耶和华（2–4），描写自己陷入死亡的波浪和阴间的绳索，呼求耶和华（5–7）。耶和华震动大地，乘基路伯降临，雷电击溃仇敌（8–16）。他从大水中把大卫拉上来，领他到宽阔之处（17–20）。大卫陈述自己遵守耶和华的道，耶和华按他的公义报答他（21–25），并说神对不同的人以不同的方式回应（26–28）。他借神得力量争战，得胜，被立为列国之首（29–46）。末段赞美神，并为大卫和后裔直到永远（47–51）。",
+    "en": "David sings this song when the LORD delivers him from all enemies and from Saul (1). He praises the LORD as rock, shield and fortress (2–4), describes the waves of death and cords of Sheol and his cry (5–7). The LORD shakes the earth, rides a cherub, and routs enemies with thunder and lightning (8–16). He draws David out of many waters to a broad place (17–20). David says he kept the LORD's ways and the LORD repaid his righteousness (21–25) and that God responds to each kind of person in kind (26–28). With God's strength he fights, wins and is made head of nations (29–46). It closes in praise and for David and his offspring forever (47–51)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "这首诗与诗篇 18 篇是什么关系？",
+        "en": "How does this song relate to Psalm 18?"
+      },
+      "answer": {
+        "zh": "本章几乎与诗篇 18 篇是同一首诗，只有少数字句不同。这是凭记忆提到的，读者可以对照。它放在撒母耳记下末尾，与 23 章的「末了的话」一起，为大卫的一生作总结。这样放的好处是：整卷书里满是挣扎与罪的叙事，最后却以一首对神的感恩收束。",
+        "en": "This is nearly the same poem as Psalm 18, with only small differences (from memory; readers can compare). Placed near the end of 2 Samuel, with the 'last words' of ch. 23, it summarizes David's life. After a book full of struggle and sin, it closes with thanksgiving to God."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「耶和华按我的公义报答我」怎么理解？",
+        "en": "How should we understand \"the LORD rewarded me according to my righteousness\"?"
+      },
+      "answer": {
+        "zh": "21–25 节读起来像大卫自称完全。需要注意：(1) 这是诗歌，不是对他一生的评价，他在 11–12 章的罪是读者已经知道的；(2) 他的公义是相对于仇敌和扫罗的指控，宣告他没有背弃耶和华，没有拜别神；(3) 一些解经家指出，这是约的忠诚，而不是无罪。读者可以把这些话与 12:13 的认罪放在一起读，不要把这当作大卫宣称自己完美。",
+        "en": "Verses 21–25 sound like a claim of perfection. Note: (1) it is poetry, not an assessment of his whole life, and readers know his sin in chs. 11–12; (2) his righteousness is relative to enemies and Saul's charges, a claim he has not abandoned the LORD for other gods; (3) some commentators call it covenant faithfulness, not sinlessness. Read it with the confession of 12:13 rather than as a claim to perfection."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "神的显现为什么这样描写？",
+        "en": "Why is God's appearing described this way?"
+      },
+      "answer": {
+        "zh": "8–16 节用地震、烟火、乌云、雷电来描写神出来拯救。这些意象让人想起西奈山（出 19 章）和红海（出 14–15 章）。这是诗歌的语言，不是气象报告：它表示神亲自行动，一次个人的得救被写成宇宙性的事件。读诗歌时，应抓住它要表达的情感：在被死亡包围的人看来，神的救援是天翻地覆的。",
+        "en": "Verses 8–16 use quake, smoke, clouds and thunder to depict God coming to rescue, recalling Sinai (Exodus 19) and the sea (Exodus 14–15). It is poetic language, not weather report: God acts personally and one man's deliverance is painted as cosmic. The emotion matters: to one surrounded by death, rescue feels like the world turning over."
+      },
+      "relatedVerses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "26–27 节「乖僻的人，你以弯曲待他」是什么意思？",
+        "en": "What does \"with the crooked you make yourself seem tortuous\" mean (vv. 26–27)?"
+      },
+      "answer": {
+        "zh": "26–27 节说神对慈爱的、完全的、清洁的人，以同样的品质对待；对乖僻的人，则以「弯曲」对待。这并不是说神的品性随人改变，而是说人如何对待神，会经历神的哪一方面：诚实的人经历神的可靠，狡诈的人发现神的作为让他的计谋落空。这呼应 17 章亚希多弗的计谋落空。",
+        "en": "Verses 26–27 say God deals with the loyal, blameless and pure in kind, and with the crooked as crooked. God's character does not change; how people treat God shapes which side they meet. The honest meet God's reliability; the devious find their schemes turned against them, echoing Ahithophel's failed counsel in ch. 17."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "诗里的战争和灭绝敌人的话该怎么读？",
+        "en": "How should we read the war language and destroying enemies?"
+      },
+      "answer": {
+        "zh": "38–43 节是君王的胜利颂：追赶、捣碎、践踏仇敌。这是古代近东君王诗歌的语言，而且是在国家生存的战争背景下写的。它不是对个人报复的许可，也不是对战争本身的称颂。基督徒读者可以把它与耶稣教导爱仇敌（太 5:44）一起读，并记得这首诗的重点在于神的拯救，而不在于仇敌的毁灭。",
+        "en": "Verses 38–43 are a king's victory song: pursuing, crushing, trampling enemies. This is ancient Near Eastern royal poetry written amid struggle for national survival. It is no permission for personal revenge or celebration of war. Christian readers may read it with Jesus' call to love enemies (Matthew 5:44), remembering the poem's emphasis is God's rescue, not enemies' destruction."
+      },
+      "relatedVerses": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "岩石与山寨",
+        "en": "Rock and Fortress"
+      },
+      "note": {
+        "zh": "开篇用一连串名称称呼神。",
+        "en": "A string of names for God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "在急难中呼求",
+        "en": "Cry in Distress"
+      },
+      "note": {
+        "zh": "死亡的波浪，神听见。",
+        "en": "Waves of death; God hears."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        29
+      ],
+      "title": {
+        "zh": "你是我的灯",
+        "en": "You Are My Lamp"
+      },
+      "note": {
+        "zh": "耶和华照明黑暗。",
+        "en": "The LORD lights my darkness."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        51
+      ],
+      "title": {
+        "zh": "直到永远",
+        "en": "Forever"
+      },
+      "note": {
+        "zh": "指向大卫的后裔与受膏者。",
+        "en": "Pointing to David's line and the anointed one."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "岩石",
+      "note": {
+        "zh": "原文 sela'，高耸难攻的岩石，常用作神的称号。",
+        "en": "Hebrew sela', a high impregnable rock, a common title for God."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "角",
+      "note": {
+        "zh": "原文 qeren，象征力量与得胜。",
+        "en": "Hebrew qeren, a symbol of strength and victory."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "阴间",
+      "note": {
+        "zh": "原文 she'ol，死者所在之处。",
+        "en": "Hebrew she'ol, the place of the dead."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "基路伯",
+      "note": {
+        "zh": "守护者般的天上受造物，也出现在约柜上。",
+        "en": "Guardian-like heavenly beings also depicted on the ark."
+      }
+    },
+    {
+      "verse": 51,
+      "word": "受膏者",
+      "note": {
+        "zh": "原文 mashiach，「弥赛亚」一词的来源。",
+        "en": "Hebrew mashiach, source of the word 'Messiah'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "在任何困境中，诗人先说出自己的感受，再记得神的作为。把得救的经历写成歌，是记住神的一种方式。",
+    "en": "In any trouble the poet first says what he feels, then remembers what God has done. Turning a rescue into song is one way of remembering God."
+  }
+}
