@@ -2,36 +2,35 @@
   "bookId": "genesis",
   "chapter": 15,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 15 章：亚伯兰信神，立约",
-    "en": "Genesis 15: Abram Believes, the Covenant Is Made"
+    "zh": "创世记 第 15 章：神与亚伯兰立约",
+    "en": "Genesis 15: God's Covenant with Abram"
   },
   "subtitle": {
-    "zh": "神应许后裔如天上的星，亚伯兰信了，这就算他为义；神以烟炉和火把经过切开的牲畜立约。",
-    "en": "God promises offspring like the stars; Abram believes and it is credited as righteousness; God passes between the pieces as a smoking firepot and torch."
+    "zh": "亚伯兰信耶和华，耶和华就以此为他的义。",
+    "en": "Abram believed the LORD, and it was credited to him as righteousness."
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶和华在异象中对亚伯兰说：「不要惧怕，我是你的盾牌，必大大地赏赐你。」亚伯兰问：「我没有孩子，家里的以利以谢要继承我。」神带他到外面，说：「你向天观看，数算众星，你的后裔将要如此。」亚伯兰信耶和华，耶和华就以此为他的义。神又吩咐他取牲畜劈开，日落时亚伯兰沉睡，大黑暗落在他身上。神说他的后裔将在外邦寄居、被奴役四百年，之后要带着许多财物出来。日落天黑，有冒烟的炉并烧着的火把从那些肉块中经过，那日耶和华与亚伯兰立约，应许把迦南地赐给他的后裔。",
-    "en": "The LORD tells Abram in a vision, \"Do not be afraid, Abram. I am your shield, your very great reward.\" Abram replies that he is childless and his servant Eliezer will inherit. God takes him outside: \"Look to the heavens and count the stars... So shall your offspring be.\" Abram believes the LORD, and it is credited to him as righteousness. God has him prepare animals, split them, and as the sun sets a deep sleep and terror fall on Abram. God says his descendants will be strangers and enslaved four hundred years, then come out with great possessions. When darkness falls a smoking firepot and flaming torch pass between the pieces, and the LORD makes a covenant, giving the land to Abram's descendants."
+    "zh": "耶和华在异象中对亚伯兰说：「不要惧怕，我是你的盾牌，必大大地赏赐你。」（1）亚伯兰诉说自己无子，产业要归仆人以利以谢（2–3）。神应许他亲生的必成为后嗣，领他出去看天上的星，说你的后裔将要如此（4–5）。亚伯兰信耶和华，耶和华就以此为他的义（6）。神吩咐他预备劈开的牲畜，在他沉睡中预告后裔将在外邦寄居受苦四百年，第四代必回来（7–16）。冒烟的炉和烧着的火把从肉块中经过，神与亚伯兰立约，把这地赐给他的后裔（17–21）。",
+    "en": "The LORD tells Abram in a vision, 'Do not be afraid; I am your shield, your very great reward' (1). Abram laments he is childless, with his servant Eliezer as heir (2–3). God promises a son from his own body and shows him the stars: so shall your offspring be (4–5). Abram believes, and it is credited to him as righteousness (6). God has him prepare split animals; in a deep sleep Abram hears that his descendants will be oppressed in a foreign land 400 years and return in the fourth generation (7–16). A smoking firepot and blazing torch pass between the pieces as God makes a covenant giving the land to his offspring (17–21)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「亚伯兰信耶和华，耶和华就以此为他的义」是什么意思？",
-        "en": "What does \"Abram believed the LORD, and it was credited to him as righteousness\" mean?"
+        "zh": "6 节「以此为他的义」为什么这么重要？",
+        "en": "Why is v. 6, 'credited to him as righteousness', so important?"
       },
       "answer": {
-        "zh": "15:6 是圣经中最重要的经文之一。亚伯兰没有什么可以证明的，只是信靠神的应许，神就把这信算为义。保罗在罗马书 4:3 和加拉太书 3:6 用这节说明，人称义是因信，而不是靠行为。这里的信不是只相信某个事实，而是信靠神自己。",
-        "en": "Genesis 15:6 is among the Bible's most important verses. Abram has nothing to prove; he simply trusts God's promise, and God counts that trust as righteousness. Paul uses it in Romans 4:3 and Galatians 3:6 to show that people are justified by faith, not works. This faith is not just assent to a fact but trust in God himself."
+        "zh": "这是保罗论述「因信称义」的关键经文（罗马书 4:3；加拉太书 3:6）：亚伯兰在受割礼、律法颁布之前，就因信神的应许被算为义。雅各书 2:23 也引用它，强调真信心会带出行为。两处并不矛盾：信心是根，行为是果。",
+        "en": "This is Paul's key text for justification by faith (Romans 4:3; Galatians 3:6): before circumcision or the law, Abram was counted righteous by trusting God's promise. James 2:23 also quotes it, stressing that genuine faith produces deeds. The two do not conflict: faith is root, works are fruit."
       },
       "relatedVerses": [
-        5,
         6
       ],
       "tag": {
@@ -42,33 +41,32 @@
     {
       "id": "q2",
       "question": {
-        "zh": "劈开牲畜立约是什么意思？",
-        "en": "What is the ceremony of splitting animals?"
+        "zh": "劈开牲畜的仪式是什么意思？",
+        "en": "What does the ritual of split animals mean?"
       },
       "answer": {
-        "zh": "在古代近东，立约的双方有时要从劈开的牲畜中间走过，表示若违约，愿遭同样的下场。这里只有神的象征（冒烟的炉和烧着的火把）经过（15:17），亚伯兰在沉睡中。这表明这个约完全由神承担，是神自己立誓必定成就。",
-        "en": "In the ancient Near East, covenant parties sometimes passed between split animals, signifying that covenant-breakers invite the same fate. Here only God's symbols, the smoking firepot and flaming torch, pass through (15:17) while Abram sleeps. The covenant is wholly borne by God, who binds himself to fulfill it."
+        "zh": "古代立约时，立约双方会从劈开的牲畜中间走过，意思是「若我违约，愿我也像这些牲畜一样」（参耶利米书 34:18）。在这里，只有象征神同在的火炉和火把经过，亚伯兰在沉睡中。这表示神单方面承担守约的责任。",
+        "en": "In ancient covenants, parties walked between split animals, meaning 'may this happen to me if I break the covenant' (cf. Jeremiah 34:18). Here only the firepot and torch, symbols of God's presence, pass through while Abram sleeps: God alone takes on the obligation."
       },
       "relatedVerses": [
         9,
         10,
-        12,
         17
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Background"
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "为什么后裔要在外邦受苦四百年？",
-        "en": "Why must the descendants suffer four hundred years in a foreign land?"
+        "zh": "16 节「亚摩利人的罪孽还没有满盈」是什么意思？",
+        "en": "What does 'the iniquity of the Amorites is not yet complete' (v. 16) mean?"
       },
       "answer": {
-        "zh": "神预告后裔要在别人的地上寄居，被奴役、受苦待四百年，神必审判那国，之后他们要带着大财物出来（15:13-14）。这预示了以色列在埃及为奴与出埃及。神也说「亚摩利人的罪孽还没有满盈」（15:16），表明神的审判有他的时机和公义。",
-        "en": "God foretells that Abram's descendants will be strangers in a land not theirs, enslaved and oppressed for four hundred years, then God will judge that nation and they will leave with great possessions (15:13-14). It foreshadows slavery in Egypt and the exodus. God also says the iniquity of the Amorites is not yet complete (15:16), showing his judgment has its time and justice."
+        "zh": "神解释为什么要等四百年才把地给以色列：他给迦南人悔改的时间，审判不是任意的。这节常被用来讨论后来征服迦南的问题。读这类经文时，需要谨慎，它不能被用来为任何今天针对某一民族的暴力或驱逐辩护。",
+        "en": "God explains why Israel must wait 400 years: he gives the Canaanites time; judgment is not arbitrary. The verse often enters discussion of the later conquest. Such texts require care and can never justify violence or expulsion against any people today."
       },
       "relatedVerses": [
         13,
@@ -77,31 +75,50 @@
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "亚伯兰问「我怎能知道」，是不信吗？",
+        "en": "When Abram asks 'How can I know?', is it unbelief?"
+      },
+      "answer": {
+        "zh": "6 节刚说他信了，8 节又求凭据。这显示信心与疑问可以并存。神没有责备他，反而以立约来回应。信心不等于不能提问。",
+        "en": "Verse 6 says he believed, yet in v. 8 he asks for assurance. Faith and questions can coexist. God does not rebuke him but answers with a covenant. Faith does not forbid asking."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「四百年」与出埃及记的「四百三十年」矛盾吗？",
+        "en": "Does '400 years' conflict with Exodus's '430 years'?"
+      },
+      "answer": {
+        "zh": "出埃及记 12:40 说四百三十年。多数解经者认为这里的四百年是概数，也有人认为计算的起点不同。使徒行传 7:6 也引用了四百年。",
+        "en": "Exodus 12:40 says 430 years. Most interpreters treat 400 as a round number; others propose different starting points. Acts 7:6 also cites 400 years."
+      },
+      "relatedVerses": [
+        13
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
   "keyHighlights": [
     {
       "id": "h1",
-      "verses": [
-        6
-      ],
-      "title": {
-        "zh": "因信称义",
-        "en": "Righteousness by Faith"
-      },
-      "note": {
-        "zh": "圣经中因信称义最早的经典表述。",
-        "en": "The earliest classic statement of justification by faith."
-      },
-      "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
-      }
-    },
-    {
-      "id": "h2",
       "verses": [
         1
       ],
@@ -110,8 +127,44 @@
         "en": "I Am Your Shield"
       },
       "note": {
-        "zh": "神先安慰亚伯兰，然后才回应他的问题。",
-        "en": "God comforts Abram first, then answers his questions."
+        "zh": "在战争之后的不安中，神先说「不要惧怕」。",
+        "en": "After battle and amid unease, God first says, 'Do not be afraid'."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5
+      ],
+      "title": {
+        "zh": "数算众星",
+        "en": "Count the Stars"
+      },
+      "note": {
+        "zh": "神用夜空帮助亚伯兰想象不可能的应许。",
+        "en": "God uses the night sky to help Abram imagine an impossible promise."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "因信称义",
+        "en": "Righteousness by Faith"
+      },
+      "note": {
+        "zh": "这句话成为新约「因信称义」的根基。",
+        "en": "This line becomes the foundation of the New Testament's justification by faith."
       },
       "badge": {
         "zh": "核心教导",
@@ -119,44 +172,69 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
-        17
+        17,
+        18
       ],
       "title": {
-        "zh": "烟炉与火把",
-        "en": "The Smoking Firepot and Torch"
+        "zh": "火炉与火把",
+        "en": "Firepot and Torch"
       },
       "note": {
-        "zh": "神亲自担保约的成就。",
-        "en": "God himself guarantees the covenant."
+        "zh": "神亲自经过肉块，独自承担守约的责任。",
+        "en": "God himself passes between the pieces, bearing the covenant alone."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
       }
     }
   ],
   "verseNotes": [
     {
+      "verse": 1,
+      "word": "盾牌",
+      "note": {
+        "zh": "表示神是保护者，可能回应第 14 章战争后的处境。",
+        "en": "God as protector, perhaps answering the post-war setting of chapter 14."
+      }
+    },
+    {
       "verse": 2,
       "word": "以利以谢",
       "note": {
-        "zh": "亚伯兰家中的管家，他被考虑作为继承人。",
-        "en": "The steward of Abram's household, considered as heir."
+        "zh": "大马士革人，亚伯兰的管家；古代无子者可立家仆为继承人（凭记忆，需核对）。",
+        "en": "Of Damascus, Abram's steward; childless people might adopt a servant as heir (from memory, to be checked)."
       }
     },
     {
       "verse": 6,
-      "word": "算为义",
+      "word": "算为",
       "note": {
-        "zh": "「算」是账目用语，表示神把这信归在亚伯兰的名下，视为义。",
-        "en": "\"Credited\" is accounting language: God reckons this faith to Abram as righteousness."
+        "zh": "会计用语，表示把义「记在账上」。",
+        "en": "An accounting term: righteousness 'reckoned to his account'."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "沉沉地睡了",
+      "note": {
+        "zh": "与亚当造夏娃时的「沉睡」（2:21）同一词。",
+        "en": "The same word as Adam's deep sleep in 2:21."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "立约",
+      "note": {
+        "zh": "希伯来文直译「切约」，与劈开的牲畜相关。",
+        "en": "Literally 'cut a covenant', tied to the split animals."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "亚伯兰有疑问，也诚实地向神说出来，神没有责备他，而是给他更多的确据。你可以把疑问带到神面前，同时选择信靠祂的话。",
-    "en": "Abram had questions and voiced them honestly; God did not scold him but gave more assurance. You can bring your doubts to God while choosing to trust his word."
+    "zh": "信心可以与疑问并存。当我们面对看似不可能的处境时，可以像亚伯兰一样，把真实的担忧告诉神，并抬头看看神过去的信实。若长期的不安压得你喘不过气，也请与可信的人倾诉。",
+    "en": "Faith can coexist with questions. Facing the seemingly impossible, we can tell God our real worries like Abram and look up at his past faithfulness. If long-term anxiety overwhelms you, talk with someone you trust."
   }
 }

@@ -2,84 +2,128 @@
   "bookId": "genesis",
   "chapter": 18,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 18 章：三位客人与为所多玛代求",
-    "en": "Genesis 18: Three Visitors and Abraham's Plea for Sodom"
+    "zh": "创世记 第 18 章：幔利的访客与为所多玛代求",
+    "en": "Genesis 18: Visitors at Mamre and Intercession for Sodom"
   },
   "subtitle": {
-    "zh": "亚伯拉罕款待三人，听到撒拉明年必生子；耶和华要审察所多玛，亚伯拉罕为义人代求。",
-    "en": "Abraham hosts three visitors and hears Sarah will bear a son; the LORD will investigate Sodom, and Abraham intercedes for the righteous."
+    "zh": "耶和华岂有难成的事吗？",
+    "en": "Is anything too difficult for the LORD?"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "天热时，亚伯拉罕在幔利橡树旁看见三个人站在对面，就跑去迎接，请他们洗脚歇息，又吩咐撒拉预备饼，自己杀牛犊款待。其中的耶和华说，明年这时候必再来，撒拉必生一个儿子。撒拉在帐棚里暗笑，耶和华问她为何笑，说：「耶和华岂有难成的事吗？」这些人起身望向所多玛，耶和华说不能瞒着亚伯拉罕，因为所多玛和蛾摩拉的罪恶甚重。亚伯拉罕近前来说：「你真要把义人和恶人一同剿灭吗？」他从五十个义人开始，一步步降到十个，耶和华都应允不灭城。",
-    "en": "In the heat of the day, Abraham sees three men by the Oaks of Mamre, runs to welcome them, and has Sarah and a servant prepare a meal. The LORD says he will return next year and Sarah will have a son. Sarah laughs inside the tent; the LORD asks why and says, 'Is anything too difficult for the LORD?' As the men look toward Sodom, the LORD says he will not hide what he is about to do, because the outcry against Sodom and Gomorrah is great. Abraham steps forward: 'Will You really sweep away the righteous with the wicked?' He bargains from fifty down to ten, and the LORD agrees each time."
+    "zh": "耶和华在幔利向亚伯拉罕显现，三个人站在帐棚对面，亚伯拉罕热情款待，预备饼、牛犊、奶油和奶（1–8）。其中一位说，明年这时候撒拉必生一个儿子；撒拉在帐棚里暗笑，耶和华说「耶和华岂有难成的事吗？」（9–15）。他们往所多玛去，耶和华决定不瞒着亚伯拉罕要做的事（16–21）。亚伯拉罕近前代求：「审判全地的主岂不行公义吗？」从五十个义人一路求到十个，神都答应，若有十个义人就不毁灭那城（22–33）。",
+    "en": "The LORD appears to Abraham at Mamre as three men stand near his tent; Abraham hosts them generously with bread, a calf, curds and milk (1–8). One says Sarah will have a son by next year; Sarah laughs inside the tent, and the LORD asks, 'Is anything too hard for the LORD?' (9–15). As they head toward Sodom, the LORD decides not to hide his plans from Abraham (16–21). Abraham intercedes: 'Shall not the Judge of all the earth do right?' He bargains from fifty righteous down to ten, and God agrees not to destroy the city for ten (22–33)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "这三个人是谁？",
-        "en": "Who are the three men?"
+        "zh": "三个访客是谁？",
+        "en": "Who were the three visitors?"
       },
       "answer": {
-        "zh": "经文开头说耶和华向亚伯拉罕显现（18:1），随后看见三个人。后文其中一位被称为耶和华（18:13），另两位往所多玛去（18:22，19:1 称为天使）。传统上有人认为这与神的显现有关，也有人将三位与三一神联系。经文没有直接解释，稳妥的理解是神借着使者亲自到访。",
-        "en": "The chapter opens by saying the LORD appeared to Abraham (18:1), then he sees three men. One is later called the LORD (18:13), and the other two go toward Sodom (18:22; called angels in 19:1). Some tradition links this to God's self-manifestation, and some to the Trinity. The text does not explain directly; a cautious reading is that God visits personally through messengers."
+        "zh": "经文说「耶和华向亚伯拉罕显现」，又说有「三个人」。第 19 章说其中两位是天使，所以多数人认为一位是耶和华的显现，另两位是天使。早期教会有人从中看到三位一体的影子，但这属于后来的解读，经文本身没有这样说。",
+        "en": "The text says 'the LORD appeared' and then mentions 'three men'. Chapter 19 calls two of them angels, so most see one as a manifestation of the LORD and two as angels. Some early Christians saw a hint of the Trinity, but that is a later reading the text does not make."
       },
       "relatedVerses": [
         1,
         2,
-        13,
         22
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「耶和华岂有难成的事吗？」想表达什么？",
-        "en": "What does 'Is anything too difficult for the LORD?' mean here?"
+        "zh": "亚伯拉罕和神讨价还价，这样合适吗？",
+        "en": "Was it right for Abraham to bargain with God?"
       },
       "answer": {
-        "zh": "撒拉年纪已老，已过生育的年纪，就在心里暗笑（18:11-12）。耶和华的回应（18:14）把焦点从人的能力转到神的能力。这句话是神对一切看似不可能之事的宣告，在路加福音 1:37 中也有呼应。",
-        "en": "Sarah is old and past childbearing, and laughs to herself (18:11-12). The LORD's reply (18:14) turns attention from human ability to God's ability. It is a declaration about all seemingly impossible things and is echoed in Luke 1:37."
+        "zh": "这段经文显示神邀请人参与他的工作（「我所要做的事岂可瞒着亚伯拉罕呢」）。亚伯拉罕的代求出于对公义的关心，而不是自私的要求，他始终谦卑（「我虽然是灰尘」）。神没有责备他，反而每次都答应。这鼓励信徒为他人代求，诚实地把对公义的疑问带到神面前。",
+        "en": "The passage shows God inviting a human into his work ('Shall I hide from Abraham what I am about to do?'). Abraham's plea flows from concern for justice, not selfish demand, and he remains humble ('I am but dust'). God does not rebuke him and grants each request. It encourages believers to intercede for others and bring honest questions about justice to God."
       },
       "relatedVerses": [
-        11,
-        12,
-        14
+        17,
+        23,
+        25,
+        27
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "亚伯拉罕与神讨价还价，是不敬吗？",
-        "en": "Is Abraham's bargaining with God disrespectful?"
+        "zh": "所多玛的罪是什么？",
+        "en": "What was Sodom's sin?"
       },
       "answer": {
-        "zh": "亚伯拉罕谦卑地说自己不过是尘土爬灰（18:27），多次请求「求主不要动怒」，同时诉诸神的公义：审判全地的主岂不行公义吗（18:25）。这是代求的榜样。神并不嫌他啰嗦，每次都应允。这也显示神的怜悯，神并非乐意毁灭。",
-        "en": "Abraham says he is but dust and ashes (18:27), repeatedly asks the Lord not to be angry, and appeals to God's justice: 'Will not the Judge of all the earth do right?' (18:25). It is a model of intercession. God does not tire of him and grants each request, showing his mercy."
+        "zh": "本章只说「罪恶甚重，声闻于我」。第 19 章描写群众意图对客人施以性暴力。以西结书 16:49 说所多玛的罪孽是「心骄气傲，粮食饱足，大享安逸，并没有扶助困苦和穷乏人的手」。所以解经者强调的重点包括暴力、不公、欺压客旅与骄傲。对于这段是否涉及同性关系的伦理，基督徒有不同理解，但都不应以此为由敌视、歧视或伤害任何人。",
+        "en": "This chapter says only that their sin is 'very grievous' and its outcry great. Chapter 19 depicts a mob intending sexual violence against guests. Ezekiel 16:49 names Sodom's guilt as pride, excess food and ease, and not helping the poor and needy. Interpreters thus stress violence, injustice, abuse of strangers and pride. Christians differ on what it implies for same-sex ethics, but none should use it to show hostility, discrimination or harm toward anyone."
       },
       "relatedVerses": [
-        23,
-        25,
-        27,
-        32
+        20,
+        21
       ],
       "tag": {
-        "zh": "常见疑问",
-        "en": "Common Question"
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "撒拉暗笑，后来又否认，神为什么还要赐给她儿子？",
+        "en": "Sarah laughed and denied it; why give her a son anyway?"
+      },
+      "answer": {
+        "zh": "撒拉年纪老迈，经期已断，她的笑是可以理解的。神温和地指出她的笑，却没有收回应许。神的应许不建立在人的完美信心上，而建立在他自己的能力上（「耶和华岂有难成的事吗」）。",
+        "en": "Sarah was old and past childbearing; her laughter is understandable. God gently names it but does not withdraw the promise. God's promise rests not on perfect human faith but on his own power ('Is anything too hard for the LORD?')."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "亚伯拉罕的款待在当时有什么意义？",
+        "en": "What did Abraham's hospitality mean in his culture?"
+      },
+      "answer": {
+        "zh": "在古代近东，款待陌生人是重要的美德，关系到旅人的生存。亚伯拉罕跑去迎接、俯伏、急忙预备丰盛的食物，显示极大的诚意。希伯来书 13:2 说「不可忘记用爱心接待客旅，因为曾有接待客旅的，不知不觉就接待了天使」，常被认为指这段经文。",
+        "en": "In the ancient Near East hospitality to strangers was a major virtue, vital to travelers' survival. Abraham runs, bows and hurries to prepare a lavish meal, showing great sincerity. Hebrews 13:2, 'some have entertained angels without knowing it', is often linked to this passage."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -87,33 +131,74 @@
     {
       "id": "h1",
       "verses": [
-        14
+        2,
+        3,
+        4,
+        5
       ],
       "title": {
-        "zh": "岂有难成的事",
-        "en": "Anything Too Difficult?"
+        "zh": "热情的款待",
+        "en": "Generous Hospitality"
       },
       "note": {
-        "zh": "撒拉暗笑时，神给出的回答。",
-        "en": "God's answer to Sarah's private laugh."
+        "zh": "亚伯拉罕把最好的给陌生人，却不知道接待了谁。",
+        "en": "Abraham gives his best to strangers without knowing whom he hosts."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h2",
       "verses": [
-        25
+        14
+      ],
+      "title": {
+        "zh": "岂有难成的事",
+        "en": "Is Anything Too Hard?"
+      },
+      "note": {
+        "zh": "面对人的怀疑，神以自己的能力回应。",
+        "en": "Faced with human doubt, God answers with his own power."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        19
+      ],
+      "title": {
+        "zh": "不瞒着亚伯拉罕",
+        "en": "Not Hiding from Abraham"
+      },
+      "note": {
+        "zh": "神邀请亚伯拉罕参与他的计划，并要他教导后代行公义。",
+        "en": "God invites Abraham into his plans and calls him to teach his descendants justice."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        25,
+        32
       ],
       "title": {
         "zh": "审判全地的主",
         "en": "The Judge of All the Earth"
       },
       "note": {
-        "zh": "亚伯拉罕代求的根据是神的公义。",
-        "en": "Abraham's plea rests on God's justice."
+        "zh": "亚伯拉罕为义人代求，诉诸神的公义；神愿为十个义人宽恕全城。",
+        "en": "Abraham appeals to God's justice for the righteous; God would spare the city for ten."
       },
       "badge": {
         "zh": "核心教导",
@@ -123,24 +208,48 @@
   ],
   "verseNotes": [
     {
-      "verse": 6,
-      "word": "细面三细亚",
+      "verse": 1,
+      "word": "幔利",
       "note": {
-        "zh": "「细亚」是容量单位，三细亚是相当多的面粉，显示亚伯拉罕的殷勤。",
-        "en": "A 'seah' is a dry measure; three seahs is a large amount, showing Abraham's eagerness."
+        "zh": "希伯仑附近的橡树林，亚伯拉罕的居所。",
+        "en": "An oak grove near Hebron, Abraham's dwelling."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "细面",
+      "note": {
+        "zh": "三细亚约二十公斤（凭记忆，需核对），远超三人所需，显示款待的丰盛。",
+        "en": "Three seahs, roughly twenty kilograms (from memory, to be checked), far more than three needed, showing lavish hospitality."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "暗笑",
+      "note": {
+        "zh": "与以撒的名字「他笑」相呼应。",
+        "en": "Echoes Isaac's name, 'he laughs'."
       }
     },
     {
       "verse": 19,
-      "word": "选择",
+      "word": "眷顾",
       "note": {
-        "zh": "原文有「认识」之意，指神与亚伯拉罕有亲密的关系。",
-        "en": "The Hebrew can mean 'known,' pointing to God's close relationship with Abraham."
+        "zh": "希伯来文直译「认识」，表示亲密的拣选关系。",
+        "en": "Literally 'known', denoting an intimate choosing."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "灰尘",
+      "note": {
+        "zh": "亚伯拉罕谦卑地承认自己是受造的人。",
+        "en": "Abraham humbly acknowledges he is a creature."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "亚伯拉罕热情接待客人，也诚恳为别人代求。你可以为身边需要怜悯的人，在神面前站立祷告。",
-    "en": "Abraham welcomes guests warmly and intercedes sincerely for others. You can stand before God in prayer for those who need mercy."
+    "zh": "亚伯拉罕为一座陌生、败坏的城代求，因为他关心公义与人的生命。我们也可以为身边或远方受苦的人代祷，并把对公义的疑问诚实地带到神面前。今天也可以留意一位需要被接待的陌生人。",
+    "en": "Abraham interceded for a foreign, corrupt city because he cared about justice and human lives. We too can pray for those suffering near and far and bring honest questions about justice to God. Today we might notice a stranger in need of welcome."
   }
 }

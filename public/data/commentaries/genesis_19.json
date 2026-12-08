@@ -2,53 +2,54 @@
   "bookId": "genesis",
   "chapter": 19,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 19 章：所多玛被毁与罗得得救",
-    "en": "Genesis 19: Sodom Destroyed and Lot Rescued"
+    "zh": "创世记 第 19 章：所多玛的毁灭",
+    "en": "Genesis 19: The Destruction of Sodom"
   },
   "subtitle": {
-    "zh": "天使到所多玛，城中人的罪恶显露；罗得一家被拉出城，二城被硫磺与火毁灭。",
-    "en": "Angels arrive in Sodom and the city's wickedness is exposed; Lot's family is pulled out as fire and sulfur destroy the cities."
+    "zh": "罗得的妻子在后边回头一看，就变成了一根盐柱。",
+    "en": "But Lot’s wife looked back, and she became a pillar of salt."
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "两位天使晚上到了所多玛，罗得坐在城门口，坚持请他们到家里住。睡前，城里老少男人围住房子，要罗得交出客人。罗得出去恳求他们不要作恶，那些人反要加害罗得，天使把门外的人击打得眼睛昏迷。天使催促罗得带家人离开，他迟延，天使就拉着他们的手领出城外，嘱咐不可回头。罗得求到琐珥去，耶和华就从天上降硫磺与火毁灭了所多玛、蛾摩拉。罗得的妻子回头一看，就变成了盐柱。后来罗得的两个女儿灌醉父亲与他同寝，生下摩押和便亚米，成为摩押人与亚扪人的祖先。",
-    "en": "Two angels reach Sodom in the evening, and Lot insists they stay at his house. Before bed, every man of the city, young and old, surrounds the house and demands the visitors. Lot pleads with them not to do such wickedness; the crowd turns on him, and the angels strike them with blindness. The angels urge Lot to leave; when he lingers they seize his hand and bring the family out, warning them not to look back. Lot begs to flee to Zoar, and the LORD rains sulfur and fire on Sodom and Gomorrah. Lot's wife looks back and becomes a pillar of salt. Later Lot's daughters get him drunk and conceive Moab and Ben-ammi, ancestors of the Moabites and Ammonites."
+    "zh": "两位天使晚上到所多玛，罗得坚持接待他们（1–3）。城里的人围住房子，要对客人施以性暴力；罗得竟提出把两个女儿交出去，天使把罗得拉进屋，使门外的人眼睛昏迷（4–11）。天使催促罗得带家人离开，他迟延，天使拉着他们的手领出城（12–16）。罗得求逃往琐珥（17–23）。耶和华降硫磺与火毁灭所多玛和蛾摩拉，罗得的妻子回头一看就变成盐柱（24–26）。神因记念亚伯拉罕而救了罗得（27–29）。罗得住在山洞里，两个女儿使他喝醉，与他同寝，生下摩押与便亚米（30–38）。",
+    "en": "Two angels arrive in Sodom at evening and Lot insists on hosting them (1–3). The men of the city surround the house intending sexual violence against the guests; Lot even offers his two daughters, but the angels pull him inside and strike the men with blindness (4–11). The angels urge Lot to leave; he lingers, and they take his family by the hand and lead them out (12–16). Lot asks to flee to Zoar (17–23). The LORD rains sulfur and fire on Sodom and Gomorrah; Lot's wife looks back and becomes a pillar of salt (24–26). God rescues Lot because he remembered Abraham (27–29). In a cave Lot's daughters make him drunk and lie with him, bearing Moab and Ben-ammi (30–38)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "所多玛的罪是什么？",
-        "en": "What was Sodom's sin?"
+        "zh": "所多玛人要做的是什么？这段经文和同性议题有什么关系？",
+        "en": "What did the men of Sodom intend, and how does this relate to same-sex questions?"
       },
       "answer": {
-        "zh": "本章显示的是全城男人要对客人施暴（19:4-5），包括对外来者的暴力和严重的性方面的败坏。以西结书 16:49 还提到骄傲、饱足、安逸，不扶助贫穷人。所以所多玛的罪是多方面的，不应只简化为某一点。",
-        "en": "This chapter shows the whole city's men demanding to abuse the visitors (19:4-5), which combines violence toward strangers with grave sexual corruption. Ezekiel 16:49 adds pride, excess and ease without helping the poor. Sodom's sin is thus multifaceted and should not be reduced to a single point."
+        "zh": "经文描写的是一群人企图对外来客人进行集体性暴力，这是对客旅极端的侵犯。以西结书 16:49 把所多玛的罪归为骄傲、安逸、不扶助穷人；犹大书 7 节则提到淫乱与「逆性的情欲」。基督徒对这段经文在同性伦理上的意义有不同理解。无论采取哪种看法，这段经文都绝不能被用来为敌视、歧视、欺凌或伤害任何人辩护。",
+        "en": "The text depicts a mob attempting collective sexual violence against foreign guests, an extreme violation of strangers. Ezekiel 16:49 names Sodom's sin as pride, ease and neglect of the poor; Jude 7 mentions sexual immorality and 'unnatural desire'. Christians differ on the passage's bearing on same-sex ethics. Whatever one's view, it can never justify hostility, discrimination, bullying or harm toward anyone."
       },
       "relatedVerses": [
         4,
         5,
+        7,
         9
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "罗得提出交出女儿，应该怎么看？",
-        "en": "How should we read Lot offering his daughters?"
+        "zh": "罗得要把女儿交出去，圣经赞同吗？",
+        "en": "Does the Bible approve of Lot offering his daughters?"
       },
       "answer": {
-        "zh": "罗得为了保护客人，竟提出把两个女儿交出去（19:8）。经文只是叙述，没有赞同。这表明罗得长期住在所多玛，道德判断已受影响。读者应把它看成令人震惊的失败，不应视为榜样。",
-        "en": "To protect his guests Lot offers his two daughters (19:8). The text narrates without approving. It shows how living in Sodom has warped his moral judgment. Readers should see it as a shocking failure, not a model."
+        "zh": "绝不赞同。这是一个可怕的提议，显示所多玛的败坏也影响了罗得。经文没有称赞，而是让天使介入阻止。女儿们在这件事中是受害者。这段经文提醒我们：任何以保护名义牺牲弱者的做法都是错的。若你或你认识的人正遭受性侵犯、家庭暴力或剥削，请优先确保安全，并联络当地的求助热线或可信任的人。",
+        "en": "Absolutely not. It is a horrifying proposal showing how Sodom's corruption had affected Lot. The text does not praise it; the angels intervene. The daughters are victims here. It reminds us that sacrificing the vulnerable in the name of protection is wrong. If you or someone you know is facing sexual assault, domestic violence or exploitation, please prioritize safety and contact a local helpline or someone you trust."
       },
       "relatedVerses": [
         7,
@@ -56,26 +57,66 @@
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "罗得的妻子为什么变成盐柱？",
-        "en": "Why does Lot's wife become a pillar of salt?"
+        "zh": "罗得的女儿与父亲同寝，这该怎么理解？",
+        "en": "How should we understand Lot's daughters lying with their father?"
       },
       "answer": {
-        "zh": "天使说不可回头（19:17），她回头一看就成了盐柱（19:26）。经文没有说明她的心思，常见的理解是她舍不得所多玛，没有完全顺从。耶稣在路加福音 17:32 说「你们要回想罗得的妻」，提醒人不可留恋将被审判的世界。",
-        "en": "The angel said not to look back (19:17); she looked back and became a pillar of salt (19:26). The text gives no motive; a common reading is that she clung to Sodom and did not fully obey. Jesus says, 'Remember Lot's wife' (Luke 17:32), warning against longing for a world under judgment."
+        "zh": "这是一段令人不安的记载，经文没有赞许。它显示一个在败坏环境中生活、经历创伤和失去一切的家庭，陷入扭曲的选择。乱伦在后来的律法中被明确禁止（利未记 18 章）。叙事也解释了摩押人和亚扪人的来历。读这段时应避免简单地指责某一方，并留意其中涉及的伤害与创伤。若你或身边的人经历过家庭内的性伤害，那不是你的错，请寻求专业辅导与可信任的人帮助。",
+        "en": "This disturbing account is not approved by the text. It shows a family shaped by a corrupt environment, trauma and total loss falling into twisted choices. Incest is explicitly forbidden in later law (Leviticus 18). The story also explains the origins of Moab and Ammon. Read it without simplistic blame and with attention to the harm and trauma involved. If you or someone close has experienced sexual harm within a family, it is not your fault; please seek professional counseling and trusted help."
+      },
+      "relatedVerses": [
+        30,
+        31,
+        32,
+        36
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "罗得的妻子为什么变成盐柱？",
+        "en": "Why did Lot's wife become a pillar of salt?"
+      },
+      "answer": {
+        "zh": "天使吩咐「不可回头看」，她回头看，可能表示她的心仍留恋所多玛。耶稣说「你们要回想罗得的妻子」（路加福音 17:32），用来提醒人不要留恋将被审判的东西。盐柱的具体情形，经文没有解释。",
+        "en": "The angels said, 'Do not look back'; her looking back may show her heart still clung to Sodom. Jesus says, 'Remember Lot's wife' (Luke 17:32), warning against clinging to what is under judgment. The text does not explain how she became salt."
       },
       "relatedVerses": [
         17,
         26
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "罗得被称为「义人」，但他的表现很不理想，为什么？",
+        "en": "Lot is called righteous, yet he behaves poorly; why?"
+      },
+      "answer": {
+        "zh": "彼得后书 2:7–8 称罗得为「义人」，说他为恶人的淫行忧伤。但本章中他迟延、犹豫，并做出可怕的提议。29 节说神救罗得是因为「记念亚伯拉罕」。这提醒我们，得救在于神的怜悯，而不是人的完美。",
+        "en": "2 Peter 2:7–8 calls Lot 'righteous', distressed by the lawless. Yet here he lingers, hesitates and makes a terrible proposal. Verse 29 says God rescued him because he remembered Abraham. Salvation rests on God's mercy, not human perfection."
+      },
+      "relatedVerses": [
+        16,
+        29
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -83,23 +124,62 @@
     {
       "id": "h1",
       "verses": [
-        16
+        4,
+        5,
+        9
       ],
       "title": {
-        "zh": "耶和华怜恤他",
-        "en": "The LORD Was Merciful to Him"
+        "zh": "对客旅的暴力",
+        "en": "Violence Against Strangers"
       },
       "note": {
-        "zh": "罗得迟延，天使仍拉着他出城。",
-        "en": "Though Lot lingers, the angels still take him out."
+        "zh": "所多玛的败坏集中表现在对外来者的暴力与欺压。",
+        "en": "Sodom's corruption is seen in violence and abuse toward outsiders."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h2",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "拉着他们的手",
+        "en": "Seizing Them by the Hand"
+      },
+      "note": {
+        "zh": "罗得迟延，天使却因神的怜恤拉着他们出城。",
+        "en": "Lot lingers, yet by God's mercy the angels lead them out by the hand."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        24,
+        26
+      ],
+      "title": {
+        "zh": "硫磺与火、回头一看",
+        "en": "Fire and Looking Back"
+      },
+      "note": {
+        "zh": "审判临到时，留恋旧生活的心带来悲剧。",
+        "en": "When judgment comes, a heart clinging to the old life ends in tragedy."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
       "verses": [
         29
       ],
@@ -108,35 +188,59 @@
         "en": "God Remembered Abraham"
       },
       "note": {
-        "zh": "罗得得救，与亚伯拉罕的代求有关。",
-        "en": "Lot is rescued in connection with Abraham's intercession."
+        "zh": "第 18 章的代求没有白费，神因亚伯拉罕救了罗得。",
+        "en": "Abraham's intercession in chapter 18 was not in vain; God saved Lot."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     }
   ],
   "verseNotes": [
     {
+      "verse": 1,
+      "word": "城门",
+      "note": {
+        "zh": "古代城市的公共场所，长老在此议事，罗得坐在那里可能表示他有一定地位。",
+        "en": "The city's public square where elders met; Lot sitting there may imply standing."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "昏迷",
+      "note": {
+        "zh": "可能指一种突然的迷乱，使他们找不到门。",
+        "en": "Possibly a sudden confusion so they could not find the door."
+      }
+    },
+    {
       "verse": 22,
       "word": "琐珥",
       "note": {
-        "zh": "意为「小」，是罗得请求逃往的小城。",
-        "en": "Means 'small,' the little town Lot asked to flee to."
+        "zh": "意为「小」，与罗得说「这城又小」相呼应。",
+        "en": "Means 'small', echoing Lot's 'it is small'."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "盐柱",
+      "note": {
+        "zh": "死海一带盐质地形丰富，经文未说明具体情形。",
+        "en": "The Dead Sea region abounds in salt formations; the text gives no detail."
       }
     },
     {
       "verse": 37,
       "word": "摩押",
       "note": {
-        "zh": "与希伯来文「从父亲而来」的发音相近，说明这个民族的起源。",
-        "en": "Sounds like the Hebrew for 'from father,' marking the people's origin."
+        "zh": "后来成为以色列东边的民族，路得就是摩押人。",
+        "en": "Later a people east of Israel; Ruth was a Moabite."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "长期处在败坏的环境中，人的判断会被影响。要有意识地靠近神，也不要留恋该离开的地方。",
-    "en": "Living long in a corrupt environment can distort judgment. Draw near to God deliberately, and do not cling to what you should leave."
+    "zh": "这一章充满伤害与创伤，提醒我们保护弱者、尊重陌生人的重要。神的怜悯在混乱中仍然伸手拉人出来。若你正经历暴力或性伤害，那不是你的错，请寻求安全与专业帮助；也愿我们成为为他人代求、伸出援手的人。",
+    "en": "This chapter is full of harm and trauma, reminding us to protect the vulnerable and honor strangers. God's mercy still reaches into chaos to lead people out. If you are experiencing violence or sexual harm, it is not your fault; please seek safety and professional help, and may we be people who intercede and reach out to others."
   }
 }

@@ -2,8 +2,8 @@
   "bookId": "genesis",
   "chapter": 20,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
@@ -11,73 +11,110 @@
     "en": "Genesis 20: Abraham and Abimelech"
   },
   "subtitle": {
-    "zh": "亚伯拉罕在基拉耳再次称撒拉为妹妹，神在梦中警告亚比米勒，并借亚伯拉罕的祷告医治。",
-    "en": "In Gerar Abraham again calls Sarah his sister; God warns Abimelech in a dream and heals through Abraham's prayer."
+    "zh": "我以为这地方的人总不惧怕 神，必为我妻子的缘故杀我。",
+    "en": "Surely there is no fear of God in this place. They will kill me on account of my wife."
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "亚伯拉罕迁到南地，寄居在基拉耳。他对人说撒拉是他的妹妹，基拉耳王亚比米勒就派人把撒拉接去。夜间神在梦中对亚比米勒说：「你不过是死人，因为你取了那女人，她是别人的妻子。」亚比米勒说自己存心正直。神说他知道这一点，所以拦阻他犯罪，叫他把人家的妻子归还，亚伯拉罕是先知，要为他祷告。亚比米勒责问亚伯拉罕，亚伯拉罕说他以为这地没有敬畏神的事。亚比米勒送还撒拉，并赠送牲畜和银子。亚伯拉罕祷告，神医好了亚比米勒和他的家人。",
-    "en": "Abraham settles at Gerar and says of Sarah, 'She is my sister.' King Abimelech takes her. God comes to him in a dream: 'You are as good as dead because of the woman you have taken; she is a married woman.' Abimelech protests his clear conscience; God says he kept him from sinning, and he must return her, for Abraham is a prophet who will pray for him. Abimelech rebukes Abraham, who says he thought there was no fear of God there. Abimelech returns Sarah with gifts, Abraham prays, and God heals Abimelech's household."
+    "zh": "亚伯拉罕寄居基拉耳，又称撒拉为妹子，基拉耳王亚比米勒把撒拉取去（1–2）。神在梦中警告亚比米勒，他还没有亲近撒拉，并申诉自己心中正直（3–5）。神说他知道，是神拦阻他犯罪，叫他把撒拉归还，因为亚伯拉罕是先知，会为他祷告（6–7）。亚比米勒责问亚伯拉罕，亚伯拉罕说他以为那地方的人不惧怕神，而且撒拉确是他同父异母的妹妹（8–13）。亚比米勒归还撒拉并厚赠亚伯拉罕（14–16），亚伯拉罕祷告，神医好了亚比米勒全家（17–18）。",
+    "en": "Sojourning in Gerar, Abraham again calls Sarah his sister, and King Abimelech takes her (1–2). God warns Abimelech in a dream; he has not touched her and pleads his integrity (3–5). God says he knows and kept him from sinning; he must return Sarah, for Abraham is a prophet who will pray for him (6–7). Abimelech confronts Abraham, who says he thought there was no fear of God there and that Sarah is in fact his half-sister (8–13). Abimelech returns Sarah with gifts (14–16); Abraham prays and God heals Abimelech's household (17–18)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "亚伯拉罕为什么又说撒拉是妹妹？",
-        "en": "Why does Abraham again call Sarah his sister?"
+        "zh": "亚伯拉罕为什么重犯同样的错误？",
+        "en": "Why does Abraham repeat the same mistake?"
       },
       "answer": {
-        "zh": "亚伯拉罕说他怕这地的人不敬畏神，会为妻子杀他（20:11）。他也说撒拉确实是同父异母的妹妹（20:12）。但这半真半假的话仍是欺骗，与创世记 12 章的埃及经历相似。经文没有美化他，信心伟大的人也会重复软弱。",
-        "en": "Abraham says he feared there was no fear of God in the place and he would be killed for his wife (20:11). He adds that Sarah is in fact his half-sister (20:12). Yet a half-truth is still deceit, echoing his Egypt episode in Genesis 12. The text does not idealize him; great faith can repeat weakness."
+        "zh": "第 12 章他在埃及已经这样做过。这显示即使经历了神的应许和保护，人的旧习惯和恐惧仍可能重现。圣经如实记录，提醒我们信心的成长不是直线前进的。",
+        "en": "He had done this in Egypt (chapter 12). Even after God's promises and protection, old habits and fears can resurface. Scripture records it honestly: growth in faith is not a straight line."
       },
       "relatedVerses": [
         2,
-        11,
-        12
+        13
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "为什么外邦王比亚伯拉罕更显得正直？",
-        "en": "Why does the foreign king appear more upright than Abraham?"
+        "zh": "「她也实在是我的妹子」是在为自己辩护吗？",
+        "en": "Is 'she really is my sister' a self-justification?"
       },
       "answer": {
-        "zh": "亚比米勒说他是存心正直、手里清洁（20:5），神也承认这一点（20:6），亚伯拉罕所担心的「没有敬畏神」并不准确。这提醒我们，神在外邦人中也有作为，不能轻易论断他人。",
-        "en": "Abimelech claims integrity of heart and clean hands (20:5), and God acknowledges it (20:6). Abraham's assumption that there was no fear of God proves inaccurate. It reminds us God works among outsiders too and we should not judge hastily."
+        "zh": "撒拉是亚伯拉罕同父异母的妹妹，所以严格说不算撒谎，但这是一个误导性的半真话，目的是保全自己而把撒拉置于危险中。亚伯拉罕的解释显示他低估了外邦人：亚比米勒其实比他更敬畏神。撒拉在这件事中是受害者，不应被指责。",
+        "en": "Sarah was his half-sister, so it was technically not a lie, but a misleading half-truth meant to protect himself while endangering her. His explanation shows he underestimated the foreigners: Abimelech feared God more than he did. Sarah is the victim here and should not be blamed."
       },
       "relatedVerses": [
-        4,
-        5,
-        6,
-        11
+        11,
+        12,
+        13
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「先知」在这里是什么意思？",
-        "en": "What does 'prophet' mean here?"
+        "zh": "神为什么对亚比米勒说「你是死人」？他是无辜的。",
+        "en": "Why did God tell Abimelech 'you are a dead man' when he was innocent?"
       },
       "answer": {
-        "zh": "这是圣经中第一次称某人为先知（20:7）。这里的重点不是预言，而是他是神的代言人，也是为人代求的人。亚比米勒的医治要通过亚伯拉罕的祷告（20:17），显示神使用有过失的仆人为别人祝福。",
-        "en": "This is the first time someone is called a prophet in the Bible (20:7). The emphasis is less on foretelling than on being God's spokesman and intercessor. Abimelech's healing comes through Abraham's prayer (20:17), showing God uses flawed servants to bless others."
+        "zh": "神是在警告他：若继续占有别人的妻子，后果将是死亡。亚比米勒申诉自己心中正直，神承认这一点，并说是他拦阻亚比米勒犯罪（6 节）。神的警告是出于保护，而不是任意的惩罚。",
+        "en": "God warns that taking another man's wife will bring death. Abimelech pleads integrity; God acknowledges it and says he himself kept him from sinning (v. 6). The warning is protective, not arbitrary punishment."
+      },
+      "relatedVerses": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么神称亚伯拉罕为「先知」？",
+        "en": "Why does God call Abraham a 'prophet'?"
+      },
+      "answer": {
+        "zh": "这是圣经第一次出现「先知」一词。这里强调的是先知代求的角色：亚伯拉罕要为亚比米勒祷告。讽刺的是，犯错的亚伯拉罕仍被神使用来为别人祈求医治，这显示神的恩典并不取决于人的完美。",
+        "en": "This is the first use of 'prophet' in the Bible, emphasizing the prophet's role in intercession: Abraham is to pray for Abimelech. Ironically, the erring Abraham is still used to pray for others' healing, showing God's grace does not depend on human perfection."
       },
       "relatedVerses": [
         7,
         17
       ],
       "tag": {
-        "zh": "字词解释",
-        "en": "Word Study"
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这段经文对我们看待「外人」有什么提醒？",
+        "en": "What does this teach about how we view 'outsiders'?"
+      },
+      "answer": {
+        "zh": "亚伯拉罕以为基拉耳人「总不惧怕神」，结果亚比米勒的反应却正直、敬畏神。这提醒我们不要对其他民族或信仰背景的人怀有偏见，神也在他们中间工作。",
+        "en": "Abraham assumed Gerar had 'no fear of God', yet Abimelech proved upright and God-fearing. It warns against prejudice toward people of other backgrounds or faiths; God works among them too."
+      },
+      "relatedVerses": [
+        11
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -85,52 +122,120 @@
     {
       "id": "h1",
       "verses": [
-        6
+        2
       ],
       "title": {
-        "zh": "我拦阻你不犯罪",
-        "en": "I Kept You from Sinning"
+        "zh": "重犯的错误",
+        "en": "A Repeated Failure"
       },
       "note": {
-        "zh": "神主动保护撒拉，也保护亚比米勒。",
-        "en": "God protects both Sarah and Abimelech."
+        "zh": "恐惧会让人一再重复旧的错误。",
+        "en": "Fear can drive us to repeat old mistakes."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h2",
       "verses": [
+        6
+      ],
+      "title": {
+        "zh": "神拦阻了你",
+        "en": "I Kept You from Sinning"
+      },
+      "note": {
+        "zh": "神在背后保护撒拉，也保护亚比米勒不犯罪。",
+        "en": "God protects Sarah and keeps Abimelech from sin."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "误判的偏见",
+        "en": "A Mistaken Prejudice"
+      },
+      "note": {
+        "zh": "亚伯拉罕以为外邦人不敬畏神，事实却相反。",
+        "en": "Abraham assumed foreigners did not fear God; the opposite proved true."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         17
       ],
       "title": {
-        "zh": "亚伯拉罕祷告",
-        "en": "Abraham Prays"
+        "zh": "亚伯拉罕的祷告",
+        "en": "Abraham's Prayer"
       },
       "note": {
-        "zh": "过失之后，他仍被神使用去代求。",
-        "en": "After his failure he is still used to intercede."
+        "zh": "犯错的人仍被神使用来为他人祈求医治。",
+        "en": "The one who erred is still used to pray for others' healing."
       },
       "badge": {
-        "zh": "转折点",
+        "zh": "关键转折",
         "en": "Turning Point"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 16,
-      "word": "遮羞",
+      "verse": 1,
+      "word": "基拉耳",
       "note": {
-        "zh": "银子可能是对撒拉名誉的补偿，也使她的清白得到证明。",
-        "en": "The silver may compensate and vindicate Sarah's honor."
+        "zh": "迦南南部、靠近非利士地的城。",
+        "en": "A city in southern Canaan near Philistine territory."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "亚比米勒",
+      "note": {
+        "zh": "可能是王的称号，意为「我父是王」。",
+        "en": "Possibly a royal title meaning 'my father is king'."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "先知",
+      "note": {
+        "zh": "圣经第一次出现此词，强调代求的角色。",
+        "en": "First use of the word, emphasizing intercession."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "同父异母",
+      "note": {
+        "zh": "古代近亲婚姻较常见，后来的律法禁止（利未记 18:9）。",
+        "en": "Close-kin marriage was more common then; later law forbids it (Leviticus 18:9)."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "一千银子",
+      "note": {
+        "zh": "一笔可观的赔偿，用来恢复撒拉的名誉。",
+        "en": "A substantial payment to restore Sarah's honor."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "我们可能重复同样的软弱。认罪、接受纠正，神仍可使用我们去祝福别人。",
-    "en": "We may repeat the same weakness. Confess, accept correction, and God can still use us to bless others."
+    "zh": "我们也会在压力下重复旧的错误，或对别人怀有偏见。神没有因此放弃亚伯拉罕，反而让他为别人祷告。今天可以诚实面对一个反复出现的软弱，也放下对某些人的成见。",
+    "en": "Under pressure we too repeat old mistakes or harbor prejudice. God did not give up on Abraham but had him pray for others. Today we can honestly face a recurring weakness and let go of prejudice toward someone."
   }
 }

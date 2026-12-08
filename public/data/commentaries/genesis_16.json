@@ -2,33 +2,33 @@
   "bookId": "genesis",
   "chapter": 16,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 16 章：夏甲与以实玛利",
-    "en": "Genesis 16: Hagar and Ishmael"
+    "zh": "创世记 第 16 章：夏甲与看顾人的神",
+    "en": "Genesis 16: Hagar and the God Who Sees"
   },
   "subtitle": {
-    "zh": "撒莱等不及，让亚伯兰娶夏甲；夏甲怀孕后逃走，神的使者在旷野找到她。",
-    "en": "Sarai cannot wait and gives Hagar to Abram; Hagar flees and the angel of the LORD finds her in the desert."
+    "zh": "夏甲就称那对她说话的耶和华为「看顾人的 神」。",
+    "en": "You are the God who sees me"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "撒莱没有生育，就把埃及使女夏甲给亚伯兰为妾。夏甲怀孕后轻视主母，撒莱又迁怒亚伯兰，并苦待夏甲，夏甲就逃到旷野。耶和华的使者在泉水旁找到她，问她从哪里来、往哪里去，叫她回去服在主母手下，并应许她的后裔多得不可胜数。使者吩咐她给儿子起名以实玛利，意思是「神听见」。夏甲称呼那对她说话的耶和华为「看顾人的神」，那口井就叫庇耳拉海莱。夏甲后来生了以实玛利，亚伯兰那时八十六岁。",
-    "en": "Sarai is childless and gives her Egyptian servant Hagar to Abram. Once pregnant, Hagar despises her mistress; Sarai blames Abram and mistreats Hagar, who flees into the desert. The angel of the LORD finds her by a spring, asks where she has come from and is going, tells her to return and submit, and promises countless offspring. She is to name her son Ishmael, 'God hears.' Hagar calls the LORD 'the God who sees me,' and the well is named Beer-lahai-roi. Abram is eighty-six when Ishmael is born."
+    "zh": "撒莱不生育，把埃及使女夏甲给亚伯兰为妾，这在当时是一种习俗（1–3）。夏甲怀孕后小看撒莱，撒莱向亚伯兰抱怨，亚伯兰任凭撒莱处置，撒莱苦待她，她就逃走了（4–6）。耶和华的使者在旷野水泉旁遇见夏甲，叫她回去，并应许她的后裔极其繁多，儿子要起名以实玛利，因为耶和华听见了她的苦情（7–12）。夏甲称耶和华为「看顾人的神」（13–14）。夏甲给亚伯兰生了以实玛利，那时亚伯兰八十六岁（15–16）。",
+    "en": "Barren Sarai gives her Egyptian slave Hagar to Abram as a wife, a custom of the time (1–3). When Hagar conceives she despises Sarai; Sarai complains, Abram leaves Hagar in Sarai's hands, Sarai mistreats her, and she flees (4–6). The angel of the LORD finds Hagar by a spring in the wilderness, tells her to return, and promises countless descendants; her son is to be named Ishmael, for the LORD has heard her misery (7–12). Hagar names the LORD 'the God who sees me' (13–14). Hagar bears Ishmael when Abram is eighty-six (15–16)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "撒莱为什么把夏甲给亚伯兰？",
-        "en": "Why does Sarai give Hagar to Abram?"
+        "zh": "撒莱把使女给亚伯兰，圣经认可这样做吗？",
+        "en": "Does the Bible approve of Sarai giving Hagar to Abram?"
       },
       "answer": {
-        "zh": "撒莱认为是耶和华使她不能生育，就想借使女为亚伯兰立后（16:2）。在古代近东，不育的妻子让使女代生是常见的做法。但这是人用自己的办法去成就神的应许，而不是等候神，带来了家庭内的嫉妒与伤害。",
-        "en": "Sarai thinks the LORD has kept her from bearing children and hopes to build a family through her servant (16:2). In the ancient Near East, a childless wife giving a servant to her husband was a known practice. But it was a human way of fulfilling God's promise rather than waiting for him, and it brought jealousy and hurt."
+        "zh": "这符合当时近东的习俗（凭记忆，需核对：古代婚约文书中有不育的妻子提供使女的条款），但经文没有称赞它。结果是嫉妒、苦待与家庭破裂。叙事暗示这是人试图用自己的方法实现神的应许。夏甲作为使女，在这个安排中没有选择权，是被支配的一方。",
+        "en": "It matched ancient Near Eastern custom (from memory, to be checked: some marriage contracts provided for a barren wife to give a slave), but the text does not praise it. The result is jealousy, mistreatment and a broken household. The narrative suggests a human attempt to fulfill God's promise by one's own means. As a slave, Hagar had no choice and was the one controlled."
       },
       "relatedVerses": [
         1,
@@ -36,19 +36,76 @@
         3
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Background"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「耶和华的使者」是谁？",
-        "en": "Who is the angel of the LORD?"
+        "zh": "神为什么叫夏甲回到苦待她的人那里？",
+        "en": "Why did God tell Hagar to return to the one who mistreated her?"
       },
       "answer": {
-        "zh": "使者对夏甲说「我必使你的后裔极其繁多」（16:10），说话像是神自己，夏甲也称对她说话的是耶和华（16:13）。许多解经者认为这是神的特别显现，也有人认为是神的代表。经文本身没有说明，读者可以注意到使者与神的话语几乎合而为一。",
-        "en": "The angel says, 'I will greatly multiply your offspring' (16:10), speaking as God himself, and Hagar names the one who spoke to her as the LORD (16:13). Many interpreters see a special self-manifestation of God; others see a representative. The text does not explain, but the angel's words and God's are nearly identified."
+        "zh": "这是很难读的经文。在当时，一个怀孕的逃亡奴隶在旷野几乎无法存活，回去可能是保全性命的方式；同时神给了她应许和保护，并让她知道神看见她。这节经文不能被用来要求今天的受虐者回到虐待的环境中。若你正遭受虐待，请优先保护自己，联络当地的求助热线或庇护机构。",
+        "en": "This is hard to read. A pregnant runaway slave in the wilderness could hardly survive, so returning may have preserved her life; God also gave her a promise, protection, and the knowledge that he saw her. This verse cannot be used to send abuse victims back to abusive situations today. If you are experiencing abuse, prioritize your safety and contact a local helpline or shelter."
+      },
+      "relatedVerses": [
+        6,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「看顾人的神」有什么特别？",
+        "en": "What is special about 'the God who sees me'?"
+      },
+      "answer": {
+        "zh": "夏甲是圣经中第一位为神起名字的人，而她是一个外族的女奴。在家中被忽视、被苦待的她，在旷野中被神看见、被神听见（「以实玛利」意为「神听见」）。这显示神关心被边缘化的人。",
+        "en": "Hagar is the first person in the Bible to give God a name, and she is a foreign slave woman. Overlooked and mistreated at home, she is seen and heard by God in the wilderness ('Ishmael' means 'God hears'). God cares for the marginalized."
+      },
+      "relatedVerses": [
+        11,
+        13
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "12 节「他为人必像野驴」是贬义吗？",
+        "en": "Is 'he will be a wild donkey of a man' (v. 12) an insult?"
+      },
+      "answer": {
+        "zh": "野驴在旷野中自由、强悍、不受驯服，这句话描写以实玛利独立不羁的生活方式，未必是贬义。它不应被用来对任何今天的民族（包括常被视为以实玛利后裔的阿拉伯人）做出负面定论。",
+        "en": "The wild donkey is free, tough and untamed; the phrase describes Ishmael's independent life and is not necessarily negative. It should never be used to stereotype any modern people, including Arabs often seen as Ishmael's descendants."
+      },
+      "relatedVerses": [
+        12
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「耶和华的使者」是谁？",
+        "en": "Who is 'the angel of the LORD'?"
+      },
+      "answer": {
+        "zh": "在这段中，使者说「我必使你的后裔极其繁多」，夏甲又称他为耶和华，显示这位使者与神本身密切相关。有人认为是神的显现，基督教传统中也有人认为是基督在道成肉身前的显现；也有人认为是代表神说话的天使。",
+        "en": "Here the angel says, 'I will multiply your offspring', and Hagar calls him the LORD, so the angel is closely identified with God. Some see a theophany; some Christian traditions see a pre-incarnate appearance of Christ; others see an angel speaking for God."
       },
       "relatedVerses": [
         7,
@@ -56,34 +113,70 @@
         13
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "神为什么叫夏甲回去？",
-        "en": "Why does God tell Hagar to return?"
-      },
-      "answer": {
-        "zh": "使者吩咐她回去，服在主母手下（16:9），同时赐下应许。夏甲在逃亡中是一个孤立无助的外邦使女，神却看见她、听见她的苦情。这说明神关心被忽视的人，也在艰难的处境中供应。这段经文也不为撒莱苦待夏甲辩护，两人的行为都有问题。",
-        "en": "The angel tells her to return and submit (16:9) and gives a promise. Hagar is an isolated foreign servant on the run, yet God sees and hears her affliction. He cares for the overlooked and provides in hard circumstances. The text does not excuse Sarai's mistreatment; both parties act wrongly."
-      },
-      "relatedVerses": [
-        6,
-        9,
-        11
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     }
   ],
   "keyHighlights": [
     {
       "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "自己想办法",
+        "en": "Taking Matters into Their Own Hands"
+      },
+      "note": {
+        "zh": "在等待中，人试图用自己的方法实现神的应许，结果带来伤害。",
+        "en": "In waiting, people try to fulfill God's promise their own way, causing harm."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6
+      ],
+      "title": {
+        "zh": "苦待与逃走",
+        "en": "Mistreatment and Flight"
+      },
+      "note": {
+        "zh": "撒莱苦待夏甲，亚伯兰却袖手旁观，弱势的人受了最大的伤害。",
+        "en": "Sarai mistreats Hagar while Abram stands aside; the vulnerable suffer most."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        11
+      ],
+      "title": {
+        "zh": "神听见了",
+        "en": "God Has Heard"
+      },
+      "note": {
+        "zh": "神在旷野中寻找夏甲，听见她的苦情。",
+        "en": "God seeks Hagar in the wilderness and hears her misery."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
       "verses": [
         13
       ],
@@ -92,53 +185,59 @@
         "en": "The God Who Sees"
       },
       "note": {
-        "zh": "圣经中第一个由人为神起的名字。",
-        "en": "The first name for God given by a human in the Bible."
+        "zh": "一个被忽视的外族女奴，成为第一个为神起名的人。",
+        "en": "An overlooked foreign slave woman becomes the first to name God."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        11
-      ],
-      "title": {
-        "zh": "以实玛利：神听见",
-        "en": "Ishmael: God Hears"
-      },
-      "note": {
-        "zh": "名字记念神听见了她的苦情。",
-        "en": "The name commemorates that God heard her affliction."
-      },
-      "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 12,
-      "word": "野驴",
+      "verse": 1,
+      "word": "使女",
       "note": {
-        "zh": "形容以实玛利独立、不受约束的性格，也预示他与周围人的关系。",
-        "en": "Describes Ishmael's independent, unrestrained character and foreshadows his relations with others."
+        "zh": "家中的女奴，在法律上属于主母。",
+        "en": "A household slave legally belonging to her mistress."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "书珥",
+      "note": {
+        "zh": "在埃及与迦南之间的旷野，夏甲可能想回埃及。",
+        "en": "A wilderness between Egypt and Canaan; Hagar may have been heading home."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "以实玛利",
+      "note": {
+        "zh": "意为「神听见」。",
+        "en": "Means 'God hears'."
       }
     },
     {
       "verse": 14,
-      "word": "庇耳拉海莱",
+      "word": "庇耳·拉海·莱",
       "note": {
-        "zh": "意思是「看顾我的永生神之井」，纪念夏甲在此遇见神。",
-        "en": "Meaning roughly 'well of the Living One who sees me,' commemorating Hagar's encounter."
+        "zh": "意为「那看顾我之永活者的井」。",
+        "en": "Means 'well of the Living One who sees me'."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "八十六岁",
+      "note": {
+        "zh": "距离蒙召已有十一年，显示等待的漫长。",
+        "en": "Eleven years after the call, showing the long wait."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "等候神常常比自己想办法更难。同时，当你感到被忽略时，可以记得神是看见你的神。",
-    "en": "Waiting on God is often harder than devising our own solutions. And when you feel overlooked, remember that God sees you."
+    "zh": "神看见被忽视、被苦待的人。若你觉得没有人看见你的痛苦，夏甲的故事告诉我们：神看见，也听见。我们也可以成为别人生命中「看见」的人。若你或你认识的人正遭受性侵犯、家庭暴力或剥削，请优先确保安全，并联络当地的求助热线或可信任的人。",
+    "en": "God sees the overlooked and mistreated. If you feel no one sees your pain, Hagar's story says God sees and hears. We too can be people who 'see' others. If you or someone you know is facing sexual assault, domestic violence or exploitation, please prioritize safety and contact a local helpline or someone you trust."
   }
 }

@@ -2,36 +2,35 @@
   "bookId": "genesis",
   "chapter": 12,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 12 章：亚伯兰蒙召与下埃及",
-    "en": "Genesis 12: Abram's Call and Descent to Egypt"
+    "zh": "创世记 第 12 章：亚伯兰蒙召",
+    "en": "Genesis 12: The Call of Abram"
   },
   "subtitle": {
-    "zh": "神呼召亚伯兰离开本地，应许使他成为大国并使万族得福；他因饥荒下埃及，说谎称撒莱为妹妹。",
-    "en": "God calls Abram to leave his land, promising a great nation and blessing to all families; during a famine he goes to Egypt and calls Sarai his sister."
+    "zh": "我必叫你成为大国。我必赐福给你，叫你的名为大；你也要叫别人得福。",
+    "en": "I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing."
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶和华对亚伯兰说：「你要离开本地、本族、父家，往我所要指示你的地去。我必叫你成为大国，我必赐福给你，叫你的名为大，你也要成为福源。……地上的万族都要因你得福。」亚伯兰七十五岁，就照耶和华的吩咐去了，带着撒莱和侄儿罗得。到了迦南，耶和华向他显现，说要把这地赐给他的后裔，他就筑坛。后来那地遭遇饥荒，亚伯兰下埃及，怕埃及人因撒莱的美貌杀他，就让她说是他的妹妹。撒莱被带进法老的宫，耶和华降大灾给法老，法老把撒莱还给亚伯兰，打发他们离开。",
-    "en": "The LORD says to Abram, \"Leave your country, your kindred, and your father's household, and go to the land I will show you. I will make you into a great nation... and all the families of the earth will be blessed through you.\" At seventy-five Abram departs with Sarai and Lot. In Canaan the LORD appears and promises the land to his offspring, and Abram builds an altar. A famine drives him to Egypt, where, fearing the Egyptians will kill him for Sarai's beauty, he asks her to say she is his sister. Sarai is taken into Pharaoh's palace, the LORD afflicts Pharaoh with plagues, and Pharaoh returns Sarai and sends them away."
+    "zh": "耶和华呼召亚伯兰离开本地、本族、父家，往神所指示的地去，并应许使他成为大国，赐福给他，地上的万族都要因他得福（1–3）。七十五岁的亚伯兰就带着撒莱、罗得和一切所有的往迦南去（4–5）。他在示剑、伯特利筑坛，耶和华应许把这地赐给他的后裔（6–9）。后来遭遇饥荒，他下到埃及，因怕被杀，让撒莱说是他的妹子，撒莱被带进法老的宫（10–16）。耶和华降灾给法老，法老责备亚伯兰并送他们离开（17–20）。",
+    "en": "The LORD calls Abram to leave his land, kindred and father's house for the land God will show him, promising a great nation, blessing, and blessing for all families of the earth through him (1–3). At seventy-five Abram goes to Canaan with Sarai, Lot and all they own (4–5). He builds altars at Shechem and Bethel, and the LORD promises the land to his offspring (6–9). In a famine he goes to Egypt and, fearing for his life, has Sarai say she is his sister; she is taken into Pharaoh's house (10–16). The LORD strikes Pharaoh, who rebukes Abram and sends them away (17–20)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "神给亚伯兰的应许包括什么？",
-        "en": "What does God promise Abram?"
+        "zh": "「地上的万族都要因你得福」是什么意思？",
+        "en": "What does 'all the families of the earth will be blessed through you' mean?"
       },
       "answer": {
-        "zh": "12:2-3 的应许有几个方面：成为大国、蒙福、名为大，并且成为福源，地上的万族要因他得福。这个应许后来在圣经中不断回响，新约把它与福音联系在一起（加拉太书 3:8）。这里已经显示，神拣选一个人，目的是要祝福万国，回应创世记 11 章人的分散。",
-        "en": "Genesis 12:2-3 promises a great nation, blessing, a great name, and that he will be a blessing, with all the families of the earth blessed through him. The promise echoes through Scripture, and the New Testament links it to the gospel (Galatians 3:8). God's choosing of one man aims at blessing all nations, answering the scattering of Genesis 11."
+        "zh": "神拣选亚伯兰不是为了只照顾一家，而是借着他祝福全人类。这回应了第 3–11 章人类不断的失败。新约说这应许在基督里应验，外邦人也因信得福（加拉太书 3:8）。拣选的目的是服事和祝福，而不是特权或排他。",
+        "en": "God chose Abram not to favor one family alone but to bless all humanity through him, answering the failures of chapters 3–11. The New Testament sees this fulfilled in Christ, with Gentiles blessed by faith (Galatians 3:8). Election is for service and blessing, not privilege or exclusion."
       },
       "relatedVerses": [
-        1,
         2,
         3
       ],
@@ -43,34 +42,75 @@
     {
       "id": "q2",
       "question": {
-        "zh": "亚伯兰为什么要撒莱说是他的妹妹？",
-        "en": "Why does Abram ask Sarai to say she is his sister?"
+        "zh": "亚伯兰让撒莱说是妹子，这样做对吗？",
+        "en": "Was Abram right to have Sarai call herself his sister?"
       },
       "answer": {
-        "zh": "亚伯兰怕埃及人为了撒莱的美貌而杀他（12:11-13）。他的做法是出于恐惧，也让撒莱陷入危险，结果撒莱被带进法老的宫（12:15）。经文没有称赞这个做法，而是强调耶和华亲自介入，使法老遭受灾殃（12:17）。这显示神的应许不依赖亚伯兰的完美，神仍然保护他们。",
-        "en": "Abram fears the Egyptians will kill him for Sarai's beauty (12:11-13). His plan comes from fear and puts Sarai at risk; she is taken into Pharaoh's palace (12:15). The text does not praise it; it stresses that the LORD himself intervenes with plagues on Pharaoh (12:17). God's promise does not depend on Abram's perfection, and God protects them."
+        "zh": "不对。经文没有称赞他：亚伯兰出于恐惧，把妻子置于危险中，法老反倒来责备他（18–19 节）。撒莱在这件事中是弱势者和受害者，不应被责怪。圣经如实记录信心之父的软弱，也显示神保护了撒莱。",
+        "en": "No. The text does not praise him: out of fear Abram put his wife in danger, and Pharaoh rebukes him (vv. 18–19). Sarai is the vulnerable party and victim here, not to be blamed. Scripture records the father of faith's weakness honestly and shows God protecting Sarai."
       },
       "relatedVerses": [
         11,
         12,
         13,
-        15,
-        17
+        18,
+        19
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "亚伯兰为什么到处筑坛？",
-        "en": "Why does Abram build altars wherever he goes?"
+        "zh": "神为什么降灾给法老？他是被骗的。",
+        "en": "Why did God strike Pharaoh, who was deceived?"
       },
       "answer": {
-        "zh": "在示剑，耶和华向他显现并应许这地后，他筑坛（12:7）；在伯特利附近，他又筑坛求告耶和华的名（12:8）。这些坛表明他在陌生的地方公开敬拜，并以敬拜回应神的应许。与他后来在埃及的软弱相比，对照也很鲜明。",
-        "en": "At Shechem, after the LORD appears and promises the land, Abram builds an altar (12:7); near Bethel he builds another and calls on the LORD's name (12:8). The altars show open worship in a strange land and a response of worship to God's promise. The contrast with his weakness in Egypt is striking."
+        "zh": "这是读者常有的疑问。经文的重点是神保护撒莱和他的应许（撒莱是应许之子的母亲）。灾祸使真相显露，结束了撒莱的危险。经文没有说法老在道德上比亚伯兰更坏，事实上法老的反应显得更正直。",
+        "en": "A common question. The point is God protecting Sarai and his promise (she is to be the mother of the promised son). The plagues expose the truth and end Sarai's danger. The text does not portray Pharaoh as morally worse than Abram; Pharaoh in fact looks more upright."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "亚伯兰离开家乡有多难？",
+        "en": "How hard was it for Abram to leave home?"
+      },
+      "answer": {
+        "zh": "在古代，家族与土地是一个人的保障与身份。神要他离开「本地、本族、父家」，等于放下一切安全感，去一个尚未知道的地方。希伯来书 11:8 说他「出去的时候，还不知往哪里去」。",
+        "en": "In the ancient world, family and land were security and identity. Leaving 'land, kindred and father's house' meant surrendering all security for an unknown place. Hebrews 11:8 says he went 'without knowing where he was going'."
+      },
+      "relatedVerses": [
+        1,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "亚伯兰到处筑坛有什么意义？",
+        "en": "Why did Abram build altars along the way?"
+      },
+      "answer": {
+        "zh": "筑坛是敬拜和公开认信的表示，也像是在应许之地上立下记号，宣告这地属于赐应许的神。他「求告耶和华的名」，延续了第 4 章 26 节开始的敬拜线索。",
+        "en": "Building altars expressed worship and public confession, marking the promised land as belonging to the God who promised it. He 'called on the name of the LORD', continuing the thread begun in 4:26."
       },
       "relatedVerses": [
         7,
@@ -78,7 +118,7 @@
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -86,60 +126,123 @@
     {
       "id": "h1",
       "verses": [
-        3
+        1
       ],
       "title": {
-        "zh": "万族因你得福",
-        "en": "All Families Blessed Through You"
+        "zh": "你要离开",
+        "en": "Go"
       },
       "note": {
-        "zh": "亚伯拉罕之约的核心。",
-        "en": "The heart of the Abrahamic covenant."
+        "zh": "信心常从离开熟悉的安全开始。",
+        "en": "Faith often begins by leaving familiar security."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     },
     {
       "id": "h2",
       "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "万族因你得福",
+        "en": "Blessing for All Families"
+      },
+      "note": {
+        "zh": "神的计划从一个人开始，目标是全世界。",
+        "en": "God's plan begins with one man and aims at the whole world."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
         4
       ],
       "title": {
-        "zh": "亚伯兰就照耶和华的吩咐去了",
-        "en": "So Abram Went as the LORD Had Told Him"
+        "zh": "亚伯兰就去了",
+        "en": "So Abram Went"
       },
       "note": {
-        "zh": "信心的第一步是顺服（希伯来书 11:8）。",
-        "en": "The first step of faith is obedience (Hebrews 11:8)."
+        "zh": "七十五岁仍然出发，信心表现在行动上。",
+        "en": "Setting out at seventy-five, faith shows in action."
       },
       "badge": {
-        "zh": "转折点",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "出于恐惧的谎言",
+        "en": "A Lie Born of Fear"
+      },
+      "note": {
+        "zh": "信心之父也会因害怕而犯错，并伤害身边的人。",
+        "en": "The father of faith fails out of fear and harms those close to him."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 1,
-      "word": "离开",
+      "word": "父家",
       "note": {
-        "zh": "动词表示彻底离开，亚伯兰要放下他所熟悉的一切。",
-        "en": "The verb means a complete departure; Abram must leave all that is familiar."
+        "zh": "古代社会的基本单位，提供身份与保护。",
+        "en": "The basic social unit in the ancient world, providing identity and protection."
       }
     },
     {
       "verse": 6,
       "word": "摩利橡树",
       "note": {
-        "zh": "示剑附近的圣地，迦南人敬拜之处，亚伯兰在此经历了神的显现。",
-        "en": "A sacred site near Shechem where Canaanites worshiped; Abram experiences God's appearing there."
+        "zh": "示剑附近的地标，可能是一处古老的圣地。",
+        "en": "A landmark near Shechem, possibly an ancient sacred site."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "伯特利",
+      "note": {
+        "zh": "意为「神的殿」，后来雅各也在此遇见神。",
+        "en": "Means 'house of God'; Jacob later meets God there."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "饥荒",
+      "note": {
+        "zh": "迦南依赖降雨，饥荒时人常往尼罗河滋润的埃及去。",
+        "en": "Canaan depended on rain; in famine people often went to Nile-watered Egypt."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "法老",
+      "note": {
+        "zh": "埃及君王的称号，不是人名。",
+        "en": "The title of Egypt's king, not a personal name."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "神的呼召常常要求我们先迈出一步，才知道前面的路。亚伯兰有信心也有软弱，神仍然信实。",
-    "en": "God's call often asks us to take a step before we see the road. Abram had both faith and weakness, and God remained faithful."
+    "zh": "信心不是没有恐惧，而是在恐惧中仍然信靠。亚伯兰也有因害怕而做错的时候，神仍没有放弃他。今天我们可以检视：是否有什么恐惧让我们把别人置于风险中？",
+    "en": "Faith is not the absence of fear but trusting within it. Abram also erred out of fear, and God did not abandon him. Today we can ask whether any fear leads us to put others at risk."
   }
 }

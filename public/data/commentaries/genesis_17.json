@@ -2,81 +2,120 @@
   "bookId": "genesis",
   "chapter": 17,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "创世记 第 17 章：割礼之约与改名",
+    "zh": "创世记 第 17 章：割礼之约与新名字",
     "en": "Genesis 17: The Covenant of Circumcision and New Names"
   },
   "subtitle": {
-    "zh": "神重申与亚伯拉罕立约，改名亚伯拉罕和撒拉，以割礼为记，并应许以撒要出生。",
-    "en": "God reaffirms the covenant, renames Abraham and Sarah, gives circumcision as the sign, and promises Isaac."
+    "zh": "我是全能的 神。你当在我面前作完全人",
+    "en": "I am God Almighty. Walk before Me and be blameless."
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "亚伯兰九十九岁时，耶和华向他显现，说：「我是全能的神，你当在我面前作完全人。」神要与他立约，使他成为多国之父，改名亚伯拉罕。神说这约是永远的约，也要把迦南全地赐给他的后裔。割礼是这约的记号，每个男子在生后第八日都要受割礼。神又给撒莱改名撒拉，应许她必生一个儿子。亚伯拉罕俯伏在地，心里笑了；他为以实玛利祈求，神说约要与以撒立，也必赐福以实玛利。当天亚伯拉罕就为自己、以实玛利和家中所有男子行了割礼。",
-    "en": "When Abram is ninety-nine, the LORD appears: 'I am God Almighty. Walk before me and be blameless.' God will make him father of many nations, renaming him Abraham, in an everlasting covenant and with the land of Canaan. Circumcision is the sign, for every male at eight days. God renames Sarai as Sarah and promises she will bear a son. Abraham falls facedown and laughs, and pleads for Ishmael; God says the covenant will be with Isaac but he will bless Ishmael too. That day Abraham circumcises himself, Ishmael, and every male in his household."
+    "zh": "亚伯兰九十九岁时，耶和华以「全能的神」向他显现，与他立约，使他作多国的父，并把他的名字改为亚伯拉罕（1–8）。神设立割礼作为立约的记号，家中所有男子都要受割礼（9–14）。神又把撒莱改名为撒拉，应许她要生儿子，作多国之母（15–16）。亚伯拉罕俯伏喜笑，心想百岁的人还能生孩子吗，并求神让以实玛利活在神面前（17–18）。神说撒拉要生以撒，约要与以撒坚立，也应许赐福以实玛利（19–22）。当日亚伯拉罕和家中男子都受了割礼（23–27）。",
+    "en": "At ninety-nine Abram meets the LORD as 'God Almighty', who covenants to make him father of many nations and renames him Abraham (1–8). God institutes circumcision as the covenant sign for all males of the household (9–14). Sarai is renamed Sarah and promised a son; she will be a mother of nations (15–16). Abraham falls down laughing, wondering whether a hundred-year-old can have a child, and asks that Ishmael might live before God (17–18). God says Sarah will bear Isaac, with whom the covenant will be established, and promises to bless Ishmael too (19–22). That day Abraham and all the males are circumcised (23–27)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
         "zh": "为什么要改名？",
-        "en": "Why the name changes?"
+        "en": "Why change their names?"
       },
       "answer": {
-        "zh": "亚伯兰意为「尊贵的父」，亚伯拉罕意为「多国之父」（17:5）。撒莱改名撒拉，意为「公主」（17:15）。改名宣告他们的新身份，与神的应许相连。每次叫这个名字，都在提醒他们神的应许，即使当时他们还没有孩子。",
-        "en": "Abram means roughly 'exalted father'; Abraham, 'father of many nations' (17:5). Sarai becomes Sarah, 'princess' (17:15). The new names announce a new identity tied to God's promise. Each use of the name reminds them of the promise even while they are childless."
+        "zh": "「亚伯兰」意为「尊贵的父」，「亚伯拉罕」与「多国之父」发音相近。改名表示神赐予新的身份和使命。撒莱和撒拉都意为「公主」，改名同样表示她在约中的地位：她不只是附属，而是「多国之母」。",
+        "en": "'Abram' means 'exalted father'; 'Abraham' sounds like 'father of many'. The new name marks a God-given identity and mission. Sarai and Sarah both mean 'princess'; her renaming likewise shows her place in the covenant: not an appendage but 'mother of nations'."
       },
       "relatedVerses": [
         5,
-        15
+        15,
+        16
       ],
       "tag": {
-        "zh": "字词解释",
-        "en": "Word Study"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "割礼是什么？为什么重要？",
-        "en": "What is circumcision and why does it matter?"
+        "zh": "割礼有什么意义？今天的基督徒需要吗？",
+        "en": "What does circumcision mean, and do Christians need it?"
       },
       "answer": {
-        "zh": "割礼是约的记号（17:11），每个男子在出生第八天受割礼，包括家中生的和买来的仆人（17:12-13）。它表明他们属于神的约民。不受割礼的男子「必从民中剪除」（17:14）。新约强调真正重要的是内心的割礼与信（罗马书 4:11-12，2:29）。",
-        "en": "Circumcision is the sign of the covenant (17:11), for every male at eight days, including servants born in the household or bought (17:12-13). It marks them as belonging to God's covenant people; an uncircumcised male is 'cut off' (17:14). The New Testament stresses circumcision of the heart and faith (Romans 4:11-12; 2:29)."
+        "zh": "割礼是神与亚伯拉罕后裔立约的身体记号，表示归属于神。新约中，使徒在耶路撒冷会议上决定外邦信徒不必受割礼（使徒行传 15 章），保罗强调「心里的割礼」（罗马书 2:29）。今天犹太人仍守割礼，基督徒一般不把它当作信仰要求。",
+        "en": "Circumcision was the bodily sign of God's covenant with Abraham's descendants, marking belonging to God. In the New Testament the Jerusalem council decided Gentile believers need not be circumcised (Acts 15), and Paul stresses circumcision 'of the heart' (Romans 2:29). Jews still practice it; Christians generally do not treat it as a requirement."
       },
       "relatedVerses": [
         10,
         11,
         12,
-        14
+        13
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "亚伯拉罕为什么笑？",
-        "en": "Why does Abraham laugh?"
+        "zh": "「全能的神」是什么意思？",
+        "en": "What does 'God Almighty' mean?"
       },
       "answer": {
-        "zh": "亚伯拉罕听到一百岁的人要得儿子，撒拉九十岁还要生育，就俯伏而笑（17:17）。这笑可能包含惊讶与难以置信，经文没有指责他。神仍然应许，并说儿子要起名以撒，意为「他笑」（17:19）。",
-        "en": "Hearing that a hundred-year-old man will father a son by a ninety-year-old woman, Abraham falls facedown and laughs (17:17). The laughter may mix astonishment and disbelief; the text does not rebuke him. God still promises and names the son Isaac, 'he laughs' (17:19)."
+        "zh": "希伯来文 El Shaddai，通常译为「全能的神」，确切词源有争议（有人联系到「山」，也有人联系到「足够」）。在亚伯拉罕和撒拉年老无子的处境中，这个名字特别有意义：没有神做不到的事。",
+        "en": "Hebrew El Shaddai, usually rendered 'God Almighty'; its etymology is debated (some link it to 'mountain', others to 'sufficient'). Amid Abraham and Sarah's old age and childlessness, the name is especially fitting: nothing is impossible for God."
+      },
+      "relatedVerses": [
+        1
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "亚伯拉罕喜笑是不信吗？",
+        "en": "Was Abraham's laughter unbelief?"
+      },
+      "answer": {
+        "zh": "他「俯伏在地喜笑」，既有敬畏也有难以置信。神没有责备他，而是给孩子起名「以撒」，意为「他笑」。笑声后来成为喜乐的记号（21:6）。",
+        "en": "He fell on his face and laughed, mixing reverence and disbelief. God does not rebuke him but names the child Isaac, 'he laughs'. Laughter later becomes a sign of joy (21:6)."
       },
       "relatedVerses": [
         17,
         19
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "以实玛利被排除在约之外吗？",
+        "en": "Is Ishmael excluded from the covenant?"
+      },
+      "answer": {
+        "zh": "神说约要与以撒坚立，但也应许赐福以实玛利，使他成为大国，生十二个族长（20 节）。他也受了割礼。圣经并没有把以实玛利写成被弃绝的人，这不能被用来贬低任何被视为他后裔的民族。",
+        "en": "God establishes the covenant with Isaac but also promises to bless Ishmael, make him a great nation and father of twelve princes (v. 20). He too is circumcised. Scripture does not portray Ishmael as rejected, and this must not be used to demean any people seen as his descendants."
+      },
+      "relatedVerses": [
+        18,
+        20,
+        25
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -87,34 +126,71 @@
         1
       ],
       "title": {
-        "zh": "我是全能的神",
-        "en": "I Am God Almighty"
+        "zh": "全能的神",
+        "en": "God Almighty"
       },
       "note": {
-        "zh": "神先宣告自己的身份，再提出要求。",
-        "en": "God declares who he is before making his demand."
+        "zh": "在人看为不可能的时候，神以「全能者」的身份显现。",
+        "en": "When it seems impossible, God appears as the Almighty."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h2",
       "verses": [
-        7
+        5
       ],
       "title": {
-        "zh": "永远的约",
-        "en": "An Everlasting Covenant"
+        "zh": "新的名字",
+        "en": "A New Name"
       },
       "note": {
-        "zh": "神要作亚伯拉罕和他后裔的神。",
-        "en": "God will be God to Abraham and his descendants."
+        "zh": "神赐予新的身份，也赐予新的使命。",
+        "en": "God gives a new identity and a new mission."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        15,
+        16
+      ],
+      "title": {
+        "zh": "撒拉也在约中",
+        "en": "Sarah in the Covenant"
+      },
+      "note": {
+        "zh": "撒拉不是附属，而是应许中的「多国之母」。",
+        "en": "Sarah is no appendage but the promised mother of nations."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20
+      ],
+      "title": {
+        "zh": "也赐福以实玛利",
+        "en": "Blessing for Ishmael Too"
+      },
+      "note": {
+        "zh": "神对以实玛利也有应许，他的关怀超出约的界线。",
+        "en": "God has promises for Ishmael too; his care reaches beyond the covenant line."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
@@ -123,21 +199,45 @@
       "verse": 1,
       "word": "完全人",
       "note": {
-        "zh": "意思是全心全意、无亏的人，不是说毫无过失。",
-        "en": "Means wholehearted and blameless, not faultless."
+        "zh": "指全心全意、正直，不是毫无过错。",
+        "en": "Wholehearted and upright, not flawless."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "亚伯拉罕",
+      "note": {
+        "zh": "与「多国之父」发音相近。",
+        "en": "Sounds like 'father of many nations'."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "割礼",
+      "note": {
+        "zh": "立约的身体记号，表示归属于神。",
+        "en": "The bodily sign of the covenant, marking belonging to God."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "撒拉",
+      "note": {
+        "zh": "意为「公主」。",
+        "en": "Means 'princess'."
       }
     },
     {
       "verse": 19,
       "word": "以撒",
       "note": {
-        "zh": "意为「他笑」，与亚伯拉罕和撒拉的笑相关（见 18:12）。",
-        "en": "Means 'he laughs,' tied to Abraham's and Sarah's laughter (see 18:12)."
+        "zh": "意为「他笑」。",
+        "en": "Means 'he laughs'."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "神的约建立在祂的信实上。你可以带着自己的疑惑和软弱来，仍然仰望祂的应许。",
-    "en": "God's covenant rests on his faithfulness. You can come with your doubts and weakness and still look to his promise."
+    "zh": "神给亚伯拉罕和撒拉新的名字，也给他们新的盼望。当我们觉得某些事「已经太晚了」，全能的神仍能做新事。今天可以把一件我们认为不可能的事带到神面前，同时继续忠心地行在他面前。",
+    "en": "God gave Abraham and Sarah new names and new hope. When something seems 'too late', the Almighty can still do new things. Today we can bring something we consider impossible before God while walking faithfully before him."
   }
 }
