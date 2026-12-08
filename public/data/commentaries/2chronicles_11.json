@@ -1,0 +1,256 @@
+{
+  "bookId": "2chronicles",
+  "chapter": 11,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志下 第 11 章：罗波安的防备与利未人南来",
+    "en": "2 Chronicles 11: Rehoboam's Defenses and the Levites' Move South"
+  },
+  "subtitle": {
+    "zh": "耶和华如此说：你们不可上去与你们的弟兄争战，各归各家去吧！因为这事出于我。",
+    "en": "‘You are not to go up and fight against your brothers. Each of you must return home, for this is My doing.’"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "罗波安招聚十八万战士要与以色列争战（1），神人示玛雅传神的话：不可上去与弟兄争战，因这事出于神，众人就听从归回（2–4）。罗波安在犹大地修筑十五座坚固城，预备粮食、盾牌和枪（5–12）。以色列全地的祭司和利未人因耶罗波安拒绝他们、立自己的祭司拜邱坛和牛犊，都撇下郊野来归罗波安（13–15），许多寻求耶和华的人也随从他们（16）。这样犹大国强盛了三年（17）。18–23 节记罗波安的妻妾儿女，他偏爱玛迦，立她的儿子亚比雅作太子。",
+    "en": "Rehoboam musters 180,000 soldiers to fight Israel (1), but the man of God Shemaiah brings the LORD's word: do not fight your brothers, for this is from me, and they obey (2–4). Rehoboam fortifies fifteen cities in Judah, stocking food, shields and spears (5–12). Priests and Levites from all Israel leave their lands for Judah because Jeroboam rejected them and appointed his own priests for the high places and calves (13–15), and many who set their hearts to seek the LORD follow (16). So Judah is strong for three years (17). Verses 18–23 record Rehoboam's wives and children; he loves Maacah and makes her son Abijah crown prince."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么神不许罗波安出兵？",
+        "en": "Why does God forbid Rehoboam to fight?"
+      },
+      "answer": {
+        "zh": "4 节说「你们不可上去与你们的弟兄争战……因为这事出于我」。分裂是照着先前对耶罗波安的预言（王下 10:15 呼应王上 11 章，凭记忆，需核对）发生的，并不是单纯的政治事故。同时，经文称对方为「弟兄」：即使国分了，他们仍是同一个民族。众人听从神的话归回，这是罗波安早期还听从的一面。",
+        "en": "Verse 4 says do not go up to fight your brothers, for this is my doing. The split came as earlier foretold to Jeroboam (cf. 1 Kings 11; from memory; to be checked) and was no mere political accident. The text calls the other side 'brothers': though divided, they remain one people. The people obey God's word, showing a side of early Rehoboam that still listened."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "利未人为什么迁往犹大？",
+        "en": "Why do the Levites move to Judah?"
+      },
+      "answer": {
+        "zh": "13–15 节说因为耶罗波安和他的儿子拒绝他们不作耶和华的祭司，另立邱坛、鬼魔（原文 se'irim，「山羊」）和牛犊的祭司。利未人撇下郊野和产业，来到犹大，这是一次付出代价的选择。16 节说以色列各支派中立定心意寻求神的人也随他们去耶路撒冷献祭。这说明在北国，仍有人不愿放弃对耶和华的敬拜。",
+        "en": "Verses 13–15 say Jeroboam and his sons rejected them as LORD's priests, appointing his own priests for the high places, goat-demons (Hebrew se'irim) and calves. The Levites leave their pasturelands and property for Judah, a costly choice. Verse 16 says people from all the tribes who set their hearts to seek the LORD followed them to Jerusalem to sacrifice. In the north some refused to give up worship of the LORD."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "罗波安的城防说明什么？",
+        "en": "What do Rehoboam's fortifications show?"
+      },
+      "answer": {
+        "zh": "5–12 节列出十五座城，多在犹大南部和西部，布满了粮食、盾牌与枪。这是为埃及或北国的威胁作准备（参下一章示撒入侵）。历代志常用建造与防备来表示神所赐的平安（参 14:6–7）。同时，这样的防御也预告：仅靠城墙，罗波安仍会失败。",
+        "en": "Verses 5–12 list fifteen cities, mostly in southern and western Judah, stocked with food, shields and spears, preparation against Egypt or the north (cf. Shishak's invasion next chapter). Chronicles often reads building and defense as signs of God-given rest (cf. 14:6–7). Yet it also foreshadows that city walls alone will not save Rehoboam."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么只强盛了三年？",
+        "en": "Why only three years of strength?"
+      },
+      "answer": {
+        "zh": "17 节说犹大国强盛了三年，因为他们三年遵行大卫和所罗门的道。这里隐含的是：强盛与顺服相连，而这个时期不长。下一章马上告诉我们：罗波安强盛之后就离弃了耶和华的律法（12:1）。这是历代志反复出现的模式：安稳之后的松懈。",
+        "en": "Verse 17 says Judah was strong three years because they walked in the way of David and Solomon. The implication is that strength follows obedience and this period was short. The next chapter immediately says that once established, Rehoboam forsook the law (12:1), a recurring Chronicles pattern: laxity after security."
+      },
+      "relatedVerses": [
+        17
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "玛迦与亚比雅的安排说明什么？",
+        "en": "What does the arrangement of Maacah and Abijah show?"
+      },
+      "answer": {
+        "zh": "18–22 节记罗波安娶多个妻子，却偏爱押沙龙的女儿玛迦，立她的儿子亚比雅为太子。这使王位的继承由爱而非长幼决定，也使玛迦在后来的朝代有很大的影响（参 15:16，亚撒后来废了她太后的位）。经文没有评论，但读者可以与申命记 21:15–17 对长子名分的原则对照（凭记忆，需核对）。",
+        "en": "Verses 18–22 show Rehoboam taking many wives but favoring Maacah, Absalom's daughter, and making her son Abijah crown prince. Succession is decided by affection rather than birth order, and Maacah gains great influence later (cf. 15:16, where Asa removes her as queen mother). The text does not comment, but readers may compare Deuteronomy 21:15–17's principle on the firstborn (from memory; to be checked)."
+      },
+      "relatedVerses": [
+        18,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "不要与弟兄争战",
+        "en": "Do Not Fight Your Brothers"
+      },
+      "note": {
+        "zh": "出于神的分裂。",
+        "en": "A division from God."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "利未人南来",
+        "en": "The Levites Move South"
+      },
+      "note": {
+        "zh": "为信仰付出代价。",
+        "en": "Paying a price for faith."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "修筑城邑",
+        "en": "Fortified Cities"
+      },
+      "note": {
+        "zh": "防备与平安。",
+        "en": "Defense and rest."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "强盛三年",
+        "en": "Strong for Three Years"
+      },
+      "note": {
+        "zh": "顺服时短暂的稳固。",
+        "en": "A brief stability in obedience."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "神人",
+      "note": {
+        "zh": "指先知示玛雅。",
+        "en": "The prophet Shemaiah."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "各归各家",
+      "note": {
+        "zh": "没有出兵。",
+        "en": "No war is waged."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "鬼魔",
+      "note": {
+        "zh": "原文 se'irim，「山羊」。",
+        "en": "Hebrew se'irim, 'goats'."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "立定心意",
+      "note": {
+        "zh": "原文 natan levav。",
+        "en": "Hebrew natan levav."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "十八个妻",
+      "note": {
+        "zh": "罗波安的妻妾众多。",
+        "en": "Rehoboam's many wives and concubines."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "分裂常是不可逆的结果，但每一次选择仍可以更近或更远离神。付出代价而寻求神的人，常常是我们最可信的同伴。",
+    "en": "Division is often irreversible, yet each choice still brings us nearer or farther from God. Those who pay a price to seek him are often our most trustworthy companions."
+  }
+}

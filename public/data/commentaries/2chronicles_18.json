@@ -1,0 +1,259 @@
+{
+  "bookId": "2chronicles",
+  "chapter": 18,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "历代志下 第 18 章：亚哈与米该雅",
+    "en": "2 Chronicles 18: Ahab and Micaiah"
+  },
+  "subtitle": {
+    "zh": "米该雅说：「我指着永生的耶和华起誓，我的神说什么，我就说什么。」",
+    "en": "But Micaiah said, \"As surely as the LORD lives, I will speak whatever my God tells me.\""
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "约沙法财富尊荣，却与亚哈结亲（1）。亚哈邀他攻打基列的拉末，约沙法答应，但要先求问耶和华（2–4）。亚哈招来四百个先知，众口一词说可以上去（5）。约沙法问有没有耶和华的先知，亚哈说有米该雅，但我恨他，因他对我从不说吉言（6–7）。使者劝米该雅说好话，他说：我的神说什么，我就说什么（12–13）。起初他讥讽地说可以上去，亚哈要他以耶和华的名说实话，他就说：我看见以色列人散在山上，如同没有牧人的羊（14–16）。他又述异象：耶和华坐在宝座上，有一个灵出来，要在亚哈众先知口中作谎言的灵，引诱亚哈（18–22）。西底家打米该雅的脸，亚哈下令把米该雅囚禁（23–27）。亚哈改装出战，约沙法穿王袍，被敌人围住呼求，神帮助了他（28–32）。有人随便开弓，射中亚哈的甲缝，他到晚上死了（33–34）。",
+    "en": "Though rich and honored, Jehoshaphat allies himself with Ahab by marriage (1). Ahab invites him to attack Ramoth-gilead; Jehoshaphat agrees but asks first for the LORD's word (2–4). Ahab gathers four hundred prophets, who say with one voice to go up (5). Jehoshaphat asks for a prophet of the LORD; Ahab says there is Micaiah but I hate him, for he never prophesies good (6–7). The messenger urges Micaiah to speak favorably; he says he will speak only what his God says (12–13). At first he mockingly says go up, but when Ahab demands the truth in the LORD's name he says he sees Israel scattered on the hills like sheep without a shepherd (14–16). He describes a vision: the LORD on his throne and a spirit coming forward to be a lying spirit in the mouths of Ahab's prophets, to entice him (18–22). Zedekiah strikes Micaiah on the cheek and Ahab orders him imprisoned (23–27). Ahab goes disguised; Jehoshaphat in his royal robes is surrounded and cries out, and God helps him (28–32). A man draws his bow at random and strikes Ahab between the plates of his armor; he dies at evening (33–34)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约沙法为什么与亚哈结亲？",
+        "en": "Why does Jehoshaphat ally with Ahab?"
+      },
+      "answer": {
+        "zh": "1 节只说约沙法财富尊荣，却与亚哈结亲。这指的是他的儿子与亚哈家女儿的联姻（21:6，凭记忆，需核对）。这在政治上可能是为了与北国联合，但在属灵上，下一章先见耶户直接问：「你岂可帮助恶人、爱那恨恶耶和华的人吗？」（19:2）。历代志用这一章显示：好王也会因为错误的联盟而陷入危险。",
+        "en": "Verse 1 says only that, rich and honored, Jehoshaphat allied himself with Ahab by marriage, apparently his son's marriage to Ahab's family (21:6; from memory; to be checked). Politically it may have aimed at uniting with the north, but spiritually the seer Jehu will ask in the next chapter whether he should help the wicked and love those who hate the LORD (19:2). Chronicles uses the chapter to show that a good king can be endangered by a wrong alliance."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么四百个先知都说错了？",
+        "en": "Why were four hundred prophets wrong?"
+      },
+      "answer": {
+        "zh": "5–11 节四百先知众口一词说「可以上去」，西底家还造铁角说要抵触亚兰人。他们说的是王想听的话。约沙法本能地觉得不对，就问「这里不是还有耶和华的先知吗？」（6）。这一幕说明：数量与一致并不等于真实，真先知常是少数，且不讨好听众。",
+        "en": "In verses 5–11 four hundred prophets say with one voice to go up, and Zedekiah even makes iron horns to gore the Arameans. They say what the king wants to hear. Jehoshaphat senses something wrong and asks whether there is no prophet of the LORD here (v. 6). The scene shows that numbers and unanimity are not truth, and a true prophet is often a lone voice who does not please the audience."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「谎言的灵」怎么理解？",
+        "en": "How to understand the 'lying spirit'?"
+      },
+      "answer": {
+        "zh": "18–22 节米该雅描述天庭异象：神问谁去引诱亚哈，有一个灵愿意去，要作谎言的灵。这是一段难读的经文，学者有不同理解：有人认为是一幅比喻性的图像，表明神容许亚哈走向自己的选择；有人强调神的主权；也有人强调神并不是谎言的源头。无论哪种读法，米该雅已经把真话说出来，亚哈本可以悔改，却选择囚禁他。亚哈的责任没有被取消。（与列王纪上 22 章相同，凭记忆，需核对）",
+        "en": "In verses 18–22 Micaiah describes a heavenly vision where God asks who will entice Ahab and a spirit volunteers to be a lying spirit. It is a difficult passage with different readings: a figurative picture of God allowing Ahab to follow his own choice; an emphasis on divine sovereignty; or an emphasis that God is not the source of falsehood. In any reading Micaiah has told the truth and Ahab could have repented but imprisoned him instead; Ahab's responsibility is not removed. (Parallel to 1 Kings 22; from memory; to be checked.)"
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "米该雅为何一开始说「上去」？",
+        "en": "Why does Micaiah first say 'go up'?"
+      },
+      "answer": {
+        "zh": "14 节他说「你们上去得胜吧」，但亚哈立刻要他奉耶和华的名说实话（15 节），说明语气明显是讽刺，亚哈也听出来了。这是先知用反话表达这些话不值得认真对待。米该雅的勇气在于：他明知后果，仍说出实话。",
+        "en": "In verse 14 he says go up and succeed, but Ahab immediately demands he speak only the truth in the LORD's name (v. 15), showing the tone was clearly sarcastic and Ahab recognized it. The prophet uses irony to show such words deserve no serious weight. Micaiah's courage is that, knowing the cost, he still speaks the truth."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "亚哈之死说明什么？",
+        "en": "What does Ahab's death show?"
+      },
+      "answer": {
+        "zh": "28–34 节亚哈改装，以为可以避开预言，约沙法却穿着王袍。敌人几乎杀了约沙法，但神帮助他，使他们离开。一个人「随便开弓」射中亚哈甲缝，他死了。历代志强调：人的计谋不能躲开神的话。同时约沙法的被救是怜悯，不是对他选择的肯定。",
+        "en": "In verses 28–34 Ahab disguises himself thinking to avoid the prophecy while Jehoshaphat wears royal robes. The enemy nearly kills Jehoshaphat but God helps and they turn away. A man 'at random' draws his bow and strikes Ahab in the armor joint; he dies. Chronicles stresses that human scheming cannot evade God's word, while Jehoshaphat's rescue is mercy, not approval of his choice."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "与亚哈结亲",
+        "en": "Allied with Ahab"
+      },
+      "note": {
+        "zh": "好王的危险同盟。",
+        "en": "A good king's risky alliance."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "四百先知与一位先知",
+        "en": "Four Hundred Prophets and One"
+      },
+      "note": {
+        "zh": "真话常不讨好。",
+        "en": "Truth is often unwelcome."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "我的神说什么，我就说什么",
+        "en": "I Will Say What My God Says"
+      },
+      "note": {
+        "zh": "先知的忠心。",
+        "en": "The prophet's faithfulness."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        33,
+        34
+      ],
+      "title": {
+        "zh": "随便开弓",
+        "en": "A Bow Drawn at Random"
+      },
+      "note": {
+        "zh": "神的话必应验。",
+        "en": "God's word is fulfilled."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "基列的拉末",
+      "note": {
+        "zh": "约旦河东的城，常被争夺。",
+        "en": "A contested city east of the Jordan."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "铁角",
+      "note": {
+        "zh": "西底家的象征性行动。",
+        "en": "Zedekiah's symbolic act."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "我的神说什么",
+      "note": {
+        "zh": "先知只说神所说的。",
+        "en": "A prophet speaks only what God says."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "谎言的灵",
+      "note": {
+        "zh": "原文 ruach sheqer。",
+        "en": "Hebrew ruach sheqer."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "随便",
+      "note": {
+        "zh": "原文 le-tummo，「在他的纯真中」。",
+        "en": "Hebrew le-tummo, 'in his innocence'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "多数人说的话不一定是真话。愿意听让自己不舒服的话，是智慧的开始。",
+    "en": "What the majority says is not necessarily true. A willingness to hear what makes us uncomfortable is the beginning of wisdom."
+  }
+}
