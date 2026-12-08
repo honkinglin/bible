@@ -1,0 +1,254 @@
+{
+  "bookId": "hosea",
+  "chapter": 7,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "何西阿书 第 7 章：如半生不熟的饼",
+    "en": "Hosea 7: A Half-Baked Cake"
+  },
+  "subtitle": {
+    "zh": "以法莲好像鸽子愚蠢无知",
+    "en": "Ephraim has become like a silly, senseless dove"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "神想医治以色列，却发现他们的罪恶更显露：虚谎、盗贼、强盗（1）。他们不想神记念他们的恶（2）。他们的行恶使君王、首领欢喜（3），都像烤饼的火炉烧得炽热，在君王的宴乐日因酒成病，君王相继仆倒，无人求告神（4–7）。以法莲与列邦搀杂，是没有翻过的饼（8），外邦人吞吃他的劳力他却不知（9）。他们不归向神，如鸽子愚蠢无知，求告埃及、投奔亚述（10–11）。神要撒网，他们向我说谎，在床上呼号，如翻背的弓（12–16）。",
+    "en": "When God would heal Israel, Ephraim's guilt and Samaria's crimes are exposed: falsehood, thieves and raiding bands (1). They do not realize he remembers all their evil (2). Their wickedness pleases the king and princes (3); like an oven heated by the baker, on the king's festival day princes are inflamed with wine, kings fall one after another, and none calls on God (4–7). Ephraim mixes with nations, a cake not turned (8), strangers consume his strength and he does not know it (9). Despite all, they do not return; like a silly dove they call to Egypt and go to Assyria (10–11). God will spread his net; they lie to him, wail on their beds and are like a treacherous bow (12–16)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「没有翻过的饼」是什么意思？",
+        "en": "What is 'a cake not turned'?"
+      },
+      "answer": {
+        "zh": "8 节的比喻：饼一面烤焦、一面还生，意思是以法莲半途而废、性格不均，既不完全是神的子民，也不真正是外邦人。这是对在两头摇摆的人的画像。",
+        "en": "A cake burnt on one side and raw on the other: Ephraim is half-done and lopsided, neither fully God's people nor truly like the nations. It pictures wavering between two loyalties."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "火炉的比喻是什么？",
+        "en": "What is the oven imagery?"
+      },
+      "answer": {
+        "zh": "4–7 节的炉子描写阴谋的热情：整夜暗中酝酿，早晨爆发。这指几位以色列王被篡位谋杀的事件（凭记忆，需核对）。先知说这样的人没有一个求告神。",
+        "en": "The oven in verses 4–7 pictures the heat of conspiracy simmering all night and flaring at dawn. It refers to several Israelite kings murdered by usurpers (from memory; to be checked). The prophet says none of them called on God."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "11 节为什么说以法莲像鸽子？",
+        "en": "Why is Ephraim like a dove in v. 11?"
+      },
+      "answer": {
+        "zh": "鸽子「愚蠢无知」，在埃及与亚述两强之间飞来飞去，没有定向。这是对当时北国外交摇摆的讽刺。这不是对鸽子或任何人的贬低，而是对放弃信靠而倚靠强权的批评。",
+        "en": "The dove is 'silly, senseless', flitting between Egypt and Assyria without direction, satirizing the northern kingdom's diplomatic wavering. It criticizes dropping trust for reliance on power, not any bird or person."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "14 节「在床上呼号」是什么意思？",
+        "en": "What is 'wailing on their beds' in v. 14?"
+      },
+      "answer": {
+        "zh": "他们求的是五谷新酒，而不是神自己。这种祷告被形容为「不诚心」。读者不应据此否定人在苦难中为身体、生计的呼求，经文批评的是只为福分而不要神的态度。",
+        "en": "They plead for grain and wine, not for God himself, and it is called not heartfelt. It should not negate people's cries for body and livelihood in hardship; it criticizes wanting blessings without God."
+      },
+      "relatedVerses": [
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "16 节「翻背的弓」是什么意思？",
+        "en": "What is the 'treacherous bow' in v. 16?"
+      },
+      "answer": {
+        "zh": "弓若不可靠，箭会射偏。比喻以色列表面归向，却不归向至上者，不可靠。这与 6:4 的「晨雾」同类。",
+        "en": "A faulty bow sends arrows astray: Israel appears to turn back but not to the Most High, unreliable, like the 'morning mist' of 6:4."
+      },
+      "relatedVerses": [
+        16
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "罪恶的显露",
+        "en": "Sin Exposed"
+      },
+      "note": {
+        "zh": "神想医治，罪恶却显露。",
+        "en": "As God would heal, their sins come to light."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "炽热的炉子",
+        "en": "The Hot Oven"
+      },
+      "note": {
+        "zh": "阴谋与宴乐，君王接连倒下，无人求告神。",
+        "en": "Plots and feasts; kings fall and none calls on God."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "半生的饼与鸽子",
+        "en": "Half-Baked and Dove-Like"
+      },
+      "note": {
+        "zh": "与列邦搀杂，在埃及与亚述之间摇摆。",
+        "en": "Mixed with nations, wavering between Egypt and Assyria."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "口说与心离",
+        "en": "Words Without Heart"
+      },
+      "note": {
+        "zh": "神要救赎，他们说谎，不诚心。",
+        "en": "God would redeem; they lie and are not sincere."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "医治",
+      "note": {
+        "zh": "神的心意是医治，不只是审判。",
+        "en": "God's desire is to heal, not only judge."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "炉子",
+      "note": {
+        "zh": "阴谋如炉火暗燃。",
+        "en": "Conspiracy smoldering like oven fire."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "没有翻过的饼",
+      "note": {
+        "zh": "半生半焦，不均衡。",
+        "en": "Half raw, half burnt: lopsided."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "鸽子",
+      "note": {
+        "zh": "愚蠢无知，往返于强国之间。",
+        "en": "Silly, flitting between powers."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "翻背的弓",
+      "note": {
+        "zh": "不可靠的武器。",
+        "en": "An unreliable weapon."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "半心半意最累：两边都想要，两边都没有。留意一下，你生活中有哪一块是「没翻过的饼」，愿意转向一边吗？",
+    "en": "Half-heartedness is exhausting: wanting both, having neither. Where in your life is there an 'unturned cake' you would turn toward one side?"
+  }
+}

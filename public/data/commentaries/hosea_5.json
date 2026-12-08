@@ -1,0 +1,251 @@
+{
+  "bookId": "hosea",
+  "chapter": 5,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "何西阿书 第 5 章：审判与寻求",
+    "en": "Hosea 5: Judgment and Seeking"
+  },
+  "subtitle": {
+    "zh": "他们在急难的时候必切切寻求我",
+    "en": "in their affliction they will earnestly seek Me."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "祭司、以色列家、王家都要听：审判临到，因他们在米斯巴与他泊如网罗（1–2）。以法莲行淫，他们的恶行使他们不能归向神，也不认识耶和华（3–4）。以色列的骄傲当面作证，他们牵着牛羊也寻不见神（5–7）。号角要在基比亚、拉玛吹响，战争将临（8–9）。犹大首领如挪移地界的人（10）。以法莲与犹大有病、有伤，却往亚述求医，亚述不能医治（11–13）。神如狮子撕裂而去，却要回到原处，等他们自觉有罪，在急难中切切寻求（14–15）。",
+    "en": "Priests, the house of Israel and the royal house must hear: judgment comes because they were a snare at Mizpah and a net at Tabor (1–2). Ephraim has been unfaithful; deeds keep them from returning and they do not know the LORD (3–4). Israel's pride testifies against them; with flocks and herds they seek but do not find him (5–7). Trumpets sound at Gibeah and Ramah as war looms (8–9). Judah's leaders are like those who move boundary stones (10). Ephraim and Judah are sick and wounded and turn to Assyria, who cannot heal them (11–13). God tears like a lion and withdraws until they admit guilt and, in affliction, earnestly seek him (14–15)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「米斯巴」「他泊」是什么意思？",
+        "en": "What are 'Mizpah' and 'Tabor'?"
+      },
+      "answer": {
+        "zh": "1 节说祭司和王家在米斯巴与他泊「如网罗」，可能指在这些地方的宗教中心（凭记忆，需核对）诱人陷入偶像或不义。具体情形学者无共识。",
+        "en": "Verse 1 says priests and royal house were a snare at Mizpah and a net at Tabor, perhaps cultic centers luring people into idolatry or injustice (from memory; to be checked). Scholars have no consensus on specifics."
+      },
+      "relatedVerses": [
+        1,
+        2
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "6 节为什么寻求神却找不到？",
+        "en": "Why can they not find God in v. 6 despite seeking?"
+      },
+      "answer": {
+        "zh": "他们带着牛羊献祭，但心是离弃的（4 节）。寻求神不能代替归向的心。这与后面 6:6 的「喜爱良善，不喜爱祭祀」相呼应。读者不应以此指责在苦难中仍在寻求却未得回应的人。",
+        "en": "They bring flocks and herds yet their hearts have turned away (verse 4). Ritual seeking cannot substitute for a returning heart, echoing 6:6. It must not be used to blame sufferers who seek and receive no answer."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "10 节「挪移地界」是什么意思？",
+        "en": "What is 'moving boundary stones' in v. 10?"
+      },
+      "answer": {
+        "zh": "地界标志土地所有权，挪移地界是偷取他人产业（申命记 19:14，凭记忆，需核对）。犹大的首领被这样描写，说明他们以权谋私，侵占穷人的田地。",
+        "en": "Boundary stones marked land ownership; moving them steals another's inheritance (Deuteronomy 19:14; from memory; to be checked). Describing Judah's leaders so shows abuse of power taking the poor's land."
+      },
+      "relatedVerses": [
+        10
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "13 节为什么说亚述不能医治？",
+        "en": "Why can Assyria not heal in v. 13?"
+      },
+      "answer": {
+        "zh": "以法莲与犹大遇到危机时，转向外国靠山，而不是神。先知说，这样的靠山并不能解决根本的病。这也适用于任何以单靠权势或外援取代信靠的做法，但不代表求助本身是错的。",
+        "en": "In crisis Ephraim and Judah turn to foreign patrons rather than God. The prophet says such patrons cannot cure the root illness. It applies to any reliance on power or outside aid replacing trust, not that seeking help is wrong."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "14–15 节神如狮子，是说神怀有恶意吗？",
+        "en": "Does God as a lion in vv. 14–15 mean ill will?"
+      },
+      "answer": {
+        "zh": "狮子的形象是审判的形象，但 15 节说神「回到原处」，等人自觉有罪、寻求祂的面。这是一种退后，为的是让人回转。这不是说苦难是神对每个人的惩罚。",
+        "en": "The lion pictures judgment, but verse 15 says God 'returns to his place' until people admit guilt and seek his face: a withdrawal meant to bring them back. It does not mean suffering is God's punishment of each person."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "审判的缘由",
+        "en": "The Cause of Judgment"
+      },
+      "note": {
+        "zh": "领袖如网罗，百姓心中有淫心而不认识神。",
+        "en": "Leaders are a snare; the people's hearts are unfaithful."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "寻不见",
+        "en": "Seeking Without Finding"
+      },
+      "note": {
+        "zh": "带着祭物，心却离开，寻不见神。",
+        "en": "With offerings but hearts turned away, they do not find him."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "战争与求医",
+        "en": "War and Seeking a Cure"
+      },
+      "note": {
+        "zh": "号角响起，亚述不能医治。",
+        "en": "Trumpets sound and Assyria cannot heal."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15
+      ],
+      "title": {
+        "zh": "回到原处",
+        "en": "Returning to His Place"
+      },
+      "note": {
+        "zh": "神退后，等人在急难中寻求。",
+        "en": "God withdraws until they seek him in affliction."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "网罗",
+      "note": {
+        "zh": "捕鸟的网，比喻领袖诱人入陷阱。",
+        "en": "A bird net: leaders trapping the people."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "我知道",
+      "note": {
+        "zh": "神全知，没有隐藏。",
+        "en": "God knows all; nothing is hidden."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "挪移地界",
+      "note": {
+        "zh": "侵占邻舍的产业。",
+        "en": "Taking a neighbor's land."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "虫蛀之物",
+      "note": {
+        "zh": "慢慢腐蚀，不是一时的崩溃。",
+        "en": "A slow corrosion, not sudden collapse."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "寻求我面",
+      "note": {
+        "zh": "带着悔意的转向。",
+        "en": "A repentant turning."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "你遇到困境时，首先想到的是哪一类「靠山」？停一停，把心转回神，也不拒绝合适的人和资源的帮助。",
+    "en": "In trouble, what is the first 'patron' you reach for? Pause and turn your heart to God, while not refusing fitting human help."
+  }
+}
