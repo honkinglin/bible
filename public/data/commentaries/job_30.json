@@ -1,0 +1,251 @@
+{
+  "bookId": "job",
+  "chapter": 30,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 30 章：如今却被讥笑",
+    "en": "Job 30: But Now They Mock Me"
+  },
+  "subtitle": {
+    "zh": "我仰望得好处，灾祸就到了；我等待光明，黑暗便来了",
+    "en": "But when I hoped for good, evil came; when I looked for light, darkness fell"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "约伯说：但如今，比我年少的人戏笑我，其人之父我曾嫌恶，不配与我牧羊的狗同列（1）。他们因穷乏饥饿，在荒废之地啃咬干燥的地（3）。这都是愚顽下贱人的儿女，被赶出境外（8）。现在这些人以我为歌曲，以我为笑谈，厌恶我，向我脸上吐唾沫（9–10）。惊恐临到我，我的福禄如云过去（15）。现在我心极其悲伤，夜间骨头刺痛（16–17）。神把我扔在淤泥中，我呼求你，你不应允（19–20）。你向我变心，待我残忍（21）。我知道要使我临到死地（23）。我仰望得好处，灾祸就到了；我等待光明，黑暗便来了（26）。我与野狗为弟兄，与鸵鸟为同伴（29）。我的琴音变为悲音（31）。",
+    "en": "Job says: but now they mock me, men younger than I, whose fathers I would have disdained to put with the dogs of my flock (1). Gaunt from want and hunger they gnaw the dry ground (3). Sons of the senseless and nameless, driven from the land (8). And now I have become their song, their byword; they abhor me, and do not hesitate to spit in my face (9–10). Terrors turn upon me; my prosperity has passed like a cloud (15). My soul is poured out; by night my bones are pierced (16–17). God has cast me into the mud (19). I cry to you and you do not answer (20). You have turned cruel to me (21). I know you will bring me to death (23). But when I hoped for good, evil came; when I looked for light, darkness fell (26). I am a brother of jackals and a companion of ostriches (29). My harp is turned to mourning (31)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "1–8 节对「下贱人」的描述如何读？",
+        "en": "How to read the description of 'the lowly' in vv. 1–8?"
+      },
+      "answer": {
+        "zh": "这一段约伯用轻蔑的语气描述那些现在讥笑他的人：他们的父亲连牧羊狗都不如，他们被赶出社会。这些话带有明显的阶级偏见，是约伯在痛苦与屈辱中的情绪，不应被当作对穷人或边缘群体的权威评价。读者宜看到：圣经也记录了受害者的偏见，而不是认可它。",
+        "en": "Job speaks contemptuously of those now mocking him: their fathers not fit for his sheepdogs, driven out of society. The words carry clear class prejudice, expressing his pain and humiliation, and should not be taken as authoritative judgment on the poor or marginalized. Scripture records a victim's bias without endorsing it."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "约伯对神的指控有多严重？",
+        "en": "How serious is Job's charge against God?"
+      },
+      "answer": {
+        "zh": "20–21 节「你向我变心，待我残忍」是全书中约伯对神最直接的指控之一。这是约伯在痛苦中的感受。神最终在 42:7 说约伯说的是「正当的话」，说明这种诚实的抱怨是被接纳的，但不等于这些话是对神本性的准确描述。",
+        "en": "Verses 20–21, you have turned cruel to me, are among Job's most direct charges against God, his feeling in pain. God finally says in 42:7 that Job spoke rightly, showing such honest complaint is received, but it does not mean the words accurately describe God's nature."
+      },
+      "relatedVerses": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "26 节的反差是什么？",
+        "en": "What is the contrast in v. 26?"
+      },
+      "answer": {
+        "zh": "26 节「我仰望得好处，灾祸就到了；我等待光明，黑暗便来了」是对第 29 章的回应：从前光照、现在黑暗。这是全书最简洁的苦难经验之一：期待与现实相反。",
+        "en": "Verse 26 responds to chapter 29: light before, darkness now. It is one of the book's most concise statements of suffering: expectation opposed by reality."
+      },
+      "relatedVerses": [
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "24–25 节说明什么？",
+        "en": "What do vv. 24–25 show?"
+      },
+      "answer": {
+        "zh": "约伯说：人遭难，我岂不为他哭泣？人穷乏，我岂不为他忧愁？他的苦难没有使他麻木，反倒显示他一贯对他人的同情。这再次与 22 章以利法的指控相矛盾。",
+        "en": "Job says: did I not weep for the one in trouble, grieve for the poor? His suffering has not numbed him; it shows his consistent compassion for others, again contradicting Eliphaz's charges in chapter 22."
+      },
+      "relatedVerses": [
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「我与野狗为弟兄」是什么意思？",
+        "en": "What does 'brother of jackals' mean?"
+      },
+      "answer": {
+        "zh": "29 节约伯说他成了野狗（豺狼）的弟兄、鸵鸟的同伴。这些动物在古代被视为荒野、荒凉与哀号的象征。他被社会放逐，只与荒野的生灵为伴。这是被孤立者的形象。",
+        "en": "In verse 29 Job says he is a brother of jackals and companion of ostriches. These animals symbolized wilderness, desolation and wailing. Exiled by society he has only wild creatures for company: the image of the isolated."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "如今被年少的人戏笑",
+        "en": "Mocked by the Young"
+      },
+      "note": {
+        "zh": "尊严的颠倒。",
+        "en": "Dignity reversed."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "以我为歌曲",
+        "en": "A Song and a Byword"
+      },
+      "note": {
+        "zh": "公开的羞辱。",
+        "en": "Public humiliation."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        20,
+        21
+      ],
+      "title": {
+        "zh": "你不应允我",
+        "en": "You Do Not Answer"
+      },
+      "note": {
+        "zh": "对神最直接的控诉。",
+        "en": "The most direct charge to God."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26
+      ],
+      "title": {
+        "zh": "我等待光明，黑暗便来了",
+        "en": "Light Looked For, Darkness Came"
+      },
+      "note": {
+        "zh": "期待与现实相反。",
+        "en": "Expectation against reality."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "戏笑",
+      "note": {
+        "zh": "原文 sachaq。",
+        "en": "Hebrew sachaq."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "歌曲",
+      "note": {
+        "zh": "原文 neginah，讥讽的歌。",
+        "en": "Hebrew neginah, a taunting song."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "淤泥",
+      "note": {
+        "zh": "原文 chomer。",
+        "en": "Hebrew chomer."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "野狗",
+      "note": {
+        "zh": "原文 tannim。",
+        "en": "Hebrew tannim."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "悲音",
+      "note": {
+        "zh": "原文 evel。",
+        "en": "Hebrew evel."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "被曾经敬重自己的人嘲笑，是一种特别的痛。受苦的人需要的是体面，而不是围观。",
+    "en": "Being mocked by those who once honored you is a special pain. The suffering need dignity, not spectators."
+  }
+}

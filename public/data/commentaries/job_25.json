@@ -1,0 +1,244 @@
+{
+  "bookId": "job",
+  "chapter": 25,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 25 章：比勒达的第三次发言",
+    "en": "Job 25: Bildad's Third Speech"
+  },
+  "subtitle": {
+    "zh": "这样在神面前，人怎能称义？妇人所生的怎能洁净？",
+    "en": "How then can a man be just before God? How can one born of woman be pure?"
+  },
+  "readingTime": "4 min",
+  "funOverview": {
+    "zh": "书亚人比勒达回答：神有治理之权，有威严可畏；他在高处施行和平（2）。他的诸军岂能数算？他的光亮一发，谁不蒙光照呢？（3）。这样在神面前，人怎能称义？妇人所生的怎能洁净？（4）。在神眼前，月亮也无光亮，星宿也不清洁，何况如虫的人，如蛆的世人呢（5–6）。",
+    "en": "Bildad the Shuhite answers: dominion and awe belong to God, who establishes peace in his heights (2). Can his troops be numbered? On whom does his light not rise (3)? How then can a man be just before God? How can one born of woman be pure (4)? Even the moon is not bright and the stars are not pure in his eyes; how much less man, a maggot, and the son of man, a worm (5–6)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "为什么比勒达的发言这么短？",
+        "en": "Why is Bildad's speech so short?"
+      },
+      "answer": {
+        "zh": "这一章只有 6 节。朋友的论点已经耗尽，比勒达只能重复前面的主题：神至高、人不洁。这个简短被许多学者看作朋友「理屈词穷」的标志。随后约伯回答，朋友便没有再说话（32:1）。",
+        "en": "The chapter has only 6 verses. The friends' arguments are exhausted and Bildad can only repeat earlier themes: God is exalted, man impure. Many scholars see the brevity as a sign they have run out of argument. Job answers and the friends say no more (32:1)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "4 节的问题与前面有什么关系？",
+        "en": "How does v. 4 relate to earlier?"
+      },
+      "answer": {
+        "zh": "4 节几乎重复以利法 4:17、15:14 以及约伯 9:2 的问题：人怎能称义。三次不同的人用相似的问题：以利法用它来指责，约伯用它来叹息神的难以对质，比勒达用它来堵住约伯的口。同一个问题，用法不同，意思就不同。",
+        "en": "Verse 4 nearly repeats Eliphaz in 4:17 and 15:14 and Job in 9:2: how can man be just. Three speakers use similar questions: Eliphaz to accuse, Job to lament God's unapproachability, Bildad to silence Job. The same question means different things by use."
+      },
+      "relatedVerses": [
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「如虫如蛆」是什么意思？",
+        "en": "What does 'maggot' and 'worm' mean?"
+      },
+      "answer": {
+        "zh": "5–6 节说连月亮星宿在神眼前都不清洁，人更是虫与蛆。这是对人的有限与卑微的强调。圣经别处也说人如尘土（诗篇 103:14，凭记忆，需核对），但同时说人是按神的形象所造（创世记 1:27）。比勒达只讲了前一半。",
+        "en": "Verses 5–6 say even moon and stars are not pure in God's sight, man is a worm and maggot. It stresses human smallness. Elsewhere Scripture says man is dust (Psalm 103:14; from memory; to be checked) but also made in God's image (Genesis 1:27). Bildad tells only half."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这对「谦卑」有什么提醒？",
+        "en": "What does this say about humility?"
+      },
+      "answer": {
+        "zh": "真正的谦卑是承认自己的有限，同时不否定人的价值。比勒达的话把人贬为「虫」，这不是谦卑，而是为了拒绝约伯的申诉。读者可以区分：谦卑是对神的态度，贬低是对他人的伤害。",
+        "en": "True humility acknowledges limits without denying human worth. Bildad reduces man to a worm, not humility but a way to dismiss Job's plea. Humility is an attitude before God; belittling is harm to others."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这一章让人们看到什么？",
+        "en": "What does this chapter show?"
+      },
+      "answer": {
+        "zh": "朋友们的论证到此用尽，他们没有回答约伯真正的问题：为什么无辜的人受苦？这一章的简短与空洞，是对「公式化神学」的一种无声评价。",
+        "en": "The friends' arguments are spent here; they have not answered Job's real question: why do the innocent suffer? The chapter's brevity and emptiness is a silent assessment of 'formulaic theology'."
+      },
+      "relatedVerses": [
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "神有治理之权",
+        "en": "Dominion and Awe"
+      },
+      "note": {
+        "zh": "神的至高。",
+        "en": "God's majesty."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4
+      ],
+      "title": {
+        "zh": "人怎能称义？",
+        "en": "How Can Man Be Just?"
+      },
+      "note": {
+        "zh": "第三次重复。",
+        "en": "A third repetition."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "如虫的人",
+        "en": "Man a Worm"
+      },
+      "note": {
+        "zh": "只讲了一半的真理。",
+        "en": "Half the truth."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        3
+      ],
+      "title": {
+        "zh": "他的光亮",
+        "en": "His Light"
+      },
+      "note": {
+        "zh": "神的光照所有人。",
+        "en": "God's light on all."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "治理之权",
+      "note": {
+        "zh": "原文 mashel。",
+        "en": "Hebrew mashel."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "诸军",
+      "note": {
+        "zh": "原文 gedudav。",
+        "en": "Hebrew gedudav."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "称义",
+      "note": {
+        "zh": "原文 yitsdaq。",
+        "en": "Hebrew yitsdaq."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "虫",
+      "note": {
+        "zh": "原文 tola。",
+        "en": "Hebrew tola."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "蛆",
+      "note": {
+        "zh": "原文 rimmah。",
+        "en": "Hebrew rimmah."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "承认人有限，不等于贬低人。真正的谦卑从不拿来堵住受苦者的口。",
+    "en": "Admitting human limits is not belittling. True humility is never used to silence the suffering."
+  }
+}

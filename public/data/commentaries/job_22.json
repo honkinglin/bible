@@ -1,0 +1,256 @@
+{
+  "bookId": "job",
+  "chapter": 22,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 22 章：以利法的第三次发言",
+    "en": "Job 22: Eliphaz's Third Speech"
+  },
+  "subtitle": {
+    "zh": "你要认识神，就得平安；福气也必临到你。",
+    "en": "Reconcile now and be at peace with Him; thereby good will come to you."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "以利法说：人岂能使神有益呢？你为人公义，岂叫全能者喜悦呢？（2–3）。你的罪恶岂不是大吗？你无故强取弟兄的物为当头，不给困乏的人水喝，打发寡妇空手回去，折断孤儿的膀臂（5–9）。因此有网罗环绕你（10）。你说：神知道什么？密云将他遮盖（13–14）。你要依从上古的道吗？这道是恶人所行的（15）。你要认识神，就得平安；你当领受他口中的教训（21–22）。你若归向全能者，远除不义，他必为你的珍宝（23–25）。你要祷告他，他就听你（27）。人非无辜，神且要搭救他；他因你手中清洁，必蒙拯救（30）。",
+    "en": "Eliphaz says: can a man be of use to God? Does it please the Almighty if you are righteous (2–3)? Is your wickedness not great? You took pledges from your brothers for nothing, gave no water to the weary, sent widows away empty and crushed the arms of orphans (5–9). Therefore snares surround you (10). You say: what does God know? Thick clouds veil him (13–14). Will you keep to the old path that wicked men trod (15)? Reconcile now and be at peace with him; receive instruction from his mouth (21–22). If you return to the Almighty and remove injustice, he will be your gold (23–25). Pray to him and he will hear you (27). He delivers even one who is not innocent; you will be delivered through the cleanness of your hands (30)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "以利法为什么转为直接指控？",
+        "en": "Why does Eliphaz now accuse directly?"
+      },
+      "answer": {
+        "zh": "前两轮他只是暗示，这里他列出具体的罪：5–9 节「强取弟兄的物为当头」「不给困乏的人水喝」「打发寡妇空手回去」。这些指控没有任何证据，是从「约伯受苦」反推出来的。圣经叙事（1:1、1:8）与约伯在 31 章的自辩都否定了这些指控。",
+        "en": "In the previous rounds he only hinted; here he lists specific sins in verses 5–9: taking pledges, withholding water, sending widows away empty. These charges have no evidence and are reasoned backward from Job's suffering. The narrative (1:1, 1:8) and Job's defense in chapter 31 deny them."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "2–4 节的论证是什么？",
+        "en": "What is the argument of vv. 2–4?"
+      },
+      "answer": {
+        "zh": "以利法说：人的义对神没有益处，神不会因你敬畏他就审判你。他想说：既然神不需要你，你受苦就必是因为你的罪，而不是你的义。这个推论的前提（神与人的互动是单向的、对称的）被全书的结局否定：神在 42 章回应约伯，并称他为「我的仆人」。",
+        "en": "Eliphaz says man's righteousness does no good to God, and God does not judge you for fearing him. He means: since God does not need you, your suffering must be for sin, not righteousness. The premise (that God's dealing is one-directional and symmetrical) is overturned by the ending: God answers Job and calls him 'my servant' (ch. 42)."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "13–14 节「神知道什么？」是约伯说的吗？",
+        "en": "Did Job say 'What does God know?'"
+      },
+      "answer": {
+        "zh": "13–14 节以利法把这句话归于约伯，但约伯在前面的发言中从没说过神不知道。相反，他在 10:4–7 反复说神知道他无罪。这是以利法为了强化指控而编造的话，是全书中朋友歪曲约伯的一个例子。",
+        "en": "Eliphaz attributes this line to Job in verses 13–14, but Job never said God does not know. On the contrary in 10:4–7 he says God knows he is innocent. Eliphaz invents it to strengthen the accusation, one example of the friends distorting Job."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "21–30 节的劝勉怎么看？",
+        "en": "How to view the counsel in vv. 21–30?"
+      },
+      "answer": {
+        "zh": "这段是一连串美好的劝勉：认识神得平安、领受教训、除去不义、以神为宝、向神祷告。它们本身是圣经的好教导，与诗篇 37 等相合（凭记忆，需核对）。但前提是约伯有罪需要悔改。这是一个提醒：同样的话，在不同对象面前，可以是邀请，也可以是指控。",
+        "en": "This is a series of fine exhortations: know God and have peace, receive instruction, remove injustice, treasure God, pray. They are good biblical teaching, in line with e.g. Psalm 37 (from memory; to be checked). But the premise is that Job has sin to repent of. The same words may be invitation or accusation depending on the hearer."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "30 节有什么特别？",
+        "en": "What is notable in verse 30?"
+      },
+      "answer": {
+        "zh": "30 节「人非无辜，神且要搭救他；他因你手中清洁，必蒙拯救」。这是以利法最后一句，似乎承认了神可以搭救有罪的人。原文难解：有人读成「无辜的人也会因你的清洁而被搭救」（BSB 的读法）。这一节在译本中差异较大，读者宜对照多种译本。",
+        "en": "Verse 30, he delivers even one not innocent; you will be delivered through the cleanness of your hands, is Eliphaz's last line, seemingly acknowledging God may deliver the guilty. The Hebrew is difficult; translations differ greatly. Readers should compare versions."
+      },
+      "relatedVerses": [
+        30
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "具体而无据的指控",
+        "en": "Specific but Baseless Charges"
+      },
+      "note": {
+        "zh": "从受苦推出罪。",
+        "en": "Sin inferred from suffering."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "神知道什么？",
+        "en": "What Does God Know?"
+      },
+      "note": {
+        "zh": "歪曲约伯的话。",
+        "en": "Distorting Job's words."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        21
+      ],
+      "title": {
+        "zh": "认识神就得平安",
+        "en": "Reconcile and Be at Peace"
+      },
+      "note": {
+        "zh": "美好的邀请，错误的前提。",
+        "en": "A fine invitation on a false premise."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27
+      ],
+      "title": {
+        "zh": "你要祷告，他就听你",
+        "en": "Pray and He Will Hear"
+      },
+      "note": {
+        "zh": "祷告的邀请。",
+        "en": "The invitation to prayer."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "喜悦",
+      "note": {
+        "zh": "原文 chephets。",
+        "en": "Hebrew chephets."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "当头",
+      "note": {
+        "zh": "原文 chavol。",
+        "en": "Hebrew chavol."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "上古的道",
+      "note": {
+        "zh": "原文 orach olam。",
+        "en": "Hebrew orach olam."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "认识",
+      "note": {
+        "zh": "原文 sakan，「熟悉」「顺服」。",
+        "en": "Hebrew sakan, 'be familiar/acquiesce'."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "俄斐",
+      "note": {
+        "zh": "盛产黄金之地。",
+        "en": "A gold-producing land."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "没有证据的指控即使包装成劝勉，仍是指控。邀请人亲近神之前，先确认自己没有给他加上不存在的罪。",
+    "en": "An accusation without evidence is still accusation even dressed as exhortation. Before inviting someone to God, make sure you have not charged them with sins they did not commit."
+  }
+}

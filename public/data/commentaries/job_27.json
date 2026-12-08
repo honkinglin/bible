@@ -1,0 +1,252 @@
+{
+  "bookId": "job",
+  "chapter": 27,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 27 章：持守我的义",
+    "en": "Job 27: I Hold Fast My Righteousness"
+  },
+  "subtitle": {
+    "zh": "我至死必不以自己为不正",
+    "en": "I will maintain my integrity until I die"
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "约伯接着说：神夺去我的理，全能者使我心中愁苦（2）。但我的生命尚在我里面，神所赐呼吸之气仍在我鼻孔内，我的嘴决不说非义之言（3–4）。我断不以你们为是；我至死必不以自己为不正！我持定我的义，必不放松（5–6）。愿我的仇敌如恶人一样（7）。不敬虔的人虽然得利，神夺取其命的时候还有什么指望呢？（8）。神的作为我要指教你们（11）。恶人的分：他的儿女增多，还是被刀所杀；银子积如尘沙，义人却要穿上；他躺卧却不得收殓；暴风把他刮去（13–23）。",
+    "en": "Job continues: as God lives who has taken away my right, the Almighty has made my soul bitter (2). As long as my breath is in me and the breath of God in my nostrils, my lips will not speak falsehood (3–4). I will never say you are right; I will maintain my integrity until I die; I hold fast my righteousness and will not let it go (5–6). May my enemy be as the wicked (7). What hope has the godless when God takes his life (8)? I will teach you about the hand of God (11). The wicked's portion: his many children are for the sword, his silver the innocent will wear, he lies down rich but not gathered, a storm sweeps him away (13–23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约伯在这一章里发誓是什么意思？",
+        "en": "What is Job's oath in this chapter?"
+      },
+      "answer": {
+        "zh": "2 节「神活着，他夺去我的理」，约伯指着神起誓，却控告神不公。这是一种矛盾的信仰：他以神的名发誓，同时说神夺去了他的权利。读者可以看到，约伯的信仰没有中断，而是在抱怨中继续存在。",
+        "en": "In verse 2 Job swears by the living God yet charges that God has taken away his right. It is paradoxical faith: he swears in God's name while saying God denied him justice. Job's faith is not broken but continues within complaint."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "5–6 节「持定我的义」是自义吗？",
+        "en": "Is 'hold fast my righteousness' self-righteousness?"
+      },
+      "answer": {
+        "zh": "5–6 节约伯说他至死不承认自己有罪，必不放松他的义。这不是说他没有任何缺点，而是不承认朋友所指控的、与他受苦相应的罪。后来神对他的回应（38 章起）也指出他对神的话有认识上的不足，但并没有纠正他对自己清白的主张。",
+        "en": "In verses 5–6 Job says he will not admit guilt until death. It does not claim he has no flaws but denies the sin the friends charge, matching his suffering. God's later response (from ch. 38) notes his lack of understanding but does not correct his claim to innocence."
+      },
+      "relatedVerses": [
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "7–23 节为什么听起来像朋友？",
+        "en": "Why do vv. 7–23 sound like the friends?"
+      },
+      "answer": {
+        "zh": "这段话描述恶人最终的败亡，与朋友的论调相似。有学者认为这是约伯在引用朋友的观点（然后在 28 章继续），也有人认为是约伯接受了一部分的报应原则，或文本有错位（凭记忆，需核对）。对读者来说，更稳妥的是承认这里有疑难，并强调约伯的重点：我不会像你们那样诬陷我自己。",
+        "en": "This section describes the wicked's final ruin, similar to the friends. Some scholars think Job quotes their views (then continues in ch. 28); others think he accepts part of the retribution principle, or the text is displaced (from memory; to be checked). The safer approach is to admit the difficulty and stress Job's point: I will not falsely accuse myself as you do."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「神所赐呼吸之气」是什么意思？",
+        "en": "What is the 'breath of God in my nostrils'?"
+      },
+      "answer": {
+        "zh": "3 节说神的气息仍在他鼻孔内，对照创世记 2:7 神把生气吹在人鼻孔里。约伯承认他的生命是神所赐，即使在他抱怨的时刻。这使他的诚实有了根基：只要还活着，他就不说假话。",
+        "en": "Verse 3 says God's breath is still in his nostrils, echoing Genesis 2:7 where God breathed life into man's nostrils. Job acknowledges life is God's gift even in complaint. It grounds his honesty: as long as he lives he will not speak falsely."
+      },
+      "relatedVerses": [
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这一章对「诚实」有什么提醒？",
+        "en": "What does this chapter say about honesty?"
+      },
+      "answer": {
+        "zh": "约伯宁愿被误解，也不愿为了与朋友一致而说假话。这是一种道德勇气：在痛苦与压力下仍拒绝承认自己没做过的事。读者要注意：诚实不等于自义，诚实是对真相的忠实。",
+        "en": "Job would rather be misunderstood than lie to agree with his friends. It is moral courage: refusing to confess what he did not do under pain and pressure. Honesty is not self-righteousness but fidelity to truth."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2
+      ],
+      "title": {
+        "zh": "神夺去我的理",
+        "en": "God Has Denied Me Justice"
+      },
+      "note": {
+        "zh": "对神的控诉与起誓并存。",
+        "en": "Complaint and oath together."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6
+      ],
+      "title": {
+        "zh": "持定我的义",
+        "en": "I Hold Fast"
+      },
+      "note": {
+        "zh": "拒绝说假话。",
+        "en": "Refusing to lie."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        3,
+        4
+      ],
+      "title": {
+        "zh": "神所赐的气息",
+        "en": "God's Breath in Me"
+      },
+      "note": {
+        "zh": "生命是恩赐。",
+        "en": "Life as gift."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "恶人的分",
+        "en": "The Wicked's Portion"
+      },
+      "note": {
+        "zh": "疑难的段落。",
+        "en": "A difficult passage."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "夺去我的理",
+      "note": {
+        "zh": "原文 hesir mishpati。",
+        "en": "Hebrew hesir mishpati."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "气",
+      "note": {
+        "zh": "原文 neshamah。",
+        "en": "Hebrew neshamah."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "不正",
+      "note": {
+        "zh": "原文 tummah 的反面。",
+        "en": "The opposite of tummah."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "义",
+      "note": {
+        "zh": "原文 tsedaqah。",
+        "en": "Hebrew tsedaqah."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "分",
+      "note": {
+        "zh": "原文 chelek。",
+        "en": "Hebrew chelek."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "诚实比与人一致更重要。宁愿被误解，也不为迎合而否认真相。",
+    "en": "Honesty matters more than agreement. Better misunderstood than denying the truth to please."
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "bookId": "job",
+  "chapter": 26,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "约伯记 第 26 章：神工作的些微",
+    "en": "Job 26: The Fringes of His Ways"
+  },
+  "subtitle": {
+    "zh": "这不过是神工作的些微",
+    "en": "these are but the fringes of His ways"
+  },
+  "readingTime": "5 min",
+  "funOverview": {
+    "zh": "约伯讽刺比勒达：无能的人蒙你何等的帮助！无智慧的人蒙你何等的指教！你向谁发出言语来？（2–4）。他接着描述神的大能：在大水以下的阴魂战兢，阴间在神面前显露（5–6）。神将北极铺在空中，将大地悬在虚空，将水包在密云中，云却不破裂（7–9）。他在水面划出界限，天的柱子因他的斥责震动（10–11）。他以能力搅动大海，打伤拉哈伯，刺杀快蛇（12–13）。看哪，这不过是神工作的些微；我们所听于他的是何等细微的声音！他大能的雷声谁能明透呢（14）。",
+    "en": "Job mocks Bildad: how you have helped the powerless, saved the arm without strength, counseled the unwise! To whom have you uttered words (2–4)? He then describes God's power: the dead tremble beneath the waters, Sheol is naked before God (5–6). He spreads the north over empty space and hangs the earth on nothing, binds up the waters in clouds that do not burst (7–9). He marks a boundary on the waters' face, the pillars of heaven tremble at his rebuke (10–11). By his power he stilled the sea and struck down Rahab, his hand pierced the fleeing serpent (12–13). These are but the fringes of his ways; how faint the whisper we hear; who can understand the thunder of his power (14)?"
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "2–4 节的讽刺是什么意思？",
+        "en": "What is the irony of vv. 2–4?"
+      },
+      "answer": {
+        "zh": "约伯用反问的语气说：你的帮助多么大！实际是说比勒达的话对他毫无帮助。这是对朋友「安慰」的评价：他们的话对无能者没有力量，对无智慧者没有教导。4 节「谁的灵从你而出」，则质问这些话的来源。",
+        "en": "Job's ironic questions say 'how much help you are' to mean Bildad's words help nothing. It is his assessment of the friends' 'comfort': no strength for the weak, no teaching for the unwise. Verse 4, whose spirit speaks through you, questions the source of their words."
+      },
+      "relatedVerses": [
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "7 节「将大地悬在虚空」是科学陈述吗？",
+        "en": "Is 'hangs the earth on nothing' a scientific statement?"
+      },
+      "answer": {
+        "zh": "7 节是诗歌语言，描述神创造时大地没有任何支撑。有人认为这与现代的宇宙观相合，但更稳妥的读法是：这是以「悬挂」的形象强调神的掌管，而不是在讲天体物理（凭记忆，需核对）。读者不宜用它来为圣经「预见」现代科学作证，也不宜以此否定它。",
+        "en": "Verse 7 is poetic language: God set the earth with no visible support. Some think it matches modern cosmology, but the safer reading is that 'hanging' emphasizes God's control, not astrophysics (from memory; to be checked). Readers should neither use it as proof of Scripture 'foreseeing' science nor dismiss it."
+      },
+      "relatedVerses": [
+        7,
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「拉哈伯」和「快蛇」是什么？",
+        "en": "What are 'Rahab' and the 'fleeing serpent'?"
+      },
+      "answer": {
+        "zh": "12–13 节的拉哈伯与「快蛇」是古代近东神话中的混沌怪兽形象，旧约用它们象征被神制伏的混沌（凭记忆，需核对）。这是诗歌意象，并不是承认这些神话为真。它也与 9:13 的拉哈伯相呼应。",
+        "en": "Rahab and the fleeing serpent in verses 12–13 are chaos monsters of ancient Near Eastern myth, used in the Old Testament as symbols of chaos subdued by God (from memory; to be checked). They are poetic images, not endorsement of the myths, and echo Rahab in 9:13."
+      },
+      "relatedVerses": [
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "14 节「些微」是什么意思？",
+        "en": "What does 'fringes' in v. 14 mean?"
+      },
+      "answer": {
+        "zh": "14 节说我们所知道的神的作为，不过是「边缘」，像是细微的声音。这是对人认识神的谦卑承认：即使如此宏大的创造，也只是神的一小部分。这也预备了 38–41 章神对约伯的回应：以创造的广大回应约伯的问题。",
+        "en": "Verse 14 says what we know of God's works is but the 'edges', a faint whisper. It is a humble admission of the limits of knowing God: even such vast creation is a small part. It prepares the answer in chapters 38–41, where God answers Job with the vastness of creation."
+      },
+      "relatedVerses": [
+        14
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "约伯与朋友在这里有什么共识？",
+        "en": "What do Job and the friends share here?"
+      },
+      "answer": {
+        "zh": "约伯对神大能的描述，与比勒达 25 章的话并没有冲突。他们都承认神的至高。区别在于：朋友用神的大能来堵住约伯，而约伯用它来表达人认识神的有限，也为后面的论述作铺垫。",
+        "en": "Job's description of God's power does not conflict with Bildad's in chapter 25. Both affirm God's majesty. The difference: the friends use it to silence Job; Job uses it to express the limits of knowing God and prepares for what follows."
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        2,
+        3
+      ],
+      "title": {
+        "zh": "你帮助了谁？",
+        "en": "Whom Have You Helped?"
+      },
+      "note": {
+        "zh": "对朋友的讽刺。",
+        "en": "Irony toward the friends."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7,
+        8
+      ],
+      "title": {
+        "zh": "将大地悬在虚空",
+        "en": "Earth Hung on Nothing"
+      },
+      "note": {
+        "zh": "诗歌的创造描绘。",
+        "en": "Poetic creation imagery."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12,
+        13
+      ],
+      "title": {
+        "zh": "搅动大海",
+        "en": "Stilling the Sea"
+      },
+      "note": {
+        "zh": "制伏混沌。",
+        "en": "Subduing chaos."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "神工作的些微",
+        "en": "The Fringes of His Ways"
+      },
+      "note": {
+        "zh": "对人的有限的承认。",
+        "en": "Admitting human limits."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "智慧",
+      "note": {
+        "zh": "原文 tushiyyah。",
+        "en": "Hebrew tushiyyah."
+      }
+    },
+    {
+      "verse": 5,
+      "word": "阴魂",
+      "note": {
+        "zh": "原文 rephaim。",
+        "en": "Hebrew rephaim."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "北极",
+      "note": {
+        "zh": "原文 tsafon。",
+        "en": "Hebrew tsafon."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "拉哈伯",
+      "note": {
+        "zh": "混沌海怪。",
+        "en": "A chaos sea monster."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "些微",
+      "note": {
+        "zh": "原文 qetsot，「边缘」。",
+        "en": "Hebrew qetsot, 'edges'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "我们对神的认识永远只是边缘。承认这一点，会让人少一点争辩，多一点敬畏。",
+    "en": "Our knowledge of God is only ever the fringes. Admitting it brings less argument and more awe."
+  }
+}
