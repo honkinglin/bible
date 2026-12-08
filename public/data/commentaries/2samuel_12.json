@@ -1,0 +1,259 @@
+{
+  "bookId": "2samuel",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记下 第 12 章：拿单的比喻",
+    "en": "2 Samuel 12: Nathan's Parable"
+  },
+  "subtitle": {
+    "zh": "你就是那人！",
+    "en": "You are the man!"
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "耶和华差拿单去见大卫，讲了富户夺取穷人唯一羊羔的比喻（1–4）。大卫愤怒，说那人该死，要偿还四倍（5–6）。拿单说：「你就是那人！」并宣告审判：刀剑必永不离开大卫的家，祸患将从他家中兴起，妃嫔会在日光下被人占有（7–12）。大卫承认「我得罪耶和华了」，拿单说罪已被除掉，但孩子必死（13–14）。孩子病了，大卫禁食求告七日，孩子死后他却起来沐浴吃饭，并说「我必往他那里去」（15–23）。大卫安慰拔示巴，生下所罗门，耶和华称他为耶底底亚（24–25）。末段记约押攻取拉巴，大卫夺其冠冕并处置居民（26–31）。",
+    "en": "The LORD sends Nathan, who tells a parable of a rich man taking a poor man's only lamb (1–4). David is furious and says the man deserves death and fourfold restitution (5–6). Nathan says, 'You are the man!' and announces judgment: the sword will never leave David's house, trouble will rise from within, and his wives will be taken in daylight (7–12). David confesses, 'I have sinned against the LORD'; Nathan says the sin is put away but the child will die (13–14). David fasts and pleads for seven days; when the child dies he rises, washes and eats, saying 'I shall go to him' (15–23). He comforts Bathsheba, Solomon is born and the LORD names him Jedidiah (24–25). The chapter closes with Joab taking Rabbah and David seizing the crown and dealing with its people (26–31)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "拿单为什么用比喻，而不直接指责？",
+        "en": "Why does Nathan use a parable instead of a direct accusation?"
+      },
+      "answer": {
+        "zh": "一个比喻让大卫以法官的身份先作出判决，等他说出「行这事的人该死」，再被告知自己就是那人。大卫自己的话成了自己的审判（5–7 节）。这也显示，比喻中使大卫愤怒的核心是「没有怜恤的心」（6 节），而这正是他在乌利亚和拔示巴身上所缺的。",
+        "en": "A parable lets David judge as a judge first; having said the man deserves death, he is told he is the man. His own verdict becomes his judgment (vv. 5–7). It also shows what stirs his anger: no pity (v. 6), exactly what he lacked toward Uriah and Bathsheba."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "罪被「除掉」了，为什么还有那么多后果？",
+        "en": "If the sin is put away, why so many consequences?"
+      },
+      "answer": {
+        "zh": "拿单的宣告里有两个层面：对神，罪被除掉，大卫「必不至于死」（13 节）；但对人间，后果仍在：刀剑不离他的家（10 节）、家中兴起祸患（11 节）、孩子必死（14 节）。圣经常这样区分：赦免关乎与神的关系，后果关乎罪在世界中造成的结果。后面几章的暗嫩与她玛、押沙龙叛乱，常被读为这一宣告的展开，这是读者的联系，经文本身没有逐条标明。",
+        "en": "Nathan's announcement has two levels. Before God the sin is put away and David will not die (v. 13); in the world the consequences remain: the sword in his house (v. 10), trouble from within (v. 11), the child's death (v. 14). Scripture often distinguishes forgiveness, a matter of relationship with God, from consequences, the results of sin in the world. Later chapters (Amnon and Tamar, Absalom's revolt) are often read as unfolding this, a link readers draw rather than one the text spells out."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "孩子的死是神对大卫的惩罚吗？",
+        "en": "Is the child's death God's punishment of David?"
+      },
+      "answer": {
+        "zh": "15 节直说是耶和华击打这孩子，14 节也预告孩子必死。这是难读的地方：受苦的是一个没有过错的婴孩。圣经没有解释神为什么这样做。有人强调这是大卫罪的后果与神公义的宣告，也有人提醒我们不要把今天每一个孩子的夭折都解释成对父母的惩罚；经文谈的是一个具体的先知宣告，不是普遍的规律。",
+        "en": "Verse 15 says the LORD struck the child, and verse 14 foretold its death. This is hard because an infant with no guilt suffers. Scripture does not explain why. Some stress consequence and divine justice; others warn that today's infant deaths must not be read as punishments of parents; the text concerns a specific prophetic word, not a general rule."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「我必往他那里去」是什么意思？",
+        "en": "What does \"I shall go to him\" mean?"
+      },
+      "answer": {
+        "zh": "大卫说他不能使孩子返回，但他会往孩子那里去（23 节）。至少这表明他相信死亡不是人的终点，也盼望与孩子重聚。有人据此主张婴孩得救，有人认为这里指的是死后同样去往阴间，经文没有说得更多。较稳妥的做法是：看到大卫的信心与平静，也承认这节经文没有给出完整的教义。",
+        "en": "David says he cannot bring the child back but will go to him (v. 23). At least it shows he did not think death the end and hoped to be reunited. Some derive infant salvation from it; others read it as going to the same realm of the dead; the text says no more. It is prudent to see David's faith and calm while admitting the verse does not give a full doctrine."
+      },
+      "relatedVerses": [
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "31 节对亚扪人的处置该怎样读？",
+        "en": "How should we read what is done to the Ammonites in v. 31?"
+      },
+      "answer": {
+        "zh": "和合本译作把人放在锯、铁耙、铁斧下，或叫他们经过砖窑，读起来像酷刑；但原文有难点，有些译本理解为强迫他们服劳役（用锯、铁镐、斧头做工、烧砖）。哪一种读法更准确，学者有分歧，这里无法下定论。无论如何，这是战争叙事的记录，不是神对暴力的认可，更不是今天任何人使用暴力的依据。",
+        "en": "The CUV reads as placing people under saws, iron picks and axes or passing them through brick kilns, which sounds like torture; but the Hebrew is difficult and some translations take it as forced labor with saws, picks, axes and brickmaking. Scholars differ and we cannot settle it here. Either way it is a war report, not divine endorsement of violence, and no warrant for anyone's violence today."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        5,
+        6,
+        7
+      ],
+      "title": {
+        "zh": "你就是那人",
+        "en": "You Are the Man"
+      },
+      "note": {
+        "zh": "大卫的判决成了对自己的判决。",
+        "en": "David's verdict becomes his own."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "刀剑不离你家",
+        "en": "The Sword Will Not Leave"
+      },
+      "note": {
+        "zh": "后果的宣告。",
+        "en": "The announcement of consequences."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        13
+      ],
+      "title": {
+        "zh": "我得罪耶和华了",
+        "en": "I Have Sinned Against the LORD"
+      },
+      "note": {
+        "zh": "简短的认罪，换来赦免。",
+        "en": "A short confession meets forgiveness."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24,
+        25
+      ],
+      "title": {
+        "zh": "耶底底亚",
+        "en": "Jedidiah"
+      },
+      "note": {
+        "zh": "耶和华爱他。",
+        "en": "The LORD loves him."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 7,
+      "word": "你就是那人",
+      "note": {
+        "zh": "原文只有两个词，简短有力。",
+        "en": "In Hebrew just two words, short and sharp."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "我得罪耶和华了",
+      "note": {
+        "zh": "原文 chata'ti，两个词的认罪，比扫罗的辩解简短直接（参撒上 15）。",
+        "en": "Hebrew chata'ti, a two-word confession, plainer than Saul's excuses (cf. 1 Sam 15)."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "仇敌",
+      "note": {
+        "zh": "有抄本认为这里原为较直接的说法，后来改得委婉，这属学者推测。",
+        "en": "Some think the original was blunter and later softened; this is scholarly conjecture."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "所罗门",
+      "note": {
+        "zh": "名字与「平安」（shalom）同根。",
+        "en": "The name shares a root with shalom, 'peace'."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "耶底底亚",
+      "note": {
+        "zh": "意为「耶和华所爱的」。",
+        "en": "Meaning 'beloved of the LORD'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "真正的悔改是承认自己就是那个人，而不是为自己找理由；赦免是真的，后果也是真的。面对无法挽回的事，大卫选择起来敬拜、继续生活，这也是一种信靠。",
+    "en": "True repentance admits 'I am the man' rather than finding excuses; forgiveness is real and so are consequences. Facing what cannot be undone, David rises to worship and go on living, which is also a kind of trust."
+  }
+}

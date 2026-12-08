@@ -1,0 +1,238 @@
+{
+  "bookId": "2samuel",
+  "chapter": 14,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记下 第 14 章：提哥亚妇人",
+    "en": "2 Samuel 14: The Woman of Tekoa"
+  },
+  "subtitle": {
+    "zh": "我们都是必死的，如同水泼在地上，不能收回。神并不夺取人的性命，乃设法使逃亡的人不致成为赶出、回不来的。",
+    "en": "We must all die; we are like water spilled on the ground, which cannot be gathered up again. But God will not take away life, and he devises means so that the banished one will not remain an outcast."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "约押知道王思念押沙龙，派提哥亚的一个聪明妇人假装居丧，到王面前讲一个故事：她的两个儿子争斗，一个打死另一个，族人要处死活着的那个（1–7）。大卫起誓保护她的儿子（8–11）。她转而指出，王不让自己的儿子回来，就是自证己错，并说神不愿使逃亡的人成为被赶出回不来的人（12–17）。大卫看穿这是约押的主意，答应带回押沙龙，但不许他见王的面（18–24）。押沙龙俊美，头发厚重（25–27）。两年后他烧了约押的田才迫使约押出面，最终得以见王，二人亲嘴（28–33）。",
+    "en": "Joab, seeing the king long for Absalom, sends a wise woman of Tekoa to feign mourning and tell a story: of her two sons, one killed the other, and relatives demand the survivor's life (1–7). David swears to protect her son (8–11). She turns it around: the king is condemning himself by not bringing back his banished son, and God devises ways for the outcast to return (12–17). David sees Joab's hand, agrees to bring Absalom back but will not see him (18–24). Absalom is handsome, with heavy hair (25–27). After two years he burns Joab's field to force an audience and finally sees the king, who kisses him (28–33)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "提哥亚妇人的故事与押沙龙有什么关系？",
+        "en": "How does the Tekoa woman's story relate to Absalom?"
+      },
+      "answer": {
+        "zh": "这是和拿单的比喻同类的手法：用一个别人的故事，让大卫自己作出裁决，然后把裁决用在他自己身上（13 节）。她的故事里一个兄弟杀了兄弟，家族要报血仇；而大卫这里的情形是儿子杀了兄弟（暗嫩）。关键是：大卫既然愿意为她的儿子免除报血仇，为什么不让自己的儿子回来？",
+        "en": "The method is like Nathan's parable: use another's story, let David rule, then turn the ruling on him (v. 13). In her story one brother kills another and the clan seeks blood vengeance; David's case is a son who killed his brother (Amnon). If David will spare her son from vengeance, why not bring back his own?"
+      },
+      "relatedVerses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "第 14 节是在说什么？",
+        "en": "What is verse 14 saying?"
+      },
+      "answer": {
+        "zh": "「水泼在地上，不能收回」说明人的生命有限，无法挽回。「神并不夺取人的性命，乃设法使逃亡的人不致成为赶出、回不来的」这句话，有不同的译法和解法，原文较难。许多人把它读为神不喜欢流放与隔绝，而设法使人回来，是很有价值的神学亮光；不过说这话的人，动机是帮约押说服大卫，因此不宜把它当作完整的教义陈述。",
+        "en": "Spilled water cannot be gathered up: life is short and irreversible. The second half, that God does not take life but devises ways so the banished does not remain an outcast, is hard Hebrew and translated variously. Many read it as God disliking banishment and finding ways to restore, a valuable theological light; but the speaker is helping Joab persuade David, so it should not be taken as a full doctrinal statement."
+      },
+      "relatedVerses": [
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "大卫为什么「应允」又不让押沙龙见面？",
+        "en": "Why does David agree yet refuse to see Absalom?"
+      },
+      "answer": {
+        "zh": "大卫既不能再拒绝，又无法放下自己的立场，于是半步和解：让他回到耶路撒冷，却「不要见我的面」（24 节）。这样一来，押沙龙留在城里却被隔离，两年没有见父亲（28 节）。这种不上不下的处理，既没有公义的追究，也没有真正的恢复，为后来的叛乱埋下了怨恨。",
+        "en": "David cannot refuse further but cannot drop his stance, so he half-reconciles: Absalom may return but not see his face (v. 24). Absalom stays in the city yet isolated, two years without seeing his father (v. 28). Such half measures neither pursue justice nor truly restore, and sow the resentment behind later rebellion."
+      },
+      "relatedVerses": [
+        21,
+        22,
+        23,
+        24,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "押沙龙放火烧约押的田，说明了什么？",
+        "en": "What does Absalom's burning of Joab's field show?"
+      },
+      "answer": {
+        "zh": "押沙龙用破坏财产的方法逼人听命（30 节），显示他习惯于用强硬、有恃无恐的手段达到目的。他对约押说，若有罪，任凭王杀他（32 节）。这既是他的大胆，也是他的计算。后来他以亲吻赢得民心（15:5–6），手法一脉相承。",
+        "en": "Absalom forces compliance by destroying property (v. 30), showing a habit of bold, unashamed pressure. He tells Joab that if there is guilt, let the king kill him (v. 32), both his boldness and calculation. His later winning of hearts with kisses (15:5–6) follows the same style."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "为什么要特别写押沙龙的外貌？",
+        "en": "Why describe Absalom's appearance?"
+      },
+      "answer": {
+        "zh": "25–27 节写他无人能比的俊美、浓密的头发（每年所剪的约重二百舍客勒，按常见换算约两公斤多，这是估算，有学者认为数字夸张或使用了特殊标准）。这是介绍一个深受人民喜爱的人物，也铺垫 18:9 他的头发使他丧命。叙事没有直接评价，但读者会注意到这份被人称赞的外貌背后有什么。",
+        "en": "Verses 25–27 describe unmatched beauty and heavy hair (the annual cut about 200 shekels, commonly estimated at over two kilograms; scholars suspect exaggeration or a special standard). It introduces a figure loved by the people and sets up 18:9, where his hair costs his life. The narrative does not comment, but readers notice what lies behind the praised looks."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        13,
+        14
+      ],
+      "title": {
+        "zh": "为什么不让他回来",
+        "en": "Why Not Bring Him Back"
+      },
+      "note": {
+        "zh": "对大卫的挑战。",
+        "en": "The challenge to David."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        24,
+        28
+      ],
+      "title": {
+        "zh": "回来却不得见面",
+        "en": "Home but Not Seen"
+      },
+      "note": {
+        "zh": "半步和解的苦果。",
+        "en": "The bitter fruit of half-reconciliation."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        33
+      ],
+      "title": {
+        "zh": "亲嘴",
+        "en": "The Kiss"
+      },
+      "note": {
+        "zh": "外表的和好，内里的裂痕仍在。",
+        "en": "Outward peace, inward rift remains."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 2,
+      "word": "聪明",
+      "note": {
+        "zh": "原文 chakamah，在 20:16 又出现一位聪明妇人。",
+        "en": "Hebrew chakamah; another wise woman appears in 20:16."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "炭火",
+      "note": {
+        "zh": "比喻留下家业和名字的后代。",
+        "en": "A figure for the heir who keeps the name and inheritance."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "设法",
+      "note": {
+        "zh": "原文 chashab，「筹划」。",
+        "en": "Hebrew chashab, 'plan, devise'."
+      }
+    },
+    {
+      "verse": 26,
+      "word": "舍客勒",
+      "note": {
+        "zh": "二百舍客勒的重量按常见换算约两公斤多，仅为估算。",
+        "en": "Two hundred shekels is commonly estimated at over two kilograms; only an estimate."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "亲嘴",
+      "note": {
+        "zh": "表示恢复关系的礼仪，下一章押沙龙也用亲嘴收买人心（15:5）。",
+        "en": "A rite of restoring relationship; next chapter Absalom uses kisses to win people (15:5)."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "真正的和好需要面对面的承担，而不是只让人回来却不见面。我们也要小心，不要把亲情当作不处理问题的借口。",
+    "en": "True reconciliation needs facing one another and taking responsibility, not merely letting someone return unseen. Do not let family affection excuse leaving problems unaddressed."
+  }
+}

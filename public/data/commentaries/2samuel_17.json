@@ -1,0 +1,259 @@
+{
+  "bookId": "2samuel",
+  "chapter": 17,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记下 第 17 章：户筛的计谋",
+    "en": "2 Samuel 17: Hushai's Counsel"
+  },
+  "subtitle": {
+    "zh": "这是因耶和华定意破坏亚希多弗的良谋，为要降祸与押沙龙。",
+    "en": "For the LORD had ordained to defeat the good counsel of Ahithophel, so that the LORD might bring harm upon Absalom."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "亚希多弗建议立刻带一万二千人追赶大卫，单杀王一人（1–4）。押沙龙又问户筛，户筛说大卫是勇士，如同丢崽子的母熊，主张聚集全以色列人再亲自率领出战（5–13）。押沙龙与众人以户筛的计谋为美，经文说这是耶和华的定意（14）。户筛通过撒督和亚比亚他的儿子报信，两个年轻人藏进井里躲过追兵（15–21）。大卫率众连夜过约旦河（22）。亚希多弗见计不被用，回家留下遗言，上吊自尽（23）。大卫到玛哈念，有人送来食物与器皿（24–29）。",
+    "en": "Ahithophel advises taking twelve thousand men at once to pursue David and strike only the king (1–4). Absalom also asks Hushai, who says David and his men are fierce as a bear robbed of her cubs and advises gathering all Israel with Absalom leading (5–13). Absalom and all Israel prefer Hushai's counsel, and the text says it was the LORD's doing (14). Hushai sends word through Zadok and Abiathar's sons, who hide in a well (15–21). David crosses the Jordan overnight (22). Seeing his counsel rejected, Ahithophel goes home, sets his house in order and hangs himself (23). At Mahanaim David is supplied with food and bedding (24–29)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "户筛的计谋好在哪里？",
+        "en": "Why does Hushai's counsel work?"
+      },
+      "answer": {
+        "zh": "亚希多弗的计划迅速、精准，对大卫极危险（2 节）。户筛的话抓住押沙龙的心理：先描绘大卫的勇猛，让押沙龙恐惧，再用「从但直到别是巴」的壮观大军吸引他亲自出战（11 节），这既满足了他的虚荣，也拖延了时间，让大卫得以渡河整顿。叙事强调，押沙龙和以色列人认为户筛的主意更好，是因为耶和华定意如此（14 节）。",
+        "en": "Ahithophel's plan is swift, precise and deadly for David (v. 2). Hushai reads Absalom's psychology: he paints David's fierceness to frighten him, then lures him with a grand army from Dan to Beersheba under his own command (v. 11), flattering vanity and gaining time for David to cross and regroup. The narrator stresses that the preference for Hushai's counsel is the LORD's doing (v. 14)."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "神怎样在人的计谋中作工？",
+        "en": "How does God work within human schemes?"
+      },
+      "answer": {
+        "zh": "第 14 节把人的选择与神的定意并列：押沙龙和人们真诚地认为户筛的主意更好，但经文告诉我们，这背后有耶和华的作为。这呼应 15:31 大卫的祷告。圣经不说明两者如何同时为真；叙事让我们看到人负责任地作选择，同时神的目的不会落空。",
+        "en": "Verse 14 sets human choice beside God's purpose: Absalom and the people sincerely think Hushai's plan better, yet the text says the LORD was behind it. It answers David's prayer in 15:31. Scripture does not explain how both are true; the narrative shows people choosing responsibly while God's purposes do not fail."
+      },
+      "relatedVerses": [
+        14
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "两位年轻人藏在井里的故事有什么作用？",
+        "en": "What role does the story of the two young men in the well play?"
+      },
+      "answer": {
+        "zh": "它是一段紧张的情报传递：使女、约拿单与亚希玛斯、童子、巴户琳的妇人，每一个小人物的行动都影响大局（17–20 节）。那位妇人盖住井口，铺上碎麦，对追兵撒谎说他们已过了河（19–20 节）。经文只是叙述，没有对这个谎言作评价；读者可以参考喇合的故事（书 2 章），不过各人对此的伦理判断有不同看法。",
+        "en": "It is a tense relay of intelligence: servant girl, Jonathan and Ahimaaz, a boy, the woman of Bahurim; each small figure affects the whole (vv. 17–20). The woman covers the well with grain and tells pursuers they have crossed (vv. 19–20). The text only narrates and passes no judgment on the lie; compare Rahab (Joshua 2), though readers differ on the ethics."
+      },
+      "relatedVerses": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "亚希多弗为什么自杀？",
+        "en": "Why does Ahithophel take his own life?"
+      },
+      "answer": {
+        "zh": "他看到自己的计谋没有被用，就知道押沙龙必败（23 节）。他先回到本城，安排家事，然后上吊。叙事没有给出更多心理描写，也没有评论。他是圣经中少数自杀的人物之一。有些读者联想到犹大（太 27:5），这是联想，不是经文的陈述。读到这类记载，可以同时想到，任何处于绝望中的人今天都可以寻求帮助。",
+        "en": "Seeing his counsel unused, he knows Absalom will fail (v. 23). He goes to his home town, sets his household in order and hangs himself. The narrative gives no inner life and no comment. He is one of few suicides in Scripture. Some recall Judas (Matthew 27:5), a link readers draw, not one the text makes. Anyone in despair today can seek help."
+      },
+      "relatedVerses": [
+        23
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "巴西莱等人为什么送来食物？",
+        "en": "Why do Shobi, Machir and Barzillai bring provisions?"
+      },
+      "answer": {
+        "zh": "他们是在约旦河东的人，包括亚扪人拿辖的儿子朔比（27 节）。他们说「民在旷野，必饥渴困乏了」（29 节），出于照顾。这表明大卫在流亡中并非无人支持，而且支持者来自不同背景。巴西莱会在 19 章再次出现。",
+        "en": "They are east of the Jordan, including Shobi son of Nahash the Ammonite (v. 27). They say the people in the wilderness must be hungry and weary (v. 29), acting out of care. It shows David in exile is not without support, and from varied backgrounds. Barzillai reappears in ch. 19."
+      },
+      "relatedVerses": [
+        27,
+        28,
+        29
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "亚希多弗的计谋",
+        "en": "Ahithophel's Plan"
+      },
+      "note": {
+        "zh": "速度与精准。",
+        "en": "Speed and precision."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "户筛的计谋",
+        "en": "Hushai's Plan"
+      },
+      "note": {
+        "zh": "借押沙龙的虚荣拖延时间。",
+        "en": "Using Absalom's vanity to buy time."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14
+      ],
+      "title": {
+        "zh": "耶和华的定意",
+        "en": "The LORD's Purpose"
+      },
+      "note": {
+        "zh": "人的选择与神的目的。",
+        "en": "Human choice and God's purpose."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27,
+        28,
+        29
+      ],
+      "title": {
+        "zh": "雪中送炭",
+        "en": "Unexpected Help"
+      },
+      "note": {
+        "zh": "在旷野中有人供应。",
+        "en": "Provision in the wilderness."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 8,
+      "word": "母熊",
+      "note": {
+        "zh": "丢了崽子的母熊，比喻极端愤怒。",
+        "en": "A bear robbed of cubs, a figure for fierce rage."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "定意",
+      "note": {
+        "zh": "原文 tsivah，「命定、吩咐」。",
+        "en": "Hebrew tsivah, 'to command, ordain'."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "碎麦",
+      "note": {
+        "zh": "盖在井口上遮掩的碎粒。",
+        "en": "Crushed grain spread to disguise the well."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "留下遗言",
+      "note": {
+        "zh": "字面是「吩咐他的家」。",
+        "en": "Literally 'commanded his household'."
+      }
+    },
+    {
+      "verse": 25,
+      "word": "亚玛撒",
+      "note": {
+        "zh": "押沙龙的元帅，是约押的表兄弟（25 节：他母亲亚比该与约押的母亲洗鲁雅是姊妹）。",
+        "en": "Absalom's commander, Joab's cousin through his mother Abigail."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "智慧与权谋并不相同。有时最好的计划会因神的定意而落空，我们可以在计划上尽力，但不要以为一切都在自己的掌控中。",
+    "en": "Wisdom is not the same as scheming. Even the best plan can fail by God's purpose; do your part, but do not think everything is in your control."
+  }
+}
