@@ -1,0 +1,251 @@
+{
+  "bookId": "1samuel",
+  "chapter": 19,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 19 章：大卫逃命",
+    "en": "1 Samuel 19: David Flees"
+  },
+  "subtitle": {
+    "zh": "他所行的都与你大有益处。",
+    "en": "His deeds have brought good to you."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "扫罗吩咐约拿单和臣仆杀大卫，约拿单劝大卫躲藏，并向父亲替大卫说好话，扫罗起誓不杀他（1–7）。大卫再次立功，恶魔又降在扫罗身上，扫罗用枪刺大卫，大卫逃走（8–10）。扫罗派人到大卫的房屋，米甲将他从窗户缒下，用神像和山羊毛枕头假装他在床上（11–17）。大卫逃到拉玛见撒母耳，同往拿约（18）。扫罗三次派人去捉，他们都受神的灵感动说话，扫罗自己去，也受感动，脱了衣服，一昼一夜露体躺卧，因此有「扫罗也列在先知中吗」的俗语（19–24）。",
+    "en": "Saul tells Jonathan and servants to kill David; Jonathan warns David to hide and pleads with his father, and Saul swears not to kill him (1–7). After another victory a harmful spirit comes on Saul and he hurls a spear at David, who flees (8–10). Saul sends men to David's house; Michal lets him down through a window and puts a household idol in the bed with a goat-hair pillow (11–17). David goes to Samuel at Ramah, and they stay at Naioth (18). Saul sends messengers three times, each prophesies; Saul himself goes and prophesies, stripping off his clothes and lying naked a day and a night, hence the proverb \"Is Saul also among the prophets?\" (19–24)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约拿单为什么能说服扫罗？",
+        "en": "Why could Jonathan persuade Saul?"
+      },
+      "answer": {
+        "zh": "4–5 节约拿单的话直接而有力：大卫没有得罪你，所行的都对你有益，杀非利士人拯救以色列是你亲眼所见，为何要流无辜人的血？扫罗一时听了并起誓（6 节）。但这誓言没有持续，说明扫罗的问题不在于不明白，而在于内心被嫉妒掌控。",
+        "en": "In vv. 4–5 Jonathan speaks directly: David has not wronged you, his deeds help you, you saw the deliverance; why shed innocent blood? Saul swears (v. 6) but it does not hold, showing his problem is not understanding but a heart gripped by jealousy."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "米甲的做法该怎么看？",
+        "en": "How to view Michal's action?"
+      },
+      "answer": {
+        "zh": "11–17 节她救了丈夫，用「神像」（teraphim）假装大卫在床上。她的做法有欺骗的成分，在 17 节她向父亲说谎。经文没有评论，读者可以看到她在父亲与丈夫之间选择了丈夫。家中有神像也反映当时家庭宗教的混杂。",
+        "en": "In vv. 11–17 she saves her husband with a household idol (teraphim) as a decoy and lies to her father in v. 17. The text does not comment; she chooses husband over father. An idol in the house also reflects mixed domestic religion."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "拿约发生了什么？",
+        "en": "What happened at Naioth?"
+      },
+      "answer": {
+        "zh": "20–24 节神的灵使扫罗的使者和扫罗自己受感说话，使他们无法抓大卫。这是神保护大卫的一个独特方式：不是以武力，而是使追捕者被神的灵压倒。扫罗脱衣露体，是对他尊严的颠覆，也表示他无法抵抗神的作为。",
+        "en": "In vv. 20–24 God's Spirit seizes Saul's messengers and Saul himself, so they cannot capture David. God protects him not by force but by overwhelming the pursuers. Saul's stripping inverts his dignity and shows he cannot resist God."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "这里的「受感说话」与 10 章有什么不同？",
+        "en": "How does this \"prophesying\" differ from ch. 10?"
+      },
+      "answer": {
+        "zh": "10 章扫罗受感说话是被立为王的确认，这里却是被神的灵制止追杀大卫，并导致他的羞辱。同一句俗语在两处有不同的含义：从惊讶，变为对一位被神弃绝的王的暗讽。",
+        "en": "In ch. 10 prophesying confirms Saul's kingship; here it halts his pursuit and brings humiliation. The same proverb shifts from astonishment to a veiled irony about a king rejected by God."
+      },
+      "relatedVerses": [
+        20,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "约拿单的劝说",
+        "en": "Jonathan's Plea"
+      },
+      "note": {
+        "zh": "「无故要杀大卫？」",
+        "en": "\"Why kill David without cause?\""
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10
+      ],
+      "title": {
+        "zh": "再一次的枪",
+        "en": "Another Spear"
+      },
+      "note": {
+        "zh": "大卫逃走。",
+        "en": "David escapes."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "米甲的救助",
+        "en": "Michal's Rescue"
+      },
+      "note": {
+        "zh": "用神像和枕头。",
+        "en": "An idol and a pillow as decoy."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "title": {
+        "zh": "拿约的灵",
+        "en": "The Spirit at Naioth"
+      },
+      "note": {
+        "zh": "扫罗也受感说话。",
+        "en": "Saul prophesies too."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 5,
+      "word": "拚命",
+      "note": {
+        "zh": "形容大卫冒着生命危险。",
+        "en": "Describes David risking his life."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "神像",
+      "note": {
+        "zh": "原文 teraphim，家中的偶像。",
+        "en": "Hebrew teraphim, household images."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "拿约",
+      "note": {
+        "zh": "「住处」，在拉玛，先知聚居之处。",
+        "en": "\"Dwellings,\" at Ramah, a prophets' settlement."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "受感说话",
+      "note": {
+        "zh": "原文 naba'，受神感动而说话。",
+        "en": "Hebrew naba', speak or act under divine impulse."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "露体",
+      "note": {
+        "zh": "表示他的权威被剥去。",
+        "en": "Signals the stripping of his authority."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神有各样方式保护他所拣选的人，有时是借朋友，有时是借妻子，有时借着神自己的灵。我们不必惧怕。",
+    "en": "God protects his chosen in many ways, through a friend, a spouse or his Spirit. We need not fear."
+  }
+}

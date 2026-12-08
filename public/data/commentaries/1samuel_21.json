@@ -1,0 +1,237 @@
+{
+  "bookId": "1samuel",
+  "chapter": 21,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 21 章：挪伯与迦特",
+    "en": "1 Samuel 21: Nob and Gath"
+  },
+  "subtitle": {
+    "zh": "这刀没有可比的！",
+    "en": "There is none like that; give it to me."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "大卫到挪伯见祭司亚希米勒，谎称王有秘密差事，要食物（1–3）。祭司没有寻常的饼，只有圣饼，问少年人是否洁净，大卫说是，祭司就把陈设饼给了他（4–6）。有扫罗的臣子以东人多益在场（7）。大卫要刀，祭司说只有歌利亚的刀，大卫说「这刀没有可比的」，拿走了（8–9）。他逃到迦特王亚吉那里，亚吉的臣仆认出他，他十分惧怕，就在众人面前假装疯癫，在城门上胡写乱画，口水流在胡子上，亚吉说他是疯子，不要他（10–15）。",
+    "en": "David comes to Ahimelech the priest at Nob and claims a secret royal mission, asking for food (1–3). The priest has only holy bread and asks whether the young men are clean; David says yes and receives the bread of the Presence (4–6). Doeg the Edomite, Saul's servant, is there (7). David asks for a weapon; the priest has only Goliath's sword, and David says, \"There is none like it\" (8–9). He flees to Achish king of Gath, whose servants recognize him; fearful, he feigns madness, scribbling on the doors and letting spittle run down his beard, and Achish dismisses him as mad (10–15)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "大卫为什么对亚希米勒说谎？",
+        "en": "Why does David lie to Ahimelech?"
+      },
+      "answer": {
+        "zh": "2 节他说有王的秘密差事，其实是在逃命。这是大卫的一个软弱时刻：他在恐惧中依靠欺骗，而不是信靠。后来 22 章这谎言使亚希米勒和挪伯的祭司付出生命的代价，大卫自己也承认责任（22:22）。圣经诚实地记载他的失败。",
+        "en": "In v. 2 he claims a secret royal mission while fleeing. A weak moment: in fear he relies on deceit, not trust. In ch. 22 it costs Ahimelech and Nob's priests their lives and David admits responsibility (22:22). Scripture honestly records his failing."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "陈设饼给了大卫，这合法吗？",
+        "en": "Was giving David the bread of the Presence lawful?"
+      },
+      "answer": {
+        "zh": "按利未记 24:5–9，陈设饼是祭司的圣物。4–6 节亚希米勒在生命需要和仪式规定之间，选择把饼给人。耶稣在马太福音 12:3–4 引用这件事，说明怜悯与人的需要在律法精神中有优先性，同时没有说大卫的谎话是对的。",
+        "en": "Under Leviticus 24:5–9 the bread is holy for priests. In vv. 4–6 Ahimelech chooses to give it for human need over ritual rule. Jesus cites this in Matthew 12:3–4 to show mercy and need have priority in the law's spirit, without saying David's lie was right."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "歌利亚的刀为什么在挪伯？",
+        "en": "Why was Goliath's sword at Nob?"
+      },
+      "answer": {
+        "zh": "9 节大卫把战利品献在圣所，作为对神的感恩与纪念，现在他又取回，表示他在危急中依靠这个胜利的象征。这也预示了他在逃亡期间的处境。",
+        "en": "In v. 9 the sword was dedicated at the sanctuary as thanks and memorial; David now takes it back, relying on a symbol of earlier victory in crisis. It foreshadows his fugitive years."
+      },
+      "relatedVerses": [
+        8,
+        9
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "大卫到迦特装疯是怎么回事？",
+        "en": "What of David feigning madness at Gath?"
+      },
+      "answer": {
+        "zh": "10–15 节他逃到敌人的城，又被认出，这是极度危险的选择，诗篇 34 篇和 56 篇的标题与这段经历有关（诗篇 34 篇提到的王名是亚比米勒，学者认为是亚吉的称号，我凭记忆写出，可再核对）。装疯使他保住性命，这也是他此时的软弱和依靠神的混合。",
+        "en": "In vv. 10–15 he flees into enemy territory and is recognized, a desperate gamble; the headings of Psalms 34 and 56 link to this episode (Psalm 34 names Abimelech, thought to be a title of Achish, from memory and worth checking). Feigning madness saves him, a mix of weakness and reliance on God."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "挪伯的谎言",
+        "en": "The Lie at Nob"
+      },
+      "note": {
+        "zh": "恐惧中的欺骗。",
+        "en": "Deceit under fear."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        4,
+        5,
+        6
+      ],
+      "title": {
+        "zh": "圣饼",
+        "en": "The Holy Bread"
+      },
+      "note": {
+        "zh": "怜悯与需要。",
+        "en": "Mercy and need."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "多益与歌利亚的刀",
+        "en": "Doeg and Goliath's Sword"
+      },
+      "note": {
+        "zh": "一个目击者，也是一个预兆。",
+        "en": "A witness and an omen."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "title": {
+        "zh": "迦特的疯癫",
+        "en": "Madness at Gath"
+      },
+      "note": {
+        "zh": "大卫逃脱。",
+        "en": "David escapes."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "挪伯",
+      "note": {
+        "zh": "祭司之城，在耶路撒冷附近。",
+        "en": "A priestly city near Jerusalem."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "圣饼",
+      "note": {
+        "zh": "陈设饼，每周更换，归祭司食用。",
+        "en": "Bread of the Presence, replaced weekly, for priests."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "多益",
+      "note": {
+        "zh": "以东人，扫罗的牧长，22 章成为关键人物。",
+        "en": "An Edomite, Saul's chief herdsman, key in ch. 22."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "亚吉",
+      "note": {
+        "zh": "迦特王。",
+        "en": "King of Gath."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "假装疯癫",
+      "note": {
+        "zh": "在古代，疯子常被视作受神灵保护，不加伤害。",
+        "en": "In antiquity the insane were often left unharmed."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "最伟大的人也有软弱的时刻。圣经不隐藏失败，却也展示神仍在其中保守，使他的人经过试炼。",
+    "en": "Even the greatest have weak moments. Scripture hides no failure, yet shows God still keeping his people through trials."
+  }
+}

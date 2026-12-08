@@ -1,0 +1,240 @@
+{
+  "bookId": "1samuel",
+  "chapter": 18,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 18 章：约拿单与大卫、扫罗的嫉妒",
+    "en": "1 Samuel 18: Jonathan, David and Saul's Jealousy"
+  },
+  "subtitle": {
+    "zh": "约拿单的心与大卫的心深相契合。",
+    "en": "The soul of Jonathan was knit to the soul of David."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "约拿单与大卫心灵契合，爱他如同自己的性命，与他结盟，把外袍、战衣、刀、弓、腰带都给了他（1–4）。大卫做事精明，扫罗立他作战士长（5）。得胜归来，妇女们唱「扫罗杀死千千，大卫杀死万万」，扫罗发怒，从此怒视大卫（6–9）。次日恶魔降在扫罗身上，他两次用枪刺大卫，都被躲过（10–11）。扫罗惧怕大卫，因为耶和华离开自己，与大卫同在（12–16）。他答应把女儿米拉给大卫却食言，又因米甲爱大卫，要借非利士人的手害他，要求一百非利士人的阳皮为聘礼，大卫却杀了二百（17–27）。扫罗更怕大卫，常作他的仇敌（28–30）。",
+    "en": "Jonathan's soul is knit to David's; he loves him as his own life, makes a covenant, and gives him his robe, armor, sword, bow and belt (1–4). David succeeds and Saul sets him over the men of war (5). After victory women sing, \"Saul has struck his thousands, and David his ten thousands,\" and Saul, angry, eyes David from then on (6–9). Next day a harmful spirit comes on Saul and he twice hurls a spear at David, who evades (10–11). Saul fears David because the LORD has left him and is with David (12–16). He offers Merab but gives her to another, then, because Michal loves David, plots to have the Philistines kill him by demanding a hundred foreskins as a bride-price; David brings two hundred (17–27). Saul fears him more and becomes his enemy continually (28–30)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约拿单对大卫的爱是怎样的爱？",
+        "en": "What kind of love is Jonathan's for David?"
+      },
+      "answer": {
+        "zh": "1、3 节「爱他如同爱自己的性命」是古代近东盟约的语言，表示忠诚与委身，与 20 章的盟约相连。约拿单是王子，却把战衣和兵器交给大卫，放弃了自己的继承权。这是一种非同寻常的友谊，在圣经里常被当作忠诚的榜样。",
+        "en": "\"Love him as his own soul\" (vv. 1, 3) is the language of ancient Near Eastern covenant, meaning loyalty and commitment, tied to the pact in ch. 20. A prince, Jonathan gives David his robe and weapons, surrendering his claim. It is an exceptional friendship, often held up as a model of loyalty."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "扫罗的嫉妒是怎样发展的？",
+        "en": "How does Saul's jealousy develop?"
+      },
+      "answer": {
+        "zh": "从 7 节的歌词，到 8 节「只剩下王位没有给他了」，再到 9 节「怒视」，10–11 节试图刺杀，17、21、25 节用婚姻和聘礼设计陷害。嫉妒从内心的不安，变成谋杀的计划。12 节说明根源：他看见耶和华离开自己，与大卫同在。",
+        "en": "From the song (v. 7) to \"only the kingdom is left\" (v. 8), to eyeing David (v. 9), attempts to spear him (vv. 10–11), and schemes via marriage and bride-price (vv. 17, 21, 25): jealousy grows from unease into murder plots. The root is in v. 12: he sees the LORD has left him and is with David."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "一百阳皮的聘礼是什么意思？",
+        "en": "What is the hundred-foreskin bride-price?"
+      },
+      "answer": {
+        "zh": "25 节扫罗不要金钱，要一百非利士人的阳皮，实际是要大卫去送命。27 节大卫交了二百，超过要求。古代战争的残酷细节，经文如实记载，读者不应把它当作聘礼的模式。",
+        "en": "In v. 25 Saul asks no money but a hundred Philistine foreskins, really sending David to his death. David brings two hundred (v. 27). It records ancient war's brutality; it is no model for marriage customs."
+      },
+      "relatedVerses": [
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "米甲爱大卫，有什么暗示？",
+        "en": "What does Michal's love imply?"
+      },
+      "answer": {
+        "zh": "20 节说「米甲爱大卫」，是圣经里少见的明确记载女性对男性的爱。这为扫罗设下的陷阱，却也成为大卫后来逃命时的保护（19 章）。她后来的命运在撒母耳记下 6 章又有曲折。",
+        "en": "Verse 20 states \"Michal loved David,\" a rare explicit record of a woman's love for a man. It serves Saul's trap yet protects David later (ch. 19). Her later fate has turns in 2 Samuel 6."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        27,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "约拿单的盟约",
+        "en": "Jonathan's Covenant"
+      },
+      "note": {
+        "zh": "把外袍和兵器给了大卫。",
+        "en": "He gives David robe and weapons."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "title": {
+        "zh": "千千与万万",
+        "en": "Thousands and Ten Thousands"
+      },
+      "note": {
+        "zh": "妇女的歌引发嫉妒。",
+        "en": "The women's song triggers jealousy."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        10,
+        11,
+        12
+      ],
+      "title": {
+        "zh": "刺向大卫的枪",
+        "en": "The Spear"
+      },
+      "note": {
+        "zh": "两次躲避。",
+        "en": "Twice he evades."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        25,
+        26,
+        27
+      ],
+      "title": {
+        "zh": "陷害的聘礼",
+        "en": "A Deadly Bride-Price"
+      },
+      "note": {
+        "zh": "扫罗借婚事设计。",
+        "en": "Saul uses marriage to scheme."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "契合",
+      "note": {
+        "zh": "原文 qashar，「联结」。",
+        "en": "Hebrew qashar, \"to bind.\""
+      }
+    },
+    {
+      "verse": 4,
+      "word": "外袍",
+      "note": {
+        "zh": "王子的外袍，象征地位的让渡。",
+        "en": "A prince's robe, symbolizing transfer of standing."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "只剩下王位",
+      "note": {
+        "zh": "扫罗在歌词里读出威胁。",
+        "en": "Saul reads a threat in the song."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "怒视",
+      "note": {
+        "zh": "原文 'avan，「怀疑地注视」。",
+        "en": "Hebrew 'avan, \"to look at with suspicion.\""
+      }
+    },
+    {
+      "verse": 21,
+      "word": "网罗",
+      "note": {
+        "zh": "这个词在士师记也用于被拜偶像绊住。",
+        "en": "Same word as the snare of idols in Judges."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "嫉妒会使人把别人的成功看作自己的威胁。真正的友谊，是为别人的蒙福真心欢喜。",
+    "en": "Jealousy makes another's success a threat. True friendship rejoices in another's blessing."
+  }
+}

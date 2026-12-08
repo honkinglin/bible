@@ -1,0 +1,244 @@
+{
+  "bookId": "1samuel",
+  "chapter": 20,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 20 章：约拿单的盟约",
+    "en": "1 Samuel 20: Jonathan's Covenant"
+  },
+  "subtitle": {
+    "zh": "愿耶和华在你我中间，并你我后裔中间为证，直到永远。",
+    "en": "The LORD shall be between me and you, and between my offspring and your offspring forever."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "大卫问约拿单他有什么罪，约拿单说父亲不会瞒他，大卫说扫罗知道他们的情谊，所以瞒着他（1–3）。他们定计：初一大卫不赴王席，约拿单观察扫罗的反应（4–7）。大卫请约拿单施恩，约拿单与他结盟，请他永不绝他家的恩惠（8–17）。约拿单约定用射箭作暗号（18–23）。扫罗发现大卫缺席，向约拿单发怒，咒骂他，说大卫活着他的国位站立不住，抡枪要刺约拿单（24–33）。约拿单气忿，愁烦，次日以射箭向童子示意，大卫知道要逃（34–40）。二人亲嘴，哭泣，约拿单说：「你平平安安地去吧」，并重申盟誓（41–42）。",
+    "en": "David asks Jonathan what his offense is; Jonathan says his father hides nothing from him; David says Saul knows their friendship (1–3). They plan: David will miss the new moon meal and Jonathan will watch Saul (4–7). David asks for kindness; Jonathan covenants and asks David never to cut off his house (8–17). They agree on an arrow signal (18–23). Saul notices David's absence, rages at Jonathan, says David's life endangers Jonathan's kingdom, and hurls a spear at him (24–33). Jonathan, grieved, signals with arrows and David knows to flee (34–40). They kiss, weep, and Jonathan says \"Go in peace,\" reaffirming the oath (41–42)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "约拿单为什么愿意违背父亲、帮助大卫？",
+        "en": "Why does Jonathan side with David against his father?"
+      },
+      "answer": {
+        "zh": "约拿单知道神已拣选大卫（13 节「愿耶和华与你同在，如同从前与我父亲同在一样」，这是他对未来的认识），也有对大卫的情谊。他放弃了自己的王位继承。这种忠诚并不是背叛父亲，而是在两种义务冲突时，选择对神的旨意与公义的忠诚。",
+        "en": "Jonathan recognizes God's choice of David (v. 13: \"may the LORD be with you as he has been with my father\") and loves him. He gives up his claim to the throne. It is not betrayal of his father but fidelity to God's purpose and justice when duties conflict."
+      },
+      "relatedVerses": [
+        2,
+        4,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "约拿单为什么要求大卫「永不向我家绝了恩惠」？",
+        "en": "Why does Jonathan ask David never to cut off kindness to his house?"
+      },
+      "answer": {
+        "zh": "14–15 节在古代，新王常杀前朝王室。约拿单预见大卫会得国，所以请他以「耶和华的慈爱」对待自己的后裔。后来大卫善待约拿单的儿子米非波设（撒母耳记下 9 章），就是对这个盟约的实现。",
+        "en": "In vv. 14–15 new kings often killed the former dynasty. Jonathan foresees David's reign and asks for \"the LORD's steadfast love\" toward his descendants. David's kindness to Mephibosheth (2 Samuel 9) fulfills it."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17,
+        42
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "扫罗对约拿单的咒骂说明了什么？",
+        "en": "What does Saul's tirade show?"
+      },
+      "answer": {
+        "zh": "30–31 节扫罗侮辱约拿单的母亲，并把自己的王位保障置于一切之上：「你和你的国位必站立不住」。他把神的拣选当作个人王朝的威胁，而没有想到顺服。他对亲生儿子也抡枪要刺（33 节），说明嫉妒已使他丧失理智。",
+        "en": "In vv. 30–31 Saul insults Jonathan's mother and puts his dynasty above all: \"your kingdom will not be established.\" He sees God's choice as a threat to his house, not a call to submit. He even hurls a spear at his son (v. 33), showing jealousy has overtaken reason."
+      },
+      "relatedVerses": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "约拿单与大卫的友谊给我们什么榜样？",
+        "en": "What does their friendship model?"
+      },
+      "answer": {
+        "zh": "这段友谊的特点是：以神为中间者（12、23、42 节「耶和华在你我中间」）、愿意舍弃自己的利益、不嫉妒对方的蒙福、对未来家人的责任。41 节两人哭泣，说明这是深厚的情感，没有掩饰。",
+        "en": "The friendship features God as the mediator (vv. 12, 23, 42, \"the LORD between you and me\"), willingness to give up self-interest, no envy at the other's blessing, and responsibility for each other's families. In v. 41 they weep openly, a deep and unconcealed affection."
+      },
+      "relatedVerses": [
+        12,
+        23,
+        41,
+        42
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3
+      ],
+      "title": {
+        "zh": "大卫的问",
+        "en": "David's Question"
+      },
+      "note": {
+        "zh": "「我有什么罪？」",
+        "en": "\"What is my guilt?\""
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": {
+        "zh": "盟约与恩惠",
+        "en": "Covenant and Kindness"
+      },
+      "note": {
+        "zh": "永不绝他家的恩惠。",
+        "en": "Never cut off his house's kindness."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "title": {
+        "zh": "扫罗的怒火",
+        "en": "Saul's Rage"
+      },
+      "note": {
+        "zh": "连儿子也被抡枪。",
+        "en": "He hurls a spear even at his son."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        41,
+        42
+      ],
+      "title": {
+        "zh": "别离",
+        "en": "Parting"
+      },
+      "note": {
+        "zh": "二人哭泣，重申盟誓。",
+        "en": "They weep and reaffirm the oath."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 8,
+      "word": "施恩",
+      "note": {
+        "zh": "原文 chesed，盟约的慈爱。",
+        "en": "Hebrew chesed, covenant loyalty."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "为证",
+      "note": {
+        "zh": "约拿单以耶和华为证人。",
+        "en": "Jonathan calls the LORD as witness."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "以色",
+      "note": {
+        "zh": "一块石头的地方，作为藏身处。",
+        "en": "A stone landmark used as a hiding place."
+      }
+    },
+    {
+      "verse": 30,
+      "word": "顽梗背逆之妇人",
+      "note": {
+        "zh": "一句侮辱的话。",
+        "en": "An insulting phrase."
+      }
+    },
+    {
+      "verse": 42,
+      "word": "平平安安",
+      "note": {
+        "zh": "原文 shalom。",
+        "en": "Hebrew shalom."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "真正的友谊，是在神面前互相委身，即使要付上代价，也不放弃对对方家人的责任。",
+    "en": "True friendship pledges before God, even at cost, and keeps responsibility for the other's family."
+  }
+}

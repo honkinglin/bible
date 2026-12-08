@@ -1,0 +1,250 @@
+{
+  "bookId": "1samuel",
+  "chapter": 12,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 12 章：撒母耳的告别",
+    "en": "1 Samuel 12: Samuel's Farewell"
+  },
+  "subtitle": {
+    "zh": "你们若敬畏耶和华，事奉他，听从他的话……就好了。",
+    "en": "If you will fear the LORD and serve him and obey his voice... it will be well."
+  },
+  "readingTime": "6 min",
+  "funOverview": {
+    "zh": "撒母耳在吉甲对众人说话：王已经立了，他自己从幼年直到年老都在他们面前行，请他们作见证他从未欺压或受贿（1–5）。他回顾历史：神救他们出埃及，他们忘记神，被交在敌人手中，呼求，神差遣士师拯救（6–11）。然而亚扪王来时，他们却要求立王，其实耶和华是他们的王（12）。若王和百姓都敬畏、事奉、听从神就好，不然神的手要攻击他们（13–15）。撒母耳求告，神在割麦子时打雷降雨，众民惧怕，承认罪上加罪（16–19）。撒母耳说不要惧怕，不要偏离耶和华，神不撇弃他的子民，他必不停止祷告，并以善道指教（20–24）。若仍作恶，百姓和王必一同灭亡（25）。",
+    "en": "At Gilgal Samuel addresses Israel: the king is in place, he himself has walked before them from youth to old age, and he asks them to witness he never defrauded or took bribes (1–5). He rehearses history: God saved them from Egypt, they forgot him, were sold to enemies, cried out, and God sent judges (6–11). Yet when Nahash came they demanded a king, though the LORD was their king (12). If both king and people fear, serve and obey God, well; otherwise his hand will be against them (13–15). Samuel calls on God and he sends thunder and rain in wheat harvest; the people fear and confess adding evil to sin (16–19). Samuel says do not fear, do not turn aside, the LORD will not forsake his people, and he will not cease praying and teaching the good way (20–24). If they still do evil, both they and their king will perish (25)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "撒母耳为什么要先为自己的清白作见证？",
+        "en": "Why does Samuel first call witnesses to his integrity?"
+      },
+      "answer": {
+        "zh": "3–5 节在交出领导权的时刻，他要众人公开证明他没有欺压、没有受贿，这与 8:3 他儿子的败坏形成对照。在权力交接的时刻先谈品格，说明领袖的资格不在于才干，而在于清白。",
+        "en": "In vv. 3–5, at the handover of leadership, he has the people publicly affirm he never oppressed or took bribes, contrasting his sons in 8:3. Speaking of character at a transition shows leadership rests on integrity, not only ability."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "这段历史回顾要说明什么？",
+        "en": "What does the historical review show?"
+      },
+      "answer": {
+        "zh": "6–11 节重复士师记的循环：背叛、受压、呼求、拯救。撒母耳点名耶路·巴力、比但、耶弗他和他自己。「比但」不见于士师记，有人认为可能指巴拉（七十士译本如此读）或另一位人物，我凭记忆写出，可再核对。要点是：每一次的拯救都是神的作为。",
+        "en": "Verses 6–11 repeat Judges' cycle: apostasy, oppression, cry, deliverance. Samuel names Jerubbaal, Bedan, Jephthah and himself. \"Bedan\" is not in Judges; some think Barak (as the Septuagint reads) or another figure, written from memory and worth checking. The point: each deliverance was God's work."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "割麦时打雷是什么意思？",
+        "en": "What is the thunder in wheat harvest?"
+      },
+      "answer": {
+        "zh": "17–18 节在旱季的割麦期（约五、六月）打雷降雨极不寻常，会毁坏庄稼，是神迹的记号。它向百姓证明要求立王的事「在耶和华面前犯大罪了」。他们的惧怕促成了认罪。",
+        "en": "Thunder and rain in the dry wheat harvest (around May–June) is highly unusual and harms crops, a sign from God. It shows them their request was a great wickedness. Their fear leads to confession."
+      },
+      "relatedVerses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「不撇弃他的子民」的根据是什么？",
+        "en": "What grounds \"God will not forsake his people\"?"
+      },
+      "answer": {
+        "zh": "22 节「因他的大名」，不是因为百姓的好，而是因为神自己的名与他的拣选。这既是对认罪的百姓的安慰，也说明他们的前途不是靠自己的好，而是靠神的信实。接下来仍要求顺从（24–25 节）。",
+        "en": "Verse 22 grounds it \"for his great name's sake,\" not the people's goodness but God's own name and choice. It comforts the repentant yet their future rests on his faithfulness, and obedience is still required (vv. 24–25)."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": {
+        "zh": "清白的见证",
+        "en": "A Witness to Integrity"
+      },
+      "note": {
+        "zh": "撒母耳没有欺压，没有受贿。",
+        "en": "He neither oppressed nor took bribes."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "title": {
+        "zh": "回顾救恩",
+        "en": "Recalling Salvation"
+      },
+      "note": {
+        "zh": "循环与拯救。",
+        "en": "The cycle and deliverance."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "title": {
+        "zh": "雷与雨",
+        "en": "Thunder and Rain"
+      },
+      "note": {
+        "zh": "神迹使百姓认罪。",
+        "en": "A sign leads to confession."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "title": {
+        "zh": "不要惧怕，只要事奉",
+        "en": "Do Not Fear, Only Serve"
+      },
+      "note": {
+        "zh": "因神的名不撇弃。",
+        "en": "God will not forsake, for his name's sake."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 3,
+      "word": "受膏者",
+      "note": {
+        "zh": "指王扫罗，也提醒王在神的权柄之下。",
+        "en": "Saul, a reminder the king stands under God's authority."
+      }
+    },
+    {
+      "verse": 11,
+      "word": "比但",
+      "note": {
+        "zh": "经文中不详，七十士译本或读作巴拉。",
+        "en": "Obscure; the Septuagint may read Barak."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "割麦子",
+      "note": {
+        "zh": "旱季，雷雨不常见。",
+        "en": "Dry season; rain was unusual."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "大名",
+      "note": {
+        "zh": "神的名与他的约相连。",
+        "en": "God's name is bound to his covenant."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "祷告",
+      "note": {
+        "zh": "撒母耳视停止代求为得罪神。",
+        "en": "Samuel calls ceasing to intercede a sin against God."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "告别时最重要的话，是清白的生命和对神的信靠。即使知道我们犯了错，神仍愿意与我们同行。",
+    "en": "The most important words at parting are an upright life and trust in God. Even when we have erred, he is willing to walk with us."
+  }
+}

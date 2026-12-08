@@ -1,0 +1,235 @@
+{
+  "bookId": "1samuel",
+  "chapter": 16,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-07",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "撒母耳记上 第 16 章：大卫被膏",
+    "en": "1 Samuel 16: David Anointed"
+  },
+  "subtitle": {
+    "zh": "人是看外貌；耶和华是看内心。",
+    "en": "Man looks on the outward appearance, but the LORD looks on the heart."
+  },
+  "readingTime": "7 min",
+  "funOverview": {
+    "zh": "耶和华对撒母耳说不要再为扫罗悲伤，去伯利恒的耶西家，预定一个作王的（1）。撒母耳怕扫罗，神指示带牛犊献祭（2–3）。撒母耳见以利押，以为是他，耶和华说不要看外貌和身材，耶和华看内心（4–7）。耶西的七个儿子经过，都不是，最小的大卫在放羊，被叫来，面色光红，容貌俊美，耶和华说「这就是他」，撒母耳膏了他，耶和华的灵大大感动大卫（8–13）。耶和华的灵离开扫罗，有恶魔从耶和华那里来扰乱他（14）。臣仆建议找人弹琴，大卫被推荐，来侍立扫罗，扫罗喜爱他，作他拿兵器的人，琴声使恶魔离开（15–23）。",
+    "en": "The LORD tells Samuel to stop grieving Saul and go to Jesse of Bethlehem, for he has chosen a king among his sons (1). Samuel fears Saul; God says to take a heifer and sacrifice (2–3). When Samuel sees Eliab he thinks he is the one; the LORD says do not look on appearance or height, for the LORD looks on the heart (4–7). Seven sons pass; none is chosen; the youngest, David, is shepherding and is called; ruddy and handsome, he is the one, Samuel anoints him and the Spirit rushes on David (8–13). The Spirit departs from Saul and a harmful spirit from the LORD torments him (14). His servants propose a musician; David is recommended, serves Saul, becomes his armor-bearer and his music relieves Saul (15–23)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "「耶和华是看内心」是什么意思？",
+        "en": "What does \"the LORD looks on the heart\" mean?"
+      },
+      "answer": {
+        "zh": "7 节撒母耳以为以利押的身材外貌合适，神说不是。「内心」在希伯来思想里指思想、意志和性情。这不是说外貌不重要，而是人的评价标准不是神的。与 9 章扫罗的外貌（身材高大）形成对比。",
+        "en": "In v. 7 Samuel thinks Eliab's stature fits, but God says no. In Hebrew thought the \"heart\" is mind, will and character. This does not deny appearance matters but says human criteria are not God's, contrasting Saul's stature in ch. 9."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        11,
+        12
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么撒母耳要说是去献祭？",
+        "en": "Why does Samuel say he is going to sacrifice?"
+      },
+      "answer": {
+        "zh": "2–3 节神让他带着真实的理由（他确实要献祭）去，使他不必说谎，同时保护他免于扫罗的怀疑。这说明神的指示常常实际、带着智慧。不过，这事在伦理上有争议，读者对「隐瞒目的」是否算欺骗有不同看法，我们可以承认这个难点。",
+        "en": "In vv. 2–3 God has him give a true reason (he does sacrifice) so he need not lie, while shielding him from Saul's suspicion. God's guidance is practical and wise. Whether concealing the full purpose counts as deception is debated; we can admit the difficulty."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「恶魔从耶和华那里来」是什么？",
+        "en": "What is the \"harmful spirit from the LORD\"?"
+      },
+      "answer": {
+        "zh": "14 节与士师记 9:23 的 ruach ra'ah 相同，可译「恶的灵」「扰乱的灵」。有人理解为神允许一种痛苦的心灵状态（包含忧郁、恐惧、愤怒）临到扫罗，作为他离弃神的结果；也有人理解为实际的灵体。经文没有解释，我们应谨慎。同时要注意：经文把责任落在扫罗自己的悖逆（15 章）。",
+        "en": "Verse 14 uses ruach ra'ah, as in Judges 9:23, \"evil/troubling spirit.\" Some read God permitting a distressing mental state (depression, fear, rage) on Saul after he abandoned God; others a real spiritual being. The text does not explain, so caution is needed. Responsibility rests on Saul's own rebellion (ch. 15)."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        23
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "大卫是怎样的人？",
+        "en": "What kind of man is David?"
+      },
+      "answer": {
+        "zh": "18 节的描述：善于弹琴、大有勇敢的战士、说话合宜、容貌俊美、「耶和华也与他同在」。最重要的是 13 节：神的灵感动他。他是牧人，在没人注意的地方被拣选，这也预示了他在诗篇与历史中的角色。",
+        "en": "Verse 18 describes him as a skilled musician, valiant warrior, prudent speaker, handsome, and \"the LORD is with him.\" Most important is v. 13: the Spirit rushes on him. A shepherd chosen where unnoticed, foreshadowing his role in Psalms and history."
+      },
+      "relatedVerses": [
+        11,
+        12,
+        13,
+        18
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1
+      ],
+      "title": {
+        "zh": "不要再悲伤",
+        "en": "Grieve No Longer"
+      },
+      "note": {
+        "zh": "神已另有计划。",
+        "en": "God has a new plan."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        6,
+        7
+      ],
+      "title": {
+        "zh": "神看内心",
+        "en": "God Looks on the Heart"
+      },
+      "note": {
+        "zh": "不看外貌和身材。",
+        "en": "Not appearance or height."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "最小的被膏",
+        "en": "The Youngest Anointed"
+      },
+      "note": {
+        "zh": "耶和华的灵感动大卫。",
+        "en": "The Spirit rushes on David."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        14,
+        15,
+        16,
+        23
+      ],
+      "title": {
+        "zh": "琴声与恶魔",
+        "en": "Music and the Troubling Spirit"
+      },
+      "note": {
+        "zh": "大卫进入扫罗的宫廷。",
+        "en": "David enters Saul's court."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "预定",
+      "note": {
+        "zh": "原文 ra'ah，「看见、预备」。",
+        "en": "Hebrew ra'ah, \"to see, to provide.\""
+      }
+    },
+    {
+      "verse": 7,
+      "word": "内心",
+      "note": {
+        "zh": "原文 levav，思想、意志和性情的中心。",
+        "en": "Hebrew levav, center of thought, will and character."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "光红",
+      "note": {
+        "zh": "指健康红润的肤色。",
+        "en": "Healthy, reddish complexion."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "大大感动",
+      "note": {
+        "zh": "原文 tsalach。",
+        "en": "Hebrew tsalach."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "恶魔",
+      "note": {
+        "zh": "原文 ruach ra'ah。",
+        "en": "Hebrew ruach ra'ah."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的拣选不依据外表或资历。我们也要学会用神的眼光看人，也要留意自己的内心。",
+    "en": "God's choice does not follow looks or credentials. Learn to see people as God does, and examine your own heart."
+  }
+}
