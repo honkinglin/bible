@@ -1,0 +1,305 @@
+{
+  "bookId": "acts",
+  "chapter": 8,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 8 章：腓利与太监",
+    "en": "Acts 8: Philip and the Ethiopian"
+  },
+  "subtitle": {
+    "zh": "腓利就开口从这经上起，对他传讲耶稣",
+    "en": "Philip began with this very Scripture and told him the good news about Jesus."
+  },
+  "readingTime": "8 min",
+  "funOverview": {
+    "zh": "司提反死后，教会被逼迫，门徒分散，扫罗残害教会（1–3）。分散的人传道，腓利到撒马利亚宣讲基督，行神迹，城里大有欢喜（4–8）。行邪术的西门也信了受洗（9–13）。使徒彼得、约翰来为他们按手祷告，他们受圣灵；西门想用钱买这权柄，彼得严厉责备，劝他悔改（14–24）。天使吩咐腓利往迦萨路上去，他遇见一位读以赛亚书的衣索匹亚太监，对他讲解耶稣，太监受洗，欢欢喜喜地走路（26–40）。",
+    "en": "After Stephen, the church is persecuted and scattered while Saul ravages it (1–3). The scattered preach; Philip proclaims Christ in Samaria with signs and great joy (4–8). Simon the sorcerer believes and is baptized (9–13). Peter and John come, pray and lay hands so they receive the Spirit; Simon tries to buy the power and is sharply rebuked, urged to repent (14–24). An angel sends Philip on the Gaza road, where he meets an Ethiopian official reading Isaiah, explains Jesus, baptizes him, and the man goes on rejoicing (26–40)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "撒马利亚人接受福音有什么意义？",
+        "en": "Why does Samaria's reception matter?"
+      },
+      "answer": {
+        "zh": "撒马利亚人是与犹太人长期有隔阂的群体（凭记忆，需核对：约翰福音 4 章）。他们接受福音，是第 1 章 8 节的见证开始向外扩展。使徒来按手，说明耶路撒冷教会认可了这一步。",
+        "en": "Samaritans were long estranged from Jews (from memory; to be checked: John 4). Their reception begins the outward move of 1:8. The apostles' coming and laying on of hands show Jerusalem recognized the step."
+      },
+      "relatedVerses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "为什么撒马利亚人受洗后才受圣灵？",
+        "en": "Why did the Samaritans receive the Spirit after baptism?"
+      },
+      "answer": {
+        "zh": "这是使徒行传里一个特殊的处境，神学家对其含义有多种解释，包括这是撒马利亚教会与耶路撒冷合一的标志。不宜把它当作一般的次序规则。",
+        "en": "A special setting in Acts, with various theological explanations, including that it signals unity between Samaria and Jerusalem. It should not be taken as a general rule of sequence."
+      },
+      "relatedVerses": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "西门的罪是什么？",
+        "en": "What was Simon's sin?"
+      },
+      "answer": {
+        "zh": "他想用钱买圣灵的权柄，把神的恩赐当作可买卖的商品（20 节）。后来「买卖圣职」的说法源于他的名字（凭记忆，需核对）。彼得的话很严厉，同时也给他悔改的机会。",
+        "en": "He tried to buy the Spirit's power, treating God's gift as a commodity (v. 20). 'Simony' is named for him (from memory; to be checked). Peter's words are severe yet offer him a chance to repent."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "衣索匹亚太监的身份有什么意义？",
+        "en": "What is the significance of the Ethiopian eunuch?"
+      },
+      "answer": {
+        "zh": "他是外国人，又是太监，在当时的宗教环境中可能被排除在殿的敬拜之外（凭记忆，需核对：申命记 23 章）。他来耶路撒冷礼拜，读以赛亚书，并被接纳受洗。读者可以看到福音向边缘者敞开。关于他是否是犹太人或敬畏神者，学者有不同的意见。",
+        "en": "A foreigner and a eunuch, perhaps excluded from full temple worship (from memory; to be checked: Deuteronomy 23). He comes to Jerusalem to worship, reads Isaiah and is accepted for baptism: the gospel opens to those on the margins. Whether he was a Jew or God-fearer is debated."
+      },
+      "relatedVerses": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        38,
+        39
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "以赛亚书这段是指谁？",
+        "en": "Who is the Isaiah passage about?"
+      },
+      "answer": {
+        "zh": "这是以赛亚书 53 章的受苦仆人（凭记忆，需核对）。太监问「是指着自己呢？是指着别人呢？」历来有不同的读法。腓利从这里开始对他传讲耶稣。读者可以并列几种读法。",
+        "en": "Isaiah 53's suffering servant (from memory; to be checked). The eunuch asks whether it speaks of himself or another; readings differ. Philip begins from here to speak of Jesus. Readers may hold the readings side by side."
+      },
+      "relatedVerses": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "title": {
+        "zh": "被逼迫而分散",
+        "en": "Scattered by Persecution"
+      },
+      "note": {
+        "zh": "门徒被分散，却到处传道。",
+        "en": "The disciples are scattered yet preach everywhere."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "title": {
+        "zh": "撒马利亚的欢喜",
+        "en": "Joy in Samaria"
+      },
+      "note": {
+        "zh": "腓利宣讲基督，城里大有欢喜；西门也信了。",
+        "en": "Philip proclaims Christ; joy in the city; even Simon believes."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "title": {
+        "zh": "买圣灵的企图",
+        "en": "Trying to Buy the Spirit"
+      },
+      "note": {
+        "zh": "西门想用钱买权柄，彼得责备并劝悔改。",
+        "en": "Simon tries to buy power; Peter rebukes and urges repentance."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        38,
+        39,
+        40
+      ],
+      "title": {
+        "zh": "迦萨路上",
+        "en": "On the Gaza Road"
+      },
+      "note": {
+        "zh": "腓利从以赛亚书向太监讲耶稣，他受洗，欢喜走路。",
+        "en": "Philip explains Jesus from Isaiah; the eunuch is baptized and goes rejoicing."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "逼迫",
+      "note": {
+        "zh": "耶路撒冷教会遭迫害。",
+        "en": "The Jerusalem church is persecuted."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "邪术",
+      "note": {
+        "zh": "行魔法使人惊奇。",
+        "en": "Practicing magic to amaze."
+      }
+    },
+    {
+      "verse": 20,
+      "word": "买",
+      "note": {
+        "zh": "把恩赐当作商品。",
+        "en": "Treating a gift as a commodity."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "太监",
+      "note": {
+        "zh": "宫中的官员，也可能是身体状况的描述。",
+        "en": "A court official, possibly also describing his condition."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "指教",
+      "note": {
+        "zh": "需要人来解释经文。",
+        "en": "One who explains the text."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "读经时，找一位可以问「你明白吗」的人同行。你今天可以和谁一起读一段经文？",
+    "en": "When reading Scripture, find someone who can ask 'Do you understand?' Who could read a passage with you today?"
+  }
+}

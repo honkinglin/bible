@@ -1,0 +1,304 @@
+{
+  "bookId": "acts",
+  "chapter": 10,
+  "generatedBy": {
+    "model": "Claude Sonnet 5.5",
+    "date": "2026-12-08",
+    "guidelines": "cf0b8ea125"
+  },
+  "title": {
+    "zh": "使徒行传 第 10 章：哥尼流",
+    "en": "Acts 10: Cornelius"
+  },
+  "subtitle": {
+    "zh": "我真看出 神是不偏待人",
+    "en": "I now truly understand that God does not show favoritism"
+  },
+  "readingTime": "9 min",
+  "funOverview": {
+    "zh": "凯撒利亚的百夫长哥尼流敬畏神，常常周济祷告；天使要他请彼得来（1–8）。彼得在约帕房顶祷告，见一块大布降下，里面有各样走兽飞鸟，声音说「宰了吃」，彼得说不可，声音说：「神所洁净的，你不可当作俗物」（9–16）。他与哥尼流的人同行（17–23）。哥尼流迎接他，彼得说无论什么人都不可看作俗而不洁净，神是不偏待人的（24–35）。他传讲耶稣的生平与复活（36–43）。圣灵降在外邦人身上，同往的犹太信徒希奇，彼得吩咐给他们施洗（44–48）。",
+    "en": "Cornelius, a Caesarea centurion who fears God, gives alms and prays; an angel tells him to send for Peter (1–8). On a Joppa roof Peter sees a sheet with all kinds of animals and a voice says 'kill and eat'; Peter refuses; the voice says 'What God has made clean, do not call common' (9–16). He goes with Cornelius's men (17–23). Cornelius welcomes him; Peter says God showed him not to call anyone common or unclean and that God shows no favoritism (24–35). He preaches Jesus' life and resurrection (36–43). The Spirit falls on the Gentiles; Jewish believers are astonished; Peter orders them baptized (44–48)."
+  },
+  "qaList": [
+    {
+      "id": "q1",
+      "question": {
+        "zh": "异象里的食物与哥尼流有什么关系？",
+        "en": "How does the food vision relate to Cornelius?"
+      },
+      "answer": {
+        "zh": "异象开始像是关于食物的洁净律，彼得后来却把它应用到人身上（28 节）：不要把任何人看作俗而不洁净。这是教会对外邦人开放的关键一步。关于这个异象对食物律法的含义，基督教传统有不同的理解。",
+        "en": "The vision seems about food laws, but Peter applies it to people (v. 28): call no one unclean. It is a key step for opening to Gentiles. Christian traditions differ on what it means for the food laws."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        28
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "哥尼流是什么人？",
+        "en": "Who is Cornelius?"
+      },
+      "answer": {
+        "zh": "罗马军队的百夫长，是外邦人，但「敬畏神」，周济祷告（2 节）。路加描写他是义人，为犹太人所称赞（22 节）。这说明神也关注在犹太人群体之外寻求祂的人。",
+        "en": "A Roman army centurion, a Gentile but 'God-fearing', giving alms and prayers (v. 2), called righteous and well spoken of by the Jews (v. 22). God also attends to those seeking him outside the Jewish community."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        3,
+        4,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "34–35 节「不偏待人」怎么理解？",
+        "en": "How is 'no favoritism' (vv. 34–35) understood?"
+      },
+      "answer": {
+        "zh": "这是彼得的新理解：神不分民族接纳敬畏祂、行义的人。35 节常被问到：这是否意味着不信耶稣也可得救？经文接着强调福音（36–43 节），解释上有不同的传统，读者可以并列了解。",
+        "en": "Peter's new insight: God accepts those who fear him and do right in every nation. Some ask if v. 35 means people can be saved without Jesus; the text goes on to the gospel (vv. 36–43). Traditions differ and may be held side by side."
+      },
+      "relatedVerses": [
+        34,
+        35,
+        36,
+        43
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "圣灵降在外邦人身上有什么意义？",
+        "en": "What does the Spirit falling on Gentiles mean?"
+      },
+      "answer": {
+        "zh": "这与五旬节相似，使犹太信徒确信神也接纳外邦人（45–47 节）。彼得的论据是：既然他们受了圣灵，谁能禁止施洗呢？这成为耶路撒冷会议的重要依据（徒 15，凭记忆，需核对）。",
+        "en": "Like Pentecost, it assures Jewish believers that God accepts Gentiles too (vv. 45–47). Peter argues: since they received the Spirit, who can forbid baptism? It becomes key evidence at Jerusalem (Acts 15; from memory; to be checked)."
+      },
+      "relatedVerses": [
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "tag": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "39 节「他们竟把他挂在木头上杀了」怎么读？",
+        "en": "How is 'they killed him by hanging on a tree' (v. 39) read?"
+      },
+      "answer": {
+        "zh": "这是对耶稣受难的概述，指当时的相关人物，不是对任何民族的控告。这些话不应被用作反犹太的依据；彼得和耶稣的门徒都是犹太人。",
+        "en": "A summary of Jesus' death naming those involved then, not an indictment of any people. It must never ground anti-Jewish views; Peter and the disciples were Jews."
+      },
+      "relatedVerses": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    }
+  ],
+  "keyHighlights": [
+    {
+      "id": "h1",
+      "verses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "title": {
+        "zh": "哥尼流的祷告",
+        "en": "Cornelius's Prayer"
+      },
+      "note": {
+        "zh": "祷告与周济达到神面前，天使指示去请彼得。",
+        "en": "His prayers and alms reach God; an angel sends for Peter."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "title": {
+        "zh": "彼得的异象",
+        "en": "Peter's Vision"
+      },
+      "note": {
+        "zh": "神所洁净的，你不可当作俗物。",
+        "en": "What God has made clean, do not call common."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "title": {
+        "zh": "不偏待人",
+        "en": "No Favoritism"
+      },
+      "note": {
+        "zh": "彼得进到外邦人家里，说神不偏待人。",
+        "en": "Peter enters a Gentile home and says God shows no favoritism."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "title": {
+        "zh": "圣灵降在外邦人",
+        "en": "The Spirit on the Gentiles"
+      },
+      "note": {
+        "zh": "圣灵降下，彼得吩咐给他们施洗。",
+        "en": "The Spirit falls; Peter orders baptism."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    }
+  ],
+  "verseNotes": [
+    {
+      "verse": 1,
+      "word": "百夫长",
+      "note": {
+        "zh": "罗马军队指挥约百人。",
+        "en": "Roman officer over about a hundred."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "敬畏神",
+      "note": {
+        "zh": "敬拜以色列的神的外邦人。",
+        "en": "A Gentile who worshiped Israel's God."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "洁净",
+      "note": {
+        "zh": "神宣告洁净。",
+        "en": "Declared clean by God."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "俗而不洁净",
+      "note": {
+        "zh": "在礼仪上不能来往的人或物。",
+        "en": "People or things avoided in ritual terms."
+      }
+    },
+    {
+      "verse": 34,
+      "word": "不偏待人",
+      "note": {
+        "zh": "字面是「不看脸面」。",
+        "en": "Literally 'does not receive faces'."
+      }
+    }
+  ],
+  "lifeTakeaway": {
+    "zh": "神的接纳比我们的界线更宽。你有没有无意中把谁看作「不洁净」，需要重新认识？",
+    "en": "God's acceptance is wider than our boundaries. Whom have you unknowingly counted 'unclean' and need to meet afresh?"
+  }
+}
