@@ -71,8 +71,8 @@
 | `subtitle` | 一句话点出本章最吸引人或最重要的地方，20–35 字。 |
 | `readingTime` | 读完解经的大约时间，如 `"4 min"`。 |
 | `funOverview` | 一分钟导读，中文 150–260 字。交代背景（谁、何时、为什么写），讲清本章在全书中的位置和主要内容。 |
-| `qaList` | 3–5 个读者真实会问的问题。优先选：读不懂的地方、看似矛盾的地方、和现代观念冲突的地方、常被误解的地方。每个回答中文 120–260 字，给出 `relatedVerses` 和一个 2–4 字的 `tag`（如「历史背景」「原文词义」「信仰疑问」「常见误解」「生命应用」）。`id` 用 `q1`、`q2`…… |
-| `keyHighlights` | 2–4 个本章最重要的经节或段落。`title` 是一个简短的小标题，`note` 中文 80–180 字，讲它为什么重要。`badge` 2–4 字（如「金句」「转折点」「核心教导」）。`id` 用 `h1`、`h2`…… |
+| `qaList` | 3–5 个读者真实会问的问题。优先选：读不懂的地方、看似矛盾的地方、和现代观念冲突的地方、常被误解的地方。每个回答中文 120–260 字，给出 `relatedVerses` 和一个 2–4 字的 `tag`，从固定列表中选：经文理解 Understanding the Text、历史背景 Historical Background、难读经文 Difficult Passages、信仰疑问 Questions of Faith、原文词义 Original Language、争议问题 Contested Issues、常见误解 Common Misreadings、生命应用 Life Application（英文必须照写）。`id` 用 `q1`、`q2`…… |
+| `keyHighlights` | 2–4 个本章最重要的经节或段落。`title` 是一个简短的小标题，`note` 中文 80–180 字，讲它为什么重要。`badge` 从固定列表中选：核心教导 Core Teaching、关键转折 Turning Point、警戒 Warning、盼望 Hope、金句 Key Verse、情感共鸣 Resonance、难读经文 Difficult Passage、历史回顾 History、争议问题 Contested、常见误解 Common Misreading（英文必须照写；badge 词不要用作 tag）。`id` 用 `h1`、`h2`…… |
 | `verseNotes` | 0–6 条字词注释：一个关键词、人名、地名或习俗，用 40–100 字解释。`word` 写这个词在和合本里的写法。 |
 | `lifeTakeaway` | 生活应用，中文 80–160 字。从本章的真理出发，落到一个具体的生活场景，语气温和。 |
 
