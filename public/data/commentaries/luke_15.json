@@ -2,60 +2,59 @@
   "bookId": "luke",
   "chapter": 15,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "路加福音 第 15 章：失而复得的三个比喻",
-    "en": "Luke 15: Three Parables of the Lost Found"
+    "zh": "路加福音 第 15 章：失羊、失钱与浪子",
+    "en": "Luke 15: The Lost Sheep, the Lost Coin and the Lost Son"
   },
   "subtitle": {
-    "zh": "因为我这个儿子是死而复活，失而又得的",
+    "zh": "我这个儿子是死而复活，失而又得的",
     "en": "For this son of mine was dead and is alive again! He was lost and is found"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "税吏和罪人都来听耶稣讲道，法利赛人和文士却在一旁嘀咕：「这个人接待罪人，还同他们吃饭。」耶稣就讲了三个比喻来回应：牧人丢了一只羊，撇下九十九只去找；妇人丢了一块银币，点灯扫屋找到为止；两个儿子的故事则是全书最著名的比喻之一。小儿子要求分家业、挥霍殆尽，沦落到喂猪；醒悟之后回家，父亲远远看见就跑去拥抱他。但故事没有在宴会上结束：哥哥站在门外生气，不肯进去。父亲出来，同样恳切地邀请他。这三个比喻说的是同一件事：失丧的人被找回，天上就有欢乐。",
-    "en": "Tax collectors and sinners are crowding in to hear Jesus, while Pharisees and scribes grumble: \"This man welcomes sinners and eats with them.\" Jesus answers with three parables. A shepherd leaves ninety-nine sheep to find one; a woman lights a lamp and sweeps her house until she finds her coin; and then comes one of the best-known stories ever told. A younger son demands his inheritance, squanders it and ends up feeding pigs. He comes to his senses and heads home, and his father sees him from far off and runs to embrace him. But the story does not end at the party: the older brother stands outside, angry and unwilling to go in, and the father goes out to plead with him as well. All three say the same thing: when the lost are found, heaven rejoices."
+    "zh": "税吏和罪人都挨近耶稣要听他讲道，法利赛人和文士议论说「这个人接待罪人，又同他们吃饭」（1–2）。耶稣就讲了三个比喻：牧人撇下九十九只羊去找一只失丧的羊，找着了就欢欢喜喜地扛回家（3–7）；妇人点灯打扫屋子，细细地找失落的一块钱（8–10）；小儿子分了家业，往远方任意放荡，落到放猪的地步才醒悟回家，父亲远远看见就跑去抱住他，为他摆设筵席；大儿子却生气不肯进去，父亲出来劝他，说你这个兄弟是失而又得的（11–32）。",
+    "en": "Tax collectors and sinners draw near to hear Jesus, and the Pharisees and scribes grumble, 'This man welcomes sinners and eats with them' (1–2). Jesus tells three parables: a shepherd leaves ninety-nine sheep to find one that is lost and carries it home rejoicing (3–7); a woman lights a lamp, sweeps the house and searches carefully for a lost coin (8–10); a younger son takes his share, squanders it far away, ends up feeding pigs, comes to his senses and goes home, and his father runs to embrace him and throws a feast; the elder son angrily refuses to go in, and the father goes out to plead with him: your brother was lost and is found (11–32)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣为什么一连讲了三个比喻？它们之间有什么关联？",
-        "en": "Why does Jesus tell three parables in a row, and how do they relate?"
+        "zh": "这三个比喻是讲给谁听的？",
+        "en": "To whom are these three parables addressed?"
       },
       "answer": {
-        "zh": "背景在 15:1-2：法利赛人不满耶稣与罪人同席。三个比喻共同回应这个批评。羊、银币、儿子，代表的是一步步更贴近的「失去」：一只羊（百分之一），一块银币（十分之一），一个儿子（二分之一）。同时，每个故事都有找回和欢乐。牧人和妇人主动去找，浪子的父亲则是在路上等候。三个故事合起来说明：神不仅接纳回头的人，也亲自寻找失丧的人，而他们的得救会使天上欢喜（15:7、10）。法利赛人的嘀咕，原来与天上的欢乐恰好相反。",
-        "en": "The setting in 15:1-2 is the Pharisees' complaint that Jesus eats with sinners, and the three parables answer it together. Sheep, coin and son move closer and closer to the heart: one in a hundred, one in ten, one in two. Each story ends in finding and rejoicing. The shepherd and the woman go looking; the father waits on the road. Together they show that God not only welcomes the returning but actively seeks the lost, and that heaven celebrates their return (15:7, 10). The Pharisees' grumbling is the very opposite of heaven's joy."
+        "zh": "1–2 节交代了背景：税吏和罪人挨近耶稣，法利赛人和文士私下议论他接待罪人，又同他们吃饭。在当时，同桌吃饭表示接纳和认同。三个比喻是耶稣对这种议论的回答，所以它们不只是讲给「罪人」听的安慰，更是讲给那些批评者听的邀请。这也解释了为什么第三个比喻不在浪子回家时结束，而是转到大儿子身上，结局是开放的：大儿子到底进去了没有？",
+        "en": "Verses 1–2 set the scene: tax collectors and sinners draw near, and the Pharisees and scribes grumble that he welcomes sinners and eats with them. Sharing a table then signalled acceptance and fellowship. The three parables answer that grumbling, so they are not only comfort for 'sinners' but an invitation to the critics. That explains why the third parable does not end with the prodigal's return but turns to the elder brother, and ends open: did the elder son go in?"
       },
       "relatedVerses": [
         1,
         2,
-        3,
-        7,
-        10
+        28,
+        31,
+        32
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "小儿子要求「应得的家业」，在当时意味着什么？",
-        "en": "What did it mean in that culture for the younger son to ask for his share of the estate?"
+        "zh": "小儿子要求分家产，在当时意味着什么？",
+        "en": "What did the younger son's request for his inheritance mean then?"
       },
       "answer": {
-        "zh": "通常在父亲去世后才分产业，所以活着的时候就开口要，相当于说「我希望你不在」，这在当时的听众看来是极大的冒犯。可是父亲没有拒绝，也没有斥责，只是把产业分给他们（15:12）。这个细节很重要：爱不是强迫，父亲给了儿子离开的自由。小儿子带着钱到「远方」，浪费殆尽，又遇上饥荒，只好给人喂猪，而猪在犹太人看来是不洁净的动物（利未记 11:7）。耶稣用最低的底线，描绘了一个人能沦落到哪里。",
-        "en": "Normally an inheritance was divided only after the father's death, so asking for it while he lived amounted to saying, \"I wish you were gone,\" a grave insult to Jesus' hearers. Yet the father neither refuses nor scolds; he divides his property between his sons (15:12). That detail matters: love does not coerce, and the father leaves his son free to go. The son heads to a \"distant country,\" squanders everything, meets a famine and ends up feeding pigs, animals regarded as unclean by Jews (Leviticus 11:7). Jesus paints the lowest point a person can reach."
+        "zh": "按照当时的习俗，产业通常在父亲去世时才分。小儿子在父亲还活着时要求分产，并且很快就「收拾起来」变卖了，几乎等于说希望父亲已经死了，在那个重视家族和土地的社会里是极大的羞辱。他后来去给外邦人放猪，对犹太人来说猪是不洁的，表示他已经落到最低处。父亲却「分给他们」，尊重儿子的选择，让他离开。这为后来父亲的接纳作了铺垫：被深深伤害的，正是主动跑去拥抱的那一位。",
+        "en": "By custom an estate was divided when the father died. Asking for his share while the father lived, and quickly 'gathering everything' to sell, was nearly to wish his father dead, a deep insult in a society bound to family and land. Later he tends pigs for a Gentile, unclean animals to Jews, showing he has sunk to the bottom. Yet the father 'divided his property', respecting his son's choice and letting him go. This sets up the welcome to come: the one most deeply wronged is the one who runs to embrace him."
       },
       "relatedVerses": [
         12,
         13,
-        14,
         15,
         16
       ],
@@ -67,15 +66,14 @@
     {
       "id": "q3",
       "question": {
-        "zh": "浪子是真的悔改，还是只是饿了才回家？",
-        "en": "Was the prodigal truly repentant, or just hungry?"
+        "zh": "父亲「跑去抱着他的颈项」有什么特别？",
+        "en": "What is remarkable about the father running to embrace him?"
       },
       "answer": {
-        "zh": "经文没有把动机说得很纯：他醒悟的起点是「我在这里要饿死了」（15:17）。他准备的话也像一份谈判词：「把我当作一个雇工」（15:19）。解经家对此有不同的看法，有人认为这是真正的悔改，有人认为只是求生。但耶稣的重点不在于儿子的动机，而在父亲的反应：远远看见，就动了慈心，跑去拥抱亲吻他（15:20）。他的话还没说完，父亲就已经开始给他穿衣、戴戒指。恩典走在悔改的前面。同时，儿子仍然承认「我得罪了天，又得罪了你」，说明他确实开始看清自己所做的。",
-        "en": "The text does not make his motives tidy: his awakening begins with \"I am starving to death\" (15:17), and the speech he rehearses sounds like negotiation: \"make me like one of your hired servants\" (15:19). Interpreters differ, some seeing true repentance and others survival instinct. But Jesus' focus is not the son's motives; it is the father's response: he sees him from far off, is filled with compassion, and runs to embrace and kiss him (15:20). The son has not finished his speech before the father begins dressing him with robe and ring. Grace runs ahead of repentance. Still, the son does confess, \"I have sinned against heaven and against you,\" which shows he has begun to see what he did."
+        "zh": "在当时的文化中，一位有身份的年长男子要撩起长袍在众人面前奔跑，是有失体面的事。父亲「相离还远」就看见儿子，表示他一直在盼望；他「动了慈心」，主动跑去，在儿子说完认罪的话之前就抱着他连连亲嘴。儿子准备好的话是「把我当作一个雇工吧」，父亲却打断他，吩咐拿袍子、戒指和鞋来，表示完全恢复儿子的身份。这是耶稣描绘的天父：不是等罪人证明自己，而是主动迎接。",
+        "en": "In that culture a respected older man hitching up his robe to run in public lost dignity. The father sees his son 'while he was still a long way off', showing he had been watching; 'filled with compassion', he runs and embraces and kisses him before the confession is finished. The son had prepared to say 'make me like one of your hired servants', but the father cuts in, calling for robe, ring and sandals, fully restoring his sonship. This is the Father Jesus portrays: not waiting for sinners to prove themselves but going out to meet them."
       },
       "relatedVerses": [
-        17,
         18,
         19,
         20,
@@ -83,22 +81,21 @@
         22
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "为什么故事不在宴会上结束，而要写哥哥？",
-        "en": "Why does the story not end at the party but go on to the older brother?"
+        "zh": "大儿子的怒气有道理吗？",
+        "en": "Did the elder son have a point?"
       },
       "answer": {
-        "zh": "因为耶稣说这些比喻，首先是对法利赛人讲的，他们就是「哥哥」。哥哥一直守在家里、没有违背命令，但他说的是「服事」和「奖赏」，不是关系：「我服事你这么多年，你从来没有给我一只山羊羔」（15:29）。他称弟弟为「你这个儿子」，不肯说「我的兄弟」。父亲的回答温柔却清楚：「你常和我同在，我一切所有的都是你的」，并改口称他为「你这个兄弟」（15:31-32）。故事没有交代哥哥是否进去，那个答案留给了听故事的法利赛人，也留给每一个读者。",
-        "en": "Because Jesus told these parables first to the Pharisees, and they are the older brother. He has stayed home and never disobeyed, but he speaks in terms of service and reward, not relationship: \"you never gave me even a young goat\" (15:29). He calls his brother \"this son of yours,\" refusing to say \"my brother.\" The father answers gently but clearly: \"you are always with me, and all that is mine is yours,\" and he corrects him: \"this brother of yours\" (15:31-32). The story never says whether the older son goes in; that answer is left to the Pharisees and to every reader."
+        "zh": "从人的公平观来看，大儿子的不满很容易理解：他多年服事父亲，从未违背命令，却连一只山羊羔都没有得着。但他的话也透露出问题：他说「我服事你」，像雇工而不像儿子；他不称弟弟为「我的兄弟」，而说「你这个儿子」。父亲同样出来劝他，称他「儿啊」，说「我一切所有的都是你的」，又提醒他「你这个兄弟」是失而又得的。比喻在这里结束，邀请听的人，尤其是自认为一直忠心的人，决定是否进去一同欢喜。",
+        "en": "By human standards of fairness his complaint is easy to understand: years of service, never disobeying, yet never even a young goat. But his words reveal the problem: 'I have been slaving for you', like a hired hand, not a son; he says 'this son of yours', not 'my brother'. The father comes out to him too, calls him 'son', says 'everything I have is yours' and reminds him 'this brother of yours' was lost and is found. The parable ends there, inviting hearers, especially those who see themselves as always faithful, to decide whether to go in and rejoice."
       },
       "relatedVerses": [
-        25,
         28,
         29,
         30,
@@ -106,8 +103,30 @@
         32
       ],
       "tag": {
-        "zh": "生命应用",
-        "en": "Life Application"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "浪子的比喻是否表示悔改不重要？",
+        "en": "Does the prodigal's story mean repentance does not matter?"
+      },
+      "answer": {
+        "zh": "小儿子确实「醒悟过来」，决定回到父亲那里认罪，前两个比喻也说一个罪人悔改，天上就要为他欢喜。悔改在这里是重要的，但比喻强调的是：悔改不是赚取接纳的条件，而是回家。羊和钱不能自己回来，是牧人和妇人去找；儿子回来时，父亲早已在等候。三个比喻的共同点是「失而又得」和随之而来的欢喜。悔改是对这份爱的回应，而接纳在儿子开口之前就已经给了。",
+        "en": "The younger son did 'come to his senses' and resolve to return and confess, and the first two parables say heaven rejoices over one sinner who repents. Repentance matters here, but the parables stress that it is not a condition that earns acceptance; it is coming home. The sheep and coin cannot return on their own; shepherd and woman go searching, and when the son returns the father is already waiting. All three share 'lost and found' and the joy that follows. Repentance responds to this love, and the welcome was given before the son spoke."
+      },
+      "relatedVerses": [
+        7,
+        10,
+        17,
+        18,
+        20
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -115,105 +134,120 @@
     {
       "id": "h1",
       "verses": [
-        4,
-        5,
-        6
+        2
       ],
       "title": {
-        "zh": "撇下九十九只",
-        "en": "Leaving the ninety-nine"
+        "zh": "这个人接待罪人",
+        "en": "This Man Welcomes Sinners"
       },
       "note": {
-        "zh": "牧人找到羊后，不是责备它，而是「欢欢喜喜地扛在肩上」，然后请朋友一起庆祝。这幅画面表明，神寻找失丧的人，不是出于无奈，而是带着喜乐。",
-        "en": "When the shepherd finds the sheep he does not scold it; he joyfully puts it on his shoulders and calls his friends to celebrate. God seeks the lost not reluctantly but with joy."
-      },
-      "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        20
-      ],
-      "title": {
-        "zh": "他父亲看见，就跑去",
-        "en": "His father saw him and ran"
-      },
-      "note": {
-        "zh": "在当时，有地位的老人是不会奔跑的，这个举动本身就打破了体面。父亲在儿子开口之前，就已经跑出去迎接。这是福音书里描写神的心意最动人的一幅画。",
-        "en": "In that culture, dignified older men did not run, and the act itself breaks decorum. The father runs out before his son says a word. It is one of the most moving pictures of God's heart in the Gospels."
-      },
-      "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
-      }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        31,
-        32
-      ],
-      "title": {
-        "zh": "你常和我同在",
-        "en": "You are always with me"
-      },
-      "note": {
-        "zh": "哥哥拥有一切，却没有享受。父亲对他的邀请，同样充满恩典：不需要赚取，已经是你的。故事最后留给我们一个问题：我是在家里却像雇工，还是真正活在父亲的爱中？",
-        "en": "The older son has everything but enjoys none of it. The father's invitation to him is just as gracious: nothing needs earning, it is already yours. The story leaves a question: am I at home but living like a hired hand, or truly living in the Father's love?"
+        "zh": "批评者的话，正是福音的核心。",
+        "en": "The critics' complaint is the heart of the gospel."
       },
       "badge": {
         "zh": "关键转折",
         "en": "Turning Point"
       }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "天上也要这样为他欢喜",
+        "en": "Joy in Heaven"
+      },
+      "note": {
+        "zh": "一个罪人悔改，天上欢喜。",
+        "en": "Heaven rejoices over one sinner who repents."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        20
+      ],
+      "title": {
+        "zh": "跑去抱着他",
+        "en": "Ran and Embraced Him"
+      },
+      "note": {
+        "zh": "天父主动迎接回家的人。",
+        "en": "The Father runs to welcome the one who returns."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        32
+      ],
+      "title": {
+        "zh": "失而又得",
+        "en": "Lost and Found"
+      },
+      "note": {
+        "zh": "父亲邀请大儿子一同欢喜。",
+        "en": "The father invites the elder son to rejoice."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 1,
-      "word": "税吏",
+      "verse": 4,
+      "word": "一百只羊",
       "note": {
-        "zh": "为罗马政府收税的犹太人，常多收取差额中饱私囊，被同胞视为叛徒，与「罪人」并列。",
-        "en": "Jews who collected taxes for Rome, often keeping a surplus, and regarded by their countrymen as traitors, grouped here with \"sinners.\""
+        "zh": "中等规模的羊群，牧人会每天点数。",
+        "en": "A medium flock, counted daily by the shepherd."
       }
     },
     {
       "verse": 8,
-      "word": "银币",
+      "word": "十块钱",
       "note": {
-        "zh": "原文是德拉克马，大约相当于一个工人一天的工资。对贫穷的妇人来说，丢失一块并不是小事。",
-        "en": "The Greek is a drachma, roughly a day's wage for a laborer. For a poor woman, losing one was no small matter."
+        "zh": "原文十个 drachma，每个约一天工钱。",
+        "en": "Ten drachmas, each about a day's wage."
       }
     },
     {
-      "verse": 15,
-      "word": "猪",
+      "verse": 16,
+      "word": "豆荚",
       "note": {
-        "zh": "犹太律法视猪为不洁净的动物（利未记 11:7），给外邦人喂猪，对犹太人来说是最低贱的工作。",
-        "en": "The Law counts pigs unclean (Leviticus 11:7), so feeding a Gentile's pigs was the most degrading work a Jew could do."
+        "zh": "大概是角豆树的荚，多用来喂牲畜。",
+        "en": "Probably carob pods, mostly fed to livestock."
       }
     },
     {
       "verse": 22,
       "word": "戒指",
       "note": {
-        "zh": "戒指通常刻有印记，代表家中的权柄。父亲给他戴上戒指，是恢复他儿子的身份，不是让他当雇工。",
-        "en": "A ring often bore a seal and stood for household authority. Putting it on him restores him as a son, not a hired worker."
+        "zh": "可能是印戒，象征家中的身份与权柄。",
+        "en": "Perhaps a signet ring, a sign of family status and authority."
       }
     },
     {
       "verse": 23,
       "word": "肥牛犊",
       "note": {
-        "zh": "肥牛犊是留给特别场合的，宰了它，足够全村人一起吃。这是一场盛大的庆祝。",
-        "en": "The fattened calf was kept for special occasions, and killing it fed a whole village. This is a grand celebration."
+        "zh": "留作大庆典用，可供全村分享。",
+        "en": "Kept for a great feast, enough for a whole village."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "也许你像小儿子，觉得自己走得太远，不配回去；也许你更像哥哥，一直在家里，心里却有些委屈和比较。无论哪一种，天父都已经走出门来，等着你。今天可以对他说出那句最简单的话：「父亲，我在这里。」",
-    "en": "Perhaps you feel like the younger son, convinced you have gone too far to come home; perhaps you are more like the older brother, always at home yet quietly resentful and comparing. Either way, the Father has already come out to meet you. Today you can say the simplest words: \"Father, I am here.\""
+    "zh": "无论你今天觉得自己更像远走的小儿子，还是心里不平的大儿子，父亲都在等你、出来找你。可以安静地想象父亲跑向你的样子，接受他的接纳；也可以想一想，身边有没有一个「失而又得」的人，需要你一同欢喜、接纳他。",
+    "en": "Whether today you feel more like the younger son far away or the resentful elder brother, the Father is waiting and coming out to find you. Picture him running toward you and receive his welcome; and think whether someone near you, 'lost and found', needs you to rejoice with them and take them in."
   }
 }

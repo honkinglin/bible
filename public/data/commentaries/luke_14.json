@@ -2,78 +2,77 @@
   "bookId": "luke",
   "chapter": 14,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "路加福音 第 14 章：筵席、谦卑与跟随的代价",
-    "en": "Luke 14: The Banquet, Humility and the Cost of Following"
+    "zh": "路加福音 第 14 章：筵席上的教导与作门徒的代价",
+    "en": "Luke 14: Teaching at the Table and the Cost of Discipleship"
   },
   "subtitle": {
     "zh": "凡不背着自己十字架跟从我的，也不能作我的门徒",
     "en": "And whoever does not carry his cross and follow Me cannot be My disciple"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "安息日，耶稣被请到一位法利赛人领袖家里吃饭，周围的人都在留心观察他。面前有一个患水臌的人，耶稣问他们安息日可不可以治病，没有人回答，他就治好了那人。接着他看到客人争坐首位，便教导大家：自高的必降为卑，自卑的必升为高；请客时也别只请能回请的人，要请那些无法报答的穷人。有客人感叹能在神国里坐席有福，耶稣就讲了大筵席的比喻：被邀请的人找借口推辞，主人便让穷人和路上的人进来坐满。后半章，耶稣转向跟随他的大批群众，说明做门徒需要把他放在第一位、背起十字架，并先坐下来算计代价。最后以失了味的盐收尾。",
-    "en": "On a Sabbath Jesus dines at the house of a leading Pharisee while everyone watches him closely. A man with dropsy stands before him; Jesus asks whether it is lawful to heal on the Sabbath, and when nobody answers, he heals the man. Noticing guests jostling for the best seats, he teaches that those who exalt themselves will be humbled, and that a host should invite those who cannot repay him. When a guest remarks how blessed it will be to feast in God's kingdom, Jesus tells of a great banquet where the invited make excuses and the poor are brought in. In the second half he turns to the large crowds following him: discipleship means putting him first, carrying a cross and counting the cost. The chapter closes with salt that has lost its savor."
+    "zh": "安息日耶稣在一个法利赛人首领家里吃饭，医好一个患水臌的人，问众人安息日治病可以不可以（1–6）。他看见客人拣择首位，就教导要坐在末位，自卑的必升为高（7–11），又对主人说摆设筵席要请贫穷的、残废的、瘸腿的、瞎眼的（12–14）。有人说在神国里吃饭的有福了，耶稣讲大筵席的比喻：被请的人都推辞，主人就请街上的穷人和残疾人来坐满他的屋子（15–24）。他转向跟随的众人，说作门徒要爱他胜过一切，要先算代价，像盖楼和打仗一样（25–33），又以失味的盐作结（34–35）。",
+    "en": "Dining on the Sabbath at a leading Pharisee's house, Jesus heals a man with dropsy and asks whether healing on the Sabbath is lawful (1–6). Seeing guests choose places of honour, he teaches them to take the lowest place, for the humble will be exalted (7–11), and tells the host to invite the poor, crippled, lame and blind (12–14). When someone says blessed is the one who will eat in the kingdom, Jesus tells of a great banquet: the invited all make excuses, so the master fills his house with the poor and disabled from the streets (15–24). Turning to the crowds, he says disciples must love him above all and count the cost, like a builder or a king going to war (25–33), ending with salt that loses its flavour (34–35)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣说「不恨自己的父母……不能作我的门徒」，难道要我们恨家人吗？",
-        "en": "Jesus says anyone who does not \"hate\" father and mother cannot be his disciple. Are we supposed to hate our families?"
+        "zh": "耶稣教人坐末位，只是谦虚的社交技巧吗？",
+        "en": "Is taking the lowest seat just a social strategy for humility?"
       },
       "answer": {
-        "zh": "不是。「恨」在这里是闪族语言里一种强烈的对比说法，意思是「爱得少一些」，用来表示优先次序。平行的记载写得更清楚：爱父母过于爱我的，不配作我的门徒（马太福音 10:37）。圣经其他地方也清楚要求孝敬父母（出埃及记 20:12），耶稣自己在十字架上还安排了母亲的照顾（约翰福音 19:26-27）。所以这句话的重点是：当跟随耶稣与最亲的关系发生冲突时，他必须排在第一位，连「自己的生命」也不例外（14:26）。耶稣用夸张的话，是为了让听众不能轻易地把他当作众多事物中的一个。",
-        "en": "No. In Semitic speech \"hate\" can be a strong way of saying \"love less by comparison,\" and here it marks priority. The parallel in Matthew is clearer: whoever loves father or mother more than me is not worthy of me (Matthew 10:37). Elsewhere Scripture plainly commands honoring parents (Exodus 20:12), and from the cross Jesus himself arranges care for his mother (John 19:26-27). The point is that when following Jesus collides with our closest ties, he must come first, even before our own life (14:26). Jesus uses a startling overstatement so that no listener can treat him as one item among many."
+        "zh": "在当时的筵席，座位排列显示一个人的社会地位，客人争坐首位是为了荣誉。耶稣的话表面上像处世的智慧：坐末位，被请到高处才有光彩。但 11 节说出他真正的重点：「凡自高的，必降为卑；自卑的，必升为高」，这是神国的原则，说的是神如何看人。如果坐末位只是为了被请上去，那仍是在追求荣誉。耶稣邀请人放下在别人面前争地位的心，把评价交给神。",
+        "en": "At banquets then, seating showed social rank, and guests competed for the places of honour. Jesus' advice looks like worldly wisdom: sit low and be honoured when moved up. But verse 11 states his real point: 'everyone who exalts himself will be humbled, and he who humbles himself will be exalted', a principle of God's kingdom about how God sees people. Taking the low seat just to be moved up would still be chasing honour. Jesus invites us to give up competing for status before others and leave our worth to God."
       },
       "relatedVerses": [
-        25,
-        26,
-        27
+        7,
+        8,
+        9,
+        10,
+        11
       ],
       "tag": {
-        "zh": "常见误解",
-        "en": "Common Misreadings"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「先坐下算计代价」，是不是说信耶稣是有条件、要有本钱的？",
-        "en": "Does \"count the cost\" mean following Jesus requires qualifications or capital?"
+        "zh": "为什么要请「贫穷的、残废的、瘸腿的、瞎眼的」？",
+        "en": "Why invite 'the poor, the crippled, the lame and the blind'?"
       },
       "answer": {
-        "zh": "耶稣用两个小比喻，一个盖楼的人，一个出征的王，都是在说：开始之前要想清楚（14:28-32）。他在这里并不是在设置门槛，把人吓走，而是对那些「大批同行」的人（14:25）说实话：跟着他不是一场轻松的热闹。第 33 节的「舍弃一切」也不是要所有人变卖家产，而是不让任何东西比他更重。得救本身是神白白的恩典（以弗所书 2:8-9），但作门徒是一条要认真走的路。耶稣不愿意要一群只因气氛而跟随的人，他要人清醒地选择。",
-        "en": "Jesus gives two small pictures, a man building a tower and a king going to war, and both say the same thing: think before you begin (14:28-32). He is not erecting a barrier to scare people away but speaking honestly to the \"large crowds\" traveling with him (14:25): following him is no easy festival. Giving up \"everything\" in verse 33 does not mean everyone must sell all they own, but that nothing may outweigh him. Salvation itself is God's free gift (Ephesians 2:8-9), yet discipleship is a road to be walked with open eyes. Jesus does not want a crowd carried along by atmosphere; he wants a deliberate choice."
+        "zh": "当时的宴请往往是互惠的：请朋友、亲属和富足的邻舍，对方日后也会回请，宴席成了建立人脉和交换荣誉的方式。耶稣要人请那些无力回报的人，「到义人复活的时候，你要得着报答」。在那个社会，残疾人常被排斥在宗教和社交生活之外。耶稣不是把他们当作施舍的对象，而是请他们作席上的客人，享有同样的尊严。在下面的比喻里，神自己就是这样一位主人。",
+        "en": "Hospitality then was usually reciprocal: you invited friends, relatives and rich neighbours who would invite you back, so meals built networks and traded honour. Jesus tells his host to invite those who cannot repay, 'and you will be repaid at the resurrection of the righteous'. In that society people with disabilities were often excluded from religious and social life. Jesus treats them not as objects of charity but as guests at the table with equal dignity. In the parable that follows, God himself is just such a host."
       },
       "relatedVerses": [
-        25,
-        27,
-        28,
-        31,
-        33
+        12,
+        13,
+        14
       ],
       "tag": {
-        "zh": "生命应用",
-        "en": "Life Application"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "大筵席的比喻里，被邀请的人为什么都推辞？「勉强人进来」是指强迫吗？",
-        "en": "In the banquet parable, why do the invited all decline? Does \"compel them to come in\" mean force?"
+        "zh": "大筵席比喻里的推辞说明了什么？",
+        "en": "What do the excuses in the parable of the great banquet show?"
       },
       "answer": {
-        "zh": "三个借口听起来都不是坏事：买了田地、买了牛、娶了妻（14:18-20）。耶稣的用意是：他们并不是做了恶事，而是被正当的事占满了，没有给筵席留位置。主人转而邀请穷人、残疾人，再到城外路上的人，这里常被理解为神的恩典向社会边缘人、乃至外邦人敞开。「勉强」一词（14:23）不是用暴力逼迫，而是指恳切地催促，因为那些人一开始可能觉得自己不配。要留意的是这里本来是回应第 15 节那句「在神国里吃饭的有福了」：有福的邀请已经发出，需要的是回应。",
-        "en": "None of the three excuses sounds evil: a field, oxen and a marriage (14:18-20). Jesus' point is that they were not doing wrong; they were so filled with good things that there was no room for the banquet. The master then invites the poor and disabled, and then those out on the roads, which is often read as God's grace opening to the marginal and to the Gentiles. To \"compel\" them in (14:23) is not violence but urgent persuasion, since people who feel unworthy need pressing. Remember the trigger in verse 15, \"Blessed is everyone who will eat at the feast in the kingdom of God\": the invitation has gone out, and a response is needed."
+        "zh": "当时的习俗是先发邀请，筵席预备好了再派仆人去请客人入席。被请的人早已答应，到时却纷纷推辞：买了地要去看、买了五对牛要去试、刚娶了妻。这些都是正当的事，但在当时都显得牵强，比如买地之前早该看过。比喻的重点是：被请的人把别的事看得比主人的邀请更重要。主人就请穷人、残疾人，甚至城外路上的人来。听这比喻的同席者本以为自己必在神国里吃饭，耶稣提醒他们不可把邀请视为理所当然。",
+        "en": "The custom was to send an invitation first, then a servant to call guests when the meal was ready. Those invited had already accepted but now all make excuses: a field to see, five yoke of oxen to try, a new wife. These are legitimate concerns, yet sounded thin then; one would inspect a field before buying it. The point is that the guests put other things above the host's invitation. So the host invites the poor and disabled and even those on the roads outside town. Fellow diners who assumed they would eat in the kingdom are warned not to take the invitation for granted."
       },
       "relatedVerses": [
-        15,
         16,
         17,
         18,
@@ -90,21 +89,38 @@
     {
       "id": "q4",
       "question": {
-        "zh": "耶稣教人坐末座、请穷人吃饭，这只是处世的小技巧吗？",
-        "en": "Are Jesus' advice about the lowest seat and inviting the poor just social tactics?"
+        "zh": "作门徒要「爱我胜过爱自己的父母」，是叫人抛弃家人吗？",
+        "en": "Does loving Jesus more than parents mean abandoning family?"
       },
       "answer": {
-        "zh": "乍看像箴言 25:6-7 的实用智慧：不要在君王面前自夸，免得被人请下来。但耶稣的结论是原则性的：「自高的必降为卑，自卑的必升为高」（14:11），他谈的是神如何看待人，而不是怎样让别人对你印象更好。第 12-14 节更进一步：把请客从「互相回请」的人情，转向「无法报答」的恩典。这也是神对我们的方式，我们谁也无法偿还他。耶稣自己后来也成为「末座」的人，在腓立比书 2:6-11 里，因降卑而被神升为至高。",
-        "en": "At first it sounds like the practical wisdom of Proverbs 25:6-7: do not push yourself forward before the king, lest you be asked to move down. But Jesus' conclusion is a principle: \"everyone who exalts himself will be humbled, and the one who humbles himself will be exalted\" (14:11). He is speaking about how God sees people, not how to make a better impression. Verses 12-14 go further, turning hospitality from reciprocal favors to grace toward those who cannot repay, which is exactly how God treats us. Jesus himself took the lowest place and was raised to the highest, as Philippians 2:6-11 describes."
+        "zh": "26 节原文用的词是「恨」（miseō），和合本译作「爱我胜过爱」，表达了它的意思：这是闪族语言常见的对比说法，意思是「爱得少」，比较马太福音 10:37「爱父母过于爱我的」。耶稣说的是优先次序：没有任何关系可以取代他的位置。这不是叫人冷漠或离弃家人，耶稣自己就斥责以奉献为借口不奉养父母的人（可 7:9–13），在十字架上也把母亲托付给门徒。在受虐待或不安全的家庭中，寻求保护和帮助是正当的，与这节经文并不冲突。",
+        "en": "The Greek of verse 26 says 'hate' (miseō); the Chinese Union Version renders it 'love me more than', capturing the sense: a common Semitic contrast meaning 'love less', compare Matthew 10:37, 'anyone who loves father or mother more than me'. Jesus speaks of priority: no relationship may take his place. This is no call to coldness or desertion; Jesus rebuked those who used religious gifts to avoid supporting parents (Mark 7:9–13) and from the cross entrusted his mother to a disciple. In abusive or unsafe families, seeking protection and help is right and does not conflict with this verse."
       },
       "relatedVerses": [
-        7,
-        8,
-        10,
-        11,
-        12,
-        13,
-        14
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "盖楼和打仗的比喻要我们算什么代价？",
+        "en": "What cost do the tower and war parables ask us to count?"
+      },
+      "answer": {
+        "zh": "许多人跟着耶稣走，他转过身来说出两个比喻：盖楼的人要先算花费，免得盖了一半被人嗤笑；王出去打仗要先估量兵力，不然就求和。跟随耶稣不是一时的热情，而要认真考虑：他要求的是「撇下一切所有的」，就是不让任何东西占据他的位置。这不是叫人因代价太大而退缩，而是让人看清跟随的意义后，全心投入。34 节失味的盐，是警告只有名义而没有实质的门徒。",
+        "en": "With crowds following, Jesus turns and tells two parables: a builder counts the cost first so as not to be mocked for a half-built tower; a king weighs his forces before war, or sues for peace. Following Jesus is not a passing enthusiasm but a considered decision: he asks us to 'give up everything we have', letting nothing take his place. This is not meant to scare people off with the cost, but to let them commit wholeheartedly once they see what following means. The salt that loses its flavour in verse 34 warns against disciples in name only."
+      },
+      "relatedVerses": [
+        25,
+        28,
+        31,
+        33,
+        34
       ],
       "tag": {
         "zh": "生命应用",
@@ -120,11 +136,11 @@
       ],
       "title": {
         "zh": "自卑的必升为高",
-        "en": "The humble will be exalted"
+        "en": "The Humble Will Be Exalted"
       },
       "note": {
-        "zh": "这句话在福音书里出现多次，因为它几乎概括了神的国的逻辑：人往上爬，神却让谦卑的人得尊荣。真正的谦卑不是看轻自己，而是不再忙着争座位，因为我们的位置已经由神安排。",
-        "en": "This saying recurs in the Gospels because it nearly sums up the logic of the kingdom: people climb, but God honors the humble. True humility is not thinking little of yourself but no longer scrambling for seats, because your place is already given by God."
+        "zh": "神国颠倒了人追求的荣誉。",
+        "en": "God's kingdom reverses the honour people chase."
       },
       "badge": {
         "zh": "核心教导",
@@ -134,40 +150,55 @@
     {
       "id": "h2",
       "verses": [
-        21,
-        22,
-        23
+        13
       ],
       "title": {
-        "zh": "主人的屋子要坐满",
-        "en": "That my house may be full"
+        "zh": "请贫穷的、残废的",
+        "en": "Invite the Poor and Disabled"
       },
       "note": {
-        "zh": "被请的人不来，主人没有取消筵席，而是把门开得更大。这段提醒我们：神的恩典不会因为一部分人拒绝而落空，他的心意是「坐满我的屋子」。同时也提醒那些自以为一定在座的人，不要只看自己的位置。",
-        "en": "When the invited refuse, the host does not cancel the feast; he throws the doors wider. God's grace does not fail because some decline, and his desire is \"that my house will be full.\" It also warns those who take their own seat for granted."
+        "zh": "款待无力回报的人。",
+        "en": "Welcome those who cannot repay."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h3",
       "verses": [
-        27,
-        28
+        21
       ],
       "title": {
-        "zh": "背起十字架，先算计代价",
-        "en": "Carry the cross and count the cost"
+        "zh": "领进来",
+        "en": "Bring Them In"
       },
       "note": {
-        "zh": "当时的人都知道十字架意味着什么：被判死刑的人要自己背着刑具走向刑场。耶稣用它说明门徒的路是放下自我、不留后路。紧接着的建楼比喻则提醒我们：这不是一时冲动，而是清醒的决定。",
-        "en": "Everyone then knew what the cross meant: the condemned carried the instrument of execution to the place of death. Jesus uses it to say that discipleship is self-surrender with no retreat. The tower parable that follows adds that this is not an impulse but a clear-eyed decision."
+        "zh": "主人的屋子要坐满被忽视的人。",
+        "en": "The master's house is filled with the overlooked."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        27
+      ],
+      "title": {
+        "zh": "背着自己的十字架",
+        "en": "Carry Your Cross"
+      },
+      "note": {
+        "zh": "作门徒是全人的委身。",
+        "en": "Discipleship is wholehearted commitment."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
       }
     }
   ],
@@ -176,45 +207,45 @@
       "verse": 2,
       "word": "水臌",
       "note": {
-        "zh": "身体因积水而浮肿的病，可能与心、肾等疾病有关。路加是医生（歌罗西书 4:14），他特别细致地记录了这个病症。",
-        "en": "A swelling caused by fluid retention, probably linked to heart or kidney disease. Luke was a physician (Colossians 4:14), and he records the condition with care."
+        "zh": "身体积水肿胀的病症。",
+        "en": "A condition of swelling from fluid retention."
       }
     },
     {
-      "verse": 7,
+      "verse": 8,
       "word": "首位",
       "note": {
-        "zh": "古时宴会按身份安排座位，坐在主人旁边最为尊荣。这样的座次争夺反映了当时社会对地位的重视。",
-        "en": "At ancient banquets seating followed rank, and sitting near the host was the great honor. Jockeying for it reflected how much status mattered."
+        "zh": "靠近主人的座位，显示地位。",
+        "en": "The seat near the host, showing status."
       }
     },
     {
       "verse": 19,
       "word": "五对牛",
       "note": {
-        "zh": "一对牛就是一副耕地的牲口，五对共十头，说明这是个相当富有的人买下的大产业。",
-        "en": "A yoke of oxen was one plowing team, so five yoke means ten animals, the purchase of a fairly wealthy man."
+        "zh": "可耕种大片土地，显示此人富有。",
+        "en": "Enough to plough a large estate, a sign of wealth."
       }
     },
     {
-      "verse": 26,
-      "word": "恨",
+      "verse": 23,
+      "word": "篱笆那里",
       "note": {
-        "zh": "这里是闪族语言中的比较用法，意思是「相比之下爱得少」，并非要人怀恨家人。可参考马太福音 10:37。",
-        "en": "A Semitic idiom of comparison meaning \"love less by comparison,\" not a call to bitterness against family. Compare Matthew 10:37."
+        "zh": "城外乡间的路，指更远的人。",
+        "en": "Country roads outside town, those farther away."
       }
     },
     {
       "verse": 34,
       "word": "盐",
       "note": {
-        "zh": "盐在古时用来调味和保存食物。盐若失了咸味，就失去了存在的意义。可参考马太福音 5:13。",
-        "en": "Salt seasoned and preserved food. Salt that has lost its savor has lost its reason to exist. Compare Matthew 5:13."
+        "zh": "当时的盐混有杂质，盐分流失后便无用。",
+        "en": "Salt then held impurities; once the salt leached out it was useless."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "今天我们的「座位」可能是职位、人脉，或社交网络上的关注。试着这个星期做一件不会有回报的小事：请一位没法回请你的人吃饭，替一位不会知道的人默默做一件事。在这样的小事里，我们慢慢学会：神的国里，被看见的方式和世界不一样。",
-    "en": "Our \"seats\" today may be job titles, connections or followers online. This week try one small thing that cannot be repaid: share a meal with someone who cannot return it, or quietly do something for a person who will never know. In small acts like these we slowly learn that being seen works differently in God's kingdom."
+    "zh": "耶稣在筵席上看见谁坐在哪里，也看见谁没有被请。今天可以想一想：我是否也在追求别人眼中的位置？我能否向一个无法回报我的人敞开家门或餐桌？也可以诚实地问：在我的生命中，有什么正占据着耶稣的位置？",
+    "en": "At the banquet Jesus noticed who sat where and who was not invited. Ask yourself today: am I chasing status in others' eyes? Could I open my home or table to someone who cannot repay me? Ask honestly too: what in my life is taking Jesus' place?"
   }
 }

@@ -2,125 +2,119 @@
   "bookId": "luke",
   "chapter": 16,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "路加福音 第 16 章：钱财、律法与财主和拉撒路",
-    "en": "Luke 16: Money, the Law, and the Rich Man and Lazarus"
+    "zh": "路加福音 第 16 章：不义的管家与财主和拉撒路",
+    "en": "Luke 16: The Shrewd Manager and the Rich Man and Lazarus"
   },
   "subtitle": {
     "zh": "你们不能又事奉神，又事奉玛门",
     "en": "You cannot serve both God and money"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "接着上一章对法利赛人的回应，耶稣这次先对门徒讲了「不义的管家」的比喻：管家被控浪费主人的财物，在被辞退前，把债户的欠账减免，为自己预备退路，主人竟夸他做事精明。耶稣由此谈到如何用钱财、忠心与否，并说出那句著名的话：「你们不能又事奉神，又事奉玛门。」爱钱的法利赛人听了就嗤笑他。耶稣回应他们，提到律法的永恒，也谈到婚姻。章末的故事是财主和拉撒路：一个天天宴乐的财主，一个躺在他门口的乞丐，两人死后处境彻底颠倒。财主求亚伯拉罕让拉撒路回去警告他的兄弟，得到的回答是：他们有摩西和先知。",
-    "en": "Answering the Pharisees' grumbling in the last chapter, Jesus now speaks to his disciples about a dishonest manager. Accused of wasting his master's goods, the manager cuts his debtors' bills to secure a future for himself, and the master commends his shrewdness. Jesus draws lessons about using money and being faithful, and says: \"You cannot serve both God and Money.\" The money-loving Pharisees sneer, and Jesus answers them, speaking of the Law's permanence and of marriage. The chapter ends with the rich man and Lazarus: a man who feasts daily and a beggar at his gate whose fortunes reverse after death. The rich man begs Abraham to send Lazarus to warn his brothers, and is told they have Moses and the Prophets."
+    "zh": "耶稣讲一个管家被告浪费主人的财物，他在被辞退之前减免了欠主人债的人的债，好让他们日后接待他，主人夸奖他做事聪明（1–8）。耶稣说要借着钱财结交朋友，在小事上忠心的在大事上也忠心，一个仆人不能事奉两个主（9–13）。贪爱钱财的法利赛人嗤笑他，耶稣说人所尊贵的是神看为可憎恶的，又论到律法和休妻（14–18）。他讲财主和拉撒路的比喻：天天奢华宴乐的财主和门口讨饭的拉撒路死后境遇颠倒，亚伯拉罕说若不听从摩西和先知，就是有一个从死里复活的，他们也不听劝（19–31）。",
+    "en": "Jesus tells of a manager accused of wasting his master's goods, who before being dismissed reduces the debts of his master's debtors so they will welcome him later; the master praises his shrewdness (1–8). Jesus says to use wealth to make friends; whoever is faithful in little is faithful in much, and no servant can serve two masters (9–13). The money-loving Pharisees sneer, and Jesus says what people value highly is detestable to God, then speaks of the law and divorce (14–18). He tells of a rich man feasting daily and Lazarus begging at his gate, whose fates are reversed after death; Abraham says if they will not listen to Moses and the Prophets, they will not be persuaded even if someone rises from the dead (19–31)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣为什么夸奖一个不义的管家？这是鼓励人耍手段吗？",
-        "en": "Why does the master commend a dishonest manager? Is Jesus encouraging us to be crafty?"
+        "zh": "主人为什么夸奖不义的管家？耶稣是在鼓励欺骗吗？",
+        "en": "Why is the dishonest manager praised? Is Jesus endorsing fraud?"
       },
       "answer": {
-        "zh": "这是福音书里最让人费解的比喻之一，要看清它夸的是什么。主人夸奖的不是他不义，而是他「做事聪明」（16:8），也就是在危机来临前，懂得用手中现有的一切为将来做打算。耶稣的话是：今世之子在处理世事上，比光明之子更精明。对这个比喻的解读有不同看法：有人认为管家减去的是自己应得的佣金或利息，所以并没有再欺骗主人；也有人认为重点只在「远见」。无论哪一种，教训是一致的：既然我们知道钱财会有「无用」的一天，就当用它来结交永远有价值的事（16:9）。",
-        "en": "This is one of the most puzzling parables, so it helps to see exactly what is praised: not the dishonesty but the manager's shrewdness (16:8), his readiness to use what he has now to prepare for what is coming. Jesus says the people of this age are shrewder in their own affairs than the people of light. Readers differ on the details: some think the manager cut only his own commission or interest, so he no longer cheats his master; others focus simply on his foresight. Either way the lesson is the same: since money will one day be useless, use it for what lasts (16:9)."
+        "zh": "这是路加福音中最难解的比喻之一。主人夸奖的不是管家的不诚实，而是他「做事聪明」：他看清自己即将失去一切，就果断地利用手中仅有的机会，为将来预备。有学者认为他减掉的可能是自己的佣金或利息，但经文没有明说。耶稣的重点在 8 节下半：今世之子在世事上比光明之子更聪明。门徒应当同样看清什么是永恒的，善用暂时的钱财。这个比喻称他为「不义的管家」，并没有为他的行为背书。",
+        "en": "This is among Luke's hardest parables. The master praises not the manager's dishonesty but his shrewdness: seeing he is about to lose everything, he acts decisively with the opportunity left to secure his future. Some scholars suggest he cut his own commission or interest, but the text does not say. Jesus' point is in verse 8b: the people of this world are shrewder in their dealings than the people of light. Disciples should likewise see what is eternal and use passing wealth wisely. The parable calls him 'the dishonest manager' and does not endorse what he did."
       },
       "relatedVerses": [
         1,
-        3,
         4,
-        8,
-        9
+        5,
+        6,
+        7,
+        8
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「玛门」是什么？为什么不能又事奉神，又事奉玛门？",
-        "en": "What is \"Mammon,\" and why can't we serve both God and Mammon?"
+        "zh": "「玛门」是什么意思？",
+        "en": "What does 'mammon' mean?"
       },
       "answer": {
-        "zh": "「玛门」是亚兰语中表示财富、财产的词，耶稣在这里把它说成一个可以事奉的主人，像神一样要求人的忠诚（16:13）。他并不是说拥有金钱本身有罪，而是说：钱财一旦成了人最终的依靠与方向，就成了另一位主。前面的几句话已经有铺垫：在小事上忠心，才有人把大事托付；对「不义的钱财」忠心，才有人把「真实的」托付（16:10-12）。保罗在提摩太前书 6:10 也提醒，贪财是万恶之根。路加特别点出，听见这话就嗤笑的，是「贪爱钱财」的法利赛人（16:14）。",
-        "en": "\"Mammon\" is an Aramaic word for wealth or property. Jesus speaks of it as a master that demands loyalty as God does (16:13). He is not saying that owning money is sinful but that once money becomes our final trust and direction, it has become a rival lord. The lines before prepare for this: faithful in little, trusted with much; faithful with worldly wealth, trusted with true riches (16:10-12). Paul says something similar in 1 Timothy 6:10: the love of money is a root of all kinds of evil. Luke notes that those who sneered were the Pharisees, \"lovers of money\" (16:14)."
+        "zh": "玛门原是亚兰文，意思是财富、财产，可能与「信靠」「可倚靠的东西」的字根有关。耶稣把它拟人化，与神对立：一个仆人不能事奉两个主。钱财本身不是邪恶的，9–12 节还教人在钱财上忠心、用它结交朋友；问题是它会变成主人，要求人的忠诚和信靠。14 节说法利赛人「贪爱钱财」，所以听了就嗤笑耶稣。耶稣邀请人问自己：我是在使用钱财，还是被钱财支配？",
+        "en": "Mammon is Aramaic for wealth or property, perhaps related to a root meaning 'what one trusts in'. Jesus personifies it as God's rival: no servant can serve two masters. Money itself is not evil; verses 9–12 teach faithfulness with it and using it to make friends. The danger is that it becomes a master demanding loyalty and trust. Verse 14 says the Pharisees 'loved money' and so sneered. Jesus invites us to ask: am I using money, or is money ruling me?"
       },
       "relatedVerses": [
         9,
-        10,
         11,
-        12,
         13,
         14
       ],
       "tag": {
-        "zh": "生命应用",
-        "en": "Life Application"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "第 16-18 节为什么突然谈律法和离婚？它们和前后文有什么关系？",
-        "en": "Why do verses 16-18 suddenly turn to the Law and divorce? How do they fit the context?"
+        "zh": "16:18 关于休妻的话，是否要受虐待的人留在婚姻里？",
+        "en": "Does 16:18 on divorce require abused people to stay married?"
       },
       "answer": {
-        "zh": "这三节看起来像散落的话，却都是对第 14-15 节「自称为义」的法利赛人说的。第 16 节说，从约翰起神国的福音传开了；第 17 节说，律法并没有被废去，一点一画也不会落空。耶稣并不是在降低律法，而是在揭露他们守律法的表面功夫。第 18 节以离婚为例：当时有些人利用律法的条文，轻易休妻另娶，耶稣说这样做仍是犯奸淫，要求回到神创造婚姻的本意。基督徒对离婚与再婚有不同的理解（可参考马太福音 19:3-9 与哥林多前书 7:15），这里的重点是：外表合法，并不代表神也认为是义的。这段话针对随意休妻，不是要受虐者留在暴力的婚姻中；若正遭受家暴，请优先确保安全并寻求帮助。",
-        "en": "These three verses look scattered but are all aimed at the Pharisees who \"justify themselves before men\" (16:14-15). Verse 16 says the good news of the kingdom is now being preached; verse 17 says the Law has not been set aside, not even the smallest stroke. Jesus is not lowering the Law but exposing their surface-level observance. Verse 18 gives divorce as an example: some used the letter of the Law to dismiss a wife easily and remarry, and Jesus says that is still adultery, calling people back to God's design for marriage. Christians understand divorce and remarriage in different ways (see Matthew 19:3-9 and 1 Corinthians 7:15), but the point here is that being legal is not the same as being righteous before God. This targets casual divorce; it does not require anyone to stay in an abusive marriage. If you face domestic violence, prioritize safety and seek help."
+        "zh": "这节经文放在法利赛人嗤笑耶稣之后，说明律法的要求并没有废去（17 节）。在当时，男人可以较随意地休妻，被休的妇女往往陷入困境，耶稣的话保护了处于弱势的妻子，反对把婚姻当作可以随意丢弃的东西。它不是针对家庭暴力而说的，也不能用来要求受虐待的人留在危险中。遭受家暴的人寻求安全、报警或法律保护是正当的，教会应当支持受害者，而不是以这节经文施压。",
+        "en": "This verse follows the Pharisees' sneering and shows the law's demands have not lapsed (v. 17). Men then could divorce their wives rather freely, leaving divorced women in hardship; Jesus' words protected vulnerable wives and opposed treating marriage as disposable. It was not spoken about domestic violence and must not be used to keep abused people in danger. Seeking safety, calling the police or seeking legal protection is right for anyone facing domestic violence, and churches should support victims, not pressure them with this verse."
       },
       "relatedVerses": [
-        14,
-        15,
-        16,
         17,
         18
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "财主和拉撒路是真事还是比喻？它告诉了我们什么？",
-        "en": "Is the rich man and Lazarus a true story or a parable, and what does it teach?"
+        "zh": "财主和拉撒路的比喻是在描述死后世界的样子吗？",
+        "en": "Does the rich man and Lazarus describe the afterlife literally?"
       },
       "answer": {
-        "zh": "经文没有用「比喻」二字，也没有说是真事，所以解经家有不同看法：有人认为是比喻，有人认为是描写真实的情景。无论哪一种，我们都不应该把它当作关于死后世界的详细地图。故事的重点很清楚：财主不是因为富有被定罪，而是对门口的拉撒路视而不见（16:19-21）。耶稣在这里点出这个贫富落差，也说明死后的处境不是今世的延续。「深渊」表示死后人的去向无法改变（16:26）。这里的「阴间」（Hades）指死者所在之处，与「地狱」（Gehenna）有区别。重点是：现在，我们就应当听神的话，并怜悯身边的人。",
-        "en": "The text does not call it a parable, nor does it say it is history, so interpreters differ. Either way, we should not treat it as a detailed map of the afterlife. Its point is clear: the rich man is not condemned for being wealthy but for ignoring Lazarus at his gate (16:19-21). The reversal after death shows that the next life is not a continuation of this one, and the \"great chasm\" signals that destinies are fixed (16:26). The word here is Hades, the place of the dead, which is distinct from Gehenna. The message is that now is the time to listen to God and show mercy to those near us."
+        "zh": "这是一个比喻，借用了当时犹太人熟悉的图像：「亚伯拉罕的怀里」指义人的福乐，「阴间」是死人的去处，中间有深渊相隔。学者多认为不宜把它当作描述死后细节的地图，比如死者能否彼此交谈。比喻的重点在现世：财主天天从门口经过，却看不见拉撒路；他死后仍把拉撒路当作可以差遣的人。这个比喻也不是说贫穷本身使人得救，拉撒路的名字意思是「神帮助」，他所倚靠的是神。",
+        "en": "This is a parable using images familiar to Jews then: 'Abraham's side' for the bliss of the righteous, Hades as the place of the dead, a chasm between. Most scholars think it unwise to read it as a map of afterlife details, such as whether the dead can converse. Its point concerns this life: the rich man passed Lazarus at his gate daily without seeing him, and even after death treats him as someone to send on errands. Nor does it say poverty itself saves; Lazarus's name means 'God helps', and God was his trust."
       },
       "relatedVerses": [
         19,
         20,
-        21,
         22,
         23,
         24,
-        25,
         26
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "「就是有一个从死里复活的，他们也是不听劝」，这句话预示了什么？",
-        "en": "\"Even if someone rises from the dead, they will not be persuaded.\" What does this foreshadow?"
+        "zh": "「就是有一个从死里复活的，他们也是不听劝」指什么？",
+        "en": "What does 'even if someone rises from the dead they will not be persuaded' point to?"
       },
       "answer": {
-        "zh": "财主以为：如果有神迹，他的兄弟就会悔改。亚伯拉罕的回答是：他们已经有摩西和先知（16:29），也就是圣经。如果人不愿意听神已经说过的话，即使有人从死里复活，也不会相信（16:31）。这话很有力量，因为福音书后面真的发生了这件事：另一个拉撒路被耶稣叫出坟墓，人们的反应却是想要杀他（约翰福音 11:43-53）；耶稣自己复活后，有人仍然拒绝相信。神迹本身并不能代替一颗愿意听的心。亚伯拉罕的回答也提醒我们：圣经本身足以引人悔改。",
-        "en": "The rich man assumes a miracle would lead his brothers to repent. Abraham answers that they already have Moses and the Prophets (16:29), meaning Scripture. If people will not listen to what God has already said, even someone returning from the dead will not persuade them (16:31). It is a striking line, because it later comes true: another Lazarus is called out of the tomb, and the reaction includes plots to kill Jesus (John 11:43-53), and even after Jesus' own resurrection some refuse to believe. Signs do not replace a willing heart, and Scripture itself is enough to call people to repentance."
+        "zh": "财主求亚伯拉罕差拉撒路去警告他的五个弟兄，以为神迹可以使人悔改。亚伯拉罕回答：他们有摩西和先知的话可以听从，若不听从，就是有人从死里复活也不会听劝。路加的读者很自然会想到耶稣的复活：许多人见证了复活，仍然不信。这句话提醒我们，问题往往不在于证据不够，而在于心是否愿意听；神的话早已清楚吩咐要怜悯门口的穷人。",
+        "en": "The rich man begs Abraham to send Lazarus to warn his five brothers, thinking a miracle would bring repentance. Abraham replies that they have Moses and the Prophets; if they will not listen, they will not be persuaded even if someone rises from the dead. Luke's readers would naturally think of Jesus' resurrection: many witnessed it and still did not believe. The saying reminds us the problem is often not a lack of evidence but an unwilling heart; God's word had long commanded mercy to the poor at our gate."
       },
       "relatedVerses": [
         27,
@@ -130,8 +124,8 @@
         31
       ],
       "tag": {
-        "zh": "原文词义",
-        "en": "Original Language"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -142,12 +136,12 @@
         10
       ],
       "title": {
-        "zh": "最小的事上忠心",
-        "en": "Faithful in the least"
+        "zh": "在最小的事上忠心",
+        "en": "Faithful in Little"
       },
       "note": {
-        "zh": "钱财在天国的标准里是「最小的事」，是对我们忠心与否的测试。我们如何对待手里的一点点，显示了我们是否配得更大的托付。",
-        "en": "By kingdom standards money is a \"very little\" matter, a test of faithfulness. How we handle what we have shows whether we can be trusted with more."
+        "zh": "小事上的忠心显出一个人的品格。",
+        "en": "Faithfulness in small things reveals character."
       },
       "badge": {
         "zh": "核心教导",
@@ -161,81 +155,98 @@
       ],
       "title": {
         "zh": "不能事奉两个主",
-        "en": "Two masters"
+        "en": "No One Can Serve Two Masters"
       },
       "note": {
-        "zh": "耶稣用最简单的话讲出一个难以回避的选择。人心不可能有两个最高的忠诚，其中一个迟早会被排在后面。",
-        "en": "Jesus puts an unavoidable choice in the simplest terms. A heart cannot have two supreme loyalties; one will end up second."
+        "zh": "钱财会争夺神的位置。",
+        "en": "Money competes for God's place."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h3",
       "verses": [
-        20,
-        21
+        15
       ],
       "title": {
-        "zh": "门口的拉撒路",
-        "en": "Lazarus at the gate"
+        "zh": "神看为可憎恶的",
+        "en": "Detestable in God's Sight"
       },
       "note": {
-        "zh": "这是耶稣所有比喻中，唯一给穷人起了名字的人物。财主没有名字，拉撒路（意思是「神帮助」）却有。财主的罪不是做了什么大恶，而是天天路过那个人，却从来没有看见他。",
-        "en": "In all Jesus' parables, this is the only character given a name, and it is the beggar. The rich man has none, while Lazarus (meaning \"God helps\") does. The rich man's failing was not a great crime but walking past the man at his gate every day without seeing him."
+        "zh": "人所尊贵的未必是神所看重的。",
+        "en": "What people prize may not be what God values."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        25
+      ],
+      "title": {
+        "zh": "如今他在这里得安慰",
+        "en": "Now He Is Comforted"
+      },
+      "note": {
+        "zh": "神看见被忽视的穷人。",
+        "en": "God sees the poor whom others overlook."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 6,
-      "word": "篓",
+      "word": "一百篓油",
       "note": {
-        "zh": "油的容量单位，一百篓是相当大的数量，说明债户是做大买卖的人，减掉五十篓是一笔可观的数目。",
-        "en": "A liquid measure for oil. A hundred of them is a large quantity, so the debtor was a sizable trader and fifty off was a substantial reduction."
+        "zh": "约三千多升橄榄油，是一笔大债。",
+        "en": "Over three thousand litres of olive oil, a large debt."
       }
     },
     {
-      "verse": 13,
-      "word": "玛门",
+      "verse": 9,
+      "word": "永存的帐幕",
       "note": {
-        "zh": "亚兰语中表示钱财、产业的词，耶稣把它写成与神对立的「主人」。",
-        "en": "An Aramaic word for money or property, which Jesus portrays as a master in rivalry with God."
+        "zh": "指神国中永远的居所。",
+        "en": "The everlasting home in God's kingdom."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "努力要进去",
+      "note": {
+        "zh": "原文有强行进入的意思，学者对含义有不同看法。",
+        "en": "The Greek suggests forcing entry; scholars debate its sense."
       }
     },
     {
       "verse": 19,
       "word": "紫色袍",
       "note": {
-        "zh": "紫色染料昂贵，穿紫色和细麻布衣服是富有和地位的象征。",
-        "en": "Purple dye was expensive, so purple robes and fine linen marked wealth and status."
+        "zh": "紫色染料昂贵，是王室和富人的衣着。",
+        "en": "Purple dye was costly, worn by royalty and the rich."
       }
     },
     {
-      "verse": 22,
-      "word": "亚伯拉罕的怀里",
+      "verse": 20,
+      "word": "拉撒路",
       "note": {
-        "zh": "这是犹太人形容得福之地的说法，形象来自宴席上靠在主人怀旁的尊贵位置，表示与亚伯拉罕一同享福。",
-        "en": "A Jewish way of picturing the place of blessing, drawn from the honored seat next to the host at a banquet: sharing in Abraham's feast."
-      }
-    },
-    {
-      "verse": 23,
-      "word": "阴间",
-      "note": {
-        "zh": "原文是 Hades，指死者所在之处，与「地狱」（Gehenna，最终的审判）用词不同。",
-        "en": "The Greek is Hades, the realm of the dead, a different word from Gehenna, the place of final judgment."
+        "zh": "希伯来名以利亚撒的简称，意思是「神帮助」。",
+        "en": "Short for Eleazar, meaning 'God helps'."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "这一章问我们的，不是「你有多少钱」，而是「谁在门口」。也许是同事、邻居，也许是手机里一个长期没有回应的求助。这个星期，试着停下来，真正看见一个平时习惯路过的人，并为他做一件具体的小事。",
-    "en": "This chapter does not ask how much money we have but who is at our gate. It may be a colleague, a neighbor, or a request on our phone we have left unanswered. This week, stop and truly see someone you usually walk past, and do one concrete thing for them."
+    "zh": "财主的问题不是他做了什么恶事，而是天天经过门口，却看不见拉撒路。今天可以留意一个你习惯性忽略的人，用你手中的资源为他做一件具体的事；也可以诚实地问自己：钱财在我生命中，是仆人还是主人？",
+    "en": "The rich man's problem was not some crime but that he passed his gate daily and never saw Lazarus. Today notice someone you habitually overlook and do one concrete thing for them with what you have; and ask honestly whether money in your life is servant or master."
   }
 }
