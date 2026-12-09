@@ -2,121 +2,123 @@
   "bookId": "matthew",
   "chapter": 18,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 18 章：天国里谁最大",
-    "en": "Matthew 18: Who Is Greatest in the Kingdom"
+    "zh": "马太福音 第 18 章：天国里谁为大与饶恕",
+    "en": "Matthew 18: Greatness in the Kingdom and Forgiveness"
   },
   "subtitle": {
-    "zh": "耶稣论谦卑、寻找迷失的羊、劝戒弟兄，以及无限的饶恕。",
-    "en": "Jesus teaches humility, seeking the lost sheep, correcting a brother, and limitless forgiveness."
+    "zh": "你们若不回转，变成小孩子的样式，断不得进天国",
+    "en": "unless you change and become like little children, you will never enter the kingdom of heaven"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "门徒问：天国里谁是最大的？耶稣叫一个小孩子站在他们中间，说除非回转变成小孩子的样式，否则不能进天国。他严厉警告不可绊倒这些小子，又用迷失的羊的比喻说明天父不愿意一个小子灭亡。接着他讲到弟兄犯罪时的处理步骤：先私下劝，再带一两个人，再告诉教会。彼得问要饶恕弟兄几次，耶稣说不是七次，而是七十个七次，并讲了一个不肯饶恕的仆人的比喻：欠一万他连得的仆人蒙主人赦免，却不肯饶恕只欠他一百个银币的同伴。",
-    "en": "The disciples ask who is greatest in the kingdom of heaven. Jesus places a child among them and says that unless they change and become like children they will never enter. He sternly warns against causing little ones to stumble and tells the parable of the lost sheep to show that the Father is not willing that any of them perish. He then outlines how to deal with a brother who sins: privately first, then with one or two others, then the church. When Peter asks how often to forgive, Jesus answers not seven times but seventy-seven, and tells the parable of the unforgiving servant, who, forgiven an enormous debt, refuses to forgive a fellow servant a small one."
+    "zh": "门徒问天国里谁是最大的，耶稣叫一个小孩子站在他们中间，说要回转像小孩子，凡为他的名接待小孩子的就是接待他（1–5）。使小子跌倒的，倒不如把大磨石拴在颈项上沉在深海里；要果断对付叫人跌倒的事（6–9）。不可轻看小子，牧人留下九十九只去找一只迷失的羊，天父也不愿意小子失丧（10–14）。弟兄得罪你，要先私下劝，再带一两个人，再告诉教会（15–17）。捆绑与释放，两三个人同心祷告，奉他名聚会他就在其中（18–20）。彼得问饶恕几次，耶稣说七十个七次，并讲不饶恕人的恶仆的比喻（21–35）。",
+    "en": "The disciples ask who is greatest; Jesus sets a child among them and says they must become like children, and whoever welcomes a child in his name welcomes him (1–5). Better to drown with a millstone than to cause a little one to stumble; deal decisively with what causes sin (6–9). Do not despise little ones: the shepherd leaves ninety-nine to seek one lost sheep, and the Father does not want any to perish (10–14). If a brother sins against you, go privately, then with one or two others, then tell the church (15–17). Binding and loosing; two or three agreeing in prayer; where two or three gather in his name he is there (18–20). Peter asks how often to forgive; Jesus says seventy times seven and tells the parable of the unforgiving servant (21–35)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
         "zh": "「变成小孩子的样式」是什么意思？",
-        "en": "What does it mean to \"become like little children\"?"
+        "en": "What does 'become like little children' mean?"
       },
       "answer": {
-        "zh": "门徒问谁最大，耶稣却叫一个小孩子站在他们当中（18:2），说除非回转变成小孩子的样式，断不能进天国（18:3）。经文给出了解释：谦卑像这小孩子的，就是天国里最大的（18:4）。在当时的社会，孩子没有地位和权力，所以这里的重点不是孩子的「天真」，而是不靠地位、不靠成就，只能倚靠和接受的姿态。",
-        "en": "The disciples ask who is greatest, and Jesus places a child among them (18:2), saying that unless they change and become like little children they will never enter the kingdom (18:3). The text explains: whoever humbles himself like this child is greatest (18:4). In that society a child had no status or power, so the point is not innocence but a posture without status or achievement, one of dependence and receiving."
+        "zh": "在古代社会，孩子没有地位和权利，常被忽视。耶稣不是说孩子天真无邪，而是说要像孩子那样承认自己的卑微与依赖，不争地位。门徒正在争论谁最大，耶稣却把一个最没有地位的人放在中心。「自己谦卑像这小孩子的，他在天国里就是最大的」，彻底颠覆了世界对伟大的定义。",
+        "en": "In ancient society children had no status or rights and were often overlooked. Jesus is not praising childish innocence but calling for a child's acknowledgement of lowliness and dependence, without grasping for status. While the disciples argue about greatness, he puts the one with least status at the centre. 'Whoever humbles himself like this child is the greatest in the kingdom' overturns the world's definition of greatness."
       },
       "relatedVerses": [
         1,
-        2,
         3,
         4
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「剁手、挖眼」要按字面执行吗？",
-        "en": "Should \"cut off your hand, gouge out your eye\" be taken literally?"
+        "zh": "「使小子跌倒」的严厉警告对今天有什么意义？",
+        "en": "What does the severe warning about causing little ones to stumble mean today?"
       },
       "answer": {
-        "zh": "耶稣说，若是你的手或脚叫你跌倒，就砍下来丢掉；你的眼叫你跌倒，就挖出来丢掉（18:8-9）。多数解经家认为这是夸张的修辞，用来强调对罪必须采取彻底、不留情面的态度，而不是要人伤害身体。耶稣要说的是：进入生命的价值，远远超过任何我们不愿放弃的东西。",
-        "en": "Jesus says that if your hand or foot causes you to stumble, cut it off and throw it away, and if your eye does, gouge it out (18:8-9). Most interpreters take this as hyperbole stressing a radical, uncompromising attitude toward sin, not a call to harm the body. The point is that entering life is worth more than anything we are unwilling to give up."
+        "zh": "「小子」既指孩子，也指信心软弱、容易受伤的门徒。耶稣说倒不如把大磨石拴在颈项上沉在深海里，可见他何等看重保护弱小者。今天，这段经文直接适用于教会和任何群体中对儿童或弱势者的伤害与侵犯：这样的事必须严肃对待，保护受害者、向有关机构报告，而不是为了维护机构的名声而掩盖。如果你曾在教会或家庭中受到这样的伤害，那不是你的错，你可以寻求可信任的人和专业机构的帮助。",
+        "en": "'Little ones' means both children and vulnerable disciples. A millstone and the deep sea show how seriously Jesus takes protecting the weak. Today this applies directly to the abuse of children or vulnerable people in churches or any community: such harm must be taken seriously, victims protected and authorities notified, not covered up to protect an institution's reputation. If you were harmed this way in a church or family, it was not your fault, and you can seek help from trusted people and professional agencies."
       },
       "relatedVerses": [
-        8,
-        9
+        6,
+        7,
+        10
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「他们的使者在天上常见我天父的面」是说每个人都有守护天使吗？",
-        "en": "Does \"their angels in heaven always see My Father's face\" mean everyone has a guardian angel?"
+        "zh": "18:15–17 的步骤是否适用于虐待或侵犯的情况？",
+        "en": "Do the steps of 18:15–17 apply to cases of abuse?"
       },
       "answer": {
-        "zh": "耶稣说，不可轻看这些小子中的一个，因为他们的使者在天上常见天父的面（18:10）。这节经文常被用来支持「守护天使」的说法，也有人认为只是表达神对这些小子的特别关切。经文没有进一步说明天使的具体职分，所以我们可以确定的是：神极其看重这些「小子」，不可轻看。",
-        "en": "Jesus says not to look down on any of these little ones, for their angels in heaven always see the face of his Father (18:10). This is often cited in support of guardian angels, while others see it as simply expressing God's special concern for them. The text does not detail the angels' role, so what we can be sure of is that God highly values these little ones and they must not be despised."
+        "zh": "这段经文处理的是一般的弟兄间得罪，目的是挽回关系，先私下谈，再请人作证，最后告诉教会。但在虐待、性侵或暴力的情况下，权力不对等，要求受害者先私下面对加害者可能带来更多伤害，甚至危险。这类事情应当优先保障受害者的安全，并报告给警方或有关机构，而不是只用教会内部的程序处理。这段经文绝不能被用来逼迫受害者沉默或「先私下和解」。",
+        "en": "This passage addresses ordinary offences between believers, aiming at restoration: talk privately, then bring witnesses, then tell the church. But in abuse, sexual assault or violence, there is a power imbalance, and requiring victims first to confront the offender privately can cause more harm or danger. Such cases must prioritise victims' safety and be reported to police or appropriate agencies, not handled only by internal church procedures. This passage must never be used to pressure victims into silence or 'private reconciliation'."
       },
       "relatedVerses": [
-        10
-      ],
-      "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "弟兄犯罪时，教会应当怎样处理？",
-        "en": "How should a brother's sin be handled?"
-      },
-      "answer": {
-        "zh": "耶稣给了循序渐进的步骤：先私下与他单独谈，他若听，就得回了弟兄（18:14）。不听，带一两个人同去，作见证（18:15）。再不听，告诉教会；若连教会也不听，就看他像外邦人和税吏（18:16）。目的是挽回，而不是公开羞辱。需要留意的是，耶稣对外邦人和税吏的态度是继续去接触、呼召他们，所以这最后一步如何理解，解经家也有不同看法。若涉及虐待或犯罪，受害者的安全优先，应寻求专业与法律帮助。",
-        "en": "Jesus gives a step-by-step process: first go to him privately, and if he listens you have won your brother (18:14). If not, take one or two others as witnesses (18:15). If he still refuses, tell it to the church; if he refuses even the church, treat him as a pagan or tax collector (18:16). The aim is restoration, not public shaming. Note that Jesus himself kept reaching out to pagans and tax collectors, so interpreters differ on how to understand that last step. Where abuse or crime is involved, the victim's safety comes first; seek professional and legal help."
-      },
-      "relatedVerses": [
-        14,
         15,
         16,
         17
       ],
       "tag": {
-        "zh": "生命应用",
-        "en": "Life Application"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「两三个人奉我的名聚会」只是说小型聚会吗？",
+        "en": "Is 'where two or three gather' just about small meetings?"
+      },
+      "answer": {
+        "zh": "在上下文中，这句话紧接着教会处理得罪的事，「两三个人」呼应 16 节「一两个人作见证」。耶稣应许，当门徒为了挽回弟兄、按他的心意同心作决定时，他就在其中。这句话也常被用来鼓励小型的祷告与聚会，这是合理的延伸；但原本的语境提醒我们，基督的同在也临到群体处理冲突、寻求和好的过程中。",
+        "en": "In context it follows church discipline, and 'two or three' echoes the 'one or two witnesses' of verse 16. Jesus promises that when disciples agree together, seeking to restore a brother according to his will, he is among them. It is often applied to small prayer gatherings, a reasonable extension, but the setting reminds us that Christ's presence also comes as a community handles conflict and seeks reconciliation."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "「两三个人奉我的名聚会」是专指祷告聚会吗？",
-        "en": "Does \"where two or three gather in My name\" refer specifically to prayer meetings?"
+        "zh": "不饶恕人的恶仆的比喻要说明什么？饶恕是否意味着要容忍伤害？",
+        "en": "What does the unforgiving servant teach? Does forgiveness mean tolerating harm?"
       },
       "answer": {
-        "zh": "这句话常被用于祷告聚会，但在上下文中，它紧接着教会处理弟兄犯罪、「捆绑」与「释放」（18:17-19），所以最直接的背景是：在教会中以耶稣的名作出裁决与同心祈求的时候，耶稣同在。这并不排除它也可以安慰小聚会中的信徒。",
-        "en": "This saying is often applied to prayer meetings, but in context it follows the instruction on a sinning brother and binding and loosing (18:17-19). Its most direct setting is thus Jesus' presence when the community acts and prays together in his name. This does not exclude its comfort for believers in small gatherings."
+        "zh": "一万他连得是天文数字，相当于一个工人十几万年的工钱；一百钱只是一百天的工钱。被免了巨债的仆人却不肯宽免同伴的小债。比喻说明：我们在神面前被赦免的远远超过别人欠我们的，所以要饶恕人。但饶恕不等于假装没有受伤，不等于立刻恢复信任，也不等于让加害者继续伤害。饶恕可以与寻求公义、设立界线、保护自己同时进行，常常需要时间。",
+        "en": "Ten thousand talents was an astronomical sum, perhaps over a hundred thousand years of a labourer's wages; a hundred denarii was about a hundred days' pay. The servant forgiven a vast debt refuses to forgive a small one. We have been forgiven far more than anyone owes us, so we forgive. But forgiveness is not pretending we were not hurt, nor instantly restoring trust, nor letting an offender keep harming us. It can go alongside seeking justice, setting boundaries and self-protection, and often takes time."
       },
       "relatedVerses": [
-        17,
-        18,
-        19
+        22,
+        24,
+        28,
+        33
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -124,16 +126,15 @@
     {
       "id": "h1",
       "verses": [
-        12,
-        13
+        4
       ],
       "title": {
-        "zh": "不愿一个小子灭亡",
-        "en": "Not willing that any perish"
+        "zh": "自己谦卑像小孩子",
+        "en": "Humble Like a Child"
       },
       "note": {
-        "zh": "牧人撇下九十九只去找一只，显出神对每个迷失者的珍视。这也是教会如何对待软弱和失落者的标准。",
-        "en": "A shepherd leaves ninety-nine to seek one, showing God's care for each lost person. It is also the standard for how the church treats the weak and lost."
+        "zh": "天国里的伟大是谦卑。",
+        "en": "Greatness in the kingdom is humility."
       },
       "badge": {
         "zh": "核心教导",
@@ -143,36 +144,51 @@
     {
       "id": "h2",
       "verses": [
-        20,
-        21
+        6
       ],
       "title": {
-        "zh": "七十个七次",
-        "en": "Seventy-seven times"
+        "zh": "使小子跌倒",
+        "en": "Causing Little Ones to Stumble"
       },
       "note": {
-        "zh": "彼得以为七次已经很宽容，耶稣的回答是无限。饶恕不是计算次数，而是一种生活态度。",
-        "en": "Peter thought seven times generous; Jesus' answer is limitless. Forgiveness is not counting but a way of life."
+        "zh": "耶稣极其严肃地保护弱小者。",
+        "en": "Jesus fiercely protects the vulnerable."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h3",
       "verses": [
-        32,
-        33,
-        34
+        14
       ],
       "title": {
-        "zh": "你得了赦免，就当饶恕",
-        "en": "Forgiven, so forgive"
+        "zh": "不愿意一个小子失丧",
+        "en": "Not One Should Perish"
       },
       "note": {
-        "zh": "主人说：我怎样怜悯你，你不应当怜悯你的同伴吗？比喻的重点是：领受了神极大的赦免的人，不应当对别人吝于饶恕。",
-        "en": "The master asks whether he should not have had mercy as he was shown mercy. Those who have received God's great forgiveness should not withhold it from others."
+        "zh": "天父主动寻找迷失的人。",
+        "en": "The Father actively seeks the lost."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        22
+      ],
+      "title": {
+        "zh": "七十个七次",
+        "en": "Seventy Times Seven"
+      },
+      "note": {
+        "zh": "饶恕没有计数的上限。",
+        "en": "Forgiveness keeps no count."
       },
       "badge": {
         "zh": "关键转折",
@@ -185,21 +201,45 @@
       "verse": 6,
       "word": "大磨石",
       "note": {
-        "zh": "原文指需要驴来拉动的大磨盘，沉入深海意味着无法挽回的结局。",
-        "en": "The word refers to a large millstone turned by a donkey; being drowned in the depths of the sea implies an irreversible end."
+        "zh": "需用驴拉的磨盘，非常沉重。",
+        "en": "A heavy stone turned by a donkey."
       }
     },
     {
-      "verse": 23,
-      "word": "一万他连得",
+      "verse": 10,
+      "word": "他们的使者",
       "note": {
-        "zh": "「一万他连得」是一个极其庞大的数目，在比喻中表示根本还不起的债；与此相对，一百个银币是相对很小的数目。",
-        "en": "Ten thousand talents is an enormous sum, signifying a debt that could never be repaid; a hundred denarii is comparatively small."
+        "zh": "常被理解为神看顾弱小者的天使。",
+        "en": "Often read as angels who watch over the vulnerable."
+      }
+    },
+    {
+      "verse": 17,
+      "word": "外邦人和税吏",
+      "note": {
+        "zh": "表示不再被视为群体中的一员；而耶稣自己仍向这样的人伸出手。",
+        "en": "No longer treated as a member, though Jesus himself reached out to such people."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "一千万银子",
+      "note": {
+        "zh": "原文一万他连得，形容无法偿还的巨债。",
+        "en": "Greek ten thousand talents, an unpayable debt."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "十两银子",
+      "note": {
+        "zh": "约一百天的工钱。",
+        "en": "About a hundred days' wages."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "想一想，有没有谁是你一直不愿饶恕的？不妨先回想自己所蒙的恩典，再决定怎样回应他。",
-    "en": "Is there someone you have refused to forgive? Start by recalling the grace you have received, and then decide how to respond."
+    "zh": "天国里最大的是谦卑的人，耶稣也极其看重保护弱小者。今天可以想一想：在我的教会或团体中，孩子和容易受伤的人是否安全？对于饶恕，可以从诚实地把伤害带到神面前开始，同时为自己设立需要的界线；我们所得的赦免远远超过我们所给的。",
+    "en": "The greatest in the kingdom are the humble, and Jesus takes protecting the vulnerable very seriously. Consider today: are children and vulnerable people safe in my church or community? Forgiveness can begin with honestly bringing the hurt to God while setting the boundaries you need; we have been forgiven far more than we give."
   }
 }

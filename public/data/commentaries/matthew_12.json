@@ -2,57 +2,75 @@
   "bookId": "matthew",
   "chapter": 12,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 12 章：安息日的主与冲突升级",
-    "en": "Matthew 12: Lord of the Sabbath and Rising Conflict"
+    "zh": "马太福音 第 12 章：安息日之主与亵渎圣灵",
+    "en": "Matthew 12: Lord of the Sabbath and Blasphemy Against the Spirit"
   },
   "subtitle": {
-    "zh": "耶稣与法利赛人的冲突愈演愈烈，他宣告自己比殿、比约拿、比所罗门更大。",
-    "en": "Conflict with the Pharisees intensifies as Jesus declares himself greater than the temple, Jonah and Solomon."
+    "zh": "压伤的芦苇，他不折断；将残的灯火，他不吹灭",
+    "en": "A bruised reed He will not break, and a smoldering wick He will not extinguish"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "这一章是马太福音中冲突升级的关键转折。先是门徒在安息日掐麦穗，耶稣在会堂里医好枯干手的人，法利赛人因此商议怎样除灭他。耶稣随即退去，马太引用以赛亚书「我的仆人」的预言，描绘他温柔而不喊叫的形象。当耶稣医好又瞎又哑的鬼附者，法利赛人说他是靠鬼王赶鬼，耶稣便驳斥他们，并说了关于「亵渎圣灵」的严肃话语。随后他拒绝给他们神迹，只给「约拿的神迹」，并警告一个人被赶出污鬼后若空着，处境会更糟。最后，他指着门徒说，凡遵行天父旨意的，就是他的家人。",
-    "en": "This chapter is a key turning point as conflict escalates. The disciples pick grain on the Sabbath, and Jesus heals a man's withered hand in the synagogue, so the Pharisees plot how to destroy him. Jesus withdraws, and Matthew quotes Isaiah's Servant passage, portraying a gentle figure who does not shout. When Jesus heals a man who is blind, mute and demon-possessed, the Pharisees say he drives out demons by the prince of demons; Jesus refutes them and speaks gravely about blasphemy against the Spirit. He refuses to give them a sign except the sign of Jonah, and warns about the empty house into which worse spirits return. At the end, pointing to his disciples, he says those who do the Father's will are his family."
+    "zh": "门徒在安息日掐麦穗，耶稣以大卫吃陈设饼为例，说人子是安息日的主（1–8）。他在会堂里医好一个枯干了一只手的人，法利赛人就商议要除灭他（9–14）。耶稣嘱咐人不要传扬，应验以赛亚所说「压伤的芦苇，他不折断」（15–21）。法利赛人说他靠别西卜赶鬼，耶稣说亵渎圣灵的总不得赦免（22–32）。树是好是坏，凭果子就可以知道（33–37）。他们求神迹，耶稣说只有约拿的神迹（38–42）。污鬼离开后又带七个回来（43–45）。遵行父旨意的人就是他的弟兄姊妹和母亲（46–50）。",
+    "en": "The disciples pick grain on the Sabbath; Pharisees object. Jesus cites David eating the consecrated bread and priests working in the temple: 'I desire mercy, not sacrifice'; the Son of Man is Lord of the Sabbath (1–8). He heals a man's withered hand in the synagogue, and the Pharisees plot to kill him (9–14). He tells people not to make him known, fulfilling Isaiah's 'a bruised reed he will not break' (15–21). When he casts out a demon, Pharisees say it is by Beelzebul; Jesus says a divided kingdom cannot stand, and blasphemy against the Spirit will not be forgiven (22–32). A tree is known by its fruit (33–37). Asked for a sign, he gives only the sign of Jonah (38–42). An unclean spirit returns with seven others (43–45). Whoever does the Father's will is his brother, sister and mother (46–50)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "门徒掐麦穗为什么被说成违反安息日？耶稣怎样回应？",
-        "en": "Why was picking grain considered a Sabbath violation, and how does Jesus respond?"
+        "zh": "门徒掐麦穗违反了安息日吗？",
+        "en": "Did the disciples break the Sabbath by picking grain?"
       },
       "answer": {
-        "zh": "律法允许饥饿的路人掐别人田里的麦穗充饥（申命记 23:25），所以法利赛人的指控，是针对在安息日这样做，他们把它算作收割的工作。耶稣并没有说安息日不重要，而是用大卫吃陈设饼（撒母耳记上 21 章）、祭司在安息日在殿里工作的例子来回应（12:3-5），指出有些情况可以优先考虑人的需要。他还说：「我喜爱怜恤，不喜爱祭祀」（12:7，引自何西阿书 6:6），并宣告：「人子是安息日的主」（12:8）。",
-        "en": "The law allowed a hungry traveler to pluck grain from a neighbor's field (Deuteronomy 23:25), so the Pharisees' objection concerned doing so on the Sabbath, which they classed as harvesting work. Jesus does not say the Sabbath is unimportant. He points to David eating the consecrated bread (1 Samuel 21) and to priests working in the temple on the Sabbath (12:3-5), showing that human need can take precedence. He also quotes Hosea 6:6, \"I desire mercy, not sacrifice\" (12:7), and declares, \"the Son of Man is Lord of the Sabbath\" (12:8)."
+        "zh": "申命记 23:25 允许路过的人用手摘邻舍的麦穗吃，所以问题不是偷窃，而是法利赛人的传统把「掐」和「搓」看作安息日禁止的收割工作。耶稣引用大卫在急难中吃陈设饼（撒母耳记上 21 章），说明律法的目的是为了人的益处。马可福音 2:27 记他说「安息日是为人设立的」。耶稣没有废掉安息日，而是宣告他有权柄解释它的真义。",
+        "en": "Deuteronomy 23:25 allowed passers-by to pick a neighbour's grain by hand, so the issue was not theft; Pharisaic tradition counted picking and rubbing as forbidden harvest work. Jesus cites David eating the consecrated bread in need (1 Samuel 21) to show the Law aims at human good; Mark 2:27 records 'the Sabbath was made for man'. Jesus does not abolish the Sabbath but claims authority to interpret its true purpose."
       },
       "relatedVerses": [
         1,
         2,
         3,
-        4,
-        5,
-        7,
         8
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Background"
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「亵渎圣灵」是什么？有不可赦免的罪吗？",
-        "en": "What is blasphemy against the Spirit, and is there an unforgivable sin?"
+        "zh": "为什么在安息日医病会引起这么大的反对？",
+        "en": "Why did healing on the Sabbath provoke such opposition?"
       },
       "answer": {
-        "zh": "耶稣说，人一切的罪和亵渎都可得赦免，唯独亵渎圣灵不能得赦免（12:31-32）。要注意上下文：法利赛人看见耶稣靠神的灵赶鬼，却说是靠鬼王（12:24）。许多解经家认为，这指的是：明明看见神的作为，却故意、顽固地把它说成是邪恶的。这并不是指一时的软弱、怀疑或某次失言。至于这罪的确切范围，教会内有不同的看法，但许多牧者指出，一个担心自己犯了这罪的人，通常恰恰显示出其心还愿意回转。若仍有忧虑，可以向自己教会的牧者请教。",
-        "en": "Jesus says every sin and blasphemy can be forgiven except blasphemy against the Spirit (12:31-32). Notice the context: the Pharisees saw Jesus drive out demons by God's Spirit yet said it was by the prince of demons (12:24). Many interpreters take the sin to be deliberately and stubbornly attributing God's evident work to evil. It is not a moment of weakness, doubt or a careless word. Christians differ on the exact scope, though many pastors note that someone worried about having committed it is usually showing a heart still willing to turn. Anyone troubled by this can speak with their own pastor."
+        "zh": "当时的传统允许在安息日救急，但不允许医治不危及生命的病。枯干了手的人可以等到第二天，所以法利赛人认为耶稣故意违规。耶稣反问：羊掉在坑里你们也会拉上来，人比羊何等贵重！「在安息日做善事是可以的」。讽刺的是，他们在安息日商议杀人，耶稣却在安息日使人得医治。",
+        "en": "Tradition allowed life-saving action on the Sabbath but not treating non-urgent conditions; a withered hand could wait a day, so Pharisees saw a deliberate breach. Jesus asks: you would pull a sheep out of a pit; how much more valuable is a person! 'It is lawful to do good on the Sabbath.' Ironically, they plot murder on the Sabbath while Jesus restores a man."
+      },
+      "relatedVerses": [
+        10,
+        11,
+        12,
+        14
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「亵渎圣灵」是什么？我会不会已经犯了这罪？",
+        "en": "What is blasphemy against the Spirit? Could I have committed it?"
+      },
+      "answer": {
+        "zh": "上下文是：法利赛人亲眼看见耶稣靠神的灵赶鬼，却硬说他靠鬼王，把圣灵的作为称为邪恶。这是一种持续、刻意拒绝神的心态，而不是一时说错话或心里冒出的不敬念头。许多解经者指出：会为这件事担心、害怕自己犯了这罪的人，正显示他的心仍然向神敏感，并不是这里所说的硬心。如果你被这种恐惧长期困扰，可以与信任的牧者或辅导谈一谈。",
+        "en": "In context, the Pharisees saw Jesus cast out demons by God's Spirit and insisted it was by the prince of demons, calling the Spirit's work evil. It is a persistent, deliberate rejection of God, not a careless word or an intrusive irreverent thought. Many interpreters note that someone worried they have committed it shows a heart still sensitive to God, not the hardness described here. If this fear troubles you persistently, talk with a trusted pastor or counsellor."
       },
       "relatedVerses": [
         24,
@@ -61,52 +79,49 @@
         32
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     },
     {
-      "id": "q3",
+      "id": "q4",
       "question": {
-        "zh": "「约拿的神迹」是什么意思？",
-        "en": "What is the sign of Jonah?"
+        "zh": "「约拿的神迹」指什么？",
+        "en": "What is 'the sign of Jonah'?"
       },
       "answer": {
-        "zh": "文士和法利赛人要求耶稣显个神迹，耶稣却说，除了约拿的神迹，再没有神迹给他们（12:38-39）。他解释说，约拿在大鱼腹中三日三夜，人子也要在地里三日三夜（12:40）。这预示了耶稣的死与复活。有趣的是，尼尼微人听了约拿的警告就悔改，而「比约拿更大的」在这里，这个世代却不悔改（12:41）。耶稣并非没有行过神迹，而是说，那些人已经看见很多，却仍不肯相信。",
-        "en": "The scribes and Pharisees demand a sign, and Jesus says none will be given except the sign of Jonah (12:38-39). He explains that as Jonah was three days and three nights in the belly of the great fish, so the Son of Man will be in the heart of the earth (12:40), foreshadowing his death and resurrection. The Ninevites repented at Jonah's preaching, yet \"One greater than Jonah is here\" and this generation does not repent (12:41). Jesus had already performed many signs; the point is that those demanding more had seen plenty and still refused to believe."
+        "zh": "耶稣说约拿三日三夜在大鱼肚腹中，人子也要三日三夜在地里头，指向他的死与复活。「三日三夜」是犹太人计算时间的习惯，部分的一天也算一天，所以从星期五到星期日也可以这样说。尼尼微人因约拿的传道悔改，南方的女王远道来听所罗门的智慧，如今比约拿、比所罗门更大的在这里，听见的人却不悔改。",
+        "en": "Jesus says as Jonah was three days and nights in the fish, the Son of Man will be three days and nights in the earth, pointing to his death and resurrection. 'Three days and three nights' follows Jewish reckoning where part of a day counts as a day, so Friday to Sunday fits. Nineveh repented at Jonah's preaching and the Queen of the South came to hear Solomon; now someone greater than both is here, yet hearers do not repent."
       },
       "relatedVerses": [
-        38,
         39,
         40,
         41,
         42
       ],
       "tag": {
-        "zh": "原文词义",
-        "en": "Word Meaning"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
-      "id": "q4",
+      "id": "q5",
       "question": {
-        "zh": "耶稣说「谁是我的母亲」，是不是不重视家人？",
-        "en": "When Jesus asks \"Who is My mother?\" is he dismissing his family?"
+        "zh": "耶稣说「谁是我的母亲」，是不尊重家人吗？",
+        "en": "When Jesus asks 'Who is my mother?', is he disrespecting his family?"
       },
       "answer": {
-        "zh": "有人告诉耶稣，他的母亲和弟兄在外面求见，他却问：「谁是我的母亲？谁是我的弟兄？」（12:46-48）然后指着门徒说，凡遵行天父旨意的，就是他的家人（12:49-50）。这并不是否定血缘亲情，他在十字架上仍然安排母亲的照顾（约翰福音 19:26-27）。他的意思是，信仰的共同体以对天父的顺服为纽带，这种关系可以延伸到所有愿意跟从的人。这对一些因信仰而与家人疏远的人来说，是一种安慰。",
-        "en": "Told that his mother and brothers are outside, Jesus asks, \"Who is My mother, and who are My brothers?\" (12:46-48), then points to his disciples and says whoever does the Father's will is his family (12:49-50). He is not denying natural family: on the cross he still provides for his mother's care (John 19:26-27). He is saying that the community of faith is bound by obedience to the Father, a bond open to all who follow. This is a comfort to those who have become estranged from relatives because of their faith."
+        "zh": "马可福音 3:21 显示他的家人曾以为他癫狂，想来拉他回去。耶稣借这个机会说明：在神的国里，遵行天父旨意的人组成新的家庭，这个家庭的纽带比血缘更深。这不是拒绝母亲，他在十架上还托付约翰照顾马利亚（约翰福音 19:26–27）。对那些被原生家庭拒绝的人，这段话也带来安慰：他们在神的家里有弟兄姊妹。",
+        "en": "Mark 3:21 shows his family thought he was out of his mind and came to take him home. Jesus uses the moment to teach that in God's kingdom those who do the Father's will form a new family whose bond runs deeper than blood. It is not a rejection of his mother; on the cross he entrusts Mary to John (John 19:26–27). For those rejected by their families, it offers comfort: they have brothers and sisters in God's household."
       },
       "relatedVerses": [
-        46,
-        47,
         48,
         49,
         50
       ],
       "tag": {
         "zh": "常见误解",
-        "en": "Misconception"
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -114,16 +129,15 @@
     {
       "id": "h1",
       "verses": [
-        6,
         8
       ],
       "title": {
-        "zh": "比殿更大，安息日的主",
-        "en": "Greater than the temple, Lord of the Sabbath"
+        "zh": "人子是安息日的主",
+        "en": "Lord of the Sabbath"
       },
       "note": {
-        "zh": "犹太人眼中，圣殿与安息日是最神圣的事物。耶稣说「有一位比殿更大的在这里」，又说人子是安息日的主，这是对自己身份极为大胆的宣告。",
-        "en": "To Jews the temple and the Sabbath were among the most sacred things. Jesus says, \"One greater than the temple is here\" and that the Son of Man is Lord of the Sabbath, an astonishing claim about himself."
+        "zh": "耶稣有权柄解释律法的真义。",
+        "en": "Jesus has authority to interpret the Law's true purpose."
       },
       "badge": {
         "zh": "核心教导",
@@ -133,21 +147,19 @@
     {
       "id": "h2",
       "verses": [
-        18,
-        19,
         20
       ],
       "title": {
         "zh": "压伤的芦苇，他不折断",
-        "en": "A bruised reed he will not break"
+        "en": "A Bruised Reed He Will Not Break"
       },
       "note": {
-        "zh": "马太引用以赛亚书 42:1-4，描绘神的仆人不争竞、不喧嚷，对软弱的人格外温柔。在冲突愈来愈激烈的背景下，这幅画面格外动人。",
-        "en": "Matthew quotes Isaiah 42:1-4, picturing God's Servant as one who does not quarrel or shout and who is tender toward the weak. Set against growing conflict, the picture is especially moving."
+        "zh": "弥赛亚温柔对待软弱的人。",
+        "en": "The Messiah treats the weak gently."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
@@ -156,12 +168,12 @@
         28
       ],
       "title": {
-        "zh": "神的国已临到你们",
-        "en": "The kingdom of God has come upon you"
+        "zh": "神的国临到你们了",
+        "en": "The Kingdom Has Come upon You"
       },
       "note": {
-        "zh": "耶稣说，如果他靠神的灵赶鬼，神的国就已临到。他的赶鬼不是一场表演，而是神的国进入世界的标记。",
-        "en": "Jesus says that if he drives out demons by the Spirit of God, God's kingdom has come upon them. His exorcisms are not a show but a sign of the kingdom entering the world."
+        "zh": "赶鬼显明神的统治已经来到。",
+        "en": "Casting out demons shows God's reign has arrived."
       },
       "badge": {
         "zh": "关键转折",
@@ -171,61 +183,66 @@
     {
       "id": "h4",
       "verses": [
-        34,
-        35,
-        36,
-        37
+        36
       ],
       "title": {
-        "zh": "心里所充满的，口里就说出来",
-        "en": "Out of the overflow of the heart the mouth speaks"
+        "zh": "闲话要句句供出来",
+        "en": "Account for Every Careless Word"
       },
       "note": {
-        "zh": "言语反映内心。耶稣提醒我们，连无心的话也有分量。这并不是要人活在恐惧中，而是邀请人去关注内心真正的状态。",
-        "en": "Words reveal the heart. Jesus reminds us that even careless words carry weight. This is not meant to make us fearful but to invite attention to the true state of the heart."
+        "zh": "话语显明人心，人要为所说的负责。",
+        "en": "Words reveal the heart, and we are accountable for them."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 1,
-      "word": "安息日",
+      "verse": 4,
+      "word": "陈设饼",
       "note": {
-        "zh": "安息日是每周的第七日，神的子民在这一天停下工作，纪念神的创造与拯救（出埃及记 20:8-11）。",
-        "en": "The Sabbath is the seventh day, on which God's people cease from work to remember his creation and redemption (Exodus 20:8-11)."
+        "zh": "放在圣所桌上、只许祭司吃的饼（利未记 24:5–9）。",
+        "en": "Bread on the sanctuary table, for priests only (Leviticus 24:5–9)."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "枯干了一只手",
+      "note": {
+        "zh": "可能指瘫痪或萎缩的手。",
+        "en": "Possibly a paralysed or shrunken hand."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "我的仆人",
+      "note": {
+        "zh": "引自以赛亚书 42:1–4 的仆人之歌。",
+        "en": "From the servant song of Isaiah 42:1–4."
       }
     },
     {
       "verse": 24,
       "word": "别西卜",
       "note": {
-        "zh": "「别西卜」是对鬼王的称呼。法利赛人把耶稣的医治归于邪灵，是对他事工最严重的歪曲。",
-        "en": "\"Beelzebul\" was a name for the prince of demons. The Pharisees' attributing Jesus' healing to evil spirits was the gravest distortion of his work."
-      }
-    },
-    {
-      "verse": 40,
-      "word": "三日三夜",
-      "note": {
-        "zh": "犹太人计算时间时，一天的一部分常算作一整天，所以「三日三夜」一般理解为包括头尾部分日子的三天时间。",
-        "en": "In Jewish reckoning, part of a day could count as a whole day, so \"three days and three nights\" is generally understood as a span including parts of three days."
+        "zh": "鬼王的名号，参列王纪下 1:2。",
+        "en": "A name for the prince of demons, cf. 2 Kings 1:2."
       }
     },
     {
       "verse": 42,
       "word": "南方的女王",
       "note": {
-        "zh": "指示巴女王，她远道来听所罗门的智慧（列王纪上 10 章）。",
-        "en": "This is the Queen of Sheba, who traveled a long way to hear Solomon's wisdom (1 Kings 10)."
+        "zh": "即示巴女王（列王纪上 10 章）。",
+        "en": "The Queen of Sheba (1 Kings 10)."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "法利赛人守规矩守得很严，却错过了站在他们面前的那位。我们也可能忙于对错，却忽略了身边的人和神的作为。今天不妨留意一次：在争论某件事之前，先问问自己，这里有没有一个需要怜悯的人。",
-    "en": "The Pharisees kept the rules carefully and still missed the One standing in front of them. We too can be busy with right and wrong while overlooking the people around us and what God is doing. Today, before arguing a point, we might first ask whether there is someone here who needs mercy."
+    "zh": "耶稣不折断压伤的芦苇，不吹灭将残的灯火：他对软弱的人格外温柔。今天如果你觉得自己快熄灭了，他不会放弃你。同时也留意，宗教规矩是否让我们忘了怜悯；遵行天父旨意的人都是耶稣的家人，教会也要成为接纳人的家。",
+    "en": "Jesus does not break the bruised reed or snuff out the smouldering wick; he is especially gentle with the weak. If you feel close to burning out today, he will not give up on you. Notice too whether religious rules make us forget mercy; all who do the Father's will are Jesus' family, and the church should be a welcoming home."
   }
 }

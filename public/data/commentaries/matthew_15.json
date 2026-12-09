@@ -2,83 +2,96 @@
   "bookId": "matthew",
   "chapter": 15,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 15 章：从心里出来的才污秽人",
-    "en": "Matthew 15: What Defiles Comes from the Heart"
+    "zh": "马太福音 第 15 章：洁与不洁与迦南妇人的信心",
+    "en": "Matthew 15: Clean and Unclean and the Canaanite Woman's Faith"
   },
   "subtitle": {
-    "zh": "耶稣把洁净从洗手移到内心，又在迦南妇人的坚持中称赞她的大信心。",
-    "en": "Jesus moves purity from the hands to the heart and praises the great faith of a persistent Canaanite woman."
+    "zh": "妇人，你的信心是大的！照你所要的，给你成全了吧",
+    "en": "your faith is great! Let it be done for you as you desire."
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "从耶路撒冷来的法利赛人和文士质问耶稣，为什么门徒不守长老的传统，吃饭前不洗手。耶稣反问：你们为什么因着自己的传统，废了神的诫命？他举出「供奉」的例子，并指他们是「假冒为善的人」。随后他告诉群众，污秽人的不是入口的东西，而是从心里出来的。接着，耶稣退到推罗、西顿一带，一位迦南妇人恳求他医治女儿，他先没有回答，经过一番对话，却称赞她的信心大，她的女儿就好了。回到加利利海边，他又医治许多人，并用七个饼和几条小鱼喂饱了四千人。",
-    "en": "Pharisees and scribes from Jerusalem question Jesus about why his disciples break the tradition of the elders by not washing their hands before eating. Jesus asks why they break God's command for the sake of their own tradition, giving the example of gifts devoted to God and calling them hypocrites. He tells the crowd that what defiles a person is not what goes into the mouth but what comes out of the heart. Then he withdraws to the region of Tyre and Sidon, where a Canaanite woman begs for her daughter's healing; after an exchange in which he first seems unresponsive, he praises her great faith and her daughter is healed. Back by the Sea of Galilee he heals many and feeds four thousand with seven loaves and a few fish."
+    "zh": "法利赛人和文士从耶路撒冷来，责问门徒为什么吃饭不洗手，耶稣反问他们为什么因着传统犯神的诫命，以「各耳板」为例，引以赛亚说「这百姓用嘴唇尊敬我，心却远离我」（1–9）。他教导众人：入口的不能污秽人，出口的乃能污秽人，恶念、凶杀、奸淫等都从心里发出（10–20）。在推罗、西顿境内，一个迦南妇人为被鬼附的女儿求他，耶稣起初不回答，又说不好拿儿女的饼丢给狗吃，她说狗也吃主人桌上掉下来的碎渣，耶稣称赞她信心大，女儿就好了（21–28）。他在加利利海边医好许多人，又用七个饼几条鱼喂饱四千男人（29–39）。",
+    "en": "Pharisees and scribes from Jerusalem ask why the disciples eat without washing their hands; Jesus asks why they break God's command for their tradition, citing 'Corban', and quotes Isaiah: 'These people honour me with their lips, but their hearts are far from me' (1–9). He teaches that what goes into the mouth does not defile; what comes out of the heart does, such as evil thoughts, murder and adultery (10–20). Near Tyre and Sidon a Canaanite woman pleads for her demon-afflicted daughter; Jesus first does not answer, then says it is not right to throw the children's bread to dogs. She replies that even dogs eat the crumbs; Jesus praises her great faith and her daughter is healed (21–28). By the Sea of Galilee he heals many and feeds four thousand men with seven loaves and a few fish (29–39)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「长老的传统」是什么？耶稣为什么反对？",
-        "en": "What was \"the tradition of the elders,\" and why did Jesus object?"
+        "zh": "「洗手」的问题是卫生问题吗？",
+        "en": "Was handwashing a hygiene issue?"
       },
       "answer": {
-        "zh": "「长老的传统」指一代代传下来、对律法的补充性解释和规条，其中包括吃饭前洗手的习惯。这个洗手是礼仪上的洁净规定，并不是卫生问题。耶稣并不反对一切传统，他反对的是把人的传统放在神的话之上（15:3, 6）。他举例说，有人宣布财物是「供奉」给神的，以此逃避供养父母，这就违反了「当孝敬父母」的诫命（15:4-6）。他引用以赛亚书 29:13：「这百姓用嘴唇尊敬我，心却远离我」（15:8）。",
-        "en": "\"The tradition of the elders\" refers to inherited interpretations and rules that supplemented the law, including the practice of washing hands before eating. This was a matter of ritual purity, not hygiene. Jesus does not oppose all tradition; he objects to putting human tradition above God's word (15:3, 6). He gives the example of declaring property \"devoted to God\" to avoid supporting parents, which breaks the command to honor father and mother (15:4-6), and quotes Isaiah 29:13: \"These people honor Me with their lips, but their hearts are far from Me\" (15:8)."
+        "zh": "不是卫生，而是礼仪上的洁净。律法规定祭司在某些情况下要洗手（出埃及记 30:19），法利赛人的「古人的遗传」把这推广到一般人每餐饭前的洗手礼。耶稣不是反对洗手，而是反对把人的传统提升到与神的诫命同等，甚至用传统来逃避神的诫命。",
+        "en": "Not hygiene but ritual purity. The Law required priests to wash in certain cases (Exodus 30:19); the Pharisees' 'tradition of the elders' extended a handwashing rite to ordinary people before every meal. Jesus does not oppose washing hands but opposes raising human tradition to the level of God's command, or using tradition to evade it."
       },
       "relatedVerses": [
         2,
         3,
-        4,
-        5,
-        6,
-        8
+        6
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Background"
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「入口的不污秽人」，是不是说旧约的饮食规定不用遵守了？",
-        "en": "Does \"what enters the mouth does not defile\" mean the Old Testament food laws no longer apply?"
+        "zh": "「各耳板」是什么？",
+        "en": "What is 'Corban'?"
       },
       "answer": {
-        "zh": "耶稣说：「入口的不能污秽人，出口的乃能污秽人」（15:11），并解释说，食物进到肚腹，然后排出，而从心里出来的才是真正污秽人的：恶念、凶杀、奸淫、偷盗、假见证和谤读（15:17-19）。这句话对饮食规定的意义，解经家有不同的看法。马可福音 7:19 补充说明这是宣告一切食物都是洁净的。但在这里，马太的重点不在于废除某条律法，而在于指出：真正的问题在于内心。",
-        "en": "Jesus says, \"A man is not defiled by what enters his mouth, but by what comes out of it\" (15:11), and explains that food passes through the stomach and is eliminated, while evil thoughts, murder, adultery, sexual immorality, theft, false testimony and slander come from the heart and truly defile (15:17-19). Interpreters differ on what this implies for the food laws; Mark 7:19 adds a comment that Jesus declared all foods clean. In Matthew's account, though, the emphasis is less on abolishing a particular law than on showing that the real problem lies in the heart."
+        "zh": "「各耳板」意思是「献给神的礼物」。一个人可以宣布某些财物已经许给神，就不必用来奉养父母，但实际上自己仍可使用。这样，宗教的誓愿成了逃避孝敬父母责任的借口。耶稣指出这是「借着遗传废了神的诫命」。这提醒读者：宗教的外衣可以用来掩盖对人的亏欠。",
+        "en": "'Corban' means 'a gift devoted to God'. A person could declare property dedicated to God and so exempt it from supporting parents, while still using it himself. A religious vow became an excuse to avoid honouring father and mother. Jesus calls this nullifying God's word for tradition. Religious cover can mask failing people we owe."
       },
       "relatedVerses": [
-        10,
-        11,
-        17,
-        18,
-        19,
-        20
+        4,
+        5,
+        6
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "耶稣为什么对迦南妇人这样冷淡，甚至称她为「狗」？",
-        "en": "Why does Jesus seem cold to the Canaanite woman, even speaking of \"dogs\"?"
+        "zh": "耶稣说「入口的不能污秽人」，是取消饮食条例吗？",
+        "en": "Does 'what goes into the mouth does not defile' abolish food laws?"
       },
       "answer": {
-        "zh": "这是福音书中最让人费解的对话之一。妇人求耶稣怜悯，耶稣一开始不回答（15:23），然后说他是被差遣到以色列家迷失的羊那里去（15:24），又说不好拿儿女的饼丢给「狗」（15:26）。经文没有说明耶稣说这话时的语气，所以我们要谨慎。许多解经家认为，他是在试验并引出她的信心；「狗」用的是指家养小狗的字眼，比较柔和。无论如何，妇人的回答「主啊，不错，但是狗也吃它主人桌子上掉下来的碎渣儿」（15:27）显出她谦卑而坚持的信心，耶稣就称赞她，女儿也立刻得了医治。这也是福音往外邦扩展的一个预告。",
-        "en": "This is one of the most puzzling exchanges in the Gospels. The woman begs for mercy; Jesus at first says nothing (15:23), then says he was sent only to the lost sheep of Israel (15:24), and that it is not right to toss the children's bread to the dogs (15:26). The text does not tell us his tone, so we should be careful. Many interpreters think he is testing and drawing out her faith, and note that the word used refers to small household dogs, which is softer. Either way, her reply, that even the dogs eat the crumbs from their master's table (15:27), shows humble, persistent faith, and Jesus praises her and heals her daughter. It also foreshadows the gospel moving out to the Gentiles."
+        "zh": "马可福音 7:19 明确说「这是说各样的食物都是洁净的」，马太没有这句注解，但意思相近。耶稣把洁净的问题从外在的饮食转到内心：恶念、凶杀、奸淫、偷盗、妄证、谤讟才真正污秽人。早期教会后来在使徒行传 10 章与 15 章进一步处理外邦信徒与饮食条例的问题。重点是：神看的是心。",
+        "en": "Mark 7:19 states explicitly that Jesus declared all foods clean; Matthew lacks that comment but means much the same. Jesus moves purity from outward food to the heart: evil thoughts, murder, adultery, theft, false testimony and slander truly defile. The early church worked out the food laws for Gentile believers in Acts 10 and 15. The point: God looks at the heart."
       },
       "relatedVerses": [
-        22,
-        23,
+        11,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣称迦南妇人为「狗」，是种族歧视吗？",
+        "en": "Did Jesus call the Canaanite woman a 'dog'? Was that racist?"
+      },
+      "answer": {
+        "zh": "这是福音书中最难读的经文之一。犹太人有时称外邦人为狗；耶稣用的词是「小狗」，指家里的宠物，语气较轻，但仍然刺耳。许多解经者认为耶稣是在试验并引出她的信心，他先说出当时的偏见，再以行动推翻它：他称赞她「信心是大的」，这样的称赞在以色列人中也很少见。马太把这个故事放在洁与不洁的教导之后，显示神的恩典越过种族的界线。这段经文绝不能被用来贬低任何民族。",
+        "en": "This is among the hardest passages in the Gospels. Jews sometimes called Gentiles dogs; Jesus uses the word for 'little dogs', household pets, softer but still jarring. Many interpreters think Jesus was testing and drawing out her faith, voicing the era's prejudice and then overturning it: he praises her 'great faith', praise rarely given even to Israelites. Matthew places this right after the teaching on clean and unclean, showing God's grace crossing ethnic lines. The passage must never be used to demean any people."
+      },
+      "relatedVerses": [
         24,
         26,
         27,
@@ -86,29 +99,28 @@
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     },
     {
-      "id": "q4",
+      "id": "q5",
       "question": {
-        "zh": "这是第二次喂饱群众吗？它与第 14 章的有什么不同？",
-        "en": "Is this a second feeding, and how does it differ from chapter 14?"
+        "zh": "喂饱四千人和喂饱五千人是同一件事吗？",
+        "en": "Are the feedings of four thousand and five thousand the same event?"
       },
       "answer": {
-        "zh": "第 14 章是五个饼、两条鱼，喂饱五千人，剩下十二篮；这里是七个饼和几条小鱼，喂饱四千人，剩下七筐（15:34-38）。数字、地点和细节都不同，而且耶稣后来也分别提到这两次事件（马太福音 16:9-10），所以通常认为是两件不同的事。有人注意到这一次发生在外邦人居多的地区附近，似乎是在向外邦人显明神的供应，不过经文并没有明说。",
-        "en": "Chapter 14 has five loaves and two fish, five thousand fed, twelve baskets left; here it is seven loaves and a few fish, four thousand fed, seven baskets left (15:34-38). The numbers, setting and details differ, and Jesus later refers to the two events separately (Matthew 16:9-10), so they are generally taken as two distinct events. Some note that this one took place near an area with many Gentiles, perhaps showing God's provision to them, though the text does not say so."
+        "zh": "马太和马可都记载了两次，并且耶稣在 16:9–10 分别提到两次，所以作者把它们看作两件事。数字不同：七个饼、剩下七筐，与五个饼、剩下十二篮。有学者指出，喂饱五千人在犹太地区，喂饱四千人可能在加利利海东边的外邦地区（参马可福音 7:31），呼应前面迦南妇人的故事：主人桌上的饼也要给外邦人吃饱。",
+        "en": "Matthew and Mark both record two feedings, and Jesus refers to them separately in 16:9–10, so the writers treat them as distinct. The numbers differ: seven loaves and seven baskets left, versus five loaves and twelve baskets. Some scholars note the five thousand were in Jewish territory, while the four thousand may have been in the Gentile area east of the Sea of Galilee (cf. Mark 7:31), echoing the Canaanite woman: the master's bread also satisfies Gentiles."
       },
       "relatedVerses": [
         32,
         34,
-        36,
         37,
         38
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -116,16 +128,33 @@
     {
       "id": "h1",
       "verses": [
-        8,
-        9
+        8
       ],
       "title": {
-        "zh": "嘴唇尊敬，心却远离",
-        "en": "Lips that honor, hearts far away"
+        "zh": "心却远离我",
+        "en": "Their Hearts Are Far from Me"
       },
       "note": {
-        "zh": "耶稣引用以赛亚书说明：外表的敬虔可能与内心的疏离并存。这是对任何时代的信徒的提醒：关键在于心是否朝向神。",
-        "en": "Jesus quotes Isaiah to show that outward piety can coexist with a distant heart. It is a reminder for believers in any age: what matters is whether the heart is turned toward God."
+        "zh": "嘴唇的敬拜不能代替内心的归向。",
+        "en": "Lip service cannot replace a heart turned to God."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "从心里发出来",
+        "en": "Out of the Heart"
+      },
+      "note": {
+        "zh": "真正污秽人的是内心的恶。",
+        "en": "What truly defiles is evil from the heart."
       },
       "badge": {
         "zh": "核心教导",
@@ -133,18 +162,17 @@
       }
     },
     {
-      "id": "h2",
+      "id": "h3",
       "verses": [
-        18,
-        19
+        28
       ],
       "title": {
-        "zh": "污秽人的是从心里出来的",
-        "en": "What defiles comes from the heart"
+        "zh": "你的信心是大的",
+        "en": "Your Faith Is Great"
       },
       "note": {
-        "zh": "耶稣列出了从心里出来的恶：恶念、凶杀、奸淫等。罪不只是外在的行为，而是内心的问题，这也说明我们需要的不只是规矩，而是心的更新。",
-        "en": "Jesus lists what comes from the heart: evil thoughts, murder, adultery and more. Sin is not only external behavior but a matter of the heart, which shows we need more than rules; we need inner renewal."
+        "zh": "一位外邦女子的信心得到耶稣的称赞。",
+        "en": "A Gentile woman's faith wins Jesus' praise."
       },
       "badge": {
         "zh": "关键转折",
@@ -152,61 +180,68 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
-        27,
-        28
+        37
       ],
       "title": {
-        "zh": "妇人，你的信心是大的",
-        "en": "O woman, your faith is great"
+        "zh": "都吃饱了",
+        "en": "All Were Satisfied"
       },
       "note": {
-        "zh": "这位外邦妇人没有因为被冷落而离开，她坚持呼求，并用谦卑的话回应。耶稣称赞她「信心是大的」，这是对一位外邦人的少有称赞。",
-        "en": "The Gentile woman does not leave when she is rebuffed; she keeps asking and answers humbly. Jesus calls her faith great, a rare commendation to a Gentile."
+        "zh": "耶稣的供应也临到外邦人。",
+        "en": "Jesus' provision reaches Gentiles too."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 2,
-      "word": "长老的传统",
+      "word": "古人的遗传",
       "note": {
-        "zh": "此处所指的是犹太教中口头流传的规条，吃饭前洗手是礼仪上的规定，不是出自摩西律法的明文要求。",
-        "en": "This refers to orally transmitted rules within Judaism. Handwashing before meals was a ritual custom, not an explicit requirement of the law of Moses."
+        "zh": "法利赛人传承的口传律法解释。",
+        "en": "The oral interpretation of the Law passed down by the Pharisees."
+      }
+    },
+    {
+      "verse": 14,
+      "word": "瞎眼领路的",
+      "note": {
+        "zh": "指自以为能领人却看不清的人。",
+        "en": "Those who presume to lead but cannot see."
+      }
+    },
+    {
+      "verse": 21,
+      "word": "推罗、西顿",
+      "note": {
+        "zh": "腓尼基沿海的外邦地区。",
+        "en": "The Gentile coastal region of Phoenicia."
       }
     },
     {
       "verse": 22,
-      "word": "迦南",
+      "word": "迦南妇人",
       "note": {
-        "zh": "「迦南妇人」是对这个地区非以色列居民的传统称呼。马可福音 7:26 称她为希腊人，叙利腓尼基族。",
-        "en": "\"Canaanite\" is the traditional term for non-Israelite inhabitants of this region. Mark 7:26 calls her a Greek, of Syrophoenician origin."
-      }
-    },
-    {
-      "verse": 26,
-      "word": "狗",
-      "note": {
-        "zh": "这里的「狗」原文多指家中养的小狗，不同于街上的野狗，语气比较柔和。",
-        "en": "The word translated \"dogs\" usually refers to small household dogs rather than street dogs, which softens the tone."
+        "zh": "马太用古老的称呼，提醒读者以色列的宿敌。",
+        "en": "Matthew's archaic term recalls Israel's ancient foes."
       }
     },
     {
       "verse": 39,
       "word": "马加丹",
       "note": {
-        "zh": "马加丹的位置不能完全确定，一般认为在加利利海西岸附近。",
-        "en": "The exact location of Magadan is uncertain; it is generally thought to be near the western shore of the Sea of Galilee."
+        "zh": "位置不确定，可能在加利利海西岸。",
+        "en": "Location uncertain, perhaps the west shore of Galilee."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "迦南妇人被冷落却不退缩。我们的祷告有时似乎没有回应，不妨像她一样，带着谦卑，继续开口。今天也可以想一想：我所谓的「规矩」里，有没有什么是我在用来代替真正的爱？",
-    "en": "The Canaanite woman was rebuffed yet did not retreat. When our prayers seem unanswered, we can keep asking as she did, with humility. Today we might also ask whether any of our \"rules\" have become a substitute for real love."
+    "zh": "神看的是心，不是外表的宗教形式。今天可以检视：我有没有用某种属灵的说法，逃避对家人或他人的责任？迦南妇人在被拒绝时仍然坚持求告，她的谦卑与执着值得学习；神的恩典也越过我们画下的界线。",
+    "en": "God looks at the heart, not outward religious form. Examine yourself today: do I use spiritual language to dodge responsibilities to family or others? The Canaanite woman kept asking even when rebuffed; her humility and persistence are worth learning. God's grace also crosses the lines we draw."
   }
 }

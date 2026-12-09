@@ -2,54 +2,51 @@
   "bookId": "matthew",
   "chapter": 17,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 17 章：山上变像与小信的门徒",
-    "en": "Matthew 17: The Transfiguration and Little Faith"
+    "zh": "马太福音 第 17 章：登山变像与芥菜种的信心",
+    "en": "Matthew 17: The Transfiguration and Mustard-Seed Faith"
   },
   "subtitle": {
-    "zh": "耶稣在山上显出荣光，下山后面对门徒的小信，并再次预告自己的死与复活。",
-    "en": "Jesus shows his glory on the mountain, then faces his disciples' little faith and again predicts his death and resurrection."
+    "zh": "就在他们面前变了形象，脸面明亮如日头，衣裳洁白如光",
+    "en": "There He was transfigured before them. His face shone like the sun, and His clothes became as white as the light."
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "六天后，耶稣带着彼得、雅各和约翰上了高山，在他们面前变了形像：脸面明亮如日头，衣裳洁白如光。摩西和以利亚也显现，与耶稣谈话。云彩中有声音说：「这是我的爱子，我所喜悦的，你们要听他。」下山时，耶稣嘱咐他们暂时不要说出所见的异象，并说以利亚其实已经来了，指的是施洗约翰。山下有人带着癫痫的儿子来求医，门徒治不好，耶稣医好了孩子，并告诉门徒，信心像一粒芥菜种，就能移山。接着，耶稣再次预告自己将被交在人手里、被杀、第三天复活。最后，收殿税的人来找彼得，耶稣吩咐他到海边钓鱼，从鱼口中取钱来交税。",
-    "en": "After six days Jesus takes Peter, James and John up a high mountain, where he is transfigured: his face shines like the sun and his clothes become white as light. Moses and Elijah appear and talk with him. A voice from a bright cloud says, \"This is My beloved Son, in whom I am well pleased. Listen to Him!\" Coming down, Jesus tells them not to speak of the vision until he is raised, and explains that Elijah has already come, meaning John the Baptist. At the foot of the mountain a father brings his son, who has seizures; the disciples could not heal him, but Jesus does, and teaches that faith the size of a mustard seed can move a mountain. He again predicts that he will be delivered into human hands, killed, and raised on the third day. Finally, collectors of the temple tax approach Peter, and Jesus has him find a coin in the mouth of a fish to pay it."
+    "zh": "六天以后，耶稣带彼得、雅各、约翰上高山，在他们面前变了形象，摩西和以利亚向他们显现，与耶稣说话（1–3）。彼得提议搭三座棚，有光明的云彩遮盖他们，云中有声音说「这是我的爱子……你们要听他」，门徒害怕俯伏，耶稣摸他们说「起来，不要害怕」（4–8）。下山时耶稣说以利亚已经来了，指施洗约翰（9–13）。一个父亲带着患癫痫、常被鬼折磨的儿子来，门徒医不好，耶稣赶出鬼，说只要有芥菜种那样的信心，就能移山（14–21）。耶稣再次预言受害与复活（22–23）。收丁税的人来问，耶稣叫彼得从鱼口中取一块钱替他们纳税（24–27）。",
+    "en": "Six days later Jesus takes Peter, James and John up a high mountain and is transfigured before them; Moses and Elijah appear and talk with him (1–3). Peter offers to build three shelters; a bright cloud covers them and a voice says, 'This is my beloved Son… listen to him.' The disciples fall down afraid; Jesus touches them: 'Get up, don't be afraid' (4–8). Coming down, Jesus says Elijah has already come, meaning John the Baptist (9–13). A father brings his son who has seizures and is tormented by a demon; the disciples cannot heal him, Jesus casts it out and says faith like a mustard seed can move mountains (14–21). Jesus again foretells his death and resurrection (22–23). Asked about the temple tax, Jesus tells Peter to find a coin in a fish's mouth to pay for them both (24–27)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "变像的意义是什么？为什么是摩西和以利亚？",
-        "en": "What is the meaning of the Transfiguration, and why Moses and Elijah?"
+        "zh": "为什么是摩西和以利亚出现？",
+        "en": "Why did Moses and Elijah appear?"
       },
       "answer": {
-        "zh": "耶稣的面貌和衣服发光（17:2），让三位门徒短暂地看见他的荣耀。摩西和以利亚出现（17:3），常被理解为分别代表律法和先知，也就是整本旧约都在为耶稣作见证。这件事发生在耶稣刚预告受难（马太福音 16:21）之后，似乎是在给门徒一个确据：那条受苦的路，终点是荣耀。云中的声音说：「这是我的爱子……你们要听他」（17:5），也把耶稣的话放在最高的位置。",
-        "en": "Jesus' face and clothes shine (17:2), giving three disciples a brief glimpse of his glory. Moses and Elijah appear (17:3), often understood as representing the Law and the Prophets, that is, the whole Old Testament bearing witness to Jesus. This comes just after his first prediction of suffering (Matthew 16:21), and seems to give the disciples assurance that the road of suffering leads to glory. The voice from the cloud, \"This is My beloved Son… Listen to Him!\" (17:5), also places Jesus' words above all."
+        "zh": "摩西代表律法，以利亚代表先知，两人合起来象征整个旧约的见证。两人都曾在山上遇见神（摩西在西奈山，以利亚在何烈山），离世也都不寻常（申命记 34:6，列王纪下 2:11）。他们与耶稣说话，显示律法和先知都指向他。路加福音 9:31 说他们谈论的是耶稣将要在耶路撒冷「去世」的事。",
+        "en": "Moses represents the Law and Elijah the Prophets; together they stand for the whole Old Testament witness. Both met God on a mountain (Moses at Sinai, Elijah at Horeb), and both left the world unusually (Deuteronomy 34:6; 2 Kings 2:11). Their talking with Jesus shows the Law and Prophets point to him. Luke 9:31 says they spoke of his coming 'departure' in Jerusalem."
       },
       "relatedVerses": [
-        2,
-        3,
-        5,
-        8
+        3
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "彼得想搭三座棚，错在哪里？",
-        "en": "What was wrong with Peter's idea of building three shelters?"
+        "zh": "彼得要搭三座棚有什么问题？",
+        "en": "What was wrong with Peter's offer of three shelters?"
       },
       "answer": {
-        "zh": "彼得说「主啊，我们在这里真好」，并提议搭三座棚，给耶稣、摩西、以利亚各一座（17:4）。他的话出于真诚的喜悦，但把耶稣与摩西、以利亚并列。他话还没说完，云彩就笼罩他们，声音说「你们要听他」（17:5），随后门徒举目，只见耶稣一人（17:8）。这提示我们：耶稣不只是众多先知中的一位。",
-        "en": "Peter says, \"Lord, it is good for us to be here,\" and offers to build three shelters, one each for Jesus, Moses and Elijah (17:4). His words come from sincere joy, but they place Jesus on the same level as Moses and Elijah. While he is still speaking, a cloud envelops them and the voice says, \"Listen to Him\" (17:5); then the disciples look up and see only Jesus (17:8). Jesus is not simply one prophet among many."
+        "zh": "彼得的提议可能出于好意，想延长这荣耀的时刻，也可能联想到住棚节。但他把耶稣与摩西、以利亚并列，好像三位同等。云中的声音立刻纠正：「这是我的爱子……你们要听他！」最后门徒「不见一人，只见耶稣」。重点是：耶稣超越律法和先知，门徒要听的是他。",
+        "en": "Peter may have meant well, wanting to prolong the glory, perhaps thinking of the Feast of Tabernacles. But he places Jesus alongside Moses and Elijah as if equals. The voice from the cloud corrects at once: 'This is my beloved Son… listen to him!' At the end the disciples 'saw no one except Jesus'. The point: Jesus surpasses Law and Prophets, and it is him they must hear."
       },
       "relatedVerses": [
         4,
@@ -57,71 +54,65 @@
         8
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "以利亚已经来了，是指谁？",
-        "en": "Who is the Elijah who \"has already come\"?"
+        "zh": "孩子的情形是癫痫还是被鬼附？",
+        "en": "Did the boy have epilepsy or a demon?"
       },
       "answer": {
-        "zh": "门徒问：为什么文士说以利亚必须先来？（17:10）耶稣回答说，以利亚确实要来，并要复兴万事；但他已经来了，人却不认识他，任意待他（17:11-12）。经文接着直接说明：门徒明白他是指施洗约翰（17:13）。耶稣还把约翰的遭遇与自己联系起来：人子也要这样受他们的害（17:12）。",
-        "en": "The disciples ask why the scribes say Elijah must come first (17:10). Jesus says Elijah does come and will restore all things, but he has already come and they did not recognize him, doing to him whatever they wished (17:11-12). The text then states plainly that the disciples understood he meant John the Baptist (17:13). Jesus ties John's fate to his own: the Son of Man will likewise suffer at their hands (17:12)."
+        "zh": "父亲描述他「害癫痫的病很苦」，常跌在火里水里，症状像癫痫发作；经文同时说耶稣斥责鬼，鬼就出来。古代常用「被月亮影响」（seleniazetai）一词描述这类病。今天癫痫是一种神经系统的疾病，可以诊断和治疗，绝不能把癫痫病人一律视为被鬼附，也不应因此羞辱他们。经文的重点是：父亲在绝望中带孩子来到耶稣面前，耶稣使孩子得了自由。",
+        "en": "The father says the boy 'has seizures and suffers terribly', often falling into fire or water, symptoms like epilepsy; the text also says Jesus rebuked the demon and it came out. The ancient word (seleniazetai, 'moonstruck') described such conditions. Today epilepsy is a neurological condition that can be diagnosed and treated; people with epilepsy must never be assumed to be possessed or shamed for it. The point: a desperate father brings his child to Jesus, and Jesus sets the child free."
       },
       "relatedVerses": [
-        10,
-        11,
-        12,
-        13
+        15,
+        18
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「信心像芥菜种就能移山」是不是说信心够大什么都能得到？",
-        "en": "Does \"faith like a mustard seed can move a mountain\" mean enough faith gets us anything?"
+        "zh": "芥菜种的信心就能移山，是说信心够大就能得到任何东西吗？",
+        "en": "Does mustard-seed faith that moves mountains mean enough faith gets anything?"
       },
       "answer": {
-        "zh": "门徒问为什么赶不出鬼，耶稣说是因为他们的信心小，又说信心如芥菜种，就能叫山挪移，没有一件事不能做（17:19-20）。「移山」一般被理解为夸张的说法，形容在神面前看似不可能的事。重点不在于信心的「分量」，芥菜种很小，而在于信心所仰赖的对象。因此，这不是一个让人命令神的公式，而是呼吁门徒真正仰赖神的能力。",
-        "en": "When the disciples ask why they could not drive out the demon, Jesus says it is because of their little faith, and that faith like a mustard seed could move a mountain, so that nothing would be impossible (17:19-20). \"Moving a mountain\" is generally taken as hyperbole for what looks impossible. The point is not the quantity of faith, since a mustard seed is tiny, but the One in whom faith rests. It is not a formula for commanding God but a call to genuinely rely on God's power."
+        "zh": "耶稣说的恰好相反：不是信心要很大，而是像芥菜种那样微小的信心，只要真是信靠神，就能成就人看为不可能的事。「移山」是犹太人形容克服极大困难的说法。这不是说病没有好、祷告没有照我们的意思成就，就一定是信心不够；把失败归咎于当事人「信心不足」，常带来很深的伤害。信心的重点在于所信的对象，而不在于信心的大小。",
+        "en": "Jesus says the opposite: faith need not be large; even faith as small as a mustard seed, if truly trusting God, achieves what seems impossible. 'Moving mountains' was a Jewish idiom for overcoming huge difficulties. It does not mean every unhealed illness or unanswered prayer shows insufficient faith; blaming people for 'too little faith' often wounds deeply. What matters is the object of faith, not its size."
       },
       "relatedVerses": [
-        16,
-        17,
-        19,
         20
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "耶稣为什么说「儿子可以免税」，却仍叫彼得交税？",
-        "en": "Why does Jesus say the sons are exempt yet still have Peter pay the tax?"
+        "zh": "耶稣为什么要纳丁税？",
+        "en": "Why did Jesus pay the temple tax?"
       },
       "answer": {
-        "zh": "收殿税的人问彼得，你的老师纳不纳税（17:23）。耶稣问：地上的君王向谁收税，向自己的儿子，还是外人？彼得说是外人，耶稣说那么儿子就可以免了（17:24-25）。这暗示耶稣是殿的主人之子，本来不必为这殿纳税。但他说，为了不绊倒他们，还是要交（17:26）。这也是一个以爱的缘故放弃自己权利的例子。",
-        "en": "The collectors ask Peter whether his Teacher pays the temple tax (17:23). Jesus asks whether earthly kings collect from their own sons or from others; Peter says from others, and Jesus says then the sons are exempt (17:24-25). This implies that Jesus, as Son, is not bound to pay for his Father's house. But he says that so as not to cause offense they should pay it (17:26). It is an example of giving up one's rights for the sake of others."
+        "zh": "「丁税」是每个成年犹太男子每年缴付给圣殿的半舍客勒（出埃及记 30:13）。耶稣用君王不向自己儿子收税作比喻，说明他身为神的儿子本可免税，但「恐怕触犯他们」，还是纳了。这显示他愿意为了不绊倒人而放下自己的权利。鱼口中得钱的情节，马太没有记载后续，重点在耶稣的态度，而不是神迹本身。",
+        "en": "The 'temple tax' was the half-shekel each adult Jewish man paid yearly for the temple (Exodus 30:13). Jesus uses the image of kings not taxing their own sons: as God's Son he is exempt, yet 'so that we may not offend them' he pays. He willingly sets aside his rights so as not to cause stumbling. Matthew does not narrate the coin being found; the focus is Jesus' attitude, not the miracle."
       },
       "relatedVerses": [
-        23,
         24,
-        25,
-        26
+        26,
+        27
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -129,33 +120,33 @@
     {
       "id": "h1",
       "verses": [
-        5
+        2
       ],
       "title": {
-        "zh": "你们要听他",
-        "en": "Listen to Him!"
+        "zh": "变了形象",
+        "en": "Transfigured"
       },
       "note": {
-        "zh": "父神在云中作见证，称耶稣为爱子，并命令门徒听他。这与耶稣受洗时的声音相呼应，也提醒我们，一切属灵的追求，最终都归向耶稣的话。",
-        "en": "The Father speaks from the cloud, calling Jesus his beloved Son and commanding the disciples to listen to him. It echoes the voice at his baptism and reminds us that all spiritual pursuit ends in Jesus' words."
+        "zh": "门徒短暂地看见耶稣的荣耀。",
+        "en": "The disciples glimpse Jesus' glory."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     },
     {
       "id": "h2",
       "verses": [
-        20
+        5
       ],
       "title": {
-        "zh": "如芥菜种的信心",
-        "en": "Faith like a mustard seed"
+        "zh": "你们要听他",
+        "en": "Listen to Him"
       },
       "note": {
-        "zh": "耶稣没有要求门徒有大的信心，只要有真实的信心。信心的力量在于所信的神，而不在于信心本身的大小。",
-        "en": "Jesus does not demand great faith, only real faith. Its power lies in the God who is trusted, not in the size of the faith itself."
+        "zh": "父神吩咐门徒听从爱子。",
+        "en": "The Father commands the disciples to listen to his Son."
       },
       "badge": {
         "zh": "核心教导",
@@ -165,50 +156,84 @@
     {
       "id": "h3",
       "verses": [
-        22
+        7
       ],
       "title": {
-        "zh": "门徒大大忧愁",
-        "en": "The disciples were deeply grieved"
+        "zh": "起来，不要害怕",
+        "en": "Get Up, Don't Be Afraid"
       },
       "note": {
-        "zh": "耶稣再次预告受死和复活，门徒只听到前半部分，就很忧愁。他们此时还没有完全明白这个计划。",
-        "en": "Jesus again predicts his death and resurrection, and the disciples, hearing mainly the first half, are deeply grieved. They do not yet fully grasp the plan."
+        "zh": "耶稣摸害怕的门徒，安慰他们。",
+        "en": "Jesus touches his frightened disciples and comforts them."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20
+      ],
+      "title": {
+        "zh": "像一粒芥菜种",
+        "en": "Faith Like a Mustard Seed"
+      },
+      "note": {
+        "zh": "真信靠神，小小的信心也有大能。",
+        "en": "Even small faith that truly trusts God is powerful."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 1,
-      "word": "六天后",
+      "word": "高山",
       "note": {
-        "zh": "指接在马太福音 16:13-28 凯撒利亚腓立比的事件之后六天。",
-        "en": "This follows the events at Caesarea Philippi in Matthew 16:13-28 by six days."
+        "zh": "传统认为是他泊山，也有人认为是黑门山。",
+        "en": "Traditionally Mount Tabor; some suggest Mount Hermon."
       }
     },
     {
-      "verse": 4,
-      "word": "棚",
+      "verse": 5,
+      "word": "光明的云彩",
       "note": {
-        "zh": "「棚」可能让人联想到以色列人的住棚节，也有人认为只是彼得想让这一刻延续。经文没有明确说明。",
-        "en": "\"Shelters\" may evoke the Feast of Tabernacles, though others think Peter simply wants to prolong the moment. The text does not say."
+        "zh": "呼应旷野中神同在的云柱。",
+        "en": "Echoes the cloud of God's presence in the wilderness."
       }
     },
     {
-      "verse": 23,
-      "word": "殿税",
+      "verse": 12,
+      "word": "以利亚已经来了",
       "note": {
-        "zh": "「两个德拉克马」是犹太人每年向圣殿缴纳的税，相当于半舍客勒。",
-        "en": "The \"two-drachma tax\" was the annual temple tax paid by Jews, equivalent to a half shekel."
+        "zh": "指施洗约翰（13 节）。",
+        "en": "Meaning John the Baptist (v. 13)."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "丁税",
+      "note": {
+        "zh": "每人每年半舍客勒，用于圣殿。",
+        "en": "Half a shekel per man yearly for the temple."
+      }
+    },
+    {
+      "verse": 27,
+      "word": "一块钱",
+      "note": {
+        "zh": "原文 stater，相当于一舍客勒，够两人的丁税。",
+        "en": "Greek stater, equal to a shekel, enough tax for two."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "山上的荣耀不能久留，山下的需要才是日常。愿我们在领受了亮光之后，也愿意下山，在软弱的人中间继续听从耶稣。",
-    "en": "The glory on the mountain cannot be kept; the need in the valley is everyday life. May we, having received light, also come down and keep listening to Jesus among the weak."
+    "zh": "山上的荣耀不能长久停留，门徒要回到山下的病痛和失败中。但他们带着一句话下山：「你们要听他。」今天无论在高峰还是低谷，都可以听耶稣的话；他也会摸我们，说「起来，不要害怕」。信心不需要很大，只需要真实地信靠他。",
+    "en": "The mountaintop glory could not last; the disciples had to return to illness and failure below. But they came down with a word: 'Listen to him.' Whether on a peak or in a valley today, listen to Jesus; he touches us too and says, 'Get up, don't be afraid.' Faith need not be large, only genuine trust in him."
   }
 }

@@ -2,8 +2,8 @@
   "bookId": "matthew",
   "chapter": 13,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
@@ -11,98 +11,88 @@
     "en": "Matthew 13: Parables of the Kingdom"
   },
   "subtitle": {
-    "zh": "撒种的、麦子与稻子、芥菜种、珍珠，耶稣用日常的画面讲天国的奥秘。",
-    "en": "A sower, wheat and weeds, a mustard seed and a pearl: Jesus uses everyday pictures to speak of the kingdom's mystery."
+    "zh": "天国好像宝贝藏在地里",
+    "en": "The kingdom of heaven is like treasure hidden in a field"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "在第 12 章冲突升级之后，第 13 章记录耶稣改用比喻向群众讲道。这是马太福音五大讲论中的第三篇。耶稣坐在船上，讲了撒种的比喻，门徒问他为什么用比喻，他说天国的奥秘给了门徒，却没有给那些心里刚硬的人。接着他讲了麦子与稗子、芥菜种、面酵，又向门徒私下解释了撒种和稗子的比喻，再讲了藏在地里的宝贝、重价的珠子和撒在海里的网。本章结尾，耶稣回到家乡拿撒勒，乡亲们却因为太熟悉他而绊倒，他便没有在那里行许多神迹。",
-    "en": "After the escalating conflict of chapter 12, Jesus now turns to teaching the crowds in parables, in the third of Matthew's five great discourses. From a boat he tells the parable of the sower. When the disciples ask why he speaks in parables, he says the mysteries of the kingdom have been given to them but not to those whose hearts are hardened. He goes on with the wheat and weeds, the mustard seed and the leaven, privately explains the sower and the weeds to his disciples, then tells of the hidden treasure, the pearl and the net. The chapter closes in his hometown, where people stumble over him because they know him too well, and he does not do many miracles there."
+    "zh": "耶稣坐在船上，用比喻对岸上的群众讲道。撒种的比喻：种子落在路旁、石头地、荆棘里和好土里（1–9）。门徒问为什么用比喻，耶稣引以赛亚书说，有的人看也看不见、听也听不明（10–17），又解释撒种的比喻（18–23）。稗子的比喻：仇敌在麦子里撒稗子，要等到收割时才分开（24–30）。芥菜种和面酵的比喻：天国从小变大（31–35）。他向门徒解释稗子的比喻（36–43）。藏宝的田、重价的珠子、撒网的比喻（44–50）。家主从库里拿出新旧的东西（51–52）。在家乡拿撒勒，人因他厌弃他，他在那里没有多行异能（53–58）。",
+    "en": "From a boat Jesus teaches the crowd in parables. The sower: seed falls on the path, rocky ground, among thorns and on good soil (1–9). Asked why he uses parables, he quotes Isaiah: some see but do not perceive, hear but do not understand (10–17), and explains the sower (18–23). The weeds: an enemy sows weeds among the wheat, and they are separated only at harvest (24–30). The mustard seed and the yeast: the kingdom grows from small beginnings (31–35). He explains the weeds to the disciples (36–43). The hidden treasure, the costly pearl and the net (44–50). A householder brings out new and old treasures (51–52). In his hometown Nazareth they take offence at him, and he does few miracles there (53–58)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣为什么用比喻讲道？是为了让人听不懂吗？",
-        "en": "Why did Jesus speak in parables? Was it to keep people from understanding?"
+        "zh": "耶稣为什么用比喻讲道？是故意让人听不懂吗？",
+        "en": "Why did Jesus teach in parables? To keep people from understanding?"
       },
       "answer": {
-        "zh": "门徒也有这个疑问（13:10）。耶稣回答，天国的奥秘「只叫你们知道，不叫他们知道」（13:11），并引用以赛亚书 6:9-10，说这些人「看也看不见，听也听不见，也不明白」（13:13-15）。这句话读来很沉重，解经家有不同的理解：有人强调比喻既是启示也是审判，对心里敞开的人是启发，对心里刚硬的人则成了遮盖；也有人强调以赛亚的话说明人本身的心已经刚硬了。无论如何，耶稣说的重点是：听的人要用心去领会（13:9）。比喻本身用的是日常事物，也让人容易记住。",
-        "en": "The disciples ask the same thing (13:10). Jesus says the mysteries of the kingdom have been given to them but not to others (13:11), and quotes Isaiah 6:9-10 about people who see without seeing and hear without understanding (13:13-15). It is a weighty saying and interpreters take it differently: some stress that parables both reveal and conceal, enlightening the open-hearted and veiling the hard-hearted; others stress that Isaiah's words describe hearts already hardened. In any case, Jesus' emphasis is that hearers must listen carefully (13:9). The parables also use everyday images that are easy to remember."
+        "zh": "比喻用日常生活的图画讲属天的道理，容易记住，也引人深思。耶稣引用以赛亚书 6:9–10，说明比喻同时有启示和遮蔽的作用：愿意寻求的人会进一步追问而明白（门徒就来问），心里刚硬的人只听到故事。这不是神随意拒绝人，而是比喻揭示了人心原本的态度。「凡有的，还要加给他」指愿意领受的人会领受更多。",
+        "en": "Parables use everyday pictures for heavenly truths; they are memorable and provoke thought. Quoting Isaiah 6:9–10, Jesus shows they both reveal and conceal: those willing to seek ask further and understand (as the disciples did), while hardened hearts hear only a story. This is not God arbitrarily refusing people; the parables expose the heart's existing stance. 'Whoever has will be given more' means the receptive receive more."
       },
       "relatedVerses": [
-        9,
         10,
         11,
-        13,
-        14,
-        15
+        12,
+        13
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "撒种的比喻中，四种土壤各代表什么？",
-        "en": "In the parable of the sower, what do the four soils represent?"
+        "zh": "撒种的比喻重点是撒种的人、种子还是土地？",
+        "en": "Is the parable of the sower about the sower, the seed or the soil?"
       },
       "answer": {
-        "zh": "耶稣自己解释了这个比喻（13:18-23）：路旁的，是听了道不明白，被恶者夺走；石头地的，是欢喜领受，却因为没有根，遇到患难就跌倒；荆棘里的，是被世上的思虑和钱财的迷惑所挤住；好土是听道又明白，并且结出果子，有一百倍、六十倍、三十倍的。这个比喻不是要我们给别人贴标签，而是邀请每个人省察自己：我是怎样听神的话的？还要注意，撒种的人是慷慨的，种子撒在各种地方。",
-        "en": "Jesus explains this parable himself (13:18-23). The path is the one who hears but does not understand, and the evil one snatches the word away. The rocky ground is the one who receives it with joy but has no root and falls away under trouble. The thorns are the worries of life and the deceitfulness of wealth, which choke the word. The good soil hears, understands and bears fruit, a hundredfold, sixtyfold or thirtyfold. The parable is not for labeling others but for examining ourselves: how do I listen to God's word? Note too that the sower is generous, scattering seed everywhere."
+        "zh": "耶稣自己的解释着重在土地：同样的种子（神国的道），落在不同的心里，结果不同。路旁是听了不明白、被恶者夺去；石头地是欢喜领受却没有根，遇患难就跌倒；荆棘是被忧虑和钱财迷惑挤住；好土是听了明白、结实三十倍、六十倍、一百倍。比喻也鼓励撒种的人：虽然有许多失落，好土的收成仍然丰盛。",
+        "en": "Jesus' own explanation focuses on the soils: the same seed, the word of the kingdom, falls into different hearts with different results. The path: heard without understanding, snatched away by the evil one. Rocky ground: received with joy but rootless, falling away under trouble. Thorns: choked by worries and the deceitfulness of wealth. Good soil: hears, understands and yields thirty, sixty or a hundredfold. It also encourages sowers: despite much loss, the good soil's harvest is abundant."
       },
       "relatedVerses": [
-        3,
-        4,
-        5,
-        7,
-        8,
         19,
         20,
+        21,
         22,
         23
       ],
       "tag": {
-        "zh": "生命应用",
-        "en": "Life Application"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "为什么不把稗子拔掉？",
-        "en": "Why not pull up the weeds?"
+        "zh": "稗子的比喻是说教会不该处理任何问题吗？",
+        "en": "Does the parable of the weeds mean the church should deal with no problems?"
       },
       "answer": {
-        "zh": "仇敌趁人睡觉时把稗子撒在麦子中间，仆人想去拔，主人却说不可，因为恐怕连麦子也一起拔出来，要等到收割时才分开（13:28-30）。耶稣解释：田是世界，好种是天国之子，稗子是恶者之子，收割的时候是世界的末了（13:37-43）。这提醒我们，在今世，神的子民与不信的人混居在一起，我们不应抢在神之前做最后的审判。至于教会内的纪律问题，圣经在别处另有教导，这个比喻主要说的是世界和末世的审判。",
-        "en": "An enemy sows weeds among the wheat while people sleep. The servants want to pull them up, but the owner says no, lest they uproot the wheat too; both will grow until the harvest (13:28-30). Jesus explains that the field is the world, the good seed the sons of the kingdom, the weeds the sons of the evil one, and the harvest the end of the age (13:37-43). It reminds us that for now God's people live mixed with others, and we should not rush ahead of God in final judgment. Questions of church discipline are addressed elsewhere in Scripture; this parable speaks mainly of the world and the final judgment."
+        "zh": "耶稣解释说「田地就是世界」（38 节），不是专指教会。比喻的重点是：在末日以前，善恶在世上并存，人无法也不应急着「拔除」所有他们认为是稗子的人，判断与分别属于神最后的审判。历史上有人以「拔除异端」为名迫害、甚至杀害他人，这正违背了这个比喻。这不表示教会对罪与伤害不作任何处理，18 章另有教导，保护受害者也是必要的。",
+        "en": "Jesus explains that 'the field is the world' (v. 38), not the church specifically. The point: until the end good and evil coexist, and people cannot and should not rush to 'uproot' all they consider weeds; separation belongs to God's final judgment. In history some persecuted and even killed others in the name of rooting out heresy, contrary to this parable. It does not mean the church ignores sin and harm; chapter 18 teaches otherwise, and protecting victims is necessary."
       },
       "relatedVerses": [
-        24,
-        25,
-        28,
         29,
         30,
         38,
-        39,
-        40
+        41
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "芥菜种和面酵的比喻想说什么？",
-        "en": "What are the mustard seed and the leaven saying?"
+        "zh": "芥菜种真的是「百种里最小的」吗？",
+        "en": "Is the mustard seed really 'the smallest of all seeds'?"
       },
       "answer": {
-        "zh": "芥菜种是最小的种子，却长成大树，飞鸟来宿在枝上（13:31-32）；面酵放进三斗面里，直到全部发起来（13:33）。两个比喻都在说：天国的开始虽然微小、不起眼，却有不可阻挡的生长力量。耶稣在当时只有少数几个门徒，似乎微不足道，但天国终将扩展。至于面酵，圣经里有时也用来象征不好的影响，但在这里解经家大多认为它表示天国的渗透与扩展，不过也有人持不同看法。",
-        "en": "The mustard seed is the smallest of seeds yet grows into a tree where birds nest (13:31-32); leaven worked into three measures of flour spreads until all is leavened (13:33). Both parables say that the kingdom's beginnings may be small and unimpressive, yet it has irresistible power to grow. Jesus had only a few disciples at the time, apparently insignificant, but the kingdom will expand. Leaven sometimes symbolizes bad influence elsewhere in Scripture, but here most interpreters take it as the kingdom's pervasive spread, though some read it differently."
+        "zh": "芥菜种在巴勒斯坦是众所周知的小种子，犹太人常用它形容极小的东西。从植物学看，有比它更小的种子，但耶稣是用听众熟悉的说法，不是在做植物学分类。芥菜在加利利可以长到两三米高，像一棵小树。比喻的重点是：天国从看似微不足道的开始，最终长成让飞鸟栖息的大树，面酵的比喻也表达同样的意思。",
+        "en": "The mustard seed was proverbially tiny in Palestine, used by Jews for anything very small. Botanically there are smaller seeds, but Jesus speaks in his hearers' terms, not as a botanist. Mustard in Galilee can grow two or three metres tall, like a small tree. The point: the kingdom begins insignificantly yet grows into a tree where birds nest; the yeast makes the same point."
       },
       "relatedVerses": [
         31,
@@ -110,8 +100,28 @@
         33
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Background"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "藏宝与珠子的比喻要说明什么？",
+        "en": "What do the hidden treasure and the pearl teach?"
+      },
+      "answer": {
+        "zh": "两个比喻都讲一个人发现了无比珍贵的东西，就变卖一切所有的去得着它。一个是偶然发现（在田里挖到宝），一个是刻意寻找（找好珠子的商人）。关键词是「欢欢喜喜」：放下一切不是勉强的牺牲，而是因为发现了更大的价值。天国值得人付上一切，而且得着它的人是喜乐的。",
+        "en": "Both tell of someone finding something of surpassing value and selling everything to gain it. One stumbles on it (treasure in a field); the other searches deliberately (a merchant seeking pearls). The key word is 'joy': giving up everything is not grudging sacrifice but the response to discovering greater worth. The kingdom is worth everything, and those who gain it rejoice."
+      },
+      "relatedVerses": [
+        44,
+        45,
+        46
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -119,99 +129,120 @@
     {
       "id": "h1",
       "verses": [
-        3,
-        8,
-        9
+        23
       ],
       "title": {
-        "zh": "撒种的比喻",
-        "en": "The parable of the sower"
+        "zh": "结实百倍",
+        "en": "A Hundredfold Harvest"
       },
       "note": {
-        "zh": "这是耶稣的第一个主要比喻，也是理解其他比喻的钥匙。关键不在撒种的人或种子，而在土壤，也就是听道的人心里怎样回应。",
-        "en": "This is Jesus' first major parable and a key to understanding the others. The emphasis is less on the sower or the seed than on the soil: how hearers' hearts respond."
+        "zh": "听了又明白的人生命会结出丰盛的果子。",
+        "en": "Those who hear and understand bear abundant fruit."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h2",
       "verses": [
-        44,
-        45,
-        46
+        30
       ],
       "title": {
-        "zh": "宝贝与珍珠",
-        "en": "Treasure and pearl"
+        "zh": "等到收割",
+        "en": "Wait Until the Harvest"
       },
       "note": {
-        "zh": "两个比喻都讲到有人发现无价之宝，就欢欢喜喜变卖一切去换取。天国的价值超过一切，但这里强调的是喜乐，而非勉强。",
-        "en": "Both parables tell of someone finding something priceless and joyfully selling everything to gain it. The kingdom is worth more than everything, and the emphasis is on joy rather than reluctance."
+        "zh": "最后的分别属于神，不属于人。",
+        "en": "The final separation belongs to God, not us."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h3",
       "verses": [
-        57,
-        58
+        31
       ],
       "title": {
-        "zh": "家乡人的绊倒",
-        "en": "Stumbling at home"
+        "zh": "一粒芥菜种",
+        "en": "A Mustard Seed"
       },
       "note": {
-        "zh": "拿撒勒人认识耶稣的家人、他的职业，却因此难以相信。熟悉有时会成为信心的障碍。",
-        "en": "The people of Nazareth knew Jesus' family and trade, and that made it hard for them to believe. Familiarity can become an obstacle to faith."
+        "zh": "天国从微小开始，终必长大。",
+        "en": "The kingdom starts small but will grow."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        44
+      ],
+      "title": {
+        "zh": "欢欢喜喜地变卖一切",
+        "en": "Selling All with Joy"
+      },
+      "note": {
+        "zh": "天国的价值胜过一切。",
+        "en": "The kingdom's worth surpasses everything."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 3,
-      "word": "比喻",
+      "verse": 2,
+      "word": "坐在船上",
       "note": {
-        "zh": "「比喻」是用日常生活的故事或画面说明属灵的真理。耶稣常用它，使人在思考中领会。",
-        "en": "A parable uses a story or image from daily life to illustrate spiritual truth. Jesus often used them to draw people into thought."
+        "zh": "船离岸，水面与山坡像一个天然的讲台。",
+        "en": "A boat offshore made a natural amphitheatre with the slope."
       }
     },
     {
       "verse": 25,
       "word": "稗子",
       "note": {
-        "zh": "「稗子」一般认为是毒麦，一种在长成之前外形与麦子很相似的杂草，所以很难提早分辨。",
-        "en": "The \"weeds\" are generally thought to be darnel, a weed that looks very much like wheat before it matures, making early identification difficult."
+        "zh": "可能指毒麦，幼苗时与麦子很难分辨。",
+        "en": "Probably darnel, hard to tell from wheat when young."
       }
     },
     {
       "verse": 33,
       "word": "三斗面",
       "note": {
-        "zh": "「三斗」是一个很大的量，足够做出可供上百人吃的饼，显出酵的作用相当广大。",
-        "en": "\"Three measures\" is a large amount of flour, enough to feed a great many, showing that the leaven's effect is far-reaching."
+        "zh": "约二十多公斤面粉，可供上百人吃。",
+        "en": "Roughly twenty-plus kilograms of flour, enough for a hundred people."
+      }
+    },
+    {
+      "verse": 47,
+      "word": "网",
+      "note": {
+        "zh": "拖网，会网住各样的鱼。",
+        "en": "A dragnet catching every kind of fish."
       }
     },
     {
       "verse": 55,
-      "word": "木匠的儿子",
+      "word": "木匠",
       "note": {
-        "zh": "「木匠」一词也可以指做各类建筑或木工的手艺人。乡亲们用耶稣的出身来质疑他的权柄。",
-        "en": "The word translated \"carpenter\" can refer to a craftsman who works in wood or building. The townspeople use his background to question his authority."
+        "zh": "原文 tekton，也可指建筑工匠。",
+        "en": "Greek tekton, also a builder or craftsman."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "我们每个人的心田，也许时而像路旁，时而像荆棘。比起责怪自己，更有帮助的做法是为土壤做一点预备：每天留一小段安静的时间读经，把心里的杂草慢慢拔一拔。种子是神撒的，我们只需要愿意让它生根。",
-    "en": "Our own hearts may be path-like at times and thorny at others. Rather than blaming ourselves, it may help to prepare the soil a little: set aside a short quiet time each day for reading Scripture and slowly pull a few weeds. The seed is God's to sow; we only need to be willing to let it take root."
+    "zh": "同样的道，落在不同的心里，结果不同。今天可以问自己：我心里有没有被忧虑和钱财挤住的地方？也不要因为开始微小而灰心，天国常从芥菜种开始。把判断稗子的事交给神，我们专心做好土、撒好种。",
+    "en": "The same word falls into different hearts with different results. Ask yourself today: what in my heart is choked by worry or money? Don't be discouraged by small beginnings; the kingdom often starts as a mustard seed. Leave the judging of weeds to God and focus on being good soil and sowing good seed."
   }
 }
