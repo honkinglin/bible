@@ -68,7 +68,7 @@
 | 字段 | 要求 |
 | --- | --- |
 | `title` | 「书卷名 第 N 章：主题」/「Book N: Theme」。主题 6–14 个字，概括本章核心。 |
-| `subtitle` | 一句话点出本章最吸引人或最重要的地方，20–35 字。 |
+| `subtitle` | 本章钥节的原文引文：中文必须是和合本本章经文的连续片段，英文必须是 BSB 本章经文的连续片段（两者出自同一节、意思对应），不加引号、句末不加句号。中文以 10–35 字为宜，过长时截取最关键的一句。 |
 | `readingTime` | 读完解经的大约时间，如 `"4 min"`。 |
 | `funOverview` | 一分钟导读，中文 150–260 字。交代背景（谁、何时、为什么写），讲清本章在全书中的位置和主要内容。 |
 | `qaList` | 3–5 个读者真实会问的问题。优先选：读不懂的地方、看似矛盾的地方、和现代观念冲突的地方、常被误解的地方。每个回答中文 120–260 字，给出 `relatedVerses` 和一个 2–4 字的 `tag`，从固定列表中选：经文理解 Understanding the Text、历史背景 Historical Background、难读经文 Difficult Passages、信仰疑问 Questions of Faith、原文词义 Original Language、争议问题 Contested Issues、常见误解 Common Misreadings、生命应用 Life Application（英文必须照写）。`id` 用 `q1`、`q2`…… |
