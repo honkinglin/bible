@@ -2,127 +2,118 @@
   "bookId": "luke",
   "chapter": 3,
   "generatedBy": {
-    "model": "Gemini 4 Hydrogen",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "路加福音 第 3 章：旷野呼声、受洗与家谱",
-    "en": "Luke 3: John's Preaching, Jesus' Baptism, and Genealogy"
+    "zh": "路加福音 第 3 章：施洗约翰的传道与耶稣的家谱",
+    "en": "Luke 3: John's Preaching and Jesus' Genealogy"
   },
   "subtitle": {
-    "zh": "约翰在旷野宣讲悔改，耶稣受洗得圣灵与天父印证，家谱追溯到亚当与神。",
-    "en": "John preaches repentance in the wilderness, Jesus is baptized with the Spirit's descent, and his genealogy traces back to Adam."
+    "zh": "预备主的道，修直他的路",
+    "en": "Prepare the way for the Lord, make straight paths for Him"
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "大约二十年过去，路加用六位罗马与犹太当权者的名字，为施洗约翰的登场定下历史坐标。神的话在旷野临到约翰，他宣讲悔改的洗礼，要求百姓、税吏和兵丁在日常工作与钱财上结出真实的果子，并预告那位能力更大的要用圣灵与火施洗。随后路加交代约翰因责备希律被关进监牢，接着记载耶稣受洗：他正祷告时天开了，圣灵仿佛鸽子降临，天父宣告「你是我的爱子，我喜悦你」。章末的家谱从约瑟一路逆推到亚当和神，表明耶稣属于全人类。",
-    "en": "Around twenty years later, Luke sets the stage for John the Baptist by naming six Roman and Jewish rulers. God's word comes to John in the wilderness, where he preaches a baptism of repentance, calling crowds, tax collectors, and soldiers to practical integrity while pointing to a mightier One who will baptize with the Holy Spirit and fire. After noting John's imprisonment by Herod, Luke records Jesus' baptism: as Jesus prays, heaven opens, the Spirit descends like a dove, and the Father declares, \"You are My beloved Son; in You I am well pleased.\" The chapter closes with a genealogy tracing Jesus back to Adam, \"the son of God.\""
+    "zh": "提庇留在位第十五年，神的话临到旷野中的约翰（1–2）。他传悔改的洗礼，应验以赛亚所说「预备主的道」，「凡有血气的都要见神的救恩」（3–6）。他斥责来受洗的众人要结出与悔改相称的果子（7–9）。众人、税吏和兵丁问「我们当做什么」，约翰教导他们分享、不多取、不欺压人（10–14）。他说那比他更大的要用圣灵与火施洗（15–18）。希律因约翰责备他而把他收在监里（19–20）。耶稣受洗后祷告，天上有声音说「你是我的爱子」（21–22）。耶稣开头传道约有三十岁，路加列出他的家谱，一直追溯到亚当（23–38）。",
+    "en": "Luke dates events by six rulers, beginning with the fifteenth year of Tiberius, when God's word comes to John in the wilderness (1–2). He preaches a baptism of repentance, fulfilling Isaiah's 'Prepare the way of the Lord… all flesh will see God's salvation' (3–6). He rebukes the crowds to bear fruit worthy of repentance (7–9). Crowds, tax collectors and soldiers ask, 'What shall we do?' John tells them to share clothing and food, collect no more than required, and not to extort or accuse falsely (10–14). He says the one greater than he will baptise with the Spirit and fire (15–18). Herod imprisons John for rebuking him (19–20). After his baptism, as Jesus prays, heaven opens, the Spirit descends, and a voice says, 'You are my beloved Son' (21–22). Jesus is about thirty when he begins; Luke traces his genealogy back to Adam (23–38)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "路加为什么在开头列出罗马皇帝、巡抚和大祭司一长串名字？",
-        "en": "Why does Luke open the chapter with a list of Roman and Jewish rulers?"
+        "zh": "路加为什么要列出这么多统治者的名字？",
+        "en": "Why does Luke list so many rulers?"
       },
       "answer": {
-        "zh": "路加在 3:1-2 一口气列出凯撒提庇留、彼拉多、希律和两位大祭司，不只是为了交代时间（大约主后二十八至二十九年），更是要把耶稣的福音放进真实的世界历史中，表明神的工作不是发生在架空的神话里。同时这串名单也构成鲜明对比：掌握帝国军政大权和圣殿权力的人都在耶路撒冷和罗马的中心舞台上，但「神的话」却绕过他们，临到了在旷野里穿着简朴的约翰（3:2），呼应了以赛亚书 40:3-5 的预言。",
-        "en": "By naming Tiberius Caesar, Pilate, Herod, and the high priests (3:1-2), Luke anchors the gospel in real world history (around AD 28-29), showing these events are not timeless myth. At the same time, he creates a sharp contrast: political and religious power sits in Rome and Jerusalem, yet \"the word of God\" bypasses the palaces and comes to John out in the wilderness (3:2), fulfilling Isaiah 40:3-5."
+        "zh": "路加像当时的史家一样，用统治者的在位年份来标明时间：罗马皇帝提庇留、犹太巡抚彼拉多、加利利分封王希律安提帕、他的兄弟腓力、亚比利尼分封王吕撒聂，以及大祭司亚那和该亚法。提庇留第十五年约在主后 28–29 年。这显示路加要把耶稣的故事放在真实的世界历史中，同时也形成对比：神的话没有临到这些掌权者，而是临到旷野中的约翰。",
+        "en": "Like contemporary historians, Luke dates by rulers' reigns: Emperor Tiberius, the governor Pilate, the tetrarch Herod Antipas, his brother Philip, Lysanias of Abilene, and the high priests Annas and Caiaphas. The fifteenth year of Tiberius is around AD 28–29. Luke places Jesus' story in real world history and also draws a contrast: God's word came not to these powerful men but to John in the wilderness."
       },
       "relatedVerses": [
         1,
-        2,
-        3,
-        4
+        2
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Historical Context"
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "约翰为什么反对只靠「亚伯拉罕为祖宗」，又给税吏和兵丁什么具体建议？",
-        "en": "Why does John challenge relying on Abraham as ancestor, and what does he tell tax collectors and soldiers?"
+        "zh": "约翰对税吏和兵丁的教导有什么特别？",
+        "en": "What is special about John's teaching to tax collectors and soldiers?"
       },
       "answer": {
-        "zh": "当时不少人以为只要生在以色列民中、有亚伯拉罕的血统，就天然拥有得救的保障。约翰却直白地说，神能从地上的石头兴起子孙，真正的悔改必须结出相称的果子（3:8）。有趣的是，当众人、税吏和兵丁问「我们当做什么呢」，约翰没有叫他们辞职或躲进深山，而是留在各自岗位上活出公义：有两件衣裳的分给没有的，税吏不多收例定以外的钱，兵丁不靠强暴讹诈、安于自己的粮饷（3:11-14）。信仰的改变首先体现在衣食和账本上。",
-        "en": "Many assumed that Jewish ancestry from Abraham automatically guaranteed God's favor. John warns that God can raise children from stones; real repentance must bear fitting fruit (3:8). Strikingly, when crowds, tax collectors, and soldiers ask what to do, John does not tell them to quit society. Instead, he calls for integrity right where they work: sharing extra tunics and food, collecting only authorized taxes, and refusing extortion while being content with wages (3:11-14)."
+        "zh": "这一段（10–14 节）只有路加记载。约翰的要求非常具体：有两件衣裳的分给没有的；税吏除了例定的数目不要多取；兵丁不要以强暴待人、不要讹诈人、自己有钱粮就当知足。他没有要求税吏和兵丁立刻辞职，而是在他们的职业中行公义、不滥用权力。悔改不是抽象的宗教感受，而是在日常的经济与权力关系中改变。",
+        "en": "This passage (vv. 10–14) is unique to Luke. John's demands are concrete: whoever has two tunics should share with whoever has none; tax collectors should collect no more than required; soldiers should not extort, accuse falsely, but be content with their pay. He does not require them to quit at once but to act justly and not abuse power within their jobs. Repentance is not an abstract religious feeling but change in everyday economic and power relationships."
       },
       "relatedVerses": [
-        8,
-        10,
         11,
-        12,
         13,
         14
       ],
       "tag": {
-        "zh": "生命应用",
-        "en": "Life Application"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「用圣灵与火给你们施洗」里的「火」是什么意思？",
-        "en": "What does it mean that Jesus will baptize \"with the Holy Spirit and with fire\"?"
+        "zh": "约翰对兵丁的话是否表示认可暴力或军事行为？",
+        "en": "Do John's words to soldiers endorse violence or military action?"
       },
       "answer": {
-        "zh": "解经家对「火」主要有两种理解，而且彼此并不冲突。从紧接着的第 17 节来看，「火」带有审判与洁净的双重画面：麦子收进仓里，糠秕用不灭的火烧尽；前面第 9 节也刚提到不结果子的树被丢在火里。另一方面，从路加写作的续篇使徒行传来看，五旬节圣灵降临时也伴随着「舌头如火焰」的景象，洁净并赋予门徒能力（使徒行传 2:3-4）。无论侧重洁净还是审判，约翰都在强调弥赛亚的到来会带来彻底的更新与分别。",
-        "en": "Commentators highlight two complementary nuances here. In the immediate context of verses 9 and 17, fire carries the imagery of judgment and purifying separation—gathering the wheat while burning up the chaff. Later in Luke's second volume, Acts, the Spirit's arrival at Pentecost also appears with \"tongues like fire\" that empower and purify believers (Acts 2:3-4). Either way, John contrasts his water rite with the Messiah's decisive, life-transforming work."
+        "zh": "约翰对兵丁说的是「不要以强暴待人，也不要讹诈人」，当时的兵丁（可能是希律的士兵或协助税吏的护卫）常利用权力勒索百姓。约翰的重点是禁止滥用权力欺压人，而不是讨论战争是否正当。基督徒对军事和战争的看法一直有不同的传统，有和平主义，也有正义战争的观点。这段经文不能被用来为欺压或暴力辩护，它要求的恰恰是有权力的人不伤害弱者。",
+        "en": "John tells soldiers 'Do not extort money or accuse anyone falsely'; soldiers then (perhaps Herod's troops or guards assisting tax collectors) often used their power to extort. John forbids abusing power to oppress, rather than discussing whether war is just. Christians have long held differing traditions on military service and war, from pacifism to just-war views. This passage cannot justify oppression or violence; it demands precisely that those with power not harm the weak."
       },
       "relatedVerses": [
-        9,
-        16,
-        17
+        14
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "没有犯罪的耶稣，为什么要接受约翰「悔改的洗礼」？",
-        "en": "If Jesus was sinless, why did he receive John's baptism of repentance?"
+        "zh": "路加记载耶稣受洗有什么不同的重点？",
+        "en": "What does Luke emphasise in Jesus' baptism?"
       },
       "answer": {
-        "zh": "路加在第 21 节简短地写「众百姓都受了洗，耶稣也受了洗」，重点放在耶稣与悔改的百姓站在一起。他并非因为自己有罪需要悔改，而是主动认同并承担软弱人类的处境，为接下来代人受苦的服事揭开序幕。同时路加特别指出耶稣「正祷告的时候」，天开了，圣灵降临，天父开口称他为「我的爱子，我喜悦你」（3:21-22）。这句宣告融合了诗篇 2:7 的君王身份与以赛亚书 42:1 受苦仆人的意象，正式印证他公开传道的使命。",
-        "en": "Luke writes simply that \"when all the people were being baptized, Jesus was baptized too\" (3:21), highlighting Jesus' solidarity with repentant humanity. He needed no repentance of his own, yet stepped into the waters alongside sinners at the start of his mission. Luke also uniquely notes that Jesus was praying when heaven opened, the Spirit descended, and the Father's voice affirmed him (3:21-22)—echoing both royal Psalm 2:7 and the Servant of Isaiah 42:1."
+        "zh": "路加只简短提到受洗，却特别说「耶稣也受了洗，正祷告的时候，天就开了」。祷告是路加福音的重要主题：耶稣在重要的时刻都在祷告，例如拣选十二门徒前整夜祷告（6:12）、变像时在祷告（9:29）。路加还说圣灵「形状仿佛鸽子」降临，强调这是可见的事件。父的声音「你是我的爱子，我喜悦你」直接对耶稣说，是父对子的肯定。",
+        "en": "Luke mentions the baptism briefly but notes 'as he was praying, heaven was opened'. Prayer is a major theme in Luke: Jesus prays at key moments, all night before choosing the twelve (6:12) and at the transfiguration (9:29). Luke says the Spirit descended 'in bodily form like a dove', stressing a visible event. The Father's voice, 'You are my beloved Son; with you I am well pleased', speaks directly to Jesus, the Father affirming the Son."
       },
       "relatedVerses": [
-        3,
         21,
         22
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "路加的家谱为什么和马太福音不一样，而且一直追溯到亚当？",
-        "en": "Why is Luke's genealogy different from Matthew's, and why does it go back to Adam?"
+        "zh": "路加的家谱为什么追溯到亚当？与马太的家谱有什么不同？",
+        "en": "Why does Luke trace the genealogy to Adam, and how does it differ from Matthew?"
       },
       "answer": {
-        "zh": "马太福音 1:1-16 从亚伯拉罕顺写到大卫王的后裔所罗门，再写到约瑟，重点是向犹太读者证明耶稣是大卫王位的合法继承人。路加福音 3:23-38 则是从约瑟逆推，经过大卫的另一个儿子拿单，一直追溯到人类的始祖亚当，甚至说「亚当是神的儿子」（3:38）。关于两条线为何人名不同，常见解释包括：一份记录约瑟的法律继承谱系，另一份记录血缘或马利亚一系的祖先（第 23 节也特别写「依人看来，他是约瑟的儿子」）。路加把家谱拉到亚当，再次呼应本章主题：耶稣的救恩不只为以色列，而是关乎全人类。",
-        "en": "Matthew 1:1-16 traces downward from Abraham through King Solomon to show Jesus' legal claim to David's throne. Luke 3:23-38 moves backward from Joseph—noting he was \"regarded as the son of Joseph\" (3:23)—through David's son Nathan all the way to Adam, \"the son of God\" (3:38). Scholars commonly suggest one list reflects legal royal succession while the other reflects biological or maternal lineage. By extending to Adam, Luke underscores that Jesus belongs to—and came to save—the entire human race."
+        "zh": "马太的家谱从亚伯拉罕开始，向下排列，强调耶稣是以色列的弥赛亚；路加的家谱从耶稣开始向上追溯，一直到「亚当，亚当是神的儿子」，强调耶稣与全人类相连，他是所有人的救主，这与路加关心外邦人的主题一致。两份家谱从大卫以后几乎完全不同，解释包括一份是法定继承线、一份是血缘线，或一份是马利亚的家谱，学者看法不一。家谱紧接着试探的故事，「神的儿子」亚当失败了，神的儿子耶稣将要得胜。",
+        "en": "Matthew's genealogy starts with Abraham and runs forward, presenting Jesus as Israel's Messiah; Luke's runs backward from Jesus to 'Adam, the son of God', linking Jesus to all humanity as Saviour of everyone, in keeping with Luke's concern for Gentiles. After David the lists differ almost entirely; explanations include legal versus biological lines, or one being Mary's line, and scholars differ. The genealogy leads straight into the temptation: Adam, 'son of God', failed, and Jesus, the Son of God, will prevail."
       },
       "relatedVerses": [
         23,
         31,
-        34,
         38
       ],
       "tag": {
-        "zh": "常见误解",
-        "en": "Common Misconception"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -130,38 +121,33 @@
     {
       "id": "h1",
       "verses": [
-        4,
-        5,
         6
       ],
       "title": {
         "zh": "凡有血气的都要见神的救恩",
-        "en": "All Humanity Will See God's Salvation"
+        "en": "All Flesh Will See God's Salvation"
       },
       "note": {
-        "zh": "路加比其他福音书更完整地引用以赛亚书 40:3-5，特意保留了「凡有血气的，都要见神的救恩」这一句。修直道路、填满山洼，指向一场向全人类敞开的拯救。",
-        "en": "Luke extends his quotation of Isaiah 40:3-5 further than the other Gospels specifically to include the line, \"And all humanity will see God's salvation.\" Preparing the way opens the door to all people."
+        "zh": "路加强调救恩临到所有人。",
+        "en": "Luke stresses salvation for all people."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h2",
       "verses": [
-        8,
-        11,
-        13,
-        14
+        11
       ],
       "title": {
-        "zh": "与悔改相称的日常果子",
-        "en": "Fruit in Keeping with Repentance"
+        "zh": "有两件衣裳的就分给没有的",
+        "en": "Share Your Extra Tunic"
       },
       "note": {
-        "zh": "约翰的讲道既不空洞，也不只停在情绪感动里。他提醒听众不要倚仗宗教出身，而是把悔改落到分衣分食、公平收税、不欺压人的具体生活选择中。",
-        "en": "John's message is never abstract. He warns against resting on religious pedigree and grounds repentance in everyday ethics: sharing clothes and food, honest tax collection, and refusing abuse of power."
+        "zh": "悔改在日常分享中显明。",
+        "en": "Repentance shows in everyday sharing."
       },
       "badge": {
         "zh": "核心教导",
@@ -171,16 +157,33 @@
     {
       "id": "h3",
       "verses": [
-        21,
+        14
+      ],
+      "title": {
+        "zh": "不要以强暴待人",
+        "en": "Do Not Extort"
+      },
+      "note": {
+        "zh": "有权力的人不可欺压弱者。",
+        "en": "The powerful must not oppress the weak."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         22
       ],
       "title": {
-        "zh": "天开、圣灵降临与天父的印证",
-        "en": "Heaven Opened and the Father's Affirmation"
+        "zh": "你是我的爱子",
+        "en": "You Are My Beloved Son"
       },
       "note": {
-        "zh": "耶稣尚未行任何神迹、未讲一篇道，天父就已经在众人面前宣告「你是我的爱子，我喜悦你」。圣父的爱、圣子的顺服与圣灵的膏抹同时显现，成为他一切服事的根基。",
-        "en": "Before Jesus performs a single miracle or preaches a sermon, the Father affirms him: \"You are My beloved Son; in You I am well pleased.\" Father, Son, and Spirit appear together at the launch of his ministry."
+        "zh": "父神亲自肯定耶稣。",
+        "en": "The Father affirms Jesus himself."
       },
       "badge": {
         "zh": "关键转折",
@@ -190,48 +193,48 @@
   ],
   "verseNotes": [
     {
-      "verse": 3,
-      "word": "悔改",
+      "verse": 1,
+      "word": "提庇留",
       "note": {
-        "zh": "希腊文 metanoia 不只是感到后悔，而是「心思意念的转变与回转」，从原本的方向转向神，并带来行为上的改变（3:8）。",
-        "en": "The Greek metanoia means more than feeling sorry; it is a change of mind and direction—turning away from sin toward God, evidenced by changed living (3:8)."
+        "zh": "罗马第二位皇帝，主后 14–37 年在位。",
+        "en": "Rome's second emperor, reigned AD 14–37."
+      }
+    },
+    {
+      "verse": 2,
+      "word": "亚那和该亚法",
+      "note": {
+        "zh": "亚那曾任大祭司，后由女婿该亚法接任，仍有很大影响力。",
+        "en": "Annas had been high priest; his son-in-law Caiaphas succeeded him, yet Annas kept great influence."
       }
     },
     {
       "verse": 12,
       "word": "税吏",
       "note": {
-        "zh": "替罗马政权承包收税的本地人，常在规定税额之外多收以赚取差价，因此被犹太同胞视为剥削者与卖国者。",
-        "en": "Local contractors collecting taxes for Rome who often overcharged to pocket the excess, making them widely despised as corrupt collaborators."
+        "zh": "为罗马或希律收税，常被视为卖国者。",
+        "en": "Collected taxes for Rome or Herod, seen as traitors."
       }
     },
     {
-      "verse": 16,
-      "word": "解鞋带",
+      "verse": 23,
+      "word": "约有三十岁",
       "note": {
-        "zh": "在当时文化中，替主人解鞋带、提鞋子是最卑微的奴仆才做的工作。约翰以此形容自己与基督之间极大的差距。",
-        "en": "Untying a master's sandals was considered a task so lowly that only the humblest servant performed it, showing John's deep humility before Christ."
+        "zh": "约瑟、大卫开始重要职分时也是三十岁。",
+        "en": "Joseph and David were also thirty when they began their key roles."
       }
     },
     {
-      "verse": 17,
-      "word": "簸箕",
+      "verse": 38,
+      "word": "神的儿子",
       "note": {
-        "zh": "农夫在晒谷场用来把打过的谷物扬向空中的木叉：较重的麦粒会落回原地，轻飘的糠秕则被风吹走烧掉，比喻最终的分辨。",
-        "en": "A wooden winnowing fork used to toss threshed grain into the wind; heavy wheat fell to the floor while light chaff blew away, picturing final judgment."
-      }
-    },
-    {
-      "verse": 22,
-      "word": "鸽子",
-      "note": {
-        "zh": "路加强调圣灵「形状仿佛鸽子」降下，既让人联想到创世记 1:2 神的灵运行在水面上的新创造画面，也象征温柔与和平。",
-        "en": "Luke notes the Spirit descended \"in a bodily form like a dove,\" evoking creation's Spirit hovering over the waters (Genesis 1:2) and symbolizing gentleness and peace."
+        "zh": "家谱的最后一句，连接下一章的试探。",
+        "en": "The genealogy's last words, leading into the temptation."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "约翰对人群、税吏和兵丁说的话，今天依然很实在：真正的悔改不是换一套宗教词汇，而是在我们每天的工作、钱财和人际关系里诚实待人、懂得分享。同时耶稣受洗时天父的宣告也提醒我们，先有天父「我喜悦你」的爱与接纳，我们才有力量去过讨神喜悦的生活。",
-    "en": "John's counsel to crowds, tax collectors, and soldiers remains strikingly practical: genuine repentance shows up in how we handle money, power, and generosity at work and home. At the same time, the Father's voice at Jesus' baptism reminds us that we serve out of God's love and acceptance, not to earn it."
+    "zh": "约翰的教导很实际：分享多余的、不多取、不滥用权力。悔改不只是在教会里的感受，也在工作和金钱中显明。今天可以问自己：在我的职业和日常生活中，「我当做什么」？耶稣在祷告中领受父的肯定，我们也可以在祷告中听见自己是神所爱的。",
+    "en": "John's teaching is practical: share what you have spare, take no more than due, don't abuse power. Repentance is not just a feeling in church but shows in work and money. Ask today: in my job and daily life, 'what shall I do?' Jesus received the Father's affirmation in prayer, and in prayer we too can hear that we are loved by God."
   }
 }

@@ -2,133 +2,120 @@
   "bookId": "luke",
   "chapter": 2,
   "generatedBy": {
-    "model": "Gemini 4 Hydrogen",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "路加福音 第 2 章：救主降生与圣殿中的少年",
-    "en": "Luke 2: The Savior's Birth and Boyhood in the Temple"
+    "zh": "路加福音 第 2 章：耶稣降生与在圣殿中",
+    "en": "Luke 2: The Birth of Jesus and the Boy in the Temple"
   },
   "subtitle": {
-    "zh": "救主降生在伯利恒的马槽，牧羊人与圣殿长者见证荣耀，少年耶稣以父的事为念。",
-    "en": "The Savior is born in a Bethlehem manger, witnessed by shepherds and temple elders, and found in His Father's house."
+    "zh": "在至高之处荣耀归与 神！在地上平安归与他所喜悦的人",
+    "en": "Glory to God in the highest, and on earth peace to men on whom His favor rests"
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "路加继第 1 章预告施洗约翰与耶稣降生后，把救恩故事放进真实的历史坐标里。罗马皇帝凯撒奥古斯都下旨普查户口，使约瑟带着临盆的马利亚从拿撒勒回到大卫的城伯利恒。因客店没有地方，耶稣出生后被布包起，放在马槽里。天使在夜间向野地的牧羊人报喜，天兵齐声赞美神。孩子满八天行割礼并起名耶稣，满了洁净的日子在耶路撒冷圣殿被献给主，敬虔的西面与女先知亚拿认出他就是万民的救恩。十二年后，少年耶稣在逾越节留在圣殿「以父的事为念」，随后顺服父母回拿撒勒安静成长。",
-    "en": "Following the birth announcements of John and Jesus in chapter 1, Luke anchors the Savior's arrival in real Roman history. Caesar Augustus orders a census that brings Joseph and expectant Mary from Nazareth to Bethlehem, the city of David. With no room in the guest space, Jesus is born, wrapped in swaddling cloths, and laid in a manger. Angels announce good news of great joy to shepherds in the fields, joined by the heavenly host praising God. Eight days later the child is circumcised and named Jesus, then presented at the Jerusalem temple, where devout Simeon and the prophetess Anna recognize him as salvation for all peoples. Twelve years later at Passover, the boy Jesus stays behind in the temple courts to be about his Father's affairs before returning in obedience to grow up quietly in Nazareth."
+    "zh": "奥古斯都下旨报名上册，约瑟带马利亚上伯利恒，马利亚生了头胎的儿子，放在马槽里（1–7）。天使向夜间看守羊群的牧羊人报大喜的信息，天兵天使赞美说「在至高之处荣耀归与神」（8–14）。牧羊人去寻见婴孩，马利亚把这一切事存在心里（15–20）。孩子起名耶稣，被带到圣殿献给主（21–24），西面抱着他称颂神（25–34）。女先知亚拿也称谢神（36–38）。他们回到拿撒勒，孩子渐渐长大（39–40）。耶稣十二岁时留在圣殿里与教师问答，他的智慧和身量都一齐增长（41–52）。",
+    "en": "Caesar Augustus decrees a census, and Joseph takes Mary from Nazareth to Bethlehem; she gives birth to her firstborn son, wraps him in cloths and lays him in a manger, because there was no room in the guest room (1–7). An angel brings good news of great joy to shepherds watching their flocks at night, and a heavenly host praises: 'Glory to God in the highest' (8–14). The shepherds find the baby, and Mary treasures all these things in her heart (15–20). On the eighth day he is named Jesus and is presented to the Lord in Jerusalem (21–24). Simeon takes him in his arms and praises God: 'My eyes have seen your salvation' (25–34). The prophetess Anna gives thanks too (36–38). They return to Nazareth and the child grows (39–40). At twelve Jesus stays behind in the temple, questioning the teachers, and says, 'Didn't you know I had to be in my Father's house?'; he grows in wisdom and stature (41–52)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「居里扭作叙利亚巡抚」和耶稣出生时间有什么历史讨论？",
-        "en": "Why are there historical questions about the census under Quirinius?"
+        "zh": "居里扭作叙利亚巡抚时的人口登记，在历史上有什么问题？",
+        "en": "What is the historical issue with the census under Quirinius?"
       },
       "answer": {
-        "zh": "罗马皇帝的政令把约瑟和马利亚带回伯利恒，应验了弥迦书 5:2 对弥赛亚出身地的预言。不过历史学者常指出一个年代张力：大希律王大约在主前四年去世，而历史文献明确记载居里扭在犹太地主持人口普查大约是在主后六年（使徒行传 5:37 也提到过）。对此学者提出过几种可能，例如居里扭早年曾在叙利亚担任军事或行政要职，或者原文「头一次」也可译为在居里扭作巡抚「之前」。尽管年代细节仍有讨论，路加表达的信息很清楚：神藉着帝国的政令，把万王之王带进历史现场。",
-        "en": "Augustus' decree brings Joseph and Mary to Bethlehem, fulfilling the expectation rooted in Micah 5:2. Historians often note a chronological tension, however: Herod the Great died around 4 BC, while Quirinius' well-known Judean census occurred around AD 6 (also referenced in Acts 5:37). Scholars have proposed several explanations, such as Quirinius holding an earlier military or administrative post in Syria, or translating the Greek word for \"first\" as \"before\" Quirinius was governor. While the exact timeline remains discussed, Luke's point is clear: God uses an imperial decree to bring the promised King to Bethlehem."
+        "zh": "根据犹太史家约瑟夫的记载，居里扭在主后 6 年任叙利亚巡抚，主持了一次人口登记，而马太福音说耶稣生于大希律在世时（约主前 4 年以前），时间上似乎相差十年。学者提出几种解释：「头一次」也可以译作「在居里扭以前」；居里扭可能更早时也担任过某种职务；或者路加把几次登记合在一起说。目前没有定论，学者看法不一，但都同意路加的重点是：罗马皇帝的命令，竟成为神使弥赛亚生在大卫城的途径。",
+        "en": "According to the Jewish historian Josephus, Quirinius governed Syria from AD 6 and oversaw a census, while Matthew places Jesus' birth under Herod the Great (before about 4 BC), seemingly a decade apart. Scholars suggest several explanations: 'first' can be rendered 'before Quirinius'; Quirinius may have held an earlier post; or Luke combined several registrations. There is no consensus, but scholars agree on Luke's point: the Roman emperor's decree became the means by which God had the Messiah born in David's town."
       },
       "relatedVerses": [
         1,
         2,
-        3,
-        4,
-        5
+        4
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Historical Context"
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "耶稣为什么睡在马槽里？「客店里没有地方」是旅店老板拒客吗？",
-        "en": "Why was Jesus laid in a manger? Did an innkeeper turn Mary and Joseph away?"
+        "zh": "「客店里没有地方」是说约瑟和马利亚被拒于门外吗？",
+        "en": "Does 'no room in the inn' mean Joseph and Mary were turned away?"
       },
       "answer": {
-        "zh": "传统的圣诞故事常出现冷漠的旅店老板，但经文并没有提到老板。第 7 节译作「客店」的希腊词 kataluma，在路加福音 22:11 指的是最后晚餐的「客房」，而好撒马利亚人故事中的商业旅店用的是另一个词（路加福音 10:34）。因此不少学者认为，约瑟回到祖籍伯利恒时，亲友家楼上或旁边的客房住满了回乡登记的人，他们只好借住在夜间安置牲畜、摆着食槽的主屋底层。无论空间格局如何，路加要突出的反差十分鲜明：救主降生不在王宫，而是以动物的食槽作摇篮。",
-        "en": "Traditional retellings often picture a heartless innkeeper turning the couple away, yet Luke mentions no innkeeper. The Greek word translated \"inn\" here (kataluma) is the same word Luke uses for the \"guest room\" of the Last Supper in Luke 22:11, whereas the commercial inn in the Good Samaritan story uses a different term (Luke 10:34). Many scholars therefore think the family guest chamber in Bethlehem was crowded with relatives returning for the census, leaving Mary and Joseph in the lower main living area where animals were kept and a feeding trough stood. Either way, Luke highlights a striking contrast: the Savior is laid in an animal's feeding trough."
+        "zh": "「客店」原文 kataluma，在路加福音 22:11 指的是「客房」（最后晚餐的地方），与路加福音 10:34 好撒玛利亚人故事中的「店」用的是另一个词。许多学者认为约瑟一家可能住在亲戚家中，但客房已经满了，就在一楼饲养牲口的地方生产，马槽就在那里。传统的「被冷漠的店主拒绝」的画面可能不准确。无论如何，神的儿子降生在简陋卑微的环境中，这正是路加要强调的。",
+        "en": "'Inn' translates kataluma, which in Luke 22:11 means the 'guest room' of the Last Supper, while the inn of the Good Samaritan (Luke 10:34) uses another word. Many scholars think Joseph's family may have stayed with relatives whose guest room was full, so the birth took place in the lower area where animals were kept, where the manger was. The traditional picture of a cold innkeeper may be inaccurate. Either way, God's Son was born in humble, lowly surroundings, which is Luke's emphasis."
       },
       "relatedVerses": [
-        6,
-        7,
-        12
+        7
       ],
       "tag": {
         "zh": "常见误解",
-        "en": "Common Misconception"
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "天使为什么先向野地的牧羊人报喜，而不是去圣殿或王宫？",
-        "en": "Why did the angels announce Jesus' birth to shepherds instead of religious leaders?"
+        "zh": "为什么最先听见好消息的是牧羊人？",
+        "en": "Why were shepherds the first to hear the good news?"
       },
       "answer": {
-        "zh": "第一世纪的牧羊人大多地位平凡，常年在野外守夜、在社会上受轻看。天使却最先对他们宣告：「不要惧怕！我报给你们大喜的信息，是关乎万民的」（2:10）。伯利恒本是牧羊少年出身的大卫王的故乡（撒母耳记上 16:11），这也呼应了路加福音 1:52-53 马利亚尊主颂的主题：神看顾卑微的人。更耐人寻味的是，给他们的记号不是华丽的宫殿，而是「一个婴孩，包着布，卧在马槽里」（2:12）。这群普通的牧羊人成了最早听见、亲眼看见并传扬这喜讯的人（2:17, 20）。",
-        "en": "First-century shepherds were ordinary laborers working night shifts outdoors, often looked down upon by respectable society (2:8). Yet the angel comes to them first with \"good news of great joy that will be for all the people\" (2:10). Bethlehem was the hometown of David, once a shepherd boy himself (1 Samuel 16:11), and this choice echoes Mary's song in Luke 1:52-53 about God lifting up the humble. Notably, their sign is not a royal palace but \"a baby wrapped in swaddling cloths and lying in a manger\" (2:12). These humble workers become the very first witnesses to see the Savior and spread the news (2:17, 20)."
+        "zh": "牧羊人在当时社会地位低下，因为工作的缘故难以遵守洁净的规条，也常被认为不可靠。神却首先向他们宣告救主降生，这与尊主颂「叫卑贱的升高」的主题一致。大卫也曾是伯利恒的牧羊人，弥赛亚是大卫的子孙，后来又被称为好牧人。天使说这是「关乎万民的」大喜信息，从社会边缘的人开始，扩展到所有的人。",
+        "en": "Shepherds had low social standing, their work making purity rules hard to keep, and they were often seen as unreliable. Yet God announced the Saviour's birth to them first, in line with the Magnificat's theme of lifting up the humble. David too was a Bethlehem shepherd, the Messiah is David's son, and Jesus is later called the good shepherd. The angel calls it good news of great joy 'for all the people', starting from the margins and spreading to everyone."
       },
       "relatedVerses": [
         8,
-        9,
         10,
-        11,
-        12,
-        17,
-        20
+        11
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "西面刚赞美「照亮外邦人的光」，为什么又说马利亚的心「要被刀刺透」？",
-        "en": "Why does Simeon speak of light for the Gentiles yet warn Mary that a sword will pierce her soul?"
+        "zh": "「在地上平安归与他所喜悦的人」是说神只喜悦某些人吗？",
+        "en": "Does 'peace to those on whom his favour rests' mean God favours only some?"
       },
       "answer": {
-        "zh": "西面的颂歌呼应以赛亚书 42:6 与 49:6，宣告弥赛亚不只是以色列的荣耀，也是「照亮外邦人的光」（2:32），提前点明路加福音与使徒行传的核心异象：救恩要临到万族万民。但光明之中也带着沉重的现实，西面紧接着对马利亚说，这孩子要「作毁谤的话柄」，叫以色列中许多人跌倒或兴起（2:34）。人对耶稣的态度会显露内心的真相，他必定遭遇敌意与拒绝。十字架上的痛苦不仅临到耶稣，也将像利刃一样刺透母亲的心（2:35），救赎的代价从一开始就被真实地道出。",
-        "en": "Simeon's song echoes Isaiah 42:6 and 49:6, declaring that the Messiah is both Israel's glory and \"a light for revelation to the Gentiles\" (2:32)—a preview of the universal scope of Luke and Acts. Yet right alongside this hope, Simeon warns Mary that Jesus will be \"a sign that will be spoken against,\" causing the rise and fall of many in Israel (2:34). How people respond to him will expose what is in their hearts, and rejection awaits him. The suffering of the cross would pierce a mother's soul like a sword (2:35), signaling from the outset that salvation comes at great cost."
+        "zh": "有些古老抄本作「在地上平安，喜悦归与人」，所以有不同译法。较可靠的抄本是「他所喜悦的人」，意思不是神只挑选少数人，而是平安出于神的恩宠，不是人自己赚得的。在罗马帝国，奥古斯都被称为带来「罗马和平」的救主；路加在这里宣告，真正的平安与救主是在伯利恒马槽里的这位婴孩。",
+        "en": "Some old manuscripts read 'on earth peace, goodwill toward men', hence different translations. The better-attested reading is 'to people on whom his favour rests', meaning not that God picks a select few but that peace comes from God's grace, not human merit. In the Roman Empire Augustus was hailed as saviour who brought the Pax Romana; Luke announces that true peace and the true Saviour are found in the baby in Bethlehem's manger."
       },
       "relatedVerses": [
-        29,
-        30,
-        31,
-        32,
-        34
+        11,
+        14
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "十二岁的耶稣留在圣殿「以父的事为念」，算是不听父母的话吗？",
-        "en": "Was twelve-year-old Jesus disobeying his parents by staying behind in the temple?"
+        "zh": "十二岁的耶稣留在圣殿，是不顺从父母吗？",
+        "en": "Was twelve-year-old Jesus disobeying his parents by staying in the temple?"
       },
       "answer": {
-        "zh": "逾越节朝圣通常是整个村庄和亲族结伴同行，因此父母走了一天才察觉孩子不在队中（2:44）。耶稣留在殿里并不是在跟长辈争胜，而是「一面听，一面问」（2:46）。当马利亚焦急地说「你父亲和我伤心来找你」（2:48）时，耶稣温柔而坚定地回答「岂不知我应当以我父的事为念吗」（2:49，也可译作「在我的父家里」），这是路加记载耶稣说的第一句话，显明他深知自己与天父的独特关系。同时第 51 节紧接着交代他同父母回拿撒勒，「并且顺从他们」。天上的呼召并没有使他轻看地上的孝道。",
-        "en": "Passover pilgrims traveled in large village and family caravans, which explains how Mary and Joseph journeyed a full day before realizing Jesus was missing (2:44). When found, he is not showing off, but \"listening to them and asking them questions\" (2:46). To Mary's anxious \"Your father and I have been anxiously searching for You\" (2:48), Jesus gently replies, \"Did you not know that I had to be in My Father's house?\" (2:49, also rendered \"about My Father's affairs\")—his first recorded words in Luke, revealing his unique identity as God's Son. Crucially, verse 51 adds that he returned to Nazareth and \"was obedient to them.\""
+        "zh": "这是福音书中唯一记载耶稣童年的故事。马利亚和约瑟找了三天，心里焦急；耶稣回答「岂不知我应当以我父的事为念吗」，这是他第一次在福音书中说话，表明他与天父的独特关系。但路加紧接着说他「同他们下去，并且顺从他们」（51 节），说明他并不是不尊重父母。这个故事也显示耶稣真实地成长：「智慧和身量，并神和人喜爱他的心，都一齐增长。」",
+        "en": "This is the only story of Jesus' boyhood in the Gospels. Mary and Joseph search anxiously for three days; Jesus replies, 'Didn't you know I had to be in my Father's house?', his first words in the Gospels, revealing his unique relationship with the Father. But Luke immediately says he 'went down with them and was obedient to them' (v. 51), so he did not disrespect his parents. The story also shows Jesus truly growing: 'in wisdom and stature, and in favour with God and man.'"
       },
       "relatedVerses": [
-        43,
-        44,
-        46,
         48,
         49,
-        51
+        51,
+        52
       ],
       "tag": {
         "zh": "信仰疑问",
-        "en": "Faith Question"
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -136,16 +123,15 @@
     {
       "id": "h1",
       "verses": [
-        10,
-        11
+        7
       ],
       "title": {
-        "zh": "关乎万民的大喜信息",
-        "en": "Good News of Great Joy for All People"
+        "zh": "放在马槽里",
+        "en": "Laid in a Manger"
       },
       "note": {
-        "zh": "天使的宣告把耶稣的身份一次说清：他是「救主」、是应许中的受膏君王「基督」、也是尊贵的「主」。这份喜信不是少数人的特权，而是「关乎万民的」，连在野地守夜的普通牧羊人也被邀请成为第一批见证者。",
-        "en": "The angel's announcement states Jesus' identity clearly: he is Savior, the promised Messiah (Christ), and the Lord. This good news is not for an elite few, but \"for all the people,\" welcoming ordinary shepherds on the night shift as the very first witnesses."
+        "zh": "神的儿子降生在卑微中。",
+        "en": "God's Son is born in lowliness."
       },
       "badge": {
         "zh": "核心教导",
@@ -155,36 +141,33 @@
     {
       "id": "h2",
       "verses": [
-        14
+        10
       ],
       "title": {
-        "zh": "荣耀归神，平安归人",
-        "en": "Glory to God, Peace on Earth"
+        "zh": "关乎万民的大喜信息",
+        "en": "Good News for All People"
       },
       "note": {
-        "zh": "天兵的赞美把天上与地上连在一起：神得着当得的荣耀，地上的平安则临到他所喜悦、蒙他恩典的人。基督带来的平安不是罗马帝国靠武力维持的短暂安定，而是神主动赐下的和好与整全。",
-        "en": "The heavenly host's praise joins heaven and earth: God receives glory, and peace rests on those favored by his grace. The peace Christ brings is not a fragile truce enforced by Roman armies, but God's own gift of reconciliation and wholeness."
+        "zh": "救恩从边缘的人开始，临到万民。",
+        "en": "Salvation begins at the margins and reaches all."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h3",
       "verses": [
-        29,
-        30,
-        31,
-        32
+        30
       ],
       "title": {
-        "zh": "西面怀抱救恩的颂歌",
-        "en": "Simeon's Song of Universal Salvation"
+        "zh": "我的眼睛已经看见你的救恩",
+        "en": "My Eyes Have Seen Your Salvation"
       },
       "note": {
-        "zh": "年迈的西面一生等候「以色列的安慰者」，当他抱起婴孩耶稣时，看见的不只是救主个人，而是神亲自「预备」的救恩。这段经文为整卷路加福音定下普世视野：耶稣既是以色列的荣耀，也是照亮外邦人的光。",
-        "en": "Aged Simeon spent his life waiting for the consolation of Israel, and holding the infant Jesus, he declares that his eyes have seen God's salvation. This moment sets the universal horizon for Luke's Gospel: Jesus is both Israel's glory and a light for the Gentiles."
+        "zh": "西面的等候得着成全。",
+        "en": "Simeon's long wait is fulfilled."
       },
       "badge": {
         "zh": "关键转折",
@@ -194,17 +177,15 @@
     {
       "id": "h4",
       "verses": [
-        49,
-        51,
         52
       ],
       "title": {
-        "zh": "在天父的使命与日常顺服中成长",
-        "en": "Growing in Calling and Everyday Obedience"
+        "zh": "一齐增长",
+        "en": "Grew in Wisdom and Stature"
       },
       "note": {
-        "zh": "从十二岁在圣殿与教师对谈，到回到拿撒勒默默顺服父母，这几节是新约对耶稣成长岁月最珍贵的记录。他一面清醒认识自己「当以父的事为念」，一面甘心在平凡家庭里度过多年预备，智慧与身量一同增长。",
-        "en": "From talking with teachers in the temple at age twelve to quietly obeying his parents back in Nazareth, these verses offer the New Testament's clearest glimpse of Jesus' boyhood. Secure in his Father's calling, he embraces years of ordinary life, growing in wisdom and favor."
+        "zh": "耶稣真实地经历人的成长。",
+        "en": "Jesus truly experienced human growth."
       },
       "badge": {
         "zh": "核心教导",
@@ -214,56 +195,48 @@
   ],
   "verseNotes": [
     {
+      "verse": 1,
+      "word": "奥古斯都",
+      "note": {
+        "zh": "罗马第一位皇帝，主前 27 年至主后 14 年在位。",
+        "en": "Rome's first emperor, reigned 27 BC–AD 14."
+      }
+    },
+    {
       "verse": 7,
       "word": "马槽",
       "note": {
-        "zh": "喂养牲畜的食槽，多以石头凿成或木头制成。救主出生后睡在马槽里，既显出降生的卑微，也成了牧羊人寻找婴孩时最明显的记号（2:12）。",
-        "en": "A feeding trough for animals, often carved from stone or built of wood. Being laid in a manger underscores Jesus' humble birth and serves as the clear sign for the shepherds in 2:12."
-      }
-    },
-    {
-      "verse": 11,
-      "word": "基督",
-      "note": {
-        "zh": "希腊文意为「受膏者」，对应希伯来文的「弥赛亚」，指旧约中神所应许、要来施行拯救并作王治理的君王。",
-        "en": "From the Greek Christos, meaning \"Anointed One\" and corresponding to the Hebrew \"Messiah\"—the promised royal deliverer of the Old Testament."
-      }
-    },
-    {
-      "verse": 21,
-      "word": "割礼",
-      "note": {
-        "zh": "以色列男婴出生第八天所行的立约记号（创世记 17:12），表示归属神与他的百姓；按惯例也在这一天正式为孩子起名。",
-        "en": "The covenant sign performed on Israelite boys on the eighth day (Genesis 17:12), marking belonging to God's people and customarily accompanied by naming the child."
+        "zh": "喂牲口的槽，可能是石凿的。",
+        "en": "A feeding trough, possibly carved from stone."
       }
     },
     {
       "verse": 24,
-      "word": "斑鸠",
+      "word": "一对斑鸠",
       "note": {
-        "zh": "按利未记 12:6-8 的律法，妇人洁净礼通常献一只羊羔，唯有经济不够宽裕的家庭才可用两只斑鸠或雏鸽代替，显出约瑟和马利亚家境朴素。",
-        "en": "Under Leviticus 12:6-8, purification normally required a lamb, while two turtledoves or young pigeons were allowed for families who could not afford one—showing Joseph and Mary's modest means."
+        "zh": "穷人献不起羊时的祭物（利未记 12:8）。",
+        "en": "The offering for those too poor for a lamb (Leviticus 12:8)."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "照亮外邦人的光",
+      "note": {
+        "zh": "引自以赛亚书 49:6。",
+        "en": "From Isaiah 49:6."
       }
     },
     {
       "verse": 36,
-      "word": "女先知",
+      "word": "亚拿",
       "note": {
-        "zh": "在圣经中代表神说话、传递神心意的女性（如出埃及记 15:20 的米利暗）。亚拿长期在殿里禁食祷告，辨认并见证了弥赛亚的来到。",
-        "en": "A woman called by God to speak and bear witness to his purposes (compare Miriam in Exodus 15:20). Anna's lifelong fasting and prayer prepared her to recognize the Messiah."
-      }
-    },
-    {
-      "verse": 41,
-      "word": "逾越节",
-      "note": {
-        "zh": "以色列三大朝圣节期之一，记念神领以色列人出埃及的拯救（出埃及记 12:14），虔诚的犹太家庭通常每年上耶路撒冷过节。",
-        "en": "One of Israel's major annual pilgrimage feasts, commemorating God's deliverance from Egypt (Exodus 12:14), when devout Jewish families traveled to Jerusalem."
+        "zh": "女先知，寡居多年，昼夜在圣殿事奉。",
+        "en": "A prophetess, long widowed, serving in the temple night and day."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "神最伟大的救恩行动，常常悄然开始在不起眼的角落：借来的马槽、夜晚的野地、老人日复一日的守望、少年人日常的顺服。当我们觉得自己的生活平凡又琐碎时，不妨记得，神并没有忽略小地方和普通人；在手边忠心做好当做的事，把神的话存记在心，他就在我们的日常里动工。",
-    "en": "God's greatest saving work often begins in quiet, overlooked places—a borrowed manger, a night shift in the fields, faithful years of waiting in the temple, and everyday obedience at home. When our own lives feel small or routine, we can trust that God notices ordinary people right where we are. As we stay faithful in what is before us and treasure his word in our hearts, he is already at work."
+    "zh": "神的儿子降生在马槽里，最先听见好消息的是牧羊人，在圣殿里认出他的是年老的西面和亚拿。神常在被忽略的地方和人身上作工。今天可以像马利亚一样，把神在生命中做的事「存在心里，反复思想」；也可以留意身边那些像牧羊人一样被看轻的人。",
+    "en": "God's Son was born in a manger, shepherds heard the news first, and aged Simeon and Anna recognised him in the temple. God often works in overlooked places and people. Today, like Mary, treasure what God has done in your life and ponder it; notice too those around you who, like the shepherds, are looked down on."
   }
 }

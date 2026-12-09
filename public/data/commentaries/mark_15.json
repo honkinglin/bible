@@ -2,102 +2,120 @@
   "bookId": "mark",
   "chapter": 15,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马可福音 第 15 章：审判、钉十字架与安葬",
-    "en": "Mark 15: Trial, Crucifixion, and Burial"
+    "zh": "马可福音 第 15 章：受审、钉十字架与埋葬",
+    "en": "Mark 15: Trial, Crucifixion and Burial"
   },
   "subtitle": {
-    "zh": "耶稣被交给彼拉多，巴拉巴被释放，耶稣被钉十字架，断气时百夫长承认他是神的儿子，亚利马太的约瑟将他安葬。",
-    "en": "Jesus is handed to Pilate, Barabbas is released, Jesus is crucified, a centurion confesses him as Son of God, and Joseph of Arimathea buries him."
+    "zh": "这人真是 神的儿子",
+    "en": "Truly this man was the Son of God!"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "天一亮，公会把耶稣交给彼拉多，他对许多控告不再回答（1–5）。祭司长挑唆众人要求释放巴拉巴，喊着「钉他十字架」，彼拉多为讨好众人，把耶稣鞭打后交出去（6–15）。兵丁给他穿紫袍、戴荆棘冠冕戏弄他，又强迫古利奈人西门背十字架（16–21）。耶稣在各各他被钉在两个强盗中间，受人讥笑（22–32）。他喊着「我的神，我的神，为什么离弃我？」气断时殿幔裂开，百夫长说「这人真是神的儿子」（33–41）。约瑟把他安葬在坟墓里（42–47）。",
-    "en": "At dawn the Council hands Jesus to Pilate, and he makes no further reply to the charges (1–5). The chief priests stir the crowd to demand Barabbas and shout 'Crucify him!'; to please them Pilate has Jesus flogged and handed over (6–15). Soldiers mock him with a purple robe and thorns, and Simon of Cyrene is forced to carry the cross (16–21). Jesus is crucified at Golgotha between two robbers and mocked (22–32). He cries, 'My God, my God, why have you forsaken me?' At his death the temple veil tears, and the centurion says, 'Truly this man was the Son of God' (33–41). Joseph buries him in a tomb (42–47)."
+    "zh": "一早，祭司长把耶稣捆绑解去交给彼拉多（1–5）。祭司长挑唆众人求释放巴拉巴，彼拉多为了叫众人喜悦，把耶稣交给人钉十字架（6–15）。兵丁给他穿紫袍、戴荆棘冠冕戏弄他（16–20）。古利奈人西门被勉强背十字架（21）。耶稣在各各他被钉，被人讥诮（22–32）。申初，耶稣大声喊着「以罗伊，以罗伊」，然后断气；殿里的幔子裂为两半，百夫长说「这人真是神的儿子」（33–39）。几个妇女远远地观看（40–41）。亚利马太的约瑟放胆求取耶稣的身体，把他安放在坟墓里（42–47）。",
+    "en": "Early in the morning the chief priests, elders and scribes bind Jesus and hand him to Pilate; asked if he is King of the Jews, Jesus gives no answer, and Pilate is amazed (1–5). By custom Pilate releases a prisoner; the chief priests stir up the crowd to ask for Barabbas. Pilate knows they handed Jesus over out of envy, but to satisfy the crowd he has him flogged and handed over to be crucified (6–15). Soldiers dress him in purple, crown him with thorns and mock him (16–20). Simon of Cyrene is forced to carry the cross (21). Jesus is crucified at Golgotha under the charge 'The King of the Jews', mocked by passers-by and the chief priests (22–32). At the ninth hour he cries 'Eloi, Eloi' and breathes his last; the temple curtain is torn in two, and the centurion says, 'Truly this man was the Son of God' (33–39). Women watch from a distance (40–41). Joseph of Arimathea boldly asks for the body and lays it in a tomb (42–47)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣为什么在彼拉多面前几乎不说话？",
-        "en": "Why does Jesus say so little before Pilate?"
+        "zh": "马可怎样描述耶稣受死的责任？这是否支持反犹太主义？",
+        "en": "How does Mark portray responsibility for Jesus' death? Does it support antisemitism?"
       },
       "answer": {
-        "zh": "彼拉多问他是不是犹太人的王，耶稣只说「你说的是」（15:2），对祭司长的许多控告不再回答，使彼拉多很希奇（15:3-5）。许多解经家认为这与以赛亚书 53:7 受苦仆人「不开口」相呼应。马可没有直接这样说，但他展示了耶稣是主动走向十字架，而不是被动地被审判，其真正的审判者是神。",
-        "en": "Asked whether he is the King of the Jews, Jesus says only \"You have said so\" (15:2), and makes no reply to the many accusations, to Pilate's amazement (15:3-5). Many interpreters hear an echo of the silent suffering servant in Isaiah 53:7. Mark does not say so directly, but he shows Jesus walking to the cross deliberately rather than being passively tried."
+        "zh": "马可的叙述指出了几方面的人：出于嫉妒（10 节）的祭司长，被他们挑唆的一群人，以及为了「叫众人喜悦」而明知无辜仍判刑的罗马巡抚彼拉多，钉十字架本身是罗马的刑罚。马可的读者会认出这些人性的弱点：嫉妒、从众、懦弱、讨好人。这段经文绝不能被用来指控犹太民族集体为耶稣的死负责，历史上这样的指控导致了深重的迫害。从信仰上说，基督为所有人的罪而死。",
+        "en": "Mark names several parties: chief priests acting out of envy (v. 10), a crowd they stirred up, and the Roman governor Pilate, who knew Jesus was innocent yet condemned him 'to satisfy the crowd'; crucifixion itself was a Roman punishment. Mark's readers would recognise these human failings: envy, conformity, cowardice, people-pleasing. This passage must never be used to accuse the Jewish people collectively of responsibility for Jesus' death; such accusations led to grievous persecution in history. Theologically, Christ died for the sins of all."
       },
       "relatedVerses": [
-        2,
-        3,
-        4,
-        5
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
-      }
-    },
-    {
-      "id": "q2",
-      "question": {
-        "zh": "巴拉巴被释放有什么意义？",
-        "en": "What is the significance of Barabbas being released?"
-      },
-      "answer": {
-        "zh": "巴拉巴是因暴动杀过人而被关押的人（15:7）。彼拉多知道祭司长是因嫉妒才把耶稣交给他（15:10），但祭司长挑唆众人，彼拉多为要讨好众人，释放了巴拉巴，把耶稣交出去（15:11-15）。许多读者看到这里有一种替代：一个有罪的人被释放，一个无罪的人被钉。马可没有明说这一点，但后文「作多人的赎价」（10:45）为这一幕提供了背景。受难叙事曾被误用来指责犹太民族，这绝不能成为仇视犹太人的依据。",
-        "en": "Barabbas had been imprisoned for murder in an insurrection (15:7). Pilate knows the chief priests handed Jesus over out of envy (15:10), but they stir up the crowd, and wishing to satisfy them he releases Barabbas and hands Jesus over (15:11-15). Many readers see a substitution: a guilty man goes free and an innocent one is crucified. Mark does not say this, but Jesus' earlier words about giving his life \"as a ransom for many\" (10:45) frame the scene. Passion narratives were misused to blame the Jewish people; they can never justify hostility toward Jews."
-      },
-      "relatedVerses": [
-        7,
         10,
         11,
         15
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "马可为什么特别提到西门是亚历山大和鲁孚的父亲？",
+        "en": "Why does Mark mention that Simon was the father of Alexander and Rufus?"
+      },
+      "answer": {
+        "zh": "只有马可提到这两个名字，最自然的解释是：马可的读者认识他们，他们可能是早期教会中的信徒。罗马书 16:13 保罗问候「鲁孚」，如果马可福音是在罗马写成，这可能是同一个人，但无法确定。这个细节显示福音书的叙述与真实的人物和见证人相连：一个被罗马兵丁强迫背十字架的路人，他的家人后来可能成了基督的跟随者。",
+        "en": "Only Mark names these two, most naturally because his readers knew them, perhaps as members of the early church. Paul greets a 'Rufus' in Romans 16:13; if Mark wrote in Rome this might be the same man, though it cannot be proven. The detail links the Gospel narrative to real people and witnesses: a passer-by forced by Roman soldiers to carry the cross, whose family may later have become followers of Christ."
+      },
+      "relatedVerses": [
+        21
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「我的神，我的神，为什么离弃我？」是什么意思？",
-        "en": "What does \"My God, My God, why have You forsaken Me?\" mean?"
+        "zh": "耶稣在十字架上的呼喊为什么用亚兰文记载？",
+        "en": "Why is Jesus' cry from the cross recorded in Aramaic?"
       },
       "answer": {
-        "zh": "这是引自诗篇 22:1 的话，马可保留了亚兰文并附上翻译（15:33）。解经家对此有不同理解：有人认为耶稣真实地经历了被神离弃的痛苦，承担了罪的后果；也有人强调诗篇 22 篇后半部分有对神的信靠和得救，耶稣是在以这首诗祷告。无论哪一种，这句话显示了十字架的真实痛苦，同时耶稣仍然称祂为「我的神」。",
-        "en": "This quotes Psalm 22:1, and Mark preserves the Aramaic with a translation (15:33). Interpreters differ: some hold that Jesus truly experienced abandonment, bearing the consequence of sin; others stress that Psalm 22 moves to trust and deliverance and that Jesus is praying that psalm. Either way the cry shows the real anguish of the cross, and Jesus still says \"My God.\""
+        "zh": "马可保留了耶稣的原话「以罗伊，以罗伊，拉马撒巴各大尼」，再为读者翻译，就像他保留「大利大古米」「以法大」「阿爸」一样。这是诗篇 22:1 的开头。旁边的人听错了，以为他在呼叫以利亚。保留原文显示这句话在早期教会中被珍惜地记住：耶稣在最深的痛苦中，以诗篇的话向神呼喊。诗篇 22 篇后半转向神的拯救和万国的敬拜，这也是马可福音的结局。",
+        "en": "Mark keeps Jesus' own words, 'Eloi, Eloi, lema sabachthani', then translates, as with 'Talitha koum', 'Ephphatha' and 'Abba'. It is the opening of Psalm 22:1. Bystanders mishear it as calling Elijah. Preserving the original shows the early church treasured this cry: in deepest agony Jesus called to God in the words of a psalm. Psalm 22 turns in its second half to God's deliverance and the worship of the nations, which is also where Mark's story goes."
       },
       "relatedVerses": [
-        33,
-        34
+        34,
+        35
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "殿里的幔子裂开有什么意义？",
-        "en": "What does the torn temple veil mean?"
+        "zh": "百夫长的认信在马可福音中为什么那么重要？",
+        "en": "Why is the centurion's confession so important in Mark?"
       },
       "answer": {
-        "zh": "耶稣气绝的时候，「殿里的幔子从上到下裂为两半」（15:37）。幔子隔开圣所与至圣所。「从上到下」表明这是神的作为。许多人把它理解为通向神的路被打开（参考希伯来书 10:19-20），也有人认为这是对圣殿审判的预兆。马可没有解释，但紧接着百夫长的认信（15:38），说明了这个时刻的重要性。",
-        "en": "When Jesus dies, \"the veil of the temple was torn in two from top to bottom\" (15:37). The veil separated the sanctuary from the Most Holy Place, and \"top to bottom\" suggests God's act. Many take it as the way to God being opened (compare Hebrews 10:19-20), while others see a sign of judgment on the temple. Mark does not explain, but the centurion's confession follows immediately (15:38), underscoring the moment."
+        "zh": "马可福音开头宣告耶稣是「神的儿子」（1:1），受洗和变像时天上的声音也这样说，污鬼也喊出这个身份；但在人类中，第一个说出「这人真是神的儿子」的，是一个负责执行死刑的外邦罗马军官，而且是在看见耶稣「这样喊叫断气」之后。马可的意思是：耶稣是神的儿子这件事，在十字架上最清楚地显明出来，不是在神迹的能力中，而是在舍命的爱中。",
+        "en": "Mark opens by declaring Jesus 'the Son of God' (1:1), the heavenly voice says it at the baptism and transfiguration, and demons cry it out; but among humans the first to say 'Truly this man was the Son of God' is a Gentile Roman officer in charge of the execution, after seeing how Jesus 'breathed his last'. Mark's point: Jesus' divine sonship is revealed most clearly at the cross, not in miraculous power but in self-giving love."
       },
       "relatedVerses": [
         37,
-        38
+        38,
+        39
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "门徒都逃走了，谁留在十字架下？",
+        "en": "The disciples fled; who stayed at the cross?"
+      },
+      "answer": {
+        "zh": "男门徒都逃走了，马可特别记下几个妇女「远远地观看」：抹大拉的马利亚、小雅各和约西的母亲马利亚、撒罗米，她们在加利利就跟随服事耶稣。她们看见了耶稣的死（40 节）、安葬的地方（47 节），后来又发现了空坟（16:1–8），是三件事的见证人。亚利马太的约瑟是公会的尊贵议士，也「放胆」去见彼拉多求取耶稣的身体，这在当时是冒险的举动。",
+        "en": "The male disciples fled, but Mark notes several women 'watching from a distance': Mary Magdalene, Mary the mother of James the younger and Joses, and Salome, who had followed and served Jesus in Galilee. They witnessed his death (v. 40), the burial place (v. 47) and later the empty tomb (16:1–8). Joseph of Arimathea, a prominent council member, 'went boldly' to Pilate to ask for the body, a risky act at the time."
+      },
+      "relatedVerses": [
+        40,
+        41,
+        43,
+        47
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -105,33 +123,33 @@
     {
       "id": "h1",
       "verses": [
-        33
+        15
       ],
       "title": {
-        "zh": "「为什么离弃我？」",
-        "en": "\"Why Have You Forsaken Me?\""
+        "zh": "要叫众人喜悦",
+        "en": "To Satisfy the Crowd"
       },
       "note": {
-        "zh": "这是耶稣在马可福音中最后的话，是引自诗篇的呼求，表现了十字架的苦难。",
-        "en": "Jesus' only words from the cross in Mark, a cry from the Psalms that shows the depth of the cross's suffering."
+        "zh": "讨好人的懦弱导致不义。",
+        "en": "Cowardly people-pleasing leads to injustice."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h2",
       "verses": [
-        38
+        34
       ],
       "title": {
-        "zh": "百夫长的认信",
-        "en": "The Centurion's Confession"
+        "zh": "为什么离弃我",
+        "en": "Why Have You Forsaken Me"
       },
       "note": {
-        "zh": "福音书开头就说耶稣是神的儿子（马可福音 1:1），而第一个在人间说出这话的，是一位外邦军官，在耶稣死的时候。",
-        "en": "Mark opens by calling Jesus the Son of God (1:1), and the first human to say it plainly is a Gentile officer at the moment of Jesus' death."
+        "zh": "耶稣进入人最深的被弃感中。",
+        "en": "Jesus enters the depths of human abandonment."
       },
       "badge": {
         "zh": "关键转折",
@@ -141,16 +159,33 @@
     {
       "id": "h3",
       "verses": [
-        26,
-        30
+        38
       ],
       "title": {
-        "zh": "讥讽中的真理",
-        "en": "Truth in the Mockery"
+        "zh": "幔子裂为两半",
+        "en": "The Curtain Torn in Two"
       },
       "note": {
-        "zh": "「犹太人的王」「救了别人」，这些讥讽的话在马可的叙述中恰恰是真实的。",
-        "en": "\"King of the Jews\" and \"He saved others\" are spoken in mockery yet are true in Mark's account."
+        "zh": "通往神面前的路被打开。",
+        "en": "The way into God's presence is opened."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        39
+      ],
+      "title": {
+        "zh": "这人真是神的儿子",
+        "en": "Truly the Son of God"
+      },
+      "note": {
+        "zh": "十字架上显明耶稣的身份。",
+        "en": "The cross reveals Jesus' identity."
       },
       "badge": {
         "zh": "核心教导",
@@ -160,40 +195,48 @@
   ],
   "verseNotes": [
     {
-      "verse": 16,
-      "word": "衙门",
+      "verse": 7,
+      "word": "作乱的人",
       "note": {
-        "zh": "原文 praetorium，指总督的官邸或军营。",
-        "en": "Praetorium, the governor's residence or barracks."
+        "zh": "可能是反抗罗马的起义者。",
+        "en": "Probably insurgents against Rome."
       }
     },
     {
-      "verse": 21,
-      "word": "古利奈人西门",
+      "verse": 17,
+      "word": "紫袍",
       "note": {
-        "zh": "马可提到他是亚历山大和鲁孚的父亲，显示这两个人在马可的读者中是熟悉的。",
-        "en": "Mark mentions he is the father of Alexander and Rufus, suggesting they were known to Mark's readers."
+        "zh": "紫色是王族的颜色，兵丁借此讥讽。",
+        "en": "Purple was royal; the soldiers used it to mock."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "没药调和的酒",
+      "note": {
+        "zh": "可能有麻醉作用，耶稣不肯喝。",
+        "en": "Possibly a sedative, which Jesus refused."
       }
     },
     {
       "verse": 25,
       "word": "巳初",
       "note": {
-        "zh": "「第三小时」，约上午九点。",
-        "en": "\"The third hour,\" about nine in the morning."
+        "zh": "约上午九点。",
+        "en": "About 9 a.m."
       }
     },
     {
       "verse": 42,
-      "word": "亚利马太的约瑟",
+      "word": "预备日",
       "note": {
-        "zh": "公会的尊贵议员，也在等候神的国，他勇敢地去求耶稣的身体。",
-        "en": "A prominent council member who was also waiting for God's kingdom and boldly asked for the body."
+        "zh": "安息日的前一天，即星期五。",
+        "en": "The day before the Sabbath, Friday."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "十字架上的耶稣被嘲笑「不能救自己」，正因为他不救自己，才救了别人。可以在安静中想一想：这位为你被弃绝的王，你要怎样回应他？",
-    "en": "Jesus on the cross is mocked for not saving himself, and it is precisely because he did not that he saved others. In a quiet moment ask how you will respond to the King who was rejected for you."
+    "zh": "十字架上，耶稣的身份不是在能力中，而是在舍命的爱中显明出来。彼拉多为了讨好人而违背良心，妇女们却在最黑暗的时候没有离开。今天可以想一想：我是否也会为了众人的眼光而放弃对的事？忠心有时就是在别人都离开时，仍然站在那里。",
+    "en": "At the cross Jesus' identity is revealed not in power but in self-giving love. Pilate betrayed his conscience to please the crowd, while the women did not leave in the darkest hour. Consider today: do I abandon what is right because of others' opinions? Faithfulness sometimes means staying when everyone else has left."
   }
 }

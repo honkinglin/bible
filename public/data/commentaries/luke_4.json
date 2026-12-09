@@ -2,118 +2,122 @@
   "bookId": "luke",
   "chapter": 4,
   "generatedBy": {
-    "model": "Gemini 4 Hydrogen",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "路加福音 第 4 章：旷野试探与拿撒勒的宣告",
-    "en": "Luke 4: Wilderness Temptation and Nazareth's Rejection"
+    "zh": "路加福音 第 4 章：旷野受试探与拿撒勒的宣告",
+    "en": "Luke 4: Temptation and the Nazareth Manifesto"
   },
   "subtitle": {
-    "zh": "耶稣胜过旷野试探，在家乡宣告禧年却遭厌弃，随后在迦百农显出救赎权柄。",
-    "en": "Jesus overcomes wilderness temptation, proclaims the year of favor in Nazareth to fierce rejection, and teaches with authority in Capernaum."
+    "zh": "主的灵在我身上，因为他用膏膏我，叫我传福音给贫穷的人",
+    "en": "The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor"
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "受洗之后，耶稣被圣灵引到旷野四十天，在饥饿中连续以申命记的经文胜过魔鬼的三个试探。随后他满有圣灵能力回到加利利，在拿撒勒会堂打开以赛亚书，宣告自己受膏传福音给贫穷人、报告神悦纳人的禧年。乡亲起初称赞，听见他提及神昔日恩待外邦人的先例后却怒不可遏，甚至想将他推下山崖。耶稣直行离去，下到迦百农赶出污鬼、医治西门的岳母和众病人。天亮时百姓想留住他，他却坚定表示必须到别城传神国的福音。",
-    "en": "After his baptism, the Spirit leads Jesus into the wilderness for forty days, where he resists three temptations from the devil by answering with Deuteronomy. Returning to Galilee in the Spirit's power, he reads Isaiah 61 in Nazareth's synagogue and declares it fulfilled in their hearing. Initially impressed, his neighbors turn furious when he recalls how Elijah and Elisha blessed Gentiles, and they try to throw him off a cliff. Passing through them, Jesus goes to Capernaum, casts out an unclean spirit, and heals Simon's mother-in-law and many sick at sunset. When crowds try to keep him, he insists he must preach God's kingdom elsewhere."
+    "zh": "耶稣被圣灵引到旷野受魔鬼试探，都以经文回答（1–13）。耶稣满有圣灵的能力回到加利利，在拿撒勒的会堂里念以赛亚书「主的灵在我身上，因为他用膏膏我，叫我传福音给贫穷的人」，并说「今天这经应验在你们耳中了」（14–21）。众人起初称赞，后来他提到以利亚被差到西顿的寡妇那里、以利沙洁净叙利亚人乃缦，众人就怒气满胸，要把他推下山崖，他却从他们中间直行过去（22–30）。在迦百农，他赶出污鬼（31–37），医好许多病人（38–41），又往别城传道（42–44）。",
+    "en": "Full of the Spirit, Jesus is led into the wilderness forty days and tempted by the devil: turn stone to bread, worship the devil for the kingdoms, leap from the temple; Jesus answers each time from Scripture, and the devil leaves him until an opportune time (1–13). Jesus returns to Galilee in the Spirit's power and in the Nazareth synagogue reads Isaiah: 'The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor', and says, 'Today this Scripture is fulfilled in your hearing' (14–21). At first people speak well of him, but when he mentions Elijah sent to a widow of Sidon and Elisha cleansing Naaman the Syrian, they are furious and try to throw him off a cliff, but he walks through the crowd (22–30). In Capernaum he casts out an unclean spirit with authority (31–37), heals Simon's mother-in-law and many others (38–41), and says he must preach the kingdom in other towns (42–44)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "魔鬼的三次试探到底在试探耶稣什么？为什么耶稣都用申命记回答？",
-        "en": "What is the heart of the devil's three temptations, and why does Jesus answer from Deuteronomy?"
+        "zh": "路加的试探次序为什么与马太不同？",
+        "en": "Why is Luke's order of temptations different from Matthew's?"
       },
       "answer": {
-        "zh": "三个试探直指耶稣「神的儿子」的身份与使命：第一，把石头变食物，诱惑他在饥饿中靠神迹自我满足，而不信靠天父供应；第二，向魔鬼下拜换取万国荣华，诱惑他绕开十字架的苦路直接夺权；第三，从殿顶跳下，诱惑他用惊险表演强迫神来显灵。耶稣三次回绝所引用的经文，恰好都出自申命记（8:3、6:13、6:16）——那是当年以色列人在旷野四十年走失败的路。以色列在试探中跌倒，耶稣却在四十天里全然顺服天父，走出了得胜的路。",
-        "en": "All three tests target Jesus' identity and mission as God's Son: turning stone to bread tempts him to use divine power for self-relief instead of trusting the Father; bowing to the devil for worldly kingdoms offers a crown without the cross; jumping from the temple pinnacle tries to force God into a dramatic rescue. Notably, all three replies come from Deuteronomy (8:3, 6:13, 6:16), recalling Israel's forty years in the wilderness. Where Israel failed those tests, Jesus obeys the Father completely."
+        "zh": "马太的次序是：石头变饼、殿顶跳下、拜魔鬼得万国；路加把殿顶的试探放在最后。许多学者认为路加有意以耶路撒冷圣殿作为高潮，因为路加福音的整个叙事都朝向耶路撒冷，耶稣的受难与复活都在那里发生，路加福音也在圣殿中结束（24:53）。13 节说魔鬼「暂时离开」，暗示这场争战还会在耶稣受难时重新出现（22:3）。",
+        "en": "Matthew's order is bread, temple pinnacle, kingdoms; Luke places the temple last. Many scholars think Luke deliberately makes Jerusalem's temple the climax, since his whole narrative moves toward Jerusalem, where Jesus suffers and rises, and the Gospel ends in the temple (24:53). Verse 13 says the devil left 'until an opportune time', hinting the battle resumes at the passion (22:3)."
       },
       "relatedVerses": [
-        1,
-        2,
-        3,
-        4,
         5,
-        6,
-        7,
-        8,
         9,
-        12
+        13
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "耶稣在拿撒勒会堂读的「神悦纳人的禧年」是什么意思？",
-        "en": "What does Jesus mean by reading about \"the year of the Lord's favor\" in Nazareth?"
+        "zh": "拿撒勒的宣告为什么被视为耶稣事奉的纲领？",
+        "en": "Why is the Nazareth sermon seen as Jesus' ministry manifesto?"
       },
       "answer": {
-        "zh": "耶稣引用的以赛亚书 61:1-2，背景是旧约利未记 25:10 的「禧年」制度：每逢第五十年，欠债得免、卖身作奴的得自由、失去的祖业归还本家。耶稣以此作为自己公开服事的纲领——他来，是要向灵里贫乏与受压制的人宣告真正的释放与医治。值得留意的是，耶稣念到「报告神悦纳人的禧年」就卷起书卷（4:19-20），没有念出以赛亚书 61:2 下半句「和我们神报仇的日子」，表明他这次来首先带来恩典的拯救，审判留待将来。",
-        "en": "Jesus quotes Isaiah 61:1-2, which draws on the Old Testament Year of Jubilee (Leviticus 25:10), when every fiftieth year debts were canceled, enslaved people freed, and ancestral land restored. Jesus adopts this as his mission statement: bringing spiritual and holistic liberation to the poor, captive, blind, and oppressed. Tellingly, he rolls up the scroll right after \"the year of the Lord's favor\" (4:19-20), stopping before Isaiah's next phrase about \"the day of vengeance,\" signaling that his present ministry inaugurates an era of grace."
+        "zh": "耶稣引用以赛亚书 61:1–2 及 58:6：传福音给贫穷的人、报告被掳的得释放、瞎眼的得看见、受压制的得自由、报告神悦纳人的禧年。路加把这件事放在耶稣公开事奉的开头，作为整本书的纲领：接下来耶稣医治病人、接纳罪人、关心穷人和被排斥的人，都是这段宣告的实现。「禧年」呼应利未记 25 章，那时债务被免除、奴仆得自由、土地归还原主。",
+        "en": "Jesus reads Isaiah 61:1–2 with 58:6: good news to the poor, freedom for captives, sight for the blind, release for the oppressed, and the year of the Lord's favour. Luke places this at the start of Jesus' public ministry as the programme for the whole book: his healing of the sick, welcome of sinners and care for the poor and excluded all fulfil it. 'The year of the Lord's favour' echoes the Jubilee of Leviticus 25, when debts were cancelled, slaves freed and land returned."
       },
       "relatedVerses": [
-        16,
-        17,
         18,
         19,
-        20,
         21
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "拿撒勒的乡亲起初还称赞耶稣，为什么几句话之后就想把他推下山崖？",
-        "en": "Why did the people of Nazareth go from admiring Jesus to trying to throw him off a cliff?"
+        "zh": "耶稣为什么在读到「报告神悦纳人的禧年」就停下来？",
+        "en": "Why did Jesus stop reading at 'the year of the Lord's favour'?"
       },
       "answer": {
-        "zh": "起初乡亲听到他的恩言确实佩服，但心里嘀咕「这不是约瑟的儿子吗」（4:22），潜台词是希望这位本地出身的先知先照顾自己人、在拿撒勒行点神迹（4:23）。耶稣却点破他们的排他心态，举出两段刺耳的旧约历史：以利亚在饥荒时被差去救济外邦西顿的撒勒法寡妇（列王纪上 17:9），以利沙时代得医治的不是以色列麻风病人，而是叙利亚军官乃缦（列王纪下 5:14）。神主动恩待外邦人的事实触痛了他们的民族优越感，赞美瞬间变成暴怒（4:28-29）。",
-        "en": "At first his neighbors marveled at his gracious words, yet muttered, \"Isn't this the son of Joseph?\" (4:22), expecting their hometown son to favor them with miracles like those in Capernaum (4:23). Jesus exposes that entitlement by citing two uncomfortable Scriptures: Elijah helped a Sidonian widow rather than Israelites (1 Kings 17:9), and Elisha healed Naaman the Syrian rather than Israelite lepers (2 Kings 5:14). Hearing that God's grace reaches outsiders shattered their pride and turned admiration into murderous rage (4:28-29)."
+        "zh": "以赛亚书 61:2 的下一句是「和我们神报仇的日子」，耶稣在这句之前就合上了书卷。许多解经者认为这是有意的：耶稣第一次来是宣告恩典与释放，审判的日子还要等到将来。这显示耶稣事奉的焦点是恩典。拿撒勒人后来的愤怒，也可能与他们期待弥赛亚向外邦人报仇有关，耶稣却说神的恩典也临到外邦人。",
+        "en": "Isaiah 61:2 continues 'and the day of vengeance of our God'; Jesus closes the scroll before that line. Many interpreters see it as deliberate: his first coming announces grace and release, with judgment awaiting the future. The focus of his ministry is grace. The Nazarenes' later anger may relate to their hope that the Messiah would take vengeance on Gentiles, whereas Jesus says God's grace reaches Gentiles too."
       },
       "relatedVerses": [
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29
+        19,
+        20
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Context"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "耶稣在迦百农赶鬼时，为什么不许污鬼说出他是「神的圣者」「神的儿子」？",
-        "en": "Why does Jesus silence the demons when they call him \"the Holy One of God\" and \"Son of God\"?"
+        "zh": "拿撒勒人为什么从称赞变成要杀耶稣？",
+        "en": "Why did Nazareth go from praise to trying to kill Jesus?"
       },
       "answer": {
-        "zh": "在 4:34 和 4:41，被鬼附的人喊出耶稣的真实身份，耶稣却立刻责备、不许他们作声。原因至少有三方面：首先，耶稣不需要来自邪灵的「背书」来证明自己；其次，在当时的犹太社会里，「基督」常被理解为要带领百姓反抗罗马的政治军事领袖，过早传开容易引起误解和骚动；更重要的是，耶稣希望人们通过他的教导、医治以及最终的十字架与复活，真正认识他是什么样的救主。",
-        "en": "In verses 34 and 41, demons shout out Jesus' true titles, yet he immediately silences them. Several reasons fit the Gospels: Jesus neither wants nor accepts endorsement from evil spirits; in first-century Judea, the title \"Christ\" carried strong political and military expectations that could spark premature uproar; and above all, Jesus wants people to understand his Messiahship through his teaching, compassion, cross, and resurrection—not through demonic spectacle."
+        "zh": "起初众人称赞他口中所出的恩言，又说「这不是约瑟的儿子吗」，带着家乡人的骄傲。耶稣却指出：以利亚时代以色列有许多寡妇，先知只被差到西顿的撒勒法寡妇那里；以利沙时代有许多长大麻风的，只有叙利亚人乃缦得洁净。这两位都是外邦人。拿撒勒人期待耶稣在家乡多行神迹，耶稣却说神的恩典会越过他们的界线。他们的愤怒显示：当神的恩典临到「外人」时，宗教的人可能会感到被冒犯。",
+        "en": "At first they praise his gracious words and say, 'Isn't this Joseph's son?', with hometown pride. But Jesus points out that in Elijah's day there were many widows in Israel, yet the prophet was sent only to a widow in Zarephath of Sidon; in Elisha's day many lepers, yet only Naaman the Syrian was cleansed. Both were Gentiles. Nazareth expected miracles at home, but Jesus says God's grace will cross their boundaries. Their fury shows that religious people may feel offended when God's grace reaches 'outsiders'."
       },
       "relatedVerses": [
-        33,
-        34,
-        35,
-        41
+        22,
+        25,
+        26,
+        27,
+        28
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "耶稣在忙碌中为什么还要离开群众？",
+        "en": "Why did Jesus leave the crowds amid busy ministry?"
+      },
+      "answer": {
+        "zh": "天亮的时候，耶稣到旷野地方去，众人找到他，想留住他。耶稣说：「我也必须在别城传神国的福音，因我奉差原是为此。」耶稣没有被群众的需要或期待所控制，他清楚自己的使命。路加常记载耶稣退到旷野祷告（5:16）。这提醒我们：即使是好的需要，也不一定都由我来满足；在祷告中明白神的呼召，才能分辨轻重缓急，也避免耗竭。",
+        "en": "At daybreak Jesus goes to a solitary place; the crowds find him and try to keep him. He says, 'I must preach the good news of the kingdom to the other towns also, because that is why I was sent.' He is not controlled by the crowd's needs or expectations; he knows his mission. Luke often notes Jesus withdrawing to pray (5:16). Even good needs are not all mine to meet; understanding God's call in prayer helps set priorities and avoid burnout."
+      },
+      "relatedVerses": [
+        42,
+        43
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -121,17 +125,15 @@
     {
       "id": "h1",
       "verses": [
-        4,
-        8,
-        12
+        4
       ],
       "title": {
-        "zh": "以神的话胜过试探",
-        "en": "Overcoming Temptation with Scripture"
+        "zh": "人活着不是单靠食物",
+        "en": "Not by Bread Alone"
       },
       "note": {
-        "zh": "魔鬼甚至也会断章取义地引用圣经（4:10-11），但耶稣始终回到神整全的命令中。面对生存需要、权力诱惑与试探神的心态，他以绝对的信靠与顺服守住了儿子的地位。",
-        "en": "Even the devil quotes Scripture selectively (4:10-11), yet Jesus answers from the whole counsel of God's word. Faced with hunger, shortcuts to power, and spiritual presumption, he holds fast to obedience."
+        "zh": "耶稣以神的话抵挡试探。",
+        "en": "Jesus resists temptation with God's word."
       },
       "badge": {
         "zh": "核心教导",
@@ -141,17 +143,15 @@
     {
       "id": "h2",
       "verses": [
-        18,
-        19,
-        21
+        18
       ],
       "title": {
-        "zh": "拿撒勒会堂的使命宣言",
-        "en": "The Mission Manifesto in Nazareth"
+        "zh": "传福音给贫穷的人",
+        "en": "Good News to the Poor"
       },
       "note": {
-        "zh": "「今天这经应验在你们耳中了」是整卷路加福音的纲领性时刻。救主不是来维持现状，而是带来神国禧年的释放——好消息首先向贫穷、受压、看不见出路的人敞开。",
-        "en": "\"Today this Scripture is fulfilled in your hearing\" serves as the programmatic keynote of Luke's Gospel. The Savior brings Jubilee liberation—good news aimed especially at the poor, captive, blind, and oppressed."
+        "zh": "耶稣事奉的纲领。",
+        "en": "The programme of Jesus' ministry."
       },
       "badge": {
         "zh": "关键转折",
@@ -161,67 +161,84 @@
     {
       "id": "h3",
       "verses": [
-        42,
-        43
+        21
       ],
       "title": {
-        "zh": "不被掌声留住的使命",
-        "en": "Refusing to Be Held Back by Applause"
+        "zh": "今天这经应验了",
+        "en": "Today This Is Fulfilled"
       },
       "note": {
-        "zh": "经过一整天忙碌的医病赶鬼，天亮时耶稣先退到旷野祷告；面对热情挽留的人群，他清醒地回应「我也必须在别城传神国的福音」。他不被人的期待绑架，始终清楚自己受差遣的目标。",
-        "en": "After an exhausting day of healing, Jesus slips out at daybreak to a solitary place. When crowds try to keep him, he stays anchored to his calling: \"I must preach the good news of the kingdom of God to the other towns as well.\""
+        "zh": "神的应许在耶稣身上成就。",
+        "en": "God's promises are fulfilled in Jesus."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        28
+      ],
+      "title": {
+        "zh": "怒气满胸",
+        "en": "Filled with Rage"
+      },
+      "note": {
+        "zh": "恩典越过界线时，有人会被冒犯。",
+        "en": "When grace crosses boundaries, some take offence."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 1,
-      "word": "旷野",
+      "word": "被圣灵充满",
       "note": {
-        "zh": "多指犹太旷野一带干旱多石的无人地带，在圣经中既是熬炼信心的场所，也让人想起以色列人出埃及后在旷野的四十年。",
-        "en": "The barren, rocky Judean wilderness—a place of testing that recalls Israel's forty years after the Exodus."
+        "zh": "路加特别强调圣灵在耶稣事奉中的作用。",
+        "en": "Luke emphasises the Spirit's role in Jesus' ministry."
       }
     },
     {
       "verse": 16,
-      "word": "会堂",
+      "word": "照他平常的规矩",
       "note": {
-        "zh": "犹太人安息日聚会祷告、诵读摩西律法和先知书并讲解经文的地方，主领人常会邀请受过教导的访客站起来读经分享。",
-        "en": "The local Jewish gathering place for Sabbath prayer, Scripture reading, and teaching, where qualified men were invited to read and expound the scroll."
-      }
-    },
-    {
-      "verse": 19,
-      "word": "禧年",
-      "note": {
-        "zh": "照利未记 25:10 的规定，每五十年一次宣告自由与归还产业的圣年，象征神重新恢复公平、安息与盼望。",
-        "en": "The fiftieth-year celebration in Leviticus 25:10 when debts were released and land restored, symbolizing God's renewal of justice and freedom."
+        "zh": "耶稣习惯在安息日到会堂。",
+        "en": "Jesus regularly attended synagogue on the Sabbath."
       }
     },
     {
       "verse": 26,
       "word": "撒勒法",
       "note": {
-        "zh": "位于西顿与推罗之间地中海沿岸的非以色列城镇，当时以利亚曾在那里受一位外邦寡妇供养并救活她儿子（列王纪上 17:9）。",
-        "en": "A coastal Gentile town between Tyre and Sidon where Elijah stayed with a widow during the famine (1 Kings 17:9)."
+        "zh": "西顿境内的外邦城（列王纪上 17 章）。",
+        "en": "A Gentile town in Sidon (1 Kings 17)."
       }
     },
     {
-      "verse": 38,
-      "word": "西门的岳母",
+      "verse": 27,
+      "word": "乃缦",
       "note": {
-        "zh": "指使徒彼得（西门）的岳母，耶稣医好她的高烧后「她立刻起来服事他们」，显出医治的彻底与她甘心款待的心。",
-        "en": "Peter's (Simon's) mother-in-law. Immediately after Jesus rebukes her high fever, she gets up and serves them, showing complete healing."
+        "zh": "叙利亚军长（列王纪下 5 章）。",
+        "en": "A Syrian commander (2 Kings 5)."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "山崖",
+      "note": {
+        "zh": "拿撒勒建在山坡上。",
+        "en": "Nazareth was built on a hillside."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "第 4 章给我们两面镜子：试探来临时，耶稣靠平常熟记并顺服的神的话站稳脚步；服事得到掌声时，他退到安静处，不被挽留和喝彩牵着走。我们每天也会面对走捷径的诱惑或他人的期待，愿我们常常回到神的话语和安静的祷告里，分清什么是真正受托付的方向。",
-    "en": "Luke 4 gives us two quiet anchors: when tempted to take shortcuts, Jesus stands firm on God's word; when crowds applaud and try to hold him back, he withdraws to a solitary place and stays true to his calling. In our own daily pressures and expectations, returning to Scripture and quiet prayer helps us remember who we belong to and where we are sent."
+    "zh": "耶稣的使命是给贫穷的人带来好消息，给被捆绑的带来释放。今天可以想一想：在我身边，谁是贫穷、被压制或被忽略的人？我可以怎样参与耶稣的使命？也要留意：当神的恩典临到我们不喜欢的人身上时，我们是欢喜，还是像拿撒勒人一样被冒犯？",
+    "en": "Jesus' mission is good news for the poor and freedom for the bound. Consider today: who near me is poor, oppressed or overlooked, and how can I join Jesus' mission? Notice too: when God's grace reaches people we dislike, do we rejoice, or take offence like Nazareth?"
   }
 }

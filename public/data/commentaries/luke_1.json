@@ -2,33 +2,33 @@
   "bookId": "luke",
   "chapter": 1,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "路加福音 第 1 章：施洗约翰与耶稣的预告、马利亚尊主颂",
-    "en": "Luke 1: Announcements of John and Jesus, Mary's Magnificat"
+    "zh": "路加福音 第 1 章：施洗约翰与耶稣降生的预告",
+    "en": "Luke 1: The Announcements of John's and Jesus' Births"
   },
   "subtitle": {
-    "zh": "路加说明写作目的，天使向撒迦利亚和马利亚报喜，马利亚唱出尊主颂，约翰出生，撒迦利亚预言。",
-    "en": "Luke states his purpose, Gabriel announces John to Zechariah and Jesus to Mary, Mary sings the Magnificat, John is born, and Zechariah prophesies."
+    "zh": "我心尊主为大",
+    "en": "My soul magnifies the Lord"
   },
-  "readingTime": "11 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "路加说明他详细考察一切，按次序写给提阿非罗（1–4）。天使加百列向年老无子的祭司撒迦利亚显现，说以利沙伯要生约翰，撒迦利亚因不信而哑了（5–25）。加百列又向童女马利亚报信，说她要因圣灵怀孕，生子起名耶稣，他的国没有穷尽；马利亚回答「我是主的使女」（26–38）。马利亚探望以利沙伯，唱出尊主颂（39–56）。约翰出生，撒迦利亚写下「他的名是约翰」，口就开了，被圣灵充满说预言（57–80）。",
-    "en": "Luke explains he investigated everything to write an orderly account for Theophilus (1–4). Gabriel appears to the old, childless priest Zechariah, announcing Elizabeth will bear John; doubting, Zechariah is struck mute (5–25). Gabriel then tells the virgin Mary she will conceive by the Holy Spirit and bear Jesus, whose kingdom will never end; Mary answers, 'I am the Lord's servant' (26–38). Mary visits Elizabeth and sings the Magnificat (39–56). John is born; Zechariah writes 'His name is John', his tongue is freed, and, filled with the Spirit, he prophesies (57–80)."
+    "zh": "路加说明他详细考察了这些事，按次序写给提阿非罗，使他知道所学之道是确实的（1–4）。年老无子的祭司撒迦利亚在圣殿中听天使加百列说他们要生一个儿子，他不信，就成了哑巴（5–25）。加百列又被差到拿撒勒，告诉童女马利亚她要从圣灵怀孕生子，起名耶稣，马利亚说「我是主的使女」（26–38）。马利亚去探望以利沙伯，胎儿在以利沙伯腹里跳动（39–45）。马利亚唱出尊主颂：「我心尊主为大」（46–56）。约翰出生，撒迦利亚的口开了，被圣灵充满说预言（57–79）。孩子渐渐长大，住在旷野（80）。",
+    "en": "Luke explains that he carefully investigated these things and writes an orderly account for Theophilus so he may know the certainty of what he was taught (1–4). The priest Zechariah and his wife Elizabeth are old and childless; the angel Gabriel tells Zechariah in the temple they will have a son named John; Zechariah doubts and is struck mute (5–25). Gabriel is sent to Nazareth to tell the virgin Mary she will conceive by the Holy Spirit and bear a son named Jesus; Mary says, 'I am the Lord's servant' (26–38). Mary visits Elizabeth, and the baby leaps in Elizabeth's womb (39–45). Mary sings the Magnificat: 'My soul magnifies the Lord' (46–56). John is born; Zechariah writes the name, his mouth is opened, and filled with the Spirit he prophesies (57–79). The child grows and lives in the wilderness (80)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "路加为什么要写这卷福音书？",
-        "en": "Why does Luke write this Gospel?"
+        "zh": "路加为什么要写这卷书？提阿非罗是谁？",
+        "en": "Why did Luke write, and who was Theophilus?"
       },
       "answer": {
-        "zh": "路加说已有许多人作过记述，他自己也「从起头都详细考察了」，要按着次序写给提阿非罗，叫他知道所学之道都是确实的（1:1-4）。这说明路加是以历史记载的方式写作，依据最初的目击者和传道人所传下来的见证（1:2）。他强调确据和次序，而不是只讲述宗教观念。提阿非罗可能是一位具体的读者，也可能代表所有寻求确据的人。",
-        "en": "Luke says many have undertaken accounts, and he has carefully investigated everything from the beginning to write an orderly account for Theophilus, that he may know the certainty of what he was taught (1:1-4). Luke writes as a historian, relying on the testimony passed down by the first eyewitnesses and servants of the word (1:2). He stresses certainty and order. Theophilus may be a specific reader or represent every seeker of assurance."
+        "zh": "路加在序言中说，已有好些人写过这些事，他「从起头都详细考察了」，要按次序写出来，使提阿非罗知道所学之道都是确实的。这种序言的写法与当时希腊史家的风格相似。「提阿非罗」意思是「爱神的人」，称呼「大人」显示他可能是有地位的人，也许是赞助这部作品的人；也有人认为这是对所有爱神读者的泛称。路加也写了使徒行传，同样献给提阿非罗。",
+        "en": "In his preface Luke says many have written of these things; having 'carefully investigated everything from the beginning', he writes an orderly account so Theophilus may know the certainty of what he was taught. The preface resembles Greek historians' style. 'Theophilus' means 'lover of God'; 'most excellent' suggests a person of rank, perhaps the work's patron; some take it as a general address to all God-loving readers. Luke also wrote Acts, likewise addressed to Theophilus."
       },
       "relatedVerses": [
         1,
@@ -37,18 +37,38 @@
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Background"
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "撒迦利亚和马利亚都问了问题，为什么只有撒迦利亚受责备？",
-        "en": "Both Zechariah and Mary ask questions; why is only Zechariah rebuked?"
+        "zh": "以利沙伯说神「除掉我在人间的羞耻」，不育是羞耻的吗？",
+        "en": "Elizabeth speaks of God taking away her 'disgrace'. Is infertility shameful?"
       },
       "answer": {
-        "zh": "撒迦利亚问：「我凭着什么可知道这事呢？」（1:18）加百列说他因不信而哑了（1:20）。马利亚问：「我没有出嫁，怎么有这事呢？」（1:34）天使却详细回答，没有责备。经文没有把两者的区别说得很明白，但从上下文看，撒迦利亚是要凭据才相信，而马利亚是在询问事情将如何成就，之后她回答：「情愿照你的话成就在我身上」（1:38）。",
-        "en": "Zechariah asks, \"How can I be sure of this?\" (1:18), and Gabriel says he will be silent because he did not believe (1:20). Mary asks, \"How can this be, since I am a virgin?\" (1:34), and the angel answers without rebuke. The text does not spell out the difference, but in context Zechariah seeks proof before believing, while Mary asks how it will happen and then responds, \"May it happen to me according to your word\" (1:38)."
+        "zh": "在古代社会，没有孩子的妇女常被视为不蒙福，甚至被认为受了惩罚，承受很大的社会压力。但路加在一开始就说明：撒迦利亚和以利沙伯「在神面前都是义人，遵行主的一切诫命礼仪，没有可指摘的」（6 节）。经文明确否定了不育是因为犯罪的看法。今天面对不孕的夫妻，教会和家人不应加以评断或施压；生育与否都不能衡量一个人在神面前的价值。",
+        "en": "In ancient society childless women were often seen as unblessed or even punished, bearing heavy social pressure. But Luke states at the outset that Zechariah and Elizabeth 'were both righteous in the sight of God, walking blamelessly in all the commandments' (v. 6). The text plainly rejects the idea that infertility comes from sin. Churches and families today should not judge or pressure couples facing infertility; having children or not cannot measure anyone's worth before God."
+      },
+      "relatedVerses": [
+        6,
+        7,
+        25
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "撒迦利亚和马利亚都问了问题，为什么一个被惩罚、一个没有？",
+        "en": "Zechariah and Mary both asked questions. Why was only one punished?"
+      },
+      "answer": {
+        "zh": "撒迦利亚问「我凭着什么可知道这事呢」，是在要求证据，天使说他「不信」（20 节）。马利亚问「我没有出嫁，怎么有这事呢」，是在问事情要如何发生，她接受了应许，只是不明白方法。撒迦利亚是年长的祭司，在圣殿中服事，熟悉圣经中亚伯拉罕和撒拉的故事；马利亚是年轻的乡村女子。哑巴也不只是惩罚，更是一个记号，他在这段时间里默默等候应许的成就。",
+        "en": "Zechariah asks 'How can I be sure of this?', demanding proof, and the angel calls it unbelief (v. 20). Mary asks 'How will this be, since I am a virgin?', asking how, not whether; she accepts the promise but does not understand the means. Zechariah was a senior priest serving in the temple, familiar with the story of Abraham and Sarah; Mary was a young village woman. The muteness is not only punishment but a sign; he waits silently for the promise to be fulfilled."
       },
       "relatedVerses": [
         18,
@@ -57,52 +77,50 @@
         38
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "「圣灵要临到你身上，至高者的能力要荫庇你」是什么意思？",
-        "en": "What does \"the Holy Spirit will come upon you, and the power of the Most High will overshadow you\" mean?"
-      },
-      "answer": {
-        "zh": "马利亚问自己是童女怎么会怀孕（1:34），天使回答圣灵要临到她，至高者的能力要「荫庇」她，所以所生的圣者要称为神的儿子（1:35）。这表明耶稣的降生是神的作为，而不是人的作为。基督教传统一般把这理解为童女怀孕，教会历来在信经中也如此承认。「荫庇」让人想起创造和神同在的画面，如创世记 1:2。",
-        "en": "Mary asks how she can conceive as a virgin (1:34), and the angel says the Holy Spirit will come upon her and the power of the Most High will overshadow her, so the holy one will be called the Son of God (1:35). Jesus' conception is God's act, not human. Christian tradition understands this as the virgin conception and affirms it in the creeds. \"Overshadow\" evokes creation and God's presence, as in Genesis 1:2."
-      },
-      "relatedVerses": [
-        34,
-        35,
-        37
-      ],
-      "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "尊主颂在讲什么？",
-        "en": "What is the Magnificat about?"
+        "zh": "马利亚说「我是主的使女」，是被动地服从吗？",
+        "en": "Was Mary's 'I am the Lord's servant' mere passive submission?"
       },
       "answer": {
-        "zh": "马利亚的赞美（1:46-55）与撒母耳记上 2:1-10 哈拿的祷告有相似之处。她先为神对自己这卑微使女的眷顾而欢喜（1:48），然后赞美神的作为：打散狂傲的人，使有权柄的失位，叫卑微的升高，叫饥饿的得饱美食，让富足的空手回去（1:51-53）。最后她说神记念怜悯，应验了对亚伯拉罕和他后裔的应许（1:54-55）。这是一首关于神翻转世界秩序的颂歌。",
-        "en": "Mary's song (1:46-55) resembles Hannah's prayer in 1 Samuel 2:1-10. She first rejoices that God has looked on her humble state (1:48), then praises his deeds: scattering the proud, bringing down rulers, exalting the humble, filling the hungry, and sending the rich away empty (1:51-53). She ends by saying God has remembered his mercy, as promised to Abraham and his descendants (1:54-55). It is a song of God reversing the world's order."
+        "zh": "天使的宣告之后，马利亚提出了问题，然后才说「情愿照你的话成就在我身上」，这是一个有意识的回应。她当时只是订了婚的少女，未婚怀孕可能面对羞辱、被休，甚至生命危险，她的回应需要很大的勇气。接下来的尊主颂显示她不是被动的人：她宣告神「叫有权柄的失位，叫卑贱的升高；叫饥饿的得饱美物，叫富足的空手回去」，这是一首充满盼望与公义的歌。",
+        "en": "After the angel's announcement Mary asks a question and only then says, 'May it be to me according to your word', a deliberate response. As a betrothed young woman, pregnancy before marriage could mean disgrace, divorce, even danger to her life; her answer took great courage. The Magnificat that follows shows she is no passive figure: she proclaims that God 'has brought down rulers from their thrones and lifted up the humble; filled the hungry with good things and sent the rich away empty', a song full of hope and justice."
+      },
+      "relatedVerses": [
+        34,
+        38,
+        52,
+        53
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "尊主颂与旧约有什么关联？",
+        "en": "How does the Magnificat relate to the Old Testament?"
+      },
+      "answer": {
+        "zh": "尊主颂与撒母耳记上 2 章哈拿的祷告非常相似：哈拿也是一位久不生育的妇人，在得子后歌颂神使贫穷的富足、使卑贱的高升。马利亚的歌中充满了诗篇和先知书的用语，最后说神「记念亚伯拉罕和他的后裔」，把耶稣的降生放在神对以色列的应许中。尊主颂表达了路加福音的重要主题：神关心贫穷和卑微的人，颠覆世上的权力秩序。",
+        "en": "The Magnificat closely resembles Hannah's prayer in 1 Samuel 2: Hannah too was long childless and, after bearing a son, praised God who raises the poor and humbles the proud. Mary's song is full of the language of the Psalms and Prophets and ends with God 'remembering Abraham and his descendants', placing Jesus' birth within God's promises to Israel. It sounds a key theme of Luke: God cares for the poor and lowly and overturns the world's order of power."
       },
       "relatedVerses": [
         46,
         48,
-        51,
         52,
-        53,
-        54,
         55
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -113,12 +131,12 @@
         37
       ],
       "title": {
-        "zh": "出于神的话没有一句不带能力",
-        "en": "No Word from God Will Ever Fail"
+        "zh": "没有一句不带能力",
+        "en": "No Word from God Will Fail"
       },
       "note": {
-        "zh": "这句话回应了年老的以利沙伯和童女马利亚两个看似不可能的处境。",
-        "en": "This answers two seemingly impossible situations: aged Elizabeth and the virgin Mary."
+        "zh": "神的话必然成就。",
+        "en": "God's word will surely be fulfilled."
       },
       "badge": {
         "zh": "核心教导",
@@ -131,74 +149,99 @@
         38
       ],
       "title": {
-        "zh": "「我是主的使女」",
-        "en": "\"I Am the Lord's Servant\""
+        "zh": "我是主的使女",
+        "en": "I Am the Lord's Servant"
       },
       "note": {
-        "zh": "马利亚的顺服成为信心回应的榜样。",
-        "en": "Mary's submission becomes a model of faith's response."
-      },
-      "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
-      }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        32,
-        33
-      ],
-      "title": {
-        "zh": "大卫宝座的应许",
-        "en": "The Promise of David's Throne"
-      },
-      "note": {
-        "zh": "天使所说的话回应撒母耳记下 7:12-16 对大卫家的应许：他的国永无穷尽。",
-        "en": "The angel's words echo the promise to David's house in 2 Samuel 7:12-16: his kingdom will never end."
+        "zh": "马利亚勇敢地回应神的呼召。",
+        "en": "Mary courageously answers God's call."
       },
       "badge": {
         "zh": "关键转折",
         "en": "Turning Point"
       }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        52
+      ],
+      "title": {
+        "zh": "叫卑贱的升高",
+        "en": "He Lifts Up the Humble"
+      },
+      "note": {
+        "zh": "神颠覆世上的权力秩序。",
+        "en": "God overturns the world's order of power."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        78
+      ],
+      "title": {
+        "zh": "清晨的日光从高天临到",
+        "en": "The Dawn from on High"
+      },
+      "note": {
+        "zh": "撒迦利亚预言拯救的光要来临。",
+        "en": "Zechariah foretells the coming light of salvation."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 3,
-      "word": "提阿非罗",
+      "verse": 5,
+      "word": "亚比雅班",
       "note": {
-        "zh": "意思是「爱神的人」，路加也在使徒行传 1:1 提到他。",
-        "en": "The name means \"lover of God,\" and Luke also addresses him in Acts 1:1."
+        "zh": "祭司分二十四班轮流在圣殿供职（历代志上 24:10）。",
+        "en": "Priests served in twenty-four rotating divisions (1 Chronicles 24:10)."
       }
     },
     {
-      "verse": 28,
-      "word": "蒙大恩的女子",
+      "verse": 9,
+      "word": "烧香",
       "note": {
-        "zh": "「蒙恩」强调恩典来自神的主动，而不是马利亚自己赚得的。",
-        "en": "\"Highly favored\" stresses that grace comes from God's initiative, not something Mary earned."
+        "zh": "祭司一生可能只有一次机会进圣所烧香。",
+        "en": "A priest might get this privilege only once in a lifetime."
       }
     },
     {
-      "verse": 69,
-      "word": "拯救的角",
+      "verse": 19,
+      "word": "加百列",
       "note": {
-        "zh": "「角」在旧约中象征能力与拯救（诗篇 18:2）。",
-        "en": "A \"horn\" in the Old Testament symbolizes strength and salvation (Psalm 18:2)."
+        "zh": "但以理书 8–9 章也提到的天使。",
+        "en": "The angel also named in Daniel 8–9."
       }
     },
     {
-      "verse": 78,
-      "word": "清晨的日光",
+      "verse": 41,
+      "word": "胎就在腹里跳动",
       "note": {
-        "zh": "指从高天而来的黎明，是对弥赛亚来临的比喻。",
-        "en": "The dawn from on high is an image for the coming of the Messiah."
+        "zh": "约翰在母腹中就对耶稣有反应。",
+        "en": "John responds to Jesus even in the womb."
+      }
+    },
+    {
+      "verse": 63,
+      "word": "写字的板",
+      "note": {
+        "zh": "可能是涂蜡的木板。",
+        "en": "Probably a wax-covered wooden board."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "撒迦利亚要凭据才相信，马利亚在不明白的时候仍说「愿照你的话成就」。可以想想：在你面前似乎不可能的事上，你是在要求更多的证据，还是愿意先顺服神的话？",
-    "en": "Zechariah wanted proof; Mary, without fully understanding, said, \"May it happen according to your word.\" In the situations that seem impossible to you, are you asking for more proof, or willing to trust God's word first?"
+    "zh": "神记念以利沙伯，也拣选了卑微的马利亚，他看重的不是人的地位，而是愿意回应的心。今天如果你在等候中感到失望，或因某件事被人误解，可以记得撒迦利亚和以利沙伯：他们是义人，却也经历了长久的等候。也可以学习马利亚的祷告：「情愿照你的话成就在我身上。」",
+    "en": "God remembered Elizabeth and chose lowly Mary; he values not status but a willing heart. If waiting has left you disappointed today, or you are misunderstood, remember Zechariah and Elizabeth: righteous, yet they waited long. Learn Mary's prayer too: 'May it be to me according to your word.'"
   }
 }

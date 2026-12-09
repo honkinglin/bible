@@ -2,118 +2,120 @@
   "bookId": "luke",
   "chapter": 6,
   "generatedBy": {
-    "model": "Gemini 4 Hydrogen",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "路加福音 第 6 章：安息日的主、十二使徒与平原宝训",
-    "en": "Luke 6: Lord of the Sabbath, the Twelve, and the Sermon on the Plain"
+    "zh": "路加福音 第 6 章：平原宝训：福与祸、爱仇敌",
+    "en": "Luke 6: The Sermon on the Plain: Blessings, Woes and Loving Enemies"
   },
   "subtitle": {
-    "zh": "耶稣宣告自己是安息日的主，拣选十二使徒，并在平地讲论爱仇敌与真福。",
-    "en": "Jesus declares himself Lord of the Sabbath, chooses twelve apostles, and teaches on blessings, loving enemies, and building on rock."
+    "zh": "你们要慈悲，像你们的父慈悲一样",
+    "en": "Be merciful, just as your Father is merciful"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "路加福音第 6 章以两场安息日冲突开场：门徒掐麦穗搓着吃，耶稣又在会堂医好右手枯干的人。面对文士和法利赛人的指责，耶稣引用大卫吃陈设饼的先例，宣告「人子是安息日的主」，点明安息日原是为行善与救命设立的。随后他上山整夜祷告，天亮时从门徒中拣选十二位使徒，下到平地上向大批百姓发表「平原宝训」：用四福四祸翻转世人的价值观，教导门徒爱仇敌、不论断、先去掉自己眼中的梁木，并把生命的根基深深立在听道又行道的磐石上。",
-    "en": "Luke 6 opens with two Sabbath controversies: Jesus' disciples plucking grain and Jesus healing a man with a withered hand. Answering critics, Jesus cites David eating consecrated bread and declares the Son of Man is Lord of the Sabbath—designed for doing good and saving life. After spending a night in prayer on a mountain, he chooses twelve apostles, comes down to a level place, and delivers the Sermon on the Plain: four blessings and four woes, loving enemies, refraining from judgment, removing the log from one's own eye, and building one's house on the rock."
+    "zh": "门徒在安息日掐麦穗，耶稣说人子是安息日的主（1–5）。另一个安息日，他医好一个右手枯干的人（6–11）。他上山整夜祷告，天亮后从门徒中挑选十二个人，称他们为使徒（12–16）。在平地上，他宣告贫穷的、饥饿的、哀哭的人有福了，富足的、饱足的人有祸了（17–26）。要爱仇敌，借给人不指望偿还，要慈悲像天父一样（27–36）。不要论断人，你们用什么量器量给人，也必用什么量器量给你们，先去掉自己眼中的梁木（37–42）。树凭果子认出来（43–45）。听了又行的人像盖房子在磐石上（46–49）。",
+    "en": "When the disciples pick grain on the Sabbath, Jesus says the Son of Man is Lord of the Sabbath (1–5). On another Sabbath he heals a man's withered right hand (6–11). He prays all night on a mountain and at daybreak chooses twelve from his disciples, naming them apostles (12–16). On a level place he declares blessed the poor, the hungry, those who weep and those hated for the Son of Man's sake, and pronounces woe on the rich, the well-fed, those who laugh now and those all speak well of (17–26). Love your enemies, do good to those who hate you; if someone strikes your cheek, offer the other; lend expecting nothing back; be merciful as your Father is (27–36). Do not judge; the measure you use will be measured to you; first take the plank out of your own eye (37–42). A tree is known by its fruit (43–45). Whoever hears and obeys is like a house built on rock (46–49)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "门徒掐麦穗和耶稣治病，为什么惹怒法利赛人？「人子是安息日的主」是什么意思？",
-        "en": "Why did plucking grain and healing on the Sabbath anger the Pharisees, and what does \"Lord of the Sabbath\" mean?"
+        "zh": "路加的「平原宝训」和马太的「登山宝训」是同一篇吗？",
+        "en": "Are Luke's Sermon on the Plain and Matthew's Sermon on the Mount the same?"
       },
       "answer": {
-        "zh": "摩西律法原本允许路过麦田的人用手摘穗解饥，但文士和法利赛人把「掐」和「搓」细化为收割与打谷，视作安息日禁做的工作（6:1-2）；至于非危及生命的慢性手疾，他们也认为不该在安息日医治（6:7）。耶稣引用撒母耳记上 21:6 大卫饥饿时吃祭司陈设饼（利未记 24:9）的例子，说明人的真实需要与怜悯高于机械的条文，进而宣告「人子是安息日的主」（6:5）。安息日是神为人的益处设立的安歇之日，而不是用来捆绑人的枷锁。",
-        "en": "Moses' law allowed travelers to pick grain by hand, yet Pharisaic traditions classified plucking and rubbing heads of grain as harvesting and threshing on the Sabbath (6:1-2), and viewed non-emergency healing as forbidden work (6:7). Jesus points to David eating consecrated bread reserved for priests in an emergency (1 Samuel 21:6; Leviticus 24:9) to show that human need and mercy take priority over rigid rules, then declares, \"The Son of Man is Lord of the Sabbath\" (6:5). The Sabbath was meant to save and restore life, not burden it."
+        "zh": "两者有许多相同的内容：福的宣告、爱仇敌、不要论断、树与果子、两种根基。但路加的较短（约 30 节，马太约 107 节），地点是「一块平地」。学者的看法有：两者是同一次讲道的不同记录；或耶稣在不同场合重复类似的教导（巡回教师常这样做）。路加的特色是福与祸对照，以及更直接地谈到贫穷与富足。",
+        "en": "They share much: the blessings, loving enemies, not judging, tree and fruit, two foundations. But Luke's is shorter (about 30 verses to Matthew's 107) and set on 'a level place'. Scholars suggest they record the same sermon differently, or that Jesus repeated similar teaching on various occasions, as itinerant teachers did. Luke's distinctives are the paired blessings and woes and more direct talk of poverty and wealth."
       },
       "relatedVerses": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        9,
-        10,
-        11
+        17,
+        20
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "十二使徒里既有替罗马收税的马太，又有反抗罗马的「奋锐党的西门」，甚至还有犹大？",
-        "en": "Why did Jesus choose such opposites as Matthew the tax collector, Simon the Zealot, and even Judas Iscariot?"
+        "zh": "路加说「你们贫穷的人有福了」，没有「虚心」，这是说贫穷本身是好的吗？",
+        "en": "Luke says 'blessed are you who are poor' without 'in spirit'. Is poverty itself good?"
       },
       "answer": {
-        "zh": "耶稣先整夜祷告，天亮才郑重选出十二位「使徒」（意为「奉差遣的人」，对应以色列十二支派），把原本彼此对立的人放进同一个团队里：马太曾替罗马政权收税，奋锐党的西门则可能曾属主张武力反抗罗马的激进派（6:15）。福音的群体不是靠背景相同凑在一起，而是因着共同跟从主而彼此接纳。至于名单最后的「卖主的加略人犹大」（6:16），提醒读者即使整夜祷告拣选，恩典的呼召仍然面对人自由的回应与背叛的可能。",
-        "en": "After a night of prayer, Jesus appoints twelve \"apostles\" (\"sent ones\"), echoing Israel's twelve tribes. The group holds striking opposites together: Matthew collected taxes for Rome, while Simon the Zealot came from a movement known for fierce resistance against Roman rule (6:15). Following Jesus—not shared politics or background—unites them. Naming \"Judas Iscariot, who became a traitor\" (6:16) shows from the start that even those invited into Jesus' closest circle face real moral responsibility."
+        "zh": "路加的说法比马太更直接，紧接着又说「你们富足的人有祸了」。这不是说贫穷本身是美德，或神要人一直贫穷，而是宣告神站在贫穷、受压迫的人这一边，他们在神的国里将得到安慰和满足；而那些在今生享尽安逸、对别人的苦难无动于衷的人要受警告。路加福音一贯关心穷人（1:53、4:18），这段话不能被用来为贫穷或社会不公辩护，反而呼召门徒关心有需要的人。",
+        "en": "Luke's wording is more direct than Matthew's and is followed by 'woe to you who are rich'. It does not make poverty a virtue or mean God wants people to stay poor; it declares that God sides with the poor and oppressed, who will be comforted and satisfied in his kingdom, while those comfortable now and indifferent to others' suffering are warned. Luke consistently cares for the poor (1:53; 4:18); this passage cannot justify poverty or social injustice but calls disciples to care for those in need."
       },
       "relatedVerses": [
-        12,
-        13,
-        14,
-        15,
-        16
+        20,
+        21,
+        24,
+        25
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Context"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "路加说「你们贫穷的人有福了……富足的人有祸了」，是说穷就一定得救、有钱就犯罪吗？",
-        "en": "Does \"Blessed are you who are poor\" and \"Woe to you who are rich\" mean poverty saves and wealth condemns?"
+        "zh": "「有人打你这边的脸，连那边的脸也由他打」是要人忍受虐待吗？",
+        "en": "Does 'offer the other cheek' mean enduring abuse?"
       },
       "answer": {
-        "zh": "对比马太福音 5:3 的「虚心的人有福了」，路加直接讲「贫穷的人」「饥饿的人」「哀哭的人」，并对称写出「富足的人」「饱足的人」「喜笑的人」有祸了（6:20-26）。请注意第 20 节开头写「耶稣举目看着门徒说」，这里讲的并非抽象的经济口号，而是对着那些为跟从他而经历匮乏、甚至遭人排斥的门徒说话（6:22）。有祸的也不是金钱本身，而是「受过你们的安慰」（6:24）——以为靠今生的富足与好名声就已足够，不再需要神的国。",
-        "en": "Unlike Matthew 5:3 (\"poor in spirit\"), Luke records \"poor,\" \"hungry,\" and \"weep,\" paired with four woes on the \"rich,\" \"well fed,\" and those who \"laugh\" (6:20-26). Verse 20 notes that Jesus \"looked up at His disciples\"—he is comforting followers who face real hardship and rejection for his sake (6:22). Conversely, the woe targets not money by itself, but those who \"have already received your comfort\" (6:24)—relying on present wealth and applause so much that they feel no need for God's kingdom."
+        "zh": "耶稣教导门徒不以报复回应侮辱和敌意，以爱和善行打破以恶报恶的循环。这是对个人报复的拒绝，不是要人无限度地承受暴力或虐待，也不是禁止寻求保护和公义。耶稣自己被打时也质问打他的人（约翰福音 18:23），保罗也曾诉诸罗马公民的权利（使徒行传 22:25）。如果你正遭受家庭暴力或其他形式的虐待，离开、求助、报警都与这段教导不冲突；请尽快联系可信任的人或专业机构。",
+        "en": "Jesus teaches disciples not to answer insult and hostility with revenge, breaking the cycle of evil for evil through love and good deeds. It rejects personal retaliation; it does not require endless endurance of violence or abuse, nor forbid seeking protection and justice. Jesus himself challenged the man who struck him (John 18:23), and Paul appealed to his rights as a Roman citizen (Acts 22:25). If you are suffering domestic violence or other abuse, leaving, seeking help and calling the police do not conflict with this teaching; please contact someone you trust or a professional agency promptly."
       },
       "relatedVerses": [
-        20,
-        21,
-        22,
-        24,
-        25,
-        26
+        27,
+        28,
+        29
       ],
       "tag": {
-        "zh": "常见误解",
-        "en": "Common Misconception"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「爱仇敌」「打左脸由他打」「不要论断人」，在现实里难道要我们放弃一切原则吗？",
-        "en": "Do \"love your enemies,\" \"turn the other cheek,\" and \"do not judge\" mean abandoning all boundaries?"
+        "zh": "「借给人不指望偿还」是要人任由别人在金钱上利用吗？",
+        "en": "Does 'lend expecting nothing back' mean letting others exploit us financially?"
       },
       "answer": {
-        "zh": "耶稣这里用夸张生动的画面，挑战「以眼还眼、只爱自己人」的报复循环（6:27-35）。「打脸」在古代文化中首先指公开羞辱，不以辱骂或报复回敬，是主动打破怨恨的链条；而「借给人不指望偿还」则针对帮助急难中的邻舍。同样，「不要论断人」（6:37）并不是叫人丧失分辨是非的能力——后面第 43-44 节耶稣还要门徒「看果子认树」——而是禁止自以为义、带着优越感去定别人的罪，要人记住自己也是蒙天父慈悲赦免的人（6:36）。",
-        "en": "Jesus uses vivid, memorable hyperbole to break the cycle of retaliation and tit-for-tat love (6:27-35). In first-century culture, a slap on the cheek was primarily an insult; refusing to strike back interrupts vengeance rather than demanding passivity in every situation. Likewise, \"Do not judge\" (6:37) does not forbid moral discernment—just verses later Jesus tells us to recognize trees by their fruit (6:43-44). It forbids a harsh, self-righteous spirit that condemns others while forgetting how mercifully the Father has treated us (6:36)."
+        "zh": "在当时，借贷常带着期待回报的人情网络，人们借给能偿还的人，以换取将来的好处。耶稣的教导是：慷慨不应建立在计算回报上，要像天父一样，「恩待那忘恩的和作恶的」。这表达的是一种不求回报的慷慨精神，而不是要人放弃所有理财的智慧，或让别人反复在金钱上操控和剥削自己。在爱心中设立合理的界线，与这段教导并不冲突。",
+        "en": "Lending then often worked within networks of expected return: people lent to those who could repay, to gain future favours. Jesus teaches that generosity should not rest on calculating returns but imitate the Father, who 'is kind to the ungrateful and wicked'. It expresses a spirit of generosity that seeks no return, not an abandonment of financial wisdom or permission for others to repeatedly manipulate and exploit us. Setting reasonable boundaries in love does not conflict with this teaching."
       },
       "relatedVerses": [
-        27,
-        29,
-        31,
-        35,
-        36,
-        37,
-        43,
-        44
+        34,
+        35
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "路加的「要慈悲」和马太的「要完全」有什么关系？",
+        "en": "How does Luke's 'be merciful' relate to Matthew's 'be perfect'?"
+      },
+      "answer": {
+        "zh": "马太福音 5:48 说「你们要完全，像你们的天父完全一样」，路加在相同的位置说「你们要慈悲，像你们的父慈悲一样」。两者可以互相解释：天父的「完全」，具体表现在他对善人和恶人都施恩的慈悲上。路加的版本让人更清楚地看见：门徒要效法的不是一种抽象的道德完美，而是神对人的怜悯和慷慨。",
+        "en": "Matthew 5:48 says 'Be perfect, as your heavenly Father is perfect'; Luke, at the same point, says 'Be merciful, just as your Father is merciful'. They interpret each other: the Father's perfection shows concretely in his mercy to good and evil alike. Luke's version makes clearer that disciples imitate not an abstract moral perfection but God's compassion and generosity toward people."
+      },
+      "relatedVerses": [
+        35,
+        36
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -121,16 +123,15 @@
     {
       "id": "h1",
       "verses": [
-        5,
-        9
+        12
       ],
       "title": {
-        "zh": "安息日是为救命与行善设立的",
-        "en": "The Sabbath Is for Doing Good and Saving Life"
+        "zh": "整夜祷告神",
+        "en": "Prayed All Night"
       },
       "note": {
-        "zh": "耶稣把争论从「哪些琐碎动作算违法」拉回神设立安息日的初心：不是让人在规条里受苦，而是让人在神的恩典里得医治、得恢复。",
-        "en": "Jesus shifts the debate from technical rule-keeping back to God's original purpose for the Sabbath: healing, mercy, and restoring human life."
+        "zh": "拣选门徒前，耶稣先祷告。",
+        "en": "Jesus prays before choosing his disciples."
       },
       "badge": {
         "zh": "核心教导",
@@ -140,115 +141,102 @@
     {
       "id": "h2",
       "verses": [
-        27,
-        35,
-        36
+        20
       ],
       "title": {
-        "zh": "爱仇敌，效法天父的慈悲",
-        "en": "Love Your Enemies, Mirroring the Father's Mercy"
+        "zh": "贫穷的人有福了",
+        "en": "Blessed Are the Poor"
       },
       "note": {
-        "zh": "「爱那爱你们的人」连不信的人也会做；基督徒伦理的动力不在算计回报，而在于天父本就「恩待那忘恩的和作恶的」，门徒被呼召活出像天父一样的慈悲。",
-        "en": "Even sinners love those who love them. Jesus grounds enemy-love not in calculation, but in the Father's character—who is kind to the ungrateful and wicked."
+        "zh": "神站在贫穷人的一边。",
+        "en": "God is on the side of the poor."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h3",
       "verses": [
-        37,
-        38
+        24
       ],
       "title": {
-        "zh": "不论断、肯饶恕、乐意施与",
-        "en": "Forgive and Give with a Generous Measure"
+        "zh": "富足的人有祸了",
+        "en": "Woe to the Rich"
       },
       "note": {
-        "zh": "「用什么量器量给人，也必用什么量器量给你们」既是一句提醒，也是一个温暖的应许：当我们放下苛刻的尺子、学习饶恕和慷慨时，神自己的丰盛会超乎所求地倒进我们怀里。",
-        "en": "\"With the measure you use, it will be measured back to you\" is both warning and promise: as we trade harshness for forgiveness and generosity, God pours out grace beyond measure."
+        "zh": "对安逸与冷漠的警告。",
+        "en": "A warning against comfort and indifference."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h4",
       "verses": [
-        46,
-        47,
-        48
+        36
       ],
       "title": {
-        "zh": "听见就去行：把根基立在磐石上",
-        "en": "Hearing and Doing: Building on the Rock"
+        "zh": "要慈悲",
+        "en": "Be Merciful"
       },
       "note": {
-        "zh": "整篇讲论以盖房子的比喻收尾。两座房子平时看起来差别不大，直到「发大水」才显出根基深浅。决定稳固的不是口头称呼「主啊，主啊」，而是听见主的话并真实去行。",
-        "en": "The sermon closes with two houses that look similar until the flood hits. What endures is not calling \"Lord, Lord,\" but digging deep and putting Jesus' words into practice."
+        "zh": "效法天父的怜悯。",
+        "en": "Imitate the Father's mercy."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 1,
-      "word": "安息日",
+      "word": "用手搓着吃",
       "note": {
-        "zh": "犹太人每周第七天（周五日落到周六日落）停止日常劳作、专心敬拜与休息的圣日，记念神的创造与拯救。",
-        "en": "The seventh day of the Jewish week (Friday sunset to Saturday sunset), set apart for rest, worship, and remembering God's creation and deliverance."
+        "zh": "法利赛人视搓麦为安息日禁止的工作。",
+        "en": "Pharisees counted rubbing grain as forbidden Sabbath work."
       }
     },
     {
-      "verse": 4,
-      "word": "陈设饼",
+      "verse": 6,
+      "word": "右手",
       "note": {
-        "zh": "摆放在圣所金桌上的十二个饼，象征以色列十二支派常在神面前；每周更换时，撤下来的饼照律法只归祭司食用（利未记 24:9）。",
-        "en": "Twelve loaves placed before God in the sanctuary, replaced weekly and normally eaten only by priests (Leviticus 24:9)."
+        "zh": "只有路加说是右手，即惯用的手，影响生计。",
+        "en": "Only Luke says the right hand, the working hand, affecting livelihood."
       }
     },
     {
-      "verse": 13,
-      "word": "使徒",
+      "verse": 17,
+      "word": "一块平地",
       "note": {
-        "zh": "希腊文 apostolos 原意为「奉差遣的使者」。门徒是跟随学习的人，而十二使徒则被耶稣特别拣选，代表他出去宣讲并作见证。",
-        "en": "From the Greek apostolos, meaning \"sent one\" or messenger—twelve disciples specifically commissioned to represent Jesus."
-      }
-    },
-    {
-      "verse": 15,
-      "word": "奋锐党",
-      "note": {
-        "zh": "通常指热心维护犹太律法、并反对罗马帝国统治的激进爱国派人士，这使西门与曾替罗马收税的马太同列显得格外引人注目。",
-        "en": "A movement fiercely devoted to Jewish law and opposed to Roman rule, making Simon's pairing with tax-collector Matthew especially striking."
+        "zh": "马太福音称为「山上」。",
+        "en": "Matthew says 'on a mountain'."
       }
     },
     {
       "verse": 38,
-      "word": "十足的升斗",
+      "word": "连摇带按",
       "note": {
-        "zh": "当时买粮食会把谷物倒进斗里，摇晃、按实再堆到满溢出来，最后倒进外袍折起的「怀里」（衣兜），形容毫不吝啬的丰盛。",
-        "en": "A market scene where grain is shaken down, pressed, and heaped to overflowing before being poured into the fold of a buyer's cloak—picturing lavish generosity."
+        "zh": "量谷物时压实摇匀，倒在衣襟里。",
+        "en": "Grain pressed and shaken down, poured into one's lap."
       }
     },
     {
-      "verse": 41,
-      "word": "梁木",
+      "verse": 48,
+      "word": "深深地挖地",
       "note": {
-        "zh": "支撑屋顶的大木梁，与眼里微小的一点木屑（「刺」）形成幽默而尖锐的对比，讽刺人严于律人、宽于律己的盲点。",
-        "en": "A heavy wooden roof beam contrasted humorously with a tiny speck of sawdust, exposing how easily we spot others' flaws while missing our own."
+        "zh": "把根基立在磐石上，需要花工夫。",
+        "en": "Building on rock takes effort."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "路加福音第 6 章的每一段几乎都在问同一个问题：我们的信仰是停在「外表的规条与口头的称呼」，还是落在「心里真实的慈悲与行动」？今天在面对冒犯我们的人、或忍不住想挑剔别人的「小刺」时，不妨先停下来看看自己眼中的「梁木」，试着用天父对待我们的宽容去待人。",
-    "en": "Every section of Luke 6 asks a similar question: is our faith merely outward rules and polite words, or concrete mercy in action? When someone irritates us or we feel tempted to point out a speck in someone else's eye, pausing to check our own plank—and choosing the Father's mercy—builds a life that stands firm in any storm."
+    "zh": "耶稣宣告神站在贫穷和哀哭的人这一边，也警告安逸冷漠的人。他要门徒效法天父的慈悲，善待恨他们的人，同时这不是要人留在危险中。今天可以想一想：我身边有谁需要我的慷慨？我在哪件事上需要放下论断、先去掉自己眼中的梁木？",
+    "en": "Jesus declares God on the side of the poor and grieving and warns the comfortable and indifferent. He calls disciples to imitate the Father's mercy and do good to those who hate them, without staying in danger. Consider today: who near me needs my generosity? Where must I drop judgment and first remove the plank from my own eye?"
   }
 }

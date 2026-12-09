@@ -2,58 +2,112 @@
   "bookId": "luke",
   "chapter": 5,
   "generatedBy": {
-    "model": "Gemini 4 Hydrogen",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "路加福音 第 5 章：呼召门徒、医治与新酒新皮袋",
-    "en": "Luke 5: Calling Disciples, Healing, and New Wineskins"
+    "zh": "路加福音 第 5 章：呼召门徒与接纳罪人",
+    "en": "Luke 5: Calling Disciples and Welcoming Sinners"
   },
   "subtitle": {
-    "zh": "耶稣借打鱼神迹呼召渔夫，医治麻风病人与瘫子，并召税吏利未阐明新皮袋。",
-    "en": "Jesus calls fishermen through a miraculous catch, heals a leper and a paralytic, and explains new wineskins at Levi's banquet."
+    "zh": "从今以后，你要得人了",
+    "en": "From now on you will catch men"
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "本章记录耶稣开始正式呼召门徒，并与当时的宗教传统产生正面碰撞。在革尼撒勒湖边，整夜打鱼无获的西门彼得依从耶稣的话下网，竟捕到险些沉船的鱼群，彼得与雅各、约翰随即撇下一切跟从他。接着耶稣伸手触摸并洁净麻风病人，又医治从屋顶缒下来的瘫子，以行动证明人子在地上有赦罪的权柄。随后他呼召税吏利未并赴宴，回应法利赛人对「与罪人同席」和「不禁食」的质疑，用新郎与新酒新皮袋的比喻阐明神国的新气象。",
-    "en": "Luke 5 captures Jesus calling his first disciples and colliding with religious conventions. By the Lake of Gennesaret, Simon Peter obeys Jesus' word after a fruitless night and hauls in a boat-sinking catch, prompting Peter, James, and John to leave everything and follow him. Jesus then touches and cleanses a man with leprosy, and heals a paralytic lowered through a roof to prove the Son of Man has authority to forgive sins. Next he calls Levi the tax collector and dines with outcasts, answering critics with images of the bridegroom and new wine in new wineskins."
+    "zh": "耶稣叫西门把船开到水深之处下网，西门整夜没有打着什么，依从他的话下网，就圈住许多鱼（1–7）。西门俯伏说「主啊，离开我，我是个罪人」，耶稣说「不要怕，从今以后你要得人了」，他们就撇下所有的跟从了耶稣（8–11）。耶稣摸长大麻风的人，使他洁净，又常退到旷野祷告（12–16）。有人从房顶缒下瘫子，耶稣赦免他的罪，又叫他起来行走（17–26）。他呼召税吏利未，在利未家与税吏和罪人一同吃饭，说「我来本不是召义人悔改，乃是召罪人悔改」（27–32）。耶稣以新郎、新布、新酒回答禁食的问题（33–39）。",
+    "en": "By the lake of Gennesaret Jesus teaches from Simon's boat, then tells Simon to put out into deep water and let down the nets; Simon says they worked all night and caught nothing, but at his word he does, and the catch is so great the nets begin to tear (1–7). Simon falls at his knees: 'Go away from me, Lord; I am a sinful man.' Jesus says, 'Do not be afraid; from now on you will catch men', and they leave everything and follow him (8–11). Jesus touches a man covered with leprosy and he is cleansed; Jesus often withdraws to pray (12–16). A paralysed man is lowered through the roof; Jesus forgives his sins and makes him walk (17–26). He calls Levi the tax collector and eats with tax collectors and sinners at his house: 'I have not come to call the righteous but sinners to repentance' (27–32). Asked about fasting, Jesus speaks of the bridegroom, new cloth and new wine, adding that no one who drinks old wine wants the new (33–39)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "彼得看见满满两船鱼，为什么没有高兴地欢呼，反而说「离开我，我是个罪人」？",
-        "en": "Why did Peter fall down and say \"Go away from me, Lord, for I am a sinful man\" instead of just celebrating the catch?"
+        "zh": "彼得为什么说「主啊，离开我，我是个罪人」？",
+        "en": "Why did Peter say 'Go away from me, Lord; I am a sinful man'?"
       },
       "answer": {
-        "zh": "彼得是经验丰富的渔夫，深知白天在深水区撒网通常打不到鱼，但出于对夫子的敬重，他还是说「依从你的话，我就下网」（5:5）。结果一网装满两只船，甚至险些沉没。在这样超乎寻常的大能面前，彼得瞬间意识到眼前这位老师不只是普通拉比，而有神圣的权柄。人在真正圣洁的神面前，第一反应往往不是得意，而是看见自己的有限与污秽。耶稣没有被他的不配劝退，反而温柔地说「不要怕！从今以后，你要得人了」（5:10）。",
-        "en": "As an experienced fisherman, Peter knew deep water in daylight was the wrong time and place for nets, yet he obeyed out of respect: \"because You say so, I will let down the nets\" (5:5). When two boats nearly sank from the catch, Peter realized he was standing before far more than a skilled rabbi. Encountering divine holiness naturally exposes human frailty and sin. Yet Jesus does not pull away; instead he reassures Peter, \"Do not be afraid. From now on you will catch men\" (5:10)."
+        "zh": "彼得是有经验的渔夫，知道白天在深水处很难打到鱼，而他们整夜都没有收获。当网圈住满满的鱼，他意识到眼前的这位不只是一位教师。他的反应类似以赛亚在异象中看见神时说「祸哉，我灭亡了」（以赛亚书 6:5）：在神的圣洁面前，人看见自己的不配。耶稣的回答是「不要怕」，他没有离开彼得，反而呼召他。认识自己的罪不是为了让人陷在羞愧中，而是为了领受恩典与新的使命。",
+        "en": "Peter was an experienced fisherman who knew daytime fishing in deep water was unlikely to succeed, and they had caught nothing all night. When the nets fill, he realises this is more than a teacher. His response resembles Isaiah's 'Woe to me, I am ruined' in his vision of God (Isaiah 6:5): before God's holiness a person sees his unworthiness. Jesus answers 'Do not be afraid'; he does not leave Peter but calls him. Recognising sin is not meant to trap us in shame but to receive grace and a new mission."
       },
       "relatedVerses": [
-        4,
         5,
-        6,
-        7,
         8,
-        9,
-        10,
-        11
+        10
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "耶稣医治麻风病人时，为什么故意「伸手摸他」，又吩咐他去给祭司察看？",
-        "en": "Why did Jesus touch the man with leprosy and then tell him to show himself to the priest?"
+        "zh": "路加为什么常提到耶稣「退到旷野去祷告」？",
+        "en": "Why does Luke often mention Jesus 'withdrawing to pray'?"
       },
       "answer": {
-        "zh": "按利未记 13:45-46 的律法，患有严重皮肤病（和合本译作「大麻风」）的人在礼仪上是不洁的，必须独居营外，健康人触摸他也会连带染上不洁。但耶稣并没有远远开口了事，而是主动「伸手摸他」（5:13）——圣洁没有被不洁污染，反而是洁净临到了长期被隔绝的人。医治之后，耶稣照利未记 14:2-4 叫他去让祭司查验并献礼，一方面说明他尊重摩西律法，另一方面也让祭司正式确认这人已康复，得以重返社区生活。",
-        "en": "Under Leviticus 13:45-46, severe skin disease rendered a person ceremonially unclean and isolated outside the community, and touching them made others unclean too. Yet Jesus reaches out and touches the man (5:13)—his holiness is not defiled; instead, healing and restoration flow to an outcast. Afterward, sending him to the priest according to Leviticus 14:2-4 shows respect for Moses' law and secures the official clearance the man needed to rejoin family and society."
+        "zh": "16 节说耶稣「却退到旷野去祷告」，原文的时态表示这是他经常的习惯。正当他的名声传开、许多人聚集来听道求医治的时候，他选择离开人群与父独处。路加福音中耶稣在许多关键时刻祷告：受洗时、拣选门徒前、变像时、客西马尼。这提醒我们：越是忙碌和受欢迎，越需要回到神面前；事奉的力量来自与神的关系。",
+        "en": "Verse 16 says Jesus 'often withdrew to lonely places and prayed', the Greek tense indicating a habit. Just as his fame spreads and crowds gather for teaching and healing, he leaves them to be alone with the Father. In Luke Jesus prays at many key moments: his baptism, before choosing the disciples, the transfiguration, Gethsemane. The busier and more popular we are, the more we need to return to God; the strength for service comes from relationship with him."
+      },
+      "relatedVerses": [
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「召罪人悔改」与马可的「召罪人」有什么不同？",
+        "en": "How does 'call sinners to repentance' differ from Mark's 'call sinners'?"
+      },
+      "answer": {
+        "zh": "马可福音 2:17 只说「乃是召罪人」，路加加上了「悔改」二字。这显示路加特别强调：耶稣接纳罪人，同时也邀请他们转变。耶稣与税吏和罪人同席，不是认同罪，而是以接纳的方式带来改变，利未撇下一切跟从耶稣就是例子。对自以为义的人，耶稣说「无病的人用不着医生」，暗示他们其实也需要医治，只是没有意识到。",
+        "en": "Mark 2:17 says simply 'to call sinners'; Luke adds 'to repentance'. Luke stresses that Jesus welcomes sinners and also invites them to change. Eating with tax collectors and sinners is not endorsing sin but bringing change through acceptance; Levi leaving everything to follow Jesus is an example. To the self-righteous Jesus says 'the healthy don't need a doctor', implying they too need healing without realising it."
+      },
+      "relatedVerses": [
+        28,
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「没有人喝了陈酒又想喝新的」是什么意思？",
+        "en": "What does 'no one after drinking old wine wants the new' mean?"
+      },
+      "answer": {
+        "zh": "这句话只有路加记载，接在新酒装新皮袋的比喻之后。一般认为这是耶稣带着一点讽刺的观察：习惯了旧的宗教方式的人，往往不愿意接受新的，并会说「陈的好」。这解释了为什么法利赛人和文士抗拒耶稣带来的新事。这句话不是在说旧的比新的好，而是描述人对改变的自然抗拒。",
+        "en": "Only Luke records this, after the parable of new wine in new wineskins. It is generally taken as a wry observation by Jesus: people used to the old religious ways often refuse the new and say 'the old is better'. It explains why Pharisees and scribes resisted what Jesus brought. It does not claim the old is better than the new but describes the natural human resistance to change."
+      },
+      "relatedVerses": [
+        37,
+        38,
+        39
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "耶稣摸长大麻风的人，又叫他去给祭司察看，有什么意义？",
+        "en": "Why did Jesus touch the leper and then send him to the priest?"
+      },
+      "answer": {
+        "zh": "路加说这人「满身长了大麻风」，病情很重。按律法，他必须与人隔离，喊着「不洁净」警告别人（利未记 13:45–46）。耶稣伸手摸他，这在当时是不可思议的事。之后耶稣叫他去给祭司察看，照摩西所吩咐的献礼物，这是让他正式被确认洁净、重新回到家庭、群体和敬拜中的途径。耶稣的医治不只是身体的，也包括社会关系的恢复。",
+        "en": "Luke says the man was 'covered with leprosy', a severe case. By the Law he had to live apart and cry 'Unclean!' to warn others (Leviticus 13:45–46). Jesus reaching out to touch him was unthinkable. He then sends him to the priest to offer what Moses commanded, the means of being officially declared clean and returning to family, community and worship. Jesus' healing restores not only the body but social relationships."
       },
       "relatedVerses": [
         12,
@@ -62,57 +116,7 @@
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Historical Context"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "瘫子明明是来求医治的，耶稣为什么先说「你的罪赦了」？文士为何觉得这是僭妄？",
-        "en": "Why did Jesus first say \"your sins are forgiven\" to the paralytic, and why did the scribes call it blasphemy?"
-      },
-      "answer": {
-        "zh": "朋友们拆瓦把瘫子缒到耶稣面前，盼望的是身体复原，耶稣却先说「你的罪赦了」（5:20），点出人最深层的需要不仅是腿能走路，更是与神和好。旁边的文士和法利赛人心里立刻抗议：神学上确实只有神才能赦罪（5:21），一个普通人若自称能赦罪，就是冒犯神主权的「僭妄话」。耶稣没有停在口头争辩，而是反问哪一样更容易说，随后当场叫瘫子拿着褥子回家（5:23-24），用看得见的神迹证实看不见的赦罪权柄。",
-        "en": "The friends lowered the paralytic hoping for physical healing, yet Jesus first addresses a deeper need: \"Friend, your sins are forgiven\" (5:20). The scribes and Pharisees rightly believe only God can forgive sins (5:21), so they view Jesus' claim as blasphemy against God's sole prerogative. Rather than arguing in the abstract, Jesus asks which is easier to say, then commands the man to pick up his mat and walk (5:23-24)—using a visible miracle to validate his invisible authority to forgive."
-      },
-      "relatedVerses": [
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24
-      ],
-      "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "耶稣和税吏吃饭，又讲「新酒装在新皮袋里」的比喻，到底在表达什么？",
-        "en": "What is Jesus teaching through eating with tax collectors and the parable of new wine in new wineskins?"
-      },
-      "answer": {
-        "zh": "法利赛人注重洁净与禁食操练，因此不能理解耶稣为何与「税吏并罪人」同桌（5:30），也不明白他的门徒为何不停下来禁食（5:33）。耶稣先用医生比喻回应：他不是来给自认健康的人贴标签，而是来召罪人悔改（5:31-32）。接着他用新郎和酒袋说明：神国已经随着他临到，就像婚宴一样充满喜乐（5:34）；这份全新的恩典生命力太强，无法硬塞进旧有的宗教规条框架里，否则新酒发酵会把失去弹性的旧皮袋撑破（5:37-38）。",
-        "en": "Pharisees prized ritual separation and regular fasting, so they objected to Jesus dining with tax collectors (5:30) and letting his disciples feast instead of fast (5:33). Jesus replies as a physician: he came for the sick, calling sinners to repentance (5:31-32). With the bridegroom and wineskins images, he adds that God's kingdom brings wedding-like joy (5:34) and living grace too dynamic for rigid old religious forms—just as fermenting new wine will burst brittle old skins (5:37-38)."
-      },
-      "relatedVerses": [
-        27,
-        29,
-        30,
-        31,
-        32,
-        34,
-        37,
-        38,
-        39
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Historical Background"
       }
     }
   ],
@@ -120,37 +124,15 @@
     {
       "id": "h1",
       "verses": [
-        5,
-        8,
-        10,
-        11
+        5
       ],
       "title": {
-        "zh": "从「整夜劳力」到「得人如得鱼」",
-        "en": "From Empty Nets to Catching People"
+        "zh": "依从你的话",
+        "en": "At Your Word"
       },
       "note": {
-        "zh": "彼得那句「但依从你的话，我就下网」是顺服的起点。神迹之后，耶稣没有把彼得留在渔业成功里，而是把他的职业经验转化为新的呼召，门徒也干脆地撇下所有的跟从了主。",
-        "en": "Peter's \"because You say so, I will let down the nets\" marks the turning point of obedience. After the miracle, Jesus redirects Peter's life into a new calling, and the fishermen leave everything to follow him."
-      },
-      "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        20,
-        24
-      ],
-      "title": {
-        "zh": "人子在地上有赦罪的权柄",
-        "en": "The Son of Man's Authority to Forgive"
-      },
-      "note": {
-        "zh": "这是路加福音第一次出现「人子」的称呼。耶稣不仅能医治身体，更拥有原本唯独属于神的赦罪权柄，宣告他就是天国拯救的带来者。",
-        "en": "Here \"Son of Man\" appears for the first time in Luke. By healing the paralytic after forgiving his sins, Jesus demonstrates divine authority on earth."
+        "zh": "在失望中仍顺服耶稣的话。",
+        "en": "Obeying Jesus' word even in disappointment."
       },
       "badge": {
         "zh": "核心教导",
@@ -158,18 +140,35 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h2",
       "verses": [
-        31,
-        32
+        10
       ],
       "title": {
-        "zh": "医生与罪人：召人悔改的恩典",
-        "en": "A Doctor for the Sick, Not the Self-Righteous"
+        "zh": "从今以后你要得人了",
+        "en": "From Now On You Will Catch Men"
       },
       "note": {
-        "zh": "耶稣没有降低悔改的标准，也没有纵容罪恶，但他明确指出恩典临到的前提是承认自己「有病」。自以为义的人关上了门，肯承认需要医治的人却坐上了席。",
-        "en": "Jesus neither lowers the call to repentance nor excuses sin, yet he makes clear that grace meets those who know they need a doctor—while self-righteousness shuts the door."
+        "zh": "耶稣把不配的人呼召进他的使命。",
+        "en": "Jesus calls the unworthy into his mission."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "退到旷野去祷告",
+        "en": "Withdrew to Pray"
+      },
+      "note": {
+        "zh": "忙碌中仍回到父面前。",
+        "en": "Returning to the Father amid busyness."
       },
       "badge": {
         "zh": "核心教导",
@@ -179,20 +178,19 @@
     {
       "id": "h4",
       "verses": [
-        37,
-        38
+        32
       ],
       "title": {
-        "zh": "新酒必须装在新皮袋里",
-        "en": "New Wine Requires New Wineskins"
+        "zh": "召罪人悔改",
+        "en": "Calling Sinners to Repentance"
       },
       "note": {
-        "zh": "福音不是在旧生活上打一块补丁，而是全新的生命。人喝惯了「陈酒」往往不愿改变（5:39），但经历神国更新的人需要敞开的心来盛装这份新恩。",
-        "en": "The gospel is not a patch on old habits, but new life altogether. Those used to \"old wine\" often resist change (5:39), yet new grace calls for open, renewed hearts."
+        "zh": "接纳与改变同时发生。",
+        "en": "Acceptance and transformation together."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
@@ -201,53 +199,45 @@
       "verse": 1,
       "word": "革尼撒勒湖",
       "note": {
-        "zh": "即加利利海的另一名称（也称提比哩亚海），是约旦河上游的一座淡水湖，四周渔业发达，耶稣早期许多事迹发生在这里。",
-        "en": "Another name for the Sea of Galilee, a freshwater lake surrounded by fishing villages where much of Jesus' early ministry took place."
+        "zh": "即加利利海，路加用较准确的「湖」字。",
+        "en": "The Sea of Galilee; Luke uses the more precise 'lake'."
       }
     },
     {
-      "verse": 12,
-      "word": "大麻风",
+      "verse": 4,
+      "word": "水深之处",
       "note": {
-        "zh": "圣经中的这个词涵盖多种严重慢性皮肤病，患者不仅身体受苦，按律法还必须与家人和群体隔离（利未记 13:45-46）。",
-        "en": "A biblical term covering several serious skin diseases that caused both physical suffering and social-religious isolation (Leviticus 13:45-46)."
+        "zh": "渔夫通常夜间在浅水捕鱼。",
+        "en": "Fishermen usually fished shallow water at night."
       }
     },
     {
-      "verse": 21,
-      "word": "僭妄话",
+      "verse": 19,
+      "word": "从瓦间",
       "note": {
-        "zh": "指越过本分、冒犯神尊严与主权的言论。文士认为只有神能赦罪，因此怀疑耶稣在自比于神。",
-        "en": "Blasphemy—speech that insults God or claims a divine prerogative. Since only God forgives sins, the scribes felt Jesus crossed that line."
+        "zh": "路加描述的屋顶带有希腊罗马式的瓦片。",
+        "en": "Luke describes a roof with Greco-Roman tiles."
       }
     },
     {
-      "verse": 24,
-      "word": "人子",
+      "verse": 29,
+      "word": "大摆筵席",
       "note": {
-        "zh": "耶稣最常用来称呼自己的头衔，既表达他真实的人性，也呼应但以理书 7:13-14 那位得着永远权柄与国度的「人子」。",
-        "en": "Jesus' favorite self-designation, expressing both his genuine humanity and the royal authority of Daniel 7:13-14."
+        "zh": "利未为耶稣设宴，邀请他的朋友。",
+        "en": "Levi hosts a feast for Jesus, inviting his friends."
       }
     },
     {
-      "verse": 27,
-      "word": "利未",
+      "verse": 39,
+      "word": "陈的好",
       "note": {
-        "zh": "即十二使徒中的马太（马太福音 9:9 记为马太）。坐在税关上意味着他在主要商道旁征收货物关税，放弃这份工作等于放弃优渥收入。",
-        "en": "Commonly identified with Matthew the apostle (Matthew 9:9). Leaving a toll booth meant walking away from a lucrative, if despised, livelihood."
-      }
-    },
-    {
-      "verse": 37,
-      "word": "皮袋",
-      "note": {
-        "zh": "古代用整张山羊皮缝制而成的盛酒容器。新皮袋柔软有弹性，能承受新酒继续发酵产生的气体；旧皮袋已经变硬脆化，一胀就会裂开。",
-        "en": "Goatskin containers used for storing wine. New skins were supple enough to stretch as new wine fermented, while old, brittle skins would split."
+        "zh": "描述人对改变的抗拒。",
+        "en": "Describes resistance to change."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "我们常像「整夜劳力」却两手空空的彼得，习惯靠自己的经验和力气硬撑；有时又像习惯「陈酒」的人，觉得旧有的做法更安全。路加福音第 5 章邀请我们两件事：在觉得走不通的地方，试着「依从他的话」再下一回网；也愿意像利未一样腾出空间，让耶稣的恩典更新我们原本固执的习惯。",
-    "en": "We often resemble Peter after an exhausting, empty night—relying on our own grit—or people who prefer \"old wine\" because familiar routines feel safer. Luke 5 invites us to two simple steps: where our own efforts have run dry, dare to \"let down the nets\" at Jesus' word; and like Levi, make room for his grace to reshape our comfortable habits."
+    "zh": "彼得在失败的一夜之后，仍愿意「依从你的话」下网。今天你也许在某件事上努力了很久却没有结果，可以把它重新交在耶稣的话下。认识自己的不配不是终点，耶稣说「不要怕」，并且呼召我们。也可以学习耶稣在忙碌中退到安静处祷告的习惯。",
+    "en": "After a failed night Peter still let down the nets 'at your word'. You may have laboured long at something without result; place it again under Jesus' word. Seeing our unworthiness is not the end; Jesus says 'Do not be afraid' and calls us. Learn too Jesus' habit of withdrawing to pray amid busyness."
   }
 }
