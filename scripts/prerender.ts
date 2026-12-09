@@ -255,18 +255,18 @@ write('404.html', render({ ...homeMeta, title: `${SITE_NAME} | ${SITE_NAME_EN}`,
 
 // ---------- sitemap.xml / robots.txt ----------
 
+// 不写 <lastmod>：没有每章真实的修改日期，若每次构建都写成当天，搜索引擎会学会忽略它
 if (ORIGIN) {
-  const today = new Date().toLocaleDateString('sv-SE');
   write(
     'sitemap.xml',
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap
-      .map((p) => `  <url><loc>${ORIGIN}${p}</loc><lastmod>${today}</lastmod></url>`)
+      .map((p) => `  <url><loc>${ORIGIN}${p}</loc></url>`)
       .join('\n')}\n</urlset>\n`,
   );
 }
 write('robots.txt', `User-agent: *\nAllow: /\n${ORIGIN ? `\nSitemap: ${ORIGIN}/sitemap.xml\n` : ''}`);
 
 console.log(
-  `✓ 预渲染完成：${sitemap.length - 2} 章（其中 ${commentaryPages} 章含解经）+ 首页、关于页` +
+  `✓ 预渲染完成：${sitemap.length - 3} 章（其中 ${commentaryPages} 章含解经）+ 首页、关于页、读经计划页` +
     (ORIGIN ? `，网址前缀 ${ORIGIN}，已生成 sitemap.xml` : '\n  ! 没有设置 SITE_URL，已省略 canonical、分享图片和 sitemap.xml（Vercel 上会自动取生产域名）'),
 );
