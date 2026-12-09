@@ -2,111 +2,120 @@
   "bookId": "matthew",
   "chapter": 5,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 5 章：山上宝训的开篇",
-    "en": "Matthew 5: The Sermon on the Mount Begins"
+    "zh": "马太福音 第 5 章：登山宝训：八福与新的义",
+    "en": "Matthew 5: The Sermon on the Mount: Beatitudes and a Deeper Righteousness"
   },
   "subtitle": {
-    "zh": "耶稣在山上描绘天国子民的样子：有福的人、盐与光，以及更深的义。",
-    "en": "On the mountain Jesus paints a portrait of kingdom people: the blessed, salt and light, and a deeper righteousness."
+    "zh": "虚心的人有福了！因为天国是他们的",
+    "en": "Blessed are the poor in spirit, for theirs is the kingdom of heaven"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "第 5 章是「山上宝训」（5–7 章）的第一部分，是耶稣对门徒和群众所做的长篇教导。他先用八个「有福了」描述天国子民的品格，这些人在世人眼里未必成功，却蒙神称为有福。接着他说门徒是世上的盐和光，要活出可被看见的好行为。然后耶稣说明自己与律法的关系：他来不是要废掉，而是要成全。他又用六次「你们听见有话说……只是我告诉你们」，从杀人、奸淫、休妻、起誓、报复到爱仇敌，把律法的要求指向内心。结尾一句是「你们要完全，像你们的天父完全一样」。",
-    "en": "Chapter 5 begins the Sermon on the Mount (chapters 5 to 7), Jesus' long teaching to his disciples with the crowds listening. He opens with eight blessings that describe the character of kingdom people, who may not look successful to the world but are called blessed by God. Then he calls his followers the salt of the earth and the light of the world, to live visible good lives. Next he explains his relation to the Law: he has not come to abolish it but to fulfill it. In six contrasts, \"You have heard that it was said... but I tell you,\" he turns from murder, adultery, divorce, oaths, retaliation and enemies to the heart behind the commands. The chapter ends: \"Be perfect, therefore, as your heavenly Father is perfect.\""
+    "zh": "耶稣上山坐下教训门徒（1–2）。他宣告八种有福的人：虚心的、哀恸的、温柔的、饥渴慕义的、怜恤人的、清心的、使人和睦的、为义受逼迫的（3–12）。门徒是世上的盐和光（13–16）。耶稣来不是要废掉律法，乃是要成全，门徒的义要胜过文士和法利赛人（17–20）。接着六次说「你们听见有话说……只是我告诉你们」，论到动怒、淫念、休妻、起誓、以眼还眼和爱仇敌（21–47）。最后说：「你们要完全，像你们的天父完全一样。」（48）",
+    "en": "Jesus goes up the mountain, sits and teaches his disciples (1–2). He pronounces eight blessings: the poor in spirit, those who mourn, the meek, those who hunger for righteousness, the merciful, the pure in heart, the peacemakers and the persecuted (3–12). Disciples are salt and light (13–16). He came not to abolish the Law but to fulfil it; their righteousness must exceed that of the scribes and Pharisees (17–20). Then six times he says 'You have heard… but I tell you', on anger, lust, divorce, oaths, eye for eye and loving enemies (21–47). He ends: 'Be perfect, as your heavenly Father is perfect' (48)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「虚心的人有福了」是什么意思？",
-        "en": "What does \"blessed are the poor in spirit\" mean?"
+        "zh": "「虚心的人有福了」是什么意思？八福是进天国的条件吗？",
+        "en": "What does 'blessed are the poor in spirit' mean? Are the Beatitudes entry requirements?"
       },
       "answer": {
-        "zh": "「虚心」按字面是「灵里贫穷」，指的是承认自己在神面前一无所有、完全需要神的人。这并不是说贫穷本身有福，也不是自卑。耶稣说，这样的人「天国是他们的」（5:3）。这八个「有福」讲的不是人要靠自己做到什么才能换取祝福，而是描述天国子民的样子，并应许他们将得安慰、承受地土、得见神。「有福」也不只是心情愉快，而是蒙神恩待的状态。",
-        "en": "\"Poor in spirit\" literally means poor in the spirit: those who recognize they have nothing of their own before God and need him completely. It does not say that material poverty is itself blessed, nor is it self-hatred. Jesus says the kingdom of heaven belongs to such people (5:3). The eight blessings are not a ladder by which we earn favor; they describe kingdom people and promise that they will be comforted, inherit the earth, and see God. \"Blessed\" means more than feeling happy; it means standing in God's favor."
+        "zh": "「虚心」原文是「心灵贫穷」，指承认自己在神面前一无所有、需要依靠神的人，路加福音 6:20 则直接说「贫穷的人」。八福不是一份要努力达成的成绩单，而是宣告：在神的国里，被世界看为软弱、哀伤、受欺压的人反而蒙福，因为神站在他们那边。它描述神国子民的样子，也是对他们的安慰与应许。",
+        "en": "'Poor in spirit' describes those who know they have nothing before God and depend on him; Luke 6:20 simply says 'the poor'. The Beatitudes are not a scorecard to achieve but a declaration: in God's kingdom those the world sees as weak, grieving or oppressed are blessed, because God is on their side. They portray the people of the kingdom and offer them comfort and promise."
       },
       "relatedVerses": [
         3,
         4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10
+        5
       ],
       "tag": {
-        "zh": "原文词义",
-        "en": "Word Meaning"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "耶稣说「来成全律法」，那今天还要遵守旧约律法吗？",
-        "en": "Jesus says he came to fulfill the Law. Do Christians still keep the Old Testament law?"
+        "zh": "耶稣说「不是要废掉律法，乃是要成全」，基督徒还要守旧约律法吗？",
+        "en": "Jesus came to fulfil the Law. Must Christians keep Old Testament law?"
       },
       "answer": {
-        "zh": "耶稣说：「我来不是要废掉，乃是要成全」（5:17），又说律法的一点一画也不能废去，直到都要成全（5:18）。「成全」有「使之完满、实现」的意思，指向律法所预示的目标。基督徒对旧约律法如何运用，历来有不同的理解：有人区分礼仪、民事与道德律法，有人强调耶稣本人成全了律法，信徒因他而不在律法之下，但仍重视律法所显明的神的心意。大家都同意：耶稣并没有轻看律法，而是揭示了它最深的要求。",
-        "en": "Jesus says, \"I have not come to abolish them, but to fulfill them\" (5:17), and that not a jot or stroke will disappear from the Law until everything is accomplished (5:18). \"Fulfill\" carries the sense of bringing to completion what the Law was aiming at. Christians have understood how the Old Testament law applies today in different ways: some distinguish ceremonial, civil and moral laws; others stress that Christ himself fulfilled the Law, so believers are no longer under it as such, yet still honor what it reveals of God's heart. All agree that Jesus did not treat the Law lightly but exposed its deepest demand."
+        "zh": "「成全」指耶稣使律法的目的得以实现：他亲自完全顺服，并揭示律法背后神的心意（爱神爱人，22:37–40）。接下来六个「只是我告诉你们」不是取消律法，而是把它推向内心。基督教传统一般认为：律法的道德原则仍然有效，而献祭、洁净、饮食等礼仪在基督里已经成全（希伯来书 10 章，使徒行传 15 章）。各传统在细节上的看法不一。",
+        "en": "'Fulfil' means Jesus brings the Law's purpose to completion: he obeys it fully and reveals God's intent behind it (love of God and neighbour, 22:37–40). The six 'but I tell you' sayings do not cancel the Law but press it into the heart. Christian tradition generally holds that the Law's moral principles remain, while sacrifices, purity and food laws are fulfilled in Christ (Hebrews 10; Acts 15). Traditions differ on details."
       },
       "relatedVerses": [
         17,
         18,
-        19,
-        20
+        19
       ],
       "tag": {
         "zh": "信仰疑问",
-        "en": "Faith Question"
+        "en": "Questions of Faith"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「剜出右眼、砍下右手」要照字面去做吗？",
-        "en": "Are we meant to literally gouge out an eye or cut off a hand?"
+        "zh": "「剜出右眼」「砍下右手」是要按字面做吗？",
+        "en": "Should we literally gouge out an eye or cut off a hand?"
       },
       "answer": {
-        "zh": "耶稣说，若右眼叫你跌倒，就剜出来丢掉（5:29-30）。这是一种夸张的说法，用来表达对罪要极其认真，不可姑息。从整章看，他讲的是动淫念这类内心问题，而剜眼砍手并不能解决内心，因为心才是源头。教会历来很少有人把它照字面执行，而是理解为要果断地切断那些导致犯罪的因素，例如某些习惯、环境或关系。其重点是：宁可付出代价，也不要让罪占据生命。",
-        "en": "Jesus says that if your right eye causes you to sin, gouge it out and throw it away (5:29-30). This is hyperbole, a vivid way of saying sin must be taken with utmost seriousness and never indulged. In context he is speaking of lust, a matter of the heart, and removing an eye or hand would not touch the heart, which is the source. The church has rarely taken it literally; it is read as a call to decisively cut away whatever leads us into sin, such as habits, settings or relationships. The point is that any cost is better than letting sin rule the life."
+        "zh": "不是。这是犹太教师常用的夸张说法，用来强调问题的严重：对待罪要果断，宁可放弃宝贵的东西，也不要被它辖制。历史上有人按字面伤害自己，这是对经文的误读。如果你正在被自我伤害的念头困扰，请不要独自承受，尽快联系信任的人、专业辅导或当地的危机热线。",
+        "en": "No. It is hyperbole, a common teaching device among Jewish teachers, stressing how serious sin is: deal with it decisively, giving up even something precious rather than being ruled by it. Some in history took it literally and harmed themselves; that misreads the text. If you are struggling with thoughts of self-harm, please don't carry it alone; reach out promptly to someone you trust, a counsellor or a local crisis line."
       },
       "relatedVerses": [
-        27,
-        28,
         29,
         30
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「有人打你的右脸，连左脸也转过来」是要我们任人欺负吗？",
-        "en": "Does \"turn the other cheek\" mean we must let people abuse us?"
+        "zh": "耶稣论休妻的话，是否要求受虐的人留在婚姻里？",
+        "en": "Does Jesus' teaching on divorce require abused people to stay in a marriage?"
       },
       "answer": {
-        "zh": "耶稣说：「不要与恶人作对」，并举了几个例子：被打右脸、被告上法庭、被强迫走路（5:39-41）。这些都与个人受到侮辱或被占便宜有关，耶稣教导的是不以牙还牙，不被报复心支配。这些话该怎样应用，基督徒有不同的看法，例如它是否排除自卫、司法或保护弱者。多数解经家提醒我们：不要把它读成纵容暴行，而是看到耶稣要我们用善胜恶（罗马书 12:21）。这不是要人留在暴力中；若正遭受家暴或虐待，请优先保护自己并寻求帮助。",
-        "en": "Jesus says, \"Do not resist an evil person,\" and gives examples: a slap on the cheek, a lawsuit, being forced to carry a load (5:39-41). These concern personal insult and being taken advantage of, and he teaches us not to answer in kind and not to be ruled by revenge. Christians differ on how far the teaching applies to matters such as self-defense, courts, or protecting the vulnerable. Most interpreters caution against reading it as tolerance of violence; it points toward overcoming evil with good (Romans 12:21). This is not a call to remain in violence; if you face domestic violence or abuse, protect yourself and seek help."
+        "zh": "在当时，丈夫可以为很小的理由写休书，女性常因此失去生计和保护。耶稣的话首先是保护被随意抛弃的妻子，强调婚姻的盟约，而不是捆绑受害者。教会对离婚和再婚的具体规范看法不一。这段话不可被用来要求任何人留在暴力或虐待的关系中；安全是首要的。如果你正面对家庭暴力，请尽快寻求可信任的人、专业机构或当地警方的帮助。",
+        "en": "In that culture a husband could divorce for trivial reasons, and a divorced woman often lost livelihood and protection. Jesus' words first protect wives cast off at will and uphold the marriage covenant; they are not meant to bind victims. Churches differ on specific rules for divorce and remarriage. This passage must never be used to require anyone to stay in a violent or abusive relationship; safety comes first. If you face domestic violence, seek help promptly from someone you trust, a professional agency or local police."
+      },
+      "relatedVerses": [
+        31,
+        32
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「有人打你的右脸，连左脸也转过来」是要人忍受虐待吗？",
+        "en": "Does 'turn the other cheek' mean enduring abuse?"
+      },
+      "answer": {
+        "zh": "打右脸通常是用手背，是侮辱而非致命攻击。耶稣教导门徒不以报复回应侮辱，打破以恶报恶的循环，甚至主动去爱仇敌。这是对个人报复的拒绝，不是要人无限度地承受暴力，也不是要求受害者不寻求保护或公义。耶稣自己受审时也质问打他的人（约翰福音 18:23）。遭受虐待时离开、求助、报警，都与这段教导不冲突。",
+        "en": "A blow to the right cheek was usually a backhanded insult, not a deadly attack. Jesus teaches disciples not to answer insult with revenge, breaking the cycle of evil for evil, and even to love enemies. It rejects personal retaliation; it does not demand endless endurance of violence or forbid victims from seeking protection or justice. Jesus himself challenged the man who struck him at his trial (John 18:23). Leaving, seeking help or calling the police when abused does not conflict with this teaching."
       },
       "relatedVerses": [
         38,
         39,
-        40,
-        41,
-        42
+        44
       ],
       "tag": {
-        "zh": "常见误解",
-        "en": "Misconception"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -114,22 +123,15 @@
     {
       "id": "h1",
       "verses": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10
+        3
       ],
       "title": {
-        "zh": "八个「有福了」",
-        "en": "The Beatitudes"
+        "zh": "虚心的人有福了",
+        "en": "Blessed Are the Poor in Spirit"
       },
       "note": {
-        "zh": "从虚心、哀恸、温柔，到使人和睦、为义受逼迫，耶稣描述的是天国子民的样子。这些品格与世人推崇的成功很不一样，但耶稣说，他们才是蒙神称为有福的人。",
-        "en": "From the poor in spirit and those who mourn to the peacemakers and the persecuted, Jesus describes the kind of people the kingdom belongs to. These traits differ sharply from what the world admires, yet Jesus calls such people blessed."
+        "zh": "天国属于承认需要神的人。",
+        "en": "The kingdom belongs to those who know their need of God."
       },
       "badge": {
         "zh": "核心教导",
@@ -139,17 +141,15 @@
     {
       "id": "h2",
       "verses": [
-        13,
-        14,
-        16
+        14
       ],
       "title": {
-        "zh": "世上的盐，世上的光",
-        "en": "Salt and light"
+        "zh": "世上的光",
+        "en": "Light of the World"
       },
       "note": {
-        "zh": "盐能调味、防腐，光能照亮。耶稣说门徒「是」盐和光，而不是「应该成为」。他们的好行为要被人看见，目的不是荣耀自己，而是让人将荣耀归给天父。",
-        "en": "Salt flavors and preserves; light illuminates. Jesus says his disciples are salt and light, not merely that they should become so. Their good deeds are to be seen, not to bring glory to themselves, but so that others glorify the Father."
+        "zh": "门徒的好行为要让人看见，荣耀天父。",
+        "en": "Disciples' good deeds are seen and glorify the Father."
       },
       "badge": {
         "zh": "核心教导",
@@ -159,78 +159,84 @@
     {
       "id": "h3",
       "verses": [
-        43,
-        44,
-        45
+        22
       ],
       "title": {
-        "zh": "要爱你们的仇敌",
-        "en": "Love your enemies"
+        "zh": "动怒与杀人",
+        "en": "Anger and Murder"
       },
       "note": {
-        "zh": "耶稣把爱的范围扩大到仇敌，要为逼迫人的祷告。理由是天父让日头照好人也照歹人，门徒要像父那样，把恩惠赐给所有人。",
-        "en": "Jesus extends love to enemies and asks us to pray for those who persecute us. His reason is that the Father makes the sun rise on the evil and the good, and his children should reflect that generosity."
+        "zh": "罪不只在外在行为，也在心里。",
+        "en": "Sin lies not only in outward acts but in the heart."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h4",
       "verses": [
-        20
+        44
       ],
       "title": {
-        "zh": "更深的义",
-        "en": "A deeper righteousness"
+        "zh": "要爱你们的仇敌",
+        "en": "Love Your Enemies"
       },
       "note": {
-        "zh": "文士和法利赛人以严守律法著称，耶稣却说，门徒的义要胜过他们。接下来的六个对比表明，这种义不只是外在行为，而是连动机和内心也要被神更新。",
-        "en": "The scribes and Pharisees were known for strict observance, yet Jesus says his disciples' righteousness must exceed theirs. The six contrasts that follow show this righteousness reaches motives and the heart, not just outward behavior."
+        "zh": "神国的爱跨越敌我的界线。",
+        "en": "Kingdom love crosses the line between friend and enemy."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 1,
-      "word": "山",
+      "word": "上了山",
       "note": {
-        "zh": "经文没有说明是哪一座山，通常认为在加利利海附近。坐下教导是当时拉比的习惯。",
-        "en": "The text does not name the mountain, which is usually thought to be near the Sea of Galilee. Sitting down to teach was customary for rabbis."
+        "zh": "让人联想摩西在西奈山颁布律法。",
+        "en": "Recalls Moses giving the Law on Sinai."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "盐",
+      "note": {
+        "zh": "古代用来保存食物与调味，象征门徒在世上的作用。",
+        "en": "Used to preserve and season, picturing disciples' role in the world."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "一点一画",
+      "note": {
+        "zh": "指希伯来文最小的字母与笔画。",
+        "en": "The smallest Hebrew letter and pen stroke."
       }
     },
     {
       "verse": 22,
       "word": "拉加",
       "note": {
-        "zh": "「拉加」是亚兰语的辱骂语，大致有「废物」「空头」的意思。「魔利」大致是「愚蠢」或「无赖」的意思。",
-        "en": "\"Raca\" is an Aramaic insult, roughly \"empty-head\" or \"good-for-nothing.\" The word translated \"fool\" is a similar strong term of contempt."
+        "zh": "亚兰文的骂人话，意思近似「蠢材」。",
+        "en": "An Aramaic insult, roughly 'empty-headed'."
       }
     },
     {
       "verse": 41,
       "word": "走一里路",
       "note": {
-        "zh": "当时罗马士兵可以强迫当地人替他们搬运行李。耶稣的话是说，被强迫时要甘心多走一程。",
-        "en": "Roman soldiers could compel locals to carry their gear. Jesus says that when compelled, we should willingly go the extra mile."
-      }
-    },
-    {
-      "verse": 48,
-      "word": "完全",
-      "note": {
-        "zh": "「完全」在希腊文有「成熟、完整」的意思，不仅指没有过错。这句话总结了前面的对比：爱要像天父一样周全。",
-        "en": "The Greek word for \"perfect\" carries the sense of complete and mature, not only faultless. This verse sums up the contrasts: our love should be as whole as the Father's."
+        "zh": "罗马士兵可以强迫百姓背东西走一里。",
+        "en": "Roman soldiers could compel civilians to carry loads one mile."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "耶稣所说的义，是从心里开始的。我们也许没有做出什么大错，却常常在心里怀着怨恨。不如想一想，有没有哪位亲友是我们心里一直放不下的？也许这个星期，可以先迈出一小步，主动问候或和好。",
-    "en": "The righteousness Jesus describes begins in the heart. We may never do anything dramatic, yet carry a quiet grudge. It may help to ask whether there is someone we have not been able to let go of in our hearts. This week we might take one small step toward them, a greeting or an effort to make peace."
+    "zh": "八福先宣告恩典，然后才谈行为：门徒的生活是从被祝福开始的。耶稣把律法带进内心，提醒我们不只看行为，也看动机。今天可以从一件小事开始：向一个让你难受的人说一句祝福的话，或为他祷告；同时也记得，爱仇敌不等于让自己留在危险中。",
+    "en": "The Beatitudes announce grace before they speak of conduct; discipleship begins with being blessed. Jesus takes the Law into the heart, reminding us to look at motives as well as actions. Start small today: speak a word of blessing to, or pray for, someone who has hurt you, remembering that loving enemies does not mean staying in danger."
   }
 }

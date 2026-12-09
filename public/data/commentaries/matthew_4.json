@@ -2,55 +2,72 @@
   "bookId": "matthew",
   "chapter": 4,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 4 章：旷野受试与呼召门徒",
-    "en": "Matthew 4: Tested in the Wilderness, Calling the First Disciples"
+    "zh": "马太福音 第 4 章：旷野受试探与呼召门徒",
+    "en": "Matthew 4: Temptation in the Wilderness and the First Disciples"
   },
   "subtitle": {
-    "zh": "耶稣用神的话胜过试探，然后在加利利海边开始呼召一群普通的渔夫。",
-    "en": "Jesus overcomes temptation with God's word, then begins calling ordinary fishermen by the Sea of Galilee."
+    "zh": "人活着，不是单靠食物，乃是靠 神口里所出的一切话",
+    "en": "Man shall not live on bread alone, but on every word that comes from the mouth of God"
   },
   "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣受洗之后，马太立刻写他被圣灵带到旷野，禁食四十昼夜，受魔鬼试探。三次试探，耶稣每次都引用申命记来回答，守住了对父神的信靠与顺服。听说约翰下监后，耶稣退到加利利，住在迦百农，马太认为这应验了以赛亚书 9:1-2 所说的「大光」。耶稣开始传道，信息与约翰相同：「天国近了，你们应当悔改！」他呼召了彼得、安得烈、雅各和约翰四位渔夫，又走遍加利利教导、传福音、医治病人，各地的人都来跟随他。本章由此展开耶稣公开事奉的第一幕。",
-    "en": "Right after the baptism, Matthew tells us the Spirit led Jesus into the wilderness, where he fasted forty days and was tempted by the devil. In all three temptations Jesus answers by quoting Deuteronomy, holding fast to trust in and obedience to the Father. When he hears that John has been imprisoned, he withdraws to Galilee and settles in Capernaum, which Matthew sees as fulfilling Isaiah 9:1-2 about a great light dawning. Jesus begins preaching with the same message as John: repent, for the kingdom of heaven is near. He calls four fishermen, Peter, Andrew, James and John, and then goes throughout Galilee teaching, proclaiming the good news and healing. Crowds come from all around. The chapter opens the first act of his public ministry."
+    "zh": "耶稣被圣灵引到旷野受魔鬼试探，禁食四十昼夜后饿了（1–2）。魔鬼叫他把石头变成食物，又叫他从殿顶跳下，再把万国的荣华给他看，要他下拜；耶稣三次都引申命记回答（3–10）。魔鬼离开，有天使来伺候他（11）。约翰下监后，耶稣住在迦百农，应验以赛亚所说「坐在黑暗里的百姓看见了大光」，开始传「天国近了，你们应当悔改」（12–17）。他呼召彼得、安得烈、雅各、约翰，他们立刻舍了网跟从他（18–22）。耶稣走遍加利利，教训人、传天国福音、医治各样的病，许多人跟着他（23–25）。",
+    "en": "The Spirit leads Jesus into the wilderness to be tempted by the devil; after fasting forty days he is hungry (1–2). The devil tells him to turn stones into bread, to leap from the temple, and to bow down for the kingdoms of the world; Jesus answers each time from Deuteronomy (3–10). The devil leaves and angels serve him (11). After John's arrest Jesus settles in Capernaum, fulfilling Isaiah's 'the people living in darkness have seen a great light', and preaches 'Repent, for the kingdom of heaven is near' (12–17). He calls Peter, Andrew, James and John, who leave their nets at once (18–22). Jesus goes through Galilee teaching, preaching and healing, and great crowds follow (23–25)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣是神的儿子，为什么还会被试探？试探是什么意思？",
-        "en": "If Jesus is the Son of God, why was he tempted, and what did the temptation involve?"
+        "zh": "为什么圣灵要引耶稣去受试探？",
+        "en": "Why did the Spirit lead Jesus to be tempted?"
       },
       "answer": {
-        "zh": "经文说，是圣灵把耶稣引到旷野，要受魔鬼的试探（4:1）。魔鬼两次说「你若是神的儿子」（4:3, 6），这几乎是在质疑刚刚在受洗时听到的宣告（马太福音 3:17）。三次试探都是要耶稣用另一种方式完成使命：用神迹满足自己、用神迹逼神表态、不经十字架而得万国。希伯来书 4:15 说，耶稣「也曾凡事受过试探，与我们一样，只是他没有犯罪」。所以他不是不能被试探，而是在试探中没有跌倒。",
-        "en": "Matthew says it was the Spirit who led Jesus into the wilderness to be tempted by the devil (4:1). Twice the tempter says, \"If You are the Son of God\" (4:3, 6), pressing on the very declaration Jesus had just heard at his baptism (Matthew 3:17). Each temptation offers a shortcut to his mission: use power to satisfy himself, force God to prove himself, or gain the kingdoms without the cross. Hebrews 4:15 says Jesus \"has been tempted in every way, just as we are, yet was without sin.\" So he was truly tempted, and he did not fall."
+        "zh": "受洗时神宣告耶稣是他的爱子，紧接着他就在旷野受试探。这对照以色列：以色列被称为神的儿子（出埃及记 4:22），出埃及后在旷野四十年受试验，却屡次失败。耶稣在旷野四十天，在以色列失败的地方得胜。他引用的三句经文都出自申命记 6–8 章，正是摩西对旷野一代的教训。试探本身不是罪，耶稣也受过试探，所以他能体恤我们（希伯来书 4:15）。",
+        "en": "Right after God calls Jesus his beloved Son, he is tested in the wilderness. This mirrors Israel, called God's son (Exodus 4:22), tested forty years in the wilderness and repeatedly failing. Jesus, in the wilderness forty days, succeeds where Israel failed. All three of his quotations come from Deuteronomy 6–8, Moses' lessons for the wilderness generation. Temptation itself is not sin; Jesus was tempted, so he can sympathise with us (Hebrews 4:15)."
       },
       "relatedVerses": [
         1,
-        3,
-        6,
-        8,
-        9
+        2
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "魔鬼也引用圣经，这该怎么理解？",
-        "en": "The devil quotes Scripture too. How should we understand that?"
+        "zh": "三个试探分别针对什么？",
+        "en": "What did each temptation target?"
       },
       "answer": {
-        "zh": "第二次试探时，魔鬼引用了诗篇 91:11-12，说神会差天使托住耶稣（4:6）。他引的经文是真的，但用法是错的：他把神的应许变成要求神证明自己的理由。耶稣的回答是引用申命记 6:16：「不可试探主—你的神」（4:7）。这说明读经不能只摘取一两句，要放在整本圣经的整体教导里，也要看用意是什么：是要顺服神，还是要利用神。",
-        "en": "In the second temptation the devil quotes Psalm 91:11-12, saying God will send angels to bear Jesus up (4:6). The verse is genuine, but he uses it wrongly, turning a promise into a reason to demand that God prove himself. Jesus answers with Deuteronomy 6:16: \"Do not put the Lord your God to the test\" (4:7). It shows that Scripture should not be quoted in isolated fragments. It must be read within the whole of the Bible and with the right intent: to obey God, not to use him."
+        "zh": "第一个是用神的能力满足自己的需要，绕过对父的信靠；第二个是用戏剧性的神迹逼神证明自己，甚至引用诗篇 91 篇来包装；第三个是用敬拜撒但换取万国，走一条没有十字架的捷径。三者都试图让耶稣用不同于神旨意的方法完成弥赛亚的使命。耶稣的回答显示：真正的儿子信靠父、不试探父、只敬拜父。",
+        "en": "The first is to use God's power to meet his own need, bypassing trust in the Father; the second to force God to prove himself by a spectacular sign, even dressed up with Psalm 91; the third to gain the nations by worshipping Satan, a shortcut without the cross. Each tempts Jesus to fulfil his messianic mission by means other than God's will. His answers show the true Son trusts the Father, does not test him, and worships him alone."
+      },
+      "relatedVerses": [
+        3,
+        6,
+        9
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "魔鬼也会引用圣经，这提醒我们什么？",
+        "en": "The devil quotes Scripture. What does this teach us?"
+      },
+      "answer": {
+        "zh": "第二个试探中，魔鬼引用诗篇 91:11–12，却断章取义，把信靠神的应许变成试探神的工具。耶稣用另一处经文平衡：「不可试探主你的神」（申命记 6:16）。这提醒读者：引用经文不等于合乎神的心意；要按上下文和整本圣经来理解，不能把一节经文拿来为自己的欲望或操控别人背书。",
+        "en": "In the second temptation the devil quotes Psalm 91:11–12 out of context, turning a promise of trust into a means of testing God. Jesus answers with another text: 'Do not put the Lord your God to the test' (Deuteronomy 6:16). Quoting Scripture is not the same as following God's heart; verses must be read in context and with the whole Bible, not used to endorse our desires or to manipulate others."
       },
       "relatedVerses": [
         6,
@@ -58,50 +75,47 @@
       ],
       "tag": {
         "zh": "常见误解",
-        "en": "Misconception"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "「四十昼夜」有什么含义？",
-        "en": "What is the significance of \"forty days and forty nights\"?"
-      },
-      "answer": {
-        "zh": "四十在圣经中常与考验、预备相连。摩西在西奈山上四十昼夜（出埃及记 34:28），以色列人在旷野漂流四十年（申命记 8:2-3）。耶稣三次回答魔鬼的话，都出自申命记 6 至 8 章，这些章节正是摩西对旷野中的以色列人所讲的话。许多解经家因此认为，马太是在暗示：以色列在旷野失败的地方，耶稣作为真正的以色列人，守住了。这是一种解释，经文并没有直接这样说。",
-        "en": "Forty is often linked in Scripture with testing and preparation. Moses was on Sinai forty days and nights (Exodus 34:28), and Israel wandered forty years in the wilderness (Deuteronomy 8:2-3). All three of Jesus' replies come from Deuteronomy 6 to 8, Moses' words to Israel about the wilderness. Many interpreters therefore think Matthew is suggesting that where Israel failed in the wilderness, Jesus as the true Israel stood firm. That is an interpretation; the text does not state it directly."
-      },
-      "relatedVerses": [
-        2,
-        4,
-        7,
-        10
-      ],
-      "tag": {
-        "zh": "历史背景",
-        "en": "Background"
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "门徒为什么「立刻」就舍了网跟从？",
-        "en": "Why did the disciples follow so immediately?"
+        "zh": "耶稣为什么选择在加利利开始传道？",
+        "en": "Why did Jesus begin his ministry in Galilee?"
       },
       "answer": {
-        "zh": "马太写得很简洁：他们「立刻舍了网」（4:20），「立刻舍了船，别了父亲」（4:22）。这并不一定表示他们是第一次见到耶稣，约翰福音 1 章提到有人早已与耶稣有过接触，但马太在这里没有交代这些。他想强调的是：耶稣的呼召带着权柄，而回应它是有代价的，舍弃的不只是工作，还有家人的安排。门徒当时只是普通的渔夫，而耶稣说要使他们「得人如得鱼」（4:19）。",
-        "en": "Matthew is brief: they \"at once\" left their nets (4:20), and \"immediately\" left the boat and their father (4:22). This need not mean it was their first encounter with Jesus; John 1 mentions earlier contacts, though Matthew does not narrate them here. His point is that Jesus' call carries authority and that answering it costs something, not only a livelihood but family arrangements. These were ordinary fishermen, and Jesus says he will make them fishers of men (4:19)."
+        "zh": "加利利在北方，远离耶路撒冷的宗教中心，人口混杂，被称为「外邦人的加利利」，常被南方的犹太人轻看。马太引用以赛亚书 9:1–2，说明这正应验了预言：最先看见大光的，是坐在黑暗中、被视为边缘的人。迦百农是加利利海边的渔村，也在交通要道上，适合把信息传开。",
+        "en": "Galilee lay in the north, far from Jerusalem's religious centre, ethnically mixed, called 'Galilee of the Gentiles', and often looked down on by southern Jews. Matthew cites Isaiah 9:1–2: those sitting in darkness on the margins are the first to see the great light. Capernaum, a fishing town on the Sea of Galilee and on a trade route, suited spreading the message."
       },
       "relatedVerses": [
-        18,
+        13,
+        15,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "门徒「立刻」舍了网跟从耶稣，是不是太冲动？",
+        "en": "Was it rash for the disciples to leave their nets 'immediately'?"
+      },
+      "answer": {
+        "zh": "马太的叙述很简短，强调耶稣呼召的权柄与门徒的回应。约翰福音 1:35–42 显示安得烈和彼得之前可能已经认识耶稣。「舍了网」意味着离开生计与安全感，「舍了父亲」也说明跟从耶稣会影响家庭关系。耶稣说「我要叫你们得人如得鱼」，用他们熟悉的工作描述新的使命：不是抛弃原有的才能，而是让它为神的国所用。",
+        "en": "Matthew's account is brief, stressing Jesus' authority and the disciples' response. John 1:35–42 suggests Andrew and Peter may already have met Jesus. Leaving their nets meant leaving livelihood and security, and leaving their father shows following Jesus affects family ties. 'I will make you fishers of men' frames the new mission in terms of their old work: their skills are not discarded but put to use for God's kingdom."
+      },
+      "relatedVerses": [
         19,
         20,
-        21,
         22
       ],
       "tag": {
-        "zh": "生命应用",
-        "en": "Life Application"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -109,17 +123,15 @@
     {
       "id": "h1",
       "verses": [
-        4,
-        7,
-        10
+        4
       ],
       "title": {
-        "zh": "「经上记着说」",
-        "en": "\"It is written\""
+        "zh": "靠神口里所出的一切话",
+        "en": "By Every Word from God"
       },
       "note": {
-        "zh": "耶稣面对三次试探，每次都回到神的话语上，并且引用的都是申命记。他不靠自己的聪明，也不靠神迹，而是靠对神话语的信靠与顺服来胜过试探。",
-        "en": "Facing three temptations, Jesus returns each time to God's word, and each time quotes Deuteronomy. He overcomes not by cleverness or miracle but by trust in and obedience to what God has said."
+        "zh": "生命不只靠物质，更靠神的话。",
+        "en": "Life depends not only on material things but on God's word."
       },
       "badge": {
         "zh": "核心教导",
@@ -129,34 +141,51 @@
     {
       "id": "h2",
       "verses": [
-        16,
-        17
+        10
       ],
       "title": {
-        "zh": "黑暗中的大光",
-        "en": "A great light in the darkness"
+        "zh": "单要事奉他",
+        "en": "Serve Him Only"
       },
       "note": {
-        "zh": "「外邦人的加利利地」是犹太人眼中边缘的地方，却是耶稣开始传道的地方。马太引用以赛亚书 9:1-2，指出光首先照进被轻看的地方。耶稣的信息是：天国近了，你们应当悔改。",
-        "en": "\"Galilee of the Gentiles\" was a borderland in Jewish eyes, yet it is where Jesus begins his preaching. Matthew quotes Isaiah 9:1-2 to show the light shining first on a despised region. His message: repent, for the kingdom of heaven is near."
+        "zh": "敬拜只属于神，没有捷径可以绕过。",
+        "en": "Worship belongs to God alone; there is no shortcut around it."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h3",
       "verses": [
+        16
+      ],
+      "title": {
+        "zh": "坐在黑暗里的看见了大光",
+        "en": "Light for Those in Darkness"
+      },
+      "note": {
+        "zh": "福音先临到被轻看的地方。",
+        "en": "The good news comes first to despised places."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         19
       ],
       "title": {
-        "zh": "来跟从我",
-        "en": "Come, follow me"
+        "zh": "得人如得鱼",
+        "en": "Fishers of Men"
       },
       "note": {
-        "zh": "耶稣的呼召很简单：「来跟从我。」他不是先邀请他们接受一套理论，而是邀请他们进入与他同行的关系，并应许要使他们成为「得人」的人。",
-        "en": "Jesus' call is simple: \"Come, follow Me.\" He does not first invite them to accept a theory but to walk with him, and he promises to make them fishers of men."
+        "zh": "耶稣的呼召把普通人带进他的使命。",
+        "en": "Jesus' call draws ordinary people into his mission."
       },
       "badge": {
         "zh": "关键转折",
@@ -166,32 +195,48 @@
   ],
   "verseNotes": [
     {
-      "verse": 5,
-      "word": "殿顶",
+      "verse": 2,
+      "word": "四十昼夜",
       "note": {
-        "zh": "「殿顶」指圣殿建筑的最高处之一，具体是哪个位置，学者有不同看法。「圣城」是指耶路撒冷。",
-        "en": "The \"pinnacle\" of the temple refers to a high point of the temple complex; scholars differ on exactly which. The \"holy city\" is Jerusalem."
+        "zh": "呼应摩西在西奈山（出埃及记 34:28）和以利亚（列王纪上 19:8）。",
+        "en": "Echoes Moses on Sinai (Exodus 34:28) and Elijah (1 Kings 19:8)."
       }
     },
     {
-      "verse": 15,
-      "word": "外邦人的加利利",
+      "verse": 5,
+      "word": "殿顶",
       "note": {
-        "zh": "加利利北部与外邦人居住的地区接壤，住有不少外邦人，所以以赛亚这样称呼。",
-        "en": "Northern Galilee bordered Gentile territory and had a mixed population, hence Isaiah's description."
+        "zh": "可能指圣殿东南角俯临汲沦谷的高处。",
+        "en": "Possibly the temple's southeast corner high above the Kidron Valley."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "迦百农",
+      "note": {
+        "zh": "加利利海西北岸的城镇，成为耶稣事奉的基地。",
+        "en": "A town on the Sea of Galilee's northwest shore, Jesus' ministry base."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "撒网",
+      "note": {
+        "zh": "当时常见的圆形抛网捕鱼法。",
+        "en": "A common circular cast-net method of fishing."
       }
     },
     {
       "verse": 25,
-      "word": "低加坡里",
+      "word": "低加波利",
       "note": {
-        "zh": "「低加坡里」意思是「十城」，是约旦河东岸一带以希腊文化为主的城市联盟。",
-        "en": "\"Decapolis\" means \"ten cities,\" a league of mostly Greek-culture cities east of the Jordan."
+        "zh": "约旦河东的十座希腊化城市，多为外邦人。",
+        "en": "Ten Hellenistic cities east of the Jordan, mostly Gentile."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "耶稣在最饿、最疲惫的时候遇到试探，答案却是神的话。我们的试探往往也在软弱的时候来，所以平时就把经文放在心里很重要。试着挑一节本章的经文，这个星期默念几次。",
-    "en": "Jesus was tempted when he was hungriest and most worn out, and his answer was God's word. Our own temptations often arrive in weak moments too, which is why storing Scripture in our hearts ahead of time matters. This week we might choose one verse from this chapter and quietly repeat it a few times each day."
+    "zh": "试探常常不是公然作恶，而是用看似合理的方法绕过对神的信靠。耶稣用神的话抵挡试探，我们也需要熟悉经文，并按上下文理解。今天在压力或欲望面前，可以先问：这条路是信靠神，还是想抄捷径？",
+    "en": "Temptation often comes not as open evil but as a reasonable-looking way around trusting God. Jesus resisted with God's word, and we too need to know Scripture and read it in context. Facing pressure or desire today, ask first: does this path trust God, or take a shortcut?"
   }
 }

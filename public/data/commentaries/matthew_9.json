@@ -2,107 +2,120 @@
   "bookId": "matthew",
   "chapter": 9,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 9 章：罪人的医生与羊群的牧者",
-    "en": "Matthew 9: Physician of Sinners, Shepherd of the Harassed"
+    "zh": "马太福音 第 9 章：赦罪、呼召马太与怜悯群众",
+    "en": "Matthew 9: Forgiveness, the Call of Matthew and Compassion for the Crowds"
   },
   "subtitle": {
-    "zh": "赦罪、呼召税吏、医治与复活，耶稣的怜悯走向最需要的人。",
-    "en": "Forgiveness, a tax collector's call, healing and a raised girl: Jesus' compassion goes to those who need it most."
+    "zh": "他看见许多的人，就怜悯他们；因为他们困苦流离，如同羊没有牧人一般",
+    "en": "When He saw the crowds, He was moved with compassion for them, because they were harassed and helpless, like sheep without a shepherd"
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "第 9 章延续第 8 章对耶稣权柄的描写，这次更多地集中在他与「边缘人」的相遇上。他对瘫子说「你的罪赦了」，引来文士的指责；他呼召税吏马太，又与税吏和罪人同席，被法利赛人质疑；有人问他为什么门徒不禁食，他用新郎与新酒的比喻回答。随后，他医治了长血漏的女人、叫管会堂者的女儿复活、使两个瞎子看见、使哑巴开口，而法利赛人却说他是靠鬼王赶鬼。本章结尾，耶稣看见群众「如同羊没有牧人」，满怀怜悯，请门徒为收割的工人祷告。",
-    "en": "Chapter 9 continues to show Jesus' authority, now focusing on his encounters with people on the margins. He tells a paralytic, \"Your sins are forgiven,\" and the scribes accuse him of blasphemy. He calls the tax collector Matthew and dines with tax collectors and sinners, which draws the Pharisees' criticism. Asked why his disciples do not fast, he answers with pictures of a bridegroom and new wine. He then heals a woman with a twelve-year bleeding, raises a synagogue leader's daughter, opens two blind men's eyes and frees a mute man, while the Pharisees claim he drives out demons by the prince of demons. The chapter ends with Jesus moved with compassion for crowds who are like sheep without a shepherd, asking his disciples to pray for workers for the harvest."
+    "zh": "有人抬来一个瘫子，耶稣先说「你的罪赦了」，文士心里说他说僭妄的话，耶稣就叫瘫子起来行走，显明人子有赦罪的权柄（1–8）。他呼召税吏马太，又与税吏和罪人一同吃饭，说「我喜爱怜恤，不喜爱祭祀」（9–13）。约翰的门徒问禁食的事，耶稣以新郎、新布、新酒作比喻（14–17）。他使管会堂的女儿复活，又医好患血漏十二年、摸他衣裳繸子的女人（18–26）。两个瞎子和一个哑巴得医治（27–34）。耶稣看见群众困苦流离，就怜悯他们，叫门徒求庄稼的主打发工人（35–38）。",
+    "en": "A paralysed man is brought; Jesus first says 'Your sins are forgiven'. Scribes think it blasphemy, so Jesus tells the man to get up and walk, showing the Son of Man has authority to forgive (1–8). He calls the tax collector Matthew and eats with tax collectors and sinners, saying 'I desire mercy, not sacrifice' (9–13). Asked about fasting, he speaks of the bridegroom, new cloth and new wine (14–17). He raises a synagogue leader's daughter and heals a woman bleeding twelve years who touches his cloak's fringe (18–26). Two blind men and a mute man are healed (27–34). Seeing the crowds harassed and helpless, Jesus has compassion and tells the disciples to pray for workers for the harvest (35–38)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣为什么先赦免瘫子的罪，再医好他的病？",
-        "en": "Why did Jesus forgive the paralytic's sins before healing him?"
+        "zh": "耶稣为什么先赦免瘫子的罪？这是说他瘫痪是因为犯罪吗？",
+        "en": "Why did Jesus forgive the paralysed man first? Was his paralysis caused by sin?"
       },
       "answer": {
-        "zh": "人们抬瘫子来是要求医治，耶稣却先说：「小子，放心吧！你的罪赦了」（9:2）。文士心里想他在亵渎，因为在他们看来，只有神能赦罪（9:3）。耶稣接着问哪个容易说（9:5），并说他医治瘫子，是要叫人知道「人子在地上有赦罪的权柄」（9:6）。这里的医治成了一个可见的凭据，证明他有赦罪的权柄。这也提醒我们，人最深的需要，不只是身体的痊愈，更是与神之间的和好。",
-        "en": "The friends brought the man to be healed, yet Jesus first says, \"Take courage, son; your sins are forgiven\" (9:2). The scribes think he is blaspheming, because in their view only God can forgive sins (9:3). Jesus asks which is easier to say (9:5), and heals the man so that they may know \"the Son of Man has authority on earth to forgive sins\" (9:6). The visible healing becomes evidence for the invisible authority. It also reminds us that our deepest need is not only physical recovery but reconciliation with God."
+        "zh": "经文没有说这个人的瘫痪是因为他犯罪。耶稣先处理人最深的需要：与神和好。文士认为只有神能赦罪，所以说他僭妄；耶稣就用看得见的医治证明他那看不见的赦罪权柄。圣经别处明确反对把疾病一律看为个人犯罪的结果（约翰福音 9:1–3），我们也不应该这样看待病人。",
+        "en": "The text does not say his paralysis came from his sin. Jesus addresses the deepest need first: reconciliation with God. The scribes, believing only God forgives sins, call it blasphemy, so Jesus uses a visible healing to prove his invisible authority to forgive. Scripture elsewhere rejects treating illness as always the result of personal sin (John 9:1–3), and we should not view the sick that way."
       },
       "relatedVerses": [
         2,
-        3,
         5,
         6
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "为什么耶稣愿意和税吏、罪人一起吃饭？",
-        "en": "Why did Jesus eat with tax collectors and sinners?"
+        "zh": "税吏为什么被人看不起？耶稣呼召马太有什么意义？",
+        "en": "Why were tax collectors despised, and why does calling Matthew matter?"
       },
       "answer": {
-        "zh": "税吏替罗马政权收税，常被同胞视为叛徒和贪污者，「罪人」则指被认为不守律法的人。在当时，与人同席代表接纳与亲近，所以法利赛人很不满（9:11）。耶稣的回答是：「康健的人用不着医生，有病的人才用得着」（9:12），并引用何西阿书 6:6：「我喜爱怜恤，不喜爱祭祀」（9:13）。他不是说这些人没有罪，而是说他来就是要医治有病的人。他对罪人的接纳，是出于怜悯，而不是认可罪。",
-        "en": "Tax collectors collected revenue for the Roman regime and were often seen by their countrymen as traitors and extortioners, while \"sinners\" were those regarded as lax in keeping the law. Sharing a table signified acceptance and closeness, so the Pharisees objected (9:11). Jesus replies, \"It is not the healthy who need a doctor, but the sick\" (9:12), and quotes Hosea 6:6: \"I desire mercy, not sacrifice\" (9:13). He is not saying these people have no sin; he is saying he came to heal the sick. His welcome comes from mercy, not approval of sin."
+        "zh": "税吏为罗马或希律家族收税，常多收中饱私囊，被犹太同胞视为卖国者和罪人。耶稣呼召马太，又到他家与一群税吏和罪人同席，在当时是很大的冒犯，因为一同吃饭代表接纳。耶稣说「康健的人用不着医生，有病的人才用得着」：他来正是为了那些自知需要恩典的人。按传统，这卷福音书就归在这位马太名下。",
+        "en": "Tax collectors gathered taxes for Rome or the Herods, often overcharging to enrich themselves, and were seen by fellow Jews as traitors and sinners. Calling Matthew and dining with tax collectors and sinners was deeply offensive, since sharing a meal meant acceptance. Jesus says the healthy do not need a doctor, the sick do: he came for those who know they need grace. Tradition names this Matthew as the Gospel's author."
       },
       "relatedVerses": [
         9,
         10,
-        11,
-        12,
-        13
+        12
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Background"
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "新布、旧衣、新酒、旧皮袋的比喻是什么意思？",
-        "en": "What do the new patch and new wine illustrations mean?"
+        "zh": "「我喜爱怜恤，不喜爱祭祀」是什么意思？",
+        "en": "What does 'I desire mercy, not sacrifice' mean?"
       },
       "answer": {
-        "zh": "约翰的门徒问，为什么耶稣的门徒不禁食。耶稣先用婚宴作答：新郎在的时候，宾客不能哀恸（9:15）。他又说没有人把新布补在旧衣服上，也没有人把新酒装在旧皮袋里（9:16-17）。意思是，他带来的是新的东西，不能被硬塞进旧的框架里。这一点常被理解为：弥赛亚的到来带来了新的时代。至于每个细节各自指什么，解经家有不同的看法，但大意是清楚的：耶稣的临到带来了喜乐，也要求新的回应方式。",
-        "en": "John's disciples ask why Jesus' disciples do not fast. He first answers with a wedding: guests cannot mourn while the bridegroom is with them (9:15). Then he says no one sews unshrunk cloth on an old garment or pours new wine into old wineskins (9:16-17). What he brings is new and cannot be forced into old frameworks. This is commonly taken to mean that the Messiah's arrival has opened a new era. Interpreters differ on what each detail stands for, but the main point is clear: his coming brings joy and calls for a fresh way of responding."
+        "zh": "这句话引自何西阿书 6:6。先知不是说献祭没有用，而是说神更看重的是忠诚的爱（希伯来文 chesed）。法利赛人重视洁净规条，因此避开罪人；耶稣说，若宗教规矩使人失去对人的怜悯，就误解了神的心意。耶稣在 12:7 又引用了一次这句话，可见它是马太福音的重要主题。",
+        "en": "The quote is from Hosea 6:6. The prophet did not call sacrifice useless but said God values faithful love (Hebrew chesed) more. Pharisees, valuing purity rules, avoided sinners; Jesus says that when religious rules extinguish mercy toward people, God's heart has been misunderstood. Jesus quotes it again in 12:7, showing it is a key theme in Matthew."
       },
       "relatedVerses": [
-        14,
-        15,
-        16,
-        17
+        13
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "耶稣说女孩「不是死了，是睡着了」，是说她其实没有死吗？",
-        "en": "When Jesus says the girl is \"not dead but asleep,\" is he saying she hadn't really died?"
+        "zh": "新酒装在旧皮袋的比喻要说明什么？",
+        "en": "What does new wine in old wineskins mean?"
       },
       "answer": {
-        "zh": "管会堂的人说女儿「刚才死了」（9:18），耶稣到了之后说：「女孩子不是死，是睡着了」（9:24）。在圣经里，「睡」常用来形容死亡带着暂时性的意味，如约翰福音 11:11-14 中耶稣论拉撒路。耶稣这样说，是因为他即将叫她起来。众人嘲笑他，是因为他们觉得她确实已经死了。随后他拉着女孩的手，她就起来了（9:25）。这段话不是要否定死亡的真实，而是在预示耶稣对死亡的权柄。",
-        "en": "The synagogue leader says his daughter \"has just died\" (9:18), and Jesus says, \"The girl is not dead, but asleep\" (9:24). In Scripture, \"sleep\" is often used of death as something temporary, as when Jesus speaks of Lazarus in John 11:11-14. He says it because he is about to raise her, and the crowd laughs because they are sure she is dead. He then takes her by the hand and she gets up (9:25). The statement does not deny the reality of death; it foreshadows Jesus' authority over it."
+        "zh": "古代用羊皮袋装酒，新酒还会发酵膨胀，旧皮袋已经失去弹性，会被撑破。耶稣用这个比喻说明：他带来的天国是新的，不能只是被塞进原有的宗教形式里。新郎在的时候不禁食，是因为这是欢庆的时候；新郎被取去以后，门徒才会禁食，这暗示了他将来的受死。这不是说旧约全然无用，而是说需要新的形式承载新的生命。",
+        "en": "Wine was stored in skins; new wine still fermenting would burst old skins that had lost their stretch. Jesus' kingdom is new and cannot simply be squeezed into existing religious forms. The disciples do not fast while the bridegroom is present, a time of celebration; when he is taken away they will fast, hinting at his death. This does not make the Old Testament useless but calls for new forms to hold new life."
       },
       "relatedVerses": [
-        18,
-        23,
-        24,
-        25
+        15,
+        16,
+        17
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "患血漏的女人为什么要从后面摸耶稣的衣裳？",
+        "en": "Why did the bleeding woman touch Jesus' cloak from behind?"
+      },
+      "answer": {
+        "zh": "按利未记 15:25–27，她长期出血，被视为不洁，摸到的人也会沾染不洁。十二年来，她很可能被隔绝于群体和敬拜之外，又在医治上耗尽了钱财（马可福音 5:26）。她不敢公开求助，只想悄悄摸一下衣裳繸子。耶稣转过来，称她为「女儿」，公开宣告她的信救了她，这不仅医治了她的身体，也恢复了她的尊严和身份。",
+        "en": "Under Leviticus 15:25–27 her ongoing bleeding made her unclean, and anyone she touched became unclean. For twelve years she was probably cut off from community and worship and had spent all she had on doctors (Mark 5:26). Not daring to ask openly, she hoped to touch the fringe of his cloak unnoticed. Jesus turns, calls her 'daughter' and publicly declares her faith has healed her, restoring not only her body but her dignity and standing."
+      },
+      "relatedVerses": [
+        20,
+        21,
+        22
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -110,16 +123,15 @@
     {
       "id": "h1",
       "verses": [
-        12,
-        13
+        6
       ],
       "title": {
-        "zh": "我喜爱怜恤，不喜爱祭祀",
-        "en": "I desire mercy, not sacrifice"
+        "zh": "人子有赦罪的权柄",
+        "en": "Authority to Forgive"
       },
       "note": {
-        "zh": "耶稣引用何西阿书 6:6，提醒法利赛人：宗教的核心不是外在的仪式，而是怜悯。他来是要召罪人，而不是召自以为义的人。",
-        "en": "Quoting Hosea 6:6, Jesus reminds the Pharisees that religion's heart is mercy, not outward ritual. He came to call sinners, not the self-righteous."
+        "zh": "耶稣行神才能行的事：赦免罪。",
+        "en": "Jesus does what only God can do: forgive sins."
       },
       "badge": {
         "zh": "核心教导",
@@ -129,37 +141,51 @@
     {
       "id": "h2",
       "verses": [
-        20,
-        21,
-        22
+        13
       ],
       "title": {
-        "zh": "你的信救了你",
-        "en": "Your faith has healed you"
+        "zh": "召罪人",
+        "en": "Calling Sinners"
       },
       "note": {
-        "zh": "长血漏的女人在礼仪上被视为不洁，只敢暗暗摸耶稣的衣裳繸子。耶稣却回头看她，称她为「女儿」，使她不再隐藏，也不再孤单。",
-        "en": "The woman with the bleeding was ritually unclean and only dared to touch the fringe of Jesus' cloak in secret. Jesus turns, sees her, and calls her \"daughter,\" so that she is no longer hidden or alone."
+        "zh": "耶稣来是为了自知需要恩典的人。",
+        "en": "Jesus came for those who know they need grace."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h3",
       "verses": [
-        36,
-        37,
-        38
+        22
+      ],
+      "title": {
+        "zh": "女儿，放心",
+        "en": "Take Heart, Daughter"
+      },
+      "note": {
+        "zh": "耶稣恢复被排斥者的尊严。",
+        "en": "Jesus restores dignity to the excluded."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        36
       ],
       "title": {
         "zh": "如同羊没有牧人",
-        "en": "Like sheep without a shepherd"
+        "en": "Sheep Without a Shepherd"
       },
       "note": {
-        "zh": "耶稣看见群众，就动了慈心。他说庄稼多，工人少，要门徒为此祷告。这既是怜悯的眼光，也是下一章差遣门徒的铺垫。",
-        "en": "Seeing the crowds, Jesus is moved with compassion. He says the harvest is plentiful but the workers few, and asks his disciples to pray. It is both a look of compassion and the lead-in to the sending of the Twelve in the next chapter."
+        "zh": "耶稣的使命出自对群众的怜悯。",
+        "en": "Jesus' mission flows from compassion for the crowds."
       },
       "badge": {
         "zh": "关键转折",
@@ -169,40 +195,48 @@
   ],
   "verseNotes": [
     {
+      "verse": 1,
+      "word": "自己的城",
+      "note": {
+        "zh": "指迦百农，耶稣事奉的基地（4:13）。",
+        "en": "Capernaum, his ministry base (4:13)."
+      }
+    },
+    {
       "verse": 9,
       "word": "马太",
       "note": {
-        "zh": "马太原本是税吏，后来成为十二使徒之一。传统上认为他是这卷福音书的作者。",
-        "en": "Matthew was a tax collector who became one of the Twelve. Tradition holds that he wrote this Gospel."
+        "zh": "马可、路加称他为「利未」。",
+        "en": "Mark and Luke call him Levi."
       }
     },
     {
       "verse": 20,
-      "word": "衣裳繸子",
+      "word": "衣裳的繸子",
       "note": {
-        "zh": "按律法，以色列人要在衣服的边上缀上繸子，提醒自己遵行神的命令（民数记 15:38-39）。",
-        "en": "Israelites were commanded to put tassels on the corners of their garments as reminders to obey God's commands (Numbers 15:38-39)."
+        "zh": "律法要求以色列人衣角缝上繸子（民数记 15:38）。",
+        "en": "The Law required tassels on garments (Numbers 15:38)."
       }
     },
     {
       "verse": 23,
       "word": "吹手",
       "note": {
-        "zh": "古时犹太人办丧事常请吹笛的人和哭丧的人，这说明女孩的死在当时已被公开认定。",
-        "en": "At Jewish funerals of that time, flute players and mourners were commonly hired, which shows the girl's death was already publicly accepted."
+        "zh": "当时丧事中雇请的吹笛哀哭者。",
+        "en": "Hired mourners and flute players at funerals."
       }
     },
     {
-      "verse": 27,
-      "word": "大卫的儿子",
+      "verse": 37,
+      "word": "庄稼多，工人少",
       "note": {
-        "zh": "这是对弥赛亚的称呼，表示这两个瞎子相信耶稣是应许的大卫后裔。他们虽然看不见，却说出了人们没有看见的真相。",
-        "en": "This is a messianic title, showing the blind men believed Jesus was the promised descendant of David. Though unable to see, they spoke what many others missed."
+        "zh": "比喻许多人预备好接受神国的信息。",
+        "en": "Many are ready to receive the kingdom message."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "耶稣没有等人先收拾干净才靠近，他走向病人、税吏和被人躲避的人。我们也可以问问自己：身边有没有一个被冷落的人，是我们可以主动打个招呼、陪他坐一会儿的？",
-    "en": "Jesus did not wait for people to clean themselves up before drawing near; he went to the sick, the tax collectors and the avoided. We might ask whether there is someone nearby who has been left out, someone we could greet or simply sit with for a while."
+    "zh": "耶稣与人们看不起的人同席，转身寻找悄悄摸他的人，看见困苦的群众就动了怜悯。今天可以留意那些被边缘化、羞于求助的人，主动给他们一份尊重。若你自己正在羞耻中，耶稣也同样会转过身来，叫你「女儿」或「孩子」。",
+    "en": "Jesus dines with the despised, turns to find the one who touched him secretly, and is moved by the harassed crowds. Notice today those on the margins or ashamed to ask for help, and offer them respect. If you yourself carry shame, Jesus turns to you too and calls you 'daughter' or 'child'."
   }
 }

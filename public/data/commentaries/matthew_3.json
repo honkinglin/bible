@@ -2,101 +2,116 @@
   "bookId": "matthew",
   "chapter": 3,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 3 章：旷野的呼声与天上的声音",
-    "en": "Matthew 3: A Voice in the Wilderness, a Voice from Heaven"
+    "zh": "马太福音 第 3 章：施洗约翰与耶稣受洗",
+    "en": "Matthew 3: John the Baptist and the Baptism of Jesus"
   },
   "subtitle": {
-    "zh": "施洗约翰呼召人悔改，耶稣受洗时，天父亲自宣告他是爱子。",
-    "en": "John calls the people to repent, and at Jesus' baptism the Father himself declares him his beloved Son."
+    "zh": "这是我的爱子，我所喜悦的",
+    "en": "This is My beloved Son, in whom I am well pleased!"
   },
   "readingTime": "5 min",
   "funOverview": {
-    "zh": "经过前两章，耶稣的童年一笔带过，马太直接跳到他成年、开始公开事奉的时候。施洗约翰在犹太旷野传道，呼召人「悔改」，因为「天国近了」。他穿骆驼毛衣服，吃蝗虫和野蜜，很像旧约的先知。许多人到约旦河认罪受洗，连法利赛人和撒都该人也来了，约翰却严厉地警告他们，光有血统和宗教身份是不够的。随后，耶稣从加利利来受洗，约翰一度推辞。耶稣出水时，天开了，圣灵如鸽子降下，天上有声音宣告：「这是我的爱子，我所喜悦的。」这是耶稣公开事奉的起点。",
-    "en": "After the first two chapters, which touch on Jesus' infancy, Matthew leaps ahead to the time he is grown and about to begin his public work. John the Baptist is preaching in the Judean wilderness, calling people to repent because the kingdom of heaven is near. With his camel-hair clothing and diet of locusts and wild honey, he looks very much like an Old Testament prophet. Crowds come to the Jordan to confess their sins and be baptized, including Pharisees and Sadducees, whom John sternly warns that ancestry and religious standing are not enough. Then Jesus comes from Galilee to be baptized, and John at first objects. As Jesus comes up from the water, heaven opens, the Spirit descends like a dove, and a voice declares, \"This is My beloved Son, in whom I am well pleased.\" His public ministry begins here."
+    "zh": "施洗约翰在犹太的旷野传道说：「天国近了，你们应当悔改！」他就是以赛亚所说「在旷野有人声喊着」的那位（1–3）。他穿骆驼毛的衣服，吃蝗虫野蜜，许多人来承认罪，在约旦河受洗（4–6）。他斥责来受洗的法利赛人和撒都该人，要他们结出与悔改相称的果子，不要倚仗亚伯拉罕是祖宗（7–10）。他说后来的那位比他更大，要用圣灵与火施洗（11–12）。耶稣来受洗，约翰想拦阻，耶稣说当尽诸般的义；受洗后天开了，圣灵如鸽子降下，天上有声音说「这是我的爱子」（13–17）。",
+    "en": "John the Baptist preaches in the Judean wilderness, 'Repent, for the kingdom of heaven is near'; he is the 'voice crying in the wilderness' of Isaiah (1–3). Clothed in camel's hair and eating locusts and wild honey, he baptises crowds in the Jordan as they confess their sins (4–6). He rebukes Pharisees and Sadducees, telling them to bear fruit worthy of repentance and not to rely on Abraham as their father (7–10). The one coming after him is greater and will baptise with the Spirit and fire (11–12). Jesus comes to be baptised; John objects, but Jesus says it fulfils all righteousness. Heaven opens, the Spirit descends like a dove, and a voice says, 'This is my beloved Son' (13–17)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「悔改」是什么意思？",
-        "en": "What does \"repent\" mean?"
+        "zh": "「天国」是什么意思？和「神的国」一样吗？",
+        "en": "What is 'the kingdom of heaven'? Is it the same as 'the kingdom of God'?"
       },
       "answer": {
-        "zh": "「悔改」在希腊文是 metanoia，字面带有「心思改变」的意思，不只是感到难过，而是转向，生活方向也随之改变。所以约翰接着说：「你们要结出果子来，与悔改的心相称」（3:8）。他要求的是行动上的改变，而不只是口头承认。「天国近了」（3:2）说明悔改的缘由：神的王权即将以新的方式临到，人需要预备自己迎接。「天国」在马太福音中常用来指神的统治，这是犹太读者常用的敬畏式说法。",
-        "en": "The Greek word is metanoia, which carries the sense of a change of mind, and not just feeling sorry: it is a turning, and life's direction changes with it. That is why John goes on to say, \"Produce fruit, then, in keeping with repentance\" (3:8). He asks for changed lives, not only words of confession. \"The kingdom of heaven is near\" (3:2) gives the reason: God's reign is about to arrive in a new way, and people need to prepare. \"Kingdom of heaven\" is Matthew's usual phrase for God's rule, using a reverent wording familiar to Jewish readers."
+        "zh": "马太多用「天国」，马可、路加在平行经文中用「神的国」，两者指同一件事。犹太人出于敬畏常避免直接说「神」，以「天」代称。「国」重点不是一块地方，而是神的统治与王权：神开始在耶稣身上实现他的统治，带来医治、赦免与公义。它不只是死后去的天堂，也包括现在就进入神的掌管。",
+        "en": "Matthew mostly says 'kingdom of heaven' where Mark and Luke have 'kingdom of God'; they mean the same. Jews out of reverence often avoided saying 'God' and used 'heaven' instead. 'Kingdom' means not mainly a place but God's reign and rule: God begins to exercise his rule in Jesus, bringing healing, forgiveness and justice. It is not only heaven after death but entering God's rule now."
       },
       "relatedVerses": [
-        2,
-        8
+        2
       ],
       "tag": {
         "zh": "原文词义",
-        "en": "Word Meaning"
+        "en": "Original Language"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "约翰为什么对法利赛人和撒都该人那么严厉？",
-        "en": "Why was John so harsh with the Pharisees and Sadducees?"
+        "zh": "约翰为什么穿骆驼毛衣服、吃蝗虫野蜜？",
+        "en": "Why did John wear camel's hair and eat locusts and honey?"
       },
       "answer": {
-        "zh": "约翰称他们为「毒蛇的种类」，问是谁指示他们逃避「将来的愤怒」（3:7）。他最担心的是一种错觉：「有亚伯拉罕为我们的祖宗」（3:9），以为凭着祖先和宗教身份就足够了。约翰说，神能从石头中兴起亚伯拉罕的子孙，也就是说，血统不能代替悔改。他用「斧子放在树根上」（3:10）来表示审判已经迫近。这并不是说所有法利赛人和撒都该人都一样，他是针对那种自以为无需悔改的态度。",
-        "en": "John calls them a \"brood of vipers\" and asks who warned them to flee \"the coming wrath\" (3:7). His chief concern is the illusion in \"We have Abraham as our father\" (3:9), the belief that ancestry and religious standing were enough. John says God can raise up children for Abraham from stones, so descent cannot replace repentance. The \"axe at the root of the trees\" (3:10) shows judgment is close at hand. He is not claiming every Pharisee and Sadducee was the same; he is confronting an attitude that thinks it has no need to repent."
+        "zh": "这身装束让人想起先知以利亚，「身穿毛衣，腰束皮带」（列王纪下 1:8）。玛拉基书 4:5 预言以利亚要在耶和华的日子以前来，耶稣后来说约翰就是那要来的以利亚（马太福音 11:14）。蝗虫按利未记 11:22 是可吃的，野蜜是旷野的天然食物。他的简朴生活本身就是对舒适宗教的挑战。",
+        "en": "The outfit recalls the prophet Elijah, 'a hairy man with a leather belt' (2 Kings 1:8). Malachi 4:5 promised Elijah would come before the day of the LORD, and Jesus later says John is the Elijah who was to come (Matthew 11:14). Locusts were permitted food (Leviticus 11:22), and wild honey was the wilderness's natural fare. His simple life itself challenged comfortable religion."
       },
       "relatedVerses": [
-        7,
-        8,
-        9,
-        10
+        4
       ],
       "tag": {
-        "zh": "常见误解",
-        "en": "Misconception"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "耶稣没有罪，为什么还要受悔改的洗？",
-        "en": "Why was Jesus baptized if he had no sin to repent of?"
+        "zh": "约翰为什么严厉斥责法利赛人和撒都该人？",
+        "en": "Why did John rebuke the Pharisees and Sadducees so harshly?"
       },
       "answer": {
-        "zh": "约翰自己也有这个疑问：「我当受你的洗，你反倒上我这里来吗？」（3:14）耶稣的回答是：「我们理当这样尽诸般的义」（3:15）。这句话的含义，解经家有不同的看法，常见的理解是：耶稣借此与要被拯救的百姓站在一起，并顺服父神的安排，开始他的使命。这并不是他需要悔改，而是他愿意与人同在。至于这句话更细的意思，经文没有展开，需要谨慎对待。",
-        "en": "John himself raised this very question: \"I need to be baptized by You, and do You come to me?\" (3:14). Jesus answers that it is fitting \"to fulfill all righteousness in this way\" (3:15). Interpreters understand this somewhat differently, but a common reading is that Jesus stands with the people he came to save and submits to the Father's plan as he begins his mission. It does not mean he needed to repent; it shows he was willing to be with us. The text does not spell out the phrase any further, so we should hold the details loosely."
+        "zh": "「毒蛇的种类」是很重的话。约翰指出的问题是：他们以为身为亚伯拉罕的子孙就自然安全，受洗只是宗教形式，生命却没有改变。约翰说神能从石头中为亚伯拉罕兴起子孙，血统和身份不能代替悔改。这段话针对的是自以为义的领袖，而不是整个犹太民族；约翰自己和来受洗的群众也都是犹太人。",
+        "en": "'Brood of vipers' is strong language. John's point: they assumed descent from Abraham made them safe and treated baptism as ritual while their lives were unchanged. God can raise children for Abraham from stones; lineage and status cannot replace repentance. The words target self-righteous leaders, not the Jewish people as a whole; John and the crowds he baptised were themselves Jewish."
       },
       "relatedVerses": [
-        13,
-        14,
-        15
+        7,
+        8,
+        9
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「圣灵与火的洗」是什么意思？",
-        "en": "What is a baptism \"with the Holy Spirit and with fire\"?"
+        "zh": "耶稣没有罪，为什么要受「悔改的洗」？",
+        "en": "Why was the sinless Jesus baptised with a baptism of repentance?"
       },
       "answer": {
-        "zh": "约翰说自己是用水施洗，而「在我以后来的」那一位，要用「圣灵与火」施洗（3:11）。接着他描述簸麦子：麦子收进仓，糠用不灭的火烧尽（3:12）。这里的「火」，解经家有不同理解：有人认为指洁净和炼净，有人认为指审判，有人认为两层意思兼有。无论如何，约翰要表达的是：那位来者的使命，比他自己的更大，而且要把人分开。",
-        "en": "John says he baptizes with water, but the one coming after him will baptize \"with the Holy Spirit and with fire\" (3:11). He then pictures winnowing: wheat gathered into the barn, chaff burned with unquenchable fire (3:12). Interpreters differ on what the fire means: some take it as cleansing and refining, some as judgment, and some as both. In any case John's point is that the coming one has a far greater mission than his own, and that his work will sort people out."
+        "zh": "约翰自己也觉得不对：「我当受你的洗。」耶稣回答说「我们理当这样尽诸般的义」。常见的理解是：耶稣与需要悔改的百姓站在一起，认同他们，开始他代替罪人的使命；同时，他顺服神的计划，为门徒立下榜样。这也是他公开事奉的开始，父神在此为他作见证。",
+        "en": "John himself objects: 'I need to be baptised by you.' Jesus answers that it is fitting 'to fulfil all righteousness'. A common understanding: Jesus stands with the people who need repentance, identifying with them and beginning his mission on behalf of sinners; he also obeys God's plan and sets an example. It marks the start of his public ministry, with the Father bearing witness."
       },
       "relatedVerses": [
-        11,
-        12
+        14,
+        15
       ],
       "tag": {
-        "zh": "原文词义",
-        "en": "Word Meaning"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "受洗时天上的声音和鸽子有什么意义？",
+        "en": "What do the voice and the dove at the baptism mean?"
+      },
+      "answer": {
+        "zh": "「这是我的爱子，我所喜悦的」结合了诗篇 2:7（神对所立君王说「你是我的儿子」）和以赛亚书 42:1（「我所喜悦的」仆人）。耶稣既是君王，又是受苦的仆人。圣灵如鸽子降下，象征神的灵膏抹他。父的声音、子的受洗、圣灵的降临同时出现，基督教传统常在这里看见三位一体的启示。",
+        "en": "'This is my beloved Son, in whom I am well pleased' combines Psalm 2:7 (God to his king, 'You are my Son') with Isaiah 42:1 (the servant 'in whom I delight'). Jesus is both king and suffering servant. The Spirit descending like a dove signifies God's anointing. With the Father's voice, the Son's baptism and the Spirit's descent together, Christian tradition often sees a revelation of the Trinity here."
+      },
+      "relatedVerses": [
+        16,
+        17
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -104,88 +119,120 @@
     {
       "id": "h1",
       "verses": [
-        3
+        2
       ],
       "title": {
-        "zh": "预备主的道",
-        "en": "Prepare the way of the Lord"
+        "zh": "天国近了",
+        "en": "The Kingdom Is Near"
       },
       "note": {
-        "zh": "马太引用以赛亚书 40:3，说约翰就是旷野中呼喊的声音。他的使命不是自己成为中心，而是替另一位铺路，为那位要来的主预备人心。",
-        "en": "Matthew quotes Isaiah 40:3 to say that John is the voice crying in the wilderness. His role is not to be the center but to pave the way for another, preparing hearts for the Lord who is coming."
-      },
-      "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        16,
-        17
-      ],
-      "title": {
-        "zh": "这是我的爱子",
-        "en": "This is my beloved Son"
-      },
-      "note": {
-        "zh": "圣子在水中、圣灵如鸽子降下、圣父从天上说话，三位同时出现。天父宣告耶稣的身份，并表明喜悦。这也是教会后来理解三位一体的重要经文之一。",
-        "en": "The Son stands in the water, the Spirit descends like a dove, and the Father speaks from heaven, so all three persons appear together. The Father declares Jesus' identity and his delight in him, and this passage later became one of the key texts in the church's understanding of the Trinity."
-      },
-      "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
-      }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        8,
-        9
-      ],
-      "title": {
-        "zh": "与悔改相称的果子",
-        "en": "Fruit in keeping with repentance"
-      },
-      "note": {
-        "zh": "真正的悔改要在生活里结出果子。约翰提醒人，不要拿祖先或宗教身份当作依靠，这对每个时代的人都是提醒。",
-        "en": "Real repentance bears fruit in how we live. John warns people not to rest on their ancestors or religious identity, and that warning applies in every age."
+        "zh": "约翰的信息是悔改，因为神的统治即将来到。",
+        "en": "John's message is repentance because God's reign is arriving."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        8
+      ],
+      "title": {
+        "zh": "结出果子与悔改的心相称",
+        "en": "Fruit Worthy of Repentance"
+      },
+      "note": {
+        "zh": "真悔改会改变生活，不只是宗教形式。",
+        "en": "True repentance changes life, not just ritual."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "用圣灵与火施洗",
+        "en": "Baptising with Spirit and Fire"
+      },
+      "note": {
+        "zh": "后来的那位要带来更深的更新与洁净。",
+        "en": "The coming one brings deeper renewal and cleansing."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "我的爱子",
+        "en": "My Beloved Son"
+      },
+      "note": {
+        "zh": "耶稣公开事奉开始时，父神宣告他的身份。",
+        "en": "At the start of his ministry the Father declares Jesus' identity."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 4,
-      "word": "蝗虫",
+      "verse": 1,
+      "word": "旷野",
       "note": {
-        "zh": "蝗虫在摩西律法中属于可以吃的洁净昆虫（利未记 11:22），是旷野里常见的食物，与野蜜一起显出约翰简朴的生活。",
-        "en": "Locusts were among the insects permitted as food under the law (Leviticus 11:22), and were a common wilderness food. With wild honey they show the simplicity of John's life."
+        "zh": "以色列出埃及后蒙引导的地方，象征新的开始。",
+        "en": "Where Israel was led after the exodus, a sign of new beginnings."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "预备主的道",
+      "note": {
+        "zh": "引自以赛亚书 40:3，原指被掳归回的路。",
+        "en": "From Isaiah 40:3, originally the road home from exile."
       }
     },
     {
       "verse": 6,
-      "word": "受洗",
+      "word": "约旦河",
       "note": {
-        "zh": "「受洗」的希腊文原意有「浸入水中」的意思。约翰的洗与悔改、认罪连在一起，表示人愿意转向神。",
-        "en": "The Greek word for baptize carries the sense of immersing in water. John's baptism was bound up with repentance and confession, signifying a person's willingness to turn to God."
+        "zh": "以色列人进入应许之地时所过的河。",
+        "en": "The river Israel crossed into the promised land."
       }
     },
     {
-      "verse": 11,
-      "word": "提鞋",
+      "verse": 10,
+      "word": "斧子放在树根上",
       "note": {
-        "zh": "替人拿鞋是奴仆做的卑微工作。约翰用这个说法表示，他连做那位来者的奴仆都不配。",
-        "en": "Carrying a person's sandals was menial servant's work. John uses it to say he is not even worthy to be the servant of the one who is coming."
+        "zh": "审判迫近的比喻。",
+        "en": "An image of imminent judgment."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "簸箕",
+      "note": {
+        "zh": "扬净麦子、分开糠秕的工具。",
+        "en": "A tool for separating wheat from chaff."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "约翰让路给耶稣，也提醒我们不要把信仰当成一种身份标签，而要看生活是否真正转向神。我们不妨问问自己，最近有没有哪一件事，是需要认真回转的？不必急着自责，带着坦诚，把它交给神。",
-    "en": "John steps aside so that Jesus can be seen, and he also warns us not to treat faith as a mere label but to ask whether our lives are truly turning toward God. We might ask ourselves whether there is something lately that needs a real turn. There is no need for harsh self-reproach; we can bring it honestly to God."
+    "zh": "悔改不是一次性的情绪，而是方向的改变，会在日常生活中结出果子。也不要倚靠家庭背景或宗教身份。耶稣在事奉开始以前，先听见父说「这是我的爱子」：我们的服事也要从被神接纳的身份出发，而不是为了赢得接纳。",
+    "en": "Repentance is not a passing emotion but a change of direction that bears fruit in daily life. Do not rely on family background or religious status. Before his ministry began, Jesus heard the Father say 'my beloved Son'. Our service, too, flows from being accepted by God, not from trying to earn acceptance."
   }
 }

@@ -2,78 +2,74 @@
   "bookId": "matthew",
   "chapter": 6,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 6 章：在暗中察看的天父",
-    "en": "Matthew 6: The Father Who Sees in Secret"
+    "zh": "马太福音 第 6 章：登山宝训：暗中的敬虔与不要忧虑",
+    "en": "Matthew 6: The Sermon on the Mount: Secret Devotion and Freedom from Worry"
   },
   "subtitle": {
-    "zh": "施舍、祷告、禁食、钱财与忧虑，耶稣把目光从人的眼光转向天父。",
-    "en": "Giving, prayer, fasting, money and worry: Jesus turns our eyes from human approval to the Father."
+    "zh": "你们要先求他的国和他的义，这些东西都要加给你们了",
+    "en": "But seek first the kingdom of God and His righteousness, and all these things will be added unto you"
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "第 6 章延续山上宝训。耶稣提醒门徒，信仰生活不是做给人看的。他先谈三件常见的敬虔实践：施舍、祷告、禁食，每一件都要避免「故意叫人看见」，因为天父「在暗中察看」。在祷告的部分，他教导了「主祷文」。接着他谈到钱财：不要为自己在地上积攒财宝，因为「你的财宝在哪里，你的心也在那里」，人不能又事奉神，又事奉玛门。最后，他劝人不要为吃穿忧虑，要看天上的飞鸟和野地的百合花，先求神的国和神的义。整章的核心是：我们的天父知道我们的需要。",
-    "en": "Chapter 6 continues the Sermon on the Mount. Jesus reminds his disciples that faith is not a performance for others. He takes three common acts of devotion, giving, prayer and fasting, and warns against doing them to be seen, because the Father sees in secret. In the section on prayer he teaches what we call the Lord's Prayer. He then speaks about money: do not store up treasure on earth, for where your treasure is, your heart will be also, and no one can serve both God and money. Finally he urges his hearers not to worry about food and clothing, pointing to the birds and the lilies, and to seek first God's kingdom and righteousness. The thread running through it all is that our Father knows what we need."
+    "zh": "耶稣提醒门徒不要把善事行在人面前，故意叫人看见（1）。施舍、祷告、禁食都要在暗中，天父在暗中察看，必然报答（2–6、16–18）。他教导主祷文：愿父的名被尊为圣，愿他的国降临，赐日用的饮食，赦免我们的债，救我们脱离凶恶（7–13）；并说要饶恕人的过犯（14–15）。不要为自己积攒财宝在地上，要积攒在天上；眼睛是身上的灯；一个人不能事奉两个主（19–24）。不要为吃穿忧虑，看天上的飞鸟、野地的百合花，要先求神的国和神的义，明天自有明天的忧虑（25–34）。",
+    "en": "Jesus warns against doing good deeds in order to be seen (1). Giving, prayer and fasting should be done in secret, and the Father who sees in secret will reward (2–6, 16–18). He teaches the Lord's Prayer: may the Father's name be hallowed and his kingdom come; give daily bread, forgive our debts, deliver us from evil (7–13); and says we must forgive others (14–15). Store treasure in heaven rather than on earth; the eye is the lamp of the body; no one can serve two masters (19–24). Do not worry about food or clothing: look at the birds and the lilies, seek first God's kingdom and righteousness, for tomorrow will worry about itself (25–34)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣为什么说不要在人面前行善？这是否与「叫他们看见你们的好行为」（马太福音 5:16）冲突？",
-        "en": "Why does Jesus say not to do good before others, when Matthew 5:16 says to let our light shine?"
+        "zh": "「不要叫左手知道右手所做的」，是说不能公开做善事吗？",
+        "en": "Does 'don't let your left hand know' forbid doing good publicly?"
       },
       "answer": {
-        "zh": "两处并不矛盾，关键在动机。马太福音 5:16 的目的是让人「将荣耀归给你们在天上的父」；而本章反对的是「故意叫人看见」，是为了得人的称赞（6:1, 2, 5）。耶稣说，这样的人「已经得了他们的赏赐」，也就是别人的称赞已经是他们所得的全部了。真正的敬虔是向天父的，行善时不必刻意隐瞒，只是心里不要想着被人看见。这需要不断地省察自己的内心。",
-        "en": "They do not conflict; the difference is motive. Matthew 5:16 aims at people glorifying \"your Father in heaven,\" while this chapter condemns acts done to be seen and honored by others (6:1, 2, 5). Such people, Jesus says, \"already have their full reward\": human praise is all they will get. True devotion is directed to the Father. We need not hide our good deeds deliberately, but we should not be thinking about being noticed. This takes ongoing honesty about our own hearts."
+        "zh": "不是。5:16 耶稣才说要让人看见门徒的好行为，好荣耀天父。两处的差别在于动机：5 章是让人看见而归荣耀给神，6 章是为了让人称赞自己。「左手不知道右手」是夸张的说法，意思是连自己也不要沾沾自喜地记账。问题不在于公开或私下，而在于做给谁看。",
+        "en": "No. In 5:16 Jesus said to let people see disciples' good deeds so they glorify the Father. The difference is motive: in chapter 5 people see and glorify God; in chapter 6 the aim is one's own praise. 'Don't let your left hand know' is hyperbole: don't even keep a self-satisfied tally. The issue is not public versus private but whose applause we seek."
       },
       "relatedVerses": [
         1,
-        2,
         3,
         4
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "主祷文教我们怎样祷告？",
-        "en": "What does the Lord's Prayer teach us about how to pray?"
+        "zh": "主祷文的结构有什么特点？",
+        "en": "How is the Lord's Prayer structured?"
       },
       "answer": {
-        "zh": "耶稣先说，不要像外邦人那样用许多重复话，因为天父早已知道我们的需要（6:7-8）。然后教导祷告的样式：先称「我们在天上的父」，求神的名被尊为圣、神的国降临、神的旨意成就（6:9-10）；再求日用饮食、赦免和保守（6:11-13）。这个次序提醒我们，先以神为中心，然后才带着自己的需要。这里用的是「我们」，说明这是信徒一起的祷告。「日用的饮食」表示每天的倚靠。",
-        "en": "Jesus first says not to babble like pagans, since the Father knows what we need before we ask (6:7-8). He then gives a pattern: we address \"Our Father in heaven\" and ask that his name be hallowed, his kingdom come and his will be done (6:9-10), before asking for daily bread, forgiveness and protection (6:11-13). The order shows that we begin with God, then bring our needs. The prayer is in the plural, \"our,\" so it is prayed together with other believers, and \"daily bread\" expresses day-by-day dependence."
+        "zh": "主祷文先以神为中心：愿你的名被尊为圣、愿你的国降临、愿你的旨意行在地上。然后才转向人的需要：日用的饮食、罪的赦免、在试探与凶恶中的保守。「我们的父」是群体的祷告，不是单独的「我的」。许多抄本和教会传统在结尾加上「因为国度、权柄、荣耀全是你的」，较早的抄本没有这句，和合本把它放在正文中。",
+        "en": "The prayer begins centred on God: hallowed be your name, your kingdom come, your will be done on earth. Only then does it turn to human needs: daily bread, forgiveness, protection in temptation and from evil. 'Our Father' is a communal prayer, not 'my'. Many manuscripts and church traditions add 'for yours is the kingdom, the power and the glory'; earlier manuscripts lack it, and the CUV keeps it in the text."
       },
       "relatedVerses": [
-        7,
-        8,
         9,
         10,
         11,
-        12,
         13
       ],
       "tag": {
-        "zh": "生命应用",
-        "en": "Life Application"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「你们不饶恕人，天父也必不饶恕你们」，是说我们的得救要靠自己饶恕别人吗？",
-        "en": "\"If you do not forgive men, neither will your Father forgive you.\" Does our salvation depend on our forgiving others?"
+        "zh": "「不饶恕人，天父也不饶恕你们」，是说饶恕要靠我们挣来吗？",
+        "en": "'If you don't forgive, your Father won't forgive you.' Must we earn forgiveness?"
       },
       "answer": {
-        "zh": "这是一句很严肃的话（6:14-15），许多人读来感到不安。耶稣在祷告里已经把「免我们的债，如同我们免了人的债」连在一起（6:12）。多数解经家认为，这里说的是：真正领受了神饶恕的人，心里会有饶恕别人的倾向；一个始终不肯饶恕人的人，显出他并没有真正明白自己所领受的恩典。至于这句话和因信称义之间的关系，教会内有不同的解释，但都强调，饶恕不是换取救恩的代价，而是蒙恩的表现。可参考耶稣在马太福音 18:21-35 讲的比喻。",
-        "en": "This is a sobering saying (6:14-15), and many readers find it unsettling. In the prayer itself Jesus has already linked \"forgive us our debts, as we also have forgiven our debtors\" (6:12). Most interpreters take it to mean that those who have truly received God's forgiveness are disposed to forgive others, while a person who stubbornly refuses shows that they have not grasped the grace they received. Christians explain how this fits with justification by faith in various ways, but all stress that forgiving is not a price paid to buy salvation; it is the fruit of grace. Jesus' parable in Matthew 18:21-35 is a helpful companion."
+        "zh": "这段话不是说神的赦免是我们饶恕别人换来的报酬，而是说：真正领受过神赦免的人，会被改变成愿意饶恕的人；拒绝饶恕显示人并没有真正明白恩典（参 18:21–35 不饶恕人的仆人）。饶恕也不等于假装没有受伤、不等于立刻和解或恢复信任，更不等于让加害者继续伤害自己。饶恕常常是一个过程，可以在寻求公义和保护的同时进行。",
+        "en": "This does not make God's forgiveness a wage paid for ours; rather, those truly forgiven by God are changed into people willing to forgive, and refusing to forgive shows grace has not really been grasped (cf. the unforgiving servant, 18:21–35). Forgiveness is not pretending you were not hurt, nor instant reconciliation or restored trust, and certainly not allowing an offender to keep harming you. It is often a process and can go alongside seeking justice and protection."
       },
       "relatedVerses": [
         12,
@@ -81,30 +77,48 @@
         15
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「不要忧虑」是叫我们不用计划、不用工作吗？",
-        "en": "Does \"do not worry\" mean we shouldn't plan or work?"
+        "zh": "「玛门」是什么？为什么不能同时事奉神和玛门？",
+        "en": "What is 'mammon'? Why can't we serve God and money?"
       },
       "answer": {
-        "zh": "耶稣说不要为吃什么、穿什么忧虑，并指着飞鸟和百合花（6:25-30）。但他并没有说鸟儿不觅食，也没有叫人懒惰。他反对的是被忧虑所辖制，因为忧虑无法使寿数多加一刻（6:27）。他的论证是：神既看顾飞鸟和野草，更会看顾比它们贵重的人。他要人「先求他的国和他的义」（6:33），然后相信需要会被供应。这不是让人对未来麻木，而是把担子交给天父。一天的难处一天当就够了（6:34）。",
-        "en": "Jesus says not to worry about what to eat or wear, pointing to birds and lilies (6:25-30). He does not say birds don't forage or that people should be idle. What he forbids is being ruled by anxiety, which cannot add an hour to one's life (6:27). His argument is that if God cares for birds and grass, he will surely care for people, who are worth far more. He tells us to \"seek first the kingdom of God and His righteousness\" (6:33) and to trust that our needs will be met. This is not indifference to the future but handing the burden to the Father. Today has enough trouble of its own (6:34)."
+        "zh": "「玛门」是亚兰文，指财富、钱财，在这里几乎被拟人化成一个主人。耶稣不是说钱本身是恶的，而是说钱会要求人的忠诚、安全感和时间。「事奉」原文是奴仆对主人的全然归属，一个奴仆不能同时完全属于两个主人。问题在于谁是心里最终的倚靠。",
+        "en": "'Mammon' is Aramaic for wealth, here almost personified as a master. Jesus does not say money is evil in itself, but that it demands our loyalty, security and time. 'Serve' means a slave's total belonging to a master, and a slave cannot fully belong to two. The question is what our heart finally relies on."
+      },
+      "relatedVerses": [
+        19,
+        21,
+        24
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「不要忧虑」是说焦虑的人信心不够吗？",
+        "en": "Does 'do not worry' mean anxious people lack faith?"
+      },
+      "answer": {
+        "zh": "耶稣邀请门徒看飞鸟和百合花，记得天父看顾他们，把注意力从明天的不确定转向今天的信靠。这是邀请，不是责备。焦虑症是一种可以治疗的健康问题，与信心的大小不能简单划等号；寻求医生或心理咨询的帮助，和信靠神并不矛盾。耶稣也没有说门徒不必工作：飞鸟也要觅食，只是不被忧虑辖制。",
+        "en": "Jesus invites disciples to look at birds and lilies and remember the Father's care, turning attention from tomorrow's uncertainty to trust today. It is an invitation, not a rebuke. Anxiety disorders are treatable health conditions and cannot simply be equated with weak faith; seeking a doctor or counsellor does not contradict trusting God. Nor does Jesus say disciples need not work: birds still forage, but are not ruled by worry."
       },
       "relatedVerses": [
         25,
         26,
-        27,
-        33,
         34
       ],
       "tag": {
         "zh": "常见误解",
-        "en": "Misconception"
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -112,19 +126,15 @@
     {
       "id": "h1",
       "verses": [
-        9,
-        10,
-        11,
-        12,
-        13
+        6
       ],
       "title": {
-        "zh": "主祷文",
-        "en": "The Lord's Prayer"
+        "zh": "在暗中察看的父",
+        "en": "The Father Who Sees in Secret"
       },
       "note": {
-        "zh": "这是耶稣亲自教导的祷告样式。它从「我们在天上的父」开始，先关注神的名、国、旨意，再谈到饮食、饶恕和保守，涵盖了信徒生活的主要需要。",
-        "en": "This is the pattern of prayer Jesus himself taught. It begins with \"Our Father in heaven,\" turns first to God's name, kingdom and will, and then to food, forgiveness and protection, covering the main needs of the believer's life."
+        "zh": "真正的敬虔面向神，不是面向观众。",
+        "en": "True devotion faces God, not an audience."
       },
       "badge": {
         "zh": "核心教导",
@@ -134,17 +144,15 @@
     {
       "id": "h2",
       "verses": [
-        19,
-        20,
-        21
+        10
       ],
       "title": {
-        "zh": "你的财宝在哪里，心也在那里",
-        "en": "Where your treasure is, there your heart will be"
+        "zh": "愿你的国降临",
+        "en": "Your Kingdom Come"
       },
       "note": {
-        "zh": "耶稣没有说财物本身是罪，而是指出心会跟着所珍视的东西走。地上的财宝会朽坏、被偷，天上的财宝却不会。这是一个提醒：我们到底把心放在哪里？",
-        "en": "Jesus does not call possessions sinful; he observes that the heart follows what it treasures. Earthly treasures decay or get stolen; heavenly ones do not. It is a question about where we actually place our hearts."
+        "zh": "祷告首先求神的旨意行在地上。",
+        "en": "Prayer first asks for God's will on earth."
       },
       "badge": {
         "zh": "核心教导",
@@ -154,19 +162,19 @@
     {
       "id": "h3",
       "verses": [
-        24
+        21
       ],
       "title": {
-        "zh": "不能事奉两个主",
-        "en": "You cannot serve two masters"
+        "zh": "财宝与心",
+        "en": "Treasure and Heart"
       },
       "note": {
-        "zh": "「玛门」指钱财。耶稣把钱财说成一个可能与神争夺忠诚的「主」。我们不能一边完全忠于神，一边完全忠于钱财。",
-        "en": "\"Money\" here is mammon, treated as a rival master who competes for loyalty. We cannot give ourselves fully to both God and money."
+        "zh": "你的财宝在哪里，你的心也在那里。",
+        "en": "Where your treasure is, there your heart will be."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
@@ -175,55 +183,63 @@
         33
       ],
       "title": {
-        "zh": "先求他的国和他的义",
-        "en": "Seek first the kingdom of God"
+        "zh": "先求他的国",
+        "en": "Seek First His Kingdom"
       },
       "note": {
-        "zh": "这是对忧虑的答案：把神放在第一位。耶稣应许这些需要都要「加给」我们，但并没有说生活不再有难处，他说的是，天父知道并且看顾。",
-        "en": "This is the answer to anxiety: put God first. Jesus promises that these needs will be added to us, though he does not say life will be free of trouble; he says the Father knows and cares."
+        "zh": "把神的国放在首位，其余的需要交托给父。",
+        "en": "Put God's kingdom first and entrust other needs to the Father."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 2,
-      "word": "假冒为善",
+      "word": "假冒为善的人",
       "note": {
-        "zh": "「假冒为善」的希腊文原指舞台上的演员，引申为戴着面具、表里不一的人。",
-        "en": "The Greek word translated \"hypocrites\" originally meant stage actors, and came to describe people who wear a mask and are not what they appear."
+        "zh": "原文指舞台上戴面具的演员。",
+        "en": "Originally a stage actor wearing a mask."
       }
     },
     {
-      "verse": 6,
-      "word": "内屋",
+      "verse": 7,
+      "word": "重复话",
       "note": {
-        "zh": "「内屋」指家中私密的房间，泛指可以独自与神相处的地方。重点是私下与父同在，不是形式。",
-        "en": "The \"inner room\" is a private room in a house, standing for any place to be alone with God. The point is private time with the Father, not a formula."
+        "zh": "指以为话多就会蒙垂听的祷告方式。",
+        "en": "Prayer that assumes many words will be heard."
       }
     },
     {
-      "verse": 13,
-      "word": "国度、权柄、荣耀",
+      "verse": 11,
+      "word": "日用的饮食",
       "note": {
-        "zh": "和合本这句结尾颂赞，在 BSB 中没有出现，因为许多早期抄本没有这句话。它在教会敬拜中有悠久的使用传统。",
-        "en": "This closing doxology, found in the Chinese Union Version, is absent from the BSB because many early manuscripts do not contain it. It has a long history of use in church worship."
+        "zh": "原文词义不确定，可指今天或明天所需的。",
+        "en": "The Greek word is uncertain; it may mean today's or tomorrow's need."
       }
     },
     {
-      "verse": 24,
-      "word": "玛门",
+      "verse": 22,
+      "word": "眼睛",
       "note": {
-        "zh": "「玛门」是亚兰语词，意思是财富、钱财。耶稣在这里把它拟人化，当作一个与神相争的主。",
-        "en": "\"Mammon\" is an Aramaic word meaning wealth or money. Jesus personifies it here as a master that competes with God."
+        "zh": "「眼睛了亮」也可译作「单纯」，指专一或慷慨。",
+        "en": "A 'healthy' eye can mean single-minded or generous."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "百合花",
+      "note": {
+        "zh": "可能泛指加利利山坡上的野花。",
+        "en": "Possibly wildflowers on Galilee's hillsides in general."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "我们的忧虑常常来自觉得一切要靠自己。耶稣却提醒我们，天父知道我们所需要的。今晚睡前，不妨把最挂心的一两件事，用简短的话告诉天父，然后试着放下，不必自己扛到天亮。",
-    "en": "Much of our worry comes from feeling that everything depends on us. Jesus reminds us that our Father knows what we need. Tonight before bed we might name the one or two things weighing on us, say them to the Father in a few simple words, and try to set them down rather than carrying them until morning."
+    "zh": "今天可以留意：我做某件好事，是想让谁看见？用主祷文慢慢祷告一次，先求神的国，再说自己的需要。忧虑来时，把明天的事交托给天父，做好今天该做的一件事；若焦虑持续影响生活，也可以寻求专业帮助。",
+    "en": "Notice today: when I do something good, whom do I want to see it? Pray the Lord's Prayer slowly, seeking God's kingdom before your own needs. When worry comes, entrust tomorrow to the Father and do the one thing today requires; if anxiety keeps disrupting life, seeking professional help is also wise."
   }
 }

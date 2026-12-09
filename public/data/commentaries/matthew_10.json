@@ -2,104 +2,119 @@
   "bookId": "matthew",
   "chapter": 10,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 10 章：差遣如羊入狼群",
-    "en": "Matthew 10: Sent Out Like Sheep Among Wolves"
+    "zh": "马太福音 第 10 章：差遣十二门徒",
+    "en": "Matthew 10: The Sending of the Twelve"
   },
   "subtitle": {
-    "zh": "耶稣差遣十二使徒，坦白告诉他们前面有逼迫，也应许天父的看顾。",
-    "en": "Jesus sends out the Twelve, telling them honestly of coming opposition and promising the Father's care."
+    "zh": "你们白白地得来，也要白白地舍去",
+    "en": "Freely you have received; freely give"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "上一章结尾，耶稣为收割的工人感到忧心，这一章他便差遣十二个门徒出去。马太先列出十二使徒的名字，然后记下耶稣的交代：先去「以色列家迷失的羊」那里，宣讲「天国近了」，并医病、赶鬼，白白地给人。耶稣没有隐瞒前面的难处：他们像羊入狼群，会被送到公会、被鞭打、被家人出卖，但圣灵会在需要时教导他们说什么。他说不要惧怕那只能杀身体的，因为天父连麻雀都看顾。他也说，跟从他会带来分裂，要把他放在最先。结尾却是温暖的：连一杯凉水，也不会失去赏赐。",
-    "en": "At the end of chapter 9 Jesus was concerned for the harvest and the need for workers, and here he sends out the twelve disciples. Matthew first lists the apostles' names, then records Jesus' instructions: go first to the lost sheep of Israel, proclaim that the kingdom of heaven is near, and heal, cleanse and drive out demons, giving freely. Jesus is frank about the difficulties: they will be sheep among wolves, handed over to councils, flogged and even betrayed by family, yet the Spirit will give them words in the moment. They are not to fear those who can only kill the body, for the Father cares even for sparrows. Following him will divide households and must come before all else. Yet the chapter ends warmly: even a cup of cold water will not lose its reward."
+    "zh": "耶稣给十二个门徒权柄赶鬼治病，并列出他们的名字（1–4）。他差遣他们先往以色列家迷失的羊那里去，传「天国近了」，白白得来也要白白舍去（5–15）。他们去如同羊进入狼群，要灵巧像蛇、驯良像鸽子，受逼迫时圣灵必赐他们当说的话（16–23）。学生不能高过先生；不要怕那杀身体不能杀灵魂的，连头发都被数过（24–31）。在人面前认他的，他也必认他（32–33）。他来不是叫地上太平，乃是叫地上动刀兵，背起十字架跟从的才配作他的门徒（34–39）。接待门徒的就是接待他，一杯凉水也不会失去赏赐（40–42）。",
+    "en": "Jesus calls the twelve, gives them authority over demons and disease, and the apostles are named (1–4). He sends them first to the lost sheep of Israel to preach 'the kingdom of heaven is near', heal and cast out demons, giving freely as they received, without money or extra gear (5–15). He sends them like sheep among wolves; they must be shrewd as snakes and innocent as doves; they will be handed to councils and flogged, but the Spirit will give them words (16–23). A student is not above the teacher; do not fear those who kill the body but not the soul; even hairs are numbered (24–31). Whoever acknowledges him before others he will acknowledge (32–33). He brings not peace but a sword; only those who take up the cross and follow are worthy of him (34–39). Whoever receives the disciples receives him; even a cup of cold water will be rewarded (40–42)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么耶稣吩咐门徒不要往外邦人和撒玛利亚人那里去？",
-        "en": "Why did Jesus tell the disciples not to go to the Gentiles or Samaritans?"
+        "zh": "为什么是十二个门徒？",
+        "en": "Why twelve disciples?"
       },
       "answer": {
-        "zh": "耶稣说：「外邦人的路，你们不要走；撒玛利亚人的城，你们不要进；宁可往以色列家迷失的羊那里去」（10:5-6）。这并不是排斥外邦人。耶稣自己曾称赞外邦百夫长的信心（马太福音 8:10）；在福音书结尾，他也命令门徒使万民作他的门徒（马太福音 28:19）。这里的指示是针对这一次差遣的，反映出神的救恩按次序，先临到以色列，再临到万国。这也与旧约神向亚伯拉罕应许、借以色列祝福万国的计划一致。",
-        "en": "Jesus says, \"Do not go onto the road of the Gentiles or enter any town of the Samaritans. Go rather to the lost sheep of Israel\" (10:5-6). This is not a rejection of Gentiles: Jesus himself praised a Gentile centurion's faith (Matthew 8:10), and at the end of this Gospel he commands the disciples to make disciples of all nations (Matthew 28:19). The instruction applies to this particular mission and reflects an order in God's saving work, to Israel first and then to the nations, in keeping with the promise to Abraham that all nations would be blessed."
+        "zh": "十二对应以色列的十二支派。耶稣选立十二使徒，象征他在重新聚集、更新神的子民。名单里有渔夫、税吏马太，也有「奋锐党的西门」（可能曾属于反罗马的激进派），政治立场相反的人被放在同一群体中。名单最后是「卖耶稣的加略人犹大」，马太没有隐藏这个痛苦的事实。",
+        "en": "Twelve corresponds to Israel's twelve tribes; choosing twelve apostles signals Jesus regathering and renewing God's people. The list includes fishermen, Matthew the tax collector and 'Simon the Zealot' (possibly once in an anti-Roman militant movement), people of opposite politics in one group. It ends with 'Judas Iscariot, who betrayed him'; Matthew does not hide this painful fact."
+      },
+      "relatedVerses": [
+        1,
+        2,
+        4
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "耶稣为什么说「外邦人的路，你们不要走」？",
+        "en": "Why did Jesus say 'Do not go among the Gentiles'?"
+      },
+      "answer": {
+        "zh": "这是这次差遣的先后次序，不是永远的限制。神的应许先给了以色列，耶稣先差门徒到「以色列家迷失的羊」那里去（参 15:24）。但马太福音一开始就有外邦博士来拜，8 章有百夫长的信心，最后耶稣复活后差遣门徒「使万民作我的门徒」（28:19）。整卷书的方向是从以色列扩展到万民。",
+        "en": "This sets the order for this mission, not a permanent limit. God's promises came first to Israel, and Jesus first sends the disciples to 'the lost sheep of Israel' (cf. 15:24). Yet Matthew opens with Gentile Magi worshipping, chapter 8 praises a centurion's faith, and the risen Jesus finally sends the disciples to 'make disciples of all nations' (28:19). The book moves from Israel outward to all peoples."
       },
       "relatedVerses": [
         5,
         6
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
-      }
-    },
-    {
-      "id": "q2",
-      "question": {
-        "zh": "为什么不让他们带钱袋、袋子、两件衣服？",
-        "en": "Why were they told to take no money, bag or extra tunic?"
-      },
-      "answer": {
-        "zh": "耶稣吩咐他们不带金银铜钱、口袋、两件褂子、鞋和拐杖，因为「工人得饮食是应当的」（10:9-10）。这是一次短期、特定的差遣，要他们学会倚靠神的供应，也倚靠接待他们的人。这不是说今天的所有事奉都必须这样做。后来在路加福音 22:35-36，耶稣在另一个情境中给出了不同的指示。这说明这些指示是针对当时的任务，而不是永久的规定。其中的原则，即信靠神的供应，仍然有意义。",
-        "en": "Jesus tells them to take no gold, silver or copper, no bag, no second tunic, no sandals or staff, because \"the worker is worthy of his provisions\" (10:9-10). This is a short, specific mission meant to teach dependence on God's provision and on those who host them. It does not mean all ministry today must look like this: in Luke 22:35-36, in a different situation, Jesus gives different instructions. So these are directions for that mission, not permanent rules, but the principle of trusting God's provision still matters."
-      },
-      "relatedVerses": [
-        9,
-        10,
-        11
-      ],
-      "tag": {
-        "zh": "历史背景",
-        "en": "Background"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「我来不是叫地上太平，乃是叫地上动刀兵」是什么意思？",
-        "en": "What does \"I have not come to bring peace, but a sword\" mean?"
+        "zh": "「要灵巧像蛇，驯良像鸽子」是什么意思？",
+        "en": "What does 'shrewd as snakes, innocent as doves' mean?"
       },
       "answer": {
-        "zh": "这句话听起来与耶稣「使人和睦的人有福了」（马太福音 5:9）形成反差。但耶稣接着引用弥迦书 7:6，说明他指的是：他的到来会使人必须做出选择，家庭内部可能因此分裂（10:34-36）。这里的「刀」不是教导人使用暴力，而是说明忠于他的人可能会遭到反对。他要求门徒爱他胜过爱最亲的人（10:37），这并不是要人不爱家人，而是说在最终的忠诚上，他要排第一位。",
-        "en": "These words seem to clash with \"Blessed are the peacemakers\" (Matthew 5:9). But Jesus goes on to echo Micah 7:6, showing that his coming forces a choice and may divide households (10:34-36). The \"sword\" is not an endorsement of violence but a picture of the conflict that loyalty to him can bring. He asks to be loved more than even the closest relatives (10:37), not because family should be unloved, but because in ultimate loyalty he must come first."
+        "zh": "耶稣坦白地告诉门徒，他们像羊进入狼群，会遇到敌意和危险。「灵巧」是要有判断力，懂得辨识处境、保护自己，例如受逼迫时可以逃到别城（23 节）；「驯良」是要保持单纯、不以诡诈或恶意待人。这两者需要平衡：只有灵巧会变得狡猾，只有驯良会天真。门徒既不是天真受害，也不是以恶制恶。",
+        "en": "Jesus tells the disciples frankly they are sheep among wolves and will face hostility and danger. 'Shrewd' means discernment, reading situations and protecting themselves, for example fleeing to another town under persecution (v. 23); 'innocent' means staying pure, without deceit or malice. The two must be balanced: shrewdness alone becomes cunning, innocence alone becomes naivety. Disciples are neither naive victims nor fighters of evil with evil."
       },
       "relatedVerses": [
-        34,
-        35,
-        36,
-        37
+        16,
+        23
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「不要怕那杀身体的」，那应当怕谁？",
-        "en": "\"Do not fear those who kill the body\": whom should we fear?"
+        "zh": "「我来并不是叫地上太平，乃是叫地上动刀兵」，耶稣主张暴力吗？",
+        "en": "'Not peace but a sword': does Jesus advocate violence?"
       },
       "answer": {
-        "zh": "耶稣说，不要怕那些只能杀身体却不能杀灵魂的，而要怕那能把身体和灵魂都灭在地狱里的（10:28）。这句话中「那位」是谁，解经家有不同的看法，但多数认为是指神自己。耶稣的目的不是让人惊恐，而是要把对人的惧怕放进更大的图景：神才是最后的审判者。紧接着他说，连麻雀也在天父的许可之下，头发也被数过，所以「不要惧怕」（10:29-31）。对神的敬畏，反而使人对人的威胁不再那么惧怕。",
-        "en": "Jesus says not to fear those who kill the body but cannot kill the soul, but rather the One who can destroy both soul and body in hell (10:28). Interpreters differ on who is meant, but most take it as God himself. Jesus' aim is not to terrify but to put fear of people in a larger frame: God is the final judge. He immediately adds that not even a sparrow falls apart from the Father's will, and even our hairs are numbered, so \"do not be afraid\" (10:29-31). Reverence for God frees us from being cowed by human threats."
+        "zh": "不是。「刀」在这里是比喻：跟从耶稣会带来分裂，甚至在家庭里也会有人反对（35–36 节引用弥迦书 7:6）。这是描述跟从他可能付出的代价，不是吩咐门徒拿起武器。耶稣自己在被捕时禁止门徒动刀（26:52）。这段经文绝不能被用来为宗教暴力或强迫信仰辩护；也不是鼓励人故意与家人决裂，而是说明当忠于基督与家人的要求冲突时，要以基督为先。",
+        "en": "No. The 'sword' is a metaphor: following Jesus brings division, even opposition within families (vv. 35–36 quote Micah 7:6). It describes the possible cost of following him, not a command to take up arms; at his arrest Jesus forbids the use of the sword (26:52). This passage must never justify religious violence or coerced faith. Nor does it encourage deliberately breaking with family; it says that when loyalty to Christ and family demands conflict, Christ comes first."
       },
       "relatedVerses": [
-        26,
-        28,
-        29,
-        30,
-        31
+        34,
+        35,
+        36
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「背起十字架跟从我」对门徒意味着什么？",
+        "en": "What did 'take up your cross and follow me' mean?"
+      },
+      "answer": {
+        "zh": "在罗马统治下，十字架是对叛乱者和奴隶最羞辱、最残酷的刑罚，被判刑的人要自己背着横木走向刑场。耶稣在受死以前就用这个画面，说明跟从他意味着愿意放下自己的生命和荣誉。紧接着他说「为我失丧生命的，将要得着生命」（39 节）。这不是追求受苦，而是愿意为耶稣付上代价；也不是要人忍受别人加给的虐待，那不是这里所说的十字架。",
+        "en": "Under Rome the cross was the most humiliating and brutal punishment for rebels and slaves; the condemned carried the crossbeam to execution. Jesus uses the image before his own death to show that following him means being willing to lay down one's life and honour. Then: 'Whoever loses his life for my sake will find it' (v. 39). It is not seeking suffering but willingness to pay the cost for Jesus; nor is it enduring abuse inflicted by others, which is not the cross meant here."
+      },
+      "relatedVerses": [
+        38,
+        39
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -110,12 +125,12 @@
         8
       ],
       "title": {
-        "zh": "白白地得来，就白白地舍去",
-        "en": "Freely you have received; freely give"
+        "zh": "白白地得来，白白地舍去",
+        "en": "Freely Received, Freely Give"
       },
       "note": {
-        "zh": "门徒所得的权柄和恩典都不是自己挣来的，所以也不应当拿来换钱或谋利。这句话为一切事奉定下基调：施予出于领受。",
-        "en": "The authority and grace the disciples have are not earned, so they should not be sold for gain. This sets the tone for all ministry: giving flows from having received."
+        "zh": "门徒的服事出于领受的恩典，不为图利。",
+        "en": "Disciples serve from grace received, not for gain."
       },
       "badge": {
         "zh": "核心教导",
@@ -125,37 +140,33 @@
     {
       "id": "h2",
       "verses": [
-        16,
-        19,
-        20
+        16
       ],
       "title": {
-        "zh": "像羊入狼群",
-        "en": "Sheep among wolves"
+        "zh": "羊进入狼群",
+        "en": "Sheep Among Wolves"
       },
       "note": {
-        "zh": "耶稣坦白说明前面有逼迫，却没有留下他们孤单面对。他应许在被带到官府面前时，父的灵会借着他们说话。",
-        "en": "Jesus is frank about persecution, but does not leave them alone. He promises that when they are brought before authorities, the Spirit of their Father will speak through them."
+        "zh": "耶稣不隐瞒跟从他的危险。",
+        "en": "Jesus does not hide the dangers of following him."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h3",
       "verses": [
-        29,
-        30,
-        31
+        30
       ],
       "title": {
-        "zh": "你们比麻雀贵重",
-        "en": "You are worth more than many sparrows"
+        "zh": "连头发也都被数过",
+        "en": "Even Your Hairs Are Numbered"
       },
       "note": {
-        "zh": "麻雀是当时最便宜的食物之一，天父却没有一只被忘记。耶稣用这个小细节安慰门徒：既然天父连这个都顾念，就更看顾他们。",
-        "en": "Sparrows were among the cheapest items sold, yet none is forgotten by the Father. Jesus uses this small detail to comfort the disciples: if God cares about this, he will care much more for them."
+        "zh": "在逼迫中，门徒仍在天父细致的看顾中。",
+        "en": "Even in persecution disciples are under the Father's detailed care."
       },
       "badge": {
         "zh": "盼望",
@@ -165,16 +176,15 @@
     {
       "id": "h4",
       "verses": [
-        38,
         39
       ],
       "title": {
-        "zh": "背起十字架跟从",
-        "en": "Take up your cross and follow"
+        "zh": "为我失丧生命",
+        "en": "Losing Life for My Sake"
       },
       "note": {
-        "zh": "「为我失去生命的，必然得着生命」是一个反直觉的真理。背十字架在当时是极端的羞辱与死亡的象征，耶稣却说这是跟从他的路。",
-        "en": "\"Whoever loses his life for My sake will find it\" is a paradox. Carrying a cross meant shame and death to those listening, yet Jesus says this is the path of following him."
+        "zh": "放下自己的，反而得着真生命。",
+        "en": "Those who give up their life find true life."
       },
       "badge": {
         "zh": "关键转折",
@@ -187,37 +197,45 @@
       "verse": 2,
       "word": "使徒",
       "note": {
-        "zh": "「使徒」的意思是「被差遣的人」。马太在这里是第一次用这个词，指耶稣亲自拣选并差遣的十二人。",
-        "en": "\"Apostle\" means \"one who is sent.\" This is the first time Matthew uses the word, for the twelve Jesus chose and sent out."
+        "zh": "原文意为「被差遣的人」。",
+        "en": "Greek for 'those sent out'."
       }
     },
     {
       "verse": 4,
-      "word": "奋锐党的西门",
+      "word": "奋锐党",
       "note": {
-        "zh": "「奋锐党」是对罗马统治持激烈反对态度的犹太人。西门的出身，使他与曾为罗马收税的马太形成鲜明的对比。",
-        "en": "The Zealots were Jews fiercely opposed to Roman rule. Simon's background contrasts sharply with Matthew, who had collected taxes for Rome."
+        "zh": "可能指热心律法、反抗罗马的人。",
+        "en": "Possibly one zealous for the Law and opposed to Rome."
       }
     },
     {
       "verse": 14,
-      "word": "掸去脚上的尘土",
+      "word": "跺下脚上的尘土",
       "note": {
-        "zh": "犹太人从外邦地回来时，有掸去脚上尘土的习惯。这个动作表示与那地方划清界线。",
-        "en": "Jews returning from Gentile territory customarily shook off the dust from their feet. The gesture signified a break from that place."
+        "zh": "犹太人离开外邦地时的象征动作，表示责任已尽。",
+        "en": "A gesture Jews made leaving Gentile land, signalling responsibility discharged."
       }
     },
     {
       "verse": 25,
       "word": "别西卜",
       "note": {
-        "zh": "「别西卜」是对鬼王的称呼。法利赛人曾这样诬指耶稣（马太福音 9:34），所以耶稣说门徒也会受同样的待遇。",
-        "en": "\"Beelzebul\" was a name for the prince of demons. The Pharisees had accused Jesus this way (Matthew 9:34), so he warns the disciples to expect the same treatment."
+        "zh": "对鬼王的称呼，参列王纪下 1:2。",
+        "en": "A name for the prince of demons, cf. 2 Kings 1:2."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "一分银子",
+      "note": {
+        "zh": "罗马最小的铜币之一，两只麻雀才值这么多。",
+        "en": "One of Rome's smallest coins; two sparrows cost that much."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "耶稣没有承诺门徒一帆风顺，却承诺天父同在。我们在职场、家里或朋友间坚持自己的信仰时，可能会感到孤单。不妨记得：天父连麻雀都不忘记，更不会忘记我们。今天可以试着对一位同行的朋友说出自己的挣扎。",
-    "en": "Jesus does not promise his disciples an easy road, but he does promise the Father's presence. When holding to our faith at work, at home or among friends makes us feel alone, we can remember that the Father forgets not even a sparrow, much less us. Today we might share one of our struggles with a trusted friend."
+    "zh": "我们所得的恩典是白白得来的，也要白白地给出去：一点时间、一杯凉水、一句鼓励都算数。跟从耶稣可能带来误解与代价，但天父连我们的头发都数过。今天可以想一想：在哪件事上我需要更勇敢地承认耶稣，又在哪件事上需要更灵巧、更温柔？",
+    "en": "Grace came to us freely, and we give freely: some time, a cup of cold water, a word of encouragement all count. Following Jesus may bring misunderstanding and cost, but the Father has numbered our hairs. Consider today: where do I need more courage to acknowledge Jesus, and where more shrewdness and gentleness?"
   }
 }
