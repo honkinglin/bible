@@ -2,115 +2,124 @@
   "bookId": "luke",
   "chapter": 11,
   "generatedBy": {
-    "model": "Gemini 4 Hydrogen",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "路加福音 第 11 章：主祷文、属灵争战与责备伪善",
-    "en": "Luke 11: Teaching on Prayer, Spiritual Conflict, and Six Woes"
+    "zh": "路加福音 第 11 章：祷告的教导与对法利赛人的责备",
+    "en": "Luke 11: Teaching on Prayer and Woes to the Pharisees"
   },
   "subtitle": {
-    "zh": "耶稣教导主祷文与迫切祈求，驳斥靠鬼王赶鬼的诬蔑，并责备宗教伪善。",
-    "en": "Jesus teaches the Lord's Prayer and persistent asking, refutes the Beelzebul charge, and confronts religious hypocrisy."
+    "zh": "何况天父，岂不更将圣灵给求他的人吗",
+    "en": "how much more will your Father in heaven give the Holy Spirit to those who ask Him"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "门徒看见耶稣祷告，便请他教导他们如何祷告。耶稣传授了简明的主祷文——从尊崇天父圣名、祈求神国降临，到日用饮食、彼此赦免与脱离试探，接着用半夜借饼的朋友和地上的父亲作比喻，鼓励人放心祈求，因为天父更乐意把圣灵赐给求他的人。面对「靠鬼王别西卜赶鬼」的恶意指控，耶稣指出撒但不会自相攻打，并提醒人不可只把内心打扫空着，而要听道遵守。随后在法利赛人宴席上，他因饭前礼仪之争连续发出六重责备，揭穿只顾外表规条却忽略公义与爱神的伪善。",
-    "en": "Watching Jesus pray, a disciple asks him to teach them to pray. Jesus gives a concise Lord's Prayer—honoring the Father's name and kingdom, then asking for daily bread, forgiveness, and protection—followed by the midnight friend and earthly father illustrations, promising that the heavenly Father gives the Holy Spirit to those who ask. When accused of casting out demons by Beelzebul, Jesus shows Satan cannot fight himself, warns against leaving a life swept empty, and cites Jonah's call to repentance. Dining with a Pharisee, he delivers six woes against outward religion devoid of justice and love."
+    "zh": "耶稣祷告完了，门徒请他教导他们祷告，他就教他们主祷文（1–4）。他讲半夜借饼的比喻，说天父岂不更将圣灵给求他的人吗（5–13）。有人说他靠别西卜赶鬼，耶稣说这是神的国临到了（14–23）。污鬼出去后又带七个回来（24–26）。听神的道而遵守的人更有福（27–28）。这世代求神迹，只有约拿的神迹给他们（29–32）。眼睛是身上的灯（33–36）。在法利赛人家中吃饭，耶稣责备法利赛人洗净杯盘外面、里面却满了勒索，又责备律法师把难担的担子放在人身上；他们就极力催逼他（37–54）。",
+    "en": "After Jesus prays, a disciple asks him to teach them to pray, and he gives the Lord's Prayer (1–4). He tells of a friend asking for bread at midnight, who gets it because of his persistence, and says ask and it will be given; how much more will the Father give the Holy Spirit to those who ask (5–13). He drives out a mute demon; some say it is by Beelzebul, but Jesus says if he drives out demons by the finger of God, the kingdom has come (14–23). An unclean spirit returns with seven others (24–26). A woman calls his mother blessed; Jesus says those who hear and keep God's word are more blessed (27–28). This generation seeks a sign, but only Jonah's will be given (29–32). The eye is the lamp of the body (33–36). Dining at a Pharisee's house, Jesus rebukes Pharisees for cleaning the outside of the cup while full of greed inside and lawyers for loading heavy burdens on people; they begin to oppose him fiercely (37–54)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「半夜向朋友借饼」的比喻，难道是说神像睡熟的邻居一样，非得我们烦他才肯帮忙吗？",
-        "en": "Does the midnight friend parable mean God is reluctant like a sleepy neighbor who only helps if pestered?"
+        "zh": "路加的主祷文为什么比马太的短？",
+        "en": "Why is Luke's Lord's Prayer shorter than Matthew's?"
       },
       "answer": {
-        "zh": "恰恰相反，耶稣用的是「由小推大」的对比论证，而不是把神比作不耐烦的邻居。古代巴勒斯坦普通人家晚上全家同睡一屋，门闩插好后半夜起身确实麻烦，但连怕受搅扰的普通朋友，都会因为客人坦然无惧的迫切请求而起来照需供应（11:7-8）。紧接着第 11-13 节把这逻辑推到极致：连不完美的地上父亲尚且知道不拿蛇和蝎子给儿女，「何况天父，岂不更将圣灵给求他的人吗？」神绝不是抠门的邻居，我们只管坦然祈求、寻找、叩门（11:9）。",
-        "en": "Quite the opposite—Jesus argues from the lesser to the greater, not by equating God with a grumpy neighbor. In a typical one-room village home, unbolting the door at midnight woke the whole family, yet even a reluctant neighbor gets up for a shamelessly persistent friend (11:7-8). Verses 11-13 drive the contrast home: if flawed earthly fathers give good food rather than snakes or scorpions, \"how much more will your Father in heaven give the Holy Spirit to those who ask Him!\" (11:13)."
+        "zh": "路加的版本只有五个祈求：父啊，愿人尊你的名为圣、愿你的国降临、日用的饮食、赦免我们的罪、不叫我们遇见试探；和合本这里依照较晚的抄本加了一些内容，较早的抄本更简短。学者认为耶稣可能在不同场合教导过类似的祷告，或两位作者为不同读者作了调整。路加的背景是门徒看见耶稣祷告后主动请教，显示祷告是可以学习的。",
+        "en": "Luke's version has five petitions: Father, hallowed be your name; your kingdom come; daily bread; forgive our sins; lead us not into temptation. The CUV here follows later manuscripts with some additions; earlier manuscripts are shorter. Scholars think Jesus may have taught similar prayers on different occasions, or the two writers adapted for different readers. In Luke the disciples ask after watching Jesus pray, showing that prayer can be learned."
       },
       "relatedVerses": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        13
+        1,
+        2,
+        3,
+        4
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「污鬼回来带七个更恶的鬼」是什么意思？为什么光靠「打扫干净」还不够？",
-        "en": "What does the parable of the returning unclean spirit mean, and why isn't a \"swept clean\" house enough?"
+        "zh": "半夜借饼的比喻是说要不断纠缠神，他才会答应吗？",
+        "en": "Does the midnight friend parable mean we must pester God until he answers?"
       },
       "answer": {
-        "zh": "耶稣先用「更壮的胜过壮士」（11:21-22）说明他赶鬼是靠「神的能力」（原文作「神的指头」，呼应出埃及记 8:19），证明神国已经临到（11:20）。随后他讲了一个警醒人心的比喻：如果一个人只是靠道德改良把生命「打扫干净、修饰好了」，屋子里却始终是空的，没有让神的新生命住进来，旧的捆绑终究会卷土重来，甚至更糟（11:24-26）。第 23 节说得很明白：面对神的国没有中间地带，必须真正归属基督，而不是只做表面的清理。",
-        "en": "Jesus first explains that his exorcisms—done \"by the finger of God\" (echoing Exodus 8:19)—prove God's kingdom has arrived and a stronger One is overpowering Satan (11:20-22). Then he warns against purely negative moral reform: a life \"swept clean and put in order\" yet left unoccupied invites worse bondage back in (11:24-26). Mere self-improvement without welcoming God's Spirit and rule leaves the heart vulnerable; as verse 23 says, there is no neutral ground."
+        "zh": "在当时的乡村，全家人常睡在同一个房间里，半夜起来开门会吵醒所有人。朋友最后起来给他，是因为他「情词迫切」，这个词也可译为「不顾羞耻」。比喻的推论是「何况」：一个不情愿的朋友尚且会起来，何况慈爱的天父？神不是需要被纠缠才肯帮助的人。比喻鼓励我们大胆、坦然、恒切地祷告，因为我们来到的是一位乐意给予的父。",
+        "en": "In village homes the family often slept in one room, and opening the door at midnight woke everyone. The friend finally gets up because of the other's 'persistence', a word that can also mean 'shamelessness'. The parable argues 'how much more': if a reluctant friend gets up, how much more will the loving Father? God is not someone who must be nagged into helping. The parable encourages bold, confident, persistent prayer, because we come to a Father glad to give."
       },
       "relatedVerses": [
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26
+        5,
+        7,
+        8,
+        13
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "那位妇女夸赞耶稣的母亲有福，耶稣却说「不如听神之道而遵守的人有福」，是在贬低马利亚吗？",
-        "en": "When Jesus answers the woman's blessing on his mother with \"Blessed rather are those who hear and obey,\" is he belittling Mary?"
+        "zh": "「何况天父，岂不更将圣灵给求他的人」，为什么是圣灵而不是「好东西」？",
+        "en": "Why does Luke say 'the Holy Spirit' rather than 'good gifts'?"
       },
       "answer": {
-        "zh": "并不是贬低马利亚，而是澄清真正蒙福的根基。这位妇女出于赞叹，用当时常见的方式称颂耶稣的母亲（11:27）。耶稣回应说「是，却还不如听神之道而遵守的人有福」（11:28）——有意思的是，马利亚自己在路加福音 1:38、45 和 2:19 里，正是最早「听神之道而遵守、反复思想」的榜样。耶稣是在提醒众人：亲近神靠的不是血缘关系或沾光，而是每个人听见神的话之后真实的信靠与顺服。",
-        "en": "Not at all—Jesus is clarifying what truly makes someone blessed. The woman praised Jesus in a traditional way by honoring his mother (11:27). Jesus replies, \"Yes, but blessed rather are those who hear the word of God and obey it\" (11:28)—and in Luke 1:38, 45 and 2:19, Mary herself is the premier model of hearing and keeping God's word. Jesus reminds the crowd that true blessing comes not from physical proximity or family ties, but from obedient faith."
+        "zh": "马太福音 7:11 说天父把「好东西」给求他的人，路加则说「圣灵」。圣灵是路加福音和使徒行传的重要主题：耶稣被圣灵充满开始事奉，复活后应许门徒领受圣灵的能力（24:49，使徒行传 1:8）。路加的意思可能是：天父最美好的礼物就是他自己的同在。这也调整了我们对祷告的期待：祷告不只是求物质上的满足，更是求神自己。",
+        "en": "Matthew 7:11 says the Father gives 'good things' to those who ask; Luke says 'the Holy Spirit'. The Spirit is a major theme of Luke-Acts: Jesus begins his ministry full of the Spirit, and after the resurrection promises the disciples the Spirit's power (24:49; Acts 1:8). Luke may mean that the Father's best gift is his own presence. This reshapes our expectations of prayer: not only asking for material things but asking for God himself."
       },
       "relatedVerses": [
-        27,
-        28
+        11,
+        12,
+        13
       ],
       "tag": {
-        "zh": "常见误解",
-        "en": "Common Misconception"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "耶稣在法利赛人家里吃饭，为什么一连说出六个「有祸了」？他到底在责备什么？",
-        "en": "Why did Jesus pronounce six sharp \"woes\" at a Pharisee's dinner table?"
+        "zh": "「神的能力」原文是「神的手指」，有什么含义？",
+        "en": "'The power of God' is literally 'the finger of God'. What does it mean?"
       },
       "answer": {
-        "zh": "冲突源于饭前洗手礼仪（11:38）：这并非卫生习惯，而是法利赛人看重的礼仪洁净传统。耶稣借此直指核心问题——他们把「杯盘的外面」洗得一尘不染，里面却装满贪婪与邪恶（11:39）。对法利赛人，他责备三件事：在薄荷芸香等微小香料上严格奉献十分之一，却忽略公义与爱神；贪图会堂高位和街市奉承；像草地上看不见的坟墓一样，外表体面却暗中沾染人（11:42-44）。对律法师，他责备他们给人压上繁重规条却不帮一把，崇敬死去的先知却排斥活着的使者，甚至把领人认识神的钥匙藏起来（11:46-52）。",
-        "en": "The clash begins over ritual handwashing before meals (11:38)—a Pharisaic purity tradition rather than basic hygiene. Jesus uses it to expose religious hypocrisy: cleaning the outside of the cup while the inside is full of greed and malice (11:39). He faults Pharisees for tithing tiny garden herbs while neglecting justice and love of God, chasing status, and acting like unmarked graves that quietly defile others (11:42-44). He faults legal experts for loading others with unbearable rules, honoring dead prophets while rejecting living messengers, and locking away the key to knowledge (11:46-52)."
+        "zh": "20 节的「神的能力」原文是「神的手指」，马太作「神的灵」。这个说法出自出埃及记 8:19：埃及的术士无法复制第三灾，就对法老说「这是神的手段（手指）」。耶稣借此表示：他赶鬼正像摩西在埃及行的神迹，是神亲自在作工，显示新的出埃及、神的国已经临到。赶鬼不是靠鬼王的力量，而是神亲自释放被捆绑的人。",
+        "en": "'The power of God' in verse 20 is literally 'the finger of God'; Matthew has 'the Spirit of God'. The phrase comes from Exodus 8:19, where Egypt's magicians, unable to copy the third plague, tell Pharaoh, 'This is the finger of God.' Jesus implies his exorcisms are like Moses' signs in Egypt, God himself at work, showing a new exodus and the arrival of the kingdom. Demons are cast out not by the prince of demons but by God freeing the bound."
+      },
+      "relatedVerses": [
+        15,
+        20
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "耶稣在法利赛人家中的责备，是否在指控所有犹太人或宗教人士？",
+        "en": "Do Jesus' woes at the Pharisee's table accuse all Jews or religious people?"
+      },
+      "answer": {
+        "zh": "耶稣是在法利赛人请他吃饭时说这些话的，他与法利赛人有交往，也在他们家中吃饭（7:36，14:1）。他责备的是具体的问题：只重外表的洁净却忽略公义和爱神的心、喜爱高位、把难担的担子放在人身上自己却一个指头也不动。这是先知式的内部批评，与旧约先知对以色列的责备相似。这段经文绝不能被用来支持反犹太主义；今天的读者更应当用它来省察自己和教会，是否有同样的假冒为善。",
+        "en": "Jesus speaks these words while dining as a Pharisee's guest; he associated with Pharisees and ate in their homes (7:36; 14:1). He rebukes specific failings: outward purity while neglecting justice and the love of God, loving the best seats, loading heavy burdens on others without lifting a finger. It is prophetic critique from within, like the Old Testament prophets' rebukes of Israel. The passage must never support antisemitism; readers today should rather use it to examine themselves and the church for the same hypocrisy."
       },
       "relatedVerses": [
         37,
-        38,
-        39,
         42,
         43,
-        44,
-        46,
-        52
+        46
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -118,17 +127,15 @@
     {
       "id": "h1",
       "verses": [
-        2,
-        3,
-        4
+        1
       ],
       "title": {
-        "zh": "简明而整全的主祷文",
-        "en": "The Concise Pattern of the Lord's Prayer"
+        "zh": "求主教导我们祷告",
+        "en": "Lord, Teach Us to Pray"
       },
       "note": {
-        "zh": "路加版本的主祷文精炼直接：先开口叫「父」，把神的圣名与国度放在最前；随后把每天的衣食、罪的赦免、人际宽恕与脱离试探，像孩子一样带到天父面前。",
-        "en": "Luke's version of the Lord's Prayer is brief and direct: beginning with \"Father,\" putting God's name and kingdom first, then bringing daily bread, forgiveness, and protection like a child."
+        "zh": "祷告是可以学习的。",
+        "en": "Prayer can be learned."
       },
       "badge": {
         "zh": "核心教导",
@@ -138,54 +145,51 @@
     {
       "id": "h2",
       "verses": [
-        9,
-        13
+        9
       ],
       "title": {
-        "zh": "祈求、寻找、叩门与天父赐下圣灵",
-        "en": "Ask, Seek, Knock—and the Gift of the Spirit"
+        "zh": "祈求、寻找、叩门",
+        "en": "Ask, Seek, Knock"
       },
       "note": {
-        "zh": "相比马太福音说天父把「好东西」给求他的人，路加特别点出天父赐下的是「圣灵」（11:13）。祷告最大的礼物不是某个愿望清单，而是神自己与他的同在。",
-        "en": "Where Matthew says the Father gives \"good things,\" Luke highlights that the Father gives \"the Holy Spirit\" (11:13)—the greatest gift in prayer is God's own presence."
+        "zh": "大胆而恒切地祷告。",
+        "en": "Pray boldly and persistently."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h3",
       "verses": [
-        20,
-        22
+        20
       ],
       "title": {
-        "zh": "靠神的能力赶鬼：神国已经临到",
-        "en": "By the Finger of God: The Kingdom Has Come"
+        "zh": "神的国临到你们了",
+        "en": "The Kingdom Has Come"
       },
       "note": {
-        "zh": "耶稣用「比他更壮的来胜过他」宣告邪恶权势的统治正在瓦解。他带来的不是一场势均力敌的拉锯战，而是神国决定性的突破。",
-        "en": "With the image of a stronger One overpowering the strong man, Jesus declares that evil's grip is breaking—God's kingdom has arrived decisively."
+        "zh": "赶鬼显明神正在作工。",
+        "en": "Exorcisms show God at work."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     },
     {
       "id": "h4",
       "verses": [
-        39,
         42
       ],
       "title": {
-        "zh": "公义和爱神，比琐碎的外表更重要",
-        "en": "Justice and the Love of God Over Outward Show"
+        "zh": "公义和爱神的事",
+        "en": "Justice and the Love of God"
       },
       "note": {
-        "zh": "耶稣并不反对在细节上认真（「这原是你们当行的」），但他严厉警告本末倒置：如果宗教热心让人变得冷漠、傲慢、缺乏怜悯，外表再洁净也毫无意义。",
-        "en": "Jesus doesn't dismiss carefulness (\"without neglecting the former\"), yet warns against upside-down priorities: religious precision without justice and love of God is hollow."
+        "zh": "宗教的细节不能代替公义与爱。",
+        "en": "Religious detail cannot replace justice and love."
       },
       "badge": {
         "zh": "警戒",
@@ -195,48 +199,48 @@
   ],
   "verseNotes": [
     {
-      "verse": 15,
-      "word": "别西卜",
+      "verse": 3,
+      "word": "日用的饮食",
       "note": {
-        "zh": "原为非利士人所拜偶像之名（苍蝇之主或高处之主），后来在犹太人中间成为鬼王撒但的代称。",
-        "en": "Originally a Philistine deity name, later used in Jewish tradition as a title for Satan, ruler of demons."
+        "zh": "路加作「天天」赐给，强调持续的供应。",
+        "en": "Luke has 'each day', stressing ongoing provision."
       }
     },
     {
-      "verse": 29,
-      "word": "约拿的神迹",
+      "verse": 7,
+      "word": "孩子们也同我在床上",
       "note": {
-        "zh": "先知约拿向尼尼微人传讲悔改的信息，外邦人就信服神而悔改（约拿书 3:5）；耶稣同样以受死复活和悔改的呼召作这世代最大的记号。",
-        "en": "Just as Jonah's message led Nineveh to repent (Jonah 3:5), Jesus' own death, resurrection, and call to repentance are the decisive sign for this generation."
+        "zh": "乡村人家常全家睡在一个房间。",
+        "en": "Village families often slept in one room."
       }
     },
     {
-      "verse": 42,
-      "word": "薄荷、芸香",
+      "verse": 21,
+      "word": "壮士",
       "note": {
-        "zh": "家庭院子里种植的常见调味香草，法利赛人连这么细微的菜蔬都一丝不苟地献上十分之一，却忽略了律法最核心的公义与怜悯。",
-        "en": "Small kitchen garden herbs. The Pharisees meticulously tithed even tiny herbs while neglecting the weightier commands of justice and love."
+        "zh": "比喻撒但，耶稣是那更有力量的。",
+        "en": "Pictures Satan; Jesus is the stronger one."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "南方的女王",
+      "note": {
+        "zh": "示巴女王（列王纪上 10 章）。",
+        "en": "The Queen of Sheba (1 Kings 10)."
       }
     },
     {
       "verse": 44,
       "word": "不显露的坟墓",
       "note": {
-        "zh": "按犹太洁净条例，人踩到坟墓会染上七天不洁，因此人们常把墓碑刷白作记号。耶稣比喻他们像没有刷白的隐蔽坟墓，在不知不觉中玷污别人。",
-        "en": "Tombs were whitewashed so passersby wouldn't accidentally touch them and become unclean. Unmarked graves silently defiled anyone who walked over them."
-      }
-    },
-    {
-      "verse": 51,
-      "word": "亚伯……撒迦利亚",
-      "note": {
-        "zh": "在希伯来圣经的编排顺序里，创世记 4:8 的亚伯是第一个被杀的义人，历代志下 24:21（希伯来圣经最后一卷）的撒迦利亚是最后一位，合起来象征整部旧约历史中的殉道者。",
-        "en": "In the Hebrew Bible's order, Abel (Genesis 4:8) is the first martyr and Zechariah (2 Chronicles 24:21, the final book) is the last—spanning the whole Old Testament story."
+        "zh": "人在不知不觉中踩上，会沾染不洁。",
+        "en": "Walking over them unawares caused uncleanness."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "第 11 章一面教我们如何像孩子一样放心向天父祷告——不用拐弯抹角，因为天父比世上任何父母都更乐意把圣灵赐给我们；另一面也像一面镜子照向我们的信仰习惯：我们是在「洗净杯盘的外面」给别人看，还是真的在日常里活出公义、怜悯和爱神的心？",
-    "en": "Luke 11 encourages us to pray with childlike confidence—our heavenly Father is far more generous than any earthly parent, delighting to give us his Spirit. At the same time, it holds up a mirror to our habits: are we mostly polishing the outside of the cup, or letting God's grace produce real justice, mercy, and love inside?"
+    "zh": "门徒看见耶稣祷告，就想学习祷告。今天可以用主祷文慢慢地祷告，并且像那个半夜借饼的朋友一样，大胆地来到天父面前；他最想给我们的，是他自己的同在。也可以省察：我的信仰是否只注重外表，却忽略了公义和爱神的心？",
+    "en": "Seeing Jesus pray, the disciples wanted to learn. Pray the Lord's Prayer slowly today, and like the friend at midnight come boldly to the Father; what he most wants to give is his own presence. Examine yourself too: does my faith focus on appearances while neglecting justice and the love of God?"
   }
 }
