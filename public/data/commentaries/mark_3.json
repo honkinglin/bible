@@ -2,112 +2,116 @@
   "bookId": "mark",
   "chapter": 3,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马可福音 第 3 章：设立十二使徒与冲突升级",
-    "en": "Mark 3: Appointing the Twelve and Rising Conflict"
+    "zh": "马可福音 第 3 章：设立十二门徒与真正的家人",
+    "en": "Mark 3: The Twelve and Jesus' True Family"
   },
   "subtitle": {
-    "zh": "耶稣在安息日医治，设立十二使徒，并回应「靠鬼王赶鬼」的指控。",
-    "en": "Jesus heals on the Sabbath, appoints the Twelve, and answers the charge that he casts out demons by the prince of demons."
+    "zh": "凡遵行 神旨意的人就是我的弟兄姊妹和母亲了",
+    "en": "whoever does the will of God is My brother and sister and mother"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣在安息日医好一个枯干了手的人，问「在安息日行善行恶，救命害命，哪样是可以的？」法利赛人就与希律党人商议除灭他（1–6）。众人从各处来跟随他（7–12）。他上山设立十二使徒，要他们常和他同在，并差他们传道赶鬼（13–19）。他的亲属以为他癫狂，文士说他靠别西卜赶鬼；耶稣说撒但不能赶出撒但，并警告亵渎圣灵的罪（20–30）。他指着周围的人说：「凡遵行神旨意的人，就是我的弟兄姐妹和母亲。」（31–35）",
-    "en": "On the Sabbath Jesus heals a man's withered hand, asking, 'Is it lawful to do good or evil, to save life or to kill?' The Pharisees plot with the Herodians to destroy him (1–6). Crowds follow him from everywhere (7–12). On a mountain he appoints twelve apostles to be with him and to preach and cast out demons (13–19). His family thinks he is out of his mind, and scribes say he casts out demons by Beelzebul; Jesus says Satan cannot cast out Satan and warns of blasphemy against the Spirit (20–30). Pointing to those around him, he says, 'Whoever does the will of God is my brother and sister and mother' (31–35)."
+    "zh": "安息日耶稣在会堂里医好一个枯干了一只手的人，他怒目周围看他们，忧愁他们的心刚硬；法利赛人就与希律党商议要除灭他（1–6）。许多人从各地来跟随他，污鬼俯伏喊着「你是神的儿子」（7–12）。他上山设立十二个人，要他们常和自己同在，也要差他们去传道、赶鬼（13–19）。他的亲属以为他癫狂了，要来拉他；耶路撒冷来的文士说他靠别西卜赶鬼，耶稣以壮士的比喻回答，并警告亵渎圣灵的永不得赦免（20–30）。母亲和弟兄来找他，他说遵行神旨意的人就是他的弟兄姊妹和母亲（31–35）。",
+    "en": "On the Sabbath Jesus heals a man's withered hand in the synagogue, looking around in anger, grieved at their hard hearts; the Pharisees plot with the Herodians to destroy him (1–6). Crowds come from everywhere; unclean spirits fall down crying, 'You are the Son of God' (7–12). On a mountain he appoints twelve to be with him and to be sent to preach and cast out demons (13–19). His family think he is out of his mind; scribes from Jerusalem say he casts out demons by Beelzebul. Jesus answers with the parable of the strong man and warns that blasphemy against the Spirit is never forgiven (20–30). When his mother and brothers come, he says whoever does God's will is his brother, sister and mother (31–35)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么耶稣在安息日医治手枯干的人？",
-        "en": "Why does Jesus heal the man with the withered hand on the Sabbath?"
+        "zh": "耶稣「怒目周围看他们」，耶稣也会生气吗？",
+        "en": "Jesus 'looked around at them in anger'. Did Jesus get angry?"
       },
       "answer": {
-        "zh": "有人窥探耶稣是否在安息日医治，以便控告他（3:2）。耶稣叫那人站在中间，并问：「在安息日行善行恶、救命害命，哪样是可以的呢？」他们不作声（3:3-4）。耶稣环视他们，因他们的心刚硬而怒且忧愁（3:5），然后医好了那人。这里耶稣的重点是，安息日的本意是让人得益，不是阻止人行善。法利赛人的反应则是出去商议怎样除灭他（3:6），可见冲突已经很严重。",
-        "en": "Some watch to see whether Jesus will heal on the Sabbath so they can accuse him (3:2). Jesus has the man stand in the middle and asks, \"Which is lawful on the Sabbath: to do good or to do evil, to save life or to destroy it?\" They are silent (3:3-4). He looks around at them with anger and sorrow at their hardness of heart (3:5), then heals the man. His point is that the Sabbath was meant to benefit people, not to prevent doing good. The Pharisees' response is to go out and plot how to destroy him (3:6), showing how serious the conflict has become."
+        "zh": "马可常记下耶稣的情感，这是马太和路加平行经文中没有的细节。耶稣的怒气不是出于自尊受伤，而是因为他们的心刚硬：他们宁可让一个人继续残缺，也要守住自己对安息日的解释，甚至借此控告他。经文同时说他「忧愁」，怒气与悲伤交织。这说明面对不义与冷漠时，适当的愤怒可以是爱的表现，但它的目标是让人得医治，而不是伤害人。",
+        "en": "Mark often records Jesus' emotions, details missing from Matthew and Luke's parallels. His anger is not wounded pride but a response to hard hearts: they would rather a man stay disabled than loosen their Sabbath interpretation, and they use the moment to accuse him. The text also says he was 'grieved', anger mixed with sorrow. Facing injustice and indifference, fitting anger can express love, but its aim is healing, not harm."
       },
       "relatedVerses": [
-        1,
-        2,
-        3,
         4,
-        5,
-        6
+        5
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "设立十二使徒有什么意义？",
-        "en": "What is the significance of appointing the Twelve?"
+        "zh": "耶稣设立十二门徒的首要目的是什么？",
+        "en": "What was Jesus' first purpose in appointing the twelve?"
       },
       "answer": {
-        "zh": "耶稣上山，召来他自己所要的人，设立十二个，称为使徒，目的有三：要他们常和他同在，要差他们去传道，并有权柄赶鬼（3:13-15）。这里先说「同在」，再说「差遣」。「十二」这个数目，一般认为与以色列十二支派相呼应，象征着一个新的群体的开始。十二人中既有渔夫、税吏，也有奋锐党的西门，还有后来出卖耶稣的犹大（3:16-19），也显出这个群体的多样。",
-        "en": "Jesus goes up the mountain, calls those he wants, and appoints twelve, whom he designates apostles, for three purposes: to be with him, to be sent out to preach, and to have authority to drive out demons (3:13-15). \"Being with him\" comes before \"being sent.\" The number twelve is generally seen as echoing the twelve tribes of Israel, signaling the start of a renewed community. The Twelve include fishermen, a tax collector, Simon the Zealot, and Judas who later betrayed Jesus (3:16-19), showing the group's diversity."
+        "zh": "马可写得很清楚：「要他们常和自己同在，也要差他们去传道，并给他们权柄赶鬼。」先是与耶稣同在，然后才是被差遣。门徒的使命出自与他的关系，而不是先有工作再建立关系。名单中有性格冲动的彼得，有被称为「雷子」的雅各约翰，有税吏马太，也有奋锐党的西门，以及后来出卖他的犹大，耶稣呼召的是真实而不完美的人。",
+        "en": "Mark is explicit: 'that they might be with him, and that he might send them out to preach and have authority to cast out demons.' Being with Jesus comes first, then being sent. Mission flows from relationship, not the other way around. The list includes impulsive Peter, James and John the 'Sons of Thunder', Matthew the tax collector, Simon the Zealot and Judas who betrayed him; Jesus calls real, imperfect people."
       },
       "relatedVerses": [
-        13,
         14,
         15,
-        16,
-        17,
-        18,
-        19
+        17
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Background"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「亵渎圣灵」是什么？",
-        "en": "What is \"blasphemy against the Holy Spirit\"?"
+        "zh": "耶稣的家人以为他「癫狂了」，这说明什么？",
+        "en": "His family thought he was 'out of his mind'. What does this show?"
       },
       "answer": {
-        "zh": "文士说耶稣被别西卜附着，靠鬼王赶鬼（3:22）。耶稣回应说，撒但不会自己攻击自己（3:23-26），并用「捆绑壮士」的比喻说明他正在夺取撒但的掠物（3:27）。他接着说，人一切的罪和亵渎的话都可得赦免，但亵渎圣灵的，永不得赦免，要担当永远的罪（3:28-29）。马可随即解释，这话是因为他们说他有污鬼附着（3:30）。这是一段经文难点，基督徒有不同的理解：一般认为，这是指把圣灵明显的作为故意说成是邪恶的，并顽固地拒绝。许多牧者也提醒，担心自己是否犯了这罪的人，往往恰恰不是犯了这罪的人。",
-        "en": "The scribes say Jesus is possessed by Beelzebul and casts out demons by the prince of demons (3:22). Jesus replies that Satan cannot be divided against himself (3:23-26), and uses the image of binding a strong man to show he is plundering Satan's house (3:27). He then says all sins and blasphemies will be forgiven, but whoever blasphemes against the Holy Spirit will never be forgiven but is guilty of an eternal sin (3:28-29). Mark explains this was said because they claimed he had an unclean spirit (3:30). It is a difficult passage and Christians understand it differently; it is commonly taken as deliberately calling the Spirit's evident work evil, and persistently rejecting it. Many pastors also note that those worried they have committed it are usually not the ones who have."
+        "zh": "耶稣忙得连吃饭的时间都没有，家人听说就要来拉他回去，以为他疯了。这是马可才有的坦白记载：连耶稣最亲近的家人起初也不明白他。约翰福音 7:5 说他的弟兄不信他，但后来雅各成为耶路撒冷教会的领袖（使徒行传 15 章）。对那些因信仰或选择而被家人误解的人，这段经文带来安慰：耶稣也经历过。同时，这里说的不是精神疾病，也不应被用来轻看真正需要医疗帮助的人。",
+        "en": "Jesus was too busy even to eat, and his family came to take charge of him, thinking he was mad. Only Mark records this so frankly: even his closest family did not understand him at first. John 7:5 says his brothers did not believe, yet James later led the Jerusalem church (Acts 15). For those misunderstood by family because of faith or choices, this brings comfort: Jesus went through it too. It is not about mental illness and should not be used to dismiss those who truly need medical care."
       },
       "relatedVerses": [
-        22,
-        23,
-        27,
-        28,
-        29,
-        30
+        20,
+        21
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "耶稣的家人为什么要「拿住他」？",
-        "en": "Why does Jesus' family want to take custody of him?"
+        "zh": "「捆绑壮士」的比喻是什么意思？",
+        "en": "What does binding the strong man mean?"
       },
       "answer": {
-        "zh": "耶稣回到家，又有许多人聚集，以致他和门徒连饭也顾不得吃（3:20）。他的亲属听见，就出来要拉住他，因为他们说他癫狂了（3:21）。随后，他的母亲和弟兄来了，站在外面叫他（3:31-32）。耶稣说：「谁是我的母亲，谁是我的弟兄？」他指着周围坐着的人说：「凡遵行神旨意的，就是我的弟兄姐妹和母亲」（3:33-35）。这并不是否定家人，而是说，在神的国里，亲人的关系因顺服神而扩大。",
-        "en": "Jesus goes home and a crowd gathers so that he and his disciples cannot even eat (3:20). His family hears and sets out to take custody of him, saying he is out of his mind (3:21). Later his mother and brothers come and stand outside, sending for him (3:31-32). Jesus asks, \"Who are My mother and My brothers?\" and pointing to those around him says, \"Whoever does the will of God is My brother and sister and mother\" (3:33-35). This is not a rejection of family but a statement that in God's kingdom family ties are widened through obedience to God."
+        "zh": "文士说耶稣靠鬼王赶鬼，耶稣指出这不合逻辑：撒但若赶逐撒但，它的国就站立不住。接着他用比喻说：要进壮士家里抢夺家具，必须先捆住那壮士。壮士指撒但，耶稣是那位更强的，他赶鬼正显示他已经开始捆绑撒但、释放被掳的人（参以赛亚书 49:24–25）。马可福音中耶稣的事奉就是这场释放的争战。",
+        "en": "The scribes claim Jesus casts out demons by the prince of demons; Jesus shows this is illogical: if Satan drives out Satan, his kingdom cannot stand. Then the parable: to plunder a strong man's house you must first tie him up. The strong man is Satan; Jesus is the stronger one, and his exorcisms show he has begun binding Satan and freeing captives (cf. Isaiah 49:24–25). In Mark, Jesus' ministry is this battle of liberation."
       },
       "relatedVerses": [
-        20,
-        21,
-        31,
-        32,
-        33,
-        34,
-        35
+        23,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "亵渎圣灵永不得赦免，担心自己犯了这罪的人该怎么办？",
+        "en": "What about people afraid they have blasphemed the Spirit?"
+      },
+      "answer": {
+        "zh": "马可在 30 节解释了原因：「这话是因为他们说他是被污鬼附着的。」文士亲眼看见圣灵的作为，却刻意把它称为邪恶，这是持续拒绝神的刚硬，而不是一时的念头或一句冲动的话。28 节先说「世人一切的罪和一切亵渎的话都可得赦免」，这是一个宽广的应许。许多牧者指出，会为此害怕的人正显示他的心仍然向神，并不是经文所说的情况。如果这种恐惧反复出现、难以摆脱，也可以与牧者或心理辅导谈一谈。",
+        "en": "Mark explains in verse 30: 'because they were saying, He has an unclean spirit.' The scribes saw the Spirit's work and deliberately called it evil, a persistent, hardened rejection of God, not a passing thought or impulsive word. Verse 28 first says all sins and blasphemies will be forgiven, a broad promise. Many pastors note that those who fear this show a heart still turned toward God, not the situation described. If the fear keeps returning and is hard to shake, talk with a pastor or counsellor."
+      },
+      "relatedVerses": [
+        28,
+        29,
+        30
       ],
       "tag": {
         "zh": "信仰疑问",
@@ -119,19 +123,19 @@
     {
       "id": "h1",
       "verses": [
-        4
+        5
       ],
       "title": {
-        "zh": "行善还是行恶，救命还是害命",
-        "en": "To do good or to do evil"
+        "zh": "忧愁他们的心刚硬",
+        "en": "Grieved at Their Hard Hearts"
       },
       "note": {
-        "zh": "耶稣的问题直指人心：在需要面前，守规矩与行善之间，该如何选择？",
-        "en": "Jesus' question strikes the heart: faced with need, how should one choose between keeping rules and doing good?"
+        "zh": "耶稣的怒气出于对人的爱。",
+        "en": "Jesus' anger flows from love for people."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
@@ -140,12 +144,12 @@
         14
       ],
       "title": {
-        "zh": "要他们常和他同在",
-        "en": "That they might be with him"
+        "zh": "常和自己同在",
+        "en": "To Be with Him"
       },
       "note": {
-        "zh": "使徒的使命首先是与耶稣同在，然后才是被差遣。",
-        "en": "The apostles' calling is first to be with Jesus, and only then to be sent."
+        "zh": "门徒的使命从与耶稣同在开始。",
+        "en": "Discipleship begins with being with Jesus."
       },
       "badge": {
         "zh": "核心教导",
@@ -155,15 +159,33 @@
     {
       "id": "h3",
       "verses": [
+        27
+      ],
+      "title": {
+        "zh": "先捆住壮士",
+        "en": "First Bind the Strong Man"
+      },
+      "note": {
+        "zh": "耶稣有能力胜过邪恶的权势。",
+        "en": "Jesus overpowers the forces of evil."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         35
       ],
       "title": {
-        "zh": "遵行神旨意的就是我的家人",
-        "en": "Whoever does the will of God"
+        "zh": "我的弟兄姊妹和母亲",
+        "en": "My Brother, Sister and Mother"
       },
       "note": {
-        "zh": "耶稣重新定义了家人：不是血缘，而是共同顺服神的人。",
-        "en": "Jesus redefines family: not by blood but by those who share in obeying God."
+        "zh": "遵行神旨意的人组成新的家。",
+        "en": "Those who do God's will form a new family."
       },
       "badge": {
         "zh": "关键转折",
@@ -174,31 +196,47 @@
   "verseNotes": [
     {
       "verse": 6,
-      "word": "希律党人",
+      "word": "希律党",
       "note": {
-        "zh": "支持希律王朝的政治派别，通常与法利赛人立场不同，此时却联合对付耶稣。",
-        "en": "A political group supporting the Herodian dynasty, normally at odds with the Pharisees, here joined against Jesus."
+        "zh": "法利赛人平时与他们对立，此时联手对付耶稣。",
+        "en": "Usually opposed to the Pharisees, now allied against Jesus."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "以土买",
+      "note": {
+        "zh": "犹大南方的地区，显示跟随的人来自远方。",
+        "en": "A region south of Judea, showing how far people came."
       }
     },
     {
       "verse": 17,
       "word": "半尼其",
       "note": {
-        "zh": "「半尼其」意为「雷子」，是耶稣给雅各和约翰起的外号，可能与他们急躁的性情有关。",
-        "en": "\"Boanerges\" means \"Sons of Thunder,\" a nickname Jesus gave James and John, possibly relating to their fiery temperament."
+        "zh": "意思是「雷子」，可能形容他们的火爆性情。",
+        "en": "'Sons of Thunder', perhaps for their fiery temper."
       }
     },
     {
       "verse": 22,
       "word": "别西卜",
       "note": {
-        "zh": "「别西卜」是对鬼王的称呼，词源有不同的说法。",
-        "en": "\"Beelzebul\" is a name for the prince of demons; its origin is explained in different ways."
+        "zh": "鬼王的名号。",
+        "en": "A name for the prince of demons."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "弟兄",
+      "note": {
+        "zh": "各传统对耶稣的「弟兄」是亲兄弟、表亲或约瑟前妻之子看法不一。",
+        "en": "Traditions differ on whether these were siblings, cousins or Joseph's sons by an earlier marriage."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "耶稣首先呼召人「同在」，然后才是「差遣」。在忙于事奉之前，是否先留出时间与耶稣同在？",
-    "en": "Jesus first calls people to be with him, and then sends them. Before busying ourselves in service, have we made time to be with Jesus?"
+    "zh": "耶稣先呼召门徒与他同在，然后才差遣他们。今天在忙碌中，可以先留一段时间单纯地与耶稣在一起。如果你因信仰被家人误解，耶稣明白这种痛苦；在神的家里，遵行他旨意的人都是你的弟兄姊妹。",
+    "en": "Jesus called the disciples first to be with him and only then sent them out. Amid busyness today, set aside time simply to be with Jesus. If your family misunderstands your faith, Jesus knows that pain; in God's household, all who do his will are your brothers and sisters."
   }
 }

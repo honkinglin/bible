@@ -2,72 +2,33 @@
   "bookId": "mark",
   "chapter": 9,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马可福音 第 9 章：山上的声音与「我信，求你帮助我的不信」",
-    "en": "Mark 9: The Voice on the Mountain and \"Help My Unbelief\""
+    "zh": "马可福音 第 9 章：登山变像与「我信不足」",
+    "en": "Mark 9: The Transfiguration and 'Help My Unbelief'"
   },
   "subtitle": {
-    "zh": "耶稣在山上变像，医治被哑巴鬼附的孩子，再次预言受难，并教导门徒谁为大、如何对待绊倒人的事。",
-    "en": "Jesus is transfigured, heals a boy with a mute spirit, predicts his death again, and teaches the disciples about greatness and stumbling."
+    "zh": "我信！但我信不足，求主帮助",
+    "en": "I do believe; help my unbelief!"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣在高山上变了形像，以利亚和摩西与他谈话，云中有声音说「这是我的爱子，你们要听他」（1–13）。山下门徒赶不出哑巴鬼，孩子的父亲喊着「我信，但我信不足，求主帮助」，耶稣医好了孩子（14–29）。耶稣再次预言受死复活，门徒却不明白（30–32）。门徒争论谁为大，耶稣说要作首先的，必作众人的用人，并抱起一个小孩子（33–37）。他教导不要拦阻奉他名行事的人，警告不可绊倒小子，「要彼此和睦」（38–50）。",
-    "en": "Jesus is transfigured on a high mountain; Elijah and Moses speak with him, and a voice from the cloud says, 'This is my beloved Son; listen to him' (1–13). Below, the disciples cannot cast out a mute spirit; the boy's father cries, 'I believe; help my unbelief!' and Jesus heals the boy (14–29). Jesus again foretells his death and resurrection, but they do not understand (30–32). When the disciples argue about who is greatest, he says the first must be servant of all and takes a child in his arms (33–37). He teaches not to hinder those acting in his name, warns against causing little ones to stumble, and urges peace (38–50)."
+    "zh": "耶稣带彼得、雅各、约翰上高山，在他们面前变了形象，衣服放光，极其洁白；云彩中有声音说「这是我的爱子，你们要听他」（1–8）。下山时，耶稣说以利亚已经来了（9–13）。一个父亲带着被哑巴鬼附着、常抽风的儿子来，门徒赶不出去，父亲说「你若能做什么」，耶稣说「在信的人，凡事都能」，父亲喊着说「我信！但我信不足，求主帮助」（14–29）。耶稣再次预言受害与复活（30–32）。门徒争论谁为大，耶稣抱起一个小孩子（33–37）。不敌挡我们的就是帮助我们的（38–41）。叫人跌倒的要果断除去，要彼此和睦（42–50）。",
+    "en": "Jesus takes Peter, James and John up a high mountain and is transfigured; his clothes become dazzling white; Elijah and Moses appear, and a voice from the cloud says, 'This is my beloved Son; listen to him' (1–8). Coming down, Jesus says Elijah has come (9–13). A father brings his son, who has a mute spirit and seizures; the disciples cannot drive it out. The father says 'If you can do anything', Jesus says 'All things are possible for one who believes', and the father cries, 'I believe; help my unbelief!' (14–29). Jesus again foretells his death and resurrection (30–32). The disciples argue about greatness; Jesus takes a child in his arms (33–37). Whoever is not against us is for us (38–41). Remove decisively what causes stumbling, and be at peace with one another (42–50)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「站在这里的，有人在没尝死味以前，必要看见神的国大有能力临到」是什么意思？",
-        "en": "What does it mean that some standing here will see the kingdom of God come with power before they taste death?"
+        "zh": "「我信！但我信不足」，信和不信可以同时存在吗？",
+        "en": "'I believe; help my unbelief': can belief and unbelief coexist?"
       },
       "answer": {
-        "zh": "耶稣在 9:1 的话紧接在 8:34-38 论背十字架之后，又紧接着 9:2-8 的变像。许多解经家认为，这话首先指向紧随其后的变像，三位门徒在山上预先看见了荣耀。也有人认为指耶稣的复活与圣灵降临，或是指耶路撒冷的陷落与福音的扩展。经文本身没有明说，读者可以留意上下文的位置，不必过于确定某一种解释。",
-        "en": "Mark 9:1 follows directly on the teaching about the cross in 8:34-38 and directly precedes the transfiguration in 9:2-8. Many interpreters see the transfiguration itself as the primary fulfillment, since three disciples glimpse the glory on the mountain. Others point to the resurrection and Pentecost, or to the fall of Jerusalem and the spread of the gospel. The text does not say, so it is wise to attend to its placement and hold the view with some humility."
-      },
-      "relatedVerses": [
-        1,
-        2
-      ],
-      "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
-      }
-    },
-    {
-      "id": "q2",
-      "question": {
-        "zh": "摩西和以利亚为什么出现在山上？",
-        "en": "Why do Moses and Elijah appear on the mountain?"
-      },
-      "answer": {
-        "zh": "摩西代表律法，以利亚常被看作先知的代表，两人都在山上遇见过神（出埃及记 24:15-18；列王纪上 19:8-18）。他们与耶稣谈话，表明耶稣与律法和先知一脉相承。但随后云中的声音说「你们要听他」（9:7），门徒再看时「只见耶稣同他们在那里」（9:8），指向耶稣是最终要听从的那一位。马可没有记载谈话的内容，路加福音 9:31 说他们谈的是耶稣将要在耶路撒冷成就的「去世」。",
-        "en": "Moses is often taken to represent the Law and Elijah the Prophets, and both met God on a mountain (Exodus 24:15-18; 1 Kings 19:8-18). Their conversation with Jesus shows that he stands in continuity with the Law and the Prophets. Yet the voice from the cloud says, \"Listen to Him!\" (9:7), and when the disciples look again they see \"no one with them except Jesus\" (9:8), pointing to him as the one finally to be heard. Mark does not record what they said; Luke 9:31 says they spoke of his departure, which he was about to accomplish at Jerusalem."
-      },
-      "relatedVerses": [
-        4,
-        7,
-        8
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "耶稣说「凡事都能」，是不是只要信心够大，什么都能得着？",
-        "en": "Does \"all things are possible to him who believes\" mean enough faith gets us anything?"
-      },
-      "answer": {
-        "zh": "耶稣这句话是回应父亲那句带着怀疑的「你若能做什么」（9:22-23）。重点不在人的信心有多大，而在信心所倚靠的对象。父亲的回答是「我信！但我信不足，求主帮助」（9:24），他承认自己的信心不完全，仍然向耶稣求助，耶稣也没有拒绝他。这段经文鼓励软弱的信心去投靠耶稣，而不是把信心当作换取结果的力量。",
-        "en": "Jesus speaks in response to the father's doubtful \"if You can do anything\" (9:22-23). The point is less the size of the person's faith than the one in whom faith is placed. The father answers, \"I do believe; help my unbelief!\" (9:24), admitting his faith is imperfect while still turning to Jesus, and Jesus does not turn him away. The passage invites weak faith to cling to Jesus rather than treating faith as a force that secures outcomes."
+        "zh": "这位父亲的呼求是圣经中最诚实的祷告之一。他的儿子从小受苦，门徒又医不好，他只能说「你若能做什么」。耶稣回答「你若能信」，他立刻承认：我信，但我的信不够，求你帮助。耶稣没有因为他的信心不完全而拒绝他，而是医治了孩子。这告诉我们：带着软弱和怀疑来到神面前是可以的，信心本身也是神帮助我们的。",
+        "en": "This father's cry is among the most honest prayers in Scripture. His son has suffered since childhood, the disciples have failed, and he can only say 'If you can do anything'. Jesus answers 'If you can believe', and he instantly confesses: I believe, but not enough; help me. Jesus does not refuse him for imperfect faith but heals the child. We may come to God with weakness and doubt, and faith itself is something God helps us with."
       },
       "relatedVerses": [
         22,
@@ -76,46 +37,86 @@
       ],
       "tag": {
         "zh": "信仰疑问",
-        "en": "Faith Question"
+        "en": "Questions of Faith"
       }
     },
     {
-      "id": "q4",
+      "id": "q2",
       "question": {
-        "zh": "耶稣说「这一类的鬼，若不用祷告，是不能出来的」，是什么意思？",
-        "en": "What does Jesus mean that this kind can come out only by prayer?"
+        "zh": "孩子的症状像癫痫，这是被鬼附还是疾病？",
+        "en": "The boy's symptoms resemble epilepsy. Was it possession or illness?"
       },
       "answer": {
-        "zh": "门徒曾蒙耶稣差遣赶鬼（马可福音 6:7, 13），这次却失败了，所以私下问他原因（9:28）。耶稣回答要靠祷告（9:29）。祷告在这里是承认能力不出于自己，而是倚靠神。这与前面父亲的「求主帮助」相呼应。有些古抄本在「祷告」之后还加上「禁食」，这点在不同译本中有差异，阅读时可以留意脚注。",
-        "en": "The disciples had been sent out and cast out demons earlier (Mark 6:7, 13), yet this time they fail, so they ask Jesus privately why (9:28). He answers that this kind comes out only by prayer (9:29). Prayer here means acknowledging that the power is not one's own but God's, which echoes the father's cry for help. Some ancient manuscripts add \"and fasting\" after \"prayer,\" and translations differ, so it is worth checking the footnotes."
+        "zh": "马可描写孩子倒在地上、口中流沫、咬牙、身体枯干，常被扔在火里水里，症状很像癫痫发作；经文也说耶稣斥责污鬼。我们不必断定古代的每个案例，但今天应当清楚：癫痫是神经系统的疾病，可以诊断和治疗，绝不能把患者视为被鬼附，也不应因此羞辱他们或拒绝就医。经文的重点是：一个绝望的父亲带孩子来，耶稣拉着孩子的手，扶他起来。",
+        "en": "Mark describes the boy falling, foaming, grinding his teeth, rigid, often thrown into fire and water, symptoms much like epileptic seizures; the text also says Jesus rebuked the spirit. We need not settle every ancient case, but today it should be clear: epilepsy is a neurological condition, diagnosable and treatable; people with it must never be treated as possessed, shamed or kept from medical care. The point: a desperate father brings his child, and Jesus takes the boy by the hand and lifts him up."
+      },
+      "relatedVerses": [
+        18,
+        20,
+        27
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「非用祷告，这一类的鬼总不能出来」是什么意思？",
+        "en": "What does 'this kind can come out only by prayer' mean?"
+      },
+      "answer": {
+        "zh": "门徒之前曾经赶鬼成功（6:13），这次却失败了。耶稣说这一类必须靠祷告，可能是说门徒开始依赖自己过去的经验或某种方法，而不是依靠神。有些抄本加了「禁食」，较早的抄本没有。这句话不是在教导某种更有效的赶鬼技巧，而是提醒门徒：能力不在于他们，而在于神，祷告就是承认这种依靠。",
+        "en": "The disciples had cast out demons before (6:13) but failed now. Jesus says this kind needs prayer, perhaps meaning they had begun relying on past experience or technique rather than God. Some manuscripts add 'and fasting'; earlier ones lack it. It is not a more effective exorcism technique but a reminder that power lies not in them but in God, and prayer acknowledges that dependence."
       },
       "relatedVerses": [
         28,
         29
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「不敌挡我们的，就是帮助我们的」对教会合一有什么启示？",
+        "en": "What does 'whoever is not against us is for us' say about Christian unity?"
+      },
+      "answer": {
+        "zh": "约翰看见有人奉耶稣的名赶鬼，因为「不跟从我们」就禁止他。耶稣说不要禁止，因为奉他名行异能的人不会轻易毁谤他。这对今天不同教派、团体之间的关系是一个提醒：不要因为别人不属于「我们这一群」就排斥他们，应当看他们是否真心尊崇基督。马太福音 12:30 则说「不与我相合的，就是敌我的」，两句话在不同处境中提醒不同的方面。",
+        "en": "John sees someone casting out demons in Jesus' name and stops him because 'he was not following us'. Jesus says don't stop him; one who does miracles in his name will not soon speak evil of him. It reminds churches and groups today not to reject others merely because they are not 'one of us', but to ask whether they truly honour Christ. Matthew 12:30 says 'whoever is not with me is against me'; the two sayings address different situations."
+      },
+      "relatedVerses": [
+        38,
+        39,
+        40
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "「若是你一只手叫你跌倒，就砍下来」要照字面去做吗？",
-        "en": "Should \"if your hand causes you to sin, cut it off\" be taken literally?"
+        "zh": "「砍下手」「剜出眼」以及「欲火不灭」应该怎样理解？",
+        "en": "How should cutting off a hand, plucking out an eye and 'unquenchable fire' be understood?"
       },
       "answer": {
-        "zh": "这是用夸张的说法强调严肃性。耶稣的重点是：为了进入生命，任何导致人犯罪的事都值得彻底割舍，哪怕代价极大（9:43-47）。上下文是警告不可绊倒信他的小子（9:42），也是对自己的警告。圣经没有要求信徒伤残自己，而是要认真对待罪，下决心除去引人跌倒的根源。",
-        "en": "This is hyperbole used to stress seriousness. Jesus' point is that whatever leads you into sin is worth cutting away radically for the sake of entering life, however costly (9:43-47). The context is a warning against causing little ones who believe in him to stumble (9:42), and it applies to one's own life as well. Scripture does not call believers to mutilate themselves, but to take sin seriously and decisively remove what causes stumbling."
+        "zh": "砍手剜眼是夸张的说法，强调要果断对付罪，而不是叫人伤害身体；历史上曾有人按字面伤害自己，这是误读。如果你正被自伤的念头困扰，请尽快寻求信任的人、医生或危机热线的帮助。「地狱」原文是「欣嫩子谷」，耶路撒冷城外曾献孩童为祭（耶利米书 7:31）、后来焚烧垃圾的地方，「虫是不死的，火是不灭的」引自以赛亚书 66:24。基督徒对地狱的性质看法不一，但都同意罪的后果极其严肃。",
+        "en": "Cutting off a hand or plucking out an eye is hyperbole stressing decisive action against sin, not a call to self-injury; some in history took it literally, a misreading. If you are troubled by thoughts of self-harm, please seek help promptly from someone you trust, a doctor or a crisis line. 'Hell' is Gehenna, the Valley of Hinnom outside Jerusalem where children had been sacrificed (Jeremiah 7:31) and, later, refuse was burned; 'their worm does not die, the fire is not quenched' quotes Isaiah 66:24. Christians differ on hell's nature, but agree sin's consequences are grave."
       },
       "relatedVerses": [
-        42,
         43,
-        45
+        47,
+        48
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -126,12 +127,12 @@
         7
       ],
       "title": {
-        "zh": "「你们要听他」",
-        "en": "\"Listen to Him\""
+        "zh": "你们要听他",
+        "en": "Listen to Him"
       },
       "note": {
-        "zh": "父神在山上亲自宣告耶稣是祂的爱子，并要门徒听他。这一刻正好在耶稣预言受难（8:31）之后，意味着门徒要听的，也包括十字架的道路。",
-        "en": "On the mountain the Father himself declares Jesus his beloved Son and tells the disciples to listen to him. It comes right after the first passion prediction (8:31), so what they must hear includes the way of the cross."
+        "zh": "父神亲自为爱子作见证。",
+        "en": "The Father himself bears witness to his Son."
       },
       "badge": {
         "zh": "核心教导",
@@ -144,16 +145,16 @@
         24
       ],
       "title": {
-        "zh": "「我信，求你帮助我的不信」",
-        "en": "\"I Believe; Help My Unbelief\""
+        "zh": "我信不足，求主帮助",
+        "en": "Help My Unbelief"
       },
       "note": {
-        "zh": "这是一个诚实的祷告：既承认有信，也承认有不信，并把两者都带到耶稣面前。",
-        "en": "An honest prayer that admits both belief and unbelief and brings both to Jesus."
+        "zh": "带着软弱的信心来到耶稣面前。",
+        "en": "Come to Jesus with weak faith."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
@@ -162,63 +163,81 @@
         35
       ],
       "title": {
-        "zh": "为大的，要作众人的用人",
-        "en": "The Greatest Is the Servant of All"
+        "zh": "作众人的用人",
+        "en": "Servant of All"
       },
       "note": {
-        "zh": "门徒刚刚听到耶稣预言受难，转身就争论谁为大。耶稣用一个小孩子作比方，把世界对地位的理解整个翻转。",
-        "en": "Right after hearing about his coming death, the disciples argue about who is greatest. Jesus uses a child to turn the world's view of status upside down."
+        "zh": "神国的伟大是服事。",
+        "en": "Greatness in God's kingdom is service."
       },
       "badge": {
         "zh": "关键转折",
         "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        42
+      ],
+      "title": {
+        "zh": "叫小子跌倒",
+        "en": "Causing Little Ones to Stumble"
+      },
+      "note": {
+        "zh": "伤害信心软弱者是极严重的事。",
+        "en": "Harming the vulnerable is a grave matter."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 3,
-      "word": "洁白",
+      "word": "漂布的",
       "note": {
-        "zh": "马可强调这白不是人间漂布的人所能漂出来的，暗示这是属天的荣光。",
-        "en": "Mark stresses that no launderer on earth could produce this whiteness, pointing to heavenly glory."
+        "zh": "古代用特殊方法漂白衣服，也无法这样白。",
+        "en": "No ancient bleacher could make clothes so white."
       }
     },
     {
       "verse": 5,
-      "word": "拉比",
+      "word": "三座棚",
       "note": {
-        "zh": "彼得仍用「老师」称呼耶稣，把他与摩西、以利亚并列，云中的声音随后纠正了这一点。",
-        "en": "Peter still calls Jesus \"Rabbi\" and puts him on a par with Moses and Elijah; the voice from the cloud then corrects this."
+        "zh": "可能联想住棚节，或想留住这荣耀的时刻。",
+        "en": "Perhaps recalling Tabernacles, or wanting to hold the moment."
       }
     },
     {
-      "verse": 19,
-      "word": "不信的世代",
+      "verse": 17,
+      "word": "哑巴鬼",
       "note": {
-        "zh": "耶稣的叹息针对的是整个世代，包括门徒、众人和文士，而不只是孩子的父亲。",
-        "en": "Jesus' lament is aimed at the whole generation, including disciples, crowd, and scribes, not only the boy's father."
+        "zh": "使孩子不能说话的灵。",
+        "en": "A spirit that kept the boy from speaking."
       }
     },
     {
-      "verse": 35,
-      "word": "用人",
+      "verse": 41,
+      "word": "一杯水",
       "note": {
-        "zh": "原文是 diakonos，指服事人的人，后来也用于教会的执事。",
-        "en": "The Greek is diakonos, one who serves, a word later used for church deacons."
+        "zh": "最小的善意也蒙神记念。",
+        "en": "Even the smallest kindness is remembered by God."
       }
     },
     {
-      "verse": 48,
-      "word": "虫不死，火不灭",
+      "verse": 50,
+      "word": "盐",
       "note": {
-        "zh": "引自以赛亚书 66:24，用来描述审判的严重。",
-        "en": "Quoted from Isaiah 66:24 to depict the gravity of judgment."
+        "zh": "古代用盐立约，象征忠诚与和睦。",
+        "en": "Salt sealed covenants, a sign of loyalty and peace."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "如果你的信心不完全，可以像那位父亲一样，带着「我信」和「我不信」一起到耶稣面前。也可以在追求成就和地位时停一停，想想耶稣把一个小孩子放在中间的画面：真正的伟大是服事。",
-    "en": "If your faith is incomplete, you can bring both your \"I believe\" and your unbelief to Jesus, as the father did. And when you are chasing status, remember the child Jesus placed in the middle: true greatness is service."
+    "zh": "「我信！但我信不足，求主帮助」是可以每天说的祷告。你不必等到信心完全才来到耶稣面前。今天也可以留意：我是否因为别人不属于「我们」就排斥他们？神国的伟大是服事，连一杯凉水的善意都蒙记念。",
+    "en": "'I believe; help my unbelief' is a prayer you can say every day. You need not wait for perfect faith to come to Jesus. Notice too: do I exclude others because they are not 'one of us'? Greatness in God's kingdom is service, and even a cup of water given in kindness is remembered."
   }
 }

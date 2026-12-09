@@ -2,33 +2,33 @@
   "bookId": "mark",
   "chapter": 6,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马可福音 第 6 章：被拒绝的先知与喂饱五千人",
-    "en": "Mark 6: A Rejected Prophet and the Feeding of the Five Thousand"
+    "zh": "马可福音 第 6 章：被家乡厌弃、差遣门徒与五饼二鱼",
+    "en": "Mark 6: Rejected at Home, the Twelve Sent and the Five Thousand Fed"
   },
   "subtitle": {
-    "zh": "拿撒勒人不信，差遣十二门徒，施洗约翰殉道，耶稣喂饱五千人并海上行走。",
-    "en": "Unbelief in Nazareth, the Twelve sent out, John the Baptist's death, the feeding of the five thousand, and Jesus walking on the sea."
+    "zh": "就怜悯他们，因为他们如同羊没有牧人一般",
+    "en": "He had compassion on them, because they were like sheep without a shepherd"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣在家乡被乡亲厌弃，他诧异他们的不信（1–6）。他差遣十二门徒两个两个地出去传道（7–13）。经文回述施洗约翰因责备希律被囚，最后在希律的宴会上被斩首（14–29）。使徒回来后，耶稣怜悯跟来的众人，如同羊没有牧人，用五个饼两条鱼喂饱五千人（30–44）。夜里门徒在海上摇橹艰难，耶稣在海面上走向他们说「放心，是我，不要怕」，他们却因不明白饼的事而心里愚顽（45–52）。他在革尼撒勒医好许多病人（53–56）。",
-    "en": "Jesus is rejected in his hometown and marvels at their unbelief (1–6). He sends the Twelve out two by two (7–13). The text recounts how John the Baptist, imprisoned for rebuking Herod, is beheaded at Herod's banquet (14–29). When the apostles return, Jesus has compassion on the crowd, like sheep without a shepherd, and feeds five thousand with five loaves and two fish (30–44). At night he walks on the sea to the struggling disciples: 'Take courage, it is I', yet their hearts are hardened, not understanding the loaves (45–52). He heals many at Gennesaret (53–56)."
+    "zh": "耶稣回到家乡，众人说「这不是那木匠吗」，就厌弃他，他在那里不得行什么异能，也诧异他们不信（1–6）。他差遣十二个门徒两个两个地出去，只带一根杖，传道叫人悔改、赶鬼治病（7–13）。希律以为耶稣是约翰复活，马可回述约翰因责备希律而被斩首的经过（14–29）。门徒回来，耶稣说「你们来同我暗暗地到旷野地方去歇一歇」，但群众跟来，他就怜悯他们，用五饼二鱼喂饱五千男人（30–44）。夜里他在海面上走向门徒，说「你们放心，是我，不要怕」，门徒心里还是愚顽（45–52）。在革尼撒勒，摸他衣裳繸子的都好了（53–56）。",
+    "en": "Jesus returns home; people say 'Isn't this the carpenter?' and take offence, and he can do few miracles there, amazed at their unbelief (1–6). He sends the twelve out two by two with only a staff to preach repentance, cast out demons and heal (7–13). Herod thinks Jesus is John raised, and Mark recounts John's beheading for rebuking Herod (14–29). When the disciples return, Jesus says, 'Come away to a quiet place and rest a while', but crowds follow; he has compassion and feeds five thousand men with five loaves and two fish (30–44). At night he walks on the sea toward the disciples: 'Take courage, it is I, do not be afraid', yet their hearts are hardened (45–52). At Gennesaret all who touch his cloak's fringe are healed (53–56)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「他在那里不得行什么异能」是说耶稣的能力有限吗？",
-        "en": "Does \"He could not perform any miracles there\" mean Jesus' power was limited?"
+        "zh": "耶稣在家乡「不得行什么异能」，难道他的能力受人限制吗？",
+        "en": "Jesus 'could do no miracle' at home. Was his power limited by people?"
       },
       "answer": {
-        "zh": "经文说耶稣「不得行什么异能，不过按手在几个病人身上医治他们」（6:5），接着说他诧异他们的不信（6:6）。这里的重点不是耶稣的能力不足，而是不信的态度使这里没有出现像别处那样的神迹。乡亲们因为熟悉他，说「这不是那木匠吗」（6:3），就被绊倒了。许多解经者认为，耶稣的神迹往往与人的信心相连，而不是强迫人相信。",
-        "en": "The text says Jesus \"could not perform any miracles there, except to lay His hands on a few of the sick and heal them\" (6:5), and then that he was amazed at their unbelief (6:6). The point is not a lack of power but that unbelief meant the miracles seen elsewhere did not occur here. His neighbors, familiar with him, said \"Isn't this the carpenter?\" (6:3) and took offense. Many interpreters see Jesus' miracles as often connected with faith rather than compelling belief."
+        "zh": "马可说他「不得行什么异能，不过按手在几个病人身上，治好他们」，马太改作「不多行异能」。这里的意思不是耶稣的能力不够，而是神迹在马可福音中常与信心相连，它们是对信靠的回应，而不是用来强迫不信的人相信的表演。家乡的人太熟悉他的出身，「木匠」「马利亚的儿子」，反而看不见他是谁。熟悉有时会成为认识的障碍。",
+        "en": "Mark says he 'could do no miracle there except lay hands on a few sick people and heal them'; Matthew softens it to 'did not do many'. It is not that his power was insufficient; in Mark miracles are bound up with faith, a response to trust, not a performance to force belief. His hometown knew his origins too well, 'the carpenter', 'Mary's son', and could not see who he was. Familiarity can block recognition."
       },
       "relatedVerses": [
         3,
@@ -37,71 +37,84 @@
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "耶稣的「弟兄姐妹」是谁？",
-        "en": "Who are Jesus' \"brothers and sisters\"?"
+        "zh": "「马利亚的儿子」这个称呼有什么特别？",
+        "en": "What is unusual about calling him 'son of Mary'?"
       },
       "answer": {
-        "zh": "乡亲们说：「他不是马利亚的儿子，雅各、约西、犹大、西门的长兄吗？他的妹妹们不也是在我们这里吗？」（6:3）基督教内部对这些「弟兄」有不同的理解：许多新教徒认为他们是马利亚后来所生的亲弟妹；东正教传统中有人认为是约瑟前妻的孩子；天主教传统则常解释为近亲。经文本身没有进一步说明，所以这是一个各传统理解不同的问题。",
-        "en": "The villagers say, \"Isn't this the carpenter, the son of Mary and the brother of James, Joses, Judas, and Simon? Aren't His sisters here with us?\" (6:3). Christian traditions understand these \"brothers\" differently: many Protestants take them to be Mary's later children; some Orthodox traditions see them as Joseph's children from an earlier marriage; Catholic tradition often reads them as close relatives. The text itself does not explain further, so this is a question on which traditions differ."
+        "zh": "当时的犹太人通常以父亲的名字称呼人，如「约瑟的儿子」（路加福音 4:22）。称一个人为「母亲的儿子」，有学者认为可能暗含对他出生的流言与轻视，也可能只是因为约瑟已经去世。经文提到他的弟兄雅各、约西、犹大、西门，以及妹妹们；各传统对这些弟兄姊妹的身份看法不一。",
+        "en": "Jews usually named a man by his father, as in 'son of Joseph' (Luke 4:22). Calling someone 'son of Mary' may, some scholars think, hint at gossip and contempt about his birth, or may simply reflect that Joseph had died. The text names his brothers James, Joses, Judas and Simon, and sisters; traditions differ on who these siblings were."
       },
       "relatedVerses": [
         3
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "为什么马可在这里插入施洗约翰的死？",
-        "en": "Why does Mark insert the death of John the Baptist here?"
+        "zh": "耶稣叫门徒「歇一歇」，这对今天有什么提醒？",
+        "en": "Jesus told the disciples to 'rest a while'. What does that say to us?"
       },
       "answer": {
-        "zh": "门徒被差出去传悔改的道（6:12），希律听到耶稣的名声（6:14），马可就回述约翰的结局（6:17-29）。约翰因为说「你娶你兄弟的妻子是不合理的」（6:18）被囚禁，希律敬畏他，也乐意听他的话（6:20），却因为在宴会上的誓言和客人的缘故，下令把他斩首（6:26-27）。这段记载提醒读者，传讲神的话语有代价，也预示耶稣自己将要面对的结局：一位软弱而害怕人的掌权者，处死了义人。",
-        "en": "As the disciples go out preaching repentance (6:12) and Herod hears of Jesus' fame (6:14), Mark flashes back to John's end (6:17-29). John was imprisoned for saying, \"It is not lawful for you to have your brother's wife\" (6:18). Herod feared John and listened to him gladly (6:20), yet because of his oaths and his guests he ordered the beheading (6:26-27). The account reminds readers that speaking God's word can be costly and foreshadows Jesus' own fate: a weak ruler who fears people puts a righteous man to death."
+        "zh": "门徒刚从传道的旅程回来，人来人往，「连吃饭也没有工夫」。耶稣主动邀请他们到旷野去休息。这显示耶稣重视门徒的身心需要，休息不是软弱或不属灵。不过，计划被群众打乱后，耶稣仍然怜悯他们，这也提醒我们在界线与爱心之间寻求平衡。长期没有休息的事奉常导致耗竭，适当的休息、界线和寻求帮助都是负责任的做法。",
+        "en": "The disciples had just returned from their mission, with people coming and going so much 'they did not even have time to eat'. Jesus invites them to a quiet place to rest, showing he cares for their physical and emotional needs; rest is not weakness or unspiritual. When the crowds disrupt the plan, he still has compassion, showing a balance between boundaries and love. Ministry without rest often leads to burnout; rest, boundaries and seeking help are responsible choices."
       },
       "relatedVerses": [
-        12,
-        14,
-        18,
-        20,
-        26,
-        27
+        31,
+        32,
+        34
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "喂饱五千人这个神迹想说明什么？",
-        "en": "What does the feeding of the five thousand show?"
+        "zh": "希律宴会的故事为什么放在差遣门徒的中间？",
+        "en": "Why is Herod's banquet placed amid the disciples' mission?"
       },
       "answer": {
-        "zh": "耶稣看见众人如同羊没有牧人，就怜悯他们，教导他们（6:34）。当门徒说要打发众人去买吃的，耶稣却说：「你们给他们吃吧」（6:37）。他拿着五个饼两条鱼，望着天祝福，擘开，递给门徒摆在众人面前（6:41），众人都吃饱了，剩下的装满了十二个篮子（6:42-43）。许多人认为这个故事暗示了旧约中神在旷野供应以色列人，也预示了耶稣是真牧者。门徒后来仍然不明白（6:52），说明他们还没有看见这个神迹所指向的是谁。",
-        "en": "Jesus sees the crowd as sheep without a shepherd, has compassion, and teaches them (6:34). When the disciples want to send the people to buy food, Jesus says, \"You give them something to eat\" (6:37). He takes five loaves and two fish, looks up to heaven, blesses and breaks them, and gives them to the disciples to set before the people (6:41); all eat and are satisfied, with twelve baskets left (6:42-43). Many see an echo of God's provision for Israel in the wilderness and a sign that Jesus is the true shepherd. The disciples still do not understand (6:52), showing they have not yet seen whom the sign points to."
+        "zh": "马可常用「夹心」的写法，把一个故事插在另一个故事中间，让两者互相诠释。门徒被差去传悔改的道，中间插入约翰因传悔改而被杀，暗示跟从耶稣的使命可能付上代价。希律的奢华宴席与紧接着耶稣在旷野的简朴筵席也形成对比：一个以权力和面子导致死亡，一个以怜悯带来饱足。经文的责任在掌权的希律身上，而不是被母亲利用的女孩。",
+        "en": "Mark often 'sandwiches' one story inside another so they interpret each other. The disciples are sent to preach repentance, and in between John is killed for preaching repentance, hinting at the cost of the mission. Herod's lavish banquet also contrasts with Jesus' simple meal in the wilderness right after: one driven by power and face ends in death, the other by compassion ends in plenty. The blame rests on Herod in power, not the girl her mother used."
       },
       "relatedVerses": [
-        34,
-        37,
-        41,
-        42,
-        43,
+        12,
+        21,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「门徒心里还是愚顽」，看过神迹为什么还不明白？",
+        "en": "'Their hearts were hardened.' Why didn't they understand after the miracle?"
+      },
+      "answer": {
+        "zh": "52 节说他们「不明白那分饼的事」，所以看见耶稣在海面上行走就惊慌。「愚顽」原文是「刚硬」，与形容法利赛人的词（3:5）相同，马可毫不掩饰门徒的迟钝。这对读者其实是安慰：连亲眼看见神迹的门徒都需要时间才能明白，耶稣也没有放弃他们。信心的成长是一个过程。",
+        "en": "Verse 52 says they 'had not understood about the loaves', so they were terrified to see Jesus on the water. 'Hardened' is the same word used of the Pharisees (3:5); Mark does not hide the disciples' slowness. That is comforting: even eyewitnesses of miracles needed time to understand, and Jesus did not give up on them. Growth in faith is a process."
+      },
+      "relatedVerses": [
+        51,
         52
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -109,86 +122,120 @@
     {
       "id": "h1",
       "verses": [
-        34
+        4
       ],
       "title": {
-        "zh": "好像羊没有牧人",
-        "en": "Like sheep without a shepherd"
+        "zh": "先知在本地被人藐视",
+        "en": "A Prophet Without Honour at Home"
       },
       "note": {
-        "zh": "耶稣没有因为被打扰了休息而生气，他的反应是怜悯，并且先教导他们。",
-        "en": "Jesus is not annoyed at the interrupted rest; his response is compassion, and he first teaches them."
+        "zh": "熟悉可能成为认识的障碍。",
+        "en": "Familiarity can block recognition."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h2",
       "verses": [
-        37
+        31
       ],
       "title": {
-        "zh": "你们给他们吃吧",
-        "en": "You give them something to eat"
+        "zh": "歇一歇",
+        "en": "Rest a While"
       },
       "note": {
-        "zh": "耶稣把需要交给门徒，也叫他们把手中有限的东西拿出来。",
-        "en": "Jesus hands the need to the disciples and asks them to bring what little they have."
+        "zh": "耶稣看重门徒的身心需要。",
+        "en": "Jesus cares for his disciples' bodies and souls."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h3",
       "verses": [
+        34
+      ],
+      "title": {
+        "zh": "如同羊没有牧人",
+        "en": "Sheep Without a Shepherd"
+      },
+      "note": {
+        "zh": "耶稣的怜悯胜过疲惫与打乱的计划。",
+        "en": "Jesus' compassion outlasts fatigue and disrupted plans."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         50
       ],
       "title": {
-        "zh": "放心，是我，不要怕",
-        "en": "Take courage! It is I"
+        "zh": "放心！是我",
+        "en": "Take Courage! It Is I"
       },
       "note": {
-        "zh": "在逆风的夜里，耶稣的话是以自己的临在安慰门徒。",
-        "en": "In a night of contrary wind, Jesus comforts his disciples with his own presence."
+        "zh": "在惊慌中，耶稣亲自临近。",
+        "en": "In panic, Jesus himself draws near."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 3,
-      "word": "绊倒",
+      "word": "木匠",
       "note": {
-        "zh": "「绊倒」（BSB 作 took offense）指因为不能接受而跌倒，也出现在耶稣关于不信的其他教导中。",
-        "en": "\"Took offense\" (literally \"stumbled\") means being tripped up by something unacceptable."
+        "zh": "原文 tekton，可指木工或石匠等工匠。",
+        "en": "Greek tekton, a craftsman in wood or stone."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "两个两个地",
+      "note": {
+        "zh": "律法要求两个见证人（申命记 19:15）。",
+        "en": "The Law required two witnesses (Deuteronomy 19:15)."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "用油抹",
+      "note": {
+        "zh": "古代常用油作药，也是神医治的象征（雅各书 5:14）。",
+        "en": "Oil was medicinal and a sign of God's healing (James 5:14)."
+      }
+    },
+    {
+      "verse": 39,
+      "word": "青草地",
+      "note": {
+        "zh": "只有马可提到，可能暗示春天，也呼应诗篇 23 篇。",
+        "en": "Only Mark notes it; perhaps spring, echoing Psalm 23."
       }
     },
     {
       "verse": 48,
-      "word": "夜里四更",
+      "word": "四更天",
       "note": {
-        "zh": "「四更」大约是凌晨三点到六点，也就是门徒整夜摇橹之后。",
-        "en": "The \"fourth watch\" is roughly 3 to 6 a.m., after the disciples had rowed through the night."
-      }
-    },
-    {
-      "verse": 52,
-      "word": "心里愚顽",
-      "note": {
-        "zh": "「愚顽」指心里刚硬、不能领悟，马可在门徒身上多次用到这类词。",
-        "en": "\"Hardened\" describes a heart that fails to perceive; Mark applies such language to the disciples more than once."
+        "zh": "约凌晨三点到六点。",
+        "en": "About 3 to 6 a.m."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "你手里或许只有「五个饼两条鱼」。今天把你有的那一点，交给耶稣，不必等到自己觉得够用。",
-    "en": "You may have only \"five loaves and two fish.\" Today, give what little you have to Jesus without waiting until it feels like enough."
+    "zh": "耶稣邀请疲惫的门徒「歇一歇」，休息也是信仰的一部分。今天可以为自己安排一段真正的休息。同时，耶稣看见群众时仍然怜悯他们；我们在设立界线的同时，也可以保持一颗柔软的心。若你也常常「心里愚顽」、学得很慢，耶稣并没有放弃门徒，也不会放弃你。",
+    "en": "Jesus invited his weary disciples to 'rest a while'; rest is part of faith. Plan some real rest for yourself today. Yet Jesus still had compassion on the crowds; we can keep soft hearts while setting boundaries. If you too are slow to understand, remember Jesus did not give up on his disciples and will not give up on you."
   }
 }

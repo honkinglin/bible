@@ -2,75 +2,53 @@
   "bookId": "mark",
   "chapter": 11,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马可福音 第 11 章：骑驴进城、无花果树与洁净圣殿",
-    "en": "Mark 11: The Triumphal Entry, the Fig Tree, and the Temple"
+    "zh": "马可福音 第 11 章：进城、无花果树与圣殿",
+    "en": "Mark 11: The Entry, the Fig Tree and the Temple"
   },
   "subtitle": {
-    "zh": "耶稣骑驴驹进入耶路撒冷，咒诅无花果树，洁净圣殿，教导信心与饶恕，并回应祭司长对他权柄的质问。",
-    "en": "Jesus enters Jerusalem on a colt, curses the fig tree, cleanses the temple, teaches faith and forgiveness, and answers the challenge to his authority."
+    "zh": "我的殿必称为万国祷告的殿",
+    "en": "My house will be called a house of prayer for all the nations"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣骑着驴驹进耶路撒冷，众人铺衣服和树枝，喊着「和散那」（1–11）。次日他咒诅一棵只有叶子的无花果树，进圣殿赶出买卖的人，说「我的殿必称为万国祷告的殿，你们倒使它成了贼窝」，祭司长和文士想要除灭他（12–19）。门徒看见无花果树枯干，耶稣教导他们要信神、祷告并饶恕人（20–26）。宗教领袖质问他的权柄，耶稣反问约翰的洗礼从哪里来，他们不敢回答（27–33）。",
-    "en": "Jesus rides a colt into Jerusalem as crowds spread cloaks and branches, shouting 'Hosanna' (1–11). Next day he curses a leafy but fruitless fig tree and drives the traders from the temple: 'My house shall be called a house of prayer for all nations, but you have made it a den of robbers'; the chief priests and scribes seek to destroy him (12–19). Seeing the withered fig tree, he teaches faith in God, prayer and forgiveness (20–26). Religious leaders challenge his authority; he counters with a question about John's baptism, which they will not answer (27–33)."
+    "zh": "耶稣差两个门徒牵来一匹从来没有人骑过的驴驹，骑着进耶路撒冷，众人铺衣服和树枝，喊着「和散那」（1–11）。第二天他看见一棵只有叶子的无花果树，就说「从今以后，永没有人吃你的果子」（12–14）。他进圣殿赶出做买卖的，说「我的殿必称为万国祷告的殿，你们倒使它成为贼窝了」，祭司长和文士就想法子除灭他（15–19）。早晨门徒看见无花果树连根都枯干了，耶稣教导要信神，祷告时要信，站着祷告时若想起有人得罪你，就当饶恕他（20–26）。宗教领袖质问他的权柄，他反问约翰的洗礼从哪里来（27–33）。",
+    "en": "Jesus sends two disciples for a colt no one has ridden and rides into Jerusalem as crowds spread cloaks and branches, shouting 'Hosanna'; he looks around the temple and, it being late, goes out to Bethany (1–11). Next day he sees a fig tree with only leaves and says, 'May no one ever eat fruit from you again' (12–14). He drives the traders from the temple: 'My house will be called a house of prayer for all the nations, but you have made it a den of robbers'; the chief priests and scribes seek to destroy him (15–19). In the morning the disciples see the fig tree withered from the roots; Jesus teaches faith in God, believing in prayer, and forgiving whoever has wronged you when you pray (20–26). The chief priests, scribes and elders ask by what authority he acts; he asks about John's baptism, and they cannot answer (27–33)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣为什么要骑驴驹进耶路撒冷？",
-        "en": "Why does Jesus ride a colt into Jerusalem?"
+        "zh": "「不是收无花果的时候」，耶稣为什么还咒诅那棵树？",
+        "en": "'It was not the season for figs.' Why curse the tree?"
       },
       "answer": {
-        "zh": "耶稣事先安排牵来一匹没有人骑过的驴驹（11:2），众人铺衣服、铺树枝，高喊「和散那」，并称颂「我们祖大卫的国」（11:7-10）。这与撒迦利亚书 9:9 所说的王骑驴驹进城相呼应。马可没有直接引用这节经文，但读者可以看出耶稣是在以行动宣告自己是王，是以谦卑而不是以战马的方式。",
-        "en": "Jesus arranges for a colt no one has ridden (11:2), and the crowd spreads cloaks and branches, shouting \"Hosanna\" and blessing \"the coming kingdom of our father David\" (11:7-10). This echoes Zechariah 9:9, where the king comes riding on a colt. Mark does not quote that verse, but readers can see Jesus acting out his kingship, in humility rather than on a warhorse."
+        "zh": "马可特别说「因为不是收无花果的时候」，这让这件事显得更奇怪。可见这不是耶稣因饥饿发脾气，而是一个先知式的象征行动。马可把它与洁净圣殿交织在一起（「夹心」写法）：无花果树有茂盛的叶子却没有果子，正像圣殿有热闹的宗教活动，却没有结出祷告与公义的果子。第二天树连根枯干，预示圣殿将受审判。",
+        "en": "Mark notes 'it was not the season for figs', making the act odder still. Clearly this is not Jesus venting hunger but a prophetic sign-act. Mark interweaves it with the temple cleansing (his 'sandwich' technique): a tree full of leaves but no fruit is like a temple busy with religion but bearing no fruit of prayer and justice. Next day the tree has withered from the roots, foreshadowing judgment on the temple."
       },
       "relatedVerses": [
-        2,
-        7,
-        9,
-        10
+        13,
+        14,
+        20
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "耶稣为什么咒诅一棵不到结果子季节的无花果树？",
-        "en": "Why does Jesus curse a fig tree that was not in season?"
+        "zh": "马可为什么特别记下「万国」祷告的殿？",
+        "en": "Why does Mark include 'for all the nations'?"
       },
       "answer": {
-        "zh": "马可特别说明「因为不是收无花果的时候」（11:13），这使这件事显得难以理解。许多解经家注意到马可的结构：无花果树的事分成两段，中间夹着洁净圣殿（11:12-14, 20-21）。这表明两件事互相解释，枯干的树是对圣殿中徒有外表、没有结果的宗教的一个象征性警告。这是比较常见的解释，但经文没有明说。",
-        "en": "Mark adds that \"it was not the season for figs\" (11:13), which makes the event puzzling. Many interpreters note Mark's structure: the fig tree story is split in two with the temple cleansing in between (11:12-14, 20-21), so the two interpret each other. The withered tree becomes an enacted warning about a religion in the temple that has leaves but no fruit. This is a common reading, though the text does not say so explicitly."
-      },
-      "relatedVerses": [
-        13,
-        14,
-        20,
-        21
-      ],
-      "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "耶稣洁净圣殿，是在批评买卖本身吗？",
-        "en": "Is Jesus condemning commerce itself in cleansing the temple?"
-      },
-      "answer": {
-        "zh": "耶稣引用以赛亚书 56:7「我的殿必称为万国祷告的殿」和耶利米书 7:11「贼窝」（11:17）。第一句强调圣殿本来应是各国人祷告的地方，而外邦人的院里被买卖占据了；第二句指责人把圣殿当作躲避审判的庇护所，同时行不义。所以问题不仅是买卖，还有圣殿被用来牟利和排挤人，失去了祷告的本意。",
-        "en": "Jesus quotes Isaiah 56:7, \"My house will be called a house of prayer for all the nations,\" and Jeremiah 7:11, \"a den of robbers\" (11:17). The first stresses that the temple was meant to be a place of prayer for all peoples, yet the outer court was filled with trade. The second condemns treating the temple as a safe haven while practicing injustice. The issue is not trade as such but a temple used for profit and exclusion, losing its purpose of prayer."
+        "zh": "马太和路加引用以赛亚书 56:7 时都省略了「万国」，只有马可完整保留。做买卖的人占据的是外邦人院，那是外邦人唯一可以进入祷告的地方。商业活动使外邦人无处祷告，违背了圣殿为万民而设的目的。对马可的外邦读者来说，这句话特别重要：神的心意从来都包括所有的民族。",
+        "en": "Matthew and Luke omit 'for all the nations' when quoting Isaiah 56:7; only Mark keeps it. The traders occupied the Court of the Gentiles, the only place Gentiles could pray. Commerce left them nowhere to pray, defeating the temple's purpose for all peoples. For Mark's Gentile readers this mattered greatly: God's heart has always included every nation."
       },
       "relatedVerses": [
         15,
@@ -79,28 +57,66 @@
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Background"
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「只要信是得着的，就必得着」是说祷告求什么都会得着吗？",
+        "en": "Does 'believe that you have received it, and it will be yours' mean we get whatever we ask?"
+      },
+      "answer": {
+        "zh": "这段话出现在无花果树枯干之后，耶稣教导门徒「你们当信服神」。「叫这座山挪开投在海里」可能指圣殿山，是对圣殿审判的延续，也是犹太人形容克服巨大困难的说法。这段话鼓励有信心的祷告，但它不是一个可以随意求财富、健康的公式；耶稣自己在客西马尼也祷告「只要从你的意思」（14:36）。紧接着的饶恕教导也说明：祷告与我们和人的关系分不开。",
+        "en": "These words follow the withered fig tree, as Jesus teaches 'Have faith in God'. 'Say to this mountain, be thrown into the sea' may point to the temple mount, continuing the theme of judgment, and was also a Jewish idiom for overcoming great difficulty. It encourages believing prayer, but it is not a formula for wealth or health on demand; Jesus himself prayed in Gethsemane, 'not what I will, but what you will' (14:36). The teaching on forgiveness that follows shows prayer is bound up with our relationships."
+      },
+      "relatedVerses": [
+        22,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「向这座山说，你挪开此地，投在海里」是叫人对神发命令吗？",
-        "en": "Does \"say to this mountain, be thrown into the sea\" mean we can command God?"
+        "zh": "祷告时要饶恕人，是说受害者必须立刻原谅加害者吗？",
+        "en": "Must victims forgive offenders immediately when they pray?"
       },
       "answer": {
-        "zh": "耶稣这句话是对门徒说的，起头是「你们当信服神」（11:22）。这山可能指圣殿所在的山，也可能是一般的夸张说法，强调在神面前没有不可能的事（11:23）。接着的重点是祷告的信靠（11:24），并且祷告时要饶恕人（11:25）。这与把信心当作操控神的方法并不一致，而是教导人依靠神，也要与人和好。",
-        "en": "Jesus begins with \"Have faith in God\" (11:22). \"This mountain\" may refer to the temple mount or be general hyperbole stressing that nothing is impossible before God (11:23). The emphasis then falls on trust in prayer (11:24) and on forgiving others when praying (11:25). This is not a technique for controlling God but a call to depend on him and to be reconciled with others."
+        "zh": "耶稣说「你们站着祷告的时候，若想起有人得罪你们，就当饶恕他们」，提醒门徒祷告与饶恕相连，心中不要怀着苦毒来到神面前。但饶恕不等于假装没有受伤，不等于立刻和好或恢复信任，也不等于不追究责任或让加害者继续伤害。对于严重的伤害，饶恕常常是一个漫长的过程，可以诚实地把伤痛带到神面前，同时寻求保护、公义和专业的帮助。",
+        "en": "Jesus says 'whenever you stand praying, if you hold anything against anyone, forgive them', linking prayer and forgiveness and warning against bringing bitterness before God. But forgiveness is not pretending you were not hurt, nor instant reconciliation or restored trust, nor dropping accountability or allowing further harm. For serious harm, forgiveness is often a long process; you can bring your pain honestly to God while seeking protection, justice and professional help."
       },
       "relatedVerses": [
-        22,
-        23,
-        24,
         25
       ],
       "tag": {
         "zh": "信仰疑问",
-        "en": "Faith Question"
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "耶稣为什么不直接回答他的权柄从哪里来？",
+        "en": "Why didn't Jesus answer directly about his authority?"
+      },
+      "answer": {
+        "zh": "祭司长、文士和长老是圣殿的管理者，耶稣洁净圣殿挑战了他们的权威。耶稣反问约翰的洗礼是从天上来的还是从人间来的，答案其实就在其中：如果约翰是神差来的，那么约翰所指向的耶稣，权柄也是从神来的。他们因为怕百姓、又不愿承认约翰，就说「我们不知道」。他们关心的是政治后果，而不是真理，所以耶稣也不告诉他们。",
+        "en": "The chief priests, scribes and elders ran the temple, and Jesus' cleansing challenged their authority. His counter-question about John's baptism, from heaven or from men, holds the answer: if John was sent by God, then Jesus, to whom John pointed, has authority from God too. Fearing the people and unwilling to accept John, they say 'We don't know'. They cared about political consequences, not truth, so Jesus does not tell them."
+      },
+      "relatedVerses": [
+        28,
+        30,
+        31,
+        33
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -108,20 +124,19 @@
     {
       "id": "h1",
       "verses": [
-        9,
-        10
+        9
       ],
       "title": {
         "zh": "和散那",
         "en": "Hosanna"
       },
       "note": {
-        "zh": "引自诗篇 118:25-26。「和散那」原是「求你拯救」的呼求，在这里成为对来临的王的欢呼。",
-        "en": "Drawn from Psalm 118:25-26. \"Hosanna\" originally means \"save, we pray,\" and here becomes an acclamation for the coming king."
+        "zh": "群众欢迎那奉主名来的。",
+        "en": "The crowd welcomes the one who comes in the Lord's name."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     },
     {
@@ -134,61 +149,95 @@
         "en": "A House of Prayer for All Nations"
       },
       "note": {
-        "zh": "耶稣把圣殿的目的重新指向祷告和万国。这是他与祭司阶层冲突升级的关键（11:18）。",
-        "en": "Jesus redirects the temple's purpose to prayer and all nations. This is the hinge of his escalating conflict with the priestly leadership (11:18)."
-      },
-      "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
-      }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        25
-      ],
-      "title": {
-        "zh": "祷告与饶恕",
-        "en": "Prayer and Forgiveness"
-      },
-      "note": {
-        "zh": "耶稣把祷告和饶恕连在一起：站着祷告的时候，若想起有人得罪你，就当饶恕。",
-        "en": "Jesus joins prayer and forgiveness: when you stand to pray, if you hold anything against another, forgive it."
+        "zh": "神的殿为所有民族敞开。",
+        "en": "God's house is open to every nation."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        22
+      ],
+      "title": {
+        "zh": "你们当信服神",
+        "en": "Have Faith in God"
+      },
+      "note": {
+        "zh": "祷告的根基是对神的信靠。",
+        "en": "Prayer rests on trust in God."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        25
+      ],
+      "title": {
+        "zh": "就当饶恕他",
+        "en": "Forgive"
+      },
+      "note": {
+        "zh": "祷告与饶恕不可分。",
+        "en": "Prayer and forgiveness are inseparable."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 9,
-      "word": "和散那",
+      "verse": 2,
+      "word": "从来没有人骑过的",
       "note": {
-        "zh": "希伯来文意思是「求你拯救」，源于诗篇 118:25，后来成为赞美的呼喊。",
-        "en": "Hebrew for \"save, we pray,\" from Psalm 118:25, which came to be a shout of praise."
+        "zh": "圣用的牲畜常要求未被使用过（民数记 19:2）。",
+        "en": "Animals for sacred use were often to be unused (Numbers 19:2)."
       }
     },
     {
-      "verse": 17,
-      "word": "贼窝",
+      "verse": 11,
+      "word": "周围看了各样物件",
       "note": {
-        "zh": "原意是强盗藏身的洞穴，出自耶利米书 7:11，指人犯罪后躲进圣殿以为安全。",
-        "en": "A robbers' hideout, from Jeremiah 7:11, referring to people who sin and then shelter in the temple as though safe."
+        "zh": "只有马可记下耶稣先察看圣殿。",
+        "en": "Only Mark notes Jesus first surveying the temple."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "拿着器具从殿里经过",
+      "note": {
+        "zh": "把圣殿院子当作捷径。",
+        "en": "Using the temple courts as a shortcut."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "出城去",
+      "note": {
+        "zh": "耶稣在逾越节期间晚上住在伯大尼。",
+        "en": "During the feast Jesus spent nights in Bethany."
       }
     },
     {
       "verse": 27,
-      "word": "权柄",
+      "word": "长老",
       "note": {
-        "zh": "祭司长、文士和长老是圣殿的当权者，这是对耶稣资格的正式质问。",
-        "en": "The chief priests, scribes, and elders are the temple authorities, and this is a formal challenge to Jesus' credentials."
+        "zh": "公会中的贵族成员。",
+        "en": "Aristocratic members of the Sanhedrin."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "可以问问自己：我的信仰生活是只有叶子，还是也有果子？祷告的时候，是否有一个需要饶恕的人被我放在心里？",
-    "en": "Ask yourself whether your faith life has only leaves or also fruit, and whether there is someone you still need to forgive as you pray."
+    "zh": "无花果树有叶无果的警告提醒我们：热闹的宗教活动不能代替真实的祷告与公义。神的殿是为万国而设，我们的群体是否也为外人留了位置？今天祷告时，可以诚实地把心中的伤害带到神面前，求他帮助我们走在饶恕的路上，同时不放弃对公义与安全的追求。",
+    "en": "The leafy, fruitless fig tree warns that busy religion cannot replace real prayer and justice. God's house is for all nations; does our community make room for outsiders? As you pray today, bring your hurts honestly to God and ask him to help you on the road of forgiveness, without giving up on justice and safety."
   }
 }

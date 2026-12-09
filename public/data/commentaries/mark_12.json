@@ -2,130 +2,123 @@
   "bookId": "mark",
   "chapter": 12,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马可福音 第 12 章：园户的比喻与最大的诫命",
-    "en": "Mark 12: The Tenants and the Greatest Commandment"
+    "zh": "马可福音 第 12 章：园户、纳税、复活与穷寡妇",
+    "en": "Mark 12: The Tenants, Taxes, Resurrection and the Poor Widow"
   },
   "subtitle": {
-    "zh": "耶稣用葡萄园的比喻回应权柄的质问，接连应对纳税、复活与最大诫命的问题，并称赞穷寡妇的奉献。",
-    "en": "Jesus answers the authority challenge with the parable of the tenants, then faces questions on taxes, resurrection, and the greatest commandment, and praises a poor widow."
+    "zh": "这穷寡妇投入库里的，比众人所投的更多",
+    "en": "this poor widow has put more than all the others into the treasury"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣讲凶恶园户的比喻：园户杀害主人的仆人，最后连爱子也杀了；他引用「匠人所弃的石头」，领袖们知道比喻是指着他们说的（1–12）。他回答纳税的问题：「凯撒的物当归给凯撒，神的物当归给神」（13–17）。他驳斥撒都该人对复活的质疑（18–27）。被问最大的诫命，他说是爱神和爱人如己（28–34）。他问基督怎么是大卫的子孙，又警告提防好炫耀的文士（35–40），最后称赞穷寡妇的两个小钱比众人投的都多（41–44）。",
-    "en": "Jesus tells of wicked tenants who kill the owner's servants and finally his beloved son; citing 'the stone the builders rejected', he leaves the leaders knowing the parable targets them (1–12). On taxes he says, 'Give to Caesar what is Caesar's, and to God what is God's' (13–17). He refutes the Sadducees' challenge to resurrection (18–27). Asked the greatest commandment, he names loving God and neighbor (28–34). He asks how the Christ is David's son and warns against showy scribes (35–40), then praises a poor widow's two small coins as more than all the rest (41–44)."
+    "zh": "恶园户的比喻：园户杀了园主的爱子，匠人所弃的石头已作了房角的头块石头（1–12）。法利赛人和希律党问该不该纳税给凯撒，耶稣说凯撒的物当归给凯撒，神的物当归给神（13–17）。撒都该人以七兄弟的妻子质疑复活，耶稣说神不是死人的神（18–27）。一个文士问哪条诫命最大，耶稣说要尽心尽性尽意尽力爱神，其次是爱人如己；耶稣说这文士离神的国不远了（28–34）。耶稣问基督怎么是大卫的子孙（35–37）。他警告文士侵吞寡妇的家产（38–40）。一个穷寡妇投了两个小钱，耶稣说她比众人投的更多（41–44）。",
+    "en": "Jesus tells the parable of the tenants who beat and kill the owner's servants and finally his beloved son; the stone the builders rejected has become the cornerstone (1–12). Pharisees and Herodians ask about taxes to Caesar; Jesus says give to Caesar what is Caesar's and to God what is God's (13–17). Sadducees challenge the resurrection with seven brothers' wife; Jesus says God is not the God of the dead (18–27). A scribe asks for the greatest commandment: love God with all your heart, soul, mind and strength, and your neighbour as yourself; the scribe says this is better than sacrifices, and Jesus says he is not far from the kingdom (28–34). Jesus asks how the Christ is David's son (35–37). He warns against scribes who devour widows' houses and make long prayers for show (38–40). A poor widow gives two small coins; Jesus says she has given more than all (41–44)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "葡萄园的比喻是在说谁？",
-        "en": "Who is the parable of the tenants about?"
+        "zh": "恶园户比喻中的「爱子」指谁？这比喻是否针对犹太民族？",
+        "en": "Who is the 'beloved son'? Is the parable aimed at the Jewish people?"
       },
       "answer": {
-        "zh": "葡萄园是旧约中常见的以色列的形象（以赛亚书 5:1-7）。园主代表神，仆人代表历代先知，爱子是耶稣自己（12:6），园户代表当时的领袖。经文说他们「知道这比喻是指着他们说的」（12:12）。这个比喻既是对领袖的警告，也预示了耶稣将被杀，而且神仍要使被弃的石头成为房角石（12:10-11，引自诗篇 118:22-23）。",
-        "en": "The vineyard is a familiar Old Testament image of Israel (Isaiah 5:1-7). The owner stands for God, the servants for the prophets, the beloved son for Jesus himself (12:6), and the tenants for the leaders of the day. The text says they knew the parable was spoken against them (12:12). It warns the leaders and foreshadows Jesus' death, while declaring that God will still make the rejected stone the cornerstone (12:10-11, quoting Psalm 118:22-23)."
+        "zh": "「爱子」呼应受洗和变像时天上的声音「这是我的爱子」（1:11，9:7），明显指耶稣自己。比喻取材于以赛亚书 5 章的葡萄园之歌，园户指当时管理圣殿的宗教领袖，12 节说「他们看出这比喻是指着他们说的」。这个比喻是对当权领袖的先知性批评，不是针对整个犹太民族，耶稣和门徒都是犹太人。历史上这类经文曾被用来支持反犹太主义，这是严重的误用，绝不能成为歧视的根据。",
+        "en": "'Beloved son' echoes the heavenly voice at the baptism and transfiguration, 'This is my beloved Son' (1:11; 9:7), clearly pointing to Jesus. The parable draws on Isaiah 5's vineyard song; the tenants are the religious leaders running the temple, and verse 12 says 'they knew he had spoken this parable against them'. It is prophetic critique of those in power, not of the Jewish people; Jesus and his disciples were Jewish. Such passages have been used to support antisemitism, a grave misuse that must never ground discrimination."
       },
       "relatedVerses": [
-        1,
         6,
         7,
-        10,
         12
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「凯撒的物当归给凯撒，神的物当归给神」是什么意思？",
-        "en": "What does \"Give to Caesar what is Caesar's, and to God what is God's\" mean?"
+        "zh": "马可的最大诫命与马太有什么不同？",
+        "en": "How does Mark's greatest commandment differ from Matthew's?"
       },
       "answer": {
-        "zh": "这个问题是个陷阱：说该纳税，会得罪痛恨罗马的百姓；说不该，就会被告发。耶稣请他们拿一个银钱来，问上面是谁的像和号（12:15-16）。钱币既带着凯撒的像，就当归给他；但人是按神的形像造的（创世记 1:27），所以人更要将自己归给神。这句话没有详细划分国家与神的界线，但清楚表明神的权利高于一切。",
-        "en": "The question is a trap: saying yes alienates a people who resent Rome, and saying no invites accusation. Jesus asks for a denarius and whose image and inscription it bears (12:15-16). A coin with Caesar's image belongs to Caesar, but humans bear God's image (Genesis 1:27), so people owe themselves to God. The saying does not spell out the boundary between state and God, but makes plain that God's claim is supreme."
+        "zh": "马可引用申命记 6:4 的开头「以色列啊，你要听，主我们神是独一的主」，这是犹太人每天诵读的「示玛」，马太没有引这句。马可还加上「尽力」，共四个「尽」。这位文士与其他来试探的人不同，他真诚地认同耶稣，说爱神爱人「比一切燔祭和各样祭祀好得多」，耶稣称赞他「离神的国不远了」。这显示并不是所有文士都敌对耶稣，经文不容许以偏概全。",
+        "en": "Mark includes the opening of Deuteronomy 6:4, 'Hear, O Israel, the Lord our God, the Lord is one', the Shema Jews recited daily, which Matthew omits. Mark also adds 'with all your strength', four 'alls'. This scribe, unlike those who came to test, sincerely agrees, saying love of God and neighbour is 'more important than all burnt offerings and sacrifices', and Jesus says he is 'not far from the kingdom'. Not all scribes opposed Jesus; the text forbids sweeping generalisations."
       },
       "relatedVerses": [
-        14,
-        15,
-        16,
-        17
+        29,
+        30,
+        33,
+        34
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "耶稣如何证明死人复活？",
-        "en": "How does Jesus argue for the resurrection of the dead?"
+        "zh": "「侵吞寡妇的家产」指的是什么？",
+        "en": "What does 'devour widows' houses' refer to?"
       },
       "answer": {
-        "zh": "撒都该人只承认摩西五经，不信复活（12:18）。耶稣先指出他们不明白圣经和神的大能（12:24），说复活后的生命不同于现世，如同天使（12:25）。再引用出埃及记 3:6，神在荆棘中对摩西说「我是亚伯拉罕的神……」，说明神是活人的神，不是死人的神（12:26-27）。也就是说，神与祖先的立约关系不会因死亡而结束。",
-        "en": "The Sadducees accepted only the books of Moses and denied resurrection (12:18). Jesus says they know neither the Scriptures nor God's power (12:24), and that life after resurrection differs from the present, being like the angels (12:25). He then cites Exodus 3:6, where God tells Moses \"I am the God of Abraham...\", showing that God is God of the living, not the dead (12:26-27). God's covenant relationship with the patriarchs is not ended by death."
+        "zh": "寡妇在古代社会是最容易受欺压的群体，旧约多次吩咐要照顾孤儿寡妇（申命记 24:17，以赛亚书 1:17）。有些文士可能利用法律知识管理寡妇的财产而从中获利，或以宗教名义接受寡妇过度的奉献。耶稣严厉警告这种借宗教身份剥削弱势者的行为，「要受更重的刑罚」。这对今天的宗教团体是重要的警戒：不可利用信仰向弱势者索取钱财。",
+        "en": "Widows were among the most vulnerable in antiquity, and the Old Testament repeatedly commands care for orphans and widows (Deuteronomy 24:17; Isaiah 1:17). Some scribes may have used legal expertise to manage widows' estates for profit, or accepted excessive gifts from them in religion's name. Jesus sharply condemns exploiting the vulnerable through religious status: they 'will receive greater condemnation'. It remains an important warning for religious groups today: never use faith to extract money from the vulnerable."
       },
       "relatedVerses": [
-        18,
-        24,
-        25,
-        26,
-        27
+        38,
+        39,
+        40
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "为什么耶稣说「爱神」和「爱人如己」是最大的诫命？",
-        "en": "Why does Jesus name loving God and neighbor as the greatest commandments?"
+        "zh": "穷寡妇的奉献是否鼓励穷人把所有的都捐出去？",
+        "en": "Does the widow's offering encourage the poor to give everything away?"
       },
       "answer": {
-        "zh": "耶稣引用申命记 6:4-5 的「以色列啊，你要听」，以及利未记 19:18 的「爱人如己」（12:29-31）。他把一切诫命归结在这两方面：对神的爱和对人的爱。文士赞同，并说这比一切燔祭和祭物更重要（12:33），耶稣说他「离神的国不远了」（12:34）。这说明信仰的核心是关系和爱，而不仅是仪式。",
-        "en": "Jesus cites Deuteronomy 6:4-5, \"Hear, O Israel,\" and Leviticus 19:18, \"Love your neighbor as yourself\" (12:29-31). He gathers the commandments into love for God and love for people. The scribe agrees and says this is more important than all burnt offerings and sacrifices (12:33), and Jesus says he is \"not far from the kingdom of God\" (12:34). At the center of faith is relationship and love, not ritual alone."
+        "zh": "耶稣称赞她「投入库里的比众人所投的更多」，因为别人是从有余中拿出来，她却把一切养生的都投上了；神看重的是奉献的心和代价，而不是数额。但这个故事紧接在耶稣谴责文士「侵吞寡妇的家产」之后，有学者认为耶稣也是在哀叹一个让穷寡妇倾尽所有的宗教制度。无论如何，这段经文不能被用来向经济困难的人施压，要求他们超出能力去奉献。",
+        "en": "Jesus says she 'put in more than all the others', for they gave from surplus while she gave all she had to live on; God values the heart and cost of a gift, not its size. But the story follows directly on Jesus' condemnation of scribes who 'devour widows' houses', and some scholars think he is also lamenting a religious system that drains a poor widow of everything. Either way, this passage must not be used to pressure people in financial hardship to give beyond their means."
       },
       "relatedVerses": [
-        29,
-        30,
-        31,
-        33,
-        34
-      ],
-      "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
-      }
-    },
-    {
-      "id": "q5",
-      "question": {
-        "zh": "为什么耶稣说穷寡妇投的比众人更多？",
-        "en": "Why does Jesus say the poor widow gave more than all the others?"
-      },
-      "answer": {
-        "zh": "耶稣并不以数目衡量奉献，而是看代价。许多财主投了大量银钱，但那是从富余中拿出来的；寡妇只投了两个小钱，却是「她所有的，就是她全部养生的」（12:44）。这个场景紧接在对文士贪吞寡妇家产的警告（12:40）之后，形成对比。这并不是要求人把一切都捐出去，而是教导神看重人的心与付出的代价。",
-        "en": "Jesus measures giving by cost, not amount. Many rich people gave large sums, but out of surplus; the widow put in two small coins, yet gave \"all she had to live on\" (12:44). The scene follows the warning that scribes devour widows' houses (12:40), creating a contrast. It does not demand that everyone give away everything, but shows that God values the heart and the cost of the gift."
-      },
-      "relatedVerses": [
-        40,
         42,
         43,
         44
       ],
       "tag": {
-        "zh": "生命应用",
-        "en": "Life Application"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "复活的问题中，耶稣为什么引用荆棘丛中的话？",
+        "en": "Why does Jesus cite the burning bush in the resurrection debate?"
+      },
+      "answer": {
+        "zh": "撒都该人只接受摩西五经为权威，所以耶稣特意从出埃及记 3:6 引证：神在荆棘丛中对摩西说「我是亚伯拉罕的神、以撒的神、雅各的神」。这时三位先祖早已去世，神却仍说「我是」他们的神，而不是「我曾是」。耶稣的推论是：神与他子民的约关系不会被死亡终止，神是活人的神。他说撒都该人「错了」，因为他们既不明白圣经，也不晓得神的大能。",
+        "en": "The Sadducees accepted only the five books of Moses, so Jesus argues from Exodus 3:6: at the burning bush God told Moses, 'I am the God of Abraham, the God of Isaac and the God of Jacob.' The patriarchs had long died, yet God says 'I am' their God, not 'I was'. Jesus' inference: God's covenant relationship with his people is not ended by death; he is God of the living. The Sadducees are 'badly mistaken', knowing neither the Scriptures nor the power of God."
+      },
+      "relatedVerses": [
+        24,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -133,35 +126,33 @@
     {
       "id": "h1",
       "verses": [
-        6,
-        7
+        10
       ],
       "title": {
-        "zh": "「这是承受产业的」",
-        "en": "\"This Is the Heir\""
+        "zh": "房角的头块石头",
+        "en": "The Cornerstone"
       },
       "note": {
-        "zh": "耶稣把自己放在比喻的中心，是被差来的爱子，并预示自己将被杀。",
-        "en": "Jesus places himself at the center of the parable as the beloved son sent, and foreshadows his own death."
+        "zh": "被弃绝的成了神所立的根基。",
+        "en": "The rejected becomes God's foundation."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h2",
       "verses": [
-        30,
-        31
+        17
       ],
       "title": {
-        "zh": "最大的两条诫命",
-        "en": "The Two Greatest Commandments"
+        "zh": "神的物当归给神",
+        "en": "Give to God What Is God's"
       },
       "note": {
-        "zh": "全心爱神，爱邻舍如同自己。这两条把律法与先知的要求归结在一起。",
-        "en": "Love God with everything, and love your neighbor as yourself. These two gather up what the Law and Prophets require."
+        "zh": "人整个属于神。",
+        "en": "We belong wholly to God."
       },
       "badge": {
         "zh": "核心教导",
@@ -171,58 +162,84 @@
     {
       "id": "h3",
       "verses": [
-        44
+        30
       ],
       "title": {
-        "zh": "她把所有的都投上了",
-        "en": "She Put In All She Had"
+        "zh": "尽心尽性尽意尽力",
+        "en": "With All Your Heart, Soul, Mind and Strength"
       },
       "note": {
-        "zh": "耶稣看重的是顺服与信靠的程度，而不是金额的大小。",
-        "en": "Jesus values the degree of devotion and trust, not the size of the sum."
+        "zh": "全人爱神，也爱人如己。",
+        "en": "Love God with your whole self and your neighbour as yourself."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        40
+      ],
+      "title": {
+        "zh": "侵吞寡妇的家产",
+        "en": "Devouring Widows' Houses"
+      },
+      "note": {
+        "zh": "借宗教之名剥削弱势者要受重罚。",
+        "en": "Exploiting the vulnerable in religion's name brings severe judgment."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 13,
-      "word": "希律党人",
+      "verse": 1,
+      "word": "压酒池",
       "note": {
-        "zh": "支持希律王室的人，通常与法利赛人立场不同，这次却联手对付耶稣。",
-        "en": "Supporters of the Herodian dynasty, usually at odds with the Pharisees, yet here united against Jesus."
+        "zh": "在岩石中凿出的池，用来踩葡萄。",
+        "en": "A vat cut in rock for treading grapes."
       }
     },
     {
       "verse": 15,
-      "word": "银钱",
+      "word": "一个银钱",
       "note": {
-        "zh": "原文 denarius，是一天的工价，上面铸有凯撒的像和称号。",
-        "en": "A denarius, about a day's wage, stamped with Caesar's image and title."
+        "zh": "罗马银币，刻有皇帝像。",
+        "en": "A Roman silver coin bearing the emperor's image."
       }
     },
     {
-      "verse": 18,
-      "word": "撒都该人",
+      "verse": 29,
+      "word": "以色列啊，你要听",
       "note": {
-        "zh": "圣殿祭司阶层中的一派，只承认摩西五经，不信复活和天使。",
-        "en": "A party tied to the temple priesthood who accepted only the books of Moses and denied resurrection and angels."
+        "zh": "申命记 6:4 的示玛，犹太人每日诵读。",
+        "en": "The Shema of Deuteronomy 6:4, recited daily."
+      }
+    },
+    {
+      "verse": 41,
+      "word": "银库",
+      "note": {
+        "zh": "妇女院中设有十三个号角形的奉献箱。",
+        "en": "Thirteen trumpet-shaped offering boxes in the Court of Women."
       }
     },
     {
       "verse": 42,
-      "word": "小钱",
+      "word": "两个小钱",
       "note": {
-        "zh": "原文是两个 lepta，是当时最小的铜币，约是一个银钱的很小一部分。",
-        "en": "Two lepta, the smallest bronze coins, a small fraction of a denarius."
+        "zh": "原文 lepta，最小的铜币，马可为读者换算为罗马的一个「大钱」的四分之一。",
+        "en": "Greek lepta, the smallest coins; Mark converts them to a Roman quadrans for his readers."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "可以想想：我今天的生活里，哪些是该归给神的？爱神和爱邻舍，有没有哪一方面被我忽略了？",
-    "en": "Consider what in your life today belongs to God, and whether you have neglected either loving God or loving your neighbor."
+    "zh": "神看重的不是奉献的数额，而是心意；同时，耶稣也严厉警告利用信仰剥削弱势者的人。今天可以想一想：我是否以全人爱神、也爱身边的人？如果你在教会或团体中有影响力，也要留意不让任何人因宗教的压力而受到伤害。",
+    "en": "God values not the size of a gift but the heart, and Jesus sternly warns those who exploit the vulnerable through religion. Consider today: do I love God with my whole self and love those around me? If you have influence in a church or group, make sure no one is harmed by religious pressure."
   }
 }

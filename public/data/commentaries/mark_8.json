@@ -2,60 +2,59 @@
   "bookId": "mark",
   "chapter": 8,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马可福音 第 8 章：看见与不看见，你们说我是谁",
-    "en": "Mark 8: Seeing and Not Seeing — Who Do You Say I Am?"
+    "zh": "马可福音 第 8 章：你们说我是谁",
+    "en": "Mark 8: Who Do You Say I Am?"
   },
   "subtitle": {
-    "zh": "喂饱四千人、分两次医治瞎子，彼得承认耶稣是基督，耶稣首次预言受难并呼召人背十字架。",
-    "en": "Four thousand fed, a blind man healed in two stages, Peter's confession, the first passion prediction, and the call to take up the cross."
+    "zh": "你们说我是谁",
+    "en": "Who do you say I am?"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣用七个饼喂饱四千人（1–10）。法利赛人求神迹，耶稣叹息拒绝（11–13）。他警告门徒防备法利赛人和希律的酵，门徒却以为在说饼，耶稣责备他们「有眼睛看不见吗？」（14–21）在伯赛大，他分两次医好一个瞎子（22–26）。在凯撒利亚腓立比，彼得认耶稣是基督；耶稣第一次预言自己要受苦、被杀、复活，彼得拦阻，被责备「撒但，退我后边去」（27–33）。耶稣呼召人「舍己，背起十字架来跟从我」（34–38）。",
-    "en": "Jesus feeds four thousand with seven loaves (1–10). Pharisees demand a sign; he sighs and refuses (11–13). He warns the disciples about the leaven of the Pharisees and Herod, but they think he means bread; he rebukes them, 'Having eyes, do you not see?' (14–21) At Bethsaida he heals a blind man in two stages (22–26). At Caesarea Philippi Peter confesses Jesus as the Christ; Jesus first foretells his suffering, death and resurrection, and when Peter objects, says, 'Get behind me, Satan' (27–33). He calls people to 'deny themselves, take up their cross and follow me' (34–38)."
+    "zh": "耶稣用七个饼和几条小鱼喂饱约四千人（1–10）。法利赛人求神迹，耶稣心里深深地叹息，说必没有神迹给这世代看（11–13）。耶稣提醒门徒防备法利赛人和希律的酵（14–21）。在伯赛大，耶稣两次按手，一个瞎子才看得清楚（22–26）。在凯撒利亚腓立比的路上，耶稣问「你们说我是谁」，彼得说「你是基督」（27–30）。耶稣开始教导人子必须受许多的苦、被杀、三天后复活，彼得拦阻，耶稣说「撒但，退我后边去」（31–33）。若有人要跟从他，就当舍己，背起十字架；赚得全世界赔上生命有什么益处（34–38）。",
+    "en": "Jesus feeds about four thousand with seven loaves and a few small fish (1–10). Pharisees ask for a sign; Jesus sighs deeply and says no sign will be given to this generation (11–13). The disciples forget bread; Jesus warns them about the yeast of the Pharisees and Herod and rebukes their lack of understanding (14–21). At Bethsaida Jesus lays hands on a blind man twice before he sees clearly (22–26). On the road to Caesarea Philippi Jesus asks, 'Who do you say I am?' Peter says, 'You are the Christ' (27–30). Jesus begins to teach that the Son of Man must suffer, be killed and rise after three days; Peter rebukes him, and Jesus says, 'Get behind me, Satan' (31–33). Whoever would follow must deny himself and take up his cross; what profit is it to gain the world and lose one's soul (34–38)?"
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么耶稣拒绝给法利赛人神迹？",
-        "en": "Why does Jesus refuse the Pharisees a sign?"
+        "zh": "耶稣为什么要两次按手才医好伯赛大的瞎子？",
+        "en": "Why did Jesus lay hands twice on the blind man at Bethsaida?"
       },
       "answer": {
-        "zh": "法利赛人来向耶稣争辩，要他从天上显个神迹给他们看，是要试探他（8:11）。耶稣心里深深地叹息，说：「这世代为什么求神迹呢？我实在告诉你们，没有神迹给这世代看」（8:12）。马可前面已经记载了许多神迹，包括喂饱四千人（8:1-9）。所以问题不在于缺少证据，而在于他们的心不愿意相信，要求神迹是为了试探，而不是为了寻求。",
-        "en": "The Pharisees argue with Jesus, demanding a sign from heaven to test him (8:11). Jesus sighs deeply in his spirit and says, \"Why does this generation demand a sign? Truly I tell you, no sign will be given to this generation\" (8:12). Mark has already recorded many miracles, including the feeding of the four thousand (8:1-9). The problem is not lack of evidence but unwilling hearts: the demand is a test, not a search."
+        "zh": "这是福音书中唯一分两个阶段的医治，只有马可记载。第一次按手后，那人说「我看见人好像树木，并且行走」，第二次才看得清楚。许多学者认为马可有意把这件事放在这里：门徒就像那个瞎子，已经开始看见（彼得认出耶稣是基督），却还看不清楚（不明白基督必须受苦）。他们需要「第二次按手」，才能真正明白耶稣。这不是耶稣能力不足，而是一幅门徒逐步明白的图画。",
+        "en": "This is the only two-stage healing in the Gospels, found only in Mark. After the first touch the man sees 'people like trees walking'; after the second he sees clearly. Many scholars think Mark placed it here deliberately: the disciples are like the blind man, beginning to see (Peter recognises Jesus as Christ) but not yet clearly (not grasping that the Christ must suffer). They need a 'second touch' to truly understand. It is not a lack of power but a picture of gradual understanding."
       },
       "relatedVerses": [
-        11,
-        12
+        23,
+        24,
+        25
       ],
       "tag": {
         "zh": "经文理解",
-        "en": "Understanding"
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「法利赛人和希律的酵」是什么意思？",
-        "en": "What is \"the leaven of the Pharisees and of Herod\"?"
+        "zh": "「法利赛人和希律的酵」指什么？",
+        "en": "What is 'the yeast of the Pharisees and Herod'?"
       },
       "answer": {
-        "zh": "耶稣警告门徒：「你们要谨慎，防备法利赛人的酵和希律的酵」（8:15），门徒却以为是在说没有带饼（8:16）。耶稣责备他们心里刚硬，并提醒他们之前两次喂饱众人所剩下的篮子（8:17-21）。经文本身没有明确说酵是什么，但从前后文看，法利赛人要求神迹、不信耶稣（8:11），而希律在前一章（马可福音 6:14-29）杀了约翰，可以理解为不信与对权力、人的恐惧会像酵一样渗透人心。",
-        "en": "Jesus warns, \"Beware of the leaven of the Pharisees and of Herod\" (8:15), but the disciples think he is talking about having no bread (8:16). He rebukes their hard hearts and reminds them of the baskets left after the two feedings (8:17-21). The text does not define the leaven explicitly, but in context the Pharisees demand signs and refuse to believe (8:11), and Herod killed John (Mark 6:14-29); unbelief and fear of human power can be understood as spreading like leaven."
+        "zh": "酵在圣经中常比喻悄悄扩散、影响全体的东西，多指负面的影响（哥林多前书 5:6–8）。法利赛人的酵可能指他们求神迹、不信的心态，希律的酵可能指政治权力的诱惑和对神国的错误期待。门徒却以为耶稣在说他们忘了带饼，耶稣一连问了好几个问题，提醒他们想起两次喂饱群众的事：他们在意物质的缺乏，却忘了与他们同在的是谁。",
+        "en": "In Scripture yeast often pictures something spreading quietly through the whole, usually a bad influence (1 Corinthians 5:6–8). The Pharisees' yeast may be their sign-demanding unbelief; Herod's the lure of political power and false expectations of the kingdom. The disciples think Jesus means the forgotten bread; he presses them with questions recalling both feedings: they worry about material lack and forget who is with them."
       },
       "relatedVerses": [
         15,
         16,
         17,
-        19,
-        20,
-        21
+        19
       ],
       "tag": {
         "zh": "原文词义",
@@ -65,44 +64,60 @@
     {
       "id": "q3",
       "question": {
-        "zh": "为什么耶稣分两次医治这个瞎子？",
-        "en": "Why does Jesus heal the blind man in two stages?"
+        "zh": "彼得认出耶稣是基督，为什么马可没有记耶稣称赞他？",
+        "en": "Why doesn't Mark record Jesus praising Peter?"
       },
       "answer": {
-        "zh": "耶稣用唾沫抹那人的眼睛，按手问他：「你看见什么没有？」（8:23）那人说：「我看见人了，他们好像树木，并且行走」（8:24）。耶稣再按手在他眼睛上，他就看得清楚了（8:25）。经文没有解释为什么分两次，但这个故事前面是门徒看不见的责备（8:17-18），后面是彼得的承认和他对受难的误解（8:29-33），所以许多解经者认为，这个医治也描绘了门徒逐渐看清楚的过程。",
-        "en": "Jesus spits on the man's eyes, lays hands on him, and asks, \"Can you see anything?\" (8:23). The man says, \"I can see the people, but they look like trees walking around\" (8:24). Jesus again places his hands on the man's eyes, and he sees everything clearly (8:25). The text does not explain the two stages, but the story follows the rebuke about not seeing (8:17-18) and precedes Peter's confession and misunderstanding of the passion (8:29-33), so many see it as picturing the disciples' gradual coming to see clearly."
+        "zh": "马太福音 16:17–19 有耶稣称赞彼得、应许建造教会的话，马可却只记耶稣嘱咐他们不要告诉人，紧接着就教导受苦。传统认为马可的材料来自彼得，有学者认为这可能反映彼得讲述时谦卑地省略了称赞，却保留了自己被称为「撒但」的事。马可的重点是：认出耶稣是基督只是开始，真正明白他还需要接受十字架。",
+        "en": "Matthew 16:17–19 has Jesus praising Peter and promising to build the church, but Mark records only the charge to tell no one, then the teaching on suffering. Tradition links Mark's material to Peter; some scholars think Peter, telling the story, humbly omitted the praise while keeping his being called 'Satan'. Mark's point: recognising Jesus as Christ is only a start; truly understanding him means accepting the cross."
       },
       "relatedVerses": [
-        17,
-        18,
-        23,
-        24,
-        25
+        29,
+        30,
+        33
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "耶稣为什么对彼得说「撒但，退我后边去」？",
-        "en": "Why does Jesus say \"Get behind Me, Satan\" to Peter?"
+        "zh": "「舍己」是说要否定自己的价值和需要吗？",
+        "en": "Does 'deny yourself' mean denying your worth and needs?"
       },
       "answer": {
-        "zh": "彼得刚刚承认耶稣是基督（8:29），耶稣就开始教导他们，人子必须受许多苦、被杀（8:31）。彼得拦阻他、责备他（8:32），耶稣就转过来看着门徒，责备彼得说：「撒但，退我后边去！因为你不体贴神的意思，只体贴人的意思」（8:33）。这里并不是说彼得就是撒但，而是说他的想法与试探者让耶稣避开十字架的想法一致。耶稣的使命是通过受苦走向复活，而不是绕过十字架。",
-        "en": "Right after Peter confesses Jesus as the Christ (8:29), Jesus begins to teach that the Son of Man must suffer and be killed (8:31). Peter takes him aside and rebukes him (8:32), and Jesus, turning and looking at his disciples, rebukes Peter: \"Get behind Me, Satan! For you do not have in mind the things of God, but the things of men\" (8:33). This does not say Peter is Satan but that his thinking aligns with the tempter's attempt to steer Jesus away from the cross. Jesus' mission goes through suffering to resurrection, not around the cross."
+        "zh": "「舍己」是指不再以自己为生命的中心，把主权交给耶稣，而不是否定自己作为神所造之人的价值，也不是忽视身体和情绪的需要。耶稣自己也吃饭、休息，也邀请门徒歇一歇（6:31）。有时「舍己」的教导被误用，要求人（特别是女性或弱势者）无止境地牺牲、忍受虐待或放弃界线，这不是耶稣的意思。背十字架是为了跟从基督而甘愿付代价，不是承受别人加给的伤害。",
+        "en": "'Deny yourself' means no longer making self the centre of life and yielding control to Jesus, not denying your worth as God's creation or ignoring bodily and emotional needs. Jesus himself ate, rested and invited the disciples to rest (6:31). The teaching is sometimes misused to demand that people, especially women or the vulnerable, sacrifice endlessly, endure abuse or give up boundaries; that is not Jesus' meaning. Taking up the cross is willingly paying a cost to follow Christ, not bearing harm others inflict."
       },
       "relatedVerses": [
-        29,
-        31,
-        32,
-        33
+        34,
+        35
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「赚得全世界，赔上自己的生命」中的「生命」指什么？",
+        "en": "What does 'soul' mean in 'gain the world and lose one's soul'?"
+      },
+      "answer": {
+        "zh": "「生命」原文是 psyche，可指生命、自己或灵魂，和合本在 35 节和 36 节都译作「生命」。耶稣的意思是：一个人可以拥有一切成就和财富，却失去了真正的自己与神所赐的生命，这是最大的亏损。没有任何东西可以「换生命」。这句话在今天追求成功的文化中仍然有力：成就本身不是罪，但若以失去自己为代价，就不值得。",
+        "en": "The Greek psyche can mean life, self or soul; the CUV renders it 'life' in verses 35 and 36. Jesus means a person can have every success and possession yet lose their true self and God-given life, the greatest loss. Nothing can be given 'in exchange for a soul'. In today's success-driven culture it remains forceful: achievement is not sin, but not worth losing yourself for."
+      },
+      "relatedVerses": [
+        35,
+        36,
+        37
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     }
   ],
@@ -110,15 +125,33 @@
     {
       "id": "h1",
       "verses": [
+        25
+      ],
+      "title": {
+        "zh": "样样都看得清楚了",
+        "en": "He Saw Everything Clearly"
+      },
+      "note": {
+        "zh": "耶稣耐心地带领人逐步看清。",
+        "en": "Jesus patiently leads people to see clearly."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
         29
       ],
       "title": {
         "zh": "你是基督",
-        "en": "You are the Christ"
+        "en": "You Are the Christ"
       },
       "note": {
-        "zh": "这是整卷马可福音的中心点：耶稣问「你们说我是谁？」，彼得第一次明确地回答。",
-        "en": "This is the hinge of Mark: Jesus asks, \"Who do you say I am?\" and Peter gives the first clear answer."
+        "zh": "马可福音的转折点。",
+        "en": "The turning point of Mark's Gospel."
       },
       "badge": {
         "zh": "关键转折",
@@ -126,17 +159,17 @@
       }
     },
     {
-      "id": "h2",
+      "id": "h3",
       "verses": [
-        34
+        31
       ],
       "title": {
-        "zh": "舍己，背起十字架",
-        "en": "Deny yourself, take up your cross"
+        "zh": "人子必须受许多的苦",
+        "en": "The Son of Man Must Suffer"
       },
       "note": {
-        "zh": "耶稣把自己的道路，同样作为门徒的道路，向所有人发出邀请。",
-        "en": "Jesus makes his own path the path of discipleship and invites everyone to it."
+        "zh": "弥赛亚的道路经过十字架。",
+        "en": "The Messiah's road runs through the cross."
       },
       "badge": {
         "zh": "核心教导",
@@ -144,52 +177,68 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
         36
       ],
       "title": {
-        "zh": "赚得全世界，赔上生命",
-        "en": "Gain the world, forfeit the soul"
+        "zh": "赔上自己的生命",
+        "en": "Losing One's Soul"
       },
       "note": {
-        "zh": "耶稣用一个反问，让人重新衡量什么才是真正有价值的。",
-        "en": "With a rhetorical question, Jesus invites people to reweigh what is truly valuable."
+        "zh": "生命的价值胜过全世界。",
+        "en": "A soul is worth more than the world."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 15,
-      "word": "酵",
+      "verse": 8,
+      "word": "七筐",
       "note": {
-        "zh": "「酵」在圣经中常用来比喻渐渐扩散的影响，这里指向一种会渗透人心的态度。",
-        "en": "\"Leaven\" often pictures a gradually spreading influence; here it points to an attitude that permeates."
+        "zh": "原文 spyris，比 6:43 的篮子大，保罗曾坐在这种筐里被缒下城墙。",
+        "en": "Greek spyris, larger than the baskets of 6:43; Paul was lowered in one."
       }
     },
     {
-      "verse": 29,
-      "word": "基督",
+      "verse": 10,
+      "word": "大玛努他",
       "note": {
-        "zh": "「基督」是希腊文，意思是「受膏者」，对应希伯来文的「弥赛亚」。",
-        "en": "\"Christ\" is Greek for \"Anointed One,\" corresponding to the Hebrew \"Messiah.\""
+        "zh": "位置不明，可能在加利利海西岸。",
+        "en": "Location unknown, perhaps the west shore of Galilee."
       }
     },
     {
-      "verse": 31,
-      "word": "人子",
+      "verse": 12,
+      "word": "深深地叹息",
       "note": {
-        "zh": "「人子」是耶稣最常用的自称，这里与受苦、被杀并复活连在一起。",
-        "en": "\"Son of Man\" is Jesus' most frequent self-designation; here it is joined with suffering, death, and resurrection."
+        "zh": "只有马可记载耶稣的这份情感。",
+        "en": "Only Mark records this emotion."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "伯赛大",
+      "note": {
+        "zh": "加利利海北岸的城镇，彼得、安得烈的家乡。",
+        "en": "A town on the north shore, home of Peter and Andrew."
+      }
+    },
+    {
+      "verse": 38,
+      "word": "淫乱罪恶的世代",
+      "note": {
+        "zh": "「淫乱」常比喻对神不忠。",
+        "en": "'Adulterous' often pictures unfaithfulness to God."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "耶稣今天仍然问你：「你说我是谁？」不要只用熟悉的答案，试着用自己的话回答，并想想这个答案会怎样改变你今天的选择。",
-    "en": "Jesus still asks you, \"Who do you say I am?\" Don't rely on a familiar answer; try answering in your own words and consider how it would change your choices today."
+    "zh": "认出耶稣是基督只是开始，跟从他的人还要学习他十字架的道路。我们像伯赛大的瞎子，常常只看见一部分，需要耶稣一次又一次地触摸。今天可以问自己：我是否只要一位满足我期待的救主？也要记得，舍己不是否定自己的价值，而是把生命交给那位爱我们的主。",
+    "en": "Recognising Jesus as Christ is only the start; followers must learn his way of the cross. Like the blind man at Bethsaida, we often see only partly and need Jesus to touch us again and again. Ask yourself today: do I want only a saviour who meets my expectations? Remember that self-denial is not denying your worth but entrusting your life to the Lord who loves you."
   }
 }
