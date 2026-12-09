@@ -2,62 +2,57 @@
   "bookId": "matthew",
   "chapter": 28,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 28 章：他不在这里，他复活了",
-    "en": "Matthew 28: He Is Not Here; He Has Risen"
+    "zh": "马太福音 第 28 章：复活与大使命",
+    "en": "Matthew 28: The Resurrection and the Great Commission"
   },
   "subtitle": {
-    "zh": "空坟墓、复活的主，以及差遣门徒使万民作主的门徒。",
-    "en": "The empty tomb, the risen Lord, and the commission to make disciples of all nations."
+    "zh": "我就常与你们同在，直到世界的末了",
+    "en": "And surely I am with you always, even to the end of the age"
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "七日的头一日黎明，两个马利亚去看坟墓；地大震动，天使滚开石头，对妇女说「他不在这里，照他所说的，已经复活了」，叫她们告诉门徒（1–7）。她们又惊又喜地跑去，耶稣亲自迎见她们，她们抱住他的脚拜他（8–10）。祭司长用银钱买通兵丁，说门徒偷了尸体（11–15）。十一个门徒在加利利的山上见到耶稣，有人仍起疑。耶稣说天上地下所有的权柄都赐给他了，差遣他们使万民作门徒，并应许「我就常与你们同在，直到世界的末了」（16–20）。",
-    "en": "At dawn on the first day the two Marys go to the tomb; an earthquake strikes, an angel rolls away the stone and tells the women, 'He is not here; he has risen, as he said', sending them to the disciples (1–7). Running in fear and joy, they meet Jesus and worship at his feet (8–10). The chief priests bribe the guards to say the disciples stole the body (11–15). The eleven see Jesus on a mountain in Galilee, though some doubt. Jesus says all authority is his, sends them to make disciples of all nations, and promises, 'I am with you always, to the end of the age' (16–20)."
+    "zh": "七日的头一日黎明，两个马利亚来看坟墓，地大震动，主的使者把石头辊开（1–4）。天使对妇女说：「不要害怕，他不在这里，照他所说的，已经复活了」，叫她们快去告诉门徒（5–7）。她们又害怕又大大地欢喜，路上遇见耶稣，抱住他的脚拜他（8–10）。看守的兵丁报告祭司长，祭司长给他们许多银钱，叫他们说门徒夜里来把他偷去了（11–15）。十一个门徒到加利利的山上见耶稣，有人还疑惑。耶稣说天上地下所有的权柄都赐给他了，要使万民作他的门徒，奉父子圣灵的名施洗，他就常与他们同在，直到世界的末了（16–20）。",
+    "en": "At dawn on the first day of the week Mary Magdalene and the other Mary go to the tomb; there is a great earthquake, an angel rolls back the stone and sits on it, and the guards shake with fear (1–4). The angel tells the women, 'Do not be afraid; he is not here; he has risen, just as he said', and sends them to tell the disciples (5–7). Afraid yet filled with joy, they meet Jesus, take hold of his feet and worship him (8–10). The guards report to the chief priests, who pay them to say the disciples stole the body at night (11–15). The eleven meet Jesus on a mountain in Galilee, though some doubt. Jesus says all authority in heaven and on earth is his; they are to make disciples of all nations, baptising in the name of the Father, Son and Holy Spirit, and he is with them always, to the end of the age (16–20)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么第一批见证者是妇女？",
-        "en": "Why are women the first witnesses?"
+        "zh": "为什么最先见证复活的是妇女？",
+        "en": "Why were women the first witnesses of the resurrection?"
       },
       "answer": {
-        "zh": "抹大拉的马利亚和另一个马利亚去看坟墓（28:1），天使对她们说「他不在这里，他已经复活了」（28:5-6），并吩咐她们去告诉门徒（28:7）。耶稣亲自向她们显现，让她们去告诉他的弟兄（28:9-10）。在当时的社会，妇女的见证在法律上没有很高的分量，福音书却把她们放在复活故事的最前面，这也被许多学者看作是这个记载可信的一个迹象：这样的细节不像是后人编造时会选的。",
-        "en": "Mary Magdalene and the other Mary go to see the tomb (28:1); the angel says, \"He is not here; He has risen\" (28:5-6) and tells them to inform the disciples (28:7). Jesus himself appears to them and sends them to tell his brothers (28:9-10). In that society a woman's testimony carried little legal weight, yet the Gospels put them first in the resurrection story, which many scholars regard as a sign of the account's credibility, since this is not a detail later inventors would likely choose."
+        "zh": "在当时的文化里，妇女的证词在法庭上常不被采信。如果复活的故事是门徒编造的，他们很可能不会选择妇女作为第一批见证人。四福音都记载妇女最先发现空坟，许多学者认为这是记载可信的一个迹象。耶稣也亲自向她们显现，差她们去告诉门徒，她们因此被称为「使徒的使徒」。神选择被社会轻看的人，作为最重要消息的报信者。",
+        "en": "In that culture women's testimony was often not accepted in court. Had the disciples invented the story, they would hardly have chosen women as the first witnesses. All four Gospels record women discovering the empty tomb, which many scholars see as a mark of authenticity. Jesus appears to them himself and sends them to the disciples, so they have been called 'apostles to the apostles'. God chose people society discounted to carry the most important news."
       },
       "relatedVerses": [
         1,
-        5,
-        6,
         7,
-        9,
         10
       ],
       "tag": {
         "zh": "历史背景",
-        "en": "Background"
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「门徒夜里把尸首偷走了」的说法是怎么来的？",
-        "en": "Where does the claim that \"the disciples stole the body\" come from?"
+        "zh": "「门徒把尸体偷去了」的说法有什么问题？",
+        "en": "What is wrong with the claim that the disciples stole the body?"
       },
       "answer": {
-        "zh": "守墓的兵丁把所发生的事告诉了祭司长，祭司长和长老商议后，给兵丁很多银钱，叫他们说是门徒夜间来把耶稣偷走了（28:11-13），并承诺若总督听见，他们会设法劝解（28:14）。马太说，这话在犹太人中间流传到今日（28:15）。这个记载本身表明，空坟墓是双方都承认的事实，争论的只是如何解释。当然，这是马太的叙述，我们按他的角度来了解。",
-        "en": "The guards report what happened to the chief priests, who confer with the elders and pay the soldiers a large sum to say the disciples came by night and stole Jesus away (28:11-13), promising to satisfy the governor if the report reached him (28:14). Matthew says this account has circulated among the Jews to this day (28:15). The account itself indicates that the empty tomb was acknowledged on both sides; the dispute was over how to explain it. Of course, this is Matthew's narrative and is read from his perspective."
+        "zh": "马太记载这个说法在他写作时仍「传说在犹太人中间」，显示早期确实有人这样解释空坟。这个说法本身其实承认了坟墓是空的。问题在于：坟墓有兵丁看守、石头封印；门徒在耶稣被捕时四散逃跑，很难想象他们会冒险偷尸；而且许多门徒后来为了宣讲复活而受苦甚至殉道，很少有人会为自己明知是谎言的事情付上生命。",
+        "en": "Matthew notes this story was still circulating 'among the Jews' when he wrote, showing that some early on explained the empty tomb this way. The claim itself concedes the tomb was empty. The difficulties: the tomb was guarded and sealed; the disciples fled at Jesus' arrest and were unlikely to risk stealing the body; and many later suffered or died for proclaiming the resurrection, which few would do for what they knew to be a lie."
       },
       "relatedVerses": [
         11,
-        12,
         13,
-        14,
         15
       ],
       "tag": {
@@ -68,41 +63,58 @@
     {
       "id": "q3",
       "question": {
-        "zh": "为什么门徒中「有人疑惑」？",
-        "en": "Why did \"some doubt\"?"
+        "zh": "「还有人疑惑」，复活后见到耶稣的门徒怎么还会疑惑？",
+        "en": "'Some doubted.' How could disciples who saw the risen Jesus still doubt?"
       },
       "answer": {
-        "zh": "十一个门徒到了加利利的山上，见到耶稣，就拜他，但也有人疑惑（28:16-17）。经文没有说是谁疑惑，也没有说疑惑什么。有人认为这表示即使面对复活的耶稣，信心也不是一下子就完全成熟的；也有人认为是指对眼前所见的不确定。耶稣并没有责备他们，而是走上前来对他们说话（28:18），并赐下使命。这可以给今天的信徒一些安慰：疑惑并不排除被耶稣差遣。",
-        "en": "The eleven go to the mountain in Galilee, and when they see Jesus they worship him, but some doubt (28:16-17). The text does not say who doubted or what they doubted. Some take it to mean that faith does not mature all at once even before the risen Jesus; others take it as uncertainty about what they saw. Jesus does not rebuke them; he comes to them and speaks (28:18) and gives the commission. This can comfort believers today: doubt does not disqualify one from being sent."
+        "zh": "马太很坦白地记下门徒「拜他，然而还有人疑惑」。「疑惑」一词原文也有犹豫、迟疑的意思，可能是不确定该怎样回应眼前的事。值得注意的是，耶稣没有因此撇下疑惑的人，而是「进前来」对他们说话，把大使命交给所有人，包括疑惑的人。信心和疑惑可以同时存在，神仍然使用心中有挣扎的人。",
+        "en": "Matthew candidly records that they 'worshipped him, but some doubted'. The Greek word can also mean hesitate, perhaps unsure how to respond to what was before them. Notably, Jesus does not exclude the doubters but 'came to them' and gave the commission to all, doubters included. Faith and doubt can coexist, and God still uses people who struggle."
       },
       "relatedVerses": [
-        16,
         17,
         18
       ],
       "tag": {
         "zh": "信仰疑问",
-        "en": "Faith Question"
+        "en": "Questions of Faith"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「大使命」的核心是什么？",
-        "en": "What is the heart of the Great Commission?"
+        "zh": "大使命是否意味着可以用强迫或施压的方式让人信教？",
+        "en": "Does the Great Commission permit coercing or pressuring people to convert?"
       },
       "answer": {
-        "zh": "耶稣说，天上地下所有的权柄都赐给他了（28:18），所以要去，使万民作他的门徒，奉父、子、圣灵的名给他们施洗，并教导他们遵守他所吩咐的一切（28:19-20）。原文的主要动词是「使……作门徒」，「去」「施洗」「教导」是与之相关的行动。这个使命的范围是万民，不再局限于以色列。最后，耶稣应许：「我就常与你们同在，直到世界的末了」（28:20），使命和同在是连在一起的。",
-        "en": "Jesus says all authority in heaven and on earth has been given to him (28:18), so go and make disciples of all nations, baptizing them in the name of the Father, Son and Holy Spirit, and teaching them to obey all he has commanded (28:19-20). The main verb in the original is \"make disciples,\" with going, baptizing and teaching as related actions. The scope is all nations, no longer limited to Israel. Jesus ends with the promise, \"I am with you always, even to the end of the age\" (28:20); mission and presence go together."
+        "zh": "「使万民作我的门徒」是主要的命令，「去」「施洗」「教训」都是围绕它的分词。门徒是跟从者和学习者，这需要真心的回应，不能被强迫。历史上有以「传福音」为名的强迫改宗、殖民压迫和暴力，这些都违背了耶稣的教导和榜样，他自己就拒绝用武力（26:52）。传福音应当以尊重、温柔和爱的方式进行（彼得前书 3:15–16），尊重每个人选择的自由。",
+        "en": "'Make disciples of all nations' is the main command, with 'go', 'baptising' and 'teaching' as participles around it. A disciple is a follower and learner, which requires a genuine response and cannot be forced. History has seen forced conversions, colonial oppression and violence in the name of evangelism, all contrary to Jesus' teaching and example; he himself refused the sword (26:52). Sharing the gospel should be done with respect, gentleness and love (1 Peter 3:15–16), honouring each person's freedom to choose."
       },
       "relatedVerses": [
-        18,
         19,
         20
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「奉父、子、圣灵的名」说明了什么？",
+        "en": "What does 'in the name of the Father, Son and Holy Spirit' show?"
+      },
+      "answer": {
+        "zh": "这里说的是一个「名」（单数），却包含父、子、圣灵三个位格，是新约中最清楚表达三位一体的经文之一。早期教会的施洗也按这个格式进行（如主后一世纪末的《十二使徒遗训》）。马太福音以「以马内利，神与我们同在」开始（1:23），以「我就常与你们同在」结束，耶稣的同在贯穿全书，也伴随门徒的使命。",
+        "en": "It speaks of one 'name' (singular) encompassing Father, Son and Holy Spirit, one of the New Testament's clearest expressions of the Trinity. Early baptisms followed this formula (as in the late first-century Didache). Matthew opens with 'Immanuel, God with us' (1:23) and closes with 'I am with you always'; Jesus' presence frames the whole book and accompanies the disciples' mission."
+      },
+      "relatedVerses": [
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -113,12 +125,12 @@
         6
       ],
       "title": {
-        "zh": "他已经复活了",
-        "en": "He has risen"
+        "zh": "已经复活了",
+        "en": "He Has Risen"
       },
       "note": {
-        "zh": "「照他所说的」提醒我们，复活是耶稣早就说过的事，它不是意外，而是他使命的完成。",
-        "en": "\"Just as He said\" reminds us that the resurrection had been foretold by Jesus; it is not an accident but the fulfillment of his mission."
+        "zh": "空坟宣告死亡被胜过。",
+        "en": "The empty tomb proclaims death defeated."
       },
       "badge": {
         "zh": "核心教导",
@@ -128,38 +140,55 @@
     {
       "id": "h2",
       "verses": [
-        18,
-        19
+        10
       ],
       "title": {
-        "zh": "使万民作我的门徒",
-        "en": "Make disciples of all nations"
+        "zh": "不要害怕",
+        "en": "Do Not Be Afraid"
       },
       "note": {
-        "zh": "整本马太福音以这个使命作结，福音从以色列扩展到万民。",
-        "en": "The Gospel of Matthew ends with this commission, extending the good news from Israel to all nations."
+        "zh": "复活的主差妇女去报信。",
+        "en": "The risen Lord sends the women as messengers."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h3",
       "verses": [
-        20
+        19
       ],
       "title": {
-        "zh": "我就常与你们同在",
-        "en": "I am with you always"
+        "zh": "使万民作我的门徒",
+        "en": "Make Disciples of All Nations"
       },
       "note": {
-        "zh": "这与第一章「以马内利」（神与我们同在）首尾呼应，整本福音书以同在作为框架。",
-        "en": "This echoes \"Immanuel\" (God with us) in chapter 1, framing the whole Gospel with the theme of presence."
+        "zh": "福音从以色列扩展到万民。",
+        "en": "The gospel moves from Israel to all nations."
       },
       "badge": {
         "zh": "关键转折",
         "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20
+      ],
+      "title": {
+        "zh": "常与你们同在",
+        "en": "With You Always"
+      },
+      "note": {
+        "zh": "以马内利的应许贯穿始终。",
+        "en": "The promise of Immanuel runs to the end."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
@@ -168,21 +197,45 @@
       "verse": 1,
       "word": "七日的头一日",
       "note": {
-        "zh": "即星期日，后来成为基督徒敬拜的日子，称为「主日」。",
-        "en": "That is, Sunday, which later became the Christian day of worship, the \"Lord's Day.\""
+        "zh": "即星期日，后来成为基督徒聚会的「主日」。",
+        "en": "Sunday, later the Christians' 'Lord's Day'."
       }
     },
     {
-      "verse": 19,
-      "word": "奉父、子、圣灵的名",
+      "verse": 2,
+      "word": "大地震动",
       "note": {
-        "zh": "这是新约中少有的、将父、子、圣灵并列的洗礼公式，对后来三位一体教义的形成有重要影响。",
-        "en": "One of the few New Testament places where Father, Son and Holy Spirit appear together in a baptismal formula, important for the later development of the Trinity doctrine."
+        "zh": "呼应耶稣断气时的地震（27:51）。",
+        "en": "Echoes the earthquake at Jesus' death (27:51)."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "抱住他的脚",
+      "note": {
+        "zh": "显示复活的耶稣有真实的身体。",
+        "en": "Shows the risen Jesus had a real body."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "加利利",
+      "note": {
+        "zh": "耶稣事奉开始的地方，门徒在这里重新出发。",
+        "en": "Where Jesus' ministry began, and where the disciples start anew."
+      }
+    },
+    {
+      "verse": 18,
+      "word": "所有的权柄",
+      "note": {
+        "zh": "呼应但以理书 7:14 人子得着权柄。",
+        "en": "Echoes Daniel 7:14, the Son of Man given authority."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "有疑惑的门徒也被差遣。你不必等到完全没有疑惑才开始，不妨先从身边的一个人开始，分享你所领受的。",
-    "en": "Even doubting disciples were sent. You need not wait until you have no doubts; start with one person near you and share what you have received."
+    "zh": "复活的消息最先交给了被轻看的妇女，大使命也交给了包括疑惑者在内的门徒。今天你不必等到没有任何疑问才跟从耶稣。他应许常与我们同在：可以带着这个应许，以尊重和爱的方式，向身边的人活出、说出你所相信的。",
+    "en": "News of the resurrection went first to women others discounted, and the commission to disciples including doubters. You need not wait until every question is gone to follow Jesus. He promises to be with us always; carry that promise and, with respect and love, live and speak what you believe among those around you."
   }
 }

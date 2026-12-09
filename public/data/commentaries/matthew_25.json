@@ -2,41 +2,59 @@
   "bookId": "matthew",
   "chapter": 25,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 25 章：预备、忠心与末日的审判",
-    "en": "Matthew 25: Readiness, Faithfulness, and the Final Judgment"
+    "zh": "马太福音 第 25 章：十童女、按才受托与绵羊山羊",
+    "en": "Matthew 25: The Ten Virgins, the Talents and the Sheep and Goats"
   },
   "subtitle": {
-    "zh": "十个童女、才干的比喻和绵羊山羊的审判，都在说如何等候主的再来。",
-    "en": "The ten virgins, the talents, and the sheep and goats all speak about how to wait for the Lord's return."
+    "zh": "这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了",
+    "en": "whatever you did for one of the least of these brothers of Mine, you did for Me"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "本章承接上一章的橄榄山论述，用三个故事教导门徒如何等候主的再来。第一个是十个童女的比喻：五个聪明的预备了油，五个愚拙的没有预备，新郎来迟，夜半有人喊叫，愚拙的去买油，门就关了。第二个是才干的比喻：主人出远门前，按各人的才干分别交给他们五他连得、两他连得、一他连得，前两个仆人拿去做买卖，第三个把银子埋在地里，主人回来后结算。第三个是绵羊和山羊的审判：人子在荣耀里降临，把万民分开，对右边的说：「我饿了，你们给我吃」，并说「这些事你们做在我这弟兄中最小的一个身上，就是做在我身上了」。",
-    "en": "This chapter continues the Olivet discourse with three stories about how to wait for the Lord's return. In the parable of the ten virgins, five wise ones bring extra oil and five foolish ones do not; the bridegroom is delayed, a cry rings out at midnight, the foolish go to buy oil, and the door is shut. In the parable of the talents, a master going on a journey entrusts five, two and one talent to his servants; the first two put their money to work, the third buries his, and the master returns to settle accounts. In the judgment of the sheep and goats, the Son of Man comes in glory and separates the nations, saying to those on his right, \"I was hungry and you gave Me something to eat,\" and \"whatever you did for one of the least of these brothers of Mine, you did for Me.\""
+    "zh": "耶稣讲十个童女的比喻：五个聪明的预备了油，五个愚拙的没有，新郎半夜来到，愚拙的去买油，回来时门已经关了，所以要警醒（1–13）。按才受托的比喻：主人把五千、二千、一千银子交给三个仆人，前两个去做买卖赚了同样多，第三个把银子埋在地里，主人称前两个为又良善又忠心的仆人，把第三个称为又恶又懒的仆人（14–30）。人子在荣耀里降临，要把万民分开，像牧羊的分别绵羊山羊；王对右边的说，我饿了你们给我吃，这些事做在最小的弟兄身上就是做在我身上，对左边的说你们没有做（31–46）。",
+    "en": "Jesus tells the parable of ten virgins: five wise bring oil, five foolish do not; the bridegroom comes at midnight, the foolish go to buy oil and return to a shut door, so keep watch (1–13). The parable of the talents: a master entrusts five, two and one talents to three servants; the first two double theirs, the third buries his. The master calls the first two good and faithful and the third wicked and lazy (14–30). The Son of Man comes in glory and separates the nations as a shepherd separates sheep from goats; the king tells those on his right, 'I was hungry and you fed me; what you did for the least of these, you did for me', and tells those on his left they did not (31–46)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「油」在十个童女的比喻中代表什么？",
-        "en": "What does the \"oil\" represent in the parable of the ten virgins?"
+        "zh": "聪明的童女为什么不肯分油？这不是不够爱人吗？",
+        "en": "Why wouldn't the wise virgins share their oil? Isn't that unloving?"
       },
       "answer": {
-        "zh": "十个童女都拿着灯出去迎接新郎，聪明的带了油，愚拙的没有带（25:1-4）。新郎来迟，她们都打盹睡着了（25:5），夜半有喊声，愚拙的才发现灯要灭了（25:6-8）。聪明的说不能分给她们（25:9）。「油」的含义，经文没有明说。常见的解释有：真实的信心、善行、圣灵的同在，或者一个在日常中持续的预备。比喻的明确结论是：要警醒，因为你们不知道那日子和那时辰（25:13）。",
-        "en": "All ten virgins go out with lamps to meet the bridegroom; the wise bring oil, the foolish do not (25:1-4). The bridegroom is delayed and all fall asleep (25:5); a cry at midnight reveals that the foolish lamps are going out (25:6-8). The wise say they cannot share (25:9). The text does not say what the oil is. Common suggestions include genuine faith, good works, the Holy Spirit's presence, or ongoing everyday preparation. The parable's explicit conclusion is to keep watch, for you do not know the day or the hour (25:13)."
+        "zh": "比喻不是在教导分享的伦理，而是讲预备的重要。有些事别人无法替你预备：每个人都要亲自回应神，信心不能借来。当时的婚礼中，新郎去新娘家接她，再带着火把队伍回家，迎接的人要在黑暗中等候。新郎迟延，所有人都睡着了，聪明的和愚拙的分别在于有没有预备油。比喻的结论是：「你们要警醒，因为那日子那时辰你们不知道。」",
+        "en": "The parable is not teaching an ethic of sharing but the importance of readiness. Some things no one can prepare for you: each person must respond to God personally, and faith cannot be borrowed. At weddings the groom fetched the bride and returned with a torchlit procession while attendants waited in the dark. The groom was delayed and all slept; the wise and foolish differed only in having oil. The conclusion: 'Keep watch, for you do not know the day or the hour.'"
       },
       "relatedVerses": [
-        1,
-        3,
-        4,
         8,
         9,
         13
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「他连得」是天赋吗？第三个仆人为什么被这样严厉地对待？",
+        "en": "Are 'talents' natural abilities? Why is the third servant treated so harshly?"
+      },
+      "answer": {
+        "zh": "「他连得」原是重量单位与货币，一他连得约等于一个工人十几年的工钱，后来英文的 talent（才干）一词正是从这个比喻而来。比喻中的银子可以理解为神托付给人的一切：恩赐、机会、资源和福音。第三个仆人的问题不是赚得少，而是出于对主人的误解和惧怕，什么也没有做。主人看重的是忠心，不是数量：赚五千和赚二千的得到完全相同的称赞。",
+        "en": "A talent was a weight and currency, roughly fifteen or more years of a labourer's wages; the English word 'talent' for ability comes from this parable. The money can stand for all God entrusts to us: gifts, opportunities, resources and the gospel. The third servant's problem is not earning less but doing nothing out of a distorted, fearful view of his master. The master values faithfulness, not quantity: the servants who made five and two receive identical praise."
+      },
+      "relatedVerses": [
+        15,
+        21,
+        23,
+        25
       ],
       "tag": {
         "zh": "原文词义",
@@ -44,64 +62,55 @@
       }
     },
     {
-      "id": "q2",
-      "question": {
-        "zh": "才干的比喻是在教人去做生意吗？",
-        "en": "Is the parable of the talents about doing business?"
-      },
-      "answer": {
-        "zh": "主人出远门前，把五、二、一他连得交给仆人，各按其才干（25:14-15）。前两位去做买卖，各赚了一倍（25:16-17）；第三位把银子埋了起来（25:18）。主人回来，称赞前两位「又良善又忠心」（25:21, 23），却责备第三位是「又恶又懒」的仆人（25:26）。这是一个比喻，重点不在商业，而在于：神把各样的恩赐交托给我们，期待我们忠心运用。第三位仆人的问题，与其说是亏损，不如说是因为对主人的误解和恐惧而没有行动（25:24-25）。",
-        "en": "Before leaving, the master entrusts five, two and one talent to his servants, each according to ability (25:14-15). The first two trade and double their money (25:16-17); the third buries his (25:18). On returning, the master praises the first two as good and faithful (25:21, 23) and rebukes the third as wicked and lazy (25:26). It is a parable, and its point is not business but that God entrusts gifts to us and expects faithful use. The third servant's problem is not a loss but that, because of fear and a mistaken view of the master, he did nothing (25:24-25)."
-      },
-      "relatedVerses": [
-        14,
-        15,
-        16,
-        18,
-        21,
-        24,
-        25,
-        26
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
-      }
-    },
-    {
       "id": "q3",
       "question": {
-        "zh": "「最小的弟兄」是指谁？",
-        "en": "Who are \"the least of these brothers of Mine\"?"
+        "zh": "「凡有的，还要加给他」是否支持贫富分化？",
+        "en": "Does 'to everyone who has, more will be given' endorse inequality?"
       },
       "answer": {
-        "zh": "人子把万民分开，对右边的说，你们饿了我给我吃、渴了给我喝、作客旅留我住、赤身露体给我穿、生病、坐监探望我（25:35-36）。义人问何时见过，王回答：「这些事你们做在我这弟兄中最小的一个身上，就是做在我身上了」（25:40）。「最小的弟兄」有两种常见理解：一，所有处于需要中的人；二，主耶稣的门徒，特别是受逼迫的信徒。两种理解都强调：对需要者的爱，就是对基督的爱。",
-        "en": "The Son of Man separates the nations and tells those on his right that they fed him when hungry, gave him drink when thirsty, took him in as a stranger, clothed him, and visited him sick and in prison (25:35-36). The righteous ask when, and the King answers, \"whatever you did for one of the least of these brothers of Mine, you did for Me\" (25:40). \"The least of these brothers\" is commonly understood in two ways: all people in need, or Jesus' disciples, especially persecuted believers. Both stress that love for those in need is love for Christ."
+        "zh": "这句话在比喻中指的是：忠心使用所托付的，会被托付更多；把恩赐埋起来不用的，连原有的也会失去。这是关于属灵忠心的原则，不是在为经济上的贫富不均辩护。紧接着的绵羊山羊比喻恰恰说明，神审判人的标准之一是怎样对待饥饿、贫穷、生病和坐监的人。把这句话当成社会不公的合理化，是误读了经文。",
+        "en": "In the parable it means those faithful with what is entrusted receive more, and those who bury their gifts lose even what they had. It is a principle of spiritual faithfulness, not a justification of economic inequality. The very next parable shows that one of God's standards of judgment is how we treat the hungry, poor, sick and imprisoned. Using this verse to rationalise social injustice misreads the text."
       },
       "relatedVerses": [
-        35,
-        36,
-        37,
-        40,
-        45
+        28,
+        29
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "这是说人是靠行为得救吗？",
-        "en": "Does this mean people are saved by works?"
+        "zh": "「最小的弟兄」是指谁？",
+        "en": "Who are 'the least of these brothers'?"
       },
       "answer": {
-        "zh": "审判的依据，是人是否在具体的事上关怀了需要的人（25:35-45）。有人因此认为这是靠行为得救。更多的解经家提醒，经文中的右边的人被称为「蒙我父赐福的」，所承受的国是「创世以来为你们预备的」（25:34），意思是恩典在先，善行是真信心所结出的果子，而不是换取救恩的代价。义人自己也并不觉得他们做了什么（25:37-39）。至于永刑与永生的含义（25:46），也需要结合整本圣经来理解。",
-        "en": "The basis of judgment is whether people cared for those in need in concrete ways (25:35-45). Some therefore conclude that salvation is by works. Many interpreters note that those on the right are called \"blessed by My Father\" and inherit a kingdom \"prepared for you from the foundation of the world\" (25:34), meaning grace comes first and good deeds are the fruit of genuine faith, not a price paid for salvation. The righteous themselves do not think they did anything special (25:37-39). The meaning of eternal punishment and eternal life (25:46) should also be read in light of the whole Bible."
+        "zh": "学者有两种主要理解：一种认为指所有受苦、缺乏的人，无论是否信徒；另一种认为指耶稣的门徒，特别是被差去传道、受苦的传道人（参 10:40–42「接待你们的就是接待我」）。无论哪种，比喻的震撼在于：两边的人都不知道自己是在服事或拒绝基督。耶稣认同受苦的人，到了一个地步，说对他们所做的就是对他所做的。",
+        "en": "Scholars hold two main views: all who suffer and lack, believers or not; or Jesus' disciples, especially suffering missionaries (cf. 10:40–42, 'whoever receives you receives me'). Either way, the parable's shock is that neither group knew they were serving or refusing Christ. Jesus identifies with the suffering so closely that what is done to them is done to him."
       },
       "relatedVerses": [
-        34,
+        35,
+        36,
+        40
+      ],
+      "tag": {
+        "zh": "争议问题",
+        "en": "Contested Issues"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "这个比喻是否表示得救要靠行善？",
+        "en": "Does this parable mean salvation is by good works?"
+      },
+      "answer": {
+        "zh": "马太福音整体强调神的恩典（如 20 章葡萄园的比喻），同时也强调真信心会结出果子（7:21）。绵羊们并不是在计算自己的善行来换取天国，他们甚至不记得自己做过；他们的行动出自已被改变的生命。比喻的重点是：真正属于基督的人，会在日常生活中关心最小的弟兄。基督教各传统对信心与行为的关系有不同的表述，但都承认真信心与爱的行动不可分开。",
+        "en": "Matthew as a whole stresses God's grace (as in the vineyard parable, ch. 20) and also that true faith bears fruit (7:21). The sheep are not tallying good works to buy the kingdom; they do not even remember doing them. Their actions flow from changed lives. The point: those who truly belong to Christ care for the least in daily life. Christian traditions express faith and works differently, but all affirm that true faith and acts of love are inseparable."
+      },
+      "relatedVerses": [
         37,
         38,
         39,
@@ -109,7 +118,7 @@
       ],
       "tag": {
         "zh": "信仰疑问",
-        "en": "Faith Question"
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -120,16 +129,16 @@
         13
       ],
       "title": {
-        "zh": "所以你们要警醒",
-        "en": "Therefore keep watch"
+        "zh": "你们要警醒",
+        "en": "Keep Watch"
       },
       "note": {
-        "zh": "十个童女的结论很简单：因为不知道那日子和时辰，所以要时刻预备。",
-        "en": "The conclusion of the ten virgins is simple: because you do not know the day or the hour, be ready."
+        "zh": "个人的预备无法借来。",
+        "en": "Personal readiness cannot be borrowed."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
@@ -138,12 +147,12 @@
         21
       ],
       "title": {
-        "zh": "好，又忠心的仆人",
-        "en": "Good and faithful servant"
+        "zh": "又良善又忠心的仆人",
+        "en": "Good and Faithful Servant"
       },
       "note": {
-        "zh": "主人的称赞不是因为赚了多少，而是因为忠心。两个仆人虽然所得不同，得到的称赞却是一样的。",
-        "en": "The master's praise is for faithfulness, not the amount earned. Though the two servants received different amounts, they receive the same praise."
+        "zh": "神看重的是忠心，不是数量。",
+        "en": "God values faithfulness, not quantity."
       },
       "badge": {
         "zh": "核心教导",
@@ -153,15 +162,33 @@
     {
       "id": "h3",
       "verses": [
+        35
+      ],
+      "title": {
+        "zh": "我饿了，你们给我吃",
+        "en": "I Was Hungry and You Fed Me"
+      },
+      "note": {
+        "zh": "服事缺乏的人就是服事基督。",
+        "en": "Serving the needy is serving Christ."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         40
       ],
       "title": {
-        "zh": "做在我身上了",
-        "en": "You did it for Me"
+        "zh": "做在我身上",
+        "en": "You Did It for Me"
       },
       "note": {
-        "zh": "耶稣把对需要者的关怀与对他自己的服事视为一体，这是整本福音书里最有分量的一句话之一。",
-        "en": "Jesus identifies care for those in need with service to himself, one of the weightiest sayings in the Gospel."
+        "zh": "耶稣认同最小的弟兄。",
+        "en": "Jesus identifies with the least."
       },
       "badge": {
         "zh": "关键转折",
@@ -172,23 +199,47 @@
   "verseNotes": [
     {
       "verse": 1,
-      "word": "童女",
+      "word": "灯",
       "note": {
-        "zh": "指在婚礼上陪伴新娘、迎接新郎的女子，与当时犹太婚礼的习俗有关。",
-        "en": "These are attendants at a wedding who greet the bridegroom, reflecting Jewish wedding customs of the time."
+        "zh": "可能是绑着浸油布条的火把。",
+        "en": "Possibly torches with oil-soaked rags."
+      }
+    },
+    {
+      "verse": 6,
+      "word": "半夜",
+      "note": {
+        "zh": "新郎迟延到人们都睡着的时候。",
+        "en": "The groom delayed until all were asleep."
       }
     },
     {
       "verse": 15,
-      "word": "他连得",
+      "word": "五千银子",
       "note": {
-        "zh": "他连得是一个很大的重量和金额单位，一他连得相当于一个劳工多年的工资。",
-        "en": "A talent was a large unit of weight and money; one talent equaled many years of a laborer's wages."
+        "zh": "原文五他连得，是巨大的数目。",
+        "en": "Greek five talents, an enormous sum."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "绵羊、山羊",
+      "note": {
+        "zh": "巴勒斯坦常混群放牧，晚上才分开。",
+        "en": "Often grazed together in Palestine and separated at night."
+      }
+    },
+    {
+      "verse": 36,
+      "word": "在监里",
+      "note": {
+        "zh": "古代囚犯常要靠亲友送食物。",
+        "en": "Ancient prisoners often relied on friends for food."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "不必等到什么「大事」，今天就可以在一个具体的人身上，实践这一章：一顿饭、一次探访、一句问候。",
-    "en": "You need not wait for something big; today you can practice this chapter on one concrete person: a meal, a visit, a greeting."
+    "zh": "警醒不是焦虑地等待，而是忠心地使用神所托付的，并关心身边最小的人。今天可以想一想：神给了我什么「银子」，我是否因为害怕而把它埋起来？也可以做一件小事：探望生病的人、给饥饿的人一顿饭，或去关心一个被遗忘的人。",
+    "en": "Watchfulness is not anxious waiting but faithful use of what God entrusts and care for the least around us. Consider today: what 'talent' has God given me, and have I buried it out of fear? Do one small thing: visit someone sick, feed someone hungry, or look in on someone forgotten."
   }
 }

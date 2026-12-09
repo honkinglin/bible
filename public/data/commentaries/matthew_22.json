@@ -2,102 +2,77 @@
   "bookId": "matthew",
   "chapter": 22,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 22 章：婚宴、纳税与最大的诫命",
-    "en": "Matthew 22: The Wedding Banquet, Taxes, and the Greatest Commandment"
+    "zh": "马太福音 第 22 章：婚筵比喻与几个难题",
+    "en": "Matthew 22: The Wedding Banquet and Hard Questions"
   },
   "subtitle": {
-    "zh": "耶稣一连回答了几个试探的问题，最后指出最大的诫命是爱神爱人。",
-    "en": "Jesus answers a series of testing questions, and names the greatest commandment: love God and love neighbor."
+    "zh": "凯撒的物当归给凯撒； 神的物当归给 神",
+    "en": "Give to Caesar what is Caesar’s, and to God what is God’s"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣讲了婚宴的比喻：王为儿子摆设婚宴，被邀请的人不来，甚至杀害使者，于是王邀请街上所有的人，满了宾客。其中有一人没有穿礼服，被丢到外边的黑暗里。接着，几方人轮流来试探耶稣。法利赛人和希律党人问该不该给凯撒纳税，耶稣让他们拿出银币，说：「凯撒的物当归给凯撒，神的物当归给神。」撒都该人用七兄弟娶同一妇人的故事否定复活，耶稣说他们不明白圣经和神的大能。一个律法师问哪一条诫命最大，耶稣说是爱主你的神，其次是爱人如己。最后，耶稣反问他们：基督既是大卫的子孙，大卫怎么又称他为主？没有人能回答。",
-    "en": "Jesus tells the parable of the wedding banquet: a king prepares a banquet for his son, those invited refuse and even kill the servants, so the king invites everyone from the streets and the hall fills. One guest without wedding clothes is thrown into the outer darkness. Then various groups test Jesus. The Pharisees and Herodians ask whether to pay taxes to Caesar, and Jesus has them produce a coin and says, \"Give to Caesar what is Caesar's, and to God what is God's.\" The Sadducees, who deny the resurrection, pose the story of seven brothers and one wife, and Jesus says they do not know the Scriptures or the power of God. An expert in the law asks which commandment is greatest, and Jesus names loving God and loving neighbor. Finally Jesus asks how the Christ can be David's son if David calls him Lord; no one can answer."
+    "zh": "耶稣讲娶亲筵席的比喻：被请的人不肯来，王就请路上遇见的人，不论善恶，但有一个人没有穿礼服被丢在外面（1–14）。法利赛人和希律党人问该不该纳税给凯撒，耶稣说「凯撒的物当归给凯撒，神的物当归给神」（15–22）。撒都该人用七兄弟娶一个妇人的例子质疑复活，耶稣说复活的时候不娶不嫁，神不是死人的神（23–33）。律法师问哪一条诫命最大，耶稣说要尽心尽性尽意爱神，其次是爱人如己（34–40）。耶稣反问基督是谁的子孙，大卫怎么称他为主，无人能回答（41–46）。",
+    "en": "Jesus tells the parable of the wedding banquet: the invited refuse, so the king invites everyone found on the roads, good and bad, but one man without wedding clothes is thrown out (1–14). Pharisees and Herodians ask about paying taxes to Caesar; Jesus says, 'Give to Caesar what is Caesar's and to God what is God's' (15–22). Sadducees challenge the resurrection with seven brothers marrying one woman; Jesus says in the resurrection people neither marry nor are given in marriage, and God is not the God of the dead (23–33). A lawyer asks for the greatest commandment: love God with all your heart, soul and mind, and love your neighbour as yourself (34–40). Jesus asks whose son the Christ is and how David calls him Lord; no one can answer (41–46)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "那个没穿礼服的人为什么被丢出去？",
-        "en": "Why is the man without wedding clothes thrown out?"
+        "zh": "没有穿礼服的人为什么被丢出去？这不是太苛刻吗？",
+        "en": "Why is the man without wedding clothes thrown out? Isn't that harsh?"
       },
       "answer": {
-        "zh": "宾客是从街上随意招来的，有善有恶（22:10），王看见一个没有穿礼服的人，问他怎么进来的，他无言可答（22:11-12），就被丢到外面的黑暗里（22:13）。解经家对「礼服」有不同的理解：有人认为指在神面前该有的悔改和顺服的生命，也有人理解为神所赐的义。经文没有明确说明，但大意是：被邀请是恩典，但不等于可以随意地、不负责任地回应。",
-        "en": "The guests are gathered from the streets, evil and good (22:10), and the king notices a man without wedding clothes, asks how he got in, and the man is speechless (22:11-12), so he is thrown into the outer darkness (22:13). Interpreters differ on the clothing: some take it as the repentance and obedience due before God, others as righteousness that God provides. The text does not say explicitly, but the general point is that the invitation is grace, yet that does not permit a careless response."
+        "zh": "被请来的人是从路上找来的，许多人可能没有像样的衣服；有学者认为主人可能提供礼服，但这一点没有确切的证据。比喻的重点是：神的邀请是白白给所有人的，但接受邀请的人要以相称的方式回应，而不是照旧不变。礼服常被理解为悔改与新的生命。「被召的人多，选上的人少」提醒听众：被邀请不等于自动在其中，要真正回应。",
+        "en": "Guests gathered from the roads may have lacked proper clothes; some suggest the host supplied garments, though there is no firm evidence. The point: God's invitation is free to all, but those who accept must respond fittingly rather than stay unchanged. The garment is often read as repentance and new life. 'Many are called, few are chosen' warns that being invited is not automatically belonging; one must truly respond."
       },
       "relatedVerses": [
-        10,
         11,
         12,
-        13
+        14
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「多人被召，少人被选」是什么意思？",
-        "en": "What does \"many are called, but few are chosen\" mean?"
+        "zh": "「凯撒的物当归给凯撒」是在讲政教分离吗？",
+        "en": "Is 'give to Caesar' about separation of church and state?"
       },
       "answer": {
-        "zh": "这句话放在婚宴比喻的结尾（22:14）。上下文中，「被召」是指被邀请的很多，但真正在婚宴上经得起王察看的却不多。「被选」应该如何理解，不同传统有不同看法：有人强调神的拣选，也有人强调人对邀请的回应。这里的重点是警告，不要对神的邀请掉以轻心。",
-        "en": "This saying closes the wedding banquet parable (22:14). In context, many are invited, but not all who come prove to be those the king approves. How \"chosen\" should be understood varies across traditions, some stressing God's election and others human response to the invitation. The emphasis here is a warning not to take God's invitation lightly."
+        "zh": "这个问题是陷阱：说该纳税会得罪痛恨罗马的百姓，说不该纳税就可被控告叛乱。耶稣要他们拿出银钱，上面有凯撒的像和号，他们自己就在用凯撒的钱。他的回答承认政府有其正当的范围，但更重要的是后半句：人身上有神的形像（创世记 1:27），所以人整个属于神。政权的要求有界限，当它与神的要求冲突时，要顺从神（使徒行传 5:29）。这段经文不是现代政教关系的完整理论，基督徒在这个问题上看法也不一。",
+        "en": "The question was a trap: yes would anger people who hated Rome; no could be charged as sedition. Jesus has them produce a coin bearing Caesar's image and title; they already use Caesar's money. His answer grants government a legitimate sphere, but the second half matters more: humans bear God's image (Genesis 1:27), so we belong wholly to God. State claims have limits, and when they conflict with God's we obey God (Acts 5:29). This is not a full theory of church-state relations, and Christians differ on that question."
       },
       "relatedVerses": [
-        14
+        17,
+        20,
+        21
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「凯撒的物当归给凯撒」是主张政教分离吗？",
-        "en": "Does \"Give to Caesar what is Caesar's\" teach separation of church and state?"
+        "zh": "复活以后「不娶也不嫁」，是说夫妻在天上不再相认吗？",
+        "en": "Does 'neither marry nor are given in marriage' mean spouses won't know each other?"
       },
       "answer": {
-        "zh": "法利赛人与希律党人设下圈套：说该纳税，会得罪热心的犹太人；说不该，又会被指为反叛罗马（22:15-17）。耶稣让他们拿出银币，看上面是谁的像和号，他们说是凯撒的，耶稣就说：「凯撒的物当归给凯撒，神的物当归给神」（22:19-21）。耶稣承认世俗权力有它的位置，同时暗示神的权柄更大：人是照神的形象造的。至于国家与教会的具体关系，这段经文没有直接论述，不宜过度引申。",
-        "en": "The Pharisees and Herodians set a trap: saying yes would offend zealous Jews, saying no would be reported as rebellion against Rome (22:15-17). Jesus has them show a coin, asks whose image and inscription are on it, and when they say Caesar's he says, \"Give to Caesar what is Caesar's, and to God what is God's\" (22:19-21). He acknowledges a place for civil authority while implying that God's claim is greater, since people bear God's image. The passage does not directly treat the specific relation of church and state, so it should not be stretched too far."
+        "zh": "撒都该人不相信复活，用一个荒谬的例子嘲笑这个信仰。耶稣说他们不明白圣经，也不晓得神的大能：复活的生命不是今生的延续，那时不再需要婚姻来延续生命，人「像天上的使者一样」。这不是说人会失去身份或彼此的记忆，经文没有讨论这些细节。耶稣还引用「我是亚伯拉罕的神」证明神是活人的神，亚伯拉罕在神面前仍然活着。",
+        "en": "The Sadducees denied resurrection and mocked it with an absurd case. Jesus says they know neither the Scriptures nor God's power: resurrection life is not a continuation of this life; marriage is no longer needed to continue life, and people are 'like the angels in heaven'. It does not say people lose their identity or memories; the text does not address such details. Jesus then cites 'I am the God of Abraham' to show God is God of the living; Abraham is alive before God."
       },
       "relatedVerses": [
-        15,
-        16,
-        17,
-        19,
-        20,
-        21
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "耶稣怎样回答关于复活的问题？",
-        "en": "How does Jesus answer the question about the resurrection?"
-      },
-      "answer": {
-        "zh": "撒都该人不信复活，用「七兄弟娶同一妇人」的故事来为难耶稣（22:23-28）。耶稣说他们错了，因为不明白圣经，也不晓得神的大能（22:29）。他说，复活的时候，人也不娶不嫁，乃像天上的使者一样（22:30）。他又引用出埃及记 3:6：「我是亚伯拉罕的神，以撒的神，雅各的神」，并说神不是死人的神，乃是活人的神（22:31-32）。这是以律法书本身来论证复活。",
-        "en": "The Sadducees, who deny resurrection, pose the story of seven brothers and one wife (22:23-28). Jesus says they are mistaken because they know neither the Scriptures nor the power of God (22:29). In the resurrection people neither marry nor are given in marriage but are like the angels in heaven (22:30). He cites Exodus 3:6, \"I am the God of Abraham, the God of Isaac, and the God of Jacob,\" and says God is not the God of the dead but of the living (22:31-32). He argues for the resurrection from the Torah itself."
-      },
-      "relatedVerses": [
-        23,
         28,
-        29,
         30,
-        31,
         32
       ],
       "tag": {
@@ -106,25 +81,44 @@
       }
     },
     {
-      "id": "q5",
+      "id": "q4",
       "question": {
-        "zh": "为什么「爱神爱人」被称为一切律法的总纲？",
-        "en": "Why are love of God and neighbor the summary of the whole Law?"
+        "zh": "最大的诫命为什么包括「爱人如己」？",
+        "en": "Why does the greatest commandment include loving one's neighbour?"
       },
       "answer": {
-        "zh": "有人问律法中哪一条诫命最大（22:36）。耶稣引用申命记 6:5：要尽心、尽性、尽意爱主你的神，这是最大的诫命（22:37-38）；第二条与它相似，是利未记 19:18：要爱人如己（22:39）。他说，全部律法和先知，都以这两条为纲领（22:40）。这不是取消其他诫命，而是指出所有的诫命都是从爱出发并指向爱。",
-        "en": "An expert in the law asks which commandment is greatest (22:36). Jesus cites Deuteronomy 6:5: love the Lord your God with all your heart, soul and mind, the first and greatest commandment (22:37-38); the second is like it, from Leviticus 19:18: love your neighbor as yourself (22:39). All the Law and the Prophets hang on these two (22:40). This does not cancel other commands but shows they flow from love and aim at it."
+        "zh": "律法师只问哪一条最大，耶稣却回答了两条：申命记 6:5 的爱神和利未记 19:18 的爱人如己，并说「这两条诫命是律法和先知一切道理的总纲」。爱神和爱人不能分开：说爱神却不爱人，是虚假的（约翰一书 4:20）。「如己」也不是叫人轻看自己，而是以自己希望被对待的方式对待人；健康的自我尊重与爱人并不冲突。",
+        "en": "The lawyer asked for one, and Jesus answers with two: love God (Deuteronomy 6:5) and love your neighbour as yourself (Leviticus 19:18), on which hang all the Law and the Prophets. Love for God and for neighbour cannot be separated; claiming to love God while not loving others is false (1 John 4:20). 'As yourself' is not a call to despise oneself but to treat others as you would want to be treated; healthy self-respect and love of neighbour do not conflict."
       },
       "relatedVerses": [
-        36,
         37,
-        38,
         39,
         40
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "基督是大卫的子孙，大卫怎么称他为主？",
+        "en": "How can the Christ be David's son if David calls him Lord?"
+      },
+      "answer": {
+        "zh": "耶稣引用诗篇 110:1「主对我主说」。当时的犹太人一般认为这篇诗是大卫写的，也是关于弥赛亚的。在父权文化中，祖先不会称后代为「主」，所以弥赛亚不只是大卫的后裔，还比大卫更大。耶稣借此暗示自己的身份超过一位政治君王。诗篇 110:1 是新约中被引用最多的旧约经文之一。",
+        "en": "Jesus cites Psalm 110:1, 'The Lord said to my Lord.' Jews then generally held the psalm to be David's and messianic. In a patriarchal culture an ancestor would not call a descendant 'lord', so the Messiah is more than David's descendant; he is greater than David. Jesus hints that his identity exceeds that of a political king. Psalm 110:1 is among the Old Testament verses most quoted in the New Testament."
+      },
+      "relatedVerses": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -132,35 +126,33 @@
     {
       "id": "h1",
       "verses": [
-        21
+        9
       ],
       "title": {
-        "zh": "凯撒的归凯撒，神的归神",
-        "en": "Caesar's to Caesar, God's to God"
+        "zh": "凡遇见的都召来",
+        "en": "Invite Everyone You Find"
       },
       "note": {
-        "zh": "耶稣以一枚银币化解了一个两难的圈套，同时把人的忠诚引向了神。",
-        "en": "With a single coin Jesus defuses a trap while directing ultimate loyalty to God."
+        "zh": "神的筵席向所有人敞开。",
+        "en": "God's banquet is open to all."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h2",
       "verses": [
-        37,
-        38,
-        39
+        21
       ],
       "title": {
-        "zh": "最大的两条诫命",
-        "en": "The two greatest commandments"
+        "zh": "神的物当归给神",
+        "en": "Give to God What Is God's"
       },
       "note": {
-        "zh": "爱神、爱人是律法和先知的纲领。信仰既包括对神的敬爱，也包括对邻舍的爱。",
-        "en": "Love of God and neighbor is the summary of the Law and Prophets. Faith includes both devotion to God and love for others."
+        "zh": "人有神的形像，整个属于神。",
+        "en": "Bearing God's image, we belong wholly to him."
       },
       "badge": {
         "zh": "核心教导",
@@ -170,44 +162,84 @@
     {
       "id": "h3",
       "verses": [
-        43,
-        44,
-        45
+        32
       ],
       "title": {
-        "zh": "大卫称他为主",
-        "en": "David calls him Lord"
+        "zh": "活人的神",
+        "en": "God of the Living"
       },
       "note": {
-        "zh": "耶稣引用诗篇 110:1，暗示基督不仅是大卫的后裔，也是大卫所尊称的「主」。",
-        "en": "Jesus cites Psalm 110:1, implying that the Christ is not only David's descendant but the one David calls Lord."
+        "zh": "神与人的约关系胜过死亡。",
+        "en": "God's covenant with his people outlasts death."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        37
+      ],
+      "title": {
+        "zh": "尽心尽性尽意爱神",
+        "en": "Love God with All Your Heart"
+      },
+      "note": {
+        "zh": "爱神与爱人是律法的总纲。",
+        "en": "Love of God and neighbour sums up the Law."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 16,
-      "word": "希律党人",
+      "verse": 7,
+      "word": "焚烧他们的城",
       "note": {
-        "zh": "支持希律王朝的人，与法利赛人立场不同，此时却联合起来对付耶稣。",
-        "en": "Supporters of the Herodian dynasty, who differed from the Pharisees but here joined together against Jesus."
+        "zh": "常被认为暗指主后 70 年耶路撒冷被毁。",
+        "en": "Often seen as alluding to Jerusalem's destruction in AD 70."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "希律党的人",
+      "note": {
+        "zh": "支持希律王室、与罗马合作的人。",
+        "en": "Supporters of the Herodian dynasty, cooperating with Rome."
+      }
+    },
+    {
+      "verse": 19,
+      "word": "上税的钱",
+      "note": {
+        "zh": "罗马银币第纳流斯，刻有皇帝像。",
+        "en": "A Roman denarius bearing the emperor's image."
       }
     },
     {
       "verse": 23,
       "word": "撒都该人",
       "note": {
-        "zh": "犹太教的一个派别，只承认摩西五经的权威，不相信复活，也不信天使。",
-        "en": "A Jewish sect that held to the authority of the Torah, and denied the resurrection and angels."
+        "zh": "祭司贵族派，只接受摩西五经，不信复活。",
+        "en": "A priestly aristocratic party accepting only the Torah, denying resurrection."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "兄弟娶他的妻",
+      "note": {
+        "zh": "转房婚的规定（申命记 25:5–6）。",
+        "en": "The levirate law (Deuteronomy 25:5–6)."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "试想一下：我对神的爱和对邻舍的爱是否被分开？今天可以用一个具体的行动，把这两样连在一起。",
-    "en": "Consider whether my love for God and my love for neighbor have been separated. Today, choose one concrete act that joins them."
+    "zh": "神的邀请是白白给所有人的，但需要真心回应。我们有神的形像，所以整个人都属于他，不只是宗教生活的一部分。今天可以从最大的诫命出发：用一件具体的事表达对神的爱，也用一件事去爱身边的人。",
+    "en": "God's invitation is free to all but calls for a genuine response. We bear God's image, so all of us belongs to him, not just our religious life. Start from the greatest commandment today: express love for God in one concrete way, and love someone near you in another."
   }
 }

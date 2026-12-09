@@ -2,121 +2,119 @@
   "bookId": "matthew",
   "chapter": 27,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 27 章：审判、十字架与安葬",
-    "en": "Matthew 27: Trial, Crucifixion, and Burial"
+    "zh": "马太福音 第 27 章：受审、钉十字架与埋葬",
+    "en": "Matthew 27: Trial, Crucifixion and Burial"
   },
   "subtitle": {
-    "zh": "耶稣在彼拉多面前受审，被钉十字架，断气，并被安葬。",
-    "en": "Jesus is tried before Pilate, crucified, dies, and is buried."
+    "zh": "我的 神！我的 神！为什么离弃我",
+    "en": "My God, My God, why have You forsaken Me"
   },
-  "readingTime": "10 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "祭司长和长老把耶稣交给彼拉多；犹大后悔，把银子丢在殿里，出去吊死了（1–10）。彼拉多想释放耶稣，群众却在挑唆下要求释放巴拉巴，喊着「把他钉十字架」；彼拉多洗手，把耶稣交给人（11–26）。兵丁给他戴上荆棘冠冕戏弄他，在各各他把他钉在十字架上（27–44）。遍地黑暗，耶稣喊着「我的神，我的神，为什么离弃我？」气绝时殿幔裂开，百夫长说「这真是神的儿子」（45–56）。约瑟安葬耶稣，祭司长请兵看守坟墓（57–66）。",
-    "en": "The chief priests and elders hand Jesus to Pilate; Judas, remorseful, throws the silver into the temple and hangs himself (1–10). Pilate wants to release Jesus, but the incited crowd demands Barabbas and shouts 'Crucify him!'; Pilate washes his hands and hands Jesus over (11–26). Soldiers mock him with a crown of thorns and crucify him at Golgotha (27–44). Darkness falls; Jesus cries, 'My God, my God, why have you forsaken me?' At his death the temple veil tears, and the centurion says, 'Truly this was the Son of God' (45–56). Joseph buries Jesus, and the chief priests post a guard (57–66)."
+    "zh": "早晨，祭司长和长老把耶稣解去交给巡抚彼拉多（1–2）。犹大后悔，把钱丢在殿里，出去吊死了，祭司长用这钱买了窑户的一块田（3–10）。众人被煽动选了巴拉巴，要求钉耶稣十字架，彼拉多洗手推卸责任（11–26）。兵丁戏弄他，古利奈人西门替他背十字架，耶稣在各各他被钉（27–44）。遍地黑暗，耶稣大声喊着「我的神，我的神，为什么离弃我」，就断了气；殿里的幔子裂为两半，百夫长说「这真是神的儿子了」（45–56）。约瑟把他葬在新坟里，祭司长请兵看守坟墓（57–66）。",
+    "en": "In the morning the chief priests and elders hand Jesus over to the governor Pilate (1–2). Judas, remorseful, throws the money into the temple and hangs himself; the priests use it to buy a potter's field (3–10). Pilate asks if Jesus is King of the Jews; Jesus gives no answer. Offered a festival release, the crowd chooses Barabbas and demands crucifixion; Pilate washes his hands, saying he is innocent of this man's blood (11–26). Soldiers mock and flog him, Simon of Cyrene is forced to carry the cross, and Jesus is crucified at Golgotha under the sign 'This is Jesus, the King of the Jews' (27–44). Darkness falls; Jesus cries, 'My God, my God, why have you forsaken me?' and dies; the temple curtain is torn in two, and the centurion says, 'Truly this was the Son of God' (45–56). Joseph buries him in a new tomb, and the priests set a guard (57–66)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「愿他的血归到我们和我们的子孙身上」应该怎样理解？",
-        "en": "How should \"His blood be on us and on our children\" be understood?"
+        "zh": "「他的血归到我们和我们的子孙身上」是否表示犹太人要为耶稣的死负集体责任？",
+        "en": "Does 'His blood be on us and on our children' make Jews collectively guilty for Jesus' death?"
       },
       "answer": {
-        "zh": "彼拉多当众洗手，说「流这义人的血，罪不在我，你们承当吧」，众人回答：「愿他的血归到我们和我们的子孙身上」（27:24-25）。这句话在历史上被严重地误用，成为反犹太主义的借口，这是必须明确拒绝的。从经文来看，说这话的是当时在彼拉多面前、受祭司长和长老影响的群众（27:20），并不是所有的犹太人。耶稣本人、他的门徒和早期的信徒都是犹太人，他在十字架上也为人祈求赦免（路加福音 23:34）。更好的读法是：耶稣的受死涉及所有人的罪，包括每一个读者。",
-        "en": "Pilate washes his hands publicly, saying he is innocent of this man's blood, and all the people answer, \"His blood be on us and on our children!\" (27:24-25). This verse has been gravely misused in history as a pretext for antisemitism, which must be firmly rejected. In the text, those who say it are the crowd before Pilate, swayed by the chief priests and elders (27:20), not all Jewish people. Jesus, his disciples and the earliest believers were all Jews, and on the cross he asks forgiveness for others (Luke 23:34). A better reading is that Jesus' death involves the sin of everyone, including every reader."
+        "zh": "这是历史上被误用得最严重、造成最大伤害的经文之一。几个世纪以来，有人以此指控犹太人「杀害基督」，导致歧视、驱逐和屠杀。这种读法是完全错误的：说这话的是那天在彼拉多院子里被煽动的一群人，不是所有犹太人，更不是后世的犹太人；钉十字架是罗马的刑罚，由罗马巡抚判决。天主教会在 1965 年《我们的时代》（Nostra Aetate）中明确否认犹太人对耶稣之死负有集体罪责，许多教会也都有类似的声明。从信仰上说，基督为所有人的罪而死；这节经文绝不能成为反犹太主义的根据。",
+        "en": "This is among the most misused and harmful verses in history. For centuries some accused Jews of 'killing Christ' on its basis, leading to discrimination, expulsion and massacre. That reading is entirely wrong: those who spoke were an incited crowd in Pilate's courtyard that day, not all Jews, still less later generations; crucifixion was a Roman punishment imposed by a Roman governor. The Catholic Church explicitly rejected collective Jewish guilt for Jesus' death in Nostra Aetate (1965), and many churches have made similar statements. Theologically, Christ died for the sins of all; this verse must never ground antisemitism."
       },
       "relatedVerses": [
         20,
-        22,
-        23,
         24,
         25
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「我的神，我的神，为什么离弃我？」是什么意思？",
-        "en": "What does \"My God, My God, why have You forsaken Me?\" mean?"
+        "zh": "犹大后悔并自尽，我们该怎样看？",
+        "en": "How should we view Judas's remorse and suicide?"
       },
       "answer": {
-        "zh": "约在申初，耶稣大声喊着「以利，以利，拉马撒巴各大尼」，意思是「我的神，我的神，为什么离弃我」（27:46）。这是引用诗篇 22:1。对这句话的含义，基督徒有不同的理解：有人强调耶稣在十字架上真实地承受了与父分离的痛苦；也有人强调诗篇 22 全篇最终以对神的信靠和赞美作结，所以这是以祷告的方式表达痛苦。无论如何，它显出耶稣真实地进入了人类最深的苦难。旁边的人把「以利」听成「以利亚」（27:47），这也是福音书一个细节。",
-        "en": "About the ninth hour, Jesus cries out, \"Eli, Eli, lema sabachthani?\" meaning \"My God, My God, why have You forsaken Me?\" (27:46), quoting Psalm 22:1. Christians understand it differently: some stress that Jesus truly bore separation from the Father on the cross; others note that Psalm 22 as a whole ends in trust and praise, so it is anguish expressed in prayer. Either way, it shows that Jesus entered the depth of human suffering. Bystanders hear \"Eli\" as \"Elijah\" (27:47), a detail in the narrative."
+        "zh": "犹大看见耶稣被定罪就后悔，承认「我卖了无辜之人的血是有罪了」，祭司长却冷漠地说「那与我们有什么相干」。他在绝望中结束了生命。彼得也背叛了耶稣，却在痛哭后回转，得到了恢复（约翰福音 21 章）。经文没有详细判断犹大最终的结局，我们也不应借此评断任何因自杀离世的人。如果你正被绝望或自杀的念头困扰，请不要独自承受，尽快联系信任的人、医生或当地的危机热线。",
+        "en": "Seeing Jesus condemned, Judas is remorseful and confesses, 'I have sinned by betraying innocent blood', but the priests coldly reply, 'What is that to us?' In despair he ends his life. Peter also betrayed Jesus, yet after weeping he returned and was restored (John 21). The text does not pronounce in detail on Judas's final fate, and we should not use it to judge anyone who has died by suicide. If you are struggling with despair or thoughts of suicide, please don't carry it alone; reach out promptly to someone you trust, a doctor or a local crisis line."
       },
       "relatedVerses": [
-        45,
-        46,
-        47
+        3,
+        4,
+        5
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "殿里的幔子裂开是什么意思？",
-        "en": "What does the tearing of the temple veil mean?"
+        "zh": "「我的神，我的神，为什么离弃我」，神真的离弃了耶稣吗？",
+        "en": "'Why have you forsaken me?' Did God really abandon Jesus?"
       },
       "answer": {
-        "zh": "耶稣气绝时，殿里的幔子从上到下裂成两半，地也震动，磐石崩裂（27:51）。「从上到下」暗示这是神的作为。幔子通常被理解为隔开至圣所与其余圣殿的那道帘子，所以多数解经家认为，这象征着通向神面前的道路因耶稣的死而敞开（参希伯来书 10:19-20）。也有人认为这是对圣殿审判的预兆。经文本身没有给出详细的解释。",
-        "en": "When Jesus dies, the temple veil is torn in two from top to bottom, the earth quakes, and rocks split (27:51). \"From top to bottom\" suggests it is God's doing. The veil is usually understood as the curtain separating the Most Holy Place from the rest of the temple, so most interpreters see it as symbolizing that the way into God's presence is opened by Jesus' death (compare Hebrews 10:19-20). Others see a sign of judgment on the temple. The text itself gives no detailed explanation."
+        "zh": "这句话是诗篇 22:1 的开头，耶稣用亚兰文喊出。诗篇 22 篇从被离弃的哀告开始，以神的拯救与万国敬拜结束；当时的犹太人引用诗篇开头，常意味着整篇诗。神学家对此有不同理解：有人强调耶稣真实地经历了担当罪而与父隔绝的痛苦，也有人强调他在极度痛苦中仍以诗篇向神呼求。无论哪种，这句话说明耶稣进入了人最深的被弃感中；在黑暗中向神呼喊「为什么」，也可以是信心的表达。",
+        "en": "The cry is the opening of Psalm 22:1, spoken in Aramaic. Psalm 22 moves from a lament of abandonment to God's deliverance and the worship of the nations; Jews quoting a psalm's opening often evoked the whole. Theologians differ: some stress that Jesus truly experienced separation from the Father in bearing sin; others stress that even in agony he prayed a psalm to God. Either way, Jesus entered the depths of human abandonment; crying 'why' to God in darkness can itself be an act of faith."
       },
       "relatedVerses": [
-        50,
-        51
+        46
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "圣徒从坟墓里出来，是怎么回事？",
-        "en": "What about the saints raised from their tombs?"
+        "zh": "殿里的幔子裂开有什么意义？",
+        "en": "What does the torn temple curtain mean?"
       },
       "answer": {
-        "zh": "马太记载，坟墓开了，许多已睡圣徒的身体复活了，他们在耶稣复活后出来，进了圣城，向许多人显现（27:52-53）。这是福音书中一段特别的记载，只出现在马太福音。解经家有不同的理解：有人视为字面的历史事件，是复活的初步迹象；也有人视为带有象征意义的末世描写。因为经文没有详细说明，我们可以承认这段经文的难处，并留意它的核心信息：耶稣的死带来了死亡的权势被打破的迹象。",
-        "en": "Matthew records that tombs broke open and the bodies of many saints who had fallen asleep were raised, came out after Jesus' resurrection, entered the holy city, and appeared to many (27:52-53). This is a distinctive account found only in Matthew. Interpreters differ: some take it as a literal historical event, a foretaste of resurrection; others see symbolic, end-time imagery. Since the text gives few details, we can admit the difficulty while noting its core message: Jesus' death signals the breaking of death's power."
+        "zh": "圣殿里有幔子把至圣所与圣所隔开，只有大祭司每年一次在赎罪日进入至圣所。幔子「从上到下」裂为两半，常被理解为神亲自打开了通往他面前的路（希伯来书 10:19–20），也可能预示着圣殿制度的终结与审判。紧接着，一位外邦百夫长说出了「这真是神的儿子了」，与马太福音开头外邦博士来拜首尾呼应。",
+        "en": "A curtain separated the Most Holy Place from the Holy Place; only the high priest entered once a year on the Day of Atonement. Torn 'from top to bottom', it is often understood as God himself opening the way into his presence (Hebrews 10:19–20), and it may also signal judgment and the end of the temple system. Immediately a Gentile centurion says, 'Truly this was the Son of God', bookending the Gentile Magi at the start of Matthew."
       },
       "relatedVerses": [
-        52,
-        53
+        51,
+        54
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "马太说的「耶利米」是怎么回事？",
-        "en": "Why does Matthew say \"Jeremiah\" here?"
+        "zh": "「坟墓开了，已睡圣徒的身体多有起来的」，这是怎么回事？",
+        "en": "What about the tombs opening and saints being raised?"
       },
       "answer": {
-        "zh": "关于犹大的三十块银子和陶匠的田，马太说这是应验了「先知耶利米」所说的话（27:9-10）。但引文的措辞更接近撒迦利亚书 11:12-13，同时也与耶利米书中关于陶匠和田地的段落（耶利米书 18:1-4, 32:6-9）有关。解经家对此有不同的解释：马太可能把几处经文合并，以其中最知名的先知作代表；也可能有别的原因。这是一个难点，我们不必勉强给出唯一的答案。",
-        "en": "Regarding Judas' thirty pieces of silver and the potter's field, Matthew says this fulfilled what was spoken through \"Jeremiah the prophet\" (27:9-10). But the wording is closer to Zechariah 11:12-13, and also relates to Jeremiah's passages on the potter and a field (Jeremiah 18:1-4, 32:6-9). Interpreters explain it variously: Matthew may combine several texts under the better-known prophet, or have other reasons. It is a difficulty, and we need not force a single answer."
+        "zh": "这几节（52–53）只有马太记载，是新约中最难解的段落之一。有人按字面理解为真实的事件，象征耶稣的死胜过死亡；有人认为这是借用旧约意象（以西结书 37 章枯骨复活）的启示性描写，说明耶稣的死开启了末世复活的盼望。经文说他们「到了耶稣复活以后」才进城，显示复活的盼望以耶稣的复活为首。学者看法不一，但都同意它的神学重点：死亡的权势在此被打破。",
+        "en": "These verses (52–53) appear only in Matthew and are among the hardest in the New Testament. Some take them literally as a real event signifying Jesus' death defeating death; others see apocalyptic imagery drawn from the Old Testament (Ezekiel 37's dry bones) showing that Jesus' death inaugurates the hope of the end-time resurrection. They enter the city 'after Jesus' resurrection', placing his resurrection first. Scholars differ, but agree on the theological point: death's power is broken here."
       },
       "relatedVerses": [
-        9,
-        10
+        51,
+        52,
+        53
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -124,33 +122,33 @@
     {
       "id": "h1",
       "verses": [
-        46
+        24
       ],
       "title": {
-        "zh": "我的神，我的神",
-        "en": "My God, My God"
+        "zh": "彼拉多洗手",
+        "en": "Pilate Washes His Hands"
       },
       "note": {
-        "zh": "耶稣在十字架上用诗篇的话向神呼求，这是福音书里最沉重的时刻之一。",
-        "en": "On the cross Jesus cries to God in the words of a psalm, one of the heaviest moments in the Gospels."
+        "zh": "掌权者推卸责任，但洗手不能洗去责任。",
+        "en": "The powerful evade responsibility, but washing cannot remove it."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h2",
       "verses": [
-        51
+        46
       ],
       "title": {
-        "zh": "幔子从上到下裂开",
-        "en": "The veil torn from top to bottom"
+        "zh": "为什么离弃我",
+        "en": "Why Have You Forsaken Me"
       },
       "note": {
-        "zh": "圣殿的幔子裂开，象征通向神面前的道路因耶稣的死而敞开。",
-        "en": "The temple veil is torn, symbolizing that the way into God's presence is opened by Jesus' death."
+        "zh": "耶稣进入人最深的被弃感中。",
+        "en": "Jesus enters the depths of human abandonment."
       },
       "badge": {
         "zh": "关键转折",
@@ -160,15 +158,33 @@
     {
       "id": "h3",
       "verses": [
+        51
+      ],
+      "title": {
+        "zh": "幔子裂为两半",
+        "en": "The Curtain Torn in Two"
+      },
+      "note": {
+        "zh": "通往神面前的路被打开。",
+        "en": "The way into God's presence is opened."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         54
       ],
       "title": {
-        "zh": "这真是神的儿子",
-        "en": "Truly this was the Son of God"
+        "zh": "这真是神的儿子了",
+        "en": "Truly the Son of God"
       },
       "note": {
-        "zh": "第一个公开宣认的，是一个外邦的罗马百夫长，这与当时人们的预料形成对比。",
-        "en": "The first public confession comes from a Gentile Roman centurion, in contrast with what people expected."
+        "zh": "外邦百夫长在十字架下认出耶稣。",
+        "en": "A Gentile centurion recognises Jesus at the cross."
       },
       "badge": {
         "zh": "核心教导",
@@ -178,32 +194,48 @@
   ],
   "verseNotes": [
     {
+      "verse": 2,
+      "word": "彼拉多",
+      "note": {
+        "zh": "主后 26–36 年任犹太巡抚，1961 年在凯撒利亚发现刻有其名的石碑。",
+        "en": "Prefect of Judea AD 26–36; an inscription bearing his name was found at Caesarea in 1961."
+      }
+    },
+    {
       "verse": 16,
       "word": "巴拉巴",
       "note": {
-        "zh": "一个出名的囚犯，他的名字意为「父的儿子」。他被释放，耶稣被交出，这个对照常被读者留意。",
-        "en": "A notorious prisoner whose name means \"son of the father.\" He is released while Jesus is handed over, a contrast readers often note."
+        "zh": "马可、路加说他因作乱杀人被囚。",
+        "en": "Mark and Luke say he was imprisoned for insurrection and murder."
       }
     },
     {
       "verse": 32,
       "word": "古利奈人西门",
       "note": {
-        "zh": "古利奈在北非。马可福音 15:21 还提到他是亚历山大和鲁孚的父亲。",
-        "en": "Cyrene was in North Africa. Mark 15:21 adds that he was the father of Alexander and Rufus."
+        "zh": "古利奈在北非，今利比亚。",
+        "en": "Cyrene was in North Africa, in modern Libya."
       }
     },
     {
-      "verse": 45,
-      "word": "第六时到第九时",
+      "verse": 33,
+      "word": "各各他",
       "note": {
-        "zh": "相当于中午十二点到下午三点。",
-        "en": "From about noon to 3 p.m."
+        "zh": "亚兰文「髑髅地」。",
+        "en": "Aramaic 'place of the skull'."
+      }
+    },
+    {
+      "verse": 57,
+      "word": "亚利马太的约瑟",
+      "note": {
+        "zh": "财主，也是耶稣的门徒，冒险求取耶稣的身体。",
+        "en": "A rich man and disciple who risked asking for Jesus' body."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "百夫长在十字架前认出了耶稣是谁。今天，可以安静地站在十字架前，不急着解释，只是默想：他为我们做了什么。",
-    "en": "The centurion recognized who Jesus was at the cross. Today, stand quietly before the cross without rushing to explain, and simply reflect on what he has done for us."
+    "zh": "耶稣在十字架上经历了被弃绝、被戏弄、被离弃的痛苦，所以没有一种人间的痛苦是他不明白的。当你在黑暗中喊「为什么」时，可以知道他也曾这样喊过。也可以留意那些在最黑暗的时候仍然守在那里的妇女和约瑟：忠心有时就是不离开。",
+    "en": "On the cross Jesus endured rejection, mockery and abandonment, so no human pain is foreign to him. When you cry 'why' in the dark, know that he cried it too. Notice the women and Joseph who stayed through the darkest hour: sometimes faithfulness simply means not leaving."
   }
 }

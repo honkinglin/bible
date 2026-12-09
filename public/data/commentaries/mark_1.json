@@ -2,8 +2,8 @@
   "bookId": "mark",
   "chapter": 1,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
@@ -11,102 +11,111 @@
     "en": "Mark 1: The Beginning of the Gospel"
   },
   "subtitle": {
-    "zh": "约翰预备道路，耶稣受洗、受试探、呼召门徒，并以权柄教导和医治。",
-    "en": "John prepares the way; Jesus is baptized, tempted, calls disciples, and teaches and heals with authority."
+    "zh": "神的国近了。你们当悔改，信福音",
+    "en": "the kingdom of God is near. Repent and believe in the gospel!"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "马可福音以「神的儿子耶稣基督福音的起头」开篇。施洗约翰在旷野传悔改的洗礼，耶稣受洗时天裂开，圣灵降下，天上有声音说「你是我的爱子」；圣灵随即催他到旷野受试探（1–13）。耶稣在加利利宣讲「神的国近了，你们要悔改，信福音」，并呼召四个渔夫（14–20）。他在迦百农以权柄教导、赶鬼、医好西门的岳母和许多病人（21–34）。清早他独自祷告，又往别处传道，并洁净了一个长大麻风的人（35–45）。",
-    "en": "Mark opens with 'the beginning of the gospel of Jesus Christ, the Son of God'. John baptizes in the wilderness; at Jesus' baptism the heavens tear open, the Spirit descends and a voice says, 'You are my beloved Son'; the Spirit then drives him into the wilderness to be tested (1–13). In Galilee Jesus proclaims, 'The kingdom of God is near; repent and believe the gospel', and calls four fishermen (14–20). In Capernaum he teaches with authority, casts out a spirit and heals Simon's mother-in-law and many others (21–34). He prays alone at dawn, moves on to preach, and cleanses a leper (35–45)."
+    "zh": "马可以「神的儿子耶稣基督福音的起头」开始（1）。施洗约翰在旷野传悔改的洗礼（2–8）。耶稣受洗，天裂开，圣灵如鸽子降下，天上有声音说「你是我的爱子」（9–11）。圣灵催他到旷野受撒但试探四十天（12–13）。约翰下监后，耶稣在加利利传道：「日期满了，神的国近了，你们当悔改，信福音」（14–15）。他呼召西门、安得烈、雅各、约翰（16–20）。在迦百农会堂里，他以权柄教训人，赶出污鬼（21–28）。他医好西门的岳母和许多病人（29–34），天未亮到旷野祷告（35–39）。他摸长大麻风的人，使他洁净（40–45）。",
+    "en": "Mark begins: 'The beginning of the gospel of Jesus Christ, the Son of God' (1). John the Baptist preaches a baptism of repentance in the wilderness and says the coming one will baptise with the Holy Spirit (2–8). At Jesus' baptism the heavens are torn open, the Spirit descends like a dove and a voice says, 'You are my beloved Son' (9–11). The Spirit drives him into the wilderness, tempted by Satan forty days (12–13). After John's arrest Jesus preaches in Galilee: 'The time is fulfilled, the kingdom of God is near; repent and believe the gospel' (14–15). He calls Simon, Andrew, James and John (16–20). In the Capernaum synagogue he teaches with authority and casts out an unclean spirit (21–28). He heals Simon's mother-in-law and many others (29–34). Before dawn he prays in a solitary place, then goes preaching through the towns (35–39). He touches a man with leprosy and cleanses him (40–45)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "马可福音为什么这样快节奏地开始？",
-        "en": "Why does Mark begin at such a fast pace?"
+        "zh": "马可福音有什么特色？",
+        "en": "What is distinctive about Mark's Gospel?"
       },
       "answer": {
-        "zh": "马可福音没有耶稣的家谱和降生故事，直接以「神的儿子耶稣基督福音的起头」开始（1:1），随后引用先知书说有一位使者要预备主的道路（1:2-3）。全章多次出现「立刻」「即时」这样的词（如 1:10, 12, 18, 20, 21），使叙述节奏很快，给人一种紧迫感。马可把重点放在耶稣的行动和权柄上，而不是长篇的教导。",
-        "en": "Mark has no genealogy or birth story; it begins directly with \"the beginning of the gospel of Jesus Christ, the Son of God\" (1:1), then cites the prophets about a messenger preparing the Lord's way (1:2-3). The word \"immediately\" or \"at once\" recurs through the chapter (for example 1:10, 12, 18, 20, 21), giving the narrative a brisk, urgent feel. Mark focuses on Jesus' actions and authority rather than extended teaching."
+        "zh": "马可福音是四福音中最短的，多数学者认为它也是最早写成的，可能在主后 60 年代末或 70 年左右，马太和路加可能都参考了它。早期教会传统认为作者马可是彼得的同工，记录了彼得的讲道（彼得前书 5:13）。马可叙事紧凑，常用「立刻」一词（本章就出现多次），节奏很快，重点放在耶稣的行动和他走向十字架的道路上。",
+        "en": "Mark is the shortest Gospel and, in most scholars' view, the earliest, perhaps written in the late 60s or around AD 70; Matthew and Luke probably drew on it. Early church tradition says Mark was Peter's associate and recorded his preaching (1 Peter 5:13). Mark's narrative is brisk, often using 'immediately' (several times in this chapter), fast-paced, focusing on Jesus' actions and his road to the cross."
       },
       "relatedVerses": [
         1,
-        2,
-        3,
-        10,
         12,
-        18
+        21
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "耶稣受洗时天上的声音说了什么？",
-        "en": "What does the voice from heaven say at Jesus' baptism?"
+        "zh": "「天裂开了」与马太的「天开了」有什么不同？",
+        "en": "How does 'the heavens torn open' differ from Matthew's 'opened'?"
       },
       "answer": {
-        "zh": "耶稣从水里上来，看见天裂开，圣灵如鸽子降在他身上（1:10），有声音从天上来：「你是我的爱子，我喜悦你」（1:11）。这句话常被理解为与诗篇 2:7 和以赛亚书 42:1 的回响，将耶稣的身份与君王和受苦仆人联系起来。约翰曾说有一位更有能力的要来，他要用圣灵施洗（1:7-8）。耶稣受洗并不是因为他需要悔改，而是与要被拯救的人同在。",
-        "en": "Coming up out of the water, Jesus sees the heavens breaking open and the Spirit descending like a dove (1:10), and a voice comes from heaven: \"You are My beloved Son; in You I am well pleased\" (1:11). This is commonly understood as echoing Psalm 2:7 and Isaiah 42:1, linking Jesus' identity with the king and the suffering servant. John had said one more powerful would come, who would baptize with the Holy Spirit (1:7-8). Jesus is baptized not because he needs repentance but to stand with those he came to save."
+        "zh": "马可用的词是 schizo，意思是「撕裂」，比一般的「打开」更强烈。同一个词在马可福音结尾再次出现：耶稣断气时「殿里的幔子从上到下裂为两半」（15:38）。马可用这个词把耶稣事奉的开始和结束连在一起：在受洗时天被撕开，神的声音宣告他是爱子；在十字架上幔子被撕开，百夫长认出他是神的儿子。这也可能呼应以赛亚书 64:1「愿你裂天而降」。",
+        "en": "Mark's word is schizo, 'tear', stronger than ordinary 'open'. The same word recurs at the end: when Jesus dies 'the temple curtain was torn in two from top to bottom' (15:38). Mark links the start and end of Jesus' ministry: at the baptism heaven is torn and God declares him Son; at the cross the curtain is torn and the centurion recognises him as God's Son. It may also echo Isaiah 64:1, 'Oh that you would rend the heavens and come down.'"
       },
       "relatedVerses": [
-        7,
-        8,
-        9,
         10,
         11
       ],
       "tag": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "为什么耶稣不让污鬼说话？",
-        "en": "Why does Jesus silence the demons?"
+        "zh": "马可为什么把旷野受试探写得这么简短？",
+        "en": "Why does Mark tell the wilderness temptation so briefly?"
       },
       "answer": {
-        "zh": "在会堂里，被污鬼附着的人喊着：「我知道你是谁，乃是神的圣者」（1:24）。耶稣斥责它说：「不要作声，从这人身上出来」（1:25）。后来，他也不许鬼说话，因为鬼认识他（1:34）。这是马可福音的一个重要主题，通常称为「弥赛亚的隐秘」：耶稣不愿意他的身份以不适当的方式，或者在人们尚未明白十字架的道路之前被宣扬。",
-        "en": "In the synagogue the man with an unclean spirit cries out, \"I know who You are — the Holy One of God!\" (1:24), and Jesus rebukes it: \"Be silent! Come out of him!\" (1:25). Later he would not allow the demons to speak because they knew who he was (1:34). This is a major theme in Mark, often called the \"messianic secret\": Jesus does not want his identity proclaimed in the wrong way or before people understand the way of the cross."
+        "zh": "马太和路加详细记载了三个试探，马可只用两节：圣灵「催」他到旷野，受撒但试探四十天，与野兽同在，天使来伺候他。「催」字有强烈的推动意味。「与野兽同在」只有马可记载，可能表示旷野的危险，也可能暗示耶稣恢复了伊甸园中人与动物的和谐（参以赛亚书 11:6–9）。马可的重点是：耶稣一开始就与撒但对抗，后面的赶鬼正是这场冲突的延续。",
+        "en": "Matthew and Luke detail three temptations; Mark uses two verses: the Spirit 'drove' him into the wilderness, he was tempted by Satan forty days, was with the wild animals, and angels served him. 'Drove' is forceful. 'With the wild animals' is unique to Mark, perhaps signalling danger, perhaps hinting at restored Eden-like harmony (cf. Isaiah 11:6–9). Mark's point: from the start Jesus confronts Satan, and the exorcisms that follow continue that conflict."
       },
       "relatedVerses": [
-        23,
+        12,
+        13
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "污鬼为什么认得耶稣，耶稣为什么不许它说话？",
+        "en": "Why did the unclean spirit know Jesus, and why did Jesus silence it?"
+      },
+      "answer": {
+        "zh": "污鬼喊出「你是神的圣者」，在灵界中认出了耶稣的身份，而人还不明白。耶稣叫它不要作声，这是马可福音中常见的「弥赛亚秘密」主题：耶稣多次吩咐人不要宣扬他的身份。可能的原因包括：不愿让污鬼来为他作见证；避免人们把他看作政治弥赛亚；以及他的身份要在十字架上才能被真正明白。",
+        "en": "The spirit cries, 'You are the Holy One of God', recognising Jesus in the spiritual realm while people do not yet understand. Jesus silences it, part of Mark's recurring 'messianic secret': Jesus often tells people not to publicise his identity. Possible reasons: he refuses testimony from demons; he avoids being seen as a political messiah; and his identity can be truly understood only at the cross."
+      },
+      "relatedVerses": [
         24,
         25,
         34
       ],
       "tag": {
         "zh": "难读经文",
-        "en": "Hard Passage"
+        "en": "Difficult Passages"
       }
     },
     {
-      "id": "q4",
+      "id": "q5",
       "question": {
-        "zh": "耶稣为什么嘱咐痊愈的人不要告诉别人？",
-        "en": "Why does Jesus tell the healed man to tell no one?"
+        "zh": "长大麻风的人被嘱咐不要告诉人，为什么他还到处传扬？",
+        "en": "Why did the healed leper spread the news though told not to?"
       },
       "answer": {
-        "zh": "一个长大麻风的人跪求：「你若肯，必能叫我洁净了」（1:40）。耶稣动了慈心，伸手摸他，说「我肯，你洁净了吧」（1:41），大麻风就离开他了（1:42）。他随即严厉嘱咐这人不要告诉别人，只要去给祭司察看，献上摩西所吩咐的礼物（1:43-44）。但这人却到处传扬，结果耶稣不能再明明地进城，只能留在外面的旷野（1:45）。这既表现了人对耶稣医治的热切，也显示了耶稣的使命不只是医治神迹，而是传福音。",
-        "en": "A leper kneels and says, \"If You are willing, You can make me clean\" (1:40). Moved with compassion, Jesus touches him and says, \"I am willing. Be clean!\" (1:41), and the leprosy leaves him (1:42). He then sternly warns the man to tell no one but to show himself to the priest and offer what Moses prescribed (1:43-44). But the man proclaims it everywhere, so Jesus can no longer enter a town openly and stays in solitary places (1:45). This shows both people's eagerness for his healing and that his mission was more than miracles; it was to proclaim the gospel."
+        "zh": "耶稣「动了慈心」（有些抄本作「动了怒」，可能是对疾病和其造成的隔绝感到愤怒），伸手摸他，又严严地嘱咐他只去给祭司察看，献上摩西所吩咐的礼物，作为恢复群体身份的证据。但他出去就到处传扬，结果耶稣不能再公开进城，只能在旷野。这个人的喜乐可以理解，但也说明顺服与热情并不总是一致，有时热心反而带来了阻碍。",
+        "en": "Jesus was 'moved with compassion' (some manuscripts read 'moved with anger', perhaps at the disease and the isolation it caused), touched him and sternly told him only to show himself to the priest and offer what Moses commanded, as evidence of restored standing. But he spread the news everywhere, so Jesus could no longer enter towns openly and stayed in the wilderness. His joy is understandable, yet it shows that zeal and obedience don't always align, and enthusiasm can create obstacles."
       },
       "relatedVerses": [
-        40,
         41,
-        42,
-        43,
         44,
         45
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -114,15 +123,15 @@
     {
       "id": "h1",
       "verses": [
-        15
+        1
       ],
       "title": {
-        "zh": "日期满了，神的国近了",
-        "en": "The time is fulfilled"
+        "zh": "福音的起头",
+        "en": "The Beginning of the Gospel"
       },
       "note": {
-        "zh": "这是耶稣的第一句话，包含了宣告、召唤与回应：神的国临近，所以要悔改、相信。",
-        "en": "Jesus' first words contain announcement, call and response: the kingdom is near, so repent and believe."
+        "zh": "马可宣告耶稣是基督、神的儿子。",
+        "en": "Mark proclaims Jesus as Christ, Son of God."
       },
       "badge": {
         "zh": "核心教导",
@@ -132,16 +141,33 @@
     {
       "id": "h2",
       "verses": [
-        17,
-        18
+        15
       ],
       "title": {
-        "zh": "来跟从我",
-        "en": "Come, follow Me"
+        "zh": "日期满了",
+        "en": "The Time Is Fulfilled"
       },
       "note": {
-        "zh": "耶稣的呼召很简单，门徒的回应也很快：立刻舍下网，跟从了他。",
-        "en": "Jesus' call is simple and the response is quick: they immediately leave their nets and follow."
+        "zh": "神的国在耶稣身上临近。",
+        "en": "God's kingdom draws near in Jesus."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        35
+      ],
+      "title": {
+        "zh": "天未亮，到旷野去祷告",
+        "en": "Praying Before Dawn"
+      },
+      "note": {
+        "zh": "忙碌的事奉中，耶稣仍寻求与父独处。",
+        "en": "Amid busy ministry Jesus seeks time alone with the Father."
       },
       "badge": {
         "zh": "核心教导",
@@ -149,53 +175,68 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
-        35,
-        38
+        41
       ],
       "title": {
-        "zh": "清早去祷告，并为传道而来",
-        "en": "Early prayer, and coming to preach"
+        "zh": "伸手摸他",
+        "en": "He Touched Him"
       },
       "note": {
-        "zh": "在人们都来找他时，耶稣先去祷告，然后清楚地说：「我为此事来」，显出他对使命的清醒。",
-        "en": "When everyone is looking for him, Jesus first prays, then says clearly, \"that is why I have come,\" showing clarity about his mission."
+        "zh": "耶稣的慈心越过隔绝的界线。",
+        "en": "Jesus' compassion crosses the lines of isolation."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 2,
-      "word": "以赛亚书",
+      "word": "以赛亚书上记着",
       "note": {
-        "zh": "这里引用的话，第一部分接近玛拉基书 3:1 和出埃及记 23:20，第二部分来自以赛亚书 40:3，马可统称为以赛亚的话。",
-        "en": "The first part of this citation resembles Malachi 3:1 and Exodus 23:20, and the second comes from Isaiah 40:3; Mark attributes the whole to Isaiah."
+        "zh": "引文其实合并了玛拉基书 3:1 与以赛亚书 40:3。",
+        "en": "The quote actually combines Malachi 3:1 and Isaiah 40:3."
       }
     },
     {
-      "verse": 17,
-      "word": "得人如得鱼",
+      "verse": 13,
+      "word": "与野兽同在",
       "note": {
-        "zh": "「得人的渔夫」是借用渔夫的职业来比喻去召聚人归向神的工作。",
-        "en": "\"Fishers of men\" uses the fishermen's trade as an image of gathering people to God."
+        "zh": "只有马可记载的细节。",
+        "en": "A detail found only in Mark."
       }
     },
     {
-      "verse": 40,
-      "word": "大麻风",
+      "verse": 20,
+      "word": "雇工人",
       "note": {
-        "zh": "圣经中的「大麻风」泛指多种皮肤病，患者在礼仪上被视为不洁，必须与社会隔离。",
-        "en": "\"Leprosy\" in the Bible covers various skin diseases; sufferers were ritually unclean and isolated from society."
+        "zh": "显示西庇太家可能有一定的产业。",
+        "en": "Suggests Zebedee's family had some means."
+      }
+    },
+    {
+      "verse": 22,
+      "word": "不像文士",
+      "note": {
+        "zh": "文士引用传统，耶稣直接以自己的权柄教导。",
+        "en": "Scribes cited tradition; Jesus taught on his own authority."
+      }
+    },
+    {
+      "verse": 32,
+      "word": "天晚日落",
+      "note": {
+        "zh": "安息日在日落时结束，人们才可以抬病人来。",
+        "en": "The Sabbath ended at sunset, so people could then carry the sick."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "在人人都在找他的时候，耶稣先去清早祷告。繁忙之中，不妨也留一个静默的时刻，来确认自己为何而来。",
-    "en": "When everyone was looking for him, Jesus first prayed early in the morning. Amid busyness, leave a quiet moment to confirm why you have come."
+    "zh": "马可福音一开始就节奏紧凑，耶稣忙碌地教导、医治、赶鬼，但他仍在天未亮时到旷野祷告。今天无论多忙，可以留出一段安静的时间来到神面前。也可以想一想：耶稣伸手摸被隔绝的人，我身边有没有需要被接纳、被看见的人？",
+    "en": "Mark opens at a fast pace, Jesus busily teaching, healing and casting out demons, yet he still prays in a solitary place before dawn. However busy today is, set aside a quiet time before God. Consider too: Jesus touched the isolated; is there someone near you who needs to be welcomed and seen?"
   }
 }

@@ -2,108 +2,122 @@
   "bookId": "matthew",
   "chapter": 24,
   "generatedBy": {
-    "model": "GitHub Copilot",
-    "date": "2026-12-05",
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-08",
     "guidelines": "cf0b8ea125"
   },
   "title": {
-    "zh": "马太福音 第 24 章：橄榄山论末世",
-    "en": "Matthew 24: The Olivet Discourse"
+    "zh": "马太福音 第 24 章：橄榄山讲论：圣殿被毁与人子再来",
+    "en": "Matthew 24: The Olivet Discourse: The Temple's Fall and the Son of Man's Coming"
   },
   "subtitle": {
-    "zh": "耶稣预言圣殿被毁和人子降临，并呼召门徒警醒、忠心。",
-    "en": "Jesus foretells the temple's destruction and the coming of the Son of Man, and calls the disciples to watchfulness and faithfulness."
+    "zh": "天地要废去，我的话却不能废去",
+    "en": "Heaven and earth will pass away, but My words will never pass away"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣预言圣殿将被拆毁，没有一块石头留在石头上（1–2）。门徒在橄榄山上问何时发生、他降临有什么预兆。耶稣警告不要被迷惑：假基督、战争、饥荒、地震只是「产难的开始」，信徒要受逼迫，但忍耐到底的必然得救（3–14）。他提到「那行毁坏可憎的」，嘱咐到时要逃走；人子降临如闪电，要差遣天使招聚选民（15–31）。那日子没有人知道，只有父知道；他用挪亚的日子、窃贼和忠心的仆人呼召门徒警醒（32–51）。",
-    "en": "Jesus foretells the temple's destruction, not one stone left on another (1–2). On the Mount of Olives the disciples ask when, and what will signal his coming. He warns against deception: false Christs, wars, famines and earthquakes are only the beginning of birth pains; believers will be persecuted, but whoever endures to the end will be saved (3–14). He speaks of the abomination of desolation and urges flight; the Son of Man will come like lightning and gather his elect (15–31). No one knows the day but the Father; with Noah's days, the thief and the faithful servant, he calls them to watch (32–51)."
+    "zh": "耶稣说圣殿将被拆毁，没有一块石头留在石头上（1–2）。门徒在橄榄山上问这些事什么时候有、他降临和世界的末了有什么预兆（3）。耶稣提醒他们不要被迷惑，打仗、饥荒、地震只是灾难的起头，忍耐到底的必然得救（4–14）。看见「那行毁坏可憎的」站在圣地，在犹太的就应当逃到山上（15–28）。日头变黑，人子要驾着云降临，招聚选民（29–31）。从无花果树学比方，天地要废去，他的话却不能废去（32–35）。那日子没有人知道，要像挪亚的日子一样警醒预备，作忠心有见识的仆人（36–51）。",
+    "en": "Jesus says the temple will be torn down, not one stone left on another (1–2). On the Mount of Olives the disciples ask when this will happen and what will signal his coming and the end of the age (3). He warns them not to be deceived: false christs, wars, famines and earthquakes are only the beginning of birth pains; disciples will be hated, but whoever endures to the end will be saved, and the gospel will be preached to all nations (4–14). When they see 'the abomination of desolation' in the holy place, those in Judea should flee to the mountains (15–28). The sun will darken and the Son of Man will come on the clouds and gather his elect (29–31). Learn from the fig tree; heaven and earth will pass away, but his words will not (32–35). No one knows the day; be watchful as in Noah's days and be faithful, wise servants (36–51)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "这一章讲的是耶路撒冷被毁，还是世界末日？",
-        "en": "Is this chapter about the fall of Jerusalem or the end of the world?"
+        "zh": "这一章讲的是主后 70 年圣殿被毁，还是世界末日？",
+        "en": "Is this chapter about the temple's fall in AD 70 or the end of the world?"
       },
       "answer": {
-        "zh": "门徒的问题其实包含了几个方面：圣殿什么时候被毁（24:2-3），以及耶稣降临和世界末了的预兆（24:3）。耶稣的回答是如何分配到这两件事上，解经家有不同的看法。有人认为大部分预言已经在主后 70 年耶路撒冷被毁时应验，也有人认为主要指向将来的末世，还有人认为这些预言有双重的应验。这里应当谨慎，并且留意耶稣自己的重点：不要被迷惑、要警醒（24:4, 42）。",
-        "en": "The disciples' question has several parts: when the temple will be destroyed (24:2-3), and the sign of his coming and the end of the age (24:3). Interpreters differ on how Jesus' answer maps onto these. Some hold that most of it was fulfilled in the fall of Jerusalem in AD 70, others that it mainly points to the future end, and others that it has a double fulfillment. Caution is in order, and we should note Jesus' own emphasis: do not be deceived, and keep watch (24:4, 42)."
+        "zh": "门徒的问题包括两部分：圣殿何时被毁，以及耶稣降临和世界末了的预兆。学者的解读大致有几种：一些内容（如逃到山上、圣殿被毁）主要应验在主后 70 年罗马攻陷耶路撒冷；另一些（如人子驾云降临）指向将来；也有人认为整段几乎都在 70 年应验，或几乎都指向末日。许多解经者认为两者交织，圣殿被毁预示着最后的审判。",
+        "en": "The disciples ask two things: when the temple will fall, and what signals Jesus' coming and the end of the age. Interpretations vary: some parts (fleeing to the mountains, the temple's fall) were fulfilled mainly when Rome took Jerusalem in AD 70, while others (the Son of Man coming on the clouds) point to the future; some see almost all of it fulfilled in AD 70, others almost all as future. Many interpreters see the two interwoven, the temple's fall foreshadowing final judgment."
       },
       "relatedVerses": [
         2,
         3,
-        4,
-        34,
-        42
+        34
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Faith Question"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「行毁坏可憎的」是什么？",
-        "en": "What is \"the abomination of desolation\"?"
+        "zh": "「打仗、饥荒、地震」是否表示末日已经很近？",
+        "en": "Do wars, famines and earthquakes mean the end is near?"
       },
       "answer": {
-        "zh": "耶稣说，到时你们看见先知但以理所说的「那行毁坏可憎的」站在圣所，读的人要会意（24:15）。这个词出自但以理书 9:27、11:31、12:11，在旧约中与安提阿古四世在圣殿中亵渎的事件有关。耶稣在这里似乎是指向未来的某件事。一般解释有两种：主后 70 年罗马军队攻破耶路撒冷，或指向将来末世的敌基督事件，也有人认为两者兼有。经文本身用「读的人要会意」提示要谨慎理解。",
-        "en": "Jesus says that when you see \"the abomination of desolation\" spoken of by the prophet Daniel standing in the holy place, let the reader understand (24:15). The phrase comes from Daniel 9:27, 11:31 and 12:11, and in the Old Testament is associated with Antiochus IV's desecration of the temple. Jesus seems to point to a future event. Two general readings are common: the Roman army's capture of Jerusalem in AD 70, or a future end-time event involving an antichrist figure, and some hold both. The phrase \"let the reader understand\" itself calls for careful reading."
+        "zh": "耶稣说这些事「必须有」，但「末期还没有到」，「这都是灾难的起头」。在整个历史中，各种灾难一直存在，每一代都有人据此宣布末日近了。耶稣的重点不是让人计算日期，而是提醒门徒不要惊慌、不要被迷惑。历史上许多预测末日日期的人都错了，有的还造成了很大的伤害；面对灾难，门徒的回应应当是忍耐、坚守信仰，并帮助受苦的人。",
+        "en": "Jesus says these things 'must happen' but 'the end is not yet'; they are 'the beginning of birth pains'. Disasters have occurred throughout history, and every generation has had people announcing the end on that basis. Jesus' aim is not to have people calculate dates but to warn them not to panic or be deceived. Many who predicted dates in history were wrong, some causing great harm; facing disaster, disciples should endure, hold to faith and help those who suffer."
       },
       "relatedVerses": [
-        15,
-        16,
-        17,
-        18
+        6,
+        7,
+        8
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Hard Passage"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「这世代还没有过去，这些事都要成就」是什么意思？",
-        "en": "What does \"this generation will not pass away until all these things have happened\" mean?"
+        "zh": "「那行毁坏可憎的」是什么？",
+        "en": "What is 'the abomination of desolation'?"
       },
       "answer": {
-        "zh": "耶稣说，这世代还没有过去，这些事都要成就（24:34）。「这世代」有几种理解：一，指当时在世的那一代人，所指的事主要是主后 70 年的事件；二，指「这种族类」，即犹太民族或不信的世代；三，指看见这些预兆的那一代人，直到末了。不同的理解对应不同的整体解读，因此应保持谦逊。紧接着耶稣说天地要废去，他的话却不废去（24:35），并说那日子和时辰没有人知道，连天使和子也不知道，只有父知道（24:36）。",
-        "en": "Jesus says this generation will not pass away until all these things have happened (24:34). \"This generation\" has been taken in several ways: the generation then living, with the events mainly those of AD 70; \"this kind of people,\" such as the Jewish people or an unbelieving generation; or the generation that sees these signs, up to the end. Different readings go with different overall interpretations, so humility is called for. Jesus immediately adds that heaven and earth will pass away but his words never will (24:35), and that no one knows the day or hour, not even the angels or the Son, only the Father (24:36)."
+        "zh": "这个说法出自但以理书 9:27、11:31、12:11。主前 167 年，安提阿古四世在圣殿中设立宙斯的祭坛、献猪为祭，犹太人认为这就是那可憎之物。耶稣说它将再次出现，许多学者认为指主后 66–70 年间罗马军队或犹太奋锐党人亵渎圣殿；也有人认为它还有将来的应验。路加福音 21:20 的平行经文说「看见耶路撒冷被兵围困」，显示至少一层意思与罗马围城有关。",
+        "en": "The phrase comes from Daniel 9:27, 11:31 and 12:11. In 167 BC Antiochus IV set up an altar to Zeus in the temple and sacrificed swine, which Jews saw as the abomination. Jesus says it will appear again; many scholars think of the desecration of the temple by Roman forces or Jewish Zealots in AD 66–70, while others see a further future fulfilment. Luke 21:20's parallel says 'when you see Jerusalem surrounded by armies', showing at least one layer concerns the Roman siege."
       },
       "relatedVerses": [
-        34,
-        35,
-        36
+        15,
+        16,
+        21
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「一个被接去，一个撇下」是指被提吗？",
-        "en": "Does \"one will be taken and the other left\" refer to the rapture?"
+        "zh": "「那日子，那时辰，没有人知道……子也不知道」，耶稣不是神吗？",
+        "en": "'Not even the Son knows the day.' Isn't Jesus God?"
       },
       "answer": {
-        "zh": "耶稣说，两个人在田里，一个被接去，一个撇下；两个女人推磨，也是如此（24:40-41）。这与前面挪亚的日子相呼应：洪水来了，把他们全都冲去，只有挪亚一家得存（24:37-39）。有人认为「被接去」指信徒被提，也有人认为「被接去」类似洪水冲走的人，即受审判者。解经家看法不一。就上下文来说，耶稣的重点是：要警醒，因为不知道主来的日子（24:42）。",
-        "en": "Jesus says two men will be in the field, one taken and one left, and two women grinding at the mill, likewise (24:40-41). This follows the days of Noah, when the flood swept them all away and only Noah's household was spared (24:37-39). Some take \"taken\" as believers being raptured; others note the parallel with those \"swept away\" by the flood, meaning those taken in judgment. Interpreters differ. In context, Jesus' emphasis is to keep watch because you do not know the day your Lord will come (24:42)."
+        "zh": "这是神学上的难题。常见的理解是：耶稣成为人以后，自愿在某些方面受人的有限所限制（腓立比书 2:6–8），作为人的他不知道这个日子，并顺服父的安排。无论如何，这句话清楚地说明：任何人宣称知道耶稣再来的日期，都违背了耶稣自己的话。门徒的责任不是猜测时间，而是时时预备。",
+        "en": "This is a theological puzzle. A common understanding: in becoming human, Jesus voluntarily accepted human limits in certain respects (Philippians 2:6–8), and in his humanity did not know the day, submitting to the Father. In any case it shows clearly that anyone claiming to know the date of Jesus' return contradicts Jesus himself. Disciples are not to guess the time but to be ready always."
       },
       "relatedVerses": [
-        37,
-        38,
-        39,
-        40,
-        41,
-        42
+        36,
+        42,
+        44
       ],
       "tag": {
         "zh": "信仰疑问",
         "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「这世代还没有过去，这些事都要成就」，耶稣说错了吗？",
+        "en": "'This generation will not pass away.' Was Jesus mistaken?"
+      },
+      "answer": {
+        "zh": "如果「这些事」指圣殿被毁，那么在耶稣说话后大约四十年（主后 70 年）就应验了，正是那一代人。另一些学者认为「世代」指某一类人（如这种不信的世代），或指看见末后预兆开始的那一代。这节经文紧接在无花果树的比喻之后，可能主要指向圣殿被毁及相关的预兆，而 36 节以后才转向那无人知道的日子。",
+        "en": "If 'these things' means the temple's destruction, it was fulfilled about forty years later (AD 70), within that generation. Other scholars take 'generation' as a kind of people (this unbelieving generation) or the generation that sees the final signs begin. The verse follows the fig-tree parable and may refer mainly to the temple's fall and its signs, with verse 36 onward turning to the day no one knows."
+      },
+      "relatedVerses": [
+        32,
+        33,
+        34
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -115,15 +129,15 @@
       ],
       "title": {
         "zh": "你们要谨慎，免得有人迷惑你们",
-        "en": "See to it that no one deceives you"
+        "en": "Watch Out That No One Deceives You"
       },
       "note": {
-        "zh": "耶稣的第一个警告不是预测时间，而是防备被迷惑。",
-        "en": "Jesus' first warning is not about predicting dates but about being deceived."
+        "zh": "耶稣的第一个提醒是不要被迷惑。",
+        "en": "Jesus' first warning is not to be deceived."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
@@ -132,12 +146,30 @@
         13
       ],
       "title": {
-        "zh": "坚忍到底的必然得救",
-        "en": "The one who perseveres to the end will be saved"
+        "zh": "忍耐到底的必然得救",
+        "en": "Those Who Endure Will Be Saved"
       },
       "note": {
-        "zh": "在逼迫和爱心冷淡的环境中，耶稣呼召门徒的是持续的忠心。",
-        "en": "Amid persecution and love growing cold, Jesus calls his disciples to steady faithfulness."
+        "zh": "在困难中坚守信仰。",
+        "en": "Hold fast to faith in hardship."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        35
+      ],
+      "title": {
+        "zh": "我的话却不能废去",
+        "en": "My Words Will Not Pass Away"
+      },
+      "note": {
+        "zh": "耶稣的话比天地更长久。",
+        "en": "Jesus' words outlast heaven and earth."
       },
       "badge": {
         "zh": "核心教导",
@@ -145,17 +177,17 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
-        36
+        44
       ],
       "title": {
-        "zh": "那日子，没有人知道",
-        "en": "No one knows that day or hour"
+        "zh": "你们也要预备",
+        "en": "You Also Must Be Ready"
       },
       "note": {
-        "zh": "连天使和子也不知道，只有父知道。这提醒我们：对日期的猜测不是信仰的重点，预备与警醒才是。",
-        "en": "Not even the angels or the Son know; only the Father. Date-setting is not the point of faith; readiness and watchfulness are."
+        "zh": "不是计算日期，而是时时预备。",
+        "en": "Not calculating dates but being ready always."
       },
       "badge": {
         "zh": "关键转折",
@@ -165,24 +197,48 @@
   ],
   "verseNotes": [
     {
-      "verse": 8,
-      "word": "产难的开始",
+      "verse": 2,
+      "word": "石头",
       "note": {
-        "zh": "「产难」的比喻，表示苦难虽然剧烈，但并不是终点，而是通向新事物的过程。",
-        "en": "The \"birth pains\" image suggests suffering that is intense but not the end, rather a process leading to something new."
+        "zh": "希律扩建的圣殿有巨大石块，部分至今仍可见。",
+        "en": "Herod's temple had massive stones, some still visible today."
+      }
+    },
+    {
+      "verse": 3,
+      "word": "橄榄山",
+      "note": {
+        "zh": "耶路撒冷东边可俯瞰圣殿的山。",
+        "en": "The hill east of Jerusalem overlooking the temple."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "灾难的起头",
+      "note": {
+        "zh": "原文「产痛」，表示痛苦而有盼望。",
+        "en": "Literally 'birth pains': suffering that leads to new life."
       }
     },
     {
       "verse": 28,
-      "word": "尸首与鹰",
+      "word": "尸首、鹰",
       "note": {
-        "zh": "这个比喻的意思，解经家看法不一，一般认为表示人子降临将是显而易见、不容错过的。",
-        "en": "Interpreters differ on this image; it is commonly taken to mean that the Son of Man's coming will be unmistakable."
+        "zh": "可能是谚语，表示审判显而易见。",
+        "en": "Possibly a proverb: judgment will be unmistakable."
+      }
+    },
+    {
+      "verse": 37,
+      "word": "挪亚的日子",
+      "note": {
+        "zh": "人照常生活，没有预备。",
+        "en": "People living as usual, unprepared."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "与其纠结于末世的时间表，不如问：如果主今天回来，我是否正在做他所托付的事？",
-    "en": "Rather than fixating on an end-time timetable, ask: if the Lord returned today, would he find me doing what he entrusted to me?"
+    "zh": "耶稣讲论末后的事，不是为了让人恐慌或计算日期，而是为了让门徒不被迷惑、忍耐到底、时时预备。今天面对世界的灾难与动荡，可以把注意力放在忠心地做好今天该做的事，像那位按时分粮给家人的仆人，也去帮助正在受苦的人。",
+    "en": "Jesus speaks of the last things not to frighten us or have us calculate dates, but so disciples won't be deceived, will endure and stay ready. Facing the world's disasters and turmoil today, focus on doing today's work faithfully, like the servant who gave the household food on time, and help those who are suffering."
   }
 }
