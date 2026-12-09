@@ -2,67 +2,104 @@
   "bookId": "luke",
   "chapter": 19,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "路加福音 第 19 章：撒该、银子的比喻与进耶路撒冷",
+    "zh": "路加福音 第 19 章：撒该、十锭银子与进入耶路撒冷",
     "en": "Luke 19: Zacchaeus, the Ten Minas and the Entry into Jerusalem"
   },
   "subtitle": {
     "zh": "人子来，为要寻找、拯救失丧的人",
     "en": "For the Son of Man came to seek and to save the lost"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣来到耶利哥，那里有个矮个子的税吏长撒该，因为好奇爬上树去看他。耶稣却叫他下来，说今天要住在他家里，撒该欢喜接待，并当场决定把一半财产给穷人，讹诈过谁就还四倍。耶稣宣告救恩到了这一家，又说人子来是为了寻找、拯救失丧的人。随后，因为人们以为神的国就要显现，耶稣讲了十锭银子的比喻：贵胄远行得国，仆人们要做生意，回来时按忠心与否受赏或受责。接着耶稣骑着驴驹进入耶路撒冷，门徒欢呼，法利赛人要他制止，他在城前为耶路撒冷哀哭，又进殿赶出做买卖的人。",
-    "en": "In Jericho a short tax-collecting chief named Zacchaeus climbs a tree out of curiosity to see Jesus. Jesus calls him down and announces he will stay at his house; Zacchaeus welcomes him gladly and resolves on the spot to give half his wealth to the poor and repay fourfold anyone he has cheated. Jesus declares that salvation has come to the house, for the Son of Man came to seek and save the lost. Because people expected the kingdom to appear at once, he then tells the parable of the ten minas: a nobleman goes away to receive a kingdom, his servants are to trade, and on his return they are rewarded or rebuked. Jesus then rides a colt into Jerusalem to the disciples' praise, answers the Pharisees' objection, weeps over the city, and enters the temple to drive out the traders."
+    "zh": "在耶利哥，税吏长撒该因身量矮小，爬上桑树要看耶稣，耶稣叫他下来，要住在他家，众人议论，撒该却决定把一半家业分给穷人，讹诈过谁就还他四倍；耶稣说今天救恩到了这家（1–10）。他讲交银给十个仆人的比喻，忠心的得赏，把银子包在手巾里的被夺去（11–27）。耶稣骑着驴驹进耶路撒冷，门徒欢呼赞美，有法利赛人要他责备门徒，他说若是他们闭口，石头也要呼叫（28–40）。他看见城就为它哀哭（41–44），又进殿赶出做买卖的人，天天在殿里教训人（45–48）。",
+    "en": "In Jericho the chief tax collector Zacchaeus, being short, climbs a sycamore to see Jesus; Jesus calls him down and stays at his house, the crowd grumbles, and Zacchaeus pledges half his goods to the poor and fourfold repayment to any he cheated; Jesus says salvation has come to this house (1–10). In a parable about ten servants given money, the faithful are rewarded and the one who hid his mina loses it (11–27). Jesus rides a colt into Jerusalem as the disciples praise God; told to rebuke them, he says the stones would cry out (28–40). Seeing the city he weeps over it (41–44), then enters the temple, drives out the sellers and teaches there daily (45–48)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "撒该是先悔改才蒙拯救，还是先蒙拯救才悔改？",
-        "en": "Did Zacchaeus repent first and then receive salvation, or the other way round?"
+        "zh": "撒该为什么被众人厌恶？耶稣为什么主动到他家？",
+        "en": "Why was Zacchaeus despised, and why did Jesus invite himself to his house?"
       },
       "answer": {
-        "zh": "路加把顺序写得很清楚：耶稣先开口，「撒该，快下来！今天我必住在你家里」（19:5）。撒该还没有做任何事，就已经被点了名、被接纳了，众人却议论他竟到「罪人」家里去（19:7）。接着才是撒该的回应：一半给穷人，讹诈的还四倍（19:8）。按照律法，故意偷窃的赔偿多是双倍到五倍不等（出埃及记 22:1），自愿加倍补偿远远超出要求。耶稣随后宣告「今天救恩到了这家」（19:9）。他的悔改是恩典带来的结果，不是换取恩典的条件。",
-        "en": "Luke makes the order plain: Jesus speaks first, \"Zacchaeus, hurry and come down, for today I must stay at your house\" (19:5). Zacchaeus has done nothing yet, and he is already named and welcomed, while the crowd mutters that Jesus has gone to be the guest of a \"sinner\" (19:7). Only then does Zacchaeus respond: half to the poor, and fourfold to anyone he cheated (19:8). The Law set restitution for deliberate theft at amounts ranging from double to fivefold (Exodus 22:1), so his voluntary fourfold is generous. Jesus then declares, \"Today salvation has come to this house\" (19:9). His repentance is the fruit of grace, not the price of it."
+        "zh": "撒该是税吏长，又是财主。当时的税吏替罗马人收税，常常多收以中饱私囊，被看作出卖同胞、与外邦人勾结的罪人。耶稣在众人面前叫出他的名字，说「今天我必住在你家里」，在当时主动到一个人家里作客，就是公开接纳他，所以众人议论说「他竟到罪人家里去住宿」。耶稣没有先要求撒该改变，而是先接纳他；撒该被这份接纳改变，主动提出赔偿和施舍。",
+        "en": "Zacchaeus was a chief tax collector and rich. Tax collectors gathered taxes for Rome and often overcharged to enrich themselves, seen as sinners who betrayed their people and colluded with Gentiles. Jesus called him by name before everyone and said 'today I must stay at your house'; to be someone's guest was to accept them publicly, so the crowd muttered 'he has gone to be the guest of a sinner'. Jesus did not demand change first but accepted him first; transformed by that acceptance, Zacchaeus offered restitution and charity himself."
       },
       "relatedVerses": [
         2,
+        3,
         5,
         6,
-        7,
-        8,
-        9,
-        10
+        7
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "十锭银子的比喻最后为什么这么严厉？「杀了」是什么意思？",
-        "en": "Why is the parable of the ten minas so severe in the end? What about \"slay them before me\"?"
+        "zh": "撒该说要还四倍，这有什么背景？",
+        "en": "What lies behind Zacchaeus's fourfold repayment?"
       },
       "answer": {
-        "zh": "耶稣讲这个比喻的背景是：他快到耶路撒冷，人们以为神的国马上要显现（19:11）。比喻说明，王要先「往远方去」得国，然后才回来，这中间是门徒做忠心工作的时候。当时的听众可能会想起希律大王的儿子亚基老，他曾经前往罗马争取王位，国人也派人去反对他。第三个仆人把银子包在手巾里，为的是保险，却错误地理解了主人，以为他是严厉的（19:20-21）。第 27 节的话很沉重，指的是公然拒绝这位王的人要面对审判。这个比喻与马太福音 25:14-30 中托银子的比喻相似，但细节并不相同，是不同场合的教导。",
-        "en": "The setting is that Jesus is nearing Jerusalem and people think the kingdom is about to appear (19:11). The parable says the king must first go to a far country to receive his kingdom and then return, and in between is the time for faithful work. Hearers may have recalled how Herod the Great's son Archelaus traveled to Rome to seek his throne while a delegation opposed him. The third servant wraps his coin in a cloth to play safe, but he misjudges his master as harsh (19:20-21). Verse 27 is grim; it refers to judgment on those who openly reject the king. The story resembles Matthew 25:14-30 but differs in detail, and they are probably separate teachings."
+        "zh": "律法规定，以欺诈取人财物的，要归还原数再加五分之一（利 6:5，民 5:7）；偷羊的要赔四只（出 22:1）。撒该主动承担了律法中最重的赔偿标准，又把一半家业分给穷人，远超过律法的要求。这不是为了换取救恩，因为耶稣早已接纳了他；而是真正的悔改带来的具体行动，修复他对别人造成的伤害。耶稣说他「也是亚伯拉罕的子孙」，把这个被群体排斥的人重新接回神的家。",
+        "en": "The law required one who defrauded another to repay in full plus a fifth (Lev 6:5; Num 5:7); a stolen sheep required fourfold repayment (Ex 22:1). Zacchaeus took on the law's heaviest standard of restitution and gave half his goods to the poor besides, far beyond the law's demand. This was not to buy salvation, for Jesus had already accepted him; it was the concrete fruit of real repentance, repairing the harm he had done. Jesus calls him 'a son of Abraham', restoring this outcast to God's family."
       },
       "relatedVerses": [
-        11,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "十锭银子比喻的结尾「把他们拉来杀了」怎么理解？",
+        "en": "How should we read the ending, 'bring them here and slay them'?"
+      },
+      "answer": {
+        "zh": "这个比喻有两条线：一个贵胄往远方去受封为王，本国的人恨他，打发使者说不要他作王。这很像主前 4 年希律的儿子亚基老往罗马求封王位、犹太人派代表反对的历史事件，听众会熟悉。27 节是比喻中这位王的话，描写当时君王对付叛乱者的残酷手段，用来表达拒绝真王的严重后果。这不是叫跟随耶稣的人用暴力对付反对者，耶稣自己在 9:54–55 就责备了要降火烧人的门徒。",
+        "en": "The parable has two strands: a nobleman goes to a distant country to receive kingship, and his citizens hate him and send a delegation saying they do not want him as king. This closely resembles Archelaus, Herod's son, going to Rome in 4 BC to seek his throne while a Jewish delegation opposed him, something hearers would know. Verse 27 is the king's speech in the story, depicting how rulers then dealt with rebels, to convey the gravity of rejecting the true king. It is no warrant for Jesus' followers to use violence against opponents; Jesus himself rebuked disciples who wanted to call down fire (9:54–55)."
+      },
+      "relatedVerses": [
         12,
-        13,
         14,
         15,
+        27
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "把银子包在手巾里的仆人错在哪里？",
+        "en": "What was wrong with the servant who hid his mina in a cloth?"
+      },
+      "answer": {
+        "zh": "一锭银子（mina）约等于一百天的工钱，主人叫仆人「去做生意，直等我回来」。前两个仆人各赚了十锭和五锭，被派管理城邑。第三个仆人说他怕主人是严厉的人，就把银子包在手巾里存着，什么也没做。主人的回答是：既然你这样想，至少可以把银子交给银行收利息。他的问题不在于赚得少，而在于出于惧怕、对主人的误解而不肯行动。这比喻提醒门徒在等候主回来的时候，要忠心地使用所托付的。",
+        "en": "A mina was about a hundred days' wages, and the master told his servants, 'Do business until I return.' The first two gained ten and five minas and were put over cities. The third said he feared his master as a hard man, so he kept the mina wrapped in a cloth and did nothing. The master replies: then you could at least have put it in the bank to earn interest. His fault was not earning little but refusing to act out of fear and a misjudgment of his master. The parable urges disciples, while awaiting the Lord's return, to use faithfully what has been entrusted to them."
+      },
+      "relatedVerses": [
+        13,
+        16,
+        18,
         20,
         21,
-        27
+        23
       ],
       "tag": {
         "zh": "经文理解",
@@ -70,70 +107,25 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q5",
       "question": {
-        "zh": "耶稣骑驴驹进城有什么特别意义？为什么「石头也要呼叫」？",
-        "en": "What is the significance of Jesus riding a colt into the city, and of the stones crying out?"
+        "zh": "耶稣为什么在进城时为耶路撒冷哀哭？",
+        "en": "Why did Jesus weep over Jerusalem as he entered?"
       },
       "answer": {
-        "zh": "骑驴进城是一个有意安排的举动。撒迦利亚书 9:9 预言，锡安的王会骑着驴驹，谦和地来到。驴驹是「从来没有人骑过的」（19:30），也暗示它被用于神圣的用途。门徒大声赞美：「奉主名来的王是应当称颂的！」（19:38）这是引用诗篇 118:26，并加上了「王」字。法利赛人要他制止，他说若是门徒闭口不说，石头也要呼叫（19:40）。这表示：这位王的到来，是整个受造界都不能沉默的事件。与罗马将军骑战马进城不同，这位王带来的是和平。",
-        "en": "The colt is a deliberate act. Zechariah 9:9 foretold that Zion's king would come humbly, riding a colt. The colt had never been ridden (19:30), a mark of being set apart for sacred use. The disciples praise God: \"Blessed is the King who comes in the name of the Lord!\" (19:38), quoting Psalm 118:26 and adding \"King.\" When the Pharisees want them silenced, Jesus says that if they keep quiet the stones would cry out (19:40): the arrival of this king is something creation itself cannot stay silent about. Unlike a Roman general on a warhorse, this king comes bringing peace."
+        "zh": "门徒正在欢呼「奉主名来的王是应当称颂的」，耶稣看见城却哀哭，因为他知道这城「不知道关系你平安的事」。他预言仇敌要筑垒围困，连一块石头也不留在石头上，这在主后 70 年罗马军队攻陷耶路撒冷、毁灭圣殿时应验了。耶稣是为这城流泪，不是幸灾乐祸。这段话不能用来说犹太人受苦是应得的；历史上这样的解读带来了严重的伤害。它让我们看见耶稣对拒绝他的人仍有深切的爱。",
+        "en": "As the disciples shout 'Blessed is the King who comes in the name of the Lord', Jesus sees the city and weeps, because it 'did not recognise the things that make for peace'. He foretells enemies building siege walls and leaving not one stone on another, fulfilled when Roman armies took Jerusalem and destroyed the temple in AD 70. Jesus weeps for the city; he does not gloat. This passage must not be used to say Jewish suffering was deserved; such readings have done grave harm in history. It shows Jesus' deep love even for those who reject him."
       },
       "relatedVerses": [
-        28,
-        30,
-        35,
-        36,
-        37,
         38,
-        39,
-        40
-      ],
-      "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "耶稣为什么在欢呼的人群中为耶路撒冷哭泣？",
-        "en": "Why does Jesus weep over Jerusalem in the middle of the celebration?"
-      },
-      "answer": {
-        "zh": "在众人欢呼的时候，耶稣看见的是这座城不认识「关系你平安的事」（19:42）。他知道多数人并不明白他是怎样的王，也预见这座城将因拒绝他而面临灾难：敌人将筑起土垒围困，连一块石头也不留（19:43-44）。许多学者认为，这个预言在公元 70 年罗马军队摧毁耶路撒冷时应验了。这里的重点不是幸灾乐祸，而是哀哭：他爱这座城。这与 13:34 的「母鸡聚集小鸡」是同一种心情。我们读到的是一位含泪的王，不是冷眼的审判者。",
-        "en": "Amid the cheering, Jesus sees a city that does not know \"the things that make for peace\" (19:42). He knows most do not understand what kind of king he is and foresees disaster from rejecting him: enemies will build ramparts, encircle the city and leave not one stone upon another (19:43-44). Many scholars see this fulfilled when Roman armies destroyed Jerusalem in AD 70. The point is not gloating but weeping, because he loves the city, the same heart as the hen gathering her chicks in 13:34. We meet a king in tears, not a detached judge."
-      },
-      "relatedVerses": [
         41,
         42,
         43,
         44
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
-      }
-    },
-    {
-      "id": "q5",
-      "question": {
-        "zh": "耶稣为什么在圣殿里赶出做买卖的人？",
-        "en": "Why did Jesus drive the traders out of the temple?"
-      },
-      "answer": {
-        "zh": "耶稣引用了两处旧约：「我的殿必作祷告的殿」来自以赛亚书 56:7，原话还说这殿要作「万国祷告的殿」；「贼窝」来自耶利米书 7:11，那里先知责备人一面行恶，一面以为站在殿里就平安。圣殿的外院原是外邦人敬拜的地方，被买卖占满，他们就没有地方祷告了。因此他的行动既是洁净圣殿，也是在宣告：神的殿是为人亲近神而设的，不是用来赚钱或给人安全感。这件事也使祭司长等人更想要除掉他（19:47）。",
-        "en": "Jesus draws on two Old Testament texts. \"My house will be a house of prayer\" is from Isaiah 56:7, which continues \"for all nations\"; \"a den of robbers\" is from Jeremiah 7:11, where the prophet rebukes people who commit evil and then feel safe simply because they stand in the temple. The outer court was where Gentiles could worship, and trading filled it so they had nowhere to pray. His act is therefore a cleansing and a declaration: God's house exists for drawing near to him, not for profit or false security. It also made the chief priests more determined to destroy him (19:47)."
-      },
-      "relatedVerses": [
-        45,
-        46,
-        47,
-        48
-      ],
-      "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -141,33 +133,15 @@
     {
       "id": "h1",
       "verses": [
-        10
+        5
       ],
       "title": {
-        "zh": "寻找、拯救失丧的人",
-        "en": "To seek and save the lost"
+        "zh": "今天我必住在你家里",
+        "en": "Today I Must Stay at Your House"
       },
       "note": {
-        "zh": "这一节是路加福音的主题句。撒该是爬树的人，其实是被找的人。耶稣来不是等人洁净了再接待，而是走到他们的家里去。",
-        "en": "This verse is the theme of Luke's Gospel. Zacchaeus climbed the tree, yet he was the one being sought. Jesus does not wait for people to be tidy; he goes to their houses."
-      },
-      "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        8
-      ],
-      "title": {
-        "zh": "撒该的回应",
-        "en": "Zacchaeus' response"
-      },
-      "note": {
-        "zh": "他没有说「我以后会改」，而是当场把钱用在了具体的人身上：一半给穷人，还给被讹诈的人四倍。恩典真正进来时，总会改变人对钱的看法。",
-        "en": "He does not say \"I'll do better,\" but puts his money to work for real people on the spot: half to the poor and fourfold to those he cheated. When grace truly enters, it changes how a person holds money."
+        "zh": "耶稣先接纳，生命随之改变。",
+        "en": "Jesus accepts first, and life is changed."
       },
       "badge": {
         "zh": "关键转折",
@@ -175,22 +149,57 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h2",
       "verses": [
-        41,
-        42
+        10
       ],
       "title": {
-        "zh": "为这城哀哭",
-        "en": "He wept over the city"
+        "zh": "寻找、拯救失丧的人",
+        "en": "To Seek and to Save the Lost"
       },
       "note": {
-        "zh": "人群在欢呼，耶稣在哭泣。他知道欢呼会很快变成反对，也知道这座城拒绝的代价。这一幕让我们看见，神对那些拒绝他的人，心里是什么感受。",
-        "en": "The crowd is shouting and Jesus is weeping. He knows cheers will soon turn to opposition, and he knows the cost of the city's refusal. The scene shows how God feels about those who reject him."
+        "zh": "耶稣使命的总结。",
+        "en": "A summary of Jesus' mission."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        40
+      ],
+      "title": {
+        "zh": "石头必要呼叫起来",
+        "en": "The Stones Would Cry Out"
+      },
+      "note": {
+        "zh": "受造之物也要承认这位王。",
+        "en": "Creation itself would acclaim this king."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        41
+      ],
+      "title": {
+        "zh": "为它哀哭",
+        "en": "He Wept over It"
+      },
+      "note": {
+        "zh": "耶稣为拒绝他的城流泪。",
+        "en": "Jesus weeps for the city that rejects him."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     }
   ],
@@ -199,45 +208,45 @@
       "verse": 2,
       "word": "税吏长",
       "note": {
-        "zh": "撒该是管理税务的负责人，手下可能有其他税吏。耶利哥位于商路上，税收可观，所以他是个财主。",
-        "en": "Zacchaeus oversaw tax collection and probably had other collectors under him. Jericho lay on a trade route with considerable revenue, which explains his wealth."
+        "zh": "负责一个地区的收税，手下有其他税吏。",
+        "en": "Over a district's tax collection, with collectors under him."
       }
     },
     {
       "verse": 4,
       "word": "桑树",
       "note": {
-        "zh": "指一种枝干低矮、容易攀爬的无花果桑树。成年人爬树在当时并不体面，可见他有多么想见耶稣。",
-        "en": "A sycamore-fig with low spreading branches, easy to climb. Adults climbing trees was undignified, which shows how much he wanted to see Jesus."
+        "zh": "原文为桑叶无花果树，枝干低矮，容易攀爬。",
+        "en": "The sycomore fig, with low branches easy to climb."
       }
     },
     {
       "verse": 13,
-      "word": "锭",
+      "word": "十锭银子",
       "note": {
-        "zh": "原文是弥拿（mina），是一种货币单位，大约相当于工人几个月的工资。十个仆人各得一锭。",
-        "en": "The Greek is mina, a unit of money worth roughly several months' wages for a laborer. Ten servants receive one each."
+        "zh": "一锭 mina 约一百天工钱。",
+        "en": "A mina was about a hundred days' wages."
       }
     },
     {
-      "verse": 30,
-      "word": "驴驹",
+      "verse": 37,
+      "word": "橄榄山",
       "note": {
-        "zh": "撒迦利亚书 9:9 预言王将骑驴驹而来，表示谦和，而非骑战马。",
-        "en": "Zechariah 9:9 foretold the king riding a colt, a sign of humility rather than a warhorse."
+        "zh": "耶路撒冷东面的山，下山便到城。",
+        "en": "The hill east of Jerusalem; descending it led to the city."
       }
     },
     {
-      "verse": 46,
-      "word": "贼窝",
+      "verse": 45,
+      "word": "做买卖的人",
       "note": {
-        "zh": "典出耶利米书 7:11。强盗躲在洞穴里是为了藏身，耶稣以此指出：人把圣殿当作犯罪后的庇护所。",
-        "en": "From Jeremiah 7:11. Robbers hide in dens for safety, and Jesus' point is that people were treating the temple as a refuge after wrongdoing."
+        "zh": "在圣殿外院卖献祭用的牲畜和兑换银钱。",
+        "en": "Selling sacrificial animals and changing money in the outer court."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "撒该的故事提醒我们：恩典常常先于改变。也许你身边有一位被大家贴了标签的人，不妨在这个星期主动做一件小事，一顿饭、一句问候，让他知道自己被看见。同时问问自己，如果耶稣今天说要住在我家里，我愿意让他看到什么？",
-    "en": "Zacchaeus shows that grace usually comes before change. There may be someone near you whom everyone has labeled; this week do one small thing, a meal or a greeting, to show they have been seen. And ask yourself: if Jesus said today that he would stay at my house, what would I be willing to let him see?"
+    "zh": "撒该爬上树只想看看耶稣，耶稣却叫出他的名字，要到他家去。今天可以相信耶稣也在寻找你、愿意到你那里去；也可以想一想，有没有我伤害过的人，需要我像撒该一样具体地去修补？",
+    "en": "Zacchaeus climbed a tree only to glimpse Jesus, but Jesus called his name and came to his house. Trust today that Jesus is seeking you and wants to come to you; and ask whether there is someone you have harmed whom, like Zacchaeus, you need to make things right with in a concrete way."
   }
 }

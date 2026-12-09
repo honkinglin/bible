@@ -2,54 +2,52 @@
   "bookId": "luke",
   "chapter": 17,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "路加福音 第 17 章：饶恕、感恩与神国的降临",
-    "en": "Luke 17: Forgiveness, Gratitude and the Coming of the Kingdom"
+    "zh": "路加福音 第 17 章：饶恕、信心、感恩与神国的来到",
+    "en": "Luke 17: Forgiveness, Faith, Gratitude and the Coming Kingdom"
   },
   "subtitle": {
-    "zh": "内中有一个见自己已经好了，就回来大声归荣耀与神",
-    "en": "When one of them saw that he was healed, he came back, praising God in a loud voice"
+    "zh": "除了这外族人，再没有别人回来归荣耀与神吗",
+    "en": "Was no one found except this foreigner to return and give glory to God"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣先对门徒讲了几条生活中的教训：不可绊倒别人，弟兄得罪你、回转了，就要饶恕，哪怕一天七次。门徒请求「加增我们的信心」，耶稣说信心不在多少，有如芥菜种就能成事，又用仆人的比喻提醒他们：尽了本分，仍不过是蒙恩的仆人。接着在去耶路撒冷的路上，十个长大麻风的人求他怜悯，被治好后只有一个撒马利亚人回来感谢。法利赛人问神的国何时来到，耶稣说神的国不是眼睛能看见的。后半章，他向门徒描述人子显现的日子，以挪亚和罗得的日子作比：人们照常吃喝买卖，审判却忽然来到，所以要警醒。",
-    "en": "Jesus begins with a few lessons for daily life: do not cause others to stumble, and if a brother sins and repents, forgive him, even seven times in a day. When the apostles ask, \"Increase our faith,\" he says faith the size of a mustard seed can do great things, and a servant parable reminds them that even after doing all they were told, they are still servants living by grace. On the road to Jerusalem ten lepers cry out for mercy; all are cleansed, but only one, a Samaritan, comes back to give thanks. Asked by the Pharisees when the kingdom of God will come, Jesus says it does not come with observable signs. In the second half he describes the day the Son of Man is revealed, comparing it to the days of Noah and Lot, when people went on eating and buying and building until judgment suddenly fell, and so calls for readiness."
+    "zh": "耶稣警告不可绊倒小子，又教导弟兄若悔改就要饶恕他，一天七次也要饶恕（1–4）。使徒求加增信心，耶稣说信心像芥菜种也能叫桑树拔起，又讲仆人做完分内事只说「我们是无用的仆人」（5–10）。在往耶路撒冷的路上，耶稣洁净十个长大麻风的，只有一个撒马利亚人回来感谢他（11–19）。法利赛人问神的国几时来到，耶稣说神的国就在你们中间（20–21），又对门徒讲人子的日子要像挪亚和罗得的日子，突然临到（22–37）。",
+    "en": "Jesus warns against causing little ones to stumble and teaches forgiving a brother who repents, even seven times a day (1–4). The apostles ask for more faith; faith like a mustard seed could uproot a mulberry tree, and servants who have done their duty say 'we are unworthy servants' (5–10). On the way to Jerusalem he cleanses ten men with leprosy, and only one, a Samaritan, returns to thank him (11–19). Asked when the kingdom will come, he says it is in your midst (20–21), and tells the disciples the day of the Son of Man will come suddenly, as in the days of Noah and Lot (22–37)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「一天七次」都要饶恕，门徒为什么反而求「加增信心」？",
-        "en": "Jesus says to forgive even seven times a day, and the apostles reply, \"Increase our faith.\" Why?"
+        "zh": "一天七次得罪我、七次悔改，我都要饶恕，是不是要我一直忍受伤害？",
+        "en": "Must I forgive seven times a day, enduring harm again and again?"
       },
       "answer": {
-        "zh": "这个反应很诚实：饶恕一次已经不容易，一天七次，似乎需要超出人能力的东西。耶稣没有给他们一个数量，而是说：信心像芥菜种那么小，就能叫桑树拔起根来栽在海里（17:6）。意思是，关键不在信心有多大，而在信靠的那位有多大。这里的「七次」也并非计算次数，而是说饶恕不设上限，与马太福音 18:21-22 的「七十个七次」相通。饶恕也有顺序：先劝诫，对方懊悔，就饶恕（17:3），既不纵容罪，也不抱住怨恨不放。",
-        "en": "It is an honest reaction: forgiving once is hard enough, and seven times a day seems to need more than human strength. Jesus gives no quantity; he says that faith as small as a mustard seed can uproot a mulberry tree and plant it in the sea (17:6). The point is not how big the faith is but how great the One it rests on. The \"seven times\" is not a count but a way of saying forgiveness has no cap, as in Matthew 18:21-22. There is also an order here: rebuke first, and if he repents, forgive (17:3), neither excusing sin nor clinging to resentment."
+        "zh": "耶稣的教导有两步：「若是他得罪你，就劝戒他；他若懊悔，就饶恕他」。劝戒是先把错误说出来，不是假装没事；饶恕是放下报复和怨恨。七次表示饶恕没有上限，要人有宽大的心。但饶恕不等于继续让人伤害自己，也不等于免除对方应负的责任。面对持续的虐待或暴力，寻求安全、设立界限、报警或寻求法律保护都是正当的。饶恕可以是一个过程，也可以在保持距离的情况下进行。",
+        "en": "Jesus' teaching has two steps: 'If your brother sins, rebuke him; and if he repents, forgive him.' Rebuke names the wrong rather than pretending all is well; forgiveness lets go of revenge and resentment. Seven times means forgiveness has no ceiling and calls for a large heart. But forgiving does not mean letting someone keep harming you, nor does it cancel their accountability. Facing ongoing abuse or violence, seeking safety, setting boundaries, calling the police or seeking legal protection are all right. Forgiveness can be a process and can happen while keeping distance."
       },
       "relatedVerses": [
         3,
-        4,
-        5,
-        6
+        4
       ],
       "tag": {
-        "zh": "生命应用",
-        "en": "Life Application"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "仆人做完了事，还说自己是「无用的仆人」，这是不是太苛刻？",
-        "en": "Servants who have done everything are told to say they are \"unworthy servants.\" Isn't that harsh?"
+        "zh": "「我们是无用的仆人」是不是贬低人的价值？",
+        "en": "Does 'we are unworthy servants' belittle human worth?"
       },
       "answer": {
-        "zh": "这个比喻放在谈信心之后，是为了纠正一种想法：我做得够多了，神就欠我。当时耕田放羊的仆人回来还要预备晚饭，主人不会因此特别感谢，因为那本是他的本分（17:7-10）。耶稣并不是贬低人，「无用」的意思更接近「没有可以向主人邀功的」。我们为神做的一切，来自他已经赐给我们的生命、能力和机会。这样看，这句话反而是一种自由：既不需要靠表现去争取，也不必因为别人没看见而委屈。事奉不为赚取恩典，而是出于已经领受的恩典。",
-        "en": "The parable follows the talk of faith to correct a thought: I have done enough, so God owes me. A servant who comes in from the field still prepares supper, and the master does not make a fuss of thanks because it was the servant's duty (17:7-10). Jesus is not belittling people; \"unworthy\" is closer to \"having no claim on the master.\" Whatever we do for God comes from the life, strength and opportunity he has already given. That is a kind of freedom: we need not earn anything by performance or feel hurt when no one notices. We serve not to earn grace but from grace already received."
+        "zh": "「无用」原文 achreios，意思是「不配得什么」「没有额外功劳」，不是说毫无价值。比喻的背景是当时的主仆关系：仆人做完分内的事，不会期待主人反过来伺候他。耶稣要门徒明白，服事神不是在累积功劳，好向神索取回报；我们所做的本是应分的。这与 12:37 主人伺候仆人的图像并不矛盾：神的恩待是出于他的慷慨，而不是我们挣得的。这样的态度使人不骄傲，也不必为了被认可而焦虑。",
+        "en": "'Unworthy', Greek achreios, means 'deserving nothing extra', 'earning no special merit', not worthless. The parable reflects master-servant relations then: a servant who finished his duties did not expect the master to serve him. Jesus wants disciples to see that serving God is not banking merit to claim rewards; we do only what we ought. This does not contradict the master serving his servants in 12:37: God's kindness comes from his generosity, not our earning. Such an attitude frees us from pride and from anxiety to be recognised."
       },
       "relatedVerses": [
         7,
@@ -58,23 +56,22 @@
         10
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "另外九个人没有回来，他们做错了什么？",
-        "en": "What did the other nine do wrong by not coming back?"
+        "zh": "为什么十个人得洁净，只有一个回来？",
+        "en": "Why did only one of the ten return?"
       },
       "answer": {
-        "zh": "耶稣让他们「去把身体给祭司察看」，他们在去的路上就洁净了（17:14）。按照利未记 13-14 章，祭司负责宣告痊愈，所以九个人可能是在照着吩咐去做。但耶稣仍然问：「那九个在哪里呢？」（17:17）他关心的是，得了恩典之后，人的心转向了哪里。回来的那位是撒马利亚人，在当时犹太人眼里是「外族人」，他却俯伏感谢并归荣耀与神。耶稣对他说「你的信救了你了」（17:19），与「洁净」的字眼不同，暗示他得到的不只是身体的医治，而是更完整的救恩。",
-        "en": "Jesus told them to show themselves to the priests, and they were cleansed on the way (17:14). Under Leviticus 13-14 the priest declares healing, so the nine may have been simply obeying. Yet Jesus asks, \"Where are the other nine?\" (17:17). He cares where a person's heart turns after receiving grace. The one who returns is a Samaritan, a \"foreigner\" in Jewish eyes, who falls at Jesus' feet to thank him and glorify God. Jesus tells him, \"your faith has saved you\" (17:19), a different expression from \"cleansed,\" hinting that he received more than physical healing: a wholeness of salvation."
+        "zh": "十个长大麻风的人照律法要远远地站着，不能进入群体。耶稣叫他们去给祭司察看，这是得洁净后恢复身份的手续，他们在路上就洁净了。九个人大概继续去见祭司，做了被吩咐的事；只有一个人看见自己好了，就回来大声归荣耀给神，俯伏感谢耶稣。路加特别指出「这人是撒马利亚人」，是犹太人眼中的外族人。耶稣对他说「你的信救了你」，他得到的不只是身体的洁净，还有与耶稣的关系。",
+        "en": "By law the ten lepers had to stand at a distance, cut off from the community. Jesus sent them to show themselves to the priests, the procedure for restoring status after cleansing, and on the way they were cleansed. The nine probably went on to the priests, doing what they were told; only one, seeing he was healed, came back praising God loudly and fell at Jesus' feet in thanks. Luke stresses 'he was a Samaritan', a foreigner in Jewish eyes. Jesus tells him 'your faith has made you well': he received not only bodily cleansing but a relationship with Jesus."
       },
       "relatedVerses": [
         12,
-        13,
         14,
         15,
         16,
@@ -90,47 +87,43 @@
     {
       "id": "q4",
       "question": {
-        "zh": "「神的国就在你们心里」，到底是「心里」还是「中间」？",
-        "en": "Is the kingdom of God \"within you\" or \"among you\"?"
+        "zh": "「神的国就在你们心里」还是「在你们中间」？",
+        "en": "Is the kingdom 'within you' or 'in your midst'?"
       },
       "answer": {
-        "zh": "原文的介词可以译作「在……里面」，也可以译作「在……中间」，所以中译本和英文译本各有不同。对话的对象是法利赛人（17:20），而耶稣不太可能说神的国在这些反对他的人「心里」。因此许多解经家认为较合理的意思是：神的国已经在你们中间，因为国度的王就站在他们面前。另一些人则强调神国是内在的更新。无论如何，耶稣的重点很清楚：神的国不是可以指着说「在这里」或「在那里」的外在事件（17:21），而是随着他的到来已经开始。",
-        "en": "The Greek preposition can mean \"within\" or \"among,\" which is why translations differ. Jesus is addressing Pharisees (17:20), and it is unlikely he would say the kingdom is inside these opponents. So many interpreters prefer \"in your midst,\" since the King himself is standing among them. Others stress the inner renewal the kingdom brings. In either case his point is clear: the kingdom is not an observable event you can point to with \"here it is\" or \"there it is\" (17:21); it has begun with his coming."
+        "zh": "21 节的「在……里」原文 entos，可以译作「在你们里面」或「在你们中间」，和合本译作「在你们心里」，BSB 译作「在你们中间」。耶稣是在回答法利赛人，说这话的对象不是门徒，很难说神的国在他们心里；许多学者因此认为意思是：神的国已经借着耶稣临到你们中间，不必四处寻找。两种理解都有支持者，但无论如何，耶稣强调神的国不是可以用外在征兆推算的，而是已经在他身上开始。",
+        "en": "The Greek entos in verse 21 can mean 'within you' or 'among you'; the Chinese Union Version has 'in your hearts', the BSB 'in your midst'. Jesus is answering the Pharisees, not the disciples, and it is hard to say the kingdom was in their hearts; many scholars therefore read it as: God's kingdom has already come among you in Jesus, so there is no need to search here and there. Both readings have advocates, but either way Jesus stresses that the kingdom cannot be calculated by outward signs; it has already begun in him."
       },
       "relatedVerses": [
         20,
         21
       ],
       "tag": {
-        "zh": "原文词义",
-        "en": "Original Language"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "「取去一个，撇下一个」是什么意思？是被提吗？",
-        "en": "What does \"one taken, the other left\" mean? Is it the rapture?"
+        "zh": "「你们要回想罗得的妻子」是什么意思？",
+        "en": "What does 'Remember Lot's wife' mean?"
       },
       "answer": {
-        "zh": "这里要看上下文。耶稣以挪亚和罗得的日子为例（17:26-30）：在洪水和火降下的那天，被「取去」的是遭受审判的人，而挪亚和罗得是被撇下、得保全的。依此理解，「取去」指的是被带走受审判。另一种理解认为，「取去」指信徒被接到主那里，与帖撒罗尼迦前书 4:17 的「被提」相关。基督徒对末世的细节有不同看法，包括前千禧、后千禧和无千禧等主张。可以确定的是，这一段的重点是警醒：人子的日子来得突然，人不能靠手里的东西逃生（17:31-33）。",
-        "en": "Look at the context. Jesus uses the days of Noah and Lot (17:26-30): on the day the flood and fire came, those \"taken\" were the ones swept away in judgment, while Noah and Lot were left and preserved. On that reading, \"taken\" means taken away to judgment. Another view reads \"taken\" as believers gathered to the Lord, related to 1 Thessalonians 4:17. Christians hold different views on the details of the end times, including premillennial, postmillennial and amillennial schemes. What is clear is the emphasis on readiness: the day of the Son of Man comes suddenly, and no one can rely on possessions to escape (17:31-33)."
+        "zh": "罗得的妻子在逃离所多玛时回头看，就变成了盐柱（创 19:26）。耶稣用挪亚和罗得的日子作比喻：人照常吃喝嫁娶、买卖耕种，审判却突然临到。罗得的妻子身体已经离开，心却留恋所舍弃的城。耶稣接着说「凡想要保全生命的，必丧掉生命」。这不是要人恐惧末日，而是提醒门徒不要被今生的事缠住，以致在主来的时候还回头留恋。37 节「尸首在哪里，鹰也必聚在那里」大概是谚语，表示审判临到时是明显的。",
+        "en": "Lot's wife looked back as they fled Sodom and became a pillar of salt (Gen 19:26). Jesus uses the days of Noah and Lot: people ate, drank, married, bought, sold and planted, then judgment came suddenly. Lot's wife had left in body but her heart clung to the city behind her. Jesus adds, 'Whoever tries to save his life will lose it.' This is not meant to make us fear the end but to warn disciples not to be so entangled in this life that they look back when the Lord comes. Verse 37, 'where the body is, there the vultures will gather', is probably a proverb: judgment will be unmistakable."
       },
       "relatedVerses": [
         26,
-        27,
         28,
         29,
-        30,
-        31,
         32,
         33,
-        34,
-        35
+        37
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -138,15 +131,33 @@
     {
       "id": "h1",
       "verses": [
+        2
+      ],
+      "title": {
+        "zh": "把磨石拴在颈项上",
+        "en": "A Millstone Around the Neck"
+      },
+      "note": {
+        "zh": "伤害弱小者是极严重的罪。",
+        "en": "Harming the vulnerable is a grave sin."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
         6
       ],
       "title": {
-        "zh": "芥菜种的信心",
-        "en": "Faith like a mustard seed"
+        "zh": "信心像一粒芥菜种",
+        "en": "Faith Like a Mustard Seed"
       },
       "note": {
-        "zh": "耶稣没有说「再多一点信心」，而是说一点点就够。信心的力量来自它所信靠的那位，不在于我们自己表现得有多强。",
-        "en": "Jesus does not ask for more faith; he says a little is enough. Faith's power comes from the One it trusts, not from how strong we feel."
+        "zh": "重要的是所信的对象，不是信心的大小。",
+        "en": "What matters is whom we trust, not how much faith we have."
       },
       "badge": {
         "zh": "核心教导",
@@ -154,21 +165,17 @@
       }
     },
     {
-      "id": "h2",
+      "id": "h3",
       "verses": [
-        15,
-        16,
-        17,
-        18,
-        19
+        16
       ],
       "title": {
-        "zh": "回来道谢的撒马利亚人",
-        "en": "The Samaritan who came back"
+        "zh": "这人是撒马利亚人",
+        "en": "He Was a Samaritan"
       },
       "note": {
-        "zh": "十个人都得了洁净，只有一个回头，高声归荣耀与神，俯伏在耶稣脚前。感恩把一份礼物变成了一段关系。路加也一再让我们看到，被人看轻的外族人，往往最先认出神的恩典。",
-        "en": "All ten were cleansed, but only one turned back, praising God loudly and falling at Jesus' feet. Gratitude turns a gift into a relationship. Luke repeatedly shows that despised outsiders are often the first to recognize God's grace."
+        "zh": "被看作外人的，最懂得感恩。",
+        "en": "The outsider is the one who gives thanks."
       },
       "badge": {
         "zh": "关键转折",
@@ -176,21 +183,21 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
-        33
+        21
       ],
       "title": {
-        "zh": "保全与丧掉生命",
-        "en": "Saving and losing life"
+        "zh": "神的国就在你们中间",
+        "en": "The Kingdom in Your Midst"
       },
       "note": {
-        "zh": "在谈到末后的审判时，耶稣再次提到他的核心教导：紧紧抓住自己生命的，会失去它；肯为他放下的，反而得着。「回想罗得的妻子」（17:32）则是一个提醒：回头留恋，往往比前面的危险更危险。",
-        "en": "Speaking of final judgment, Jesus repeats a core teaching: whoever clings to his life will lose it, and whoever gives it up will keep it. \"Remember Lot's wife\" (17:32) warns that looking back with longing can be more dangerous than the danger ahead."
+        "zh": "神的国已在耶稣身上开始。",
+        "en": "God's kingdom has begun in Jesus."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
@@ -199,45 +206,45 @@
       "verse": 2,
       "word": "磨石",
       "note": {
-        "zh": "指需要驴来拉动的大磨盘，非常沉重。把它系在人的颈上沉到海里，是形容极严重的后果。",
-        "en": "A large millstone, heavy enough to be turned by a donkey. Tied round the neck and sunk in the sea, it pictures a terrible fate."
+        "zh": "原文指驴拉的大磨石，极重。",
+        "en": "The large stone turned by a donkey, very heavy."
       }
     },
     {
       "verse": 6,
       "word": "桑树",
       "note": {
-        "zh": "指黑桑树，根扎得深，不易拔起。耶稣用它说明，即使看似不可能的事，在信心面前也能成就。",
-        "en": "The black mulberry, with deep roots and hard to uproot. Jesus uses it to show that seemingly impossible things yield to faith."
+        "zh": "根系深广，很难拔除。",
+        "en": "A tree with deep, wide roots, hard to uproot."
       }
     },
     {
       "verse": 12,
-      "word": "长大麻风",
+      "word": "远远地站着",
       "note": {
-        "zh": "古代所说的大麻风包括多种皮肤病。按利未记 13:45-46，患者须与人隔离，所以十个人「远远地站着」。",
-        "en": "The ancient term covered several skin diseases. Under Leviticus 13:45-46 sufferers lived apart, which is why the ten \"stood at a distance.\""
+        "zh": "照律法患麻风的人要与人隔开（利 13:46）。",
+        "en": "The law required lepers to live apart (Lev 13:46)."
       }
     },
     {
-      "verse": 16,
-      "word": "撒马利亚人",
+      "verse": 14,
+      "word": "给祭司察看",
       "note": {
-        "zh": "犹太人与撒马利亚人长期不和，通常避免往来。但患病让两个群体的人走到了一起。",
-        "en": "Jews and Samaritans were long at odds and generally avoided each other, though here shared illness has brought them together."
+        "zh": "祭司确认洁净后，才能回到群体（利 14 章）。",
+        "en": "Priests confirmed cleansing before return to the community (Lev 14)."
       }
     },
     {
       "verse": 32,
       "word": "罗得的妻子",
       "note": {
-        "zh": "创世记 19:26 记载，罗得的妻子在逃离所多玛的路上回头观看，就变成了盐柱。",
-        "en": "Genesis 19:26 records that Lot's wife looked back while fleeing Sodom and became a pillar of salt."
+        "zh": "逃离所多玛时回头看，变成盐柱（创 19:26）。",
+        "en": "She looked back fleeing Sodom and became salt (Gen 19:26)."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "这一章可以带来两个很具体的练习：这个星期，选一个最近亏欠了你、又向你表示歉意的人，把饶恕说出口；然后想想最近得到的一份帮助或恩典，写下一句话，回去向那个人，也向神，说一声谢谢。",
-    "en": "Two concrete practices come from this chapter. This week, choose someone who recently wronged you and has apologized, and say aloud that you forgive them. Then think of a recent kindness or blessing, write one line about it, and go back to thank that person, and God."
+    "zh": "十个人都得了医治，只有一个人回来道谢。今天可以停下来，具体地数算神给你的一两样恩典，像那个撒马利亚人一样回来感谢他；也可以想一想，有没有一个你需要劝戒、也需要饶恕的人，并在保护自己的同时，求神赐你宽大的心。",
+    "en": "All ten were healed; only one came back to give thanks. Today pause and name one or two specific gifts from God, and return like the Samaritan to thank him. Think too whether there is someone you need to confront and forgive, and while keeping yourself safe, ask God for a generous heart."
   }
 }
