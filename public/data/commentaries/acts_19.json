@@ -2,33 +2,33 @@
   "bookId": "acts",
   "chapter": 19,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 19 章：以弗所的扰乱",
-    "en": "Acts 19: Uproar in Ephesus"
+    "zh": "使徒行传 第 19 章：保罗在以弗所",
+    "en": "Acts 19: Paul in Ephesus"
   },
   "subtitle": {
     "zh": "主的道大大兴旺，而且得胜",
-    "en": "the word of the Lord powerfully continued to spread and prevail."
+    "en": "So the word of the Lord powerfully continued to spread and prevail"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "保罗在以弗所遇见只受过约翰洗礼的十二个人，奉主耶稣的名受洗，圣灵降在他们身上（1–7）。他在会堂讲道三个月，后在推喇奴的学房天天辩论两年，神借他行非常的奇事（8–12）。念咒赶鬼的士基瓦的儿子们擅用耶稣的名，被恶鬼所伤；人们惧怕，承认罪行，烧毁邪术的书（13–20）。银匠底米丢因保罗的话影响亚底米神的生意，煽动众人，满城喊「大哉，以弗所人的亚底米」，拥进戏园（23–34）。城里的书记安抚众人，说若有控告可循正当的途径（35–41）。",
-    "en": "At Ephesus Paul finds twelve disciples who know only John's baptism; they are baptized in Jesus' name and receive the Spirit (1–7). He teaches in the synagogue three months, then daily in the hall of Tyrannus for two years, and God works extraordinary miracles (8–12). Sons of Sceva misuse Jesus' name and are overpowered; fear falls, people confess and burn their magic books (13–20). The silversmith Demetrius, worried for the trade in Artemis shrines, stirs a mob; the city cries 'Great is Artemis' and rushes to the theater (23–34). The city clerk calms them and says to use lawful channels (35–41)."
+    "zh": "保罗到以弗所，遇见几个只受过约翰洗礼的门徒，他们奉主耶稣的名受洗，保罗按手，圣灵就降在他们身上（1–7）。他在会堂讲论三个月，后来在推喇奴的学房天天辩论，共有两年，亚细亚的人都听见了主的道（8–10）。神借保罗的手行了非常的奇事，有犹太祭司士基瓦的七个儿子冒用耶稣的名赶鬼，反被恶鬼制伏（11–17）。许多行邪术的人把书拿来焚烧，书价五万块钱（18–20）。银匠底米丢因生意受损，煽动众人高喊「大哉，以弗所人的亚底米」，满城轰动，冲进戏园；最后城里的书记安抚众人，叫他们散去（21–41）。",
+    "en": "In Ephesus Paul meets some disciples who had only John's baptism; they are baptised in the name of the Lord Jesus, and when Paul lays hands on them the Spirit comes upon them (1–7). He reasons in the synagogue for three months, then daily in the lecture hall of Tyrannus for two years, so that all in Asia hear the word (8–10). God does extraordinary miracles through Paul; seven sons of Sceva, a Jewish chief priest, try to use Jesus' name to cast out a spirit and are overpowered (11–17). Many who practised magic burn their books, worth fifty thousand pieces of silver (18–20). The silversmith Demetrius, his business threatened, stirs a crowd shouting 'Great is Artemis of the Ephesians'; the city is in uproar and rushes into the theatre, until the town clerk calms them and dismisses the assembly (21–41)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "这十二个人是什么人？",
-        "en": "Who were these twelve?"
+        "zh": "这些以弗所门徒为什么没有受圣灵？",
+        "en": "Why had these Ephesian disciples not received the Spirit?"
       },
       "answer": {
-        "zh": "他们只受过约翰的洗，没有听说圣灵。保罗解释并带他们受洗，圣灵降下（5–6 节）。这是一个过渡性的特殊情况，学者对此的神学含义有不同的看法。读者不宜把它当作一般的规则。",
-        "en": "They knew only John's baptism and had not heard of the Spirit; Paul explains, they are baptized and the Spirit comes (vv. 5–6). A transitional special case whose theological meaning is debated; it should not be taken as a general rule."
+        "zh": "这十二个人被称为「门徒」，但只受过约翰的洗礼，甚至没有听过圣灵（2 节）。他们可能是透过亚波罗或其他约翰的跟随者认识了一部分关于弥赛亚的信息，却不知道耶稣已经受死复活、圣灵已经浇灌。保罗向他们说明约翰的洗是悔改的洗，指向那在他以后来的耶稣，他们就奉主耶稣的名受洗，圣灵降在他们身上。五旬节派传统常以此支持信主后另有圣灵的洗；许多学者则认为他们其实还不是完整意义上的基督徒，这是从约翰过渡到耶稣的特殊情况。",
+        "en": "These twelve are called 'disciples' but had only John's baptism and had not even heard of the Holy Spirit (v. 2). They may have learned part of the message about the Messiah through Apollos or other followers of John, without knowing that Jesus had died and risen and the Spirit had been poured out. Paul explained that John's was a baptism of repentance pointing to Jesus who came after him; they were baptised in the name of the Lord Jesus, and the Spirit came upon them. Pentecostal tradition often cites this for a baptism of the Spirit after conversion; many scholars think they were not yet Christians in the full sense, a special case of transition from John to Jesus."
       },
       "relatedVerses": [
         1,
@@ -36,8 +36,7 @@
         3,
         4,
         5,
-        6,
-        7
+        6
       ],
       "tag": {
         "zh": "争议问题",
@@ -47,16 +46,33 @@
     {
       "id": "q2",
       "question": {
-        "zh": "士基瓦的儿子的故事怎么理解？",
-        "en": "How is the story of Sceva's sons understood?"
+        "zh": "保罗的手巾围裙能医病，今天该怎样理解？",
+        "en": "Paul's handkerchiefs healed people: how should we understand that today?"
       },
       "answer": {
-        "zh": "他们想把耶稣的名当作咒语使用，被恶鬼拒绝（15 节）。故事说明耶稣的名不是魔法的工具，而是关乎与祂的关系。读者不应把一切精神或心理困难都解释为鬼附；对有精神困扰的人，应鼓励他们寻求医疗与心理帮助。",
-        "en": "They tried to use Jesus' name as a charm and the spirit rejected them (v. 15). The story shows the name is no magic tool but about relationship. It must not be used to treat every mental or psychological struggle as possession; encourage those struggling to seek medical and mental-health help."
+        "zh": "11–12 节说神借保罗的手行了「非常的奇事」，甚至有人把他身上的手巾或围裙（可能是他做工时用的汗巾和围裙）拿去放在病人身上，病就退了。路加特别说这是「非常的」，表示即使在使徒行传中也不寻常；这与彼得的影子（5:15）相似。以弗所是以法术闻名的城市，神可能用当地人能明白的方式彰显他胜过一切法术。这段经文不应被用来售卖「祝福过的布」或物品，那正是接下来经文所批评的、把属灵能力当作商品或法术的做法。",
+        "en": "Verses 11–12 say God did 'extraordinary miracles' through Paul; even handkerchiefs or aprons he had touched (perhaps the sweat cloths and aprons from his work) were taken to the sick, and they were healed. Luke calls these 'extraordinary', unusual even in Acts, like Peter's shadow (5:15). Ephesus was famous for magic, and God may have shown his supremacy over all magic in ways the locals could grasp. This passage should not be used to sell 'blessed cloths' or objects, the very practice of treating spiritual power as a commodity or magic that the following verses criticise."
       },
       "relatedVerses": [
         11,
-        12,
+        12
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "士基瓦七个儿子的故事说明什么？",
+        "en": "What does the story of Sceva's seven sons show?"
+      },
+      "answer": {
+        "zh": "这几个人是巡游四方、念咒赶鬼的犹太人，他们看见保罗奉耶稣的名赶鬼有效，就把耶稣的名当作一句咒语来用：「我奉保罗所传的耶稣，敕令你们出来」。恶鬼回答说「耶稣我认识，保罗我也知道；你们却是谁呢？」然后制伏了他们。耶稣的名不是一个可以借来使用的魔法公式，有能力的是与耶稣有真实关系的人所奉的名。士基瓦被称为「犹太的祭司长」，但史料中找不到这个大祭司，可能是自称的头衔。这件事使以弗所人都惧怕，主耶稣的名也被尊大。",
+        "en": "These were itinerant Jewish exorcists who, seeing that Paul cast out spirits in Jesus' name, used the name like a spell: 'I adjure you by Jesus, whom Paul preaches.' The spirit answered, 'Jesus I know, and I know about Paul, but who are you?', and overpowered them. Jesus' name is not a magic formula to be borrowed; its power belongs to those in real relationship with him. Sceva is called a 'Jewish chief priest', but no such high priest is known from other sources; it may have been a self-claimed title. The event struck fear into the Ephesians, and the name of the Lord Jesus was held in high honour."
+      },
+      "relatedVerses": [
         13,
         14,
         15,
@@ -64,47 +80,24 @@
         17
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "烧书说明什么？",
-        "en": "What does the book-burning show?"
-      },
-      "answer": {
-        "zh": "信的人自愿拿出自己的邪术书烧毁，价值五万块钱，这是他们对过去的决断（19 节）。这是自愿的行动，不是教会强迫烧书，也不是支持焚书或压制思想的依据。",
-        "en": "Believers voluntarily burned their own sorcery scrolls, worth fifty thousand silver pieces, a decisive break with the past (v. 19). A voluntary act, not church-imposed, and no warrant for burning books or suppressing thought."
-      },
-      "relatedVerses": [
-        17,
-        18,
-        19,
-        20
-      ],
-      "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "底米丢的动机是什么？",
-        "en": "What motivated Demetrius?"
+        "zh": "焚烧邪术书价值五万块钱，这有多少？",
+        "en": "Magic books worth fifty thousand pieces of silver: how much was that?"
       },
       "answer": {
-        "zh": "表面是宗教热情，实际是生意受影响（25–27 节）。许多社会冲突背后都有经济利益，这是值得读者留意的。",
-        "en": "Outwardly religious zeal, really trade at stake (vv. 25–27). Economic interests often lie behind social conflicts, worth noting."
+        "zh": "19 节的「钱」一般认为是银币德拉克马（drachma），一个德拉克马约等于一个劳工一天的工资，所以五万块钱相当于一个工人五万天的工资，是一笔巨大的财富。以弗所在古代以法术闻名，「以弗所文字」（Ephesia grammata）指当时流传的咒语。信徒公开认罪，把昂贵的书烧掉，表示他们真正离弃旧的生活方式和对法术的倚靠，不只是在原有的信仰上加上耶稣。这种付代价的悔改带来「主的道大大兴旺，而且得胜」。",
+        "en": "The 'silver' in verse 19 is generally thought to be the drachma, roughly a labourer's daily wage, so fifty thousand drachmas equalled fifty thousand days' wages, an enormous sum. Ephesus was famous in antiquity for magic; 'Ephesian letters' (Ephesia grammata) referred to spells in circulation. Believers publicly confessed and burned their expensive books, showing they truly abandoned their old way of life and reliance on magic, not merely adding Jesus to their old religion. This costly repentance led to 'the word of the Lord powerfully continued to spread and prevail'."
       },
       "relatedVerses": [
-        23,
-        24,
-        25,
-        26,
-        27
+        18,
+        19,
+        20
       ],
       "tag": {
         "zh": "历史背景",
@@ -114,25 +107,24 @@
     {
       "id": "q5",
       "question": {
-        "zh": "书记的话有什么特点？",
-        "en": "What marks the clerk's speech?"
+        "zh": "以弗所的暴动反映了什么？",
+        "en": "What does the riot in Ephesus reveal?"
       },
       "answer": {
-        "zh": "他用冷静的论证平息众人，指出保罗等没有亵渎，有控告可循法律程序，又担心无故聚众会受罗马追究（37–40 节）。这是一个法治与克制的描绘。",
-        "en": "With calm reasoning he quiets the crowd, notes the men committed no sacrilege, points to legal channels and warns of Roman consequences (vv. 37–40): a picture of law and restraint."
+        "zh": "以弗所的亚底米神庙是古代世界七大奇迹之一，这位女神是城市身份和经济的核心，银匠靠制造神龛的模型谋生。底米丢煽动群众时，表面上是为女神的荣耀，开头却说「我们是倚靠这生意发财」（25 节）。暴动的群众「大半不知道是为什么聚集」（32 节），在戏园里喊了两小时。城里的书记最后指出，保罗的同伴「并没有偷窃庙中之物，也没有谤渎我们的女神」，应该按法律解决。福音改变人的生活，有时会触动既得的经济利益，而宗教和民族情绪常被用来掩盖这些利益。",
+        "en": "The temple of Artemis at Ephesus was one of the Seven Wonders of the ancient world, and the goddess was central to the city's identity and economy; silversmiths made a living from model shrines. Demetrius, rousing the crowd ostensibly for the goddess's honour, began by saying 'we have a good income from this business' (v. 25). Most of the rioters 'did not know why they were there' (v. 32), and they shouted for two hours in the theatre. The town clerk finally pointed out that Paul's companions 'have neither robbed temples nor blasphemed our goddess', and the matter should be settled by law. The gospel's transformation of lives sometimes threatens vested economic interests, and religious and civic passions are often used to cover them."
       },
       "relatedVerses": [
-        35,
-        36,
-        37,
-        38,
-        39,
-        40,
-        41
+        24,
+        25,
+        26,
+        27,
+        32,
+        37
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -140,68 +132,15 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
+        6
       ],
       "title": {
-        "zh": "以弗所的十二个人",
-        "en": "The Twelve at Ephesus"
+        "zh": "圣灵便降在他们身上",
+        "en": "The Holy Spirit Came upon Them"
       },
       "note": {
-        "zh": "奉主耶稣的名受洗，圣灵降下。",
-        "en": "Baptized in Jesus' name; the Spirit comes."
-      },
-      "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "title": {
-        "zh": "推喇奴的学房",
-        "en": "The Hall of Tyrannus"
-      },
-      "note": {
-        "zh": "天天辩论两年，亚细亚人都听见主的道。",
-        "en": "Daily discussion for two years; all in Asia hear the word."
-      },
-      "badge": {
-        "zh": "盼望",
-        "en": "Hope"
-      }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20
-      ],
-      "title": {
-        "zh": "惧怕与烧书",
-        "en": "Fear and Burning"
-      },
-      "note": {
-        "zh": "耶稣的名被尊大，人们承认罪、烧毁邪术书。",
-        "en": "Jesus' name is honored; people confess and burn their sorcery books."
+        "zh": "从约翰的洗到耶稣的名。",
+        "en": "From John's baptism to Jesus' name."
       },
       "badge": {
         "zh": "关键转折",
@@ -209,86 +148,104 @@
       }
     },
     {
-      "id": "h4",
+      "id": "h2",
       "verses": [
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35,
-        36,
-        37,
-        38,
-        39,
-        40,
-        41
+        15
       ],
       "title": {
-        "zh": "大哉亚底米",
-        "en": "Great Is Artemis"
+        "zh": "你们却是谁呢",
+        "en": "But Who Are You?"
       },
       "note": {
-        "zh": "底米丢煽动，书记平息。",
-        "en": "Demetrius stirs the crowd; the clerk calms them."
+        "zh": "耶稣的名不是咒语。",
+        "en": "Jesus' name is not a spell."
       },
       "badge": {
         "zh": "警戒",
         "en": "Warning"
       }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "把书拿来焚烧",
+        "en": "Burned Their Books"
+      },
+      "note": {
+        "zh": "付代价的悔改。",
+        "en": "Costly repentance."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        20
+      ],
+      "title": {
+        "zh": "主的道大大兴旺，而且得胜",
+        "en": "The Word Powerfully Prevailed"
+      },
+      "note": {
+        "zh": "福音胜过法术。",
+        "en": "The gospel prevails over magic."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 2,
-      "word": "受了圣灵",
+      "verse": 1,
+      "word": "以弗所",
       "note": {
-        "zh": "信的时候是否受了圣灵。",
-        "en": "Whether they received the Spirit when they believed."
+        "zh": "亚细亚省的大城，在今土耳其西岸。",
+        "en": "A great city of Asia, on Turkey's west coast today."
       }
     },
     {
       "verse": 9,
-      "word": "学房",
+      "word": "推喇奴的学房",
       "note": {
-        "zh": "推喇奴的讲堂。",
-        "en": "Tyrannus's lecture hall."
-      }
-    },
-    {
-      "verse": 19,
-      "word": "五万块钱",
-      "note": {
-        "zh": "邪术书的价值，数目巨大。",
-        "en": "The great value of the scrolls."
+        "zh": "有抄本说保罗在上午十一点到下午四点使用。",
+        "en": "Some manuscripts add that Paul used it from 11 a.m. to 4 p.m."
       }
     },
     {
       "verse": 24,
-      "word": "银龛",
+      "word": "亚底米",
       "note": {
-        "zh": "亚底米神殿的小像。",
-        "en": "Small images of Artemis' temple."
+        "zh": "以弗所的主神，罗马人称为狄安娜。",
+        "en": "Ephesus's chief goddess, Diana to the Romans."
+      }
+    },
+    {
+      "verse": 29,
+      "word": "戏园",
+      "note": {
+        "zh": "遗址尚存，可容纳约两万多人。",
+        "en": "Its ruins remain; it held over twenty thousand people."
       }
     },
     {
       "verse": 35,
       "word": "书记",
       "note": {
-        "zh": "城里的高级官员。",
-        "en": "A senior city official."
+        "zh": "城市的高级官员，负责公民大会。",
+        "en": "A senior city official responsible for the assembly."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "旧习惯有时需要一个可见的了结。你有没有一件需要放下的东西，今天可以坦然放下？",
-    "en": "Old habits sometimes need a visible ending. Is there something you could openly put down today?"
+    "zh": "以弗所的信徒把价值巨大的邪术书烧掉，表示他们真正离弃旧的倚靠。今天可以想一想，你的生活中是否有一些东西，比神更让你感到安全或有控制感；也可以留意，当信仰触动到个人利益时，你是否仍然愿意跟随。",
+    "en": "The Ephesian believers burned hugely valuable magic books, showing they had truly abandoned their old securities. Today consider whether something in your life makes you feel safer or more in control than God does; and notice whether you still follow when faith touches your own interests."
   }
 }

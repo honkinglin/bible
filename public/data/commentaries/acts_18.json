@@ -2,38 +2,37 @@
   "bookId": "acts",
   "chapter": 18,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 18 章：哥林多的一年半",
-    "en": "Acts 18: A Year and a Half in Corinth"
+    "zh": "使徒行传 第 18 章：哥林多与亚波罗",
+    "en": "Acts 18: Corinth and Apollos"
   },
   "subtitle": {
-    "zh": "有我与你同在，必没有人下手害你，因为在这城里我有许多的百姓",
-    "en": "I am with you and no one will lay a hand on you, because I have many people in this city."
+    "zh": "不要怕，只管讲，不要闭口",
+    "en": "Do not be afraid; keep on speaking; do not be silent"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "保罗到哥林多，遇见亚居拉与百基拉，同做帐棚（1–3）。他在会堂辩论，遭抗拒后说要往外邦人那里去，管会堂的基利司布全家信了（4–8）。主夜间说不要怕，我有许多百姓（9–11）。犹太人把保罗拉到方伯迦流面前，迦流说这是你们律法的事，把他们撵出（12–17）。保罗经坚革哩到以弗所，路过耶路撒冷、安提阿（18–23）。亚波罗来到以弗所，只晓得约翰的洗礼，百基拉与亚居拉讲解更详细，他往亚该亚去，驳倒犹太人（24–28）。",
-    "en": "Paul meets Aquila and Priscilla in Corinth and works with them as tentmakers (1–3). He argues in the synagogue; after opposition he says he will go to the Gentiles; Crispus the synagogue ruler and his household believe (4–8). The Lord says in a vision 'do not be afraid… I have many people in this city' (9–11). Jews bring Paul before the proconsul Gallio, who says it is a matter of their law and drives them out (12–17). Paul sails via Cenchrea to Ephesus and visits Jerusalem and Antioch (18–23). Apollos comes to Ephesus knowing only John's baptism; Priscilla and Aquila explain more; he goes to Achaia and refutes Jews from Scripture (24–28)."
+    "zh": "保罗到哥林多，与刚从罗马被赶出来的亚居拉和百基拉同住，一起织帐棚，安息日在会堂辩论（1–4）。西拉和提摩太来了，保罗专心传道，犹太人抗拒，他就转到隔壁提多犹士都的家，管会堂的基利司布全家信了（5–8）。主在异象中对保罗说不要怕，只管讲，他在那里住了一年零六个月（9–11）。有人把保罗告到方伯迦流面前，迦流不理会（12–17）。保罗在坚革哩剪了头发，经以弗所回安提阿，又开始第三次旅程（18–23）。亚波罗在以弗所讲道，只晓得约翰的洗礼，百基拉、亚居拉将神的道给他讲解更加详细，后来他在亚该亚大大帮助信徒（24–28）。",
+    "en": "In Corinth Paul stays with Aquila and Priscilla, recently expelled from Rome, works with them making tents, and reasons in the synagogue each Sabbath (1–4). When Silas and Timothy arrive, Paul devotes himself to preaching; when opposed, he moves next door to the house of Titius Justus, and Crispus the synagogue ruler and his household believe (5–8). The Lord tells Paul in a vision not to be afraid but keep speaking, and he stays a year and six months (9–11). Paul is accused before the proconsul Gallio, who dismisses the case (12–17). Paul has his hair cut at Cenchreae, returns via Ephesus to Antioch, and begins his third journey (18–23). Apollos preaches in Ephesus knowing only John's baptism; Priscilla and Aquila explain the way of God more accurately, and he later greatly helps the believers in Achaia (24–28)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "保罗为什么做帐棚？",
-        "en": "Why does Paul make tents?"
+        "zh": "亚居拉和百基拉为什么从罗马来？",
+        "en": "Why had Aquila and Priscilla come from Rome?"
       },
       "answer": {
-        "zh": "他靠手艺自给，不加重教会的负担（徒 20:34）。与亚居拉、百基拉同业同住，也建立了长久的同工关系。这提示事奉与职业不必分开。",
-        "en": "He supported himself, not burdening the church (Acts 20:34), and lived with Aquila and Priscilla, forming a lasting partnership. Ministry and trade need not be separate."
+        "zh": "2 节说因为革老丢命犹太人离开罗马。罗马史学家苏埃托尼乌斯（Suetonius）记载，革老丢因犹太人「在基利斯督（Chrestus）的煽动下」不断骚乱，把他们赶出罗马，一般认为这是在主后 49 年左右。许多学者认为「基利斯督」是「基督」（Christus）的误写，骚乱可能是罗马犹太社群中因耶稣是否为弥赛亚而起的争执。如果是这样，亚居拉夫妇在到哥林多之前可能已经是信徒。这次驱逐也解释了为什么罗马书中有犹太和外邦信徒之间的张力。",
+        "en": "Verse 2 says Claudius had ordered all Jews to leave Rome. The Roman historian Suetonius records that Claudius expelled the Jews from Rome because of constant disturbances 'at the instigation of Chrestus', generally dated around AD 49. Many scholars think 'Chrestus' is a misspelling of 'Christus', and the disturbances may have been disputes in Rome's Jewish community over whether Jesus was the Messiah. If so, Aquila and Priscilla may already have been believers before reaching Corinth. The expulsion also helps explain the tensions between Jewish and Gentile believers reflected in Romans."
       },
       "relatedVerses": [
         1,
-        2,
-        3
+        2
       ],
       "tag": {
         "zh": "历史背景",
@@ -43,37 +42,34 @@
     {
       "id": "q2",
       "question": {
-        "zh": "6 节「你们的罪归到你们自己头上」怎么读？",
-        "en": "How is 'your blood be on your own heads' (v. 6) read?"
+        "zh": "保罗为什么要织帐棚？",
+        "en": "Why did Paul make tents?"
       },
       "answer": {
-        "zh": "这是保罗在这个场合对抗拒者的话，类似先知的警告，不是对犹太人整体的审判；下一节他就进入会堂隔壁的犹士都家，连管会堂的基利司布全家也信了。读者不应用此节支持对犹太人的偏见。",
-        "en": "Said on this occasion to those opposing, like a prophet's warning, not a verdict on Jews as a whole; Crispus, the synagogue ruler, believed with his household. It must not be used to support prejudice against Jews."
+        "zh": "犹太拉比通常会学一门手艺，不靠教导律法谋生，保罗也是这样。帐棚匠（skēnopoios）可能也包括皮革工作。保罗在哥林多和帖撒罗尼迦都自己做工养活自己，他说这是为了不累着人，也不让人以为他传福音是为了钱（林前 9:12–18；帖前 2:9）。当时有许多四处游走、收费讲学的哲学教师，保罗刻意与他们区别。但这不表示传道人接受供养是错的：保罗也肯定传福音的人可以靠福音养生，并接受腓立比教会的支持（腓 4:15–16）。5 节西拉和提摩太来了以后，保罗就能「为道迫切」，可能是带来了腓立比的馈赠。",
+        "en": "Jewish rabbis usually learned a trade so as not to earn a living from teaching the law, and Paul did likewise. Tentmaker (skēnopoios) may also include leatherwork. In Corinth and Thessalonica Paul supported himself, saying he did not want to burden anyone or have people think he preached for money (1 Cor 9:12–18; 1 Thess 2:9). Many itinerant philosophers then charged fees, and Paul deliberately distinguished himself from them. This does not mean it is wrong for ministers to be supported: Paul affirmed that those who preach may live by the gospel and accepted support from Philippi (Phil 4:15–16). When Silas and Timothy arrived (v. 5), Paul could devote himself fully to preaching, perhaps thanks to a gift from Philippi."
       },
       "relatedVerses": [
-        5,
-        6,
-        7,
-        8
+        3,
+        5
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "迦流的裁决有什么意义？",
-        "en": "What is the significance of Gallio's ruling?"
+        "zh": "迦流是谁？为什么他对使徒行传的年代很重要？",
+        "en": "Who was Gallio, and why is he important for dating Acts?"
       },
       "answer": {
-        "zh": "他认为这是犹太人内部的律法问题，不予受理，等于没有把基督信仰当作犯罪。这在历史上提供了短暂的保护（迦流任职的年代常用来推算保罗的年表）。",
-        "en": "He saw it as an internal Jewish law matter and declined it, not treating the faith as a crime, giving a brief protection. Gallio's term is often used to date Paul's chronology."
+        "zh": "迦流是罗马哲学家塞内加（Seneca）的兄长，曾任亚该亚省的方伯。在希腊德尔斐出土的一块铭文，是皇帝革老丢的一封信，提到「我的朋友，亚该亚的方伯迦流」，根据信中的年代，迦流任职约在主后 51–52 年。这是新约年代学中最重要的定点之一，帮助学者推算保罗在哥林多的时间，进而推算他的其他行程和书信的年代。迦流认为这只是犹太人内部「言语、名目和律法」的争议，拒绝审理，实际上使基督徒在罗马法律下暂时得到了容许。",
+        "en": "Gallio was the elder brother of the Roman philosopher Seneca and served as proconsul of Achaia. An inscription found at Delphi in Greece, a letter from Emperor Claudius, mentions 'my friend Gallio, proconsul of Achaia'; from its date, Gallio's term is placed around AD 51–52. This is one of the most important fixed points in New Testament chronology, helping scholars date Paul's time in Corinth and thus his other journeys and letters. Gallio saw the case as an internal Jewish dispute about 'words and names and your own law' and refused to hear it, effectively giving Christians temporary toleration under Roman law."
       },
       "relatedVerses": [
         12,
-        13,
         14,
         15,
         16,
@@ -87,15 +83,15 @@
     {
       "id": "q4",
       "question": {
-        "zh": "17 节所提尼被打是怎么回事？",
-        "en": "What of Sosthenes being beaten (v. 17)?"
+        "zh": "保罗为什么在坚革哩剪头发？",
+        "en": "Why did Paul cut his hair at Cenchreae?"
       },
       "answer": {
-        "zh": "路加没有说是谁打的，可能是外邦人借机对犹太人发泄，也可能是犹太人自己人。经文没有评论，读者可以注意：群体暴力常发生在冲突的缝隙里，应当谴责。",
-        "en": "Luke does not say who beat him: Gentiles venting on Jews or Jews themselves. The text gives no comment; mob violence in the gaps of conflict deserves condemnation."
+        "zh": "18 节说保罗「因他许过愿」在坚革哩剪了头发。这很可能与民数记 6 章的拿细耳人之愿有关，许愿的人在一段时间内不剃头，期满时剃头。也有学者认为这是一种私人的感恩之愿，不完全依照拿细耳的条例。这显示保罗虽然传讲因信称义、不要求外邦人守律法，自己作为犹太人仍然自由地遵守犹太人的敬虔习俗。他反对的是把律法当作得救的条件，而不是犹太人的传统本身。21 章保罗在耶路撒冷也参与了类似的许愿礼仪。",
+        "en": "Verse 18 says Paul had his hair cut at Cenchreae 'because of a vow'. This probably relates to the Nazirite vow of Numbers 6, in which a person did not cut their hair for a set period and shaved it at the end. Some scholars think it was a private thanksgiving vow not strictly following Nazirite rules. It shows that although Paul preached justification by faith and did not require Gentiles to keep the law, as a Jew he still freely kept Jewish devotional customs. He opposed making the law a condition of salvation, not Jewish tradition itself. In chapter 21 Paul takes part in a similar vow ritual in Jerusalem."
       },
       "relatedVerses": [
-        17
+        18
       ],
       "tag": {
         "zh": "难读经文",
@@ -105,12 +101,12 @@
     {
       "id": "q5",
       "question": {
-        "zh": "亚波罗为什么要被「讲解更加详细」？",
-        "en": "Why was Apollos taught 'more accurately'?"
+        "zh": "百基拉和亚居拉怎样帮助亚波罗？这对今天有什么启发？",
+        "en": "How did Priscilla and Aquila help Apollos, and what does it teach today?"
       },
       "answer": {
-        "zh": "他有学问、心里火热，只是不完全知道道。百基拉和亚居拉没有当众指正他，而是把他接到家中。这是一个温和纠正的榜样，也有妇女参与教导。",
-        "en": "Learned and fervent, he lacked full knowledge. Priscilla and Aquila did not correct him publicly but took him home: a gentle model of correction, with a woman taking part in teaching."
+        "zh": "亚波罗是亚历山大人，有学问，熟悉圣经，火热地讲论耶稣的事，但只晓得约翰的洗礼。百基拉和亚居拉听了，没有当众纠正他，而是「接他来」，私下「将神的道给他讲解更加详细」（26 节）。亚波罗虽然有恩赐，也谦卑受教，后来大大帮助了亚该亚的信徒。值得注意的是，百基拉的名字在这里排在丈夫前面（新约提到这对夫妇六次，有四次她在前），可能表示她在服事中较为突出。她参与教导一位男性传道人，这经文也常被用于讨论女性在教会中的角色，各传统的看法不同。",
+        "en": "Apollos, from Alexandria, was learned, well versed in Scripture and spoke fervently about Jesus, but knew only John's baptism. Priscilla and Aquila did not correct him publicly but 'took him aside' and 'explained to him the way of God more accurately' (v. 26). Though gifted, Apollos humbly received instruction and later greatly helped believers in Achaia. Notably, Priscilla is named before her husband here (of six New Testament mentions of the couple, four put her first), perhaps indicating her prominence in ministry. She took part in teaching a male preacher, and this text often features in discussions of women's roles in the church, on which traditions differ."
       },
       "relatedVerses": [
         24,
@@ -120,8 +116,8 @@
         28
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     }
   ],
@@ -129,65 +125,51 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4
+        3
       ],
       "title": {
-        "zh": "帐棚同工",
-        "en": "Tentmaking Partners"
+        "zh": "本是制造帐棚为业",
+        "en": "By Trade They Were Tentmakers"
       },
       "note": {
-        "zh": "保罗与亚居拉、百基拉同住同做。",
-        "en": "Paul lives and works with Aquila and Priscilla."
+        "zh": "用手做工支持传道。",
+        "en": "Working with his hands to support ministry."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "历史回顾",
+        "en": "History"
       }
     },
     {
       "id": "h2",
       "verses": [
-        5,
-        6,
-        7,
-        8
+        9
       ],
       "title": {
-        "zh": "转向外邦人，基利司布信了",
-        "en": "Turning and Crispus"
+        "zh": "不要怕，只管讲",
+        "en": "Do Not Be Afraid; Keep Speaking"
       },
       "note": {
-        "zh": "受抗拒后转向，管会堂的全家也信了。",
-        "en": "After opposition he turns, yet the synagogue ruler's household believes."
+        "zh": "在恐惧中得到主的鼓励。",
+        "en": "The Lord's encouragement amid fear."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h3",
       "verses": [
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17
+        10
       ],
       "title": {
-        "zh": "不要怕",
-        "en": "Do Not Be Afraid"
+        "zh": "我有许多的百姓",
+        "en": "I Have Many People in This City"
       },
       "note": {
-        "zh": "主说有我与你同在，迦流不受理控告。",
-        "en": "The Lord says he is with him; Gallio dismisses the charge."
+        "zh": "神在城里早有预备。",
+        "en": "God had already prepared people in the city."
       },
       "badge": {
         "zh": "盼望",
@@ -197,19 +179,15 @@
     {
       "id": "h4",
       "verses": [
-        24,
-        25,
-        26,
-        27,
-        28
+        26
       ],
       "title": {
-        "zh": "亚波罗",
-        "en": "Apollos"
+        "zh": "讲解更加详细",
+        "en": "Explained More Accurately"
       },
       "note": {
-        "zh": "被温和地讲解更详细，又去帮助别人。",
-        "en": "Gently taught more fully, he goes on to help others."
+        "zh": "私下温柔地纠正。",
+        "en": "Gentle, private correction."
       },
       "badge": {
         "zh": "核心教导",
@@ -219,48 +197,48 @@
   ],
   "verseNotes": [
     {
-      "verse": 3,
-      "word": "帐棚",
+      "verse": 1,
+      "word": "哥林多",
       "note": {
-        "zh": "可能是皮革或粗布的制作。",
-        "en": "Perhaps leather or cloth goods."
+        "zh": "亚该亚省的首府，繁华的商业港口城市。",
+        "en": "Capital of Achaia, a prosperous commercial port city."
       }
     },
     {
-      "verse": 10,
-      "word": "我的百姓",
+      "verse": 8,
+      "word": "基利司布",
       "note": {
-        "zh": "神已预备好的人。",
-        "en": "People God has already prepared."
+        "zh": "保罗亲自为他施洗（林前 1:14）。",
+        "en": "Paul baptised him personally (1 Cor 1:14)."
       }
     },
     {
-      "verse": 12,
-      "word": "方伯",
+      "verse": 17,
+      "word": "所提尼",
       "note": {
-        "zh": "罗马的行省总督。",
-        "en": "A Roman provincial governor."
+        "zh": "也许就是林前 1:1 的所提尼弟兄。",
+        "en": "Perhaps the brother Sosthenes of 1 Cor 1:1."
       }
     },
     {
-      "verse": 18,
-      "word": "许过愿",
+      "verse": 22,
+      "word": "上耶路撒冷",
       "note": {
-        "zh": "拿细耳人式的愿。",
-        "en": "Perhaps a Nazirite-type vow."
+        "zh": "「上去」通常指上耶路撒冷，第二次旅程到此结束。",
+        "en": "'Went up' usually means to Jerusalem; the second journey ends here."
       }
     },
     {
-      "verse": 25,
-      "word": "约翰的洗礼",
+      "verse": 24,
+      "word": "亚历山大",
       "note": {
-        "zh": "悔改的洗。",
-        "en": "A baptism of repentance."
+        "zh": "埃及的大城，犹太学术的中心之一。",
+        "en": "A great Egyptian city, a centre of Jewish learning."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "你想帮助的人，也许只缺一点点补充。你今天可以怎样温和地与某人分享你多知道的一点？",
-    "en": "The one you want to help may lack only a little. How could you gently share something you know with someone today?"
+    "zh": "保罗在哥林多也会害怕，主却对他说「不要怕，只管讲」，并有亚居拉夫妇与他同工。今天如果你在服事或工作中感到害怕孤单，可以把这句话带进祷告；也可以学习百基拉和亚居拉，当别人需要纠正时，私下温柔地帮助他，而不是当众让人难堪。",
+    "en": "Paul too was afraid in Corinth, yet the Lord told him, 'Do not be afraid; keep on speaking', and gave him Aquila and Priscilla as co-workers. If you feel afraid or alone in your ministry or work, take these words into prayer; and learn from Priscilla and Aquila to help others who need correction privately and gently, not shaming them in public."
   }
 }

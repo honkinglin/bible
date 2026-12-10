@@ -2,77 +2,54 @@
   "bookId": "acts",
   "chapter": 17,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 17 章：雅典的讲道",
-    "en": "Acts 17: Preaching in Athens"
+    "zh": "使徒行传 第 17 章：帖撒罗尼迦、庇哩亚与雅典",
+    "en": "Acts 17: Thessalonica, Berea and Athens"
   },
   "subtitle": {
-    "zh": "我们生活、动作、存留，都在乎他",
-    "en": "in Him we live and move and have our being"
+    "zh": "甘心领受这道，天天考查圣经，要晓得这道是与不是",
+    "en": "they received the message with great eagerness and examined the Scriptures every day to see if these teachings were true"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "保罗在帖撒罗尼迦的会堂本着圣经辩论三个安息日，有人信了，不信的犹太人煽动群众，攻击耶孙的家（1–9）。在庇哩亚，人天天考查圣经，信的人很多，帖撒罗尼迦的人又来搅扰（10–15）。在雅典，保罗见满城偶像，与哲学家辩论，被带到亚略·巴古（16–21）。他说：你们有座坛写着「未识之神」，创造万物的神不住人手所造的殿，我们生活、动作、存留都在祂（22–28）；不当以为神像金银石，祂已定了日子审判天下，并叫耶稣复活（29–31）。有人讥诮，有人说再听，有几个人信了（32–34）。",
-    "en": "At Thessalonica Paul reasons from Scripture for three Sabbaths; some believe, but jealous Jews rouse a mob against Jason's house (1–9). At Berea the people examine the Scriptures daily and many believe; agitators come from Thessalonica (10–15). At Athens Paul, distressed by idols, debates philosophers and is brought to the Areopagus (16–21). He says: you have an altar 'to an unknown god'; the Creator does not live in temples made by hands, and in him we live and move and have our being (22–28); we should not think the divine like gold or stone; he has set a day to judge and raised Jesus (29–31). Some mock, some want to hear more, a few believe (32–34)."
+    "zh": "保罗在帖撒罗尼迦的会堂一连三个安息日讲论基督必须受害、从死里复活，有人信了，但一些人嫉妒，聚众闹事，拉耶孙去见官（1–9）。在庇哩亚，人们甘心领受这道，天天考查圣经（10–15）。保罗在雅典看见满城偶像，心里着急，与伊壁鸠鲁和斯多亚的学士辩论，被带到亚略巴古（16–21）。他从「未识之神」的坛讲起，说神创造世界，不住人手所造的殿，我们生活动作存留都在乎他，如今神吩咐各处的人悔改，又叫耶稣从死里复活（22–31）。听见复活，有人讥诮，也有人信了（32–34）。",
+    "en": "In Thessalonica Paul reasons in the synagogue for three Sabbaths that the Messiah had to suffer and rise; some believe, but others, jealous, gather a mob and drag Jason before the officials (1–9). In Berea people receive the word eagerly and examine the Scriptures daily (10–15). In Athens Paul is distressed by the city full of idols, debates Epicurean and Stoic philosophers, and is brought to the Areopagus (16–21). Starting from an altar 'to an unknown god', he says God made the world, does not live in temples made by hands, and in him we live and move and have our being; now God commands all people everywhere to repent, and has raised Jesus from the dead (22–31). At the mention of resurrection some sneer, but some believe (32–34)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "保罗为什么这样对雅典人讲话？",
-        "en": "Why does Paul speak this way to Athenians?"
+        "zh": "「搅乱天下的」是什么意思？",
+        "en": "What does 'turned the world upside down' mean?"
       },
       "answer": {
-        "zh": "他从他们已经有的东西出发（未识之神的坛、诗人的话），而不是从旧约。这是对没有圣经背景的人说话的方式：先找共同点，然后带到不同的地方。他引用的诗人通常认为是亚拉图或克里安提斯。",
-        "en": "He starts from what they already have (an altar to an unknown god, their poets), not the Old Testament: finding common ground, then moving to new ground. The poet cited is usually thought to be Aratus or Cleanthes."
+        "zh": "6 节帖撒罗尼迦的群众控告说「那搅乱天下的，也到这里来了」，又说他们违背凯撒的命令，说另有一个王耶稣（7 节）。在罗马帝国，宣称有另一位「王」是政治上很严重的指控。这个控告虽然出于敌意，却意外地说出了福音的影响：宣告耶稣是主，确实会挑战一切自居为最高权威的势力。这里煽动群众的是「不信的犹太人」中的一些人，经文说是出于嫉妒（5 节），同一会堂里也有犹太人信了（4 节），不应把这里的冲突当作对整个民族的评价。",
+        "en": "In verse 6 the Thessalonian crowd charged, 'These men who have turned the world upside down have now come here', defying Caesar's decrees by saying there is another king, Jesus (v. 7). In the Roman Empire, proclaiming another 'king' was a serious political charge. Though hostile, the accusation unwittingly captured the gospel's impact: proclaiming Jesus as Lord does challenge every power claiming supreme authority. Those stirring the crowd were some of the Jews who did not believe, out of jealousy (v. 5), while some Jews in the same synagogue believed (v. 4); this conflict should not be taken as a verdict on a whole people."
       },
       "relatedVerses": [
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29
+        4,
+        5,
+        6,
+        7
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "26 节「预先定准他们的年限和所住的疆界」是什么意思？",
-        "en": "What does 'determined boundaries of their habitation' (v. 26) mean?"
+        "zh": "庇哩亚人的榜样对今天有什么意义？",
+        "en": "What does the Berean example mean for today?"
       },
       "answer": {
-        "zh": "重点是：众人都出自一本（一个起源），神是万人的创造者。这节不应被用来为种族隔离、民族优越或国界的绝对性辩护。读者不应借此建立任何歧视性的观念。",
-        "en": "The emphasis is that all peoples come from one origin, with God the Creator of all. The verse must not defend segregation, ethnic superiority or the absoluteness of borders, nor any discriminatory idea."
-      },
-      "relatedVerses": [
-        26,
-        27
-      ],
-      "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "庇哩亚人为什么被称赞？",
-        "en": "Why are the Bereans praised?"
-      },
-      "answer": {
-        "zh": "他们甘心领受，又每天考查圣经，看保罗所讲的是否属实。这是一个榜样：开放的心加上认真的验证。",
-        "en": "They received the message eagerly and examined the Scriptures daily to see if it was true: an example of open heart plus careful testing."
+        "zh": "11 节说庇哩亚人「贤于帖撒罗尼迦的人」，原文 eugenēs 本指出身高贵，这里指心胸宽大、品格高尚。他们有两个特点：「甘心领受这道」，乐意聆听新的信息；同时「天天考查圣经，要晓得这道是与不是」，不是盲目接受，即使讲的人是使徒保罗。开放与查验并不矛盾。今天面对各种讲道和属灵教导，信徒也应当既有受教的心，又自己读圣经去查验，不因讲员有名望就全盘接受，特别是当教导要求人盲从或控制别人时，更需要谨慎分辨。",
+        "en": "Verse 11 says the Bereans were 'more noble-minded than the Thessalonians'; eugenēs originally meant well-born, here open-minded and of fine character. They had two traits: they 'received the message with great eagerness', willing to hear something new, and 'examined the Scriptures every day to see if these teachings were true', not accepting blindly, even from the apostle Paul. Openness and testing are not opposed. Facing sermons and spiritual teaching today, believers should be teachable yet read Scripture to test what they hear, not accepting everything because a speaker is famous, and especially careful when teaching demands blind obedience or control."
       },
       "relatedVerses": [
         10,
@@ -80,24 +57,46 @@
         12
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "生命应用",
+        "en": "Life Application"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "伊壁鸠鲁学派和斯多亚学派是什么？",
+        "en": "Who were the Epicureans and Stoics?"
+      },
+      "answer": {
+        "zh": "这是当时两大哲学派别。伊壁鸠鲁学派认为神明即使存在，也远离人世，不干预世界；人生目标是追求宁静的快乐，没有痛苦和恐惧；死后灵魂消散，不存在审判。斯多亚学派则认为神是遍布宇宙的理性（logos），人应当顺应自然、克制情欲，他们较重视道德。保罗的讲论巧妙地与双方对话：他同意斯多亚派说神离我们不远，又引用他们的诗人；但他宣告神是创造者和审判者，又有身体复活，这对两派都是挑战。「胡言乱语的」原文是「捡种子的」，指东拼西凑的人。",
+        "en": "These were two major philosophical schools. Epicureans held that gods, if they existed, were remote and did not intervene in the world; life's goal was tranquil pleasure, free from pain and fear; at death the soul dissolved, with no judgment. Stoics held that God was the rational principle (logos) pervading the universe; people should live according to nature and master their passions, and they emphasised morality. Paul engaged both skilfully: he agreed with the Stoics that God is not far from us and quoted their poets, yet proclaimed God as Creator and Judge and the bodily resurrection, a challenge to both. 'Babbler' is literally 'seed-picker', one who picks up scraps of ideas."
+      },
+      "relatedVerses": [
+        18,
+        27,
+        28,
+        32
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "31 节所说的「日子」是什么？",
-        "en": "What is the 'day' of v. 31?"
+        "zh": "保罗为什么引用外邦诗人的话？",
+        "en": "Why did Paul quote pagan poets?"
       },
       "answer": {
-        "zh": "指神要按公义审判天下的日子，复活是对此的凭据。保罗没有说日期；读者不应借此推算或恐吓他人。",
-        "en": "The day God will judge the world in righteousness, with the resurrection as assurance. Paul names no date; it must not be used to calculate or frighten."
+        "zh": "28 节「我们生活、动作、存留，都在乎他」一般认为出自克里特诗人埃庇米尼得斯（Epimenides）；「我们也是他所生的」出自基利家诗人亚拉图（Aratus）的诗作《物象》（Phaenomena），原本是指宙斯。保罗借用听众熟悉的话，指出他们自己的文化中已有对真神的模糊认识，再把这些话引向独一的创造主。这不表示他认为希腊宗教与圣经一样，因为他接着说神「如今却吩咐各处的人都要悔改」。这是跨文化沟通的例子：从共同点出发，但不停留在共同点上。",
+        "en": "'In him we live and move and have our being' in verse 28 is usually attributed to the Cretan poet Epimenides; 'we are his offspring' comes from the Cilician poet Aratus's Phaenomena, originally referring to Zeus. Paul used words familiar to his hearers to show their own culture held a dim awareness of the true God, then directed them to the one Creator. This does not mean he thought Greek religion equal to Scripture, for he went on to say God 'now commands all people everywhere to repent'. It is an example of cross-cultural communication: starting from common ground without stopping there."
       },
       "relatedVerses": [
-        30,
-        31,
-        32
+        23,
+        28,
+        29,
+        30
       ],
       "tag": {
         "zh": "经文理解",
@@ -107,23 +106,22 @@
     {
       "id": "q5",
       "question": {
-        "zh": "帖撒罗尼迦的控告说明什么？",
-        "en": "What does the charge at Thessalonica show?"
+        "zh": "保罗在雅典的讲道是失败的吗？",
+        "en": "Was Paul's sermon in Athens a failure?"
       },
       "answer": {
-        "zh": "他们说使徒「说另有一个王耶稣」，违背凯撒的命令，这是把宗教问题转化为政治指控。这种做法在历史中经常出现，值得警惕。",
-        "en": "They claim the apostles say 'another king, Jesus', defying Caesar, turning a religious matter into a political charge, a recurring pattern worth watching."
+        "zh": "有些人认为保罗在雅典太依赖哲学，所以果效不大，因此他到了哥林多就「定了主意，在你们中间不知道别的，只知道耶稣基督并他钉十字架」（林前 2:2）。但这个看法不一定成立：保罗在雅典的讲论最后宣告了悔改、审判和耶稣复活，并没有回避福音的核心；而且确实有人信了，包括亚略巴古的官丢尼修和一个名叫大马哩的妇人（34 节）。听见复活就讥诮，是希腊人一般的反应，因为他们多认为身体是灵魂的牢笼。传福音的果效不能只用人数衡量。",
+        "en": "Some think Paul relied too heavily on philosophy in Athens and saw little fruit, so in Corinth he 'resolved to know nothing among you except Jesus Christ and him crucified' (1 Cor 2:2). But this view is not necessarily sound: Paul's speech concluded with repentance, judgment and Jesus' resurrection, not avoiding the gospel's core; and some did believe, including Dionysius the Areopagite and a woman named Damaris (v. 34). Sneering at resurrection was a typical Greek reaction, since many saw the body as the soul's prison. The fruit of evangelism cannot be measured by numbers alone."
       },
       "relatedVerses": [
-        5,
-        6,
-        7,
-        8,
-        9
+        31,
+        32,
+        33,
+        34
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -131,46 +129,51 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
+        11
       ],
       "title": {
-        "zh": "帖撒罗尼迦",
-        "en": "Thessalonica"
+        "zh": "天天考查圣经",
+        "en": "Examined the Scriptures Every Day"
       },
       "note": {
-        "zh": "辩论三个安息日，有人信，也引起了骚乱。",
-        "en": "Three Sabbaths of reasoning; some believe and a riot follows."
+        "zh": "开放又查验。",
+        "en": "Open yet discerning."
       },
       "badge": {
-        "zh": "警戒",
-        "en": "Warning"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h2",
       "verses": [
-        10,
-        11,
-        12,
-        13,
-        14,
-        15
+        23
       ],
       "title": {
-        "zh": "庇哩亚人",
-        "en": "The Bereans"
+        "zh": "未识之神",
+        "en": "To an Unknown God"
       },
       "note": {
-        "zh": "天天考查圣经，甘心领受。",
-        "en": "They examine Scripture daily and receive eagerly."
+        "zh": "从听众的文化出发。",
+        "en": "Starting from the hearers' culture."
+      },
+      "badge": {
+        "zh": "历史回顾",
+        "en": "History"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        27
+      ],
+      "title": {
+        "zh": "他离我们各人不远",
+        "en": "He Is Not Far from Each of Us"
+      },
+      "note": {
+        "zh": "神愿意被人寻见。",
+        "en": "God wants to be found."
       },
       "badge": {
         "zh": "盼望",
@@ -178,103 +181,69 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23
+        30,
+        31
       ],
       "title": {
-        "zh": "未识之神",
-        "en": "The Unknown God"
+        "zh": "吩咐各处的人都要悔改",
+        "en": "All People Everywhere to Repent"
       },
       "note": {
-        "zh": "保罗从雅典人的坛说起。",
-        "en": "Paul begins with the Athenians' own altar."
+        "zh": "复活是审判的凭据。",
+        "en": "The resurrection is proof of judgment."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
-    },
-    {
-      "id": "h4",
-      "verses": [
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34
-      ],
-      "title": {
-        "zh": "创造主与复活",
-        "en": "Creator and Resurrection"
-      },
-      "note": {
-        "zh": "神不住人手所造的殿，已叫耶稣复活作凭据。",
-        "en": "God does not live in hand-made temples; he has raised Jesus as proof."
-      },
-      "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
-      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 11,
-      "word": "考查",
+      "verse": 1,
+      "word": "帖撒罗尼迦",
       "note": {
-        "zh": "仔细查验。",
-        "en": "Carefully checked."
+        "zh": "马其顿省的首府，今希腊塞萨洛尼基。",
+        "en": "Capital of Macedonia, today's Thessaloniki."
       }
     },
     {
-      "verse": 18,
-      "word": "伊壁鸠鲁和斯多亚",
+      "verse": 5,
+      "word": "耶孙",
       "note": {
-        "zh": "两大希腊哲学派别。",
-        "en": "Two major Greek schools."
+        "zh": "接待保罗的信徒。",
+        "en": "A believer who hosted Paul."
+      }
+    },
+    {
+      "verse": 16,
+      "word": "满城都是偶像",
+      "note": {
+        "zh": "雅典以众多神庙和神像闻名。",
+        "en": "Athens was famous for its many temples and statues."
       }
     },
     {
       "verse": 19,
-      "word": "亚略·巴古",
+      "word": "亚略巴古",
       "note": {
-        "zh": "雅典的议事处。",
-        "en": "Athens's council place."
+        "zh": "「战神山」，也指在那里开会的议会。",
+        "en": "'Hill of Ares', also the council meeting there."
       }
     },
     {
-      "verse": 23,
-      "word": "未识之神",
+      "verse": 34,
+      "word": "大马哩",
       "note": {
-        "zh": "坛上的字样。",
-        "en": "The inscription on the altar."
-      }
-    },
-    {
-      "verse": 28,
-      "word": "我们也是他所生的",
-      "note": {
-        "zh": "引用希腊诗人。",
-        "en": "Quoting Greek poets."
+        "zh": "路加特别记下一位女性信徒的名字。",
+        "en": "Luke specially names a woman believer."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "与人对话，先找他们已经有的好东西。今天你可以先肯定谁的什么？",
-    "en": "In conversation, start with the good people already have. Whose what could you affirm first today?"
+    "zh": "保罗在满城偶像的雅典，从对方的文化和诗句出发，带出对独一真神的认识。今天和不同信仰或没有信仰的朋友交谈，可以先认真聆听他们所看重的东西；同时也学习庇哩亚人，对所听到的教导既乐意接受，又用圣经去查验。",
+    "en": "In idol-filled Athens Paul started from his hearers' culture and poets to lead them to the one true God. When talking with friends of other faiths or none, first listen seriously to what they value; and learn from the Bereans, receiving teaching gladly while testing it by Scripture."
   }
 }

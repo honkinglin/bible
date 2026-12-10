@@ -2,55 +2,53 @@
   "bookId": "acts",
   "chapter": 16,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 16 章：腓立比的三个人",
-    "en": "Acts 16: Three People at Philippi"
+    "zh": "使徒行传 第 16 章：福音进入欧洲：腓立比",
+    "en": "Acts 16: The Gospel Enters Europe: Philippi"
   },
   "subtitle": {
     "zh": "当信主耶稣，你和你一家都必得救",
-    "en": "Believe in the Lord Jesus and you will be saved, you and your household."
+    "en": "Believe in the Lord Jesus and you will be saved, you and your household"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "保罗在路司得带提摩太同行，给他行了割礼（1–5）。圣灵禁止他们在亚细亚讲道，保罗见异象：马其顿人求他来帮助（6–10）。在腓立比，河边的妇女聚会，卖紫色布疋的吕底亚听道，主开导她的心，她全家受洗（11–15）。保罗赶出使女身上的鬼，主人们失了财利，把保罗、西拉拉到官长面前，被打后下在监里（16–24）。半夜祷告唱诗，地震监门开，禁卒要自杀，保罗喊住他，他问怎样得救，当夜全家受洗（25–34）。官长要释放他们，保罗说他们是罗马人，官长害怕，来劝他们离开（35–40）。",
-    "en": "Paul takes Timothy and circumcises him (1–5). The Spirit forbids Asia; Paul sees a Macedonian man calling for help (6–10). At Philippi, Lydia, a seller of purple, hears by the river; the Lord opens her heart and her household is baptized (11–15). Paul expels a spirit from a slave girl; her owners lose profit and drag Paul and Silas before magistrates; they are beaten and jailed (16–24). At midnight they pray and sing; an earthquake opens the doors; the jailer would kill himself but Paul stops him, asks how to be saved, and his household is baptized that night (25–34). The magistrates would release them; Paul points out they are Romans and the officials come to escort them out (35–40)."
+    "zh": "保罗在路司得收了提摩太同工，经过各城传达耶路撒冷的决议（1–5）。圣灵禁止他们在亚细亚讲道，保罗夜间见异象，一个马其顿人求他过去帮助，他们就往腓立比去（6–12）。卖紫色布的吕底亚听道，主开导她的心，她和全家受洗（13–15）。保罗赶出使女身上的巫鬼，她的主人失了财路，把保罗和西拉拖到官长面前，二人被打下监（16–24）。半夜他们祷告唱诗，地大震动，监门全开，禁卒要自杀，保罗阻止他；禁卒问怎样才能得救，他和全家都信了受洗（25–34）。官长要私下释放他们，保罗说他们是罗马人，要官长亲自领出去（35–40）。",
+    "en": "Paul takes Timothy as a co-worker at Lystra and delivers the Jerusalem decisions through the towns (1–5). The Spirit forbids them to preach in Asia; at night Paul sees a vision of a Macedonian begging him to come and help, so they go to Philippi (6–12). Lydia, a seller of purple cloth, listens; the Lord opens her heart, and she and her household are baptised (13–15). Paul casts a spirit out of a slave girl; her owners, their income gone, drag Paul and Silas before the magistrates, and they are beaten and jailed (16–24). At midnight they pray and sing; an earthquake opens the doors; the jailer is about to kill himself, but Paul stops him; he asks how to be saved, and he and his household believe and are baptised (25–34). When the magistrates want to release them quietly, Paul says they are Romans and asks the officials to escort them out themselves (35–40)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么保罗给提摩太行割礼？",
-        "en": "Why does Paul circumcise Timothy?"
+        "zh": "保罗为什么给提摩太行割礼？这与耶路撒冷会议的决定矛盾吗？",
+        "en": "Why did Paul circumcise Timothy? Does it contradict the Jerusalem Council?"
       },
       "answer": {
-        "zh": "提摩太的母亲是犹太人，父亲是希腊人，为了在犹太人中不致造成阻碍（3 节）。这与耶路撒冷会议刚决定外邦人不必受割礼并不矛盾：这里是为了宣教的方便，而不是得救的条件。后来保罗拒绝给提多行割礼（加拉太书 2 章）。",
-        "en": "Timothy's mother was Jewish and his father Greek; the act avoided hindrance among Jews (v. 3). It does not contradict the council: here it is for mission, not a condition of salvation. Paul refused it for Titus (Galatians 2)."
+        "zh": "刚刚耶路撒冷会议决定外邦人不必受割礼，保罗却给提摩太行了割礼，看起来矛盾。但提摩太的情况不同：他母亲是犹太信徒，父亲是希腊人，按当时犹太人的看法，母亲是犹太人的孩子算是犹太人。一个未受割礼的犹太人会让保罗在会堂里难以传道，所以保罗「因那些地方的犹太人」给他行割礼（3 节）。这不是得救的条件，而是为了福音的缘故。相反，提多是外邦人，保罗就坚决不让他受割礼（加 2:3）。这正是保罗「向犹太人就作犹太人」的原则（林前 9:20）。",
+        "en": "The Jerusalem Council had just decided Gentiles need not be circumcised, yet Paul circumcised Timothy, which looks contradictory. But Timothy's case differed: his mother was a Jewish believer and his father Greek, and by Jewish reckoning the child of a Jewish mother was Jewish. An uncircumcised Jew would hinder Paul's preaching in synagogues, so Paul circumcised him 'because of the Jews in that area' (v. 3). It was not a condition of salvation but for the gospel's sake. By contrast, Titus was a Gentile, and Paul firmly refused to have him circumcised (Gal 2:3). This is Paul's principle of becoming 'like a Jew to the Jews' (1 Cor 9:20)."
       },
       "relatedVerses": [
         1,
-        2,
         3,
-        4,
-        5
+        4
       ],
       "tag": {
-        "zh": "争议问题",
-        "en": "Contested Issues"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "圣灵禁止他们往亚细亚是什么意思？",
-        "en": "What does the Spirit forbidding Asia mean?"
+        "zh": "为什么圣灵禁止他们在亚细亚传道？",
+        "en": "Why did the Spirit forbid them to preach in Asia?"
       },
       "answer": {
-        "zh": "路加没有说明方式，只说圣灵和耶稣的灵不许。这说明引导可以是关闭一些门，使他们转向另一个方向。读者不必套用任何模式，但可以看到：计划被改变，不一定是失败。",
-        "en": "Luke does not say how; the Spirit of Jesus did not permit. Guidance can mean closed doors that turn them elsewhere. No pattern need be copied, but changed plans are not necessarily failure."
+        "zh": "6–7 节说圣灵「禁止」他们在亚细亚讲道，到了每西亚边界想往庇推尼去，「耶稣的灵却不许」。经文没有说圣灵是用什么方式拦阻的，可能是先知的话、环境的阻碍，甚至疾病（保罗在加拉太书 4:13 提到他是因身体有疾病才在那里传福音）。被拦阻并不表示亚细亚不重要，后来保罗在以弗所（亚细亚的首府）住了两年多（19 章）。这提醒我们，神的带领有时是关门，有时是开门；在不明白的时候，保罗仍然继续前行，直到异象临到。",
+        "en": "Verses 6–7 say the Spirit 'forbade' them to preach in Asia, and when they tried to enter Bithynia, 'the Spirit of Jesus would not permit them'. The text does not say how; perhaps a prophetic word, circumstances, or even illness (Paul says in Gal 4:13 that he first preached there because of an illness). Being blocked did not mean Asia was unimportant; later Paul stayed over two years in Ephesus, Asia's capital (ch. 19). God's guidance sometimes closes doors and sometimes opens them; not understanding, Paul kept moving until the vision came."
       },
       "relatedVerses": [
         6,
@@ -60,19 +58,19 @@
         10
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "使女的事怎么理解？",
-        "en": "How is the slave girl's story understood?"
+        "zh": "那个被巫鬼附着的使女是怎样的处境？",
+        "en": "What was the situation of the slave girl with a spirit?"
       },
       "answer": {
-        "zh": "她被主人利用来赚钱，她的处境是被剥削的。保罗赶鬼后，主人们关心的是失去的财利，而不是她。这个故事的读法有多种，包括对灵界与剥削的关注。读者应对被剥削、被控制的人有同情；若你或身边的人处于被胁迫、被贩卖或被剥削的状态，请联络当地的求助机构或紧急服务。",
-        "en": "She was used by owners for profit, an exploited person. After the exorcism the owners care about lost income, not her. Readings include spiritual and exploitation concerns. Have compassion for the exploited; if you or someone you know is being coerced, trafficked or exploited, contact local support agencies or emergency services."
+        "zh": "「巫鬼」原文是「皮同之灵」（pneuma pythōna），与希腊德尔斐神谕的蛇有关，当时人相信被这种灵附着的人能预言。她是一个女奴，她的主人们利用她的「占卜」大发其财（16 节）。她跟着保罗喊叫好几天，所说的话虽然是事实，保罗却不接受这种来源的见证。她得释放后，主人们不关心她的身心，只在乎「得利的指望没有了」。这个故事揭露了借宗教和超自然现象剥削弱势者的问题。经文没有交代她后来怎样，但她从被人操控的处境中得了自由。",
+        "en": "'A spirit of divination' is literally 'a python spirit' (pneuma pythōna), linked to the serpent of the Delphic oracle; people believed those possessed by it could foretell the future. She was a slave whose owners made a great deal of money from her 'fortune-telling' (v. 16). She followed Paul shouting for days; though her words were true, Paul would not accept testimony from that source. After her release, her owners cared nothing for her wellbeing, only that 'their hope of profit was gone'. The story exposes the exploitation of the vulnerable through religion and the supernatural. We are not told what became of her, but she was freed from being controlled by others."
       },
       "relatedVerses": [
         16,
@@ -81,53 +79,53 @@
         19
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "禁卒想自杀，保罗做了什么？",
-        "en": "What did Paul do when the jailer meant to kill himself?"
+        "zh": "「你和你一家都必得救」是否表示一个人信了，全家都自动得救？",
+        "en": "Does 'you and your household will be saved' mean one person's faith saves the whole family?"
       },
       "answer": {
-        "zh": "他看见囚犯逃走会受重罚，于是要自杀。保罗大声说：「不要伤害自己！」这是一个及时的阻止和关怀。若你或身边的人有自杀的念头，请立即联络当地的紧急服务或心理援助热线，不要独自面对。",
-        "en": "Believing prisoners had escaped, he expected severe punishment and tried to kill himself. Paul cried 'Do not harm yourself!', a timely word of care. If you or someone near you has thoughts of suicide, please contact local emergency services or a crisis line right away and do not face it alone."
+        "zh": "31 节不是说家主信了，家人就自动得救。32 节接着说保罗「把主的道讲给他和他全家的人听」，34 节说「他和全家都信了神」。每个人都需要听道和相信。不过这里和吕底亚（15 节）都提到「全家」受洗，在古代「家」包括配偶、子女、奴仆等。这些经文常被用于婴儿洗礼的讨论：主张婴儿洗礼的传统认为全家可能包括孩童，信徒的子女也属于约中；主张信徒洗礼的传统则指出经文说全家都听了道、都信了。经文没有明说家中是否有婴儿。",
+        "en": "Verse 31 does not mean the household is saved automatically because its head believed. Verse 32 says Paul 'spoke the word of the Lord to him and to everyone in his house', and verse 34 that 'he and his whole household rejoiced that they had come to believe in God'. Each person needed to hear and believe. Yet here and with Lydia (v. 15) whole 'households' were baptised, and in antiquity a household included spouse, children and servants. These texts often feature in debates over infant baptism: traditions that baptise infants see households as possibly including children and believers' children as belonging to the covenant; traditions practising believer's baptism note that the household heard and believed. The text does not say whether there were infants."
       },
       "relatedVerses": [
-        26,
-        27,
-        28,
-        29,
-        30
+        15,
+        31,
+        32,
+        33,
+        34
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "31 节「你和你一家」怎么理解？",
-        "en": "How is 'you and your household' (v. 31) understood?"
+        "zh": "保罗为什么在获释时才提出自己是罗马公民？",
+        "en": "Why did Paul only mention his Roman citizenship when released?"
       },
       "answer": {
-        "zh": "救恩的信息是对禁卒和他全家讲的（32 节），全家都信了，都受了洗，都喜乐（33–34 节）。关于「一家受洗」是否包含婴孩，教会内有不同的传统。读者可以并列了解。",
-        "en": "The message was spoken to the jailer and his whole household (v. 32); all believed, were baptized and rejoiced (vv. 33–34). Traditions differ on whether 'household baptism' includes infants. Readers may hold the views side by side."
+        "zh": "按罗马法律，未经审判就鞭打罗马公民是严重的违法，官长知道后就害怕了（38 节）。保罗为什么挨打时没有说？可能在混乱中他说了没人听，也可能他宁愿与没有公民身份的同工一同受苦。但他在离开时坚持官长亲自来领他们出去，并不是为了报复，而是公开恢复名誉，保护留在腓立比的新信徒，让当局知道这群人不是罪犯。腓立比是罗马的殖民地，居民以罗马身份为荣，这也正是他们被控告「传罗马人所不可受、不可行的规矩」的背景（21 节）。",
+        "en": "Under Roman law, beating a Roman citizen without trial was a serious crime, and the magistrates were alarmed when they learned of it (v. 38). Why did Paul not say so while being beaten? Perhaps he did amid the chaos and no one listened, or perhaps he preferred to suffer with co-workers who lacked citizenship. In insisting the officials escort them out, he was not seeking revenge but a public restoration of their reputation, protecting the new believers remaining in Philippi by showing the authorities that this group were not criminals. Philippi was a Roman colony whose citizens prided themselves on Roman identity, the background of the charge that they advocated 'customs unlawful for us Romans' (v. 21)."
       },
       "relatedVerses": [
-        30,
-        31,
-        32,
-        33,
-        34,
-        15
+        12,
+        21,
+        22,
+        37,
+        38,
+        39
       ],
       "tag": {
-        "zh": "争议问题",
-        "en": "Contested Issues"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -135,19 +133,15 @@
     {
       "id": "h1",
       "verses": [
-        6,
-        7,
-        8,
-        9,
-        10
+        9
       ],
       "title": {
-        "zh": "马其顿的呼声",
-        "en": "The Macedonian Call"
+        "zh": "请你过到马其顿来帮助我们",
+        "en": "Come Over to Macedonia"
       },
       "note": {
-        "zh": "圣灵关门，异象指引往马其顿。",
-        "en": "The Spirit closes a door; a vision points to Macedonia."
+        "zh": "福音进入欧洲。",
+        "en": "The gospel enters Europe."
       },
       "badge": {
         "zh": "关键转折",
@@ -157,123 +151,102 @@
     {
       "id": "h2",
       "verses": [
-        11,
-        12,
-        13,
-        14,
-        15
+        14
       ],
       "title": {
-        "zh": "吕底亚",
-        "en": "Lydia"
+        "zh": "主就开导她的心",
+        "en": "The Lord Opened Her Heart"
       },
       "note": {
-        "zh": "主开导她的心，她全家受洗，并接待使徒。",
-        "en": "The Lord opens her heart; her household is baptized and she hosts the apostles."
+        "zh": "信心是神的工作。",
+        "en": "Faith is God's work."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h3",
       "verses": [
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24
+        25
       ],
       "title": {
-        "zh": "使女与监狱",
-        "en": "The Slave Girl and the Prison"
+        "zh": "半夜祷告唱诗",
+        "en": "Praying and Singing at Midnight"
       },
       "note": {
-        "zh": "使女得释放，主人们失了财利，使徒被打下监。",
-        "en": "The girl is freed; owners lose profit; the apostles are beaten and jailed."
+        "zh": "在监狱中赞美神。",
+        "en": "Praising God in prison."
       },
       "badge": {
-        "zh": "警戒",
-        "en": "Warning"
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     },
     {
       "id": "h4",
       "verses": [
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34
+        31
       ],
       "title": {
-        "zh": "半夜的歌声",
-        "en": "Midnight Songs"
+        "zh": "当信主耶稣",
+        "en": "Believe in the Lord Jesus"
       },
       "note": {
-        "zh": "地震后，禁卒问如何得救，全家受洗。",
-        "en": "After the earthquake the jailer asks how to be saved; his household is baptized."
+        "zh": "得救的答案。",
+        "en": "The answer to salvation."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 3,
-      "word": "行了割礼",
+      "verse": 1,
+      "word": "提摩太",
       "note": {
-        "zh": "为了在犹太人中不致造成阻碍。",
-        "en": "To avoid hindrance among Jews."
+        "zh": "后来成为保罗最亲近的同工，提摩太前后书的收信人。",
+        "en": "Later Paul's closest co-worker, recipient of 1–2 Timothy."
       }
     },
     {
-      "verse": 9,
-      "word": "马其顿人",
+      "verse": 10,
+      "word": "我们",
       "note": {
-        "zh": "在欧洲的第一站。",
-        "en": "The first stop in Europe."
+        "zh": "叙述改用「我们」，传统认为作者路加从这里加入。",
+        "en": "The narrative shifts to 'we'; tradition holds that Luke joins here."
+      }
+    },
+    {
+      "verse": 13,
+      "word": "祷告的地方",
+      "note": {
+        "zh": "可能当地犹太男子不足十人，没有会堂。",
+        "en": "Perhaps too few Jewish men to form a synagogue."
       }
     },
     {
       "verse": 14,
-      "word": "紫色布疋",
+      "word": "紫色布",
       "note": {
-        "zh": "昂贵的织品。",
-        "en": "An expensive fabric."
+        "zh": "昂贵的布料，吕底亚可能颇有资产。",
+        "en": "An expensive fabric; Lydia was probably well off."
       }
     },
     {
-      "verse": 30,
-      "word": "得救",
+      "verse": 27,
+      "word": "拔刀要自杀",
       "note": {
-        "zh": "禁卒的问题。",
-        "en": "The jailer's question."
-      }
-    },
-    {
-      "verse": 37,
-      "word": "罗马人",
-      "note": {
-        "zh": "罗马公民受法律保护。",
-        "en": "Roman citizens had legal protection."
+        "zh": "看守失职的人可能要受重罚。",
+        "en": "Guards who lost prisoners could face severe punishment."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "在最黑暗的夜晚，有人唱诗，有人在听。你今天可以怎样成为一个让别人安心的声音？",
-    "en": "In the darkest night, some sing while others listen. How could you be a reassuring voice to someone today?"
+    "zh": "保罗和西拉被打下监，半夜仍然祷告唱诗，而他们的生命见证带领禁卒一家信主。今天如果你身处不公平或痛苦的处境，可以诚实地向神祷告，也可以留意身边像那位使女一样被利用、被控制的人，求神使用你帮助他们得到自由。",
+    "en": "Beaten and jailed, Paul and Silas still prayed and sang at midnight, and their witness led the jailer's household to faith. If you are in an unjust or painful situation, pray honestly to God; and notice people around you who, like the slave girl, are being used and controlled, asking God to use you to help them find freedom."
   }
 }
