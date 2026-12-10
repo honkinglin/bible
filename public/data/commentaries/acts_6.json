@@ -2,39 +2,36 @@
   "bookId": "acts",
   "chapter": 6,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 6 章：七位执事",
-    "en": "Acts 6: The Seven"
+    "zh": "使徒行传 第 6 章：选立七人与司提反被捕",
+    "en": "Acts 6: The Seven Chosen and Stephen Arrested"
   },
   "subtitle": {
     "zh": "我们要专心以祈祷、传道为事",
-    "en": "devote ourselves to prayer and to the ministry of the word."
+    "en": "will devote ourselves to prayer and to the ministry of the word"
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "门徒增多，说希腊话的犹太人向希伯来人抱怨，天天的供给忽略了他们的寡妇（1）。十二使徒请众人选出七个有好名声、被圣灵充满、智慧充足的人管理饭食，使徒自己专心祈祷传道（2–4）。大众喜悦，选了司提反等七人，使徒按手祷告（5–6）。神的道兴旺，有许多祭司也信从（7）。司提反行大奇事，几个会堂的人起来辩论，辩不过他，就买出人说他谤读摩西和神，设下假见证，把他带到公会（8–14）。公会的人看他的脸如同天使（15）。",
-    "en": "As disciples multiply, Greek-speaking Jews complain that their widows are overlooked in the daily distribution (1). The Twelve ask the community to choose seven men of good repute, full of the Spirit and wisdom, so the apostles can devote themselves to prayer and the word (2–4). The community agrees, picks Stephen and six others, and the apostles pray and lay hands on them (5–6). God's word spreads; many priests believe (7). Stephen does great wonders; men from several synagogues debate him and cannot win, so they hire false witnesses charging blasphemy against Moses and God (8–14). The council sees his face like an angel's (15)."
+    "zh": "门徒增多，说希腊话的犹太信徒向说希伯来话的发怨言，因为天天的供给忽略了他们的寡妇（1）。十二使徒说他们撇下神的道去管理饭食不合宜，叫众人选出七个有好名声、被圣灵充满、智慧充足的人管理这事，使徒则专心祈祷传道（2–4）。众人选了司提反、腓利等七人，使徒按手在他们头上，神的道兴旺，连许多祭司也信了（5–7）。司提反满有恩惠能力，行了大奇事，有几个会堂的人与他辩论，却敌不住他的智慧，就买通人作假见证，说他糟践圣所和律法，把他带到公会；众人看他的面貌好像天使（8–15）。",
+    "en": "As disciples multiply, Greek-speaking Jewish believers complain against the Hebrew speakers that their widows are overlooked in the daily distribution (1). The Twelve say it is not right for them to neglect God's word to serve tables, and ask the believers to choose seven men of good reputation, full of the Spirit and wisdom, for this task, while the apostles devote themselves to prayer and the word (2–4). Stephen, Philip and five others are chosen; the apostles lay hands on them, the word spreads, and many priests believe (5–7). Stephen, full of grace and power, does great signs; men from several synagogues debate him but cannot withstand his wisdom, so they bribe false witnesses who accuse him of speaking against the temple and the law; the council sees his face like an angel's (8–15)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "这场纠纷是什么？",
-        "en": "What was the dispute?"
+        "zh": "「说希腊话的犹太人」和「希伯来人」是谁？为什么会有冲突？",
+        "en": "Who were the 'Hellenists' and 'Hebrews', and why the conflict?"
       },
       "answer": {
-        "zh": "说希腊话的犹太人（常是从外地回来的）的寡妇，在日常的供给中被忽略了。这是早期教会第一次内部的不公平问题，反映了语言与文化的差异。教会的回应是认真面对，并让受影响一方的人（七人的名字多是希腊名）参与管理。",
-        "en": "Widows of Greek-speaking Jews (often from the diaspora) were overlooked in daily distribution: the church's first internal fairness problem, reflecting language and culture. The church took it seriously and had people from the affected side (the seven mostly have Greek names) share in the oversight."
+        "zh": "两群都是犹太信徒。「说希腊话的犹太人」（Hellenistai）多半是在巴勒斯坦以外长大、后来移居耶路撒冷的犹太人，以希腊语为主要语言；「希伯来人」则是本地、说亚兰语和希伯来语的犹太人。许多年长的散居犹太人回到耶路撒冷，希望死后葬在圣城，他们的遗孀在当地缺少亲族照顾，更依赖群体的供给。语言和文化的差异，加上资源分配的问题，使少数群体觉得被忽略。这显示早期教会也有真实的张力，并不是一个完美的群体。",
+        "en": "Both groups were Jewish believers. The 'Hellenists' were mostly Jews raised outside Palestine who later settled in Jerusalem, speaking Greek as their main language; the 'Hebrews' were local Jews speaking Aramaic and Hebrew. Many elderly Diaspora Jews moved to Jerusalem hoping to be buried in the holy city, and their widows, lacking local relatives, depended more on the community's provision. Differences of language and culture, plus questions of distribution, left the minority feeling neglected. It shows the early church had real tensions and was not a perfect community."
       },
       "relatedVerses": [
-        1,
-        2,
-        3,
-        5
+        1
       ],
       "tag": {
         "zh": "历史背景",
@@ -44,12 +41,12 @@
     {
       "id": "q2",
       "question": {
-        "zh": "这七个人是「执事」吗？",
-        "en": "Were the seven 'deacons'?"
+        "zh": "使徒怎样处理这个冲突？对今天的教会有什么启发？",
+        "en": "How did the apostles handle the conflict, and what does it teach churches today?"
       },
       "answer": {
-        "zh": "路加没有在这里称他们为「执事」，只说派他们管理这事。传统上常把他们看作执事制度的起源，但学者对此有不同看法；司提反与腓利后来也讲道。读者可以并列了解。",
-        "en": "Luke does not call them 'deacons' here, only that they are appointed over this task. Tradition often sees them as the origin of the diaconate; scholars differ, and Stephen and Philip also preach. Readers may hold both views."
+        "zh": "使徒没有忽视怨言，也没有亲自包揽一切，而是召集众门徒，提出清楚的标准：有好名声、被圣灵充满、智慧充足；然后让会众自己选出人来。值得注意的是，被选出的七人都有希腊名字，很可能多是来自那个觉得被忽略的群体，其中尼哥拉还是归信犹太教的外邦人。把权力交给少数群体中的人，是很有智慧的做法。同时使徒也清楚自己的优先次序：专心祈祷和传道。管理饭食并不比传道低等，被选出的人也必须被圣灵充满。",
+        "en": "The apostles did not ignore the complaint or take everything on themselves; they gathered the disciples, set clear criteria, good reputation, full of the Spirit and wisdom, and let the congregation choose. Notably, all seven have Greek names, likely mostly from the group that felt neglected, and Nicolas was a Gentile convert to Judaism. Entrusting responsibility to people from the minority was wise. The apostles also kept their priorities clear: prayer and the word. Serving tables was not inferior to preaching, and those chosen had to be full of the Spirit too."
       },
       "relatedVerses": [
         2,
@@ -59,69 +56,67 @@
         6
       ],
       "tag": {
-        "zh": "争议问题",
-        "en": "Contested Issues"
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "使徒为什么说「撇下神的道去管饭食不合宜」？",
-        "en": "Why say it is 'not right to neglect the word to serve tables'?"
+        "zh": "这七个人就是后来教会的「执事」吗？",
+        "en": "Were the Seven the first 'deacons'?"
       },
       "answer": {
-        "zh": "这并不是说服事饭食是低级的，而是说职分的分工：每人专注于自己的呼召。服事穷人的七人也要「被圣灵充满」，说明这工作同样属灵。",
-        "en": "This does not make serving tables lowly but divides labor: each focuses on their calling. The seven must be 'full of the Spirit' too, showing the work is equally spiritual."
+        "zh": "2 节「管理饭食」原文是 diakonein trapezais，「服事饭桌」，与「执事」（diakonos）同一个字根，所以教会传统常把这七人看作执事职分的开始。但经文没有称他们为「执事」，而且接下来司提反和腓利最为人知的是讲道和传福音，而不只是分配食物。所以有学者认为这七人是一个为特定需要设立的职分，后来教会的执事制度（提前 3:8–13）是逐渐发展出来的。不同教会对执事的职责和资格也有不同的理解。",
+        "en": "'Serve tables' in verse 2 is diakonein trapezais, sharing a root with 'deacon' (diakonos), so church tradition often sees the Seven as the origin of the diaconate. But the text never calls them 'deacons', and Stephen and Philip are best known afterwards for preaching and evangelism, not only distributing food. So some scholars see the Seven as an office set up for a specific need, with the later diaconate (1 Tim 3:8–13) developing gradually. Churches also understand deacons' duties and qualifications differently."
       },
       "relatedVerses": [
         2,
         3,
-        4
+        6
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "司提反被控告什么？",
-        "en": "What is Stephen charged with?"
+        "zh": "司提反被控告「糟践圣所和律法」，这个指控公平吗？",
+        "en": "Was the charge that Stephen spoke against the temple and law fair?"
       },
       "answer": {
-        "zh": "控告是谤读摩西、神，糟践圣所和律法，并说耶稣要毁坏此地（11–14 节）。路加称这是「假见证」，但这些指控与他的教导有一定关联，下一章的演说会回应。读者需注意：宗教上的控告被用来煽动群众。",
-        "en": "Charges: blaspheming Moses and God, speaking against the temple and law, saying Jesus will destroy this place (vv. 11–14). Luke calls them false testimony though they touch his teaching; the next chapter answers. Note religious accusation used to stir crowds."
+        "zh": "控告者是被买通的假见证人（11、13 节），这与耶稣受审时的情形相似（可 14:57–58）。从 7 章司提反的讲论来看，他并没有贬低律法，反而说律法是「活泼的圣言」（7:38）；但他确实强调神不局限于圣殿，「至高者并不住人手所造的」（7:48），这对把圣殿视为身份核心的人来说是严重的挑战。所以指控扭曲了他的意思：他不是反对圣殿和律法，而是说它们指向耶稣，神的同在也不被一座建筑所限制。",
+        "en": "The accusers were bribed false witnesses (vv. 11, 13), much as at Jesus' trial (Mark 14:57–58). From Stephen's speech in chapter 7, he did not belittle the law but called it 'living words' (7:38); yet he did stress that God is not confined to the temple, 'the Most High does not dwell in houses made by human hands' (7:48), a serious challenge to those for whom the temple was central to identity. So the charge distorted his meaning: he was not against the temple and law but said they point to Jesus, and God's presence is not limited to a building."
       },
       "relatedVerses": [
-        9,
-        10,
         11,
         12,
         13,
         14
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "7 节有祭司信从有什么意义？",
-        "en": "What does priests believing (v. 7) mean?"
+        "zh": "「许多祭司也信从了这道」有什么意义？",
+        "en": "What is the significance of 'many priests became obedient to the faith'?"
       },
       "answer": {
-        "zh": "这说明福音也在耶路撒冷的宗教圈内被接受。教会的增长是各种阶层都有，而不是单一群体。",
-        "en": "Shows the gospel was received within Jerusalem's religious circles too; growth spanned many groups rather than one."
+        "zh": "7 节是使徒行传中的一个阶段性总结：神的道兴旺，门徒数目大大增加，连许多祭司也信了。当时耶路撒冷有数以千计的普通祭司，他们轮班在圣殿供职，与掌权的大祭司家族不同，大多生活并不富裕。他们的归信显示，福音不只是在边缘人群中传开，也进入了圣殿体系的内部。这也说明早期教会并没有立刻与犹太教决裂，信徒仍然在圣殿敬拜，许多犹太人认为相信耶稣就是忠于以色列的信仰。",
+        "en": "Verse 7 is one of Acts' progress summaries: the word spread, disciples increased greatly, and many priests believed. Jerusalem then had thousands of ordinary priests serving the temple in rotation, unlike the ruling high-priestly families, and most were not wealthy. Their conversion shows the gospel spreading not only on the margins but into the temple system itself. It also shows the early church did not immediately break with Judaism; believers still worshipped in the temple, and many Jews saw believing in Jesus as faithfulness to Israel's faith."
       },
       "relatedVerses": [
         7
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -129,37 +124,15 @@
     {
       "id": "h1",
       "verses": [
-        1
+        3
       ],
       "title": {
-        "zh": "寡妇被忽略",
-        "en": "Widows Overlooked"
+        "zh": "被圣灵充满、智慧充足",
+        "en": "Full of the Spirit and Wisdom"
       },
       "note": {
-        "zh": "说希腊话的寡妇在日常供给中被忽略。",
-        "en": "Greek-speaking widows are overlooked in the daily distribution."
-      },
-      "badge": {
-        "zh": "警戒",
-        "en": "Warning"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "title": {
-        "zh": "选出七人",
-        "en": "Seven Chosen"
-      },
-      "note": {
-        "zh": "有好名声、被圣灵充满、智慧充足的人管理事务。",
-        "en": "Men of good repute, full of Spirit and wisdom, oversee the task."
+        "zh": "服事饭桌也需要属灵的品格。",
+        "en": "Serving tables also needs spiritual character."
       },
       "badge": {
         "zh": "核心教导",
@@ -167,18 +140,35 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h2",
       "verses": [
-        7,
-        8
+        4
       ],
       "title": {
-        "zh": "神的道兴旺",
-        "en": "The Word Spreads"
+        "zh": "专心以祈祷、传道为事",
+        "en": "Devoted to Prayer and the Word"
       },
       "note": {
-        "zh": "门徒加增，祭司也信从，司提反行大奇事。",
-        "en": "Disciples multiply, priests believe, Stephen works wonders."
+        "zh": "领袖要清楚自己的优先次序。",
+        "en": "Leaders need clear priorities."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        7
+      ],
+      "title": {
+        "zh": "神的道兴旺起来",
+        "en": "The Word of God Spread"
+      },
+      "note": {
+        "zh": "处理好冲突后教会更兴旺。",
+        "en": "The church grows after handling conflict well."
       },
       "badge": {
         "zh": "盼望",
@@ -188,72 +178,66 @@
     {
       "id": "h4",
       "verses": [
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
         15
       ],
       "title": {
-        "zh": "假见证",
-        "en": "False Witnesses"
+        "zh": "好像天使的面貌",
+        "en": "Like the Face of an Angel"
       },
       "note": {
-        "zh": "辩论不过，就买出人，设假见证。",
-        "en": "Unable to win the debate, they hire false witnesses."
+        "zh": "受诬告时仍显出神的荣光。",
+        "en": "God's glory shows even under false accusation."
       },
       "badge": {
-        "zh": "警戒",
-        "en": "Warning"
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 1,
-      "word": "希腊话的犹太人",
+      "word": "寡妇",
       "note": {
-        "zh": "说希腊话、可能来自外地的犹太人。",
-        "en": "Greek-speaking Jews, perhaps from the diaspora."
+        "zh": "当时寡妇多缺乏经济来源，旧约一再吩咐照顾她们。",
+        "en": "Widows often lacked income; the Old Testament repeatedly commands their care."
       }
     },
     {
-      "verse": 3,
-      "word": "好名声",
+      "verse": 5,
+      "word": "尼哥拉",
       "note": {
-        "zh": "被公认的品格。",
-        "en": "Recognized character."
+        "zh": "「进犹太教的」，即归信犹太教的外邦人。",
+        "en": "A 'proselyte', a Gentile convert to Judaism."
       }
     },
     {
       "verse": 6,
       "word": "按手",
       "note": {
-        "zh": "委任与祝福的动作。",
-        "en": "An act of commissioning and blessing."
+        "zh": "表示委派和祝福。",
+        "en": "Signifying commissioning and blessing."
       }
     },
     {
-      "verse": 11,
-      "word": "买出人",
+      "verse": 9,
+      "word": "利百地拿会堂",
       "note": {
-        "zh": "暗中收买。",
-        "en": "Secretly bribed."
+        "zh": "可能由获释的奴隶或其后代组成。",
+        "en": "Probably made up of freed slaves or their descendants."
       }
     },
     {
       "verse": 15,
       "word": "天使的面貌",
       "note": {
-        "zh": "平静光明的神情。",
-        "en": "A calm and radiant look."
+        "zh": "可能呼应摩西下山时脸面发光（出 34:29）。",
+        "en": "Perhaps echoing Moses' shining face (Ex 34:29)."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "教会第一次遇到不公平时，是先倾听被忽略的人。你身边有没有谁，是需要被先听到的？",
-    "en": "The church's first answer to unfairness was to listen to the overlooked. Is there someone near you who needs to be heard first?"
+    "zh": "早期教会也有被忽略的人和怨言，使徒却认真聆听，让少数群体中的人参与解决问题。今天可以想一想，你的群体中是否有人因为语言、文化或背景而被忽略；也可以留意，任何服事都需要被圣灵充满，没有高低之分。",
+    "en": "The early church too had overlooked people and complaints, yet the apostles listened seriously and let members of the minority help solve the problem. Today consider whether anyone in your community is overlooked because of language, culture or background; and remember that every kind of service needs the Spirit's filling, with no higher or lower."
   }
 }
