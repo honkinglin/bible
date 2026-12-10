@@ -2,33 +2,33 @@
   "bookId": "acts",
   "chapter": 22,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-10",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 22 章：保罗的见证",
-    "en": "Acts 22: Paul's Testimony to the Crowd"
+    "zh": "使徒行传 第 22 章：保罗在圣殿台阶上的申辩",
+    "en": "Acts 22: Paul's Defence on the Temple Steps"
   },
   "subtitle": {
-    "zh": "你要将所看见的，所听见的，对着万人为他作见证",
-    "en": "You will be His witness to everyone of what you have seen and heard."
+    "zh": "起来，求告他的名受洗，洗去你的罪",
+    "en": "Get up, be baptized, and wash your sins away, calling on His name"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "保罗站在台阶上，用希伯来话对百姓说话（1–2）。他自述生在大数、长在耶路撒冷、在迦玛列门下受教，曾逼迫这道，直到死地，无论男女（3–5）。又说大马士革路上的异象与亚拿尼亚的话（6–16）。他在殿里祷告，主叫他离开耶路撒冷，差他远远地往外邦人那里去（17–21）。众人一听到「外邦人」，就喊着要除掉他（22–23）。千夫长要用鞭子拷问，保罗说自己是罗马人，众人就退去，千夫长也害怕（24–29）。次日千夫长招聚公会，要知实情（30）。",
-    "en": "Paul addresses the crowd in Hebrew from the steps (1–2). He tells of birth in Tarsus, education under Gamaliel, persecuting the Way to death, men and women alike (3–5), the Damascus road vision and Ananias's words (6–16), and a vision in the temple telling him to leave and be sent far to the Gentiles (17–21). At the word 'Gentiles' the crowd shouts for his death (22–23). The tribune orders flogging; Paul says he is a Roman citizen and they draw back in fear (24–29). Next day the tribune convenes the council (30)."
+    "zh": "保罗用希伯来话对群众说话，他们就更加安静（1–2）。他说自己是犹太人，在迦玛列门下受教，曾热心逼迫信这道的人（3–5）。他讲述在往大马士革的路上被大光照着，听见耶稣的声音；亚拿尼亚为他按手，叫他受洗，洗去他的罪（6–16）。后来他在圣殿祷告时魂游象外，主差他远远地往外邦人那里去（17–21）。众人听到「外邦人」就大声喊叫，要除掉他（22–23）。千夫长要用鞭子拷问他，保罗问鞭打未定罪的罗马人是否合例，千夫长就害怕了，第二天把他带到公会面前（24–30）。",
+    "en": "Paul addresses the crowd in Hebrew, and they grow quieter (1–2). He says he is a Jew, trained under Gamaliel, who once zealously persecuted followers of the Way (3–5). He recounts the great light on the road to Damascus and Jesus' voice; Ananias laid hands on him and told him to be baptised and wash his sins away (6–16). Later, praying in the temple, he fell into a trance, and the Lord sent him far away to the Gentiles (17–21). At the word 'Gentiles' the crowd shouts for his death (22–23). The commander orders him examined by flogging, but Paul asks whether it is lawful to flog an uncondemned Roman citizen; the commander is alarmed and next day brings him before the council (24–30)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么保罗要先讲自己的背景？",
-        "en": "Why does Paul first give his background?"
+        "zh": "保罗为什么强调自己是犹太人和在迦玛列门下受教？",
+        "en": "Why did Paul stress being a Jew trained under Gamaliel?"
       },
       "answer": {
-        "zh": "他强调自己与听众同样热心于律法，也曾逼迫这道，所以是从内部讲述转变。这是向对立的听众建立共同点的方式。",
-        "en": "He stresses he shared their zeal for the law and persecuted the Way, telling the change from within, a way to find common ground with opposing hearers."
+        "zh": "群众指控保罗反对犹太民族、律法和圣殿，所以保罗一开口就用希伯来话（可能是亚兰语），称他们为「诸位父兄」，说自己是犹太人，在耶路撒冷长大，在迦玛列门下按祖宗严紧的律法受教，「热心事奉神，像你们众人今日一样」（3 节）。迦玛列是当时最受尊敬的拉比之一（5:34）。保罗不是在否认自己的过去，而是表明他与听众站在同一传统中，他相信耶稣不是背弃以色列的神，而是这位神亲自向他显现。他对同胞怀着深厚的认同和爱（罗 9:1–5）。",
+        "en": "The crowd accused Paul of opposing the Jewish people, the law and the temple, so he spoke in Hebrew (probably Aramaic), addressed them as 'brothers and fathers', and said he was a Jew raised in Jerusalem, trained under Gamaliel in the strict law of their fathers, 'just as zealous for God as any of you are today' (v. 3). Gamaliel was among the most respected rabbis of the day (5:34). Paul was not disowning his past but showing he stood in the same tradition as his hearers; believing in Jesus was not abandoning Israel's God, for that very God had appeared to him. He had deep identification with and love for his people (Rom 9:1–5)."
       },
       "relatedVerses": [
         1,
@@ -38,27 +38,21 @@
         5
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "与第 9 章的记载有什么不同？",
-        "en": "How does this differ from Acts 9?"
+        "zh": "「受洗，洗去你的罪」是否表示洗礼本身能除罪？",
+        "en": "Does 'be baptised and wash your sins away' mean baptism itself removes sin?"
       },
       "answer": {
-        "zh": "同样的事件，这里强调亚拿尼亚是遵守律法的虔诚人（12 节），并有圣殿中的异象（17–21 节），以适应犹太听众。关于同行者「听见声音」与「没听明」的细节，学者有不同调和的方式（徒 9:7）。",
-        "en": "The same event, but here Ananias is a law-observant man (v. 12) and a temple vision is added (vv. 17–21), suited to Jewish hearers. Scholars harmonize the 'heard the sound' vs 'did not understand' detail in different ways (Acts 9:7)."
+        "zh": "16 节亚拿尼亚对保罗说「起来，求告他的名受洗，洗去你的罪」。不同传统对此理解不同：天主教、东正教和部分新教（如路德宗、基督教会）认为洗礼是神施恩赦罪的途径；许多福音派传统则认为洗礼是内在洁净的外在记号和公开表明。值得注意的是，经文把受洗和「求告他的名」连在一起，赦罪最终是神的作为，是透过信靠耶稣而得；同时新约也一贯把信和受洗紧密相连（2:38），并没有把受洗当作可有可无的事。",
+        "en": "In verse 16 Ananias tells Paul, 'Get up, be baptised, and wash your sins away, calling on his name.' Traditions differ: Catholic, Orthodox and some Protestant traditions (such as Lutherans and Churches of Christ) see baptism as a means by which God graciously forgives sins; many evangelical traditions see it as the outward sign and public declaration of inner cleansing. Notably, the text links baptism with 'calling on his name'; forgiveness is ultimately God's work received through trust in Jesus; yet the New Testament consistently ties faith and baptism closely (2:38) and never treats baptism as optional."
       },
       "relatedVerses": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
         12,
         13,
         14,
@@ -66,19 +60,19 @@
         16
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "为什么「外邦人」三个字引起暴怒？",
-        "en": "Why does the word 'Gentiles' provoke fury?"
+        "zh": "为什么一提到「外邦人」，群众就爆发了？",
+        "en": "Why did the crowd erupt at the mention of 'Gentiles'?"
       },
       "answer": {
-        "zh": "听众期望以色列蒙恩，对神差往外邦人感到威胁。这里的冲突是对「谁属于神的子民」的理解，而不是对一个民族的整体评价。读者不应由此推出任何对犹太人的偏见。",
-        "en": "The hearers hoped for Israel's favor and felt threatened by being sent to Gentiles. The conflict is over who belongs to God's people, not a verdict on a whole people. It must not support prejudice against Jews."
+        "zh": "群众安静地听保罗讲述归主经过，直到他说主差他「远远地往外邦人那里去」（21 节），才大声喊叫「这样的人，从世上除掉他吧」。在罗马占领、民族情绪高涨的时代，暗示外邦人可以不经成为犹太人就同享以色列的盼望，被许多人看作背叛民族。约拿的故事里也有类似的张力，神怜悯外邦的尼尼微，先知却发怒。这里的反应来自特定历史处境中的群众，不应被用来概括犹太民族；保罗本人和许多早期信徒都是犹太人，而外邦人蒙福本来就是神对亚伯拉罕的应许（创 12:3）。",
+        "en": "The crowd listened quietly to Paul's conversion story until he said the Lord sent him 'far away to the Gentiles' (v. 21), then shouted, 'Rid the earth of him!' Under Roman occupation, with national feeling running high, suggesting Gentiles could share Israel's hope without becoming Jews was seen by many as betrayal of the nation. Jonah's story shows a similar tension: God pitied Gentile Nineveh, and the prophet was angry. This reaction came from a crowd in a specific historical setting and should not be generalised to the Jewish people; Paul and many early believers were Jews, and blessing for the nations was God's promise to Abraham (Gen 12:3)."
       },
       "relatedVerses": [
         21,
@@ -86,19 +80,41 @@
         23
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "罗马公民身份为什么重要？",
-        "en": "Why does Roman citizenship matter?"
+        "zh": "保罗在殿里魂游象外的异象有什么意义？",
+        "en": "What is the significance of Paul's trance in the temple?"
       },
       "answer": {
-        "zh": "罗马公民不得未经审判被鞭打，保罗借此避免了拷问。这是对合法权利的运用，而不是回避苦难。保罗在腓立比时没有马上说，这里则及时说了（徒 16:37）。",
-        "en": "Roman citizens could not be flogged without trial; Paul used it to avoid interrogation, using a legal right rather than avoiding suffering. At Philippi he spoke after the beating, here in time (Acts 16:37)."
+        "zh": "17–21 节记载保罗回到耶路撒冷后在圣殿祷告，魂游象外，主吩咐他快离开耶路撒冷，因为这里的人不会领受他的见证。保罗起初还和主争辩，认为他过去逼迫信徒、看守杀司提反之人的衣裳，正好使他成为有说服力的见证人。主却说「你去吧！我要差你远远地往外邦人那里去」。这个细节只出现在 22 章，9 章没有记载。保罗刻意提到他是在圣殿中祷告时领受这个使命，向群众表明他并没有轻视圣殿，他的外邦使命正是从这神圣的地方发出的。",
+        "en": "Verses 17–21 record that after returning to Jerusalem Paul was praying in the temple, fell into a trance, and the Lord told him to leave quickly because the people would not accept his testimony. Paul at first argued, thinking that his past persecution and guarding the coats of Stephen's killers made him a persuasive witness. But the Lord said, 'Go! I will send you far away to the Gentiles.' This detail appears only in chapter 22, not chapter 9. Paul deliberately notes he received this commission while praying in the temple, showing the crowd he did not despise the temple; his Gentile mission came from that holy place."
+      },
+      "relatedVerses": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「我生来就是」罗马人有什么意思？",
+        "en": "What does 'I was born a citizen' mean?"
+      },
+      "answer": {
+        "zh": "千夫长说「我用许多银子才入了罗马的民籍」，保罗说「我生来就是」（28 节）。罗马公民身份可以出生得来、获得释放或因功获赐，在革老丢年间也有人通过贿赂官员买得。千夫长名叫革老丢吕西亚，可能就是在革老丢年间取得公民身份时采用了皇帝的名字。保罗生来是公民，表示他的父亲或祖先已经是公民，在社会地位上甚至高于千夫长。未经审判鞭打公民是违法的，「鞭子拷问」是用带有金属或骨头的皮鞭，可能致人残废甚至死亡。保罗善用合法的权利保护自己。",
+        "en": "The commander said, 'I paid a high price for my citizenship', and Paul replied, 'But I was born a citizen' (v. 28). Roman citizenship could come by birth, by manumission or as a reward, and under Claudius some bought it by bribing officials. The commander's name, Claudius Lysias, suggests he took the emperor's name on gaining citizenship under Claudius. Paul's citizenship by birth meant his father or ancestors were already citizens, giving him social standing even above the commander. Flogging an uncondemned citizen was illegal; 'examination by flogging' used a scourge with metal or bone that could maim or kill. Paul used his legal rights wisely to protect himself."
       },
       "relatedVerses": [
         24,
@@ -112,172 +128,126 @@
         "zh": "历史背景",
         "en": "Historical Background"
       }
-    },
-    {
-      "id": "q5",
-      "question": {
-        "zh": "4–5 节保罗说他锁拿「无论男女」是什么意思？",
-        "en": "What does Paul's 'both men and women' (vv. 4–5) show?"
-      },
-      "answer": {
-        "zh": "保罗承认他曾伤害过男人和女人，这不是自夸，而是认罪的叙述。这提醒读者：一个人可以真诚地行恶，也可以被改变。这并不免除他所伤害的人的苦痛。",
-        "en": "Paul acknowledges having harmed both men and women, a confession rather than boast. A person can sincerely do wrong and be changed, though this does not erase the suffering of those harmed."
-      },
-      "relatedVerses": [
-        3,
-        4,
-        5
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
     }
   ],
   "keyHighlights": [
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5
+        3
       ],
       "title": {
-        "zh": "保罗的背景",
-        "en": "Paul's Background"
+        "zh": "热心事奉神，像你们众人今日一样",
+        "en": "Zealous for God as You Are"
       },
       "note": {
-        "zh": "生在大数，在迦玛列门下受教，曾逼迫这道。",
-        "en": "Born in Tarsus, taught by Gamaliel, once persecuted the Way."
+        "zh": "保罗认同他的同胞。",
+        "en": "Paul identifies with his people."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     },
     {
       "id": "h2",
       "verses": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16
+        10
       ],
       "title": {
-        "zh": "大马士革的经历",
-        "en": "The Damascus Road"
+        "zh": "主啊，我当做什么",
+        "en": "What Should I Do, Lord?"
       },
       "note": {
-        "zh": "主向他显现，亚拿尼亚说他将为主作见证。",
-        "en": "The Lord appears; Ananias says he will be a witness."
-      },
-      "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
-      }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23
-      ],
-      "title": {
-        "zh": "差往外邦人",
-        "en": "Sent to the Gentiles"
-      },
-      "note": {
-        "zh": "主差他远往外邦人那里，众人听见就喊叫。",
-        "en": "The Lord sends him to the Gentiles; the crowd cries out."
-      },
-      "badge": {
-        "zh": "警戒",
-        "en": "Warning"
-      }
-    },
-    {
-      "id": "h4",
-      "verses": [
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30
-      ],
-      "title": {
-        "zh": "罗马公民",
-        "en": "Roman Citizen"
-      },
-      "note": {
-        "zh": "保罗说出身份，避免被鞭打。",
-        "en": "Paul states his status and avoids flogging."
+        "zh": "归主后的第一个问题。",
+        "en": "The first question after conversion."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "现在你为什么耽延呢",
+        "en": "What Are You Waiting For?"
+      },
+      "note": {
+        "zh": "回应神不要拖延。",
+        "en": "Do not delay responding to God."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        21
+      ],
+      "title": {
+        "zh": "远远地往外邦人那里去",
+        "en": "Far Away to the Gentiles"
+      },
+      "note": {
+        "zh": "保罗使命的源头。",
+        "en": "The source of Paul's mission."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 2,
-      "word": "希伯来话",
-      "note": {
-        "zh": "亚兰语一类的本地语言。",
-        "en": "Aramaic-type local language."
-      }
-    },
-    {
       "verse": 3,
       "word": "迦玛列",
       "note": {
-        "zh": "著名的教法师。",
-        "en": "A famed teacher of the law."
+        "zh": "著名的法利赛拉比，希列的孙子（传统说法）。",
+        "en": "A renowned Pharisee rabbi, traditionally Hillel's grandson."
       }
     },
     {
-      "verse": 14,
-      "word": "义者",
+      "verse": 9,
+      "word": "却没有听明白",
       "note": {
-        "zh": "指耶稣。",
-        "en": "Refers to Jesus."
+        "zh": "与 9:7 的记载可以互相补充。",
+        "en": "Complements the account in 9:7."
       }
     },
     {
-      "verse": 16,
-      "word": "洗去你的罪",
+      "verse": 12,
+      "word": "亚拿尼亚",
       "note": {
-        "zh": "受洗的象征意义。",
-        "en": "The symbolism of baptism."
+        "zh": "保罗特别强调他是「按律法是虔诚人」。",
+        "en": "Paul stresses he was 'devout according to the law'."
       }
     },
     {
-      "verse": 28,
-      "word": "民籍",
+      "verse": 20,
+      "word": "司提反",
       "note": {
-        "zh": "罗马公民身份。",
-        "en": "Roman citizenship."
+        "zh": "保罗始终记得自己参与过的罪。",
+        "en": "Paul never forgot his part in that sin."
+      }
+    },
+    {
+      "verse": 23,
+      "word": "把尘土向天扬起",
+      "note": {
+        "zh": "表示极度愤怒或抗议。",
+        "en": "An expression of fury or protest."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "曾经的立场不必隐藏，也可以成为见证。你的过去有没有一个可以诚实说出的部分？",
-    "en": "Past stances need not be hidden and can become testimony. Is there a part of your past you could honestly share?"
+    "zh": "保罗向敌视他的群众讲述自己的故事，没有隐藏过去逼迫信徒的罪，也没有放弃自己犹太人的身份。今天你也可以诚实地分享神怎样改变了你，包括你的失败；同时也可以学习保罗，在受到不公平对待时，合法、冷静地保护自己的权利。",
+    "en": "Paul told his story to a hostile crowd without hiding his past persecution of believers or giving up his Jewish identity. You too can share honestly how God has changed you, failures included; and learn from Paul to protect your rights calmly and lawfully when treated unjustly."
   }
 }

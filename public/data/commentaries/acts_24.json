@@ -2,42 +2,40 @@
   "bookId": "acts",
   "chapter": 24,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-10",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 24 章：腓力斯面前",
-    "en": "Acts 24: Before Felix"
+    "zh": "使徒行传 第 24 章：保罗在腓力斯面前",
+    "en": "Acts 24: Paul Before Felix"
   },
   "subtitle": {
-    "zh": "对 神对人，常存无亏的良心",
+    "zh": "我因此自己勉励，对神对人，常存无亏的良心",
     "en": "I strive always to maintain a clear conscience before God and man"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "五天后大祭司亚拿尼亚和辩士帖土罗向巡抚腓力斯控告保罗，说他像瘟疫一般鼓动犹太人生乱，是拿撒勒教党的头目，又想污秽圣殿（1–9）。保罗辩解：我上耶路撒冷才十二天，没有在殿里、会堂或城里与人辩论、聚众；我承认事奉祖宗的神，信律法与先知书，盼望死人复活，自己勉励常存无亏的良心（10–21）。腓力斯详细晓得这道，把案子推延，吩咐宽待保罗（22–23）。几天后腓力斯与夫人听保罗讲公义、节制、将来的审判，他恐惧，却盼望得贿赂，过了两年仍留保罗在监里（24–27）。",
-    "en": "Five days later the high priest Ananias and the lawyer Tertullus accuse Paul before Governor Felix as a plague, a ringleader of the Nazarene sect and one who tried to defile the temple (1–9). Paul replies: only twelve days since he went up; he was not found arguing or stirring a crowd; he serves the God of his fathers according to the Way, believes the Law and Prophets, hopes for the resurrection and strives for a clear conscience (10–21). Felix, well informed of the Way, adjourns and orders kind treatment (22–23). Days later Felix and Drusilla hear Paul on righteousness, self-control and judgment; Felix is afraid but hopes for a bribe, and after two years leaves Paul in prison (24–27)."
+    "zh": "五天后，大祭司亚拿尼亚带着辩士帖土罗来到凯撒利亚，帖土罗先奉承巡抚腓力斯，再控告保罗是瘟疫，是拿撒勒教党的头目，又想污秽圣殿（1–9）。保罗申辩说他上耶路撒冷才十二天，没有在殿里争论或煽动百姓；他承认按着被称为异端的「道」事奉祖宗的神，相信律法和先知书，盼望死人无论善恶都要复活，并常存无亏的良心（10–21）。腓力斯借故延期（22–23）。后来他和妻子土西拉叫保罗来讲论信基督的道，保罗讲到公义、节制和将来的审判，腓力斯甚觉恐惧；他盼望保罗送他银钱，把保罗留在监里两年（24–27）。",
+    "en": "Five days later the high priest Ananias comes to Caesarea with the orator Tertullus, who flatters Governor Felix, then accuses Paul of being a plague, a ringleader of the Nazarene sect, who tried to desecrate the temple (1–9). Paul replies that he went up to Jerusalem only twelve days earlier and stirred up no one; he confesses that he worships the God of his fathers according to the Way, which they call a sect, believing the Law and the Prophets, hoping in a resurrection of both righteous and wicked, and keeping a clear conscience (10–21). Felix adjourns the case (22–23). Later he and his wife Drusilla send for Paul to hear about faith in Christ; as Paul speaks of righteousness, self-control and judgment, Felix is afraid; hoping for a bribe, he keeps Paul in prison for two years (24–27)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
         "zh": "帖土罗的控告有什么特点？",
-        "en": "What marks Tertullus's accusation?"
+        "en": "What characterises Tertullus's accusation?"
       },
       "answer": {
-        "zh": "他先奉承腓力斯，再把保罗描述成「瘟疫」「鼓动生乱」，是把宗教争论转为政治威胁的典型手法。这类标签化的指控在历史中重复出现，值得警惕。",
-        "en": "He flatters Felix, then labels Paul a 'plague' and agitator, a typical move turning religious dispute into political threat. Such labeling recurs in history and deserves vigilance."
+        "zh": "帖土罗是一位职业辩士，他以一大段奉承开始，说腓力斯使百姓「大享太平」，又「事事」改正（2–3 节）。事实上，罗马史学家塔西佗形容腓力斯「以奴隶的心行使君王的权柄」，他的任期内犹太地动荡不安。帖土罗的指控有三项：保罗是「瘟疫」，在各地煽动犹太人生乱，这在罗马人听来是政治罪；他是「拿撒勒教党的头目」；他想污秽圣殿。前两项意在让罗马当局视他为扰乱治安的人。法庭上的修辞技巧与真相往往不是一回事。",
+        "en": "Tertullus, a professional orator, opened with lavish flattery, saying Felix had brought 'great peace' and reforms 'in every way' (vv. 2–3). In fact the Roman historian Tacitus described Felix as wielding 'the power of a king with the mind of a slave', and Judea was turbulent under him. Tertullus made three charges: Paul was a 'plague' stirring up riots among Jews everywhere, a political crime in Roman ears; a 'ringleader of the Nazarene sect'; and one who tried to desecrate the temple. The first two aimed to make Rome see him as a threat to public order. Courtroom rhetoric and truth are often not the same."
       },
       "relatedVerses": [
-        1,
         2,
         3,
         4,
         5,
-        6,
-        8
+        6
       ],
       "tag": {
         "zh": "历史背景",
@@ -47,12 +45,12 @@
     {
       "id": "q2",
       "question": {
-        "zh": "14–15 节保罗怎样描述自己的信仰？",
-        "en": "How does Paul describe his faith in vv. 14–15?"
+        "zh": "保罗怎样为自己辩护？",
+        "en": "How did Paul defend himself?"
       },
       "answer": {
-        "zh": "他说：照着他们称为「异端」的道，他事奉祖宗的神，信律法与先知书，并盼望复活。他强调自己与犹太人的信仰有连续性。「异端」一词在这里是控告者的称呼，不是教义的评价。",
-        "en": "He says he serves the God of his fathers according to what they call a 'sect', believing the Law and Prophets and hoping for resurrection, stressing continuity with Jewish faith. 'Sect' here is the accusers' label, not a doctrinal verdict."
+        "zh": "保罗的申辩冷静而有条理：他上耶路撒冷才十二天，是去礼拜，不是煽动；没有人看见他在殿里、会堂或城里与人辩论聚众；他们所告的事无法证实（11–13 节）。接着他承认自己按着「这道」事奉祖宗的神，相信律法和先知书所记载的一切，与控告他的人一样盼望复活（14–15 节）。他强调自己没有离开以色列的信仰，而是在这信仰之中。他又说上耶路撒冷是带捐项周济本国百姓，并在殿里行洁净礼，正与「污秽圣殿」的指控相反。",
+        "en": "Paul's defence was calm and orderly: he had gone up to Jerusalem only twelve days before, to worship, not to incite; no one found him arguing or stirring up crowds in the temple, synagogues or city; they could not prove their charges (vv. 11–13). Then he confessed that he worshipped the God of his fathers according to 'the Way', believing everything in the Law and the Prophets, sharing his accusers' hope of resurrection (vv. 14–15). He stressed that he had not left Israel's faith but stood within it. He added that he had come bringing alms for his nation and was ritually purified in the temple, the opposite of 'desecrating' it."
       },
       "relatedVerses": [
         10,
@@ -60,7 +58,8 @@
         12,
         13,
         14,
-        15
+        17,
+        18
       ],
       "tag": {
         "zh": "经文理解",
@@ -70,19 +69,16 @@
     {
       "id": "q3",
       "question": {
-        "zh": "「无亏的良心」是什么？",
-        "en": "What is a 'clear conscience'?"
+        "zh": "「无论善恶，都要复活」是什么意思？",
+        "en": "What does 'a resurrection of both the righteous and the wicked' mean?"
       },
       "answer": {
-        "zh": "这指在神面前和人面前尽力保持诚实、不亏欠。保罗说这是他自己勉励的，不是自以为完美。读者不应借此认为良心无亏就等于没有错。",
-        "en": "It means striving to be honest and owe no one before God and people. Paul says he strives, not that he is perfect. A clear conscience must not be taken as proof of never being wrong."
+        "zh": "15 节保罗说他盼望「死人，无论善恶，都要复活」。这呼应但以理书 12:2「睡在尘埃中的，必有多人复醒，其中有得永生的，有受羞辱永远被憎恶的」，以及耶稣在约翰福音 5:28–29 的话。复活不只是义人的盼望，也意味着所有人都要在神面前交账。正因如此，保罗说「我因此自己勉励，对神对人，常存无亏的良心」（16 节）。对复活和审判的信念不是叫人活在恐惧中，而是让人认真地生活，因为现在所做的事有永恒的意义。",
+        "en": "In verse 15 Paul says he hopes for 'a resurrection of both the righteous and the wicked'. This echoes Daniel 12:2, 'many who sleep in the dust of the earth will awake, some to everlasting life, others to shame and everlasting contempt', and Jesus' words in John 5:28–29. Resurrection is not only the hope of the righteous; it means all will give account before God. That is why Paul says, 'In this hope, I strive always to maintain a clear conscience before God and man' (v. 16). Belief in resurrection and judgment is not meant to make people live in fear but to live seriously, because what we do now has eternal significance."
       },
       "relatedVerses": [
+        15,
         16,
-        17,
-        18,
-        19,
-        20,
         21
       ],
       "tag": {
@@ -93,44 +89,40 @@
     {
       "id": "q4",
       "question": {
-        "zh": "腓力斯为什么恐惧却不悔改？",
-        "en": "Why is Felix afraid but does not repent?"
+        "zh": "腓力斯为什么听了保罗的话「甚觉恐惧」，却不悔改？",
+        "en": "Why was Felix afraid at Paul's words yet did not repent?"
       },
       "answer": {
-        "zh": "保罗讲公义、节制和将来的审判，直指腓力斯的生活。他感到恐惧，却说「等我得便再叫你来」，同时指望贿赂。这是一个常见的拖延的写照：被说动，却不愿意改变。",
-        "en": "Paul speaks of righteousness, self-control and judgment, striking Felix's own life. He fears yet says 'when convenient I will call you', hoping for a bribe: a picture of delay, moved but unwilling to change."
+        "zh": "腓力斯原是奴隶出身，后来成为巡抚，以残暴贪婪著称；他的妻子土西拉是希律亚基帕一世的女儿，原本嫁给别的王，腓力斯借人劝说她离开丈夫改嫁给他。保罗对这样一对夫妇讲「公义、节制和将来的审判」（25 节），每一项都直指他们的生活。腓力斯「甚觉恐惧」，却说「你暂且去吧，等我得便再叫你来」。他后来常叫保罗来谈话，动机却是「盼望保罗送他银钱」（26 节）。良心被触动却一再拖延，又被贪婪蒙蔽，是这段经文的警戒。",
+        "en": "Felix was a former slave who became governor, known for cruelty and greed; his wife Drusilla, daughter of Herod Agrippa I, had been married to another king, and Felix had someone persuade her to leave her husband and marry him. To such a couple Paul spoke of 'righteousness, self-control and the coming judgment' (v. 25), each aimed at their lives. Felix 'became frightened' but said, 'You may go for now; when I find the time, I will call for you.' He often sent for Paul afterward, but his motive was 'hoping Paul would offer him a bribe' (v. 26). A stirred conscience repeatedly put off and blinded by greed is this passage's warning."
       },
       "relatedVerses": [
-        22,
-        23,
         24,
         25,
         26
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "保罗被关两年怎么理解？",
-        "en": "How to understand two years in prison?"
+        "zh": "保罗被无理地关了两年，我们该怎样看待这段等待？",
+        "en": "How should we view Paul's two years of unjust imprisonment?"
       },
       "answer": {
-        "zh": "路加没有给出理由，除了腓力斯要讨犹太人的喜欢（27 节）。这是一段漫长而不公正的拘留。对任何被不公正对待、等待的人，这一段没有轻易的安慰，却也说明这些年没有被神忘记（23:11）。",
-        "en": "Luke gives no reason except Felix wanting Jewish favor (v. 27): a long unjust detention. For anyone treated unjustly and waiting, there is no easy comfort here, yet the years were not forgotten by God (23:11)."
+        "zh": "27 节说「过了两年」，腓力斯卸任时为了讨犹太人的喜欢，仍把保罗留在监里。保罗无罪，却因为官员的贪婪和政治算计被关了两年，这是真实的不公义。经文没有记载保罗这两年做了什么，只说他有一些自由，亲友可以来供给他（23 节）。有学者推测路加可能利用这段时间在犹太地搜集资料，写成路加福音（路 1:1–4）。这段经文没有把不公义美化，但显示神的计划在漫长、看似停滞的等待中仍在进行，保罗最终还是到了罗马。",
+        "en": "Verse 27 says that 'after two years' Felix, on leaving office, kept Paul in prison to do the Jews a favour. Innocent, Paul was held two years through an official's greed and political calculation, a real injustice. The text does not say what Paul did in those years, only that he had some liberty and friends could attend to his needs (v. 23). Some scholars speculate Luke used this time to gather material in Judea for his Gospel (Luke 1:1–4). The passage does not romanticise injustice, but shows God's plan continuing through long, seemingly stalled waiting; Paul did reach Rome in the end."
       },
       "relatedVerses": [
-        22,
         23,
-        26,
         27
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     }
   ],
@@ -138,51 +130,15 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        8,
-        9
+        14
       ],
       "title": {
-        "zh": "控告",
-        "en": "The Accusation"
+        "zh": "按着那道事奉我祖宗的神",
+        "en": "Worshipping the God of Our Fathers"
       },
       "note": {
-        "zh": "说保罗是瘟疫，鼓动生乱，想污秽圣殿。",
-        "en": "Paul is called a plague, an agitator, one who defiled the temple."
-      },
-      "badge": {
-        "zh": "警戒",
-        "en": "Warning"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21
-      ],
-      "title": {
-        "zh": "保罗的辩护",
-        "en": "Paul's Defense"
-      },
-      "note": {
-        "zh": "没有聚众，事奉祖宗的神，盼望复活，常存无亏的良心。",
-        "en": "No crowd; serves his fathers' God, hopes for resurrection, keeps a clear conscience."
+        "zh": "保罗没有离开以色列的信仰。",
+        "en": "Paul had not left Israel's faith."
       },
       "badge": {
         "zh": "核心教导",
@@ -190,20 +146,35 @@
       }
     },
     {
+      "id": "h2",
+      "verses": [
+        16
+      ],
+      "title": {
+        "zh": "常存无亏的良心",
+        "en": "A Clear Conscience"
+      },
+      "note": {
+        "zh": "对神对人都无愧。",
+        "en": "Blameless before God and people."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
       "id": "h3",
       "verses": [
-        22,
-        23,
-        24,
         25
       ],
       "title": {
-        "zh": "腓力斯的恐惧",
-        "en": "Felix's Fear"
+        "zh": "等我得便再叫你来",
+        "en": "When I Find the Time"
       },
       "note": {
-        "zh": "听了公义、节制与审判，感到恐惧，却推延。",
-        "en": "Hearing of righteousness, self-control and judgment, he fears and puts it off."
+        "zh": "被触动却拖延。",
+        "en": "Moved but delaying."
       },
       "badge": {
         "zh": "警戒",
@@ -213,67 +184,66 @@
     {
       "id": "h4",
       "verses": [
-        26,
         27
       ],
       "title": {
-        "zh": "两年",
-        "en": "Two Years"
+        "zh": "过了两年",
+        "en": "After Two Years"
       },
       "note": {
-        "zh": "指望贿赂，要讨人喜欢，留保罗在监里。",
-        "en": "Hoping for a bribe and wanting favor, he leaves Paul in prison."
+        "zh": "漫长的不公义等待。",
+        "en": "A long, unjust wait."
       },
       "badge": {
-        "zh": "警戒",
-        "en": "Warning"
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 5,
-      "word": "瘟疫",
+      "verse": 1,
+      "word": "帖土罗",
       "note": {
-        "zh": "对保罗的贬低称呼。",
-        "en": "A demeaning label for Paul."
+        "zh": "受雇的职业辩士。",
+        "en": "A hired professional orator."
       }
     },
     {
-      "verse": 10,
-      "word": "点头",
+      "verse": 5,
+      "word": "拿撒勒教党",
       "note": {
-        "zh": "巡抚示意准许发言。",
-        "en": "The governor signals permission to speak."
+        "zh": "「教党」原文 hairesis，指派别。",
+        "en": "'Sect', hairesis, means a party or faction."
       }
     },
     {
       "verse": 14,
-      "word": "异端",
+      "word": "这道",
       "note": {
-        "zh": "控告者的用词。",
-        "en": "The accusers' word."
+        "zh": "早期信徒对信仰的称呼。",
+        "en": "An early name for the faith."
       }
     },
     {
-      "verse": 16,
-      "word": "无亏的良心",
+      "verse": 24,
+      "word": "土西拉",
       "note": {
-        "zh": "对神对人都问心无愧。",
-        "en": "Blameless before God and people."
+        "zh": "希律亚基帕一世的女儿。",
+        "en": "Daughter of Herod Agrippa I."
       }
     },
     {
-      "verse": 25,
-      "word": "节制",
+      "verse": 27,
+      "word": "波求非斯都",
       "note": {
-        "zh": "对自己的管理。",
-        "en": "Self-mastery."
+        "zh": "接任腓力斯的巡抚，约主后 59/60 年上任。",
+        "en": "Felix's successor as governor, c. AD 59/60."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "被说动却推延，是最常见的反应。今天有没有一件你早已知道该做的事，你一直说「等我得便」？",
-    "en": "Being moved yet delaying is common. Is there something you already know to do that you keep postponing?"
+    "zh": "保罗在法庭上冷静地陈述事实，并常存对神对人无亏的良心；腓力斯被真理触动，却一再拖延。今天可以想一想，是否有神已经在你心里触动、你却一直说「等我得便」的事；也可以学习保罗，在漫长而不公平的等待中仍然信靠神。",
+    "en": "Paul calmly stated the facts in court and kept a clear conscience before God and people; Felix was moved by the truth but kept delaying. Today consider whether God has stirred something in your heart that you keep putting off 'until I find the time'; and learn from Paul to keep trusting God through long, unjust waiting."
   }
 }

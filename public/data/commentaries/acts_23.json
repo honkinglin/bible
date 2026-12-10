@@ -2,33 +2,33 @@
   "bookId": "acts",
   "chapter": 23,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-10",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 23 章：公会前的争论",
-    "en": "Acts 23: Before the Council"
+    "zh": "使徒行传 第 23 章：保罗在公会受审与被押往凯撒利亚",
+    "en": "Acts 23: Paul Before the Council and Sent to Caesarea"
   },
   "subtitle": {
     "zh": "放心吧！你怎样在耶路撒冷为我作见证",
-    "en": "Take courage! As you have testified about Me in Jerusalem, so also you must testify in Rome."
+    "en": "Take courage! As you have testified about Me in Jerusalem"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "保罗在公会前说自己凭良心行事，大祭司亚拿尼亚吩咐人打他的嘴，保罗说「你这粉饰的墙」，知道他是大祭司后引律法认错（1–5）。保罗看出公会一半是撒都该人，一半是法利赛人，就说他是为盼望死人复活受审，两党争论起来（6–10）。当夜主说：放心吧，你必要在罗马作见证（11）。四十多个犹太人起誓不杀保罗就不吃喝，保罗的外甥得知报告千夫长，千夫长派兵二百、马兵七十、长枪手二百，夜里护送保罗到巡抚腓力斯那里（12–35）。",
-    "en": "Paul says before the council he has lived with a clear conscience; the high priest Ananias orders him struck; Paul says 'you whitewashed wall' and, learning he is high priest, cites the law and acknowledges it (1–5). Seeing the council half Sadducees and half Pharisees, he says he is on trial for the hope of resurrection and the two sides quarrel (6–10). That night the Lord says 'Take courage… you must testify in Rome' (11). Over forty men vow not to eat until they kill Paul; his nephew warns the tribune, who sends soldiers to take Paul by night to Governor Felix (12–35)."
+    "zh": "保罗在公会说他凭良心行事，大祭司亚拿尼亚吩咐人打他的嘴，保罗斥责他是粉饰的墙，后来知道他是大祭司，就承认自己失言（1–5）。保罗看出公会中有撒都该人和法利赛人，就说他是因盼望死人复活受审，两派就争吵起来，千夫长把他带回营楼（6–10）。当夜主站在他旁边，说放心，他也必在罗马作见证（11）。四十多个犹太人发誓不吃不喝，直到杀了保罗，保罗的外甥听见，告诉千夫长（12–22）。千夫长派四百七十名兵丁夜里护送保罗往凯撒利亚，并写信给巡抚腓力斯（23–35）。",
+    "en": "Paul tells the council he has lived in good conscience; the high priest Ananias orders him struck on the mouth; Paul calls him a whitewashed wall, then, learning he is the high priest, acknowledges his error (1–5). Seeing that the council has Sadducees and Pharisees, Paul says he is on trial for the hope of resurrection, and the two parties quarrel; the commander takes him back to the barracks (6–10). That night the Lord stands by him and says, take courage, he will testify in Rome too (11). More than forty Jews vow not to eat or drink until they kill Paul; Paul's nephew hears and tells the commander (12–22). The commander sends Paul by night to Caesarea under an escort of 470 soldiers, with a letter to Governor Felix (23–35)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "保罗为什么说「粉饰的墙」？",
-        "en": "Why does Paul say 'whitewashed wall'?"
+        "zh": "保罗骂大祭司是「粉饰的墙」，这样做对吗？",
+        "en": "Was Paul right to call the high priest a 'whitewashed wall'?"
       },
       "answer": {
-        "zh": "这是对大祭司不公义行为的愤怒指责：他在审判时违反律法打人。保罗随后承认自己不晓得他是大祭司，并引经文认错（5 节）。路加没有美化也没有批评，读者可以看到：愤怒是真实的，认错也是真实的。",
-        "en": "An angry charge at a high priest breaking the law in a trial. Paul then says he did not know he was high priest and cites Scripture in correction (v. 5). Luke neither polishes nor condemns: anger and correction both real."
+        "zh": "大祭司亚拿尼亚在审判还没开始时就叫人打保罗的嘴，违反了律法要求公正审判的原则，保罗愤怒地说「你这粉饰的墙，神要打你」（3 节），意思是外表光鲜、里面腐朽的伪善者（参太 23:27）。亚拿尼亚在史料中以贪婪和残暴著称，后来在犹太战争初期被激进分子杀死。但当旁人指出他是大祭司时，保罗立刻引用出埃及记 22:28「不可毁谤你百姓的官长」，承认自己失言。保罗为什么不认得大祭司？可能是视力不好，也可能是讽刺。经文显示即使使徒也会在愤怒中失言，但愿意承认。",
+        "en": "The high priest Ananias had Paul struck on the mouth before any trial, violating the law's demand for fair judgment, and Paul angrily said, 'God will strike you, you whitewashed wall!' (v. 3), meaning a hypocrite fair outside and rotten inside (cf. Matt 23:27). Ananias was known in historical sources for greed and violence and was later killed by radicals at the start of the Jewish War. But when told he was the high priest, Paul immediately cited Exodus 22:28, 'Do not speak evil of the ruler of your people', and acknowledged his error. Why did Paul not recognise him? Perhaps poor eyesight, perhaps irony. Even an apostle could speak rashly in anger, but he was willing to admit it."
       },
       "relatedVerses": [
         1,
@@ -45,12 +45,12 @@
     {
       "id": "q2",
       "question": {
-        "zh": "保罗在公会里提出复活是否是策略？",
-        "en": "Is raising the resurrection a tactic?"
+        "zh": "保罗挑起法利赛人和撒都该人的争论，是否是一种操纵手段？",
+        "en": "Was Paul manipulating the council by setting Pharisees against Sadducees?"
       },
       "answer": {
-        "zh": "他利用法利赛人与撒都该人对复活的不同看法，使会众分裂。这既是策略，也是真实的核心问题：复活是他受审的根本原因（24:21）。学者对这是智慧还是策略有不同的看法。",
-        "en": "He exploits Pharisee–Sadducee differences on resurrection to split the council, both tactic and real issue: resurrection is why he is tried (24:21). Scholars differ on wisdom versus tactic."
+        "zh": "6 节保罗说「我是法利赛人……我现在受审问，是为盼望死人复活」，结果两派争吵起来。有人认为这是聪明的策略，有人认为不够光明正大。但保罗所说的是事实：他的整个信息的核心正是耶稣从死里复活，这正是撒都该人否认、法利赛人相信的（8 节）。他不是编造议题，而是指出争论的真正焦点。在一个大祭司已经不公正地打他、不可能得到公平审判的场合，保罗指出复活这个核心问题，也让部分法利赛人承认「我们看不出这人有什么恶处」（9 节）。",
+        "en": "In verse 6 Paul said, 'I am a Pharisee … it is because of my hope in the resurrection of the dead that I am on trial', and the parties quarrelled. Some see shrewd strategy, others something less than straightforward. But what Paul said was true: the core of his message was Jesus' resurrection, which the Sadducees denied and the Pharisees affirmed (v. 8). He did not invent an issue but named the real point of dispute. In a setting where the high priest had already struck him unjustly and a fair trial was impossible, Paul pointed to the central issue of resurrection, and some Pharisees conceded, 'We find nothing wrong with this man' (v. 9)."
       },
       "relatedVerses": [
         6,
@@ -67,67 +67,62 @@
     {
       "id": "q3",
       "question": {
-        "zh": "主的话「放心吧」有什么意义？",
-        "en": "What does the Lord's 'Take courage' mean?"
+        "zh": "主在夜里对保罗说「放心吧」，有什么意义？",
+        "en": "What is the significance of the Lord saying 'Take courage' at night?"
       },
       "answer": {
-        "zh": "在一天的混乱与失败之后，主夜间站在他旁边，确认他会到罗马（11 节）。这是对感到被困、灰心的人的安慰：神的计划比眼前的局势更宽。",
-        "en": "After a day of chaos and apparent failure, the Lord stands by him at night confirming he will reach Rome (v. 11), a comfort for the trapped and discouraged: God's plan is wider than the present."
+        "zh": "经过圣殿暴动、被捆锁、在公会受审、几乎被撕碎，保罗被带回营楼，那天晚上很可能是他最低落的时候。主亲自站在他旁边，说「放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证」（11 节）。保罗早就想去罗马（19:21；罗 1:10–13），这个应许保证他不会死在耶路撒冷，接下来的阴谋、长期监禁和海难都不能拦阻神的计划。主的同在不是让困难消失，而是在困难中给人继续前行的勇气。",
+        "en": "After the temple riot, chains, the council trial and nearly being torn apart, Paul was taken back to the barracks; that night was probably his lowest point. The Lord himself stood beside him and said, 'Take courage! As you have testified about me in Jerusalem, so also you must testify in Rome' (v. 11). Paul had long wanted to go to Rome (19:21; Rom 1:10–13), and this promise assured him he would not die in Jerusalem; the plots, long imprisonment and shipwreck ahead could not stop God's plan. The Lord's presence does not make difficulties disappear but gives courage to keep going through them."
       },
       "relatedVerses": [
-        10,
         11
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "四十多人的起誓怎么读？",
-        "en": "How should the vow of the forty be read?"
+        "zh": "四十多人发誓要杀保罗，这说明什么？",
+        "en": "What do the forty men vowing to kill Paul show?"
       },
       "answer": {
-        "zh": "他们发誓不杀保罗不吃喝，是极端的计划（12–15 节）。这是少数人的阴谋，不是所有犹太人的态度。读者不应借此对任何族群泛化。",
-        "en": "They vow not to eat until they kill Paul, an extreme plot (vv. 12–15) by a few, not the attitude of all Jews. It must not be generalized to any people."
+        "zh": "这四十多人起誓「若不先杀保罗就不吃不喝」，并与祭司长和长老合谋，假意请千夫长再带保罗到公会，好在路上埋伏（12–15 节）。这是宗教狂热与权力结合的危险例子，以神的名义谋杀。经文没有说他们后来是否饿死，犹太传统中也有解除这类誓言的方式。这里的「犹太人」指参与阴谋的这一群人和部分领袖，不是整个民族；救了保罗的，正是他的犹太亲属，他的外甥。这也是新约中唯一提到保罗家人的地方。",
+        "en": "These forty men swore 'not to eat or drink until they had killed Paul', conspiring with the chief priests and elders to have the commander bring Paul back to the council so they could ambush him on the way (vv. 12–15). It is a dangerous example of religious zeal joined to power, murder in God's name. The text does not say whether they starved; Jewish tradition had ways to release such vows. 'The Jews' here are this group of conspirators and some leaders, not the whole people; the one who saved Paul was his own Jewish relative, his nephew. This is the only mention of Paul's family in the New Testament."
       },
       "relatedVerses": [
         12,
         13,
         14,
-        15
+        16
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "外甥与千夫长的行动说明什么？",
-        "en": "What do the nephew and tribune show?"
+        "zh": "千夫长的信有什么值得注意的地方？",
+        "en": "What is noteworthy in the commander's letter?"
       },
       "answer": {
-        "zh": "一个少年的勇气和一个罗马军官的谨慎，使计划被挫败。神的保护常通过普通人的行动。路加没有说他们的动机是信仰。",
-        "en": "A young man's courage and a Roman officer's caution foil the plot; God's protection often comes through ordinary people's actions, and Luke does not say their motives were faith."
+        "zh": "26–30 节记载千夫长革老丢吕西亚写给巡抚腓力斯的信。信中说他「知道他是罗马人，就带兵丁下去救他出来」（27 节），其实他是先救了保罗、后来要鞭打他时才知道保罗是罗马人。这显示他在报告中美化了自己的作为，掩盖了几乎违法鞭打罗马公民的事。不过信中也公正地说保罗被告的不过是「犹太人律法的辩论」，「并没有什么该死该绑的罪名」（29 节）。路加多次记录罗马官员承认保罗无罪，可能也是向读者表明基督徒对罗马社会没有威胁。",
+        "en": "Verses 26–30 record the letter of the commander Claudius Lysias to Governor Felix. It says he rescued Paul 'having learned that he is a Roman citizen' (v. 27), when in fact he rescued Paul first and learned of his citizenship only when about to flog him. He polished his own conduct in the report, concealing that he nearly flogged a Roman citizen illegally. Yet the letter fairly says Paul was accused only over 'questions about their law' and 'there was no charge worthy of death or imprisonment' (v. 29). Luke repeatedly records Roman officials admitting Paul's innocence, perhaps also to show readers that Christians posed no threat to Roman society."
       },
       "relatedVerses": [
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24
+        26,
+        27,
+        28,
+        29,
+        30
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -135,45 +130,37 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5
+        1
       ],
       "title": {
-        "zh": "粉饰的墙",
-        "en": "Whitewashed Wall"
+        "zh": "凭着良心，直到今日",
+        "en": "In All Good Conscience"
       },
       "note": {
-        "zh": "保罗被打后说话尖锐，又引律法认错。",
-        "en": "Struck, Paul speaks sharply, then cites the law and corrects himself."
+        "zh": "保罗无愧的生活。",
+        "en": "Paul's clear conscience."
       },
       "badge": {
-        "zh": "警戒",
-        "en": "Warning"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h2",
       "verses": [
-        6,
-        7,
-        8,
-        9,
-        10
+        5
       ],
       "title": {
-        "zh": "复活的争论",
-        "en": "The Resurrection Dispute"
+        "zh": "不可毁谤你百姓的官长",
+        "en": "Do Not Speak Evil of Your Ruler"
       },
       "note": {
-        "zh": "法利赛人与撒都该人为复活分党。",
-        "en": "Pharisees and Sadducees split over resurrection."
+        "zh": "保罗承认失言。",
+        "en": "Paul admits his error."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
@@ -186,100 +173,77 @@
         "en": "Take Courage"
       },
       "note": {
-        "zh": "夜间主站在旁边，确认他将在罗马作见证。",
-        "en": "The Lord stands by him at night, confirming Rome."
+        "zh": "主在最低落时站在旁边。",
+        "en": "The Lord stands by in the darkest hour."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h4",
       "verses": [
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35
+        16
       ],
       "title": {
-        "zh": "埋伏与护送",
-        "en": "Ambush and Escort"
+        "zh": "保罗的外甥",
+        "en": "Paul's Nephew"
       },
       "note": {
-        "zh": "外甥报信，千夫长派兵护送。",
-        "en": "The nephew warns; the tribune sends an armed escort."
+        "zh": "神借小人物施行保护。",
+        "en": "God protects through an unlikely person."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 1,
-      "word": "良心",
+      "verse": 2,
+      "word": "亚拿尼亚",
       "note": {
-        "zh": "保罗的内心见证。",
-        "en": "Paul's inner witness."
-      }
-    },
-    {
-      "verse": 3,
-      "word": "粉饰的墙",
-      "note": {
-        "zh": "外表漂亮、内里腐朽。",
-        "en": "Looks fine outside, rotten inside."
+        "zh": "大祭司，约主后 47–59 年在任。",
+        "en": "High priest, c. AD 47–59."
       }
     },
     {
       "verse": 8,
       "word": "撒都该人",
       "note": {
-        "zh": "不相信复活的派别。",
-        "en": "A party rejecting resurrection."
+        "zh": "不信复活、天使和灵。",
+        "en": "Denied resurrection, angels and spirits."
       }
     },
     {
-      "verse": 11,
-      "word": "放心",
+      "verse": 23,
+      "word": "夜里亥初",
       "note": {
-        "zh": "主的安慰。",
-        "en": "The Lord's comfort."
+        "zh": "晚上九点左右出发。",
+        "en": "Departing around nine in the evening."
       }
     },
     {
-      "verse": 12,
-      "word": "起誓",
+      "verse": 31,
+      "word": "安提帕底",
       "note": {
-        "zh": "同谋的誓言。",
-        "en": "A conspirators' oath."
+        "zh": "耶路撒冷与凯撒利亚之间的城市。",
+        "en": "A town between Jerusalem and Caesarea."
+      }
+    },
+    {
+      "verse": 35,
+      "word": "希律的衙门",
+      "note": {
+        "zh": "大希律在凯撒利亚建的宫殿，作巡抚官邸。",
+        "en": "Herod the Great's palace in Caesarea, the governor's residence."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "当局势混乱时，听见「放心」一句话，足以让人撑过一夜。你今天可以对谁说一句安慰的话？",
-    "en": "One word of 'take courage' can carry someone through a night. To whom could you say it today?"
+    "zh": "保罗在愤怒中失言，却立刻承认；在最低落的夜晚，主站在他旁边说「放心吧」。今天如果你说了冲动的话，可以学习保罗坦然认错；如果你正处在看不见出路的时候，也可以相信主就在你身边，他的计划不会因困难而失败。",
+    "en": "Paul spoke rashly in anger but admitted it at once; on his lowest night the Lord stood by him and said, 'Take courage.' If you have spoken impulsively, learn from Paul to own it; and if you see no way forward, trust that the Lord is beside you and his plans do not fail because of difficulty."
   }
 }

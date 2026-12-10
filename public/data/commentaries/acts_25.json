@@ -2,68 +2,60 @@
   "bookId": "acts",
   "chapter": 25,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-10",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 25 章：上告凯撒",
-    "en": "Acts 25: I Appeal to Caesar"
+    "zh": "使徒行传 第 25 章：保罗上告凯撒",
+    "en": "Acts 25: Paul Appeals to Caesar"
   },
   "subtitle": {
-    "zh": "我要上告于凯撒",
-    "en": "I appeal to Caesar!"
+    "zh": "又为一个人名叫耶稣，是已经死了，保罗却说他是活着的",
+    "en": "a certain Jesus who had died, but whom Paul affirmed to be alive"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "非斯都接任，祭司长和犹太人的首领向他控告保罗，央求把保罗提到耶路撒冷，打算在路上埋伏杀害（1–5）。非斯都在凯撒利亚坐堂，控告的事都不能证实，保罗说他没有干犯律法、殿或凯撒（6–8）。非斯都为讨犹太人的喜欢，问他愿不愿上耶路撒冷受审，保罗说「我要上告于凯撒」，非斯都允准（9–12）。后来亚基帕王和百妮基来访，非斯都把保罗的事告诉他，说这是关乎他们的宗教和一个名叫耶稣、已死、保罗却说活着的人（13–22）。亚基帕愿意听，保罗被带到公厅（23–27）。",
-    "en": "Festus takes office; the chief priests and Jewish leaders accuse Paul and ask to have him brought to Jerusalem, planning an ambush (1–5). At Caesarea the accusations cannot be proved; Paul says he has offended neither law, temple nor Caesar (6–8). Festus, wishing to please the Jews, asks if he will go to Jerusalem; Paul says 'I appeal to Caesar!' and it is granted (9–12). King Agrippa and Bernice visit; Festus tells them the dispute concerns their religion and a dead man Jesus whom Paul claims is alive (13–22). Agrippa wishes to hear him; Paul is brought in (23–27)."
+    "zh": "非斯都到任后上耶路撒冷，祭司长和首领要求把保罗解来，想在路上杀他，非斯都要他们到凯撒利亚去告（1–5）。他们在凯撒利亚控告保罗许多重大的事，却不能证实；保罗说他没有干犯犹太人的律法、圣殿和凯撒（6–8）。非斯都想讨犹太人的喜欢，问保罗愿不愿意上耶路撒冷受审，保罗就上告于凯撒（9–12）。亚基帕王和百尼基来问候非斯都，非斯都向他们说明案情，说争论的不过是一个名叫耶稣、已经死了、保罗却说他活着的人（13–22）。第二天他们大张威势来到公厅，非斯都说查不出保罗有该死的罪（23–27）。",
+    "en": "Three days after arriving, Festus goes up to Jerusalem, where the chief priests and leaders ask him to transfer Paul there, planning to kill him on the way; Festus tells them to bring charges at Caesarea (1–5). There they bring many serious charges they cannot prove; Paul says he has done nothing against the Jewish law, the temple or Caesar (6–8). Festus, wishing to do the Jews a favour, asks whether Paul will stand trial in Jerusalem, and Paul appeals to Caesar (9–12). King Agrippa and Bernice visit Festus, who explains the case: the dispute concerns a certain Jesus who had died, but whom Paul says is alive (13–22). Next day they enter the audience hall with great pomp; Festus says he found Paul guilty of nothing deserving death, yet does not know what to write to the emperor (23–27)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "保罗为什么上告凯撒？",
-        "en": "Why does Paul appeal to Caesar?"
+        "zh": "非斯都是怎样的巡抚？",
+        "en": "What kind of governor was Festus?"
       },
       "answer": {
-        "zh": "他看出在耶路撒冷审判很可能是不公的，甚至有埋伏（3 节），所以运用罗马公民的权利。这是对合法权利的运用，使他能到罗马（23:11），也使福音被带到帝国的中心。",
-        "en": "He sees a trial in Jerusalem would likely be unjust, even ambushed (v. 3), so he uses a Roman citizen's right. It leads to Rome (23:11) and takes the gospel to the empire's center."
+        "zh": "波求非斯都约在主后 59 或 60 年接任腓力斯，约瑟夫对他的评价比对腓力斯和后来的巡抚好一些，说他努力镇压盗匪；他在任两年左右就死在任上。他一上任就去耶路撒冷拜会犹太领袖，这是新任巡抚维持关系的做法。他拒绝把保罗解到耶路撒冷，坚持罗马的审判程序（16 节「罗马人没有这个条例」），这一点是公正的；但他后来为了讨犹太人的喜欢，又想让保罗去耶路撒冷受审（9 节），显示他也受政治考虑影响。",
+        "en": "Porcius Festus succeeded Felix around AD 59 or 60; Josephus regards him somewhat more favourably than Felix and later governors, noting his efforts against bandits; he died in office after about two years. On taking office he went at once to Jerusalem to meet the Jewish leaders, a normal practice for a new governor maintaining relations. He refused to send Paul to Jerusalem, insisting on Roman judicial procedure (v. 16, 'it is not the Roman custom'), which was fair; but later, wishing to do the Jews a favour, he wanted Paul tried in Jerusalem (v. 9), showing he too was swayed by politics."
+      },
+      "relatedVerses": [
+        1,
+        4,
+        9,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "保罗为什么要「上告于凯撒」？",
+        "en": "Why did Paul 'appeal to Caesar'?"
+      },
+      "answer": {
+        "zh": "罗马公民有权在某些情况下要求把案件交给皇帝审理。保罗看出若回到耶路撒冷受审，不是被暗杀（如 3 节的阴谋），就是在一个充满敌意的环境中被定罪；而非斯都已表现出想讨好犹太领袖的倾向。上告凯撒既是保护自己的合法权利，也符合主所说他必在罗马作见证的应许（23:11）。当时的皇帝是尼禄，他统治初期（主后 54–62 年左右）还算温和，后来才大肆迫害基督徒。保罗说「我若行了不义的事……就是死，我也不辞」（11 节），他不是逃避责任，而是要求公正。",
+        "en": "Roman citizens had the right in certain cases to have their case heard by the emperor. Paul saw that a trial in Jerusalem would mean either assassination (as in the plot of v. 3) or condemnation in a hostile setting, and Festus had shown a tendency to please the Jewish leaders. Appealing to Caesar was both a lawful protection and in line with the Lord's promise that he would testify in Rome (23:11). The emperor was Nero, whose early reign (c. AD 54–62) was relatively moderate before his later persecution of Christians. Paul said, 'If I am guilty of anything worthy of death, I do not refuse to die' (v. 11); he was not evading responsibility but asking for justice."
       },
       "relatedVerses": [
         9,
         10,
         11,
         12
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
-      "id": "q2",
-      "question": {
-        "zh": "非斯都的态度怎么样？",
-        "en": "What is Festus's attitude?"
-      },
-      "answer": {
-        "zh": "他想讨犹太人的喜欢（9 节），但也承认按罗马的惯例，被告应与原告对质（16 节），他承认查不出确实的罪名（26–27 节）。这显示在权力之下的矛盾：既想公正，又想政治上讨好。",
-        "en": "He wants to please the Jews (v. 9) yet admits Roman custom that the accused face accusers (v. 16) and that he finds no clear charge (vv. 26–27): tension in power between justice and political favor."
-      },
-      "relatedVerses": [
-        6,
-        7,
-        8,
-        9,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        26,
-        27
       ],
       "tag": {
         "zh": "历史背景",
@@ -73,57 +65,15 @@
     {
       "id": "q3",
       "question": {
-        "zh": "19 节「已经死了，保罗却说是活着的」说明什么？",
-        "en": "What does 'dead, but Paul claims alive' (v. 19) show?"
+        "zh": "亚基帕王和百尼基是谁？",
+        "en": "Who were King Agrippa and Bernice?"
       },
       "answer": {
-        "zh": "非斯都用旁观者的话概括了整个争论的核心：耶稣的复活。这是在罗马官员眼里的福音的简化版。",
-        "en": "Festus, as outsider, sums up the whole dispute: Jesus' resurrection, the gospel in a Roman official's words."
-      },
-      "relatedVerses": [
-        18,
-        19,
-        20,
-        21
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "24 节「不可容他再活着」怎么读？",
-        "en": "How is 'he ought not to live' (v. 24) read?"
-      },
-      "answer": {
-        "zh": "这是非斯都转述耶路撒冷人对保罗的呼声，说明当时的激烈气氛，不是对所有犹太人的概括。读者不应借此对任何族群抱有偏见；对遭遇暴力威胁的人，请联络当地紧急服务。",
-        "en": "Festus relays the Jerusalem cry against Paul, showing the heat of the time, not a generalization about Jews. It must not support prejudice; those facing violent threats should contact local emergency services."
-      },
-      "relatedVerses": [
-        2,
-        3,
-        24
-      ],
-      "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
-      }
-    },
-    {
-      "id": "q5",
-      "question": {
-        "zh": "亚基帕与百妮基是谁？",
-        "en": "Who are Agrippa and Bernice?"
-      },
-      "answer": {
-        "zh": "亚基帕二世是希律家的王，百妮基是他的妹妹，常与他同行。他们对犹太人的规矩熟悉（26:3）。关于他们关系的传闻，路加没有评论。",
-        "en": "Agrippa II of Herod's line and his sister Bernice who often accompanied him; they knew Jewish customs (26:3). Luke does not comment on rumors about them."
+        "zh": "这是希律亚基帕二世，12 章被虫咬死的亚基帕一世的儿子，统治巴勒斯坦北部的一些地区，罗马人也把任命大祭司和管理圣殿的权力交给他，所以他熟悉犹太人的规矩（26:3）。百尼基是他的妹妹，也是 24 章土西拉的姐姐，曾嫁过几次。古代有些作者对他们的关系有负面的传闻，但这些传闻无法证实，经文本身也没有评论，不宜据此猜测。非斯都请教亚基帕，是因为他不懂犹太宗教的争论，需要内行人帮助他写给皇帝的报告。",
+        "en": "This is Herod Agrippa II, son of the Agrippa I struck down in chapter 12. He ruled some territories in northern Palestine, and Rome also gave him authority to appoint high priests and oversee the temple, so he knew Jewish customs well (26:3). Bernice was his sister, and the sister of Drusilla in chapter 24, married several times. Some ancient writers recorded negative rumours about their relationship, but these cannot be verified and the text makes no comment, so we should not speculate on them. Festus consulted Agrippa because he did not understand the Jewish religious dispute and needed an expert's help for his report to the emperor."
       },
       "relatedVerses": [
         13,
-        14,
         22,
         23
       ],
@@ -131,49 +81,81 @@
         "zh": "历史背景",
         "en": "Historical Background"
       }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "非斯都对耶稣的描述反映了什么？",
+        "en": "What does Festus's description of Jesus reveal?"
+      },
+      "answer": {
+        "zh": "19 节非斯都说控告的人和保罗争论的，「不过是有几样辩论，为他们自己敬鬼神的事，又为一个人名叫耶稣，是已经死了，保罗却说他是活着的」。在一个罗马官员看来，这只是外族宗教的内部争论，无关紧要。「敬鬼神」原文 deisidaimonia，可以中性地译为「宗教」。但这个看似轻描淡写的概括，却准确地点出了整个案件和基督信仰的核心：耶稣是死了，还是活着？如果耶稣真的复活了，这就不只是一个民族的宗教问题，而是关乎所有人的事实。",
+        "en": "In verse 19 Festus says the dispute was only 'some contentions with him regarding their own religion and a certain Jesus who had died, but whom Paul affirmed to be alive'. To a Roman official this was an insignificant internal dispute of a foreign religion. 'Religion', deisidaimonia, can be neutral. Yet this seemingly offhand summary pinpointed the heart of the case and of the Christian faith: is Jesus dead or alive? If Jesus truly rose, it is not merely one nation's religious question but a fact concerning everyone."
+      },
+      "relatedVerses": [
+        18,
+        19,
+        20
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「大张威势」进入公厅与保罗的处境形成什么对比？",
+        "en": "What contrast does the 'great pomp' in the audience hall create with Paul's situation?"
+      },
+      "answer": {
+        "zh": "23 节说亚基帕和百尼基「大张威势」来到公厅，同来的还有千夫长和城里的尊贵人。「威势」原文 phantasia，与英文 fantasy 同源，意指炫耀、排场。在世人眼中，他们是有权有势的人，保罗只是一个带着锁链的囚犯。但路加的读者知道，这些人的权势很快就过去了，而保罗所传的那位已死却活着的耶稣，才是真正的王。保罗在 26 章的申辩中，反而是那个自由的人，希望听众「都要像我一样，只是不要像我有这些锁链」（26:29）。",
+        "en": "Verse 23 says Agrippa and Bernice entered the audience hall 'with great pomp', together with commanders and leading men of the city. 'Pomp', phantasia, is related to the English 'fantasy', meaning display or pageantry. In the world's eyes they were the powerful and Paul a prisoner in chains. But Luke's readers knew their power would soon pass, while the Jesus Paul preached, who died yet lives, is the true King. In his defence in chapter 26 Paul is the free one, wishing his hearers might 'become what I am, except for these chains' (26:29)."
+      },
+      "relatedVerses": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
     }
   ],
   "keyHighlights": [
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5
+        8
       ],
       "title": {
-        "zh": "又一次的埋伏",
-        "en": "Another Ambush"
+        "zh": "我都没有干犯什么",
+        "en": "I Have Done Nothing Wrong"
       },
       "note": {
-        "zh": "祭司长要求把保罗解来，打算路上杀害。",
-        "en": "They ask to bring Paul to Jerusalem, planning to kill him on the way."
+        "zh": "保罗坦然无愧。",
+        "en": "Paul's clear innocence."
       },
       "badge": {
-        "zh": "警戒",
-        "en": "Warning"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h2",
       "verses": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
+        11
       ],
       "title": {
-        "zh": "我要上告凯撒",
+        "zh": "我要上告于凯撒",
         "en": "I Appeal to Caesar"
       },
       "note": {
-        "zh": "保罗运用罗马公民的权利，上告凯撒。",
-        "en": "Paul uses his citizen's right and appeals to Caesar."
+        "zh": "通往罗马的道路。",
+        "en": "The road to Rome."
       },
       "badge": {
         "zh": "关键转折",
@@ -183,46 +165,33 @@
     {
       "id": "h3",
       "verses": [
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22
+        19
       ],
       "title": {
-        "zh": "非斯都的陈述",
-        "en": "Festus's Report"
+        "zh": "保罗却说他是活着的",
+        "en": "Paul Affirmed He Was Alive"
       },
       "note": {
-        "zh": "争论的核心是一个已死、保罗说活着的耶稣。",
-        "en": "The dispute centers on a dead man whom Paul says is alive."
+        "zh": "信仰的核心问题。",
+        "en": "The central question of faith."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h4",
       "verses": [
-        23,
-        24,
-        25,
-        26,
-        27
+        25
       ],
       "title": {
-        "zh": "在亚基帕面前",
-        "en": "Before Agrippa"
+        "zh": "他没有犯什么该死的罪",
+        "en": "Nothing Deserving Death"
       },
       "note": {
-        "zh": "保罗被带进公厅，非斯都说没有确实的罪案。",
-        "en": "Paul is brought in; Festus has no clear charge."
+        "zh": "罗马官员再次承认保罗无罪。",
+        "en": "Another Roman official affirms Paul's innocence."
       },
       "badge": {
         "zh": "盼望",
@@ -232,48 +201,48 @@
   ],
   "verseNotes": [
     {
-      "verse": 8,
-      "word": "凯撒",
+      "verse": 1,
+      "word": "非斯都",
       "note": {
-        "zh": "罗马皇帝。",
-        "en": "The Roman emperor."
+        "zh": "接替腓力斯的巡抚。",
+        "en": "Felix's successor as governor."
       }
     },
     {
-      "verse": 9,
-      "word": "讨喜欢",
+      "verse": 10,
+      "word": "凯撒的堂",
       "note": {
-        "zh": "政治上的考虑。",
-        "en": "Political calculation."
+        "zh": "巡抚代表皇帝审案。",
+        "en": "The governor judged on the emperor's behalf."
       }
     },
     {
-      "verse": 11,
-      "word": "上告",
+      "verse": 12,
+      "word": "议会",
       "note": {
-        "zh": "罗马公民的法定权利。",
-        "en": "A Roman citizen's legal right."
+        "zh": "非斯都的顾问团。",
+        "en": "Festus's advisers."
       }
     },
     {
-      "verse": 19,
-      "word": "敬鬼神",
+      "verse": 13,
+      "word": "亚基帕王",
       "note": {
-        "zh": "也可译「宗教」。",
-        "en": "Also translatable 'religion'."
+        "zh": "希律亚基帕二世。",
+        "en": "Herod Agrippa II."
       }
     },
     {
       "verse": 26,
       "word": "主上",
       "note": {
-        "zh": "指皇帝。",
-        "en": "Refers to the emperor."
+        "zh": "指皇帝尼禄。",
+        "en": "The emperor Nero."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "当环境不公时，运用合法的途径是智慧，也是对自己的看顾。你今天面对的困难，有没有一个可以正当寻求的途径？",
-    "en": "When circumstances are unjust, using lawful channels is wise and a way to care for yourself. Is there a rightful path for a difficulty you face?"
+    "zh": "在非斯都眼中，整个案件不过是关于「一个名叫耶稣、已经死了、保罗却说他活着的人」。今天可以问问自己，你怎样回答这个问题，它对你的生活有什么影响；也可以学习保罗，在不公平的制度中，冷静地运用合法途径寻求公义。",
+    "en": "To Festus the whole case concerned 'a certain Jesus who had died, but whom Paul affirmed to be alive'. Today ask yourself how you answer that question and what difference it makes to your life; and learn from Paul to seek justice calmly through lawful means within an unfair system."
   }
 }
