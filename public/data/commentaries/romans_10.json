@@ -2,37 +2,38 @@
   "bookId": "romans",
   "chapter": 10,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-07",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "罗马书 第 10 章：口里认，心里信",
-    "en": "Romans 10: Confess With the Mouth, Believe in the Heart"
+    "zh": "罗马书 第 10 章：口里承认，心里相信",
+    "en": "Romans 10: Confess with Your Mouth, Believe in Your Heart"
   },
   "subtitle": {
-    "zh": "你若口里认耶稣为主，心里信神叫他从死里复活，就必得救。",
-    "en": "If you confess with your mouth that Jesus is Lord and believe in your heart that God raised Him from the dead, you will be saved."
+    "zh": "信道是从听道来的，听道是从基督的话来的",
+    "en": "faith comes by hearing, and hearing by the word of Christ"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "保罗继续谈以色列。他说自己心里所愿的，是要以色列人得救；他们向神有热心，却不是按着真知识，因为不知道神的义，想要立自己的义（1–3）。「律法的总结就是基督，使凡信他的都得着义」（4）。他引用申命记 30 章说明出于信心的义：这道离你不远，在你口里，在你心里（5–8）。第 9–13 节是全章的中心：口里认耶稣为主，心里信神叫他从死里复活，就必得救；犹太人和希腊人并没有分别，凡求告主名的就必得救。然后是一连串问题：未曾信他怎能求他？没有传道的怎能听见？（14–15）。信道是从听道来的（17）。最后，保罗引用摩西和以赛亚，说以色列人不是没听见，而是悖逆（18–21）。",
-    "en": "Paul continues on Israel. His heart's desire is their salvation; they have zeal for God but not according to knowledge, for being ignorant of God's righteousness and seeking to establish their own (1–3). \"Christ is the end of the law for righteousness to everyone who believes\" (4). Quoting Deuteronomy 30 he describes righteousness by faith: the word is near you, in your mouth and in your heart (5–8). Verses 9–13 are the center: confess Jesus as Lord and believe God raised Him, and you will be saved; there is no distinction between Jew and Greek, for everyone who calls on the name of the Lord will be saved. Then a chain of questions: how can they call on one they have not believed, how hear without a preacher (14–15)? Faith comes from hearing (17). Finally, citing Moses and Isaiah, Paul says Israel has heard but been disobedient (18–21)."
+    "zh": "保罗说他心里所愿的，是以色列人得救；他们向神有热心，但不是按着真知识，想要立自己的义，就不服神的义，而律法的总结就是基督（1–4）。出于律法的义是行这些事的就必因此活着，出于信心的义却说：这道离你不远，你若口里认耶稣为主，心里信神叫他从死里复活，就必得救（5–10）。凡信他的人必不至于羞愧，犹太人和希腊人并没有分别，凡求告主名的就必得救（11–13）。然而没有传道的怎能听见？报福音的人脚踪何等佳美，信道是从听道来的（14–17）。以色列不是没有听见，神整天伸手招呼他们（18–21）。",
+    "en": "Paul says his heart's desire is for Israel to be saved; they have zeal for God but not according to knowledge, seeking to establish their own righteousness and not submitting to God's, for Christ is the end of the law (1–4). Righteousness by the law says the one who does these things will live by them, but righteousness by faith says: the word is near you; if you confess with your mouth 'Jesus is Lord' and believe in your heart that God raised him from the dead, you will be saved (5–10). Whoever believes will not be put to shame; there is no difference between Jew and Greek; everyone who calls on the Lord's name will be saved (11–13). But how will they hear without a preacher? How beautiful are the feet of those who bring good news; faith comes by hearing (14–17). Israel did hear; all day long God held out his hands to them (18–21)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "第 4 节「律法的总结就是基督」是什么意思？",
-        "en": "What does \"Christ is the end of the law\" mean?"
+        "zh": "「律法的总结就是基督」是说律法已经结束了吗？",
+        "en": "Does 'Christ is the end of the law' mean the law is finished?"
       },
       "answer": {
-        "zh": "希腊文 telos 可译「终点」「目标」「完成」。常见的理解有：基督是律法的终结（律法作为称义途径的终结）；基督是律法的目标（律法指向他）；基督是律法的完成。三种含义也可并存。这节的上下文强调：以色列人想立自己的义，却不服神的义，而基督使凡信他的人得着义。",
-        "en": "Greek telos can mean \"end,\" \"goal\" or \"fulfillment.\" Common readings: Christ is the end of the law as a path to righteousness; the goal toward which the law points; its fulfillment. These can overlap. The context stresses Israel seeking their own righteousness, not submitting to God's, while Christ gives righteousness to all who believe."
+        "zh": "4 节「总结」原文 telos，可以指「终结」，也可以指「目标」「完成」。如果译为「终结」，意思是基督来了，律法作为称义途径的时代就结束了；如果译为「目标」，意思是律法一直指向基督，在他身上得到实现。许多学者认为两个意思可能都包含在内：律法的目标在基督里达到，因此不再以律法作为称义的途径。这与 3:31「更是坚固律法」并不矛盾，保罗并不认为律法是坏的，而是认为它在基督里得到成全。",
+        "en": "'End' in verse 4 is telos, which can mean 'termination' or 'goal, fulfilment'. Read as 'termination', Christ's coming ends the era of the law as a way to righteousness; read as 'goal', the law always pointed to Christ and is fulfilled in him. Many scholars think both senses may be present: the law's goal is reached in Christ, so it is no longer the path to justification. This does not contradict 3:31, 'we uphold the law'; Paul does not think the law bad but fulfilled in Christ."
       },
       "relatedVerses": [
         3,
-        4
+        4,
+        5
       ],
       "tag": {
         "zh": "原文词义",
@@ -42,37 +43,37 @@
     {
       "id": "q2",
       "question": {
-        "zh": "「口里认」是不是必须说一句固定的话？",
-        "en": "Is a fixed spoken formula required?"
+        "zh": "只要口里说「耶稣是主」就能得救吗？",
+        "en": "Is saying 'Jesus is Lord' enough to be saved?"
       },
       "answer": {
-        "zh": "「认耶稣为主」是早期教会最基本的信仰告白（哥林多前书 12:3；腓立比书 2:11）。「认」不是魔术般的句子，而是公开宣认耶稣的主权；在罗马帝国「凯撒是主」的背景下，这个宣告有政治与生命上的代价。保罗把「口」与「心」并列，强调内外一致。",
-        "en": "\"Jesus is Lord\" was the earliest basic Christian confession (1 Corinthians 12:3; Philippians 2:11). Confession is not a magic formula but public acknowledgment of His lordship; against \"Caesar is lord\" it carried political and personal cost. Paul pairs mouth and heart: inner and outer agree."
+        "zh": "9–10 节常被用作带人决志的经文，但它不是一句只要念出来就生效的咒语。保罗把「口里承认」和「心里相信」连在一起，这是同一个回应的两面：内心真实的信靠，和公开的认信。在当时的罗马帝国，宣告「凯撒是主」是效忠皇帝的表示，基督徒说「耶稣是主」，表示他们最终的效忠属于耶稣，这有时要付上代价。所以这句话代表的是整个生命方向的改变，而不只是一时的口头表态。",
+        "en": "Verses 9–10 are often used to lead people to a decision, but they are not a formula that works merely by being said. Paul joins 'confess with your mouth' and 'believe in your heart' as two sides of one response: genuine inward trust and public confession. In the Roman Empire, declaring 'Caesar is lord' expressed loyalty to the emperor; Christians saying 'Jesus is Lord' declared their ultimate allegiance belonged to Jesus, which could be costly. So the confession represents a change in the whole direction of life, not merely a momentary verbal statement."
       },
       "relatedVerses": [
+        8,
         9,
         10
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "第 6–8 节为什么引用申命记 30 章？",
-        "en": "Why quote Deuteronomy 30 in verses 6–8?"
+        "zh": "「向神有热心，但不是按着真知识」是什么意思？",
+        "en": "What does 'zealous for God, but not according to knowledge' mean?"
       },
       "answer": {
-        "zh": "申命记 30:11–14 原是说摩西的律法并不遥远，不是在天上或海外，而是在你口里、心里，可以遵行。保罗把这话应用于基督：不需要「升到天上去」把基督领下来，也不需要「下到阴间」把他领上来，因为基督已经降世、已经复活，福音的话就在人的口与心里。保罗在这里做的是新约式的解读，不同解经家对他使用旧约的方式有各种说明。",
-        "en": "Deuteronomy 30:11–14 originally said Moses' law is not far off, not in heaven or across the sea, but in your mouth and heart, to be done. Paul applies it to Christ: no need to ascend to heaven to bring Him down or descend to the abyss to bring Him up, since He has come and been raised, and the gospel word is in mouth and heart. This is a New Testament-style reading of the Old; scholars explain Paul's use of Scripture variously."
+        "zh": "保罗自己就曾经是这样的人，他在加拉太书 1:14 说自己从前「为我祖宗的遗传更加热心」，甚至逼迫教会。他承认他的同胞对神有真实的热心，没有轻视他们，但指出这热心方向错了：想要立自己的义，就不服神的义（3 节）。这是对所有宗教人士的提醒：真诚和热心本身不能保证人走在正确的路上。热心需要有对神的真认识作引导，否则可能变成自以为义，甚至伤害别人。",
+        "en": "Paul himself had been such a person; in Galatians 1:14 he says he was 'extremely zealous for the traditions of my fathers', even persecuting the church. He acknowledges his people's genuine zeal for God without belittling them, but says it was misdirected: seeking to establish their own righteousness, they did not submit to God's (v. 3). It is a reminder to all religious people: sincerity and zeal alone do not guarantee the right path. Zeal must be guided by true knowledge of God, or it may become self-righteousness, even harm to others."
       },
       "relatedVerses": [
-        5,
-        6,
-        7,
-        8
+        1,
+        2,
+        3
       ],
       "tag": {
         "zh": "经文理解",
@@ -82,43 +83,41 @@
     {
       "id": "q4",
       "question": {
-        "zh": "第 13–15 节的问题说明什么？",
-        "en": "What do the questions of verses 13–15 show?"
+        "zh": "保罗引用申命记 30 章「这道离你不远」，有什么用意？",
+        "en": "Why does Paul quote Deuteronomy 30, 'the word is near you'?"
       },
       "answer": {
-        "zh": "这是一个由果推因的链条：求告→信→听→传道→差遣。意思是宣教的必要：人需要有人传福音。第 15 节引用以赛亚书 52:7「报福音的脚踪何等佳美」。这段常被用来鼓励宣教与见证。",
-        "en": "A chain from effect to cause: calling → believing → hearing → preaching → sending. It shows the necessity of mission: people need someone to proclaim the gospel. Verse 15 quotes Isaiah 52:7, \"how beautiful are the feet.\" Often used to encourage mission and witness."
+        "zh": "6–8 节保罗引用申命记 30:12–14，那里摩西对以色列说，神的诫命不是在天上，也不是在海外，而是离你很近，在你口中、在你心里。保罗把这段经文应用在基督身上：不需要上天把基督领下来，也不需要下到阴间把他领上来，因为基督已经道成肉身，也已经复活了。这种解经方式在当时的犹太文献中也可以看到。保罗的意思是：神已经把救恩带到人的身边，人不需要靠自己的努力去够着它，只需要相信和承认。",
+        "en": "In verses 6–8 Paul quotes Deuteronomy 30:12–14, where Moses tells Israel God's command is not in heaven or beyond the sea but very near, in your mouth and in your heart. Paul applies it to Christ: no one needs to ascend to bring Christ down or descend to the abyss to bring him up, for Christ has already become flesh and risen. Similar interpretive methods appear in Jewish writings of the time. Paul means God has brought salvation right to people; they need not reach it by their own effort, only believe and confess."
       },
       "relatedVerses": [
-        13,
-        14,
-        15,
-        17
+        6,
+        7,
+        8
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "第 18–21 节说以色列人为什么没有信？",
-        "en": "Why does Paul say Israel did not believe in verses 18–21?"
+        "zh": "「没有传道的，怎能听见呢」对今天的信徒有什么意义？",
+        "en": "What does 'how will they hear without a preacher?' mean for believers today?"
       },
       "answer": {
-        "zh": "保罗问：他们没有听见吗？「他们的声音传遍天下」（18 节，引诗篇 19:4）。他们不知道吗？摩西早已预言神会用不成子民的惹动他们（申命记 32:21），以赛亚也说神整天伸手招呼那悖逆的百姓（以赛亚书 65:1–2）。要点是：问题不在于福音没有传到，也不在于神没有伸手，而在于悖逆。读者应与第 9 章神的拣选一同读，二者构成保罗对以色列问题的两面叙述：神的主权与人的责任。",
-        "en": "Paul asks: have they not heard? \"Their voice has gone out\" (v. 18, quoting Psalm 19:4). Do they not know? Moses predicted God would provoke them with a non-people (Deuteronomy 32:21) and Isaiah says God held out His hands all day to a disobedient people (Isaiah 65:1–2). The point: the problem is not that the gospel did not reach them or God did not reach out, but disobedience. Read with chapter 9's election: Paul's two-sided account of Israel, God's sovereignty and human responsibility."
+        "zh": "14–15 节保罗用一连串问题说明：人要求告主，必须先信；要信，必须先听见；要听见，必须有人传；要传，必须有人被差遣。他引用以赛亚书 52:7「报福音、传喜信的人，他们的脚踪何等佳美」。这段经文常被用来鼓励宣教，但传福音不只是专职传道人的责任，每个信徒都可以用自己的生活和言语分享信仰。同时，分享信仰应当出于尊重和爱，而不是强迫或操纵。",
+        "en": "In verses 14–15 Paul uses a chain of questions: to call on the Lord people must believe; to believe they must hear; to hear someone must preach; to preach someone must be sent. He quotes Isaiah 52:7, 'How beautiful are the feet of those who bring good news!' The passage often encourages mission, but sharing the gospel is not only the task of professional preachers; every believer can share faith through life and words. And sharing faith should come from respect and love, not coercion or manipulation."
       },
       "relatedVerses": [
-        18,
-        19,
-        20,
-        21
+        14,
+        15,
+        17
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     }
   ],
@@ -126,17 +125,15 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3
+        4
       ],
       "title": {
-        "zh": "热心却不按真知识",
-        "en": "Zeal without knowledge"
+        "zh": "律法的总结就是基督",
+        "en": "Christ Is the End of the Law"
       },
       "note": {
-        "zh": "想立自己的义，却不服神的义。",
-        "en": "Seeking one's own righteousness, not submitting to God's."
+        "zh": "律法在基督里得到成全。",
+        "en": "The law is fulfilled in Christ."
       },
       "badge": {
         "zh": "核心教导",
@@ -146,108 +143,102 @@
     {
       "id": "h2",
       "verses": [
-        4
+        9
       ],
       "title": {
-        "zh": "律法的总结",
-        "en": "The end of the law"
+        "zh": "口里认耶稣为主",
+        "en": "Confess Jesus as Lord"
       },
       "note": {
-        "zh": "基督是律法的终点与目标。",
-        "en": "Christ is the law's end and goal."
+        "zh": "信心与认信合而为一。",
+        "en": "Faith and confession together."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h3",
       "verses": [
-        9,
-        10,
-        11,
-        12,
         13
       ],
       "title": {
-        "zh": "口认心信",
-        "en": "Confess and believe"
+        "zh": "凡求告主名的就必得救",
+        "en": "Everyone Who Calls Will Be Saved"
       },
       "note": {
-        "zh": "犹太人和希腊人没有分别。",
-        "en": "No distinction between Jew and Greek."
-      },
-      "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
-      }
-    },
-    {
-      "id": "h4",
-      "verses": [
-        14,
-        15,
-        17
-      ],
-      "title": {
-        "zh": "信道是从听道来的",
-        "en": "Faith comes by hearing"
-      },
-      "note": {
-        "zh": "传福音的脚踪何等佳美。",
-        "en": "How beautiful are the feet of those who bring good news."
+        "zh": "救恩向所有人敞开。",
+        "en": "Salvation is open to all."
       },
       "badge": {
         "zh": "盼望",
         "en": "Hope"
       }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        15
+      ],
+      "title": {
+        "zh": "他们的脚踪何等佳美",
+        "en": "How Beautiful Are the Feet"
+      },
+      "note": {
+        "zh": "传福音的人是美好的。",
+        "en": "Those who bring good news are beautiful."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 4,
-      "word": "总结",
+      "verse": 5,
+      "word": "行这些事的",
       "note": {
-        "zh": "telos，「终点」「目标」「完成」。",
-        "en": "telos: end, goal, fulfillment."
+        "zh": "引自利未记 18:5。",
+        "en": "From Leviticus 18:5."
       }
     },
     {
-      "verse": 9,
-      "word": "主",
+      "verse": 6,
+      "word": "谁要升到天上去",
       "note": {
-        "zh": "「认耶稣为主」是最早的信仰告白。",
-        "en": "\"Jesus is Lord\" is the earliest confession."
+        "zh": "引自申命记 30:12。",
+        "en": "From Deuteronomy 30:12."
       }
     },
     {
       "verse": 13,
-      "word": "求告",
+      "word": "求告主名",
       "note": {
-        "zh": "「求告主名」引自约珥书 2:32。",
-        "en": "\"Call on the name of the Lord\" is from Joel 2:32."
+        "zh": "引自约珥书 2:32，「主」原指耶和华。",
+        "en": "From Joel 2:32, where 'Lord' is Yahweh."
       }
     },
     {
-      "verse": 15,
-      "word": "佳美",
+      "verse": 18,
+      "word": "他们的声音传遍天下",
       "note": {
-        "zh": "「佳美」引自以赛亚书 52:7。",
-        "en": "\"Beautiful\" is quoted from Isaiah 52:7."
+        "zh": "引自诗篇 19:4。",
+        "en": "From Psalm 19:4."
       }
     },
     {
-      "verse": 17,
-      "word": "听道",
+      "verse": 21,
+      "word": "整天伸手",
       "note": {
-        "zh": "「听道」指对福音的聆听。",
-        "en": "\"Hearing\" is listening to the gospel."
+        "zh": "引自以赛亚书 65:2，神不放弃以色列。",
+        "en": "From Isaiah 65:2: God does not give up on Israel."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "今天对一个人说出你「口里认」的一句话（一句见证），不必讲道理，只说你信什么。",
-    "en": "Today say to one person a sentence of \"confession\": what you believe, without arguing."
+    "zh": "保罗说救恩离我们不远，凡求告主名的就必得救，没有分别。今天可以用自己的话，在心里和口中承认「耶稣是主」，想一想这对你今天的选择意味着什么；也可以想一想，身边有谁需要从你的生活和言语中听见这个好消息。",
+    "en": "Paul says salvation is near, and everyone who calls on the Lord's name will be saved, without distinction. Today confess 'Jesus is Lord' in your own words, in heart and mouth, and consider what it means for your choices today; and think who around you needs to hear this good news through your life and words."
   }
 }
