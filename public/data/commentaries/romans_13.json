@@ -2,40 +2,39 @@
   "bookId": "romans",
   "chapter": 13,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-07",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "罗马书 第 13 章：顺服掌权者与相爱",
-    "en": "Romans 13: Authorities and Love"
+    "zh": "罗马书 第 13 章：顺服掌权者，爱完全了律法",
+    "en": "Romans 13: Submitting to Authorities; Love Fulfils the Law"
   },
   "subtitle": {
-    "zh": "凡事都不可亏欠人，惟有彼此相爱要常以为亏欠，因为爱人的就完全了律法。",
-    "en": "Owe no one anything, except to love each other, for the one who loves another has fulfilled the law."
+    "zh": "爱是不加害与人的，所以爱就完全了律法",
+    "en": "Love does no wrong to its neighbor. Therefore love is the fulfillment of the law"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "这一章有三个部分。第 1–7 节讲对政府的态度：在上有权柄的，人人当顺服他，因为没有权柄不是出于神的；作官的是神的用人，对作恶的佩剑；所以要纳税、恭敬。第 8–10 节说：除了彼此相爱，不要亏欠人；爱人的就完全了律法，不可奸淫、杀人、偷盗、贪婪，都包在「爱人如己」这一句话里。第 11–14 节是末世的紧迫感：现今就是该趁早睡醒的时候，黑夜已深，白昼将近；要脱去暗昧的行为，带上光明的兵器，总要披戴主耶稣基督。",
-    "en": "Three parts. Verses 1–7 on attitude to government: let every person be subject to governing authorities, for there is no authority except from God; rulers are God's servants who bear the sword against wrongdoers; so pay taxes and honor. Verses 8–10: owe no one anything except love; love fulfills the law, and the commandments against adultery, murder, theft and coveting are summed up in \"love your neighbor as yourself.\" Verses 11–14: eschatological urgency: the hour has come to wake from sleep; the night is far gone, the day is at hand; cast off the works of darkness, put on the armor of light, and put on the Lord Jesus Christ."
+    "zh": "保罗说在上有权柄的，人人当顺服他，因为没有权柄不是出于神的；掌权的是神的用人，奖励行善的，刑罚作恶的（1–5）。所以要纳粮上税，凡人所当得的就给他，当惧怕的惧怕他，当恭敬的恭敬他（6–7）。凡事都不可亏欠人，惟有彼此相爱要常以为亏欠，因为一切诫命都包在「爱人如己」这一句话之内，爱是不加害与人的，所以爱就完全了律法（8–10）。现今是该趁早睡醒的时候，黑夜已深，白昼将近，要脱去暗昧的行为，带上光明的兵器，披戴主耶稣基督（11–14）。",
+    "en": "Paul says everyone must submit to the governing authorities, for there is no authority except from God; rulers are God's servants who commend good and punish wrong (1–5). So pay taxes and revenue, and give everyone what you owe, respect and honour where due (6–7). Owe no one anything except to love one another, for every commandment is summed up in 'love your neighbour as yourself'; love does no wrong to a neighbour, so love fulfils the law (8–10). It is time to wake from sleep; the night is nearly over and the day is near; put aside deeds of darkness, put on the armour of light, and clothe yourselves with the Lord Jesus Christ (11–14)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "第 1–7 节是说必须服从任何政府吗？",
-        "en": "Do verses 1–7 mean obeying any government?"
+        "zh": "「在上有权柄的，人人当顺服他」是说要无条件服从任何政府吗？",
+        "en": "Does 'everyone must submit to the governing authorities' mean unconditional obedience to any government?"
       },
       "answer": {
-        "zh": "这段是圣经中最常被讨论的政治经文。保罗的论点：权柄的存在本身是神所设立的秩序，掌权者的职责是奖善罚恶。但这不是说统治者所做的一切都是神所喜悦的：圣经其他地方也有抗命的例子（使徒行传 5:29；但以理书 3、6 章），启示录 13 章还描写了败坏的帝国。历史上这段经文曾被用来辩护暴政，也被用来支持抵抗压迫，不同传统对「何时可以不服从」有不同看法。读者应当与全本圣经一同阅读，并留意保罗写作的背景：罗马教会当时处于帝国统治下。",
-        "en": "The Bible's most discussed political passage. Paul's argument: the existence of authority is God-ordained order, and rulers' duty is to reward good and punish evil. It does not mean all rulers do what God approves; elsewhere there are examples of disobedience (Acts 5:29; Daniel 3, 6), and Revelation 13 depicts a corrupt empire. Historically this passage has been used to defend tyranny and to support resistance to oppression; traditions differ on when disobedience is allowed. Read with the whole Bible and note Paul's context: the Roman church lived under imperial rule."
+        "zh": "1–7 节是政教关系中讨论最多的经文之一。保罗说掌权者是神设立的，目的是奖励行善、刑罚作恶（3–4 节），这描述的是政府应有的职能。但圣经中也有不服从不义命令的例子：收生婆不听法老杀男婴的命令（出 1 章），使徒说「顺从神，不顺从人，是应当的」（徒 5:29）。历史上，这段经文曾被用来要求人支持纳粹政权、种族隔离和其他暴政，许多基督徒（如德国认信教会）认为这是严重的误用。多数传统认为，当政府要求人违背神的命令时，信徒应当顺从神。",
+        "en": "Verses 1–7 are among the most discussed on church and state. Paul says authorities are appointed by God to commend good and punish wrong (vv. 3–4), describing what government should do. But Scripture also gives examples of refusing unjust orders: the midwives disobeyed Pharaoh's order to kill baby boys (Ex 1), and the apostles said 'we must obey God rather than men' (Acts 5:29). In history this passage was used to demand support for the Nazi regime, apartheid and other tyrannies, which many Christians, such as Germany's Confessing Church, judged a grave misuse. Most traditions hold that when a government demands disobedience to God, believers should obey God."
       },
       "relatedVerses": [
         1,
         2,
         3,
-        4,
-        5
+        4
       ],
       "tag": {
         "zh": "争议问题",
@@ -45,77 +44,81 @@
     {
       "id": "q2",
       "question": {
-        "zh": "「佩剑」是什么意思？",
-        "en": "What is the \"sword\"?"
+        "zh": "保罗写这段话时，罗马的政治背景是怎样的？",
+        "en": "What was the political background when Paul wrote this?"
       },
       "answer": {
-        "zh": "「不是空空地佩剑」指政府有惩罚作恶者的权力。基督徒对这是否包括死刑、战争，有不同的看法（如和平主义、正义战争论等）。这段本身没有直接讨论这些问题。",
-        "en": "\"Does not bear the sword in vain\" means government has power to punish wrongdoers. Christians differ on whether it includes capital punishment or war (pacifism, just-war theory and others). The passage does not directly address these."
+        "zh": "保罗写罗马书时约在主后 57 年，正是尼禄在位的早期，当时的统治相对稳定，尼禄后来对基督徒的迫害（主后 64 年罗马大火之后）还没有发生。罗马的犹太人几年前曾被革老丢驱逐，有学者认为保罗可能希望罗马的信徒避免引起不必要的政治冲突。另外，历史学家塔西佗记载尼禄时期曾有民众抗议间接税的事件，可能与 6–7 节提到纳粮上税有关，但这只是学者的推测。这些背景提醒我们，保罗是在特定处境中写这段话的。",
+        "en": "Paul wrote Romans about AD 57, early in Nero's reign, a relatively stable period; Nero's persecution of Christians (after the fire of Rome in AD 64) had not yet happened. Rome's Jews had been expelled by Claudius a few years earlier, and some scholars think Paul wanted the Roman believers to avoid unnecessary political conflict. The historian Tacitus also records public protests against indirect taxes under Nero, possibly related to the taxes in verses 6–7, though that is only scholarly conjecture. This background reminds us Paul wrote in a particular situation."
       },
       "relatedVerses": [
-        4
+        6,
+        7
       ],
       "tag": {
-        "zh": "争议问题",
-        "en": "Contested Issues"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「爱人的就完全了律法」是什么意思？",
-        "en": "What does \"love fulfills the law\" mean?"
+        "zh": "「惟有彼此相爱要常以为亏欠」是什么意思？",
+        "en": "What does 'owe no one anything except to love one another' mean?"
       },
       "answer": {
-        "zh": "保罗把十诫后半部分的诫命（不可奸淫、杀人、偷盗、贪婪）概括在「爱人如己」（利未记 19:18）这一句话里。这与耶稣的教导一致（马太福音 22:37–40）。爱不是取代律法，而是律法的完成：爱不加害于人，所以爱使人不违犯这些诫命。这也不是把爱当作感觉，而是对他人负责的行为。",
-        "en": "Paul sums up the commandments of the second half of the Decalogue (adultery, murder, theft, coveting) in \"love your neighbor as yourself\" (Leviticus 19:18), consistent with Jesus (Matthew 22:37–40). Love does not replace law but fulfills it: love does no wrong to a neighbor. It is not a feeling but responsible conduct toward others."
+        "zh": "8 节说凡事都不可亏欠人，有人据此认为基督徒不可以借钱或贷款，但多数解经家认为这是指不要拖欠该付的债务，与 7 节「凡人所当得的就给他」连在一起，而不是禁止一切借贷（旧约律法也规定了借贷的规范）。保罗的重点在后半句：爱是一笔永远还不清的债，我们永远欠别人爱。这是因为我们先从神那里领受了无法偿还的爱。爱人的就完全了律法，因为十诫中关于人的诫命，都是在说不要伤害邻舍。",
+        "en": "Verse 8 says owe no one anything, which some take to forbid Christians borrowing or taking loans, but most interpreters read it as not leaving due debts unpaid, linked to verse 7, 'give everyone what you owe', not a ban on all lending (Old Testament law itself regulates loans). Paul's point is in the second half: love is a debt never fully paid; we always owe others love, because we first received from God a love we can never repay. Whoever loves fulfils the law, since the commandments about others all say, do not harm your neighbour."
       },
       "relatedVerses": [
+        7,
         8,
         9,
         10
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「现今比初信的时候更近了」是什么意思？",
-        "en": "What does \"salvation is nearer than when we first believed\" mean?"
+        "zh": "「黑夜已深，白昼将近」是说保罗以为耶稣马上要再来吗？",
+        "en": "Does 'the night is nearly over, the day is near' mean Paul expected Jesus' imminent return?"
       },
       "answer": {
-        "zh": "这里的「得救」指末世的完全救赎（8:23–24）。保罗用「黑夜已深，白昼将近」的比喻鼓励信徒：既然末日更近，就应警醒。他对时间长短没有说明，重点是活在盼望里，并且在道德上有所改变。",
-        "en": "\"Salvation\" here means final redemption (8:23–24). With \"the night is far gone, the day is at hand\" Paul urges alertness: the end is nearer, so live wakefully. He does not specify timing; the focus is living in hope and moral change."
+        "zh": "11–12 节说我们得救现今比初信的时候更近了，黑夜已深，白昼将近。有人认为保罗以为耶稣会在他有生之年再来；也有学者认为，新约作者把基督的复活视为新时代的开始，所以从那时起就一直是「末后的日子」，「将近」表示随时可能，而不一定是很短的时间。无论哪种理解，保罗的重点在于生活的紧迫感：信徒应当醒着，脱去暗昧的行为，像在白昼行走一样过正直的生活。",
+        "en": "Verses 11–12 say our salvation is nearer than when we first believed; the night is nearly over and the day is near. Some think Paul expected Jesus to return in his lifetime; other scholars note that the New Testament writers saw Christ's resurrection as the start of a new age, so 'the last days' had already begun, and 'near' means it could come at any time, not necessarily very soon. Either way, Paul's point is urgency in living: believers should stay awake, put off deeds of darkness, and live uprightly as in the daylight."
       },
       "relatedVerses": [
         11,
-        12
+        12,
+        13
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q5",
       "question": {
         "zh": "「披戴主耶稣基督」是什么意思？",
-        "en": "What does \"put on the Lord Jesus Christ\" mean?"
+        "en": "What does 'clothe yourselves with the Lord Jesus Christ' mean?"
       },
       "answer": {
-        "zh": "「披戴」像穿衣服，表示以基督为生活的主导（加拉太书 3:27）。有名的故事是：公元 386 年，奥古斯丁在花园里听到「拿起来读」的声音，读到的正是 13:13–14，成为他归信的转折点（《忏悔录》第 8 卷）。这显示这段经文在教会历史上的影响。",
-        "en": "\"Put on\" is like clothing, making Christ the governing identity (Galatians 3:27). A famous story: in AD 386 Augustine, hearing \"take up and read\" in a garden, read exactly 13:13–14, a turning point in his conversion (Confessions, book 8), showing this passage's influence in church history."
+        "zh": "14 节用穿衣服的图像：脱去暗昧的行为，带上光明的兵器，披戴主耶稣基督。在加拉太书 3:27，保罗说受洗归入基督的人都是披戴基督了，这是已经发生的身份；而这里是劝勉，要天天活出这个身份。「不要为肉体安排，去放纵私欲」是很实际的提醒：不要预先为犯罪留下机会。据奥古斯丁在《忏悔录》中的记述，他在花园里听见孩童的声音说「拿起来读」，翻开圣经正好读到 13–14 节，从此生命改变。",
+        "en": "Verse 14 uses the image of dressing: put off deeds of darkness, put on the armour of light, clothe yourselves with the Lord Jesus Christ. In Galatians 3:27 Paul says those baptised into Christ have clothed themselves with Christ, an identity already given; here it is an exhortation to live it out daily. 'Make no provision for the flesh to gratify its desires' is practical: do not leave openings for sin in advance. Augustine records in his Confessions that in a garden he heard a child's voice saying 'take up and read', opened the Bible to verses 13–14, and his life was changed."
       },
       "relatedVerses": [
+        12,
         13,
         14
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     }
   ],
@@ -123,18 +126,15 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
         4
       ],
       "title": {
-        "zh": "对掌权者",
-        "en": "Toward authorities"
+        "zh": "他是神的用人",
+        "en": "God's Servant"
       },
       "note": {
-        "zh": "权柄是神所设立，但需要与全本圣经同读。",
-        "en": "Authority is God-ordained but must be read with the whole Bible."
+        "zh": "政府应当奖善罚恶。",
+        "en": "Government should commend good and punish evil."
       },
       "badge": {
         "zh": "核心教导",
@@ -144,16 +144,15 @@
     {
       "id": "h2",
       "verses": [
-        6,
-        7
+        8
       ],
       "title": {
-        "zh": "纳税与恭敬",
-        "en": "Taxes and honor"
+        "zh": "彼此相爱要常以为亏欠",
+        "en": "The Debt of Love"
       },
       "note": {
-        "zh": "当得的，就给他。",
-        "en": "Give to each what is due."
+        "zh": "爱是还不清的债。",
+        "en": "Love is a debt never fully paid."
       },
       "badge": {
         "zh": "核心教导",
@@ -163,38 +162,33 @@
     {
       "id": "h3",
       "verses": [
-        8,
-        9,
         10
       ],
       "title": {
-        "zh": "爱完全律法",
-        "en": "Love fulfills the law"
+        "zh": "爱就完全了律法",
+        "en": "Love Fulfils the Law"
       },
       "note": {
-        "zh": "唯一的亏欠是爱。",
-        "en": "The only debt is love."
+        "zh": "一切诫命都包在爱里。",
+        "en": "All commandments are summed up in love."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h4",
       "verses": [
-        11,
-        12,
-        13,
-        14
+        12
       ],
       "title": {
         "zh": "白昼将近",
-        "en": "The day is near"
+        "en": "The Day Is Near"
       },
       "note": {
-        "zh": "脱去暗昧，披戴基督。",
-        "en": "Cast off darkness, put on Christ."
+        "zh": "醒着等候主再来。",
+        "en": "Stay awake for the Lord's coming."
       },
       "badge": {
         "zh": "盼望",
@@ -204,48 +198,48 @@
   ],
   "verseNotes": [
     {
-      "verse": 1,
-      "word": "顺服",
-      "note": {
-        "zh": "「顺服」（hypotasso）是「排在下面」，并非盲目服从。",
-        "en": "\"Be subject\" (hypotasso) is \"arrange under,\" not blind obedience."
-      }
-    },
-    {
       "verse": 4,
-      "word": "用人",
+      "word": "佩剑",
       "note": {
-        "zh": "「用人」（diakonos）是服务者。",
-        "en": "\"Servant\" (diakonos) is one who serves."
+        "zh": "象征执行刑罚的权柄。",
+        "en": "Symbolising the authority to punish."
       }
     },
     {
-      "verse": 8,
-      "word": "亏欠",
+      "verse": 7,
+      "word": "粮",
       "note": {
-        "zh": "「亏欠」是债，唯一可以持续的债是爱。",
-        "en": "\"Owe\" is a debt; the only lasting debt is love."
+        "zh": "可能指直接税，「税」指关税等间接税。",
+        "en": "Perhaps direct taxes, with 'revenue' meaning indirect taxes such as customs."
+      }
+    },
+    {
+      "verse": 9,
+      "word": "爱人如己",
+      "note": {
+        "zh": "引自利未记 19:18。",
+        "en": "From Leviticus 19:18."
       }
     },
     {
       "verse": 12,
       "word": "光明的兵器",
       "note": {
-        "zh": "「光明的兵器」是以德行抵挡黑暗。",
-        "en": "\"Armor of light\" resists darkness with virtue."
+        "zh": "参以弗所书 6 章神所赐的全副军装。",
+        "en": "Compare the armour of God in Ephesians 6."
       }
     },
     {
       "verse": 14,
       "word": "披戴",
       "note": {
-        "zh": "「披戴」是穿上基督。",
-        "en": "\"Put on\" is clothing oneself with Christ."
+        "zh": "参加拉太书 3:27。",
+        "en": "Compare Galatians 3:27."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "今天为你所在国家或地方的一位官员祷告（不论你是否赞同他），也找一件你能为邻舍做的、出于爱的具体小事。",
-    "en": "Today pray for an official in your country or area, whether or not you agree with them, and do one concrete act of love for a neighbor."
+    "zh": "保罗说爱是一笔永远还不清的债，因为我们先从神那里领受了无法偿还的爱。今天可以想一想，你欠谁一份爱，例如一句感谢、一次探访或一个道歉；也可以思考作为公民，怎样既尊重社会秩序，又在不义面前持守良心。",
+    "en": "Paul says love is a debt never fully paid, because we first received from God a love we cannot repay. Today think of whom you owe love, such as a word of thanks, a visit or an apology; and consider how, as a citizen, you can respect social order while keeping your conscience in the face of injustice."
   }
 }

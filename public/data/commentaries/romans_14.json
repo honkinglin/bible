@@ -2,39 +2,39 @@
   "bookId": "romans",
   "chapter": 14,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-07",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "罗马书 第 14 章：接纳软弱的人",
-    "en": "Romans 14: Welcome the Weak"
+    "zh": "罗马书 第 14 章：不可论断，彼此接纳",
+    "en": "Romans 14: Do Not Judge; Accept One Another"
   },
   "subtitle": {
-    "zh": "神的国不在乎吃喝，只在乎公义、和平，并圣灵中的喜乐。",
-    "en": "For the kingdom of God is not a matter of eating and drinking but of righteousness and peace and joy in the Holy Spirit."
+    "zh": "神的国不在乎吃喝，只在乎公义、和平，并圣灵中的喜乐",
+    "en": "the kingdom of God is not a matter of eating and drinking, but of righteousness, peace, and joy in the Holy Spirit"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "这一章讲教会里「有争议的事」。有人信百物都可吃，有人只吃蔬菜；有人看这日比那日强，有人看日日都一样。保罗说：信心软弱的，要接纳，但不要辩论所疑惑的事（1）。吃的不可轻看不吃的，不吃的不可论断吃的，因为神已经收纳他（3）。我们没有一个人为自己活，也没有一个人为自己死，或活或死都是主的人（7–9）。我们都要站在神的台前，所以不要彼此论断（10–12）。强的人要照顾弱的人，不要因食物使弟兄跌倒（13–21）。最后：在自己以为可行的事上能不自责的有福了；凡不出于信心的都是罪（22–23）。",
-    "en": "This chapter addresses disputable matters in the church. Some believe they may eat anything, others only vegetables; some value one day above another, others all days alike. Paul says: welcome the one who is weak in faith, but not to quarrel over opinions (1). The eater must not despise the one who abstains and the abstainer must not pass judgment, for God has welcomed him (3). None of us lives to himself, none dies to himself; living or dying we are the Lord's (7–9). We all stand before God's judgment seat, so do not pass judgment on one another (10–12). The strong should care for the weak, not causing a brother to stumble over food (13–21). Finally: blessed is the one who has no reason to pass judgment on himself for what he approves; whatever does not proceed from faith is sin (22–23)."
+    "zh": "保罗说信心软弱的要接纳，不要辩论所疑惑的事：有人信百物都可吃，有人只吃蔬菜；有人看这日比那日强，有人看日日都一样；吃的不可轻看不吃的，不吃的不可论断吃的，因为神已经收纳他了（1–6）。我们活是为主而活，死也是为主而死，都要站在神的台前，所以不可彼此论断（7–12）。凡物本来没有不洁净的，但若因食物叫弟兄忧愁跌倒，就不是按着爱人的道理行，因为神的国不在乎吃喝，只在乎公义、和平，并圣灵中的喜乐（13–18）。要追求和睦和彼此建立的事，凡不出于信心的都是罪（19–23）。",
+    "en": "Paul says accept the one weak in faith without quarrelling over disputable matters: one eats anything, another only vegetables; one esteems one day above another, another every day alike; the eater must not despise the abstainer, nor the abstainer judge the eater, for God has accepted him (1–6). We live and die to the Lord, and all will stand before God's judgment seat, so stop judging one another (7–12). Nothing is unclean in itself, but if food grieves or trips up a brother, you are no longer walking in love, for the kingdom of God is not eating and drinking but righteousness, peace and joy in the Holy Spirit (13–18). Pursue peace and mutual upbuilding; whatever is not from faith is sin (19–23)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "谁是「软弱的」，谁是「刚强的」？",
-        "en": "Who are the \"weak\" and the \"strong\"?"
+        "zh": "罗马教会中的「信心软弱」和「坚固」的人是谁？",
+        "en": "Who were the 'weak' and 'strong' in the Roman church?"
       },
       "answer": {
-        "zh": "保罗没有说明具体情形。常见的推测是：罗马教会里有些人（可能是犹太基督徒）持守洁净食物和特定日子的规定，也可能涉及外邦市场上祭过偶像的肉（比较哥林多前书 8–10 章）。「软弱」不是贬义，而是指对某些事有良心上的顾虑。保罗自己属于「刚强」（15:1）的一边，但仍要求他们接纳软弱的人。",
-        "en": "Paul does not specify. Commonly inferred: some in Rome (perhaps Jewish Christians) kept dietary and day regulations, or perhaps meat sold in pagan markets (compare 1 Corinthians 8–10). \"Weak\" is not a put-down but one with conscience scruples. Paul counts himself with the \"strong\" (15:1) yet requires them to welcome the weak."
+        "zh": "多数学者认为，「软弱的」主要是仍然遵守犹太饮食律法和节期的信徒（多为犹太信徒，也可能有受影响的外邦信徒），他们不吃市场上可能献过偶像或不洁净的肉，宁可只吃蔬菜；「坚固的」则认为在基督里这些规定不再有约束力（多为外邦信徒，也包括保罗自己，15:1）。这与罗马教会中犹太与外邦信徒的张力有关。保罗虽然认同「坚固的」看法，却花更多篇幅劝他们体谅「软弱的」，不要轻看他们。",
+        "en": "Most scholars think the 'weak' were mainly believers still keeping Jewish food laws and festivals (mostly Jewish believers, perhaps some influenced Gentiles), who avoided market meat that might have been offered to idols or be unclean, eating only vegetables; the 'strong' held that such rules no longer bound them in Christ (mostly Gentiles, and Paul himself, 15:1). This reflects tension between Jewish and Gentile believers in Rome. Though Paul agrees with the 'strong', he spends more effort urging them to bear with the 'weak' and not despise them."
       },
       "relatedVerses": [
         1,
         2,
-        3,
-        5
+        5,
+        6
       ],
       "tag": {
         "zh": "历史背景",
@@ -44,78 +44,79 @@
     {
       "id": "q2",
       "question": {
-        "zh": "这段话怎样应用于今天的争议？",
-        "en": "How does this apply to today's disputes?"
+        "zh": "「不要辩论所疑惑的事」，那么基督徒在什么事上可以有不同意见？",
+        "en": "'Do not quarrel over disputable matters': on what can Christians disagree?"
       },
       "answer": {
-        "zh": "这段原则可以用来处理基督徒之间的非根本性分歧，如饮酒、安息日、娱乐等，不同教会对这些的立场不同。关键原则有：区分「核心真理」与「可争议的事」；不轻看也不论断；各人在主面前要意见坚定（5 节）；强者为爱的缘故愿意限制自己的自由。但这并不意味着所有事都是「可争议的」，保罗在其他地方对严重的道德与教义问题是明确的（如哥林多前书 5 章）。",
-        "en": "The principles can address non-essential disagreements among Christians such as drinking, sabbath and entertainment, on which churches differ. Key principles: distinguish core truths from disputable matters; neither despise nor judge; be fully convinced in your own mind (5); the strong limit their freedom out of love. It does not mean everything is disputable; Paul is clear elsewhere on serious moral and doctrinal issues (e.g. 1 Corinthians 5)."
+        "zh": "保罗在这里处理的是「可疑惑的事」（原文 dialogismoi，意见、看法），也就是福音核心以外、信徒可以凭良心作不同决定的事，例如饮食和守节日。今天类似的例子可能包括饮酒、某些娱乐、敬拜风格、某些节日的庆祝方式等。但保罗并没有把所有事都看作可有可无：在福音的核心上，例如因信称义，他在加拉太书中立场非常坚定。分辨哪些是核心、哪些是次要，本身就需要智慧，不同教会对界线也有不同看法。",
+        "en": "Paul deals here with 'disputable matters' (dialogismoi, opinions), issues outside the gospel's core where believers may decide differently by conscience, such as food and holy days. Today's parallels might include drinking alcohol, certain entertainment, worship styles or ways of celebrating certain holidays. But Paul does not treat everything as optional: on the gospel's core, such as justification by faith, he is very firm in Galatians. Discerning what is core and what is secondary itself requires wisdom, and churches draw the lines differently."
       },
       "relatedVerses": [
+        1,
         3,
-        4,
         5,
         13
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「不是出于信心的都是罪」是什么意思？",
-        "en": "What does \"whatever does not proceed from faith is sin\" mean?"
+        "zh": "「凡不出于信心的都是罪」是什么意思？",
+        "en": "What does 'whatever is not from faith is sin' mean?"
       },
       "answer": {
-        "zh": "这句常被单独引用，但在上下文里是说：如果一个人心里有疑惑却去做（吃），他就是违背自己的良心，也就是没有信心地行动，这是罪。这并不是说「任何不是出于信徒的善行都是罪」（一个有时用来贬低非信徒道德的解释），也不是说凡是怀疑就是罪。重点是不要违背良心行事。",
-        "en": "Often quoted alone, in context it says that one who eats with doubt acts against conscience, acting without faith, which is sin. It does not mean \"every good deed by a non-believer is sin\" (a sometimes used reading) nor that all doubt is sin. The point is not acting against conscience."
+        "zh": "23 节在上下文中是指：如果一个人心里认为吃某种食物是不对的，却仍然去吃，这对他来说就是罪，因为他违背了自己的良心。这里的「信心」指的是在神面前确信这样做是可以的。保罗的意思不是说非基督徒所做的一切都是罪，而是强调良心的重要：信徒不应被压力逼着做自己良心不安的事，「坚固的」人也不应强迫「软弱的」人违背良心。同时，良心也需要被神的话不断塑造。",
+        "en": "In context verse 23 means: if someone believes eating a certain food is wrong yet eats it anyway, it is sin for them, because they violate their conscience. 'Faith' here means confidence before God that the action is permissible. Paul does not mean everything non-Christians do is sin, but stresses conscience: believers should not be pressured into what troubles their conscience, and the 'strong' should not push the 'weak' to violate theirs. At the same time conscience needs ongoing shaping by God's word."
       },
       "relatedVerses": [
+        14,
         22,
         23
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「使弟兄跌倒」是什么意思？",
-        "en": "What does \"cause a brother to stumble\" mean?"
+        "zh": "「叫弟兄跌倒」是否表示只要有人不高兴，我就不能做任何事？",
+        "en": "Does 'causing a brother to stumble' mean I can't do anything someone dislikes?"
       },
       "answer": {
-        "zh": "这不是指「冒犯了别人」，而是指因为你的行为，使一个良心软弱的人跟着做，违背了他的良心，因而在信仰上受伤害。强的人为了爱，可以选择不使用自己的自由（21 节）。这与哥林多前书 8:13 的原则相同。但不是说强者必须顺从软弱者的一切要求，也不是说软弱者可以通过自己的敏感来控制他人。",
-        "en": "Not \"offending someone\" but acting so that a person of weak conscience follows and violates conscience, harming their faith. The strong may choose, out of love, not to exercise their freedom (21), the same principle as 1 Corinthians 8:13. It does not mean the strong must bow to every demand nor that the weak may control others by their sensitivity."
+        "zh": "有人把这段经文理解为：只要有人对我的做法不满或觉得被冒犯，我就必须停止。但「跌倒」在这里的意思不是让人不高兴，而是让信心软弱的人因为看见别人这样做，就违背自己的良心跟着做，以致信心受到伤害（15、20 节）。保罗关心的是对方的属灵益处，而不是满足每个人的喜好。同时，这段经文也不应被用来控制别人，要求所有人都按某一群人的标准生活，因为保罗也说「不吃的人不可论断吃的人」（3 节）。",
+        "en": "Some read this as: whenever anyone is displeased or offended by what I do, I must stop. But 'stumble' here does not mean annoying someone; it means a weak believer, seeing others act, follows against their own conscience and their faith is harmed (vv. 15, 20). Paul cares about the other's spiritual good, not satisfying everyone's preferences. Nor should the passage be used to control others, requiring everyone to live by one group's standards, since Paul also says 'the one who abstains must not judge the one who eats' (v. 3)."
       },
       "relatedVerses": [
+        3,
         13,
         15,
         20,
         21
       ],
       "tag": {
-        "zh": "原文词义",
-        "en": "Original Language"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "第 17 节的「神的国」是什么？",
-        "en": "What is \"the kingdom of God\" in verse 17?"
+        "zh": "「凡物本来没有不洁净的」是说旧约的饮食律法被废除了吗？",
+        "en": "Does 'nothing is unclean in itself' mean the Old Testament food laws are abolished?"
       },
       "answer": {
-        "zh": "保罗说神的国不在乎吃喝（外在的规条），而在乎「公义、和平，并圣灵中的喜乐」。这把关注点从外在行为转向关系与生命。在争议中，最重要的是不要因细节破坏这些。",
-        "en": "Paul says God's kingdom is not about eating and drinking (external rules) but \"righteousness, peace and joy in the Holy Spirit,\" moving attention from outward behavior to relationships and life. In disputes, the most important thing is not to destroy these over details."
+        "zh": "14 节保罗说他「凭着主耶稣确知深信，凡物本来没有不洁净的」，这可能呼应耶稣在马可福音 7:19 宣布各样的食物都是洁净的，以及彼得在使徒行传 10 章看见的异象。教会普遍认为，旧约的饮食律法作为区分以色列与列国的记号，在基督里已经不再约束信徒。但保罗同时尊重那些仍然遵守这些规定的信徒，没有要求他们放弃。今天也有犹太裔基督徒和一些群体持守饮食传统，按照这段经文，他们应当被接纳而不是被论断。",
+        "en": "In verse 14 Paul says he is 'convinced in the Lord Jesus that nothing is unclean in itself', perhaps echoing Jesus declaring all foods clean in Mark 7:19 and Peter's vision in Acts 10. The church generally holds that the Old Testament food laws, as markers distinguishing Israel from the nations, no longer bind believers in Christ. Yet Paul respects believers who still keep them and does not require them to stop. Messianic Jews and some groups today keep dietary traditions, and by this passage they should be accepted, not judged."
       },
       "relatedVerses": [
-        17,
-        18,
-        19
+        14,
+        20
       ],
       "tag": {
         "zh": "经文理解",
@@ -127,17 +128,15 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
         3
       ],
       "title": {
-        "zh": "接纳",
-        "en": "Welcome"
+        "zh": "神已经收纳他了",
+        "en": "God Has Accepted Him"
       },
       "note": {
-        "zh": "接纳不同意见的人，不要辩论所疑惑的事。",
-        "en": "Welcome those who differ; don't quarrel over opinions."
+        "zh": "不因次要的事论断人。",
+        "en": "Do not judge over secondary matters."
       },
       "badge": {
         "zh": "核心教导",
@@ -147,109 +146,102 @@
     {
       "id": "h2",
       "verses": [
-        7,
-        8,
-        9
+        8
       ],
       "title": {
-        "zh": "为主而活",
-        "en": "Living for the Lord"
+        "zh": "我们或活或死总是主的人",
+        "en": "We Belong to the Lord"
       },
       "note": {
-        "zh": "我们或活或死总是主的人。",
-        "en": "Living or dying we are the Lord's."
+        "zh": "生死都属于主。",
+        "en": "In life and death we are the Lord's."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h3",
       "verses": [
-        10,
-        11,
-        12,
-        13
+        17
       ],
       "title": {
-        "zh": "不要论断",
-        "en": "Do not judge"
-      },
-      "note": {
-        "zh": "我们都要站在神的台前。",
-        "en": "We all stand before God's judgment seat."
-      },
-      "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
-      }
-    },
-    {
-      "id": "h4",
-      "verses": [
-        17,
-        18,
-        19
-      ],
-      "title": {
-        "zh": "神的国",
-        "en": "The kingdom of God"
+        "zh": "神的国不在乎吃喝",
+        "en": "The Kingdom Is Not Eating and Drinking"
       },
       "note": {
         "zh": "公义、和平、圣灵中的喜乐。",
         "en": "Righteousness, peace and joy in the Spirit."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "彼此建立",
+        "en": "Mutual Upbuilding"
+      },
+      "note": {
+        "zh": "追求和睦的事。",
+        "en": "Pursuing what makes for peace."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 1,
-      "word": "接纳",
+      "verse": 2,
+      "word": "只吃蔬菜",
       "note": {
-        "zh": "「接纳」是欢迎入伙。",
-        "en": "\"Welcome\" means receiving into fellowship."
+        "zh": "可能是为了避免祭过偶像或不洁净的肉。",
+        "en": "Perhaps to avoid meat offered to idols or unclean."
       }
     },
     {
       "verse": 5,
-      "word": "坚定",
+      "word": "看这日比那日强",
       "note": {
-        "zh": "「意见坚定」是良心确信。",
-        "en": "\"Fully convinced\" is a settled conscience."
+        "zh": "可能指安息日和犹太节期。",
+        "en": "Probably the Sabbath and Jewish festivals."
       }
     },
     {
       "verse": 10,
-      "word": "台前",
+      "word": "神的台前",
       "note": {
-        "zh": "「台前」（bema）是审判台。",
-        "en": "\"Judgment seat\" (bema) is the tribunal."
+        "zh": "原文 bēma，审判台。",
+        "en": "Greek bēma, judgment platform."
       }
     },
     {
-      "verse": 17,
-      "word": "和平",
+      "verse": 11,
+      "word": "万膝必向我跪拜",
       "note": {
-        "zh": "「和平」（eirene）是和谐的关系。",
-        "en": "\"Peace\" (eirene) is harmonious relationship."
+        "zh": "引自以赛亚书 45:23。",
+        "en": "From Isaiah 45:23."
       }
     },
     {
-      "verse": 23,
-      "word": "出于信心",
+      "verse": 13,
+      "word": "绊脚跌人之物",
       "note": {
-        "zh": "「出于信心」是不违背良心地行。",
-        "en": "\"From faith\" is acting without violating conscience."
+        "zh": "原文 proskomma，使人绊倒的东西。",
+        "en": "Greek proskomma, something that trips."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "想一想：你对哪一类「争议的事」特别容易论断别人？今天选择接纳一位与你看法不同的弟兄姊妹，并问问他的想法。",
-    "en": "Where are you quickest to judge on disputable matters? Today welcome a brother or sister who differs and ask their thinking."
+    "zh": "保罗提醒我们，神的国不在乎吃喝，在次要的事上不要彼此论断或轻看。今天可以想一想，你是否因为某个次要的习惯或看法看不起别的信徒，或觉得他们不够属灵；也可以学习在坚持自己良心的同时，为了爱而体谅别人。",
+    "en": "Paul reminds us that the kingdom of God is not about eating and drinking, and that we should not judge or despise one another over secondary matters. Today consider whether you look down on other believers, or think them less spiritual, over a secondary habit or opinion; and learn to keep your own conscience while bearing with others out of love."
   }
 }

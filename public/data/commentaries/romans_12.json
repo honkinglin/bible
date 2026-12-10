@@ -2,54 +2,36 @@
   "bookId": "romans",
   "chapter": 12,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-07",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "罗马书 第 12 章：活祭",
-    "en": "Romans 12: A Living Sacrifice"
+    "zh": "罗马书 第 12 章：献上活祭与真实的爱",
+    "en": "Romans 12: Living Sacrifices and Genuine Love"
   },
   "subtitle": {
-    "zh": "不要效法这个世界，只要心意更新而变化，叫你们察验何为神的善良、纯全、可喜悦的旨意。",
-    "en": "Do not be conformed to this world, but be transformed by the renewal of your mind."
+    "zh": "不要效法这个世界，只要心意更新而变化",
+    "en": "Do not be conformed to this world, but be transformed by the renewing of your mind"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "保罗从神学转到生活，第 12 章以「所以」开头：以神的慈悲劝你们，将身体献上，当作活祭（1）。不要效法这个世界，只要心意更新而变化（2）。他接着说基督徒是一个身体，有不同的恩赐：说预言的、执事的、教导的、劝化的、施舍的、治理的、怜悯人的（3–8）。第 9–21 节是一连串简短的劝勉：爱人不可虚假，恶要厌恶，善要亲近；与喜乐的人同乐，与哀哭的人同哭；逼迫你们的要祝福；不要以恶报恶，尽力与众人和睦；不要自己伸冤，仇敌饿了就给他吃；不可为恶所胜，反要以善胜恶。",
-    "en": "Paul moves from theology to life; chapter 12 begins \"Therefore\": by the mercies of God present your bodies as a living sacrifice (1). Do not be conformed to this world but be transformed by the renewal of your mind (2). He then speaks of Christians as one body with different gifts: prophecy, service, teaching, exhortation, giving, leading, mercy (3–8). Verses 9–21 are rapid exhortations: let love be genuine, abhor evil, hold to good; rejoice with those who rejoice and weep with those who weep; bless those who persecute you; do not repay evil for evil, live peaceably with all; never avenge yourselves, feed your hungry enemy; do not be overcome by evil but overcome evil with good."
+    "zh": "保罗以神的慈悲劝信徒，将身体献上当作活祭，不要效法这个世界，只要心意更新而变化，察验神的旨意（1–2）。不要看自己过于所当看的，我们在基督里成为一身，各有不同的恩赐，说预言、服事、教导、劝化、施舍、治理、怜悯，都要尽心去做（3–8）。爱人不可虚假，要彼此亲热，殷勤不可懒惰，在指望中要喜乐，在患难中要忍耐，与喜乐的人同乐，与哀哭的人同哭（9–16）。不要以恶报恶，尽力与众人和睦，不要自己伸冤，仇敌饿了就给他吃，不可为恶所胜，反要以善胜恶（17–21）。",
+    "en": "By God's mercies Paul urges believers to offer their bodies as living sacrifices, not conformed to this world but transformed by the renewing of the mind to discern God's will (1–2). Do not think of yourself more highly than you ought; we are one body in Christ with different gifts, prophecy, serving, teaching, encouraging, giving, leading, mercy, each to be used wholeheartedly (3–8). Love must be sincere: be devoted to one another, zealous, joyful in hope, patient in affliction; rejoice with those who rejoice and weep with those who weep (9–16). Do not repay evil for evil; live at peace with everyone as far as possible; do not take revenge; feed your hungry enemy; do not be overcome by evil, but overcome evil with good (17–21)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「活祭」是什么意思？",
-        "en": "What is a \"living sacrifice\"?"
+        "zh": "「将身体献上，当作活祭」是什么意思？",
+        "en": "What does 'offer your bodies as living sacrifices' mean?"
       },
       "answer": {
-        "zh": "旧约的祭物是被杀的动物；保罗说信徒要把「身体」（整个人）献上，当作活着的祭。这是对旧约祭祀的重新解释：敬拜不只是仪式，而是整个生活的献上。「理所当然的事奉」（1 节）也可译「合理的敬拜」或「属灵的敬拜」。",
-        "en": "Old Testament sacrifices were slain animals; Paul asks believers to offer their \"bodies\" (whole selves) as living sacrifice. It reinterprets sacrifice: worship is not only ritual but the offering of all of life. \"Spiritual worship\" (1) can also be \"reasonable\" or \"rational service.\""
+        "zh": "12 章开头的「所以」把前十一章的神学和接下来的生活连在一起：既然神这样怜悯我们，我们就应当把自己献给他。旧约的祭物被献上就死了，保罗说的却是「活祭」，是整个人、整个生活每天献给神。他用「身体」，表示信仰不只是内心或灵魂的事，也包括我们怎样使用时间、金钱、能力和身体。「理所当然的」原文 logikē，可译为「合理的」或「属灵的」事奉，意思是这是对神的恩典最合理的回应。",
+        "en": "The 'therefore' opening chapter 12 links eleven chapters of theology to the life that follows: since God has shown us such mercy, we should offer ourselves to him. Old Testament sacrifices died when offered, but Paul speaks of 'living sacrifices', the whole person and whole life offered daily to God. He says 'bodies', showing that faith is not only a matter of the heart or soul but of how we use time, money, abilities and bodies. 'Reasonable', Greek logikē, can be rendered 'rational' or 'spiritual' worship: the most fitting response to God's grace."
       },
       "relatedVerses": [
         1
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
-      "id": "q2",
-      "question": {
-        "zh": "「心意更新而变化」要做什么？",
-        "en": "What does \"renewal of the mind\" involve?"
-      },
-      "answer": {
-        "zh": "「变化」（metamorphoo）是同一个词用于耶稣登山变像（马太福音 17:2）。心意的更新是一个持续的过程，涉及价值观、思维方式的改变，使人能「察验」神的旨意。这既不是靠意志力自我改造，也不是被动等待，而是在圣灵里、在神话语中的更新（参见以弗所书 4:23；歌罗西书 3:10）。",
-        "en": "\"Transformed\" (metamorphoo) is the word used of Jesus' transfiguration (Matthew 17:2). Renewal of the mind is an ongoing process changing values and ways of thinking so one can \"discern\" God's will. It is neither self-remaking by willpower nor passive waiting but renewal in the Spirit and God's word (compare Ephesians 4:23; Colossians 3:10)."
-      },
-      "relatedVerses": [
-        2
       ],
       "tag": {
         "zh": "原文词义",
@@ -57,37 +39,32 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q2",
       "question": {
-        "zh": "第 3–8 节的恩赐怎样运用？",
-        "en": "How are the gifts of verses 3–8 used?"
+        "zh": "「不要效法这个世界」是说要远离社会和文化吗？",
+        "en": "Does 'do not be conformed to this world' mean withdrawing from society and culture?"
       },
       "answer": {
-        "zh": "保罗强调两点：谦卑（「不要看自己过于所当看的」）和互相依赖（「互相联络作肢体」）。恩赐是神所分给的，不是用来比较的。他列出的恩赐既有「口才」类（预言、教导），也有「服事」类（执事、施舍、怜悯），说明教会中各样恩赐同样重要（参考哥林多前书 12 章）。",
-        "en": "Paul stresses humility (\"not to think more highly than one ought\") and mutual dependence (\"members one of another\"). Gifts are given by God, not for comparison. His list includes speaking gifts (prophecy, teaching) and serving gifts (service, giving, mercy), all equally important (compare 1 Corinthians 12)."
+        "zh": "「效法」原文有「被塑造成某个模子」的意思，「这个世界」原文是「这个世代」，指与神敌对的价值观和生活方式。保罗不是要信徒离开社会、拒绝一切文化，而是不要被这个世代的价值观塑造，例如贪婪、骄傲、以自我为中心。「变化」原文 metamorphoō，与耶稣「变了形像」同一个字，是由内而外的改变，而改变的途径是「心意更新」，也就是思想和价值观被神的真理重新塑造。这是一个持续的过程，不是一次完成的。",
+        "en": "'Conformed' carries the sense of being pressed into a mould; 'this world' is literally 'this age', values and ways of life opposed to God. Paul does not tell believers to leave society or reject all culture, but not to be shaped by this age's values, such as greed, pride and self-centredness. 'Transformed', Greek metamorphoō, the word used of Jesus' transfiguration, is change from the inside out, and its means is 'the renewing of the mind', thoughts and values reshaped by God's truth. It is an ongoing process, not a one-time event."
       },
       "relatedVerses": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
+        2
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
-      "id": "q4",
+      "id": "q3",
       "question": {
-        "zh": "「把炭火堆在他的头上」在这里是什么意思？",
-        "en": "What does \"burning coals on his head\" mean here?"
+        "zh": "「把炭火堆在他的头上」是什么意思？是一种报复吗？",
+        "en": "What does 'heap burning coals on his head' mean? Is it revenge?"
       },
       "answer": {
-        "zh": "保罗引用箴言 25:21–22，作为「以善胜恶」的例子。炭火的意思有几种理解：使仇敌羞愧而悔改（最常见）；也有人读为神的审判。保罗在 21 节的结论是「不可为恶所胜，反要以善胜恶」，所以这段的实践重点是善待仇敌，而不是借此报复。",
-        "en": "Paul quotes Proverbs 25:21–22 as an example of overcoming evil with good. Coals have been read as shaming the enemy into repentance (most common) or as God's judgment. His conclusion in verse 21, do not be overcome by evil but overcome evil with good, shows the practice is kindness to enemies, not hidden revenge."
+        "zh": "20 节引用箴言 25:21–22。有人以为这是说善待仇敌会让他受到更重的惩罚，但这与紧接着的「不可为恶所胜，反要以善胜恶」不相合。较多学者认为，炭火象征使人羞愧、良心受责而悔改。也有学者提到古埃及的一种悔罪仪式，悔改的人头顶盛着炭火的盆子，但这个说法的证据并不确定。无论如何，重点是以善意回应恶意，目的是让对方回转，而不是以另一种方式报复。",
+        "en": "Verse 20 quotes Proverbs 25:21–22. Some take it to mean that kindness to an enemy brings him heavier punishment, but that does not fit the next line, 'do not be overcome by evil, but overcome evil with good'. More scholars take the coals as a picture of shame and conscience stirring the enemy to repentance. Some cite an ancient Egyptian penitential rite in which a penitent carried a pan of coals on the head, but the evidence is uncertain. Either way, the point is responding to ill will with goodwill so the other may turn, not taking revenge another way."
       },
       "relatedVerses": [
         19,
@@ -95,24 +72,45 @@
         21
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
-      "id": "q5",
+      "id": "q4",
       "question": {
-        "zh": "这样的劝勉怎样对待不公义？",
-        "en": "How do these exhortations address injustice?"
+        "zh": "「不要自己伸冤」是说受了伤害只能默默忍受吗？",
+        "en": "Does 'do not take revenge' mean victims must silently endure harm?"
       },
       "answer": {
-        "zh": "第 19 节说「不要自己伸冤，宁可让步，听凭主怒」，并不是要人对不公义沉默，而是不要个人报复，把审判交给神（也引申命记 32:35）。下一章第 13 章紧接着谈到政府的角色：掌权者是神的用人，负责惩罚作恶的。所以这两章要一起读：个人不报复，同时社会正义通过合法的权柄。",
-        "en": "Verse 19, \"never avenge yourselves... leave it to the wrath of God,\" does not ask silence about injustice but no personal revenge, leaving judgment to God (quoting Deuteronomy 32:35). Chapter 13 next describes government's role: rulers are God's servants punishing wrongdoers. Read together: no personal revenge while social justice works through legitimate authority."
+        "zh": "19 节说「不要自己伸冤」，是禁止个人报复，而不是要人放弃公义。保罗说「伸冤在我，我必报应」，把审判交给神，13 章也说神设立掌权者「刑罚那作恶的」，所以寻求法律保护和公正的处理并不违背这节经文。对于受到家暴、虐待或侵害的人，这段经文不应被用来要求他们沉默、继续留在危险中，或马上与施害者和好。18 节也说「若是能行，总要尽力与众人和睦」，承认和睦有时并不在我们的掌控之中。",
+        "en": "Verse 19, 'do not take revenge', forbids personal retaliation, not the pursuit of justice. Paul says 'vengeance is mine, I will repay', leaving judgment to God, and chapter 13 says God appointed authorities to 'punish wrongdoers', so seeking legal protection and fair redress does not violate this verse. For people suffering domestic violence, abuse or assault, this passage must not be used to demand silence, keep them in danger or force immediate reconciliation with the abuser. Verse 18 also says 'if it is possible, as far as it depends on you, live at peace with everyone', acknowledging that peace is sometimes beyond our control."
       },
       "relatedVerses": [
         17,
         18,
         19
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Life Application"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「与哀哭的人要同哭」为什么重要？",
+        "en": "Why does 'weep with those who weep' matter?"
+      },
+      "answer": {
+        "zh": "15 节简短却很有力：与喜乐的人同乐，与哀哭的人同哭。真实的爱不只是帮忙解决问题，也是陪伴和分担情感。人在痛苦中常常不需要解释或建议，而需要有人在旁边，承认他们的痛苦是真实的。耶稣在拉撒路的坟墓前也与人同哭（约 11:35）。同样，「与喜乐的人同乐」有时更难，因为需要放下嫉妒和比较。这一节显出 9–16 节所说的爱，是在群体中真实地彼此相连，像一个身体的肢体一样。",
+        "en": "Verse 15 is short but powerful: rejoice with those who rejoice, weep with those who weep. Genuine love is not only solving problems but accompanying and sharing feelings. People in pain often need not explanations or advice but someone beside them who acknowledges that their pain is real. Jesus wept with others at Lazarus's tomb (John 11:35). 'Rejoice with those who rejoice' is sometimes harder, since it means setting aside envy and comparison. The verse shows that the love of verses 9–16 is real connection in community, like members of one body."
+      },
+      "relatedVerses": [
+        9,
+        10,
+        15,
+        16
       ],
       "tag": {
         "zh": "经文理解",
@@ -124,16 +122,15 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2
+        1
       ],
       "title": {
-        "zh": "活祭与更新",
-        "en": "Living sacrifice and renewal"
+        "zh": "当作活祭",
+        "en": "Living Sacrifices"
       },
       "note": {
-        "zh": "整个生命的献上，心意的更新。",
-        "en": "Offering all of life; renewing the mind."
+        "zh": "整个生命献给神。",
+        "en": "The whole life offered to God."
       },
       "badge": {
         "zh": "核心教导",
@@ -143,118 +140,102 @@
     {
       "id": "h2",
       "verses": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
+        2
       ],
       "title": {
-        "zh": "一个身体，多样恩赐",
-        "en": "One body, many gifts"
+        "zh": "心意更新而变化",
+        "en": "Transformed by the Renewing of the Mind"
       },
       "note": {
-        "zh": "谦卑与互相依赖。",
-        "en": "Humility and mutual dependence."
+        "zh": "由内而外的改变。",
+        "en": "Change from the inside out."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h3",
       "verses": [
-        9,
-        10,
-        11,
-        12,
-        13
+        15
       ],
       "title": {
-        "zh": "真诚的爱",
-        "en": "Genuine love"
+        "zh": "与哀哭的人要同哭",
+        "en": "Weep with Those Who Weep"
       },
       "note": {
-        "zh": "爱人不可虚假，款待客旅，帮补缺乏。",
-        "en": "Genuine love, hospitality, helping the needy."
+        "zh": "爱是陪伴和分担。",
+        "en": "Love accompanies and shares."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     },
     {
       "id": "h4",
       "verses": [
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
         21
       ],
       "title": {
         "zh": "以善胜恶",
-        "en": "Overcome evil with good"
+        "en": "Overcome Evil with Good"
       },
       "note": {
-        "zh": "祝福逼迫者，不报复，尽力和睦。",
-        "en": "Bless persecutors, do not avenge, live peaceably."
+        "zh": "不以恶报恶。",
+        "en": "Not repaying evil for evil."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 1,
-      "word": "活祭",
+      "word": "理所当然的",
       "note": {
-        "zh": "「活祭」是整个人的献上。",
-        "en": "\"Living sacrifice\" is the offering of the whole person."
+        "zh": "原文 logikē，合理的或属灵的。",
+        "en": "Greek logikē, rational or spiritual."
       }
     },
     {
       "verse": 2,
       "word": "变化",
       "note": {
-        "zh": "metamorphoo，与耶稣变像同词。",
-        "en": "metamorphoo: same word as Jesus' transfiguration."
+        "zh": "原文 metamorphoō，与耶稣变像同一个字。",
+        "en": "Greek metamorphoō, the word for Jesus' transfiguration."
       }
     },
     {
-      "verse": 9,
-      "word": "不可虚假",
+      "verse": 5,
+      "word": "成为一身",
       "note": {
-        "zh": "「不可虚假」原意是「不戴面具」。",
-        "en": "\"Genuine\" literally is \"without hypocrisy/mask.\""
+        "zh": "保罗常用的教会比喻（林前 12 章）。",
+        "en": "Paul's frequent picture of the church (1 Cor 12)."
       }
     },
     {
       "verse": 13,
       "word": "款待",
       "note": {
-        "zh": "「款待」是philoxenia，对客旅的爱。",
-        "en": "\"Hospitality\" is philoxenia, love for strangers."
+        "zh": "原文 philoxenia，爱陌生人。",
+        "en": "Greek philoxenia, love of strangers."
       }
     },
     {
       "verse": 20,
-      "word": "炭火",
+      "word": "炭火堆在他的头上",
       "note": {
-        "zh": "「炭火」的含义有不同读法。",
-        "en": "\"Coals\" has varied readings."
+        "zh": "引自箴言 25:21–22。",
+        "en": "From Proverbs 25:21–22."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "今天选一个「同乐」或「同哭」的机会：给一个人发一条信息，为他的喜事庆贺或为他的伤痛陪伴。",
-    "en": "Choose a chance to rejoice or weep with someone today: send a message celebrating their joy or accompanying their sorrow."
+    "zh": "保罗把十一章的神学化为具体的生活：献上身体、更新心意、真实地爱人、以善胜恶。今天可以从 9–21 节中选一句，具体地实践，例如与身边一位正在哀哭的人同哭，或为一位伤害过你的人祷告；同时记得，以善胜恶不等于留在危险之中。",
+    "en": "Paul turns eleven chapters of theology into concrete living: offering bodies, renewing minds, loving genuinely, overcoming evil with good. Today pick one line from verses 9–21 and practise it concretely, such as weeping with someone who is grieving or praying for someone who hurt you; and remember that overcoming evil with good does not mean staying in danger."
   }
 }
