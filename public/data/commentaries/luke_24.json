@@ -2,40 +2,36 @@
   "bookId": "luke",
   "chapter": 24,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
     "zh": "路加福音 第 24 章：空坟墓、以马忤斯路上与升天",
     "en": "Luke 24: The Empty Tomb, the Emmaus Road and the Ascension"
   },
   "subtitle": {
-    "zh": "在路上，他和我们说话，给我们讲解圣经的时候，我们的心岂不是火热的吗？",
-    "en": "Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?"
+    "zh": "我们的心岂不是火热的吗",
+    "en": "Were not our hearts burning within us"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "七日的头一日，妇女们发现坟墓空了，天使说「为什么在死人中找活人呢？」使徒却以为是胡言（1–12）。两个门徒往以马忤斯去，耶稣与他们同行，从摩西和众先知讲解经上指着他的话，擘饼时他们才认出他（13–35）。耶稣向门徒显现，给他们看手脚，又吃了烧鱼，开他们的心窍明白圣经，差他们作见证，传悔改赦罪的道（36–49）。他在伯大尼祝福门徒后被带到天上，门徒大大欢喜，常在殿里称颂神（50–53）。",
-    "en": "On the first day the women find the tomb empty; angels ask, 'Why do you seek the living among the dead?' but the apostles think it nonsense (1–12). Jesus joins two disciples on the road to Emmaus, explains what Moses and the Prophets say about him, and is recognized when he breaks bread (13–35). He appears to the disciples, shows his hands and feet, eats fish, opens their minds to Scripture and sends them as witnesses to preach repentance and forgiveness (36–49). At Bethany he blesses them and is taken up, and they praise God in the temple with great joy (50–53)."
+    "zh": "七日的头一日清早，妇女们带着香料来到坟墓，看见石头已经滚开，不见主耶稣的身体，两个衣服放光的人说他已经复活了；她们回去告诉使徒，使徒以为是胡言，彼得却跑去察看（1–12）。两个门徒往以马忤斯去，复活的耶稣与他们同行，从摩西和众先知讲解经上指着自己的话；擘饼时他们认出了他，就连夜回耶路撒冷（13–35）。耶稣向门徒显现，叫他们看他的手脚，又在他们面前吃了一片烧鱼，开他们的心窍明白圣经，吩咐他们在城里等候从上头来的能力（36–49）。他在伯大尼举手为他们祝福，被带到天上去，门徒大大地欢喜，常在殿里称颂神（50–53）。",
+    "en": "Early on the first day of the week, women bring spices to the tomb, find the stone rolled away and no body, and two men in dazzling clothes say he has risen; they tell the apostles, who think it nonsense, though Peter runs to look (1–12). Two disciples walk to Emmaus; the risen Jesus joins them and explains from Moses and the prophets what was written about him; they recognise him when he breaks bread and hurry back to Jerusalem that night (13–35). Jesus appears to the disciples, shows his hands and feet, eats broiled fish, opens their minds to the Scriptures and tells them to wait in the city for power from on high (36–49). At Bethany he lifts his hands to bless them and is carried up to heaven; they return with great joy and continually praise God in the temple (50–53)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么复活的第一批见证人是妇女？这有什么意义？",
-        "en": "Why were women the first witnesses of the resurrection, and what does that suggest?"
+        "zh": "为什么复活的第一批见证人是妇女？",
+        "en": "Why were the first witnesses of the resurrection women?"
       },
       "answer": {
-        "zh": "在当时的犹太社会，女性的证词在法律上的分量通常不如男性。如果福音书是后人编造出来、想让故事令人信服，更可能选择男性作为第一批见证人。路加却如实写下：是妇女先到坟墓，听到天使的话，回去告诉使徒，而使徒「以为是胡言，就不相信」（24:10-11）。许多学者认为，这种不太体面的细节，增加了记载的可信度。保罗在哥林多前书 15:3-8 列出复活的见证人，则强调了彼得、十二使徒和五百多位弟兄。路加还提醒我们，这些妇女是「从加利利跟着他来的」（23:55），她们一路跟随，也被托付了第一个消息。",
-        "en": "In that Jewish setting a woman's testimony usually carried less legal weight than a man's. If the Gospels were invented to be persuasive, men would have been the natural first witnesses. Luke simply reports that women reached the tomb first, heard the angels, and told the apostles, who thought it \"nonsense\" and did not believe them (24:10-11). Many scholars think such unflattering details add to the account's credibility. Paul's list of resurrection witnesses in 1 Corinthians 15:3-8 stresses Peter, the Twelve and more than five hundred brothers. Luke also reminds us that these women had followed Jesus from Galilee (23:55) and were entrusted with the first news."
+        "zh": "在当时的社会，妇女的见证在法庭上常不被采信，使徒们也「以为是胡言」。如果复活的故事是编造的，很难想象会选择妇女作为第一批见证人，许多学者认为这正是记载可信的一个迹象。路加记下她们的名字：抹大拉的马利亚、约亚拿、雅各的母亲马利亚，她们就是从加利利一路跟随耶稣、在十字架下守候的人（8:2–3，23:49）。她们最先领受复活的消息，并把它告诉使徒。",
+        "en": "In that society women's testimony was often not accepted in court, and the apostles thought their words 'nonsense'. Had the resurrection story been invented, it is hard to imagine choosing women as its first witnesses, and many scholars see this as a sign of the account's reliability. Luke names them: Mary Magdalene, Joanna, Mary the mother of James, the women who had followed Jesus from Galilee and kept watch at the cross (8:2–3; 23:49). They were the first to receive the news of the resurrection and tell it to the apostles."
       },
       "relatedVerses": [
         1,
-        2,
-        3,
-        5,
-        6,
         9,
         10,
         11
@@ -48,25 +44,22 @@
     {
       "id": "q2",
       "question": {
-        "zh": "以马忤斯路上，为什么两个门徒没有认出耶稣？",
-        "en": "Why didn't the two disciples on the Emmaus road recognize Jesus?"
+        "zh": "以马忤斯路上的门徒为什么认不出耶稣？",
+        "en": "Why didn't the Emmaus disciples recognise Jesus?"
       },
       "answer": {
-        "zh": "路加说「他们的眼睛迷糊了」（24:16），后来才说「他们的眼睛明亮了」（24:31），两处都暗示这不仅仅是外貌的问题。有解经家认为，是神使他们暂时认不出；也有人认为，是他们的悲伤与对弥赛亚的误解遮住了眼睛，他们盼望的是政治上的救赎者（24:21），没有想到十字架是计划的一部分。耶稣没有立即亮明身份，而是先问话、倾听，再讲解圣经，最后在擘饼时才显现。这给我们一个读经的画面：我们常常是先被圣经点燃了心，后来才看见他。",
-        "en": "Luke says \"they were kept from recognizing him\" (24:16) and later \"their eyes were opened\" (24:31), both hinting that more than appearance is at stake. Some interpreters think God restrained their recognition; others think grief and a mistaken idea of the Messiah blinded them, since they had hoped for a political redeemer (24:21) and never imagined the cross as part of the plan. Jesus does not announce himself at once. He asks, listens, explains the Scriptures, and is finally revealed in the breaking of bread. It is a picture of reading Scripture: often our hearts are warmed first, and only later do we see him."
+        "zh": "16 节说「他们的眼睛却迷糊了，不认识他」，原文是被动语态，暗示是有原因被拦阻；31 节擘饼时「他们的眼睛明亮了」，同样是被动语态。他们的失望也很真实：「我们素来所盼望要赎以色列民的就是他」，他们期待的是政治上的拯救者，受苦的弥赛亚不在他们的理解之中。耶稣先从圣经讲解基督为什么必须受害，再在擘饼时让他们认出他。这个故事也提醒读者：复活的主今天仍借着圣经和擘饼与人相遇。",
+        "en": "Verse 16 says 'they were kept from recognising him', a passive verb implying they were held back; in verse 31 at the breaking of bread 'their eyes were opened', also passive. Their disappointment was real: 'we had hoped he was the one who would redeem Israel'; they expected a political deliverer, and a suffering Messiah was beyond them. Jesus first explains from Scripture why the Christ had to suffer, then lets them recognise him in the breaking of bread. The story also tells readers that the risen Lord still meets people through Scripture and the breaking of bread."
       },
       "relatedVerses": [
-        13,
-        14,
-        15,
         16,
-        17,
-        18,
-        19,
-        20,
         21,
+        25,
+        26,
+        27,
+        30,
         31,
-        32
+        35
       ],
       "tag": {
         "zh": "经文理解",
@@ -76,12 +69,12 @@
     {
       "id": "q3",
       "question": {
-        "zh": "耶稣「从摩西和众先知起」讲解的，是旧约里哪些经文？",
-        "en": "Which Old Testament passages did Jesus explain \"beginning with Moses and all the Prophets\"?"
+        "zh": "耶稣「从摩西和众先知起」讲解什么？",
+        "en": "What did Jesus explain 'beginning with Moses and all the Prophets'?"
       },
       "answer": {
-        "zh": "路加没有列出具体的经文，只说「凡经上所指着自己的话」（24:27），并在第 44 节再次提到「摩西的律法、先知的书，和诗篇」，也就是旧约的三大部分。因此我们不应该假装知道他讲了哪几节。不过，新约其他地方可以给我们提示：以赛亚书 53 章被早期基督徒用来说明受苦的仆人；诗篇 22 篇描写了受难的情景；诗篇 16:10 被彼得在使徒行传 2:25-31 用来说明复活。耶稣的重点是一个整体的看法：「基督这样受害，又进入他的荣耀，岂不是应当的吗？」（24:26）整本旧约的方向，是指向他的。",
-        "en": "Luke gives no list, only \"all the Scriptures concerning Himself\" (24:27), and in verse 44 mentions \"the Law of Moses, the Prophets, and the Psalms,\" the three parts of the Old Testament, so we should not pretend to know exactly which verses he used. Other New Testament writers offer hints: Isaiah 53 was used by early Christians for the suffering servant, Psalm 22 describes the sufferer's anguish, and Psalm 16:10 is used by Peter for the resurrection in Acts 2:25-31. Jesus' point is a whole-Bible view: \"Did not the Christ have to suffer these things and enter into His glory?\" (24:26). The direction of the whole Old Testament leads to him."
+        "zh": "路加没有列出耶稣引用了哪些经文，但新约其他地方常引用的包括：创世记 3:15 的女人后裔、以赛亚书 53 章受苦的仆人、诗篇 22 篇和 110 篇等。44 节说「摩西的律法、先知的书和诗篇」，正是希伯来圣经的三个部分。耶稣的意思是：整本旧约都指向他，弥赛亚先受苦后得荣耀，是神早已计划的。这为门徒和后来的教会提供了读旧约的钥匙。",
+        "en": "Luke does not list which passages Jesus cited, but those often quoted elsewhere in the New Testament include the woman's offspring in Genesis 3:15, the suffering servant of Isaiah 53, and Psalms 22 and 110. Verse 44 names 'the Law of Moses, the Prophets and the Psalms', the three parts of the Hebrew Bible. Jesus' point is that the whole Old Testament points to him: that the Messiah would suffer and then enter glory was God's plan all along. This gave the disciples and the later church a key for reading the Old Testament."
       },
       "relatedVerses": [
         25,
@@ -99,20 +92,18 @@
     {
       "id": "q4",
       "question": {
-        "zh": "耶稣复活后的身体是「魂」还是真实的身体？他为什么要吃鱼？",
-        "en": "Was Jesus' risen body a ghost or a real body? Why did he eat fish?"
+        "zh": "耶稣复活的身体是什么样的？",
+        "en": "What was Jesus' risen body like?"
       },
       "answer": {
-        "zh": "门徒的第一反应是害怕，以为是「魂」（24:37）。耶稣的回答很具体：看我的手和脚，摸我看看；魂无骨无肉，我是有的（24:39）。他又要了一片烧鱼，在他们面前吃了（24:41-43）。这些细节说明，复活不是灵魂不死，也不是门徒的幻觉，而是一个真实的、有形体的复活。但这个身体与从前也不完全一样：他可以忽然站在他们中间，有时不被认出来。保罗在哥林多前书 15:42-44 称之为「灵性的身体」，不是说它不是物质的，而是说它被圣灵赋予了新的生命。",
-        "en": "The disciples' first reaction is fear, thinking they see a ghost (24:37). Jesus' answer is concrete: look at my hands and feet, touch me; a ghost does not have flesh and bones as I have (24:39). He asks for food and eats a piece of broiled fish before them (24:41-43). The details show that the resurrection is neither mere survival of the soul nor a hallucination but a real, bodily rising. Yet the body is not exactly as before: he can suddenly stand among them and is sometimes not recognized. Paul in 1 Corinthians 15:42-44 calls it a \"spiritual body,\" meaning not that it is immaterial but that it is animated by the Spirit with new life."
+        "zh": "门徒以为看见了魂，耶稣说「你们看我的手、我的脚……魂无骨无肉，你们看，我是有的」，又在他们面前吃了一片烧鱼。路加强调复活是身体的复活，不只是灵魂存活或门徒的幻觉。同时这身体又与从前不同：他能忽然显现、忽然不见，门徒起初也认不出他。保罗称之为「灵性的身体」（林前 15:44），是被改变、不再朽坏的身体。基督徒的复活盼望，也是身体被更新，而不是脱离身体。",
+        "en": "The disciples thought they saw a ghost; Jesus said, 'Look at my hands and my feet... a ghost does not have flesh and bones, as you see I have', and ate a piece of broiled fish before them. Luke stresses a bodily resurrection, not merely a surviving soul or the disciples' hallucination. Yet the body was also different: he could appear and vanish, and at first they did not recognise him. Paul calls it a 'spiritual body' (1 Cor 15:44), transformed and imperishable. Christian hope of resurrection is likewise the renewal of the body, not escape from it."
       },
       "relatedVerses": [
         36,
         37,
-        38,
         39,
         40,
-        41,
         42,
         43
       ],
@@ -124,17 +115,15 @@
     {
       "id": "q5",
       "question": {
-        "zh": "耶稣升天，为什么门徒反而「大大地欢喜」？",
-        "en": "Why were the disciples filled with joy when Jesus ascended?"
+        "zh": "路加福音为什么以升天和「在殿里称颂神」结束？",
+        "en": "Why does Luke end with the ascension and praise in the temple?"
       },
       "answer": {
-        "zh": "按常理，告别应当是悲伤的，但这里的场景是祝福：耶稣举手祝福他们，正在祝福的时候被带到天上去（24:50-51）。这是一个有意义的收尾，因为路加福音开头，是撒迦利亚在殿里出不来无法祝福人（1:21-22），结尾，是耶稣祝福门徒，门徒在殿里称颂神（24:53）。他们欢喜，是因为耶稣没有消失，而是被高举，并且留下了应许：「我要将我父所应许的降在你们身上」（24:49）。使徒行传 1:1-11 接着写升天的细节，随后是五旬节圣灵降临。",
-        "en": "Normally a farewell is sad, but here the scene is one of blessing: Jesus lifts his hands and, while blessing them, is taken up into heaven (24:50-51). It is a fitting end, since the Gospel began with Zechariah unable to bless the people at the temple (1:21-22) and ends with Jesus blessing the disciples and them praising God in the temple (24:53). They rejoice because he has not simply vanished but been exalted, and he has left a promise: \"I am sending you what My Father has promised\" (24:49). Acts 1:1-11 carries on with the ascension, followed by the Spirit coming at Pentecost."
+        "zh": "路加福音以撒迦利亚在圣殿里供职开始（1:8），也以门徒「常在殿里称颂神」结束，首尾呼应。耶稣举手为门徒祝福，像祭司一样，然后被带到天上去。门徒没有因为耶稣离开而忧伤，反倒「大大地欢喜」，因为他们已经明白他是谁。耶稣吩咐他们在城里等候「从上头来的能力」，这个应许在路加的第二卷书使徒行传第二章应验，故事继续下去，福音要从耶路撒冷传到万邦。",
+        "en": "Luke's Gospel opens with Zechariah serving in the temple (1:8) and closes with the disciples 'continually in the temple praising God', framing the book. Jesus lifts his hands and blesses them like a priest, then is carried up to heaven. The disciples do not grieve his leaving but return 'with great joy', for they now understand who he is. Jesus told them to wait in the city for 'power from on high', a promise fulfilled in Acts 2, Luke's second volume, where the story continues and the gospel goes from Jerusalem to all nations."
       },
       "relatedVerses": [
-        46,
         47,
-        48,
         49,
         50,
         51,
@@ -151,16 +140,15 @@
     {
       "id": "h1",
       "verses": [
-        5,
         6
       ],
       "title": {
-        "zh": "为什么在死人中找活人",
-        "en": "Why do you look for the living among the dead?"
+        "zh": "他不在这里，已经复活了",
+        "en": "He Is Not Here; He Has Risen"
       },
       "note": {
-        "zh": "天使的这句话带着一点温和的责备，也是整卷书最关键的转折：他不在这里，已经复活了。基督教的信仰，不是纪念一位死去的好老师，而是宣告一位活着的主。",
-        "en": "The angels' question carries a gentle rebuke and marks the great turning point of the Gospel: he is not here, he has risen. Christian faith is not remembering a dead teacher but proclaiming a living Lord."
+        "zh": "空坟墓宣告死亡被胜过。",
+        "en": "The empty tomb proclaims death defeated."
       },
       "badge": {
         "zh": "关键转折",
@@ -173,12 +161,30 @@
         32
       ],
       "title": {
-        "zh": "我们的心岂不是火热的吗",
-        "en": "Were not our hearts burning within us?"
+        "zh": "心岂不是火热的吗",
+        "en": "Hearts Burning Within Us"
       },
       "note": {
-        "zh": "两个门徒回头想起路上的经历，说他讲解圣经的时候，他们心里是火热的。这是读经最美的经验之一：不是得到更多知识，而是在话语里遇见他。",
-        "en": "Looking back on the road, the two say their hearts burned as he opened the Scriptures. It is one of the loveliest experiences of Bible reading: not simply more information, but meeting him in the Word."
+        "zh": "复活的主借圣经与人相遇。",
+        "en": "The risen Lord meets people through Scripture."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        39
+      ],
+      "title": {
+        "zh": "摸我看看",
+        "en": "Touch Me and See"
+      },
+      "note": {
+        "zh": "复活是身体的复活。",
+        "en": "The resurrection is bodily."
       },
       "badge": {
         "zh": "核心教导",
@@ -186,23 +192,21 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
-        46,
-        47,
-        48
+        47
       ],
       "title": {
-        "zh": "你们就是这些事的见证",
-        "en": "You are witnesses of these things"
+        "zh": "传到万邦",
+        "en": "To All Nations"
       },
       "note": {
-        "zh": "路加福音的结尾，也是使徒行传的开头。「从耶路撒冷起直传到万邦」，这个使命包含了所有人，也包括了我们。",
-        "en": "The end of Luke's Gospel is the beginning of Acts. \"Beginning from Jerusalem\" and reaching all nations, the mission includes everyone, and that includes us."
+        "zh": "悔改赦罪的道要从耶路撒冷传开。",
+        "en": "Repentance and forgiveness to be preached from Jerusalem."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
@@ -211,45 +215,45 @@
       "verse": 1,
       "word": "七日的头一日",
       "note": {
-        "zh": "指星期日，是犹太人安息日（星期六）之后的第一天。后来基督徒因纪念复活，把这一天作为主日。",
-        "en": "Sunday, the day after the Sabbath. Because of the resurrection, Christians came to keep it as the Lord's Day."
+        "zh": "即星期日，后来成为教会聚会的日子。",
+        "en": "Sunday, later the church's day of worship."
+      }
+    },
+    {
+      "verse": 10,
+      "word": "约亚拿",
+      "note": {
+        "zh": "希律家宰苦撒的妻子（8:3）。",
+        "en": "Wife of Chuza, Herod's steward (8:3)."
       }
     },
     {
       "verse": 13,
       "word": "以马忤斯",
       "note": {
-        "zh": "耶路撒冷附近的一个村子，经文说约二十五里，原文是六十斯塔迪（约 11 公里）。具体位置现在学者仍有争议。",
-        "en": "A village near Jerusalem, about sixty stadia (roughly 11 km) away. Scholars still debate its exact location."
+        "zh": "确切位置不详，离耶路撒冷约十一公里。",
+        "en": "Exact site uncertain, about eleven kilometres from Jerusalem."
       }
     },
     {
       "verse": 18,
       "word": "革流巴",
       "note": {
-        "zh": "两个门徒中的一位，名字只在这里出现。另一位没有记名。",
-        "en": "One of the two disciples, named only here. The other is not named."
-      }
-    },
-    {
-      "verse": 30,
-      "word": "擘饼",
-      "note": {
-        "zh": "犹太人饭前由家主拿饼祝谢后擘开分给大家。耶稣这个动作令人想起最后的晚餐和五饼二鱼，门徒因此认出了他。",
-        "en": "A Jewish host would give thanks, break the bread and share it. The action recalled the Last Supper and the feeding of the five thousand, which is how the disciples recognized him."
+        "zh": "可能就是约翰福音 19:25 的革罗罢。",
+        "en": "Possibly the Clopas of John 19:25."
       }
     },
     {
       "verse": 50,
       "word": "伯大尼",
       "note": {
-        "zh": "橄榄山东坡的村子，离耶路撒冷不远，耶稣常在那里住宿。",
-        "en": "A village on the eastern slope of the Mount of Olives near Jerusalem, where Jesus often stayed."
+        "zh": "橄榄山东坡的村庄。",
+        "en": "A village on the eastern slope of the Mount of Olives."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "也许你现在正走在自己的「以马忤斯路」上，满心失望，觉得事情和你盼望的不一样。这一章提醒我们：他常常在我们没有认出他的时候，就已经与我们同行。这个星期，试着把一段你不明白的经历带到经文面前，慢慢地读，也许会像那两个门徒一样，心里渐渐热起来。",
-    "en": "Perhaps you are on your own Emmaus road right now, disappointed that things have not turned out as you hoped. This chapter reminds us that he often walks with us before we recognize him. This week, bring one experience you cannot understand to the Scriptures and read slowly; like the two disciples, your heart may slowly begin to burn."
+    "zh": "以马忤斯路上的门徒带着失望离开，复活的主却与他们同行，讲解圣经，在擘饼时让他们认出他。今天如果你也带着失望在路上，可以打开圣经，求主像那时一样开你的心窍；也可以留意，他可能正借着身边的人和平凡的饭桌与你同行。",
+    "en": "The Emmaus disciples walked away disappointed, yet the risen Lord walked with them, opened the Scriptures and was known to them in the breaking of bread. If you too are on the road with disappointment today, open the Scriptures and ask him to open your mind as he did then; and watch for him walking with you through the people around you and ordinary meals."
   }
 }

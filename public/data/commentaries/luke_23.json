@@ -2,42 +2,42 @@
   "bookId": "luke",
   "chapter": 23,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "路加福音 第 23 章：审判、十字架与乐园的应许",
-    "en": "Luke 23: The Trial, the Cross and the Promise of Paradise"
+    "zh": "路加福音 第 23 章：受审、钉十字架与安葬",
+    "en": "Luke 23: Trial, Crucifixion and Burial"
   },
   "subtitle": {
     "zh": "父啊！赦免他们；因为他们所做的，他们不晓得",
     "en": "Father, forgive them, for they do not know what they are doing"
   },
-  "readingTime": "10 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣被控诱惑国民、自称为王，彼拉多一再查不出他有罪，把他送到希律那里，希律戏弄他后又送回（1–12）。众人喊着要释放巴拉巴、钉耶稣十字架，彼拉多终于屈服（13–25）。古利奈人西门替他背十字架，妇女们为他哭泣（26–31）。十字架上，耶稣祷告「父啊，赦免他们」，并应许悔改的犯人今日同在乐园（32–43）。遍地黑暗，殿幔裂开，耶稣把灵魂交在父手里（44–49）。约瑟安葬耶稣，妇女们预备香料（50–56）。",
-    "en": "Charged with misleading the nation and claiming kingship, Jesus is repeatedly found innocent by Pilate, who sends him to Herod; Herod mocks him and sends him back (1–12). The crowd demands Barabbas and Jesus' crucifixion, and Pilate gives in (13–25). Simon of Cyrene carries the cross, and women weep for Jesus (26–31). On the cross Jesus prays, 'Father, forgive them', and promises the repentant criminal paradise today (32–43). Darkness falls, the temple curtain tears, and Jesus commits his spirit to the Father (44–49). Joseph buries him, and the women prepare spices (50–56)."
+    "zh": "彼拉多审问耶稣，查不出他有罪（1–5）。希律戏弄他后又送回来（6–12）。彼拉多三次说查不出他有罪，众人却喊着要钉他十字架，彼拉多就释放了巴拉巴（13–25）。西门背十字架，耶稣对哀哭的妇女说话（26–31）。在髑髅地，耶稣为钉他的人祷告「父啊，赦免他们」，对一同钉十字架的犯人说「今日你要同我在乐园里了」（32–43）。遍地黑暗，殿里的幔子裂开，耶稣把灵魂交在父手里，百夫长说这真是个义人（44–49）。约瑟安葬了他，妇女们预备香料（50–56）。",
+    "en": "Jesus is brought before Pilate, accused of misleading the nation, forbidding taxes and claiming to be king; Pilate finds no guilt (1–5). Pilate sends him to Herod, who with his soldiers mocks him and sends him back; that day Herod and Pilate become friends (6–12). Three times Pilate finds no guilt, but the crowd shouts for crucifixion, and Pilate releases Barabbas (13–25). Simon of Cyrene carries the cross, and Jesus speaks to the weeping women (26–31). At the Skull, Jesus prays 'Father, forgive them' and tells a crucified criminal 'Today you will be with me in paradise' (32–43). Darkness covers the land, the temple curtain tears, Jesus commits his spirit to the Father, and the centurion says 'Surely this was a righteous man' (44–49). Joseph of Arimathea lays him in a tomb, and the women prepare spices and rest on the Sabbath (50–56)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "是谁要为耶稣的死负责？这段经文可以用来指责犹太人吗？",
-        "en": "Who is responsible for Jesus' death? Can this passage be used to blame the Jewish people?"
+        "zh": "「众人」要求钉耶稣十字架，是犹太民族要为耶稣的死负责吗？",
+        "en": "Does the crowd's demand make the Jewish people responsible for Jesus' death?"
       },
       "answer": {
-        "zh": "绝对不能。路加把几个人物都写出来：犹太领袖提出控告，彼拉多三次宣告耶稣无罪却仍判了他（23:4、14、22），希律戏弄他，兵丁钉他。使徒行传 4:27-28 里，早期教会祷告时直接说，希律和彼拉多、外邦人和以色列民都聚集攻击耶稣，却是神预定的。更重要的是，耶稣自己说：「父啊，赦免他们。」基督徒历来相信，十字架是为了全人类的罪，所以每一个人都有份，也都需要赦免。把这件事归咎于某一个民族，是对经文的严重误读，与耶稣的话和整本圣经的意思都相违背，而耶稣和他的门徒本身都是犹太人。",
-        "en": "Certainly not. Luke names several parties: Jewish leaders bring the charges, Pilate declares Jesus innocent three times yet sentences him (23:4, 14, 22), Herod mocks him, and soldiers crucify him. In Acts 4:27-28 the early church prays that Herod and Pontius Pilate, with the Gentiles and the peoples of Israel, gathered against Jesus, yet to do what God had planned. Above all Jesus says, \"Father, forgive them.\" Christians have always understood the cross as dealing with the sin of all humanity, so every person shares in it and needs forgiveness. Blaming one people for it is a serious misreading that contradicts Jesus' own words and the whole Bible, and Jesus and his disciples were themselves Jewish."
+        "zh": "路加记下的是当时在场的祭司长、官府和一群百姓，他们并不代表所有犹太人，更不代表后世的犹太人。路加同时记下许多犹太人为耶稣哀哭（27 节），亚利马太的约瑟这位犹太议士也没有附从他们的谋算（51 节）。罗马巡抚彼拉多拥有处死的权柄，最终下令的是他。基督教信仰认为耶稣是为全人类的罪而死，每个人都在其中。历史上以「杀害基督」的罪名迫害犹太人是严重的罪，天主教会在 1965 年《我们的时代》文件中已明确否定犹太人集体有罪的说法。",
+        "en": "Luke describes the chief priests, rulers and a crowd present that day, who did not represent all Jews, let alone Jews of later ages. Luke also records many Jews mourning for Jesus (v. 27), and Joseph of Arimathea, a Jewish council member, who did not consent to their plan (v. 51). The Roman governor Pilate held the power of execution and gave the final order. Christian faith holds that Jesus died for the sins of all humanity, everyone included. Persecuting Jews as 'Christ-killers' has been a grave historical sin, and the Catholic Church's 1965 document Nostra Aetate explicitly rejected collective Jewish guilt."
       },
       "relatedVerses": [
-        1,
-        2,
-        4,
-        14,
-        22,
+        13,
+        18,
+        21,
+        23,
         24,
-        34
+        27,
+        51
       ],
       "tag": {
         "zh": "常见误解",
@@ -47,62 +47,36 @@
     {
       "id": "q2",
       "question": {
-        "zh": "彼拉多既然认为耶稣无罪，为什么还是判了他？",
-        "en": "If Pilate thought Jesus innocent, why did he condemn him?"
+        "zh": "路加为什么强调彼拉多三次说耶稣无罪？",
+        "en": "Why does Luke stress that Pilate declared Jesus innocent three times?"
       },
       "answer": {
-        "zh": "路加用了一个细节把过程写清楚：彼拉多三次试图释放耶稣，先是想把案子推给希律（23:7），然后提议责打后释放（23:16），再次劝解众人（23:20），但「他们的声音就得了胜」（23:23）。从历史上看，彼拉多是一位在犹太地不太得人心的官员，不想在节期里引发骚乱。他没有坚持公义，而是迁就了压力。他释放了「因作乱杀人」的巴拉巴，却把无罪的耶稣交给了人（23:25）。耶稣为什么被定罪，一方面是人的软弱，另一方面，福音书也说这是神的计划，二者并存。",
-        "en": "Luke traces the process carefully: Pilate tries to hand the case to Herod (23:7), proposes to flog and release him (23:16), and pleads again with the crowd (23:20), but \"their voices prevailed\" (23:23). Historically Pilate was not popular in Judea and did not want a riot during the festival. He did not hold to justice but yielded to pressure. He released Barabbas, imprisoned for insurrection and murder, and handed the innocent Jesus over (23:25). Human weakness explains how Jesus was condemned, and the Gospels also say it was God's plan; both are held together."
+        "zh": "彼拉多说「我查不出他有什么罪来」（4 节），在希律那里也没有查出（15 节），第三次又说「我并没有查出他什么该死的罪来」（22 节）；临终时罪犯说「这个人没有做过一件不好的事」，百夫长也说「这真是个义人」。路加一再显示耶稣是无辜的，他不是政治叛乱者，对罗马并无威胁。这也呼应以赛亚书 53 章受苦的义仆。无辜的义人代替有罪的人受死，被释放的巴拉巴正是一个作乱杀人的人。",
+        "en": "Pilate says 'I find no basis for a charge' (v. 4), Herod found none (v. 15), and a third time Pilate says 'I have found in him no offence worthy of death' (v. 22); on the cross a criminal says 'this man has done nothing wrong', and the centurion says 'surely this was a righteous man'. Luke repeatedly shows Jesus was innocent, no political rebel and no threat to Rome. It echoes the suffering righteous servant of Isaiah 53. The innocent dies in place of the guilty: the released Barabbas was an insurrectionist and murderer."
       },
       "relatedVerses": [
         4,
-        7,
         14,
-        16,
-        18,
-        19,
-        20,
+        15,
         22,
-        23,
-        24,
-        25
+        25,
+        41,
+        47
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「父啊，赦免他们」是对谁说的？这句话是后来加的吗？",
-        "en": "Who is Jesus asking the Father to forgive, and was this line added later?"
+        "zh": "「今日你要同我在乐园里」说明了什么？",
+        "en": "What does 'today you will be with me in paradise' show?"
       },
       "answer": {
-        "zh": "这句话在一些最古老的抄本中没有出现，所以有些英文圣经会加括号或加注。许多学者仍然认为它很可能是原本的内容，因为它和路加的整体主题吻合，在使徒行传 7:60 中司提反临死前也说了类似的话。至于「他们」是谁，在上下文中最直接指的是钉他的兵丁，也包括那些嘲笑他的人。耶稣说「他们不晓得」，并不是说这样的行为不严重，而是为他们求一个恩典：在他们还没有明白的时候，求父不要把这事算在他们身上。这就是十字架上的第一句话，是一个祷告，而不是一个宣判。",
-        "en": "The line is missing from some very early manuscripts, so some English Bibles bracket it or add a note. Many scholars still think it is probably original because it fits Luke's themes and Stephen says something similar as he dies in Acts 7:60. \"Them\" most directly means the soldiers who crucified him, and also includes those mocking him. \"They do not know what they are doing\" does not say the deed is minor; it asks for mercy while they do not yet understand. It is the first word from the cross, a prayer rather than a sentence."
-      },
-      "relatedVerses": [
-        33,
-        34,
-        35,
-        36,
-        37
-      ],
-      "tag": {
-        "zh": "原文词义",
-        "en": "Original Language"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "那个犯人什么都没做，耶稣为什么就应许他进乐园？",
-        "en": "The criminal had done nothing to earn it. Why does Jesus promise him paradise?"
-      },
-      "answer": {
-        "zh": "这个犯人的话很简短：先承认自己受刑是应该的，接着说「这个人没有做过一件不好的事」，最后求：「耶稣啊，你得国降临的时候，求你记念我！」（23:40-42）他没有任何机会去做善事、受洗或加入教会，所拥有的只是对耶稣的信靠，以及承认自己的罪。耶稣的回答是：「今日你要同我在乐园里了」（23:43）。这是福音书里最清晰的画面之一，说明得救靠的是信靠耶稣，不是靠自己的功劳（以弗所书 2:8-9）。「乐园」原指一座园子，在犹太人的用法里是神与义人同在的地方。",
-        "en": "The criminal says very little: he admits his punishment is deserved, says of Jesus, \"this man has done nothing wrong,\" and asks, \"Jesus, remember me when You come into Your kingdom\" (23:40-42). He has no chance to do good works, be baptized or join a church; all he has is trust in Jesus and an admission of his sin. Jesus answers, \"today you will be with Me in paradise\" (23:43). It is one of the clearest pictures in the Gospels that salvation comes by trusting Jesus, not by merit (Ephesians 2:8-9). \"Paradise\" originally meant a garden, and in Jewish usage it is where the righteous are with God."
+        "zh": "一同钉十字架的两个犯人，一个讥诮耶稣，另一个责备他，承认自己罪有应得，并求耶稣「你得国降临的时候，求你记念我」。这人没有机会受洗、行善或改变生活，只有在临死之际的信靠，耶稣却应许他「今日」就同在乐园。「乐园」原文 paradeisos，原指园子，在犹太文献中指义人死后的福乐之所。这个应许显明救恩是出于恩典，也给在生命尽头的人带来盼望。至于死后到复活之间的细节，经文没有多作说明。",
+        "en": "Of the two criminals crucified with Jesus, one mocked him and the other rebuked him, admitted he deserved his punishment and asked, 'Jesus, remember me when you come into your kingdom.' This man had no chance to be baptised, do good works or change his life, only dying trust, yet Jesus promised paradise 'today'. 'Paradise', Greek paradeisos, originally meant a garden and in Jewish writings the place of bliss for the righteous dead. The promise shows salvation comes by grace and gives hope to those at life's end. The text says little about details between death and resurrection."
       },
       "relatedVerses": [
         39,
@@ -117,25 +91,45 @@
       }
     },
     {
-      "id": "q5",
+      "id": "q4",
       "question": {
-        "zh": "天黑了、幔子裂开、「将灵魂交在你手里」，这些事有什么意义？",
-        "en": "What is the significance of the darkness, the torn curtain and \"into Your hands I commit My spirit\"?"
+        "zh": "殿里的幔子裂为两半有什么意义？",
+        "en": "What does the tearing of the temple curtain mean?"
       },
       "answer": {
-        "zh": "从午正到申初（约中午十二点到下午三点），遍地黑暗（23:44）。在旧约里，黑暗常与审判相连（例如阿摩司书 8:9）。殿里的幔子裂为两半，这块幔子隔开圣所与至圣所，只有大祭司一年一次能进去；它被撕开，基督徒理解为通往神面前的路被打开了（希伯来书 10:19-20）。耶稣的最后一句话「父啊！我将我的灵魂交在你手里」引自诗篇 31:5。他以一个孩子对父亲的信靠结束一生。百夫长在旁，也就是执行处决的罗马军官，说：「这真是个义人！」",
-        "en": "From noon until three, darkness covered the land (23:44). In the Old Testament darkness often goes with judgment (for example Amos 8:9). The temple curtain, which separated the Holy Place from the Most Holy Place, where only the high priest entered once a year, is torn in two; Christians understand this as the way into God's presence being opened (Hebrews 10:19-20). Jesus' last words, \"Father, into Your hands I commit My spirit,\" quote Psalm 31:5. He ends his life with a child's trust in his father. The centurion, the Roman officer in charge of the execution, says, \"Surely this was a righteous man.\""
+        "zh": "圣殿里有幔子把至圣所隔开，只有大祭司每年在赎罪日进去一次。耶稣死的时候幔子从当中裂开，路加把它和遍地黑暗、日头变黑放在一起。学者对它的意义有几种理解：表示借着耶稣的死，人可以直接来到神面前（参希伯来书 10:19–20）；也可能表示对圣殿的审判，预示它将被毁。从正午到下午三点的黑暗，也常被看作神对这事的回应。路加接着记下耶稣大声说「父啊，我将我的灵魂交在你手里」，引用诗篇 31:5，安然交托。",
+        "en": "A curtain in the temple screened off the Most Holy Place, entered only by the high priest once a year on the Day of Atonement. At Jesus' death it tore down the middle, which Luke places alongside darkness over the land and the sun failing. Scholars read it in several ways: through Jesus' death people may come directly to God (see Hebrews 10:19–20); or it signals judgment on the temple and foreshadows its destruction. The darkness from noon to three is often seen as God's response. Luke then records Jesus crying, 'Father, into your hands I commit my spirit', quoting Psalm 31:5, in trusting surrender."
       },
       "relatedVerses": [
         44,
         45,
-        46,
-        47,
-        48
+        46
       ],
       "tag": {
         "zh": "经文理解",
         "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "耶稣为什么对哀哭的妇女说「当为自己和自己的儿女哭」？",
+        "en": "Why did Jesus tell the weeping women to weep for themselves and their children?"
+      },
+      "answer": {
+        "zh": "在往刑场的路上，耶稣自己正在受苦，却转身关心跟随他哀哭的妇女。他预言耶路撒冷将要遭受的灾难，那时人要说不生育的有福了。「有汁水的树」和「枯干的树」是一句谚语：如果无辜的人尚且受这样的对待，将来有罪的城会遭遇什么？这预言在主后 70 年耶路撒冷被毁时应验。这段话不是轻视她们的眼泪，而是显出耶稣在自己的痛苦中仍然为别人的苦难忧伤；也不能用来说犹太人受难是应得的。",
+        "en": "On the way to execution, Jesus, in his own suffering, turns to the women mourning for him. He foretells disaster for Jerusalem, when people will say blessed are the childless. 'The green tree' and 'the dry' is a proverb: if the innocent is treated like this, what will happen to the guilty city? It was fulfilled when Jerusalem fell in AD 70. Jesus is not dismissing their tears; in his own pain he grieves for others' coming suffering. Nor can this be used to say Jewish suffering was deserved."
+      },
+      "relatedVerses": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -146,101 +140,117 @@
         34
       ],
       "title": {
-        "zh": "父啊，赦免他们",
-        "en": "Father, forgive them"
+        "zh": "父啊！赦免他们",
+        "en": "Father, Forgive Them"
       },
       "note": {
-        "zh": "在他被嘲笑、被钉在木头上的时刻，他首先想到的是替钉他的人祷告。这不是软弱，而是他为这一刻而来的目的：赦免。",
-        "en": "As he is mocked and nailed to the wood, his first thought is to pray for those who did it. This is not weakness but the purpose for which he came: forgiveness."
+        "zh": "耶稣为钉他的人祷告。",
+        "en": "Jesus prays for those who crucify him."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h2",
       "verses": [
-        42,
         43
       ],
       "title": {
         "zh": "今日你要同我在乐园里",
-        "en": "Today you will be with Me in paradise"
+        "en": "Today in Paradise"
       },
       "note": {
-        "zh": "这是路加福音里第二次提到「今日」与救恩的联系（还有 19:9）。同钉的犯人没有机会证明自己，他得到的是完全出于恩典的应许。",
-        "en": "Luke again ties \"today\" to salvation (see also 19:9). The criminal beside him had no chance to prove himself, and receives a promise that is purely grace."
+        "zh": "临终的信靠蒙了应许。",
+        "en": "Dying trust receives a promise."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h3",
       "verses": [
-        46,
-        47
+        46
       ],
       "title": {
-        "zh": "交在你手里",
-        "en": "Into your hands"
+        "zh": "我将我的灵魂交在你手里",
+        "en": "Into Your Hands"
       },
       "note": {
-        "zh": "耶稣没有大喊，而是平静地交托。紧接着，一个罗马军官说他是义人。十字架上的死，被一个外邦人看见了真相。",
-        "en": "Jesus does not cry out in despair but commits himself calmly. Immediately, a Roman officer calls him righteous. At the cross, a Gentile sees the truth."
+        "zh": "耶稣安然交托于父。",
+        "en": "Jesus entrusts himself to the Father."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        47
+      ],
+      "title": {
+        "zh": "这真是个义人",
+        "en": "Surely a Righteous Man"
+      },
+      "note": {
+        "zh": "外邦百夫长承认耶稣无罪。",
+        "en": "A Gentile centurion confesses his innocence."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 18,
-      "word": "巴拉巴",
+      "verse": 1,
+      "word": "彼拉多",
       "note": {
-        "zh": "因作乱杀人入狱的人。按每逢节期释放一名囚犯的惯例，群众选了他，而不是耶稣。",
-        "en": "A man jailed for insurrection and murder. Under the custom of releasing one prisoner at the festival, the crowd chose him rather than Jesus."
+        "zh": "罗马驻犹太的巡抚，约主后 26–36 年在任。",
+        "en": "Roman governor of Judea, about AD 26–36."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "希律",
+      "note": {
+        "zh": "希律安提帕，加利利分封的王。",
+        "en": "Herod Antipas, tetrarch of Galilee."
       }
     },
     {
       "verse": 26,
-      "word": "古利奈人西门",
+      "word": "古利奈",
       "note": {
-        "zh": "古利奈是北非的一座城，那里有很多犹太人。西门可能是来耶路撒冷过节的，被罗马兵拉来背十字架。",
-        "en": "Cyrene was a North African city with a large Jewish community. Simon was probably in Jerusalem for the festival and was pressed into carrying the cross by Roman soldiers."
+        "zh": "北非城市，在今利比亚。",
+        "en": "A North African city in today's Libya."
       }
     },
     {
       "verse": 33,
       "word": "髑髅地",
       "note": {
-        "zh": "亚兰语称各各他，意思是「头骨之地」，位于耶路撒冷城外。拉丁文译作 Calvary。",
-        "en": "Golgotha in Aramaic, \"place of the skull,\" outside the walls of Jerusalem. The Latin rendering gives the English name Calvary."
+        "zh": "耶路撒冷城外的刑场，拉丁文 Calvaria。",
+        "en": "The execution site outside Jerusalem, Latin Calvaria."
       }
     },
     {
-      "verse": 43,
-      "word": "乐园",
+      "verse": 50,
+      "word": "约瑟",
       "note": {
-        "zh": "这个词最早来自波斯语，意思是「园子」。在犹太人的用法里，指义人死后与神同在的地方。",
-        "en": "A word of Persian origin meaning \"garden.\" In Jewish usage it describes where the righteous are with God after death."
-      }
-    },
-    {
-      "verse": 53,
-      "word": "石头凿成的坟墓",
-      "note": {
-        "zh": "犹太人常在岩石中凿出墓穴，用大石头封口。这座坟墓从来没有葬过人，是亚利马太人约瑟为自己预备的。",
-        "en": "Jews often cut tombs into rock and sealed them with a large stone. This one had never been used; it belonged to Joseph of Arimathea."
+        "zh": "亚利马太人，公会的议员。",
+        "en": "From Arimathea, a member of the council."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "十字架上的几句话，都是对别人说的：赦免、应许、交托。也许我们这个星期也可以练习其中一样：对一个伤害过你的人，试着为他说一句祈求的话，哪怕只是在心里说：「父啊，求你怜悯他。」",
-    "en": "Each of Jesus' words from the cross is directed at others: forgiveness, promise, trust. This week we might practice one of them: for someone who has hurt you, say a short prayer for them, even silently: \"Father, have mercy on him.\""
+    "zh": "被钉十字架的时候，耶稣为钉他的人祷告，向一个罪犯应许乐园，又把自己交在父手里。今天可以把一件难以饶恕的事带到他面前，求他赐你力量；也可以像那个罪犯一样，简单地说：「耶稣啊，求你记念我。」",
+    "en": "On the cross Jesus prayed for those who crucified him, promised paradise to a criminal and committed himself into the Father's hands. Today bring before him something you find hard to forgive and ask for strength; or, like that criminal, simply say, 'Jesus, remember me.'"
   }
 }

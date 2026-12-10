@@ -2,112 +2,53 @@
   "bookId": "luke",
   "chapter": 22,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "路加福音 第 22 章：最后的晚餐、客西马尼与彼得三次不认主",
-    "en": "Luke 22: The Last Supper, Gethsemane and Peter's Denial"
+    "zh": "路加福音 第 22 章：最后的晚餐、橄榄山与彼得不认主",
+    "en": "Luke 22: The Last Supper, the Mount of Olives and Peter's Denial"
   },
   "subtitle": {
-    "zh": "父啊！你若愿意，就把这杯撤去；然而，不要成就我的意思，只要成就你的意思",
-    "en": "Father, if You are willing, take this cup from Me. Yet not My will, but Yours be done"
+    "zh": "不要成就我的意思，只要成就你的意思",
+    "en": "Yet not My will, but Yours be done"
   },
-  "readingTime": "10 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "逾越节临近，祭司长想除掉耶稣，犹大主动去与他们商量。耶稣和门徒在一间楼上吃逾越节筵席，他拿起饼和杯，说这是他为他们舍的身体和用他的血所立的新约。席间门徒却在争论谁为大，耶稣提醒他们：为大的要像服事人的。他预言彼得将不认他，又说已经为他祈求。随后到橄榄山，耶稣极其伤痛地祷告：「不要成就我的意思，只要成就你的意思。」犹大带人来拿他，彼得拔刀，耶稣却医治了被砍的人。耶稣被带到大祭司家，彼得在院子里三次否认，鸡叫了，主转身看他，彼得痛哭。天亮后，耶稣在公会面前承认自己是神的儿子。",
-    "en": "As Passover nears, the chief priests look for a way to be rid of Jesus, and Judas offers to help. Jesus and his disciples eat the Passover meal in an upper room, where he takes bread and a cup and says they are his body given for them and the new covenant in his blood. At the table the disciples argue about who is greatest, and Jesus tells them the greatest must be like the one who serves. He predicts Peter's denial and says he has prayed for him. On the Mount of Olives he prays in anguish, \"not my will, but Yours be done.\" Judas arrives with a crowd; Peter draws a sword, and Jesus heals the man struck. In the high priest's courtyard Peter denies him three times, the rooster crows, the Lord turns and looks at him, and Peter weeps bitterly. At dawn, before the council, Jesus affirms that he is the Son of God."
+    "zh": "犹大与祭司长商量出卖耶稣（1–6）。耶稣差彼得、约翰预备逾越节的筵席，席间拿起饼和杯，设立新约（7–23）。门徒争论谁为大，耶稣说为首的要像服事人的（24–30）。他预言彼得不认他，却已为他祈求（31–34），又说起两把刀（35–38）。在橄榄山，耶稣祷告说不要成就我的意思，汗珠如大血点（39–46）。犹大带人来亲吻他，耶稣治好被削掉的耳朵，被捉拿（47–53）。彼得三次不认主，主转过身来看他，他就出去痛哭（54–62）。看守的人戏弄他，天亮时公会审问他是不是神的儿子（63–71）。",
+    "en": "As the Feast of Unleavened Bread nears, the chief priests and scribes seek to kill Jesus, and Judas agrees to hand him over (1–6). Jesus sends Peter and John to prepare the Passover, and at the meal takes bread and cup and institutes the new covenant (7–23). The disciples argue over who is greatest; the leader must be like one who serves (24–30). He foretells Peter's threefold denial but has prayed for him (31–34), and speaks of two swords (35–38). On the Mount of Olives he prays 'not my will', his sweat like drops of blood (39–46). Judas comes with a kiss; Jesus heals a severed ear and is arrested (47–53). Peter denies him three times; the Lord turns and looks at him, and he weeps bitterly (54–62). Guards mock Jesus, and at daybreak the council asks if he is the Son of God (63–71)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「这是我的身体」是什么意思？各教会为什么对圣餐有不同的理解？",
-        "en": "What does \"this is my body\" mean, and why do churches understand the Lord's Supper differently?"
+        "zh": "「这是我的身体……为的是记念我」，圣餐的饼和杯是什么意思？",
+        "en": "What do the bread and cup of the Lord's Supper mean?"
       },
       "answer": {
-        "zh": "耶稣是在逾越节筵席上拿起饼和杯。逾越节纪念神拯救以色列人出埃及，杯和饼本来就是这个节期的一部分。耶稣赋予它们新的意义：饼是他「为你们舍的身体」，杯是「用我血所立的新约」（22:19-20）。「新约」呼应耶利米书 31:31-34 的应许：神要与他的百姓立新的约，赦免他们的罪。至于「是」的含义，基督徒有不同的理解：天主教讲饼和杯的本质变成基督的身体和血；路德宗讲基督真实地与饼和杯同在；改革宗讲基督借着圣灵在圣餐中属灵地同在；还有一些教会视其为纪念。共同的核心是：耶稣吩咐「你们应当如此行，为的是记念我」。",
-        "en": "Jesus takes the bread and cup at the Passover meal, which commemorates God's rescue of Israel from Egypt, and gives them new meaning: the bread is \"My body, which is given for you,\" and the cup is \"the new covenant in My blood\" (22:19-20). \"New covenant\" echoes Jeremiah 31:31-34, where God promises a new covenant with forgiveness of sins. What \"is\" means, Christians understand differently: Catholics speak of the elements' substance becoming Christ's body and blood; Lutherans, of Christ's real presence with the bread and wine; Reformed Christians, of his spiritual presence through the Spirit; others see it as a memorial. All share the command: \"do this in remembrance of Me.\""
+        "zh": "耶稣在逾越节的筵席上设立圣餐。逾越节记念神救以色列人出埃及，耶稣却把饼和杯重新解释为他的身体「为你们舍的」、他的血「所立的新约」，呼应耶利米书 31:31 新约的应许。「记念」不只是回想，在圣经里有把过去的救恩带进现在的意思。各教会传统对饼和杯中基督同在的方式理解不同，有的认为是实质的临在，有的认为是属灵的临在或纪念，但都同意它指向耶稣的舍命和新约。",
+        "en": "Jesus instituted the Lord's Supper at a Passover meal. Passover remembered God bringing Israel out of Egypt, but Jesus reinterprets the bread and cup as his body 'given for you' and the 'new covenant in my blood', echoing the new covenant promised in Jeremiah 31:31. 'Remembrance' in the Bible is more than recalling; it brings past salvation into the present. Church traditions differ on how Christ is present in the bread and cup, some holding a real presence, others a spiritual presence or memorial, but all agree it points to Jesus' self-giving and the new covenant."
       },
       "relatedVerses": [
-        14,
         15,
-        16,
-        17,
-        18,
         19,
         20
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "最后的晚餐上，门徒竟在争谁为大，耶稣怎么回应？",
-        "en": "At the Last Supper the disciples argue about who is greatest. How does Jesus respond?"
+        "zh": "耶稣叫门徒「卖衣服买刀」，是支持使用武力吗？",
+        "en": "Does 'sell your cloak and buy a sword' endorse using force?"
       },
       "answer": {
-        "zh": "就在耶稣刚谈到自己要被卖、要受死的时候，门徒却在争论高低（22:24）。这个场景读来令人难堪，也十分真实。耶稣没有责备地说「你们太糟糕了」，而是提出一个颠倒的标准：世上的掌权者被称为「恩主」，但你们要像年幼的、像服事人的（22:25-26）。他指着自己说：「我在你们中间如同服事人的。」接着他又向这些争论的人许诺：他们将与他一同坐席，一同掌权（22:28-30）。耶稣不是否定他们的抱负，而是重新定义什么是大：不是被服事，而是服事。",
-        "en": "Just as Jesus speaks of being betrayed and dying, the disciples argue about rank (22:24). The scene is awkward and very real. He does not scold them but offers an upside-down standard: rulers of the nations are called \"benefactors,\" but you must be like the youngest and like one who serves (22:25-26). Pointing to himself he adds, \"I am among you as one who serves.\" Then he promises these same arguers that they will share his table and his rule (22:28-30). He does not dismiss their ambition but redefines greatness: not being served, but serving."
-      },
-      "relatedVerses": [
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30
-      ],
-      "tag": {
-        "zh": "生命应用",
-        "en": "Life Application"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "耶稣早就知道彼得会不认他，为什么还要说「我已经为你祈求」？",
-        "en": "Jesus knew Peter would deny him. Why does he say \"I have prayed for you\"?"
-      },
-      "answer": {
-        "zh": "耶稣说「撒但想要得着你们，好筛你们像筛麦子一样」（22:31），让人想起约伯记 1-2 章撒但在神面前对约伯的试探，也说明门徒的软弱并不在撒但的掌控之外。耶稣没有祈求彼得不被筛，而是祈求「叫你不至于失了信心」（22:32）。他甚至已经预设了彼得的回转：「你回头以后，要坚固你的弟兄。」所以彼得的失败没有让他被抛弃。当彼得第三次否认，主转身看他（22:61），那一眼不是定罪，而是让彼得想起了那句话，使他痛哭。约翰福音 21:15-19 记载了后来他如何被恢复。",
-        "en": "\"Satan has demanded to sift all of you like wheat\" (22:31) recalls Satan testing Job before God in Job 1-2, and shows that the disciples' weakness lies within what God permits. Jesus does not pray that Peter escape the sifting, but that \"your faith may not fail\" (22:32). He even assumes Peter's return: \"when you have turned back, strengthen your brothers.\" So Peter's failure does not mean he is cast off. When Peter denies him a third time, the Lord turns and looks at him (22:61); the look is not condemnation but brings the word back to mind, and Peter weeps. John 21:15-19 records how he is later restored."
-      },
-      "relatedVerses": [
-        31,
-        32,
-        33,
-        34,
-        54,
-        55,
-        56,
-        57,
-        58,
-        59,
-        60,
-        61,
-        62
-      ],
-      "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "耶稣说「没有刀的要卖衣服买刀」，这是鼓励使用暴力吗？",
-        "en": "Jesus says \"sell your cloak and buy a sword.\" Does he endorse violence?"
-      },
-      "answer": {
-        "zh": "从上下文来看，不是。耶稣先回顾以前差他们出去时什么都不带，如今情势改变了，他要被「列在罪犯之中」（22:37），这句话引自以赛亚书 53:12。门徒带着两把刀来说「请看」，耶稣只说「够了」（22:38）。有些解经家认为，「够了」是在结束这个话题，因为门徒又误解了他的意思；两把刀显然不够对抗一队人，所以并非要武装。后来门徒真的拔刀砍人，耶稣却喝止说「到了这个地步，由他们吧」，并医治了受伤的人（22:50-51）。他拒绝了以暴力保护他的道路。",
-        "en": "In context, no. Jesus first contrasts the earlier mission when they took nothing; now things have changed, and he is about to be \"numbered with the transgressors\" (22:37), quoting Isaiah 53:12. When the disciples say, \"Look, here are two swords,\" he says only, \"That is enough\" (22:38). Some interpreters hear him closing the subject because they have misunderstood him again; two swords could never defend against a crowd, so arming is not the point. When one of them does strike, Jesus stops it, \"No more of this!\", and heals the wounded man (22:50-51). He refuses the way of defending himself by force."
+        "zh": "35–38 节很难解。耶稣先提醒门徒，从前差他们出去时什么都不缺，但如今情况不同了，他要「被列在罪犯之中」（引以赛亚书 53:12），门徒将面对敌意。多数学者认为「买刀」是比喻，表示要预备面对艰难；门徒却照字面理解，拿出两把刀，耶稣说「够了」，像是结束这段被误解的谈话。紧接着在园子里有门徒用刀削掉仆人的耳朵，耶稣说「到了这个地步，由他们吧」，并治好那人。这段经文不能用来支持以暴力护教。",
+        "en": "Verses 35–38 are hard. Jesus reminds the disciples that when he sent them out before they lacked nothing, but now things are different: he will be 'numbered with the transgressors' (quoting Isaiah 53:12) and they will face hostility. Most scholars take 'buy a sword' figuratively, as preparing for hardship; the disciples take it literally and produce two swords, and Jesus says 'That is enough', as if closing a misunderstood conversation. Soon after, in the garden, a disciple cuts off a servant's ear, and Jesus says 'No more of this!' and heals the man. The passage cannot be used to justify violence in defence of the faith."
       },
       "relatedVerses": [
         35,
@@ -119,32 +60,73 @@
         51
       ],
       "tag": {
-        "zh": "常见误解",
-        "en": "Common Misreadings"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「汗珠如大血点」是真的流血吗？",
+        "en": "Did Jesus actually sweat blood?"
+      },
+      "answer": {
+        "zh": "经文说「汗珠如大血点滴在地上」，「如」字表示比喻，可能是形容汗珠又大又密，像血一样滴下。也有人提到医学上罕见的血汗症，在极度压力下微血管破裂，血混在汗中流出，但经文本身未必是这个意思。另外，43–44 节在一些早期重要抄本中没有，学者对它是否原属路加福音有不同看法。无论如何，这段描写让我们看见耶稣面对十字架时真实的痛苦，他「极其伤痛，祷告更加恳切」，却仍降服于父的旨意。",
+        "en": "The text says his sweat was 'like drops of blood falling to the ground'; 'like' signals a comparison, perhaps sweat so heavy it fell like blood. Some point to the rare condition hematidrosis, where extreme stress ruptures capillaries and blood mixes with sweat, though the text need not mean that. Verses 43–44 are also missing from some important early manuscripts, and scholars differ on whether they are original to Luke. Either way, the scene shows Jesus' real anguish before the cross: 'in anguish he prayed more earnestly', yet surrendered to the Father's will."
+      },
+      "relatedVerses": [
+        42,
+        43,
+        44
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "耶稣为什么说「我已经为你祈求」，却没有阻止彼得跌倒？",
+        "en": "Why did Jesus pray for Peter rather than prevent his fall?"
+      },
+      "answer": {
+        "zh": "耶稣说撒但想要筛门徒像筛麦子一样，「但我已经为你祈求，叫你不至于失了信心。你回头以后，要坚固你的弟兄」。他没有说彼得不会跌倒，反而预言他会三次不认主；他祈求的是彼得的信心不至于完全失去，并且已经看到彼得回头之后的使命。彼得否认之后，「主转过身来看彼得」，这一眼不是定罪，而是让他想起主的话，他就出去痛哭。失败不是终点，耶稣在人跌倒之前就已为他代求。",
+        "en": "Jesus says Satan wants to sift the disciples like wheat, 'but I have prayed for you, Simon, that your faith will not fail. And when you have turned back, strengthen your brothers.' He does not say Peter will not fall; he predicts three denials. He prays that Peter's faith will not wholly fail and already sees his mission after turning back. After the denial 'the Lord turned and looked at Peter', not a look of condemnation but one that recalled his words, and Peter went out and wept bitterly. Failure is not the end; Jesus intercedes for us before we fall."
+      },
+      "relatedVerses": [
+        31,
+        32,
+        34,
+        60,
+        61,
+        62
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "客西马尼园里，耶稣为什么这样痛苦？天使加力和「汗珠如血」是怎么回事？",
-        "en": "Why is Jesus in such anguish in Gethsemane, and what about the angel and the sweat like blood?"
+        "zh": "犹大出卖耶稣，是撒但的作为还是他自己的选择？",
+        "en": "Was Judas's betrayal Satan's doing or his own choice?"
       },
       "answer": {
-        "zh": "耶稣面对的不仅是死亡的恐惧，而是「这杯」，在旧约里，杯常是神忿怒与审判的象征（例如以赛亚书 51:17）。他祈求：「你若愿意，就把这杯撤去」，却紧接着说：「不要成就我的意思，只要成就你的意思」（22:42）。这表现了他真实的人性，也表现了他的顺服。希伯来书 5:7-8 提到他曾「大声哀哭、流泪祈求」。第 43-44 节在一些古老抄本中没有出现，有些版本把它放进括号，但和合本保留了。这两节说「汗珠如大血点滴在地上」，是一种形容，说明他的痛苦之深。",
-        "en": "Jesus faces more than the fear of death; he faces \"this cup,\" which in the Old Testament often symbolizes God's wrath and judgment (for example Isaiah 51:17). He asks, \"remove this cup from Me,\" and immediately adds, \"yet not My will, but Yours be done\" (22:42). It shows his real humanity and his obedience; Hebrews 5:7-8 speaks of his loud cries and tears. Verses 43-44 are missing from some early manuscripts, and some Bibles bracket them, though the Chinese Union Version keeps them. The words \"like drops of blood\" describe how deep the anguish was."
+        "zh": "3 节说「撒但入了那称为加略人犹大的心」，路加同时记下犹大自己去和祭司长商量、讲定银子、「寻找机会」。圣经把两者放在一起：撒但的影响是真实的，但犹大仍然要为自己的选择负责，22 节耶稣说「卖人子的人有祸了」。路加没有解释犹大的动机，我们也不必猜测。犹大的故事也常被历史上的反犹太主义利用，把他的名字当作犹太人的代表，这是对经文的扭曲：十二门徒，包括耶稣自己，都是犹太人。",
+        "en": "Verse 3 says 'Satan entered Judas called Iscariot', yet Luke also records Judas going to the chief priests himself, agreeing on money and 'looking for an opportunity'. Scripture holds both together: Satan's influence was real, but Judas remained responsible for his choice; in verse 22 Jesus says 'woe to that man who betrays him'. Luke does not explain Judas's motive, and we need not speculate. Judas's story has often been exploited by antisemitism, treating his name as standing for Jews; this distorts the text: all twelve disciples, and Jesus himself, were Jews."
       },
       "relatedVerses": [
-        40,
-        41,
-        42,
-        43,
-        44,
-        45,
-        46
+        3,
+        4,
+        5,
+        6,
+        22
       ],
       "tag": {
-        "zh": "原文词义",
-        "en": "Original Language"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -152,16 +134,15 @@
     {
       "id": "h1",
       "verses": [
-        19,
-        20
+        19
       ],
       "title": {
-        "zh": "饼与杯",
-        "en": "The bread and the cup"
+        "zh": "为的是记念我",
+        "en": "Do This in Remembrance of Me"
       },
       "note": {
-        "zh": "耶稣在逾越节的晚餐上，把一个旧的纪念变成了新的意义。他的身体和血，成了神与人之间新约的凭据。每一次领受圣餐，教会都是在重新听见这句话：「为你们。」",
-        "en": "At the Passover meal Jesus gives an old memorial a new meaning. His body and blood become the seal of a new covenant between God and people. Each time the church receives the supper, it hears again: \"for you.\""
+        "zh": "圣餐让人记念耶稣的舍命。",
+        "en": "The Supper remembers Jesus' self-giving."
       },
       "badge": {
         "zh": "核心教导",
@@ -171,15 +152,15 @@
     {
       "id": "h2",
       "verses": [
-        42
+        26
       ],
       "title": {
-        "zh": "不要成就我的意思",
-        "en": "Not my will"
+        "zh": "倒要像服事人的",
+        "en": "Like One Who Serves"
       },
       "note": {
-        "zh": "这是耶稣祷告中最诚实的一句话。他没有假装不害怕，也没有放弃顺服。他开口称神为「父」，把最沉重的事交在父的手中。",
-        "en": "This is the most honest sentence in Jesus' prayers. He does not pretend not to be afraid, and he does not abandon obedience. He calls God \"Father\" and places the heaviest thing in his hands."
+        "zh": "神国的领袖是仆人。",
+        "en": "Leaders in God's kingdom are servants."
       },
       "badge": {
         "zh": "核心教导",
@@ -189,67 +170,84 @@
     {
       "id": "h3",
       "verses": [
-        61,
-        62
+        42
       ],
       "title": {
-        "zh": "主转过身来看彼得",
-        "en": "The Lord turned and looked at Peter"
+        "zh": "只要成就你的意思",
+        "en": "Your Will Be Done"
       },
       "note": {
-        "zh": "三次否认之后，鸡叫了，耶稣转身看他。路加没有写那一眼是什么表情，只写出彼得「出去痛哭」。这一眼既让他看见自己的软弱，也让他看见主仍然没有放弃他。",
-        "en": "After the third denial the rooster crows and Jesus turns and looks at him. Luke does not describe the look, only that Peter \"went out and wept bitterly.\" The look showed him his weakness and also that the Lord had not given up on him."
+        "zh": "耶稣在痛苦中降服于父。",
+        "en": "Jesus yields to the Father in anguish."
       },
       "badge": {
         "zh": "关键转折",
         "en": "Turning Point"
       }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        61
+      ],
+      "title": {
+        "zh": "主转过身来看彼得",
+        "en": "The Lord Turned and Looked at Peter"
+      },
+      "note": {
+        "zh": "失败者被主的目光唤回。",
+        "en": "A failing disciple called back by the Lord's look."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 1,
+      "verse": 7,
       "word": "除酵节",
       "note": {
-        "zh": "又称无酵节，在逾越节之后连续七天，纪念以色列人匆忙离开埃及。到耶稣的时候，两个节期常被合称。",
-        "en": "The Feast of Unleavened Bread, seven days following Passover, remembering Israel's hasty departure from Egypt. By Jesus' day the two festivals were often spoken of together."
-      }
-    },
-    {
-      "verse": 10,
-      "word": "一瓶水",
-      "note": {
-        "zh": "在当时，一般是妇女取水，男人拿水瓶比较少见，所以容易辨认。耶稣事先安排好了地方。",
-        "en": "Women usually drew water, so a man carrying a water jar would stand out. Jesus had arranged the place in advance."
-      }
-    },
-    {
-      "verse": 12,
-      "word": "大楼",
-      "note": {
-        "zh": "指一间铺设整齐的楼上大房间，常被称为「楼上的客房」，适合许多人聚餐。",
-        "en": "A large furnished upstairs room, often called the \"upper room,\" suitable for a group meal."
+        "zh": "紧接逾越节的七日节期，常与逾越节合称。",
+        "en": "Seven days following Passover, often named together with it."
       }
     },
     {
       "verse": 20,
       "word": "新约",
       "note": {
-        "zh": "「约」是神与人之间的郑重协议。耶利米书 31:31-34 预言神将立新约，把律法写在人心里，并赦免罪。",
-        "en": "A covenant is a solemn agreement between God and people. Jeremiah 31:31-34 foretold a new one, with the law written on hearts and sins forgiven."
+        "zh": "耶利米书 31:31 所应许的新约。",
+        "en": "The new covenant promised in Jeremiah 31:31."
+      }
+    },
+    {
+      "verse": 31,
+      "word": "筛",
+      "note": {
+        "zh": "把麦子放在筛中摇动，分出糠秕。",
+        "en": "Shaking grain in a sieve to separate chaff."
+      }
+    },
+    {
+      "verse": 39,
+      "word": "橄榄山",
+      "note": {
+        "zh": "耶路撒冷东面的山，客西马尼园在山脚。",
+        "en": "The hill east of Jerusalem; Gethsemane lies at its foot."
       }
     },
     {
       "verse": 66,
       "word": "公会",
       "note": {
-        "zh": "犹太人的最高议会，由祭司长、长老和文士组成，由大祭司主持，负责宗教及部分民事审判。",
-        "en": "The supreme Jewish council of chief priests, elders and scribes, presided over by the high priest, handling religious and some civil judgments."
+        "zh": "犹太人的最高议会，由大祭司主持。",
+        "en": "The Jewish high council, presided over by the high priest."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "如果你曾经像彼得那样，在紧要关头退缩过，请记得那个转身的眼神，主早在你软弱之前，就已经为你祈求。今天可以有一个小小的练习：对一件你不敢面对的事，说出耶稣那句话的缩小版：「父啊，不要成就我的意思，愿你的旨意成就。」",
-    "en": "If you have ever shrunk back at a critical moment as Peter did, remember the Lord's turning look; he prayed for you before your weakness showed. Try a small practice today: with something you are afraid to face, say a smaller version of Jesus' words: \"Father, not my will, but Yours be done.\""
+    "zh": "在最后的晚餐，门徒还在争谁为大，耶稣却说他在他们中间如同服事人的；彼得跌倒之前，耶稣已经为他祈求。今天领受或想起圣餐时，可以记念耶稣为你舍己；如果你正为失败痛哭，记得主的目光是要叫你回头，而不是定你的罪。",
+    "en": "At the Last Supper the disciples still argued about greatness, but Jesus said he was among them as one who serves; before Peter fell, Jesus had already prayed for him. When you take or recall the Lord's Supper today, remember Jesus gave himself for you; and if you are weeping over failure, remember the Lord's look calls you back rather than condemns you."
   }
 }

@@ -2,9 +2,9 @@
   "bookId": "john",
   "chapter": 2,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
     "zh": "约翰福音 第 2 章：迦拿的婚宴与洁净圣殿",
@@ -14,21 +14,21 @@
     "zh": "这是耶稣所行的头一件神迹",
     "en": "Jesus performed this, the first of His signs, at Cana in Galilee"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "约翰福音把耶稣所行的神迹称为「神迹」或「记号」，因为它们要指向他是谁。第一个记号发生在加利利迦拿的一场婚宴：酒用尽了，耶稣的母亲向他求助，他让用人把六口石缸倒满水，水就变成上好的酒，门徒便信了他。随后耶稣去耶路撒冷过逾越节，看见圣殿里满是买卖牲畜和兑换银钱的人，他拿绳子做成鞭子把他们赶出去。犹太人要他显个神迹证明权柄，他回答：「你们拆毁这殿，我三日内要再建立起来。」约翰解释，他说的是自己的身体。章末提到，许多人因为神迹信了他，耶稣却不将自己交托他们，因为他知道人心里所存的。",
-    "en": "John calls Jesus' miracles \"signs,\" because they point to who he is. The first takes place at a wedding in Cana of Galilee: the wine runs out, Jesus' mother turns to him, and he has servants fill six stone jars with water, which becomes excellent wine, and his disciples believe in him. Then Jesus goes up to Jerusalem for Passover, finds the temple full of people selling animals and changing money, makes a whip of cords and drives them out. When the Jews ask for a sign to prove his authority, he answers, \"Destroy this temple, and in three days I will raise it up,\" and John explains he meant his body. The chapter ends by saying many believed in him because of his signs, but Jesus did not entrust himself to them, for he knew what was in people."
+    "zh": "在迦拿的婚宴上酒用尽了，耶稣叫仆人把六口石缸倒满水，舀出来送给管筵席的，水已变成上好的酒。这是他所行的头一件神迹，显出他的荣耀，门徒就信了他（1–11）。他在迦百农住了不多几日（12）。逾越节近了，耶稣上耶路撒冷，用绳子做成鞭子，把牛羊赶出殿，推翻兑换银钱的桌子，说不要将我父的殿当作买卖的地方（13–17）。他说你们拆毁这殿，我三日内要再建立起来，是以自己的身体为殿（18–22）。许多人因看见他的神迹就信了，耶稣却不将自己交托他们，因他知道人心（23–25）。",
+    "en": "On the third day there is a wedding at Cana in Galilee; the wine runs out, Jesus' mother tells him, and he says 'My hour has not yet come'; he has servants fill six stone jars with water and take some to the master of the feast, and it has become the best wine. This first of his signs reveals his glory, and his disciples believe (1–11). He stays a few days in Capernaum (12). Near Passover Jesus goes to Jerusalem, makes a whip of cords, drives the animals from the temple and overturns the money changers' tables: do not make my Father's house a marketplace (13–17). Asked for a sign, he says destroy this temple and in three days I will raise it; he meant his body (18–22). Many believe because of his signs, but Jesus does not entrust himself to them, for he knows what is in people (23–25)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣称母亲为「母亲」，还说「我与你有什么相干」，是不是对她不敬？",
-        "en": "Jesus addresses his mother as \"woman\" and says \"what does this have to do with us?\" Is this disrespectful?"
+        "zh": "耶稣对母亲说「我与你有什么相干」，是不尊重她吗？",
+        "en": "Was Jesus disrespectful in saying 'what is that to you and to me'?"
       },
       "answer": {
-        "zh": "在当时，「妇人」是一种礼貌而尊重的称呼，耶稣在十字架上也这样称呼他的母亲（约翰福音 19:26），他临终还安排了她的将来，所以不是不敬。「我与你有什么相干」是一个惯用语，大意是「这与你我有什么关系？」说明从这一刻起，耶稣的行动不再由家庭的关系决定，而由他的「时候」决定。他说「我的时候还没有到」（2:4），在约翰福音里，「时候」通常指十字架和得荣耀的时刻。马利亚没有因此退缩，只对用人说：「他告诉你们什么，你们就做什么」（2:5），这是她在福音书中说的最后一句话，也是一个很好的信徒榜样。",
-        "en": "\"Woman\" was a polite and respectful form of address, and Jesus uses it of his mother from the cross too (John 19:26), where he provides for her future, so it is not disrespect. \"What does this have to do with me and you?\" is an idiom, roughly \"what concern is that of ours?\", and signals that from now on Jesus acts not by family claims but by his \"hour.\" \"My hour has not yet come\" (2:4) refers in John to the cross and glorification. Mary is not discouraged and tells the servants, \"Do whatever He tells you\" (2:5), her last recorded words in the Gospels and a fine example for any believer."
+        "zh": "「母亲」原文是「妇人」（gynai），在当时是礼貌的称呼，耶稣在十字架上也这样称呼她（19:26），并没有不敬的意思，只是不像「母亲」那样亲密。「我与你有什么相干」是闪族的习惯用语，意思是「这件事你我之间看法不同」，表示他行事不是按照家庭关系，而是按照父所定的「时候」。约翰福音中「时候」常指他受难得荣耀的时刻。马利亚并没有因此退缩，她对仆人说「他告诉你们什么，你们就做什么」，表现出信靠。",
+        "en": "'Woman' (gynai) was a polite address then; Jesus uses it for her from the cross (19:26), with no disrespect, though less intimate than 'mother'. 'What is that to you and to me' is a Semitic idiom meaning 'we see this differently', signalling that he acts not on family ties but by the 'hour' set by the Father. In John 'hour' usually means the time of his suffering and glorification. Mary is not deterred; she tells the servants, 'Do whatever he tells you', showing trust."
       },
       "relatedVerses": [
         3,
@@ -36,64 +36,61 @@
         5
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "水变酒这个神迹想说明什么？基督徒可以饮酒吗？",
-        "en": "What does the water-into-wine sign mean, and may Christians drink alcohol?"
+        "zh": "约翰为什么称神迹为「神迹」（sign）？",
+        "en": "Why does John call miracles 'signs'?"
       },
       "answer": {
-        "zh": "约翰说这是「头一件神迹」，「显出他的荣耀来」（2:11）。婚宴上酒用尽是令主人难堪的事，耶稣的供应既丰盛又美好：六口石缸共有几百升，而且是比先前更好的酒（2:10）。这些缸是「照犹太人洁净的规矩」放在那里的（2:6），暗示旧的洁净礼仪即将被更新。旧约常以婚宴和美酒象征神国的喜乐（例如以赛亚书 25:6）。至于饮酒，基督徒中有不同的做法与良心：有人认为圣经允许适量饮用，同时严禁醉酒（以弗所书 5:18）；有些教会和个人则出于爱心与慎重选择不饮。这个神迹的重点不在这个争论，而在耶稣是丰盛喜乐的赐予者。",
-        "en": "John calls it \"the first of His signs\" that \"revealed His glory\" (2:11). Running out of wine would embarrass a host, and Jesus' provision is both lavish and excellent: six jars holding several hundred liters, and better wine than before (2:10). The jars were there for \"the Jewish rites of purification\" (2:6), hinting that the old rites are about to be renewed. The Old Testament often pictures the joy of God's kingdom as a feast with fine wine (for example Isaiah 25:6). On drinking, Christians hold different practices and consciences: some say Scripture allows moderate drinking while forbidding drunkenness (Ephesians 5:18); others choose abstinence out of love and caution. The sign's focus is not that debate but that Jesus is the giver of abundant joy."
+        "zh": "约翰福音用的词是 sēmeion，「记号」「指标」，强调神迹不是为了炫耀能力，而是指向耶稣是谁。全书记载了七个这样的神迹，迦拿变水为酒是第一个，结果是「显出他的荣耀来，他的门徒就信他了」。石缸原是犹太人洁净礼用的，耶稣把它变成丰盛的好酒，象征他带来的新时代胜过旧的礼仪。约翰在 20:31 说明写书的目的：叫人信耶稣是基督，并且因信他的名得生命。",
+        "en": "John uses sēmeion, 'sign' or 'pointer', stressing that miracles are not displays of power but point to who Jesus is. The Gospel records seven such signs, and water into wine at Cana is the first; the result: 'he revealed his glory, and his disciples believed in him'. The stone jars served Jewish purification rites; Jesus fills them with abundant fine wine, a sign that the new age he brings surpasses the old rites. In 20:31 John states his purpose: that readers may believe Jesus is the Christ and have life in his name."
       },
       "relatedVerses": [
         6,
-        7,
-        8,
         9,
         10,
         11
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "约翰把赶出圣殿的事放在耶稣传道之初，其他福音书却放在末了，是同一件事吗？",
-        "en": "John places the temple cleansing at the start of Jesus' ministry, while the other Gospels place it at the end. Is it the same event?"
+        "zh": "耶稣在圣殿里用鞭子赶人，可以用来支持暴力吗？",
+        "en": "Does Jesus using a whip in the temple justify violence?"
       },
       "answer": {
-        "zh": "这是一个真实的问题，解经家有两种主要看法。第一种认为耶稣前后两次洁净圣殿：约翰记的是第一次，另外三卷福音书（例如路加福音 19:45-46）记的是最后一周的那一次。耶稣在每年逾越节都会去耶路撒冷，这样的事重复发生并不奇怪。第二种认为只有一次，约翰为了神学的缘故，把它放在开头，作为对耶稣身份的宣告。无论哪一种，这个事件的重点是一样的：圣殿是「我父的殿」（2:16），耶稣有权柄管理它，而他的门徒想起了诗篇 69:9「我为你的殿心里焦急，如同火烧」（2:17）。",
-        "en": "It is a real question, and interpreters take two main views. One holds that Jesus cleansed the temple twice: John records the first, and the other Gospels (for example Luke 19:45-46) the one in the last week. Jesus went to Jerusalem every Passover, so repeating the act is not odd. The other view holds there was one event, and John placed it first for theological reasons as a declaration of who Jesus is. Either way the meaning is the same: the temple is \"My Father's house\" (2:16), Jesus has authority over it, and his disciples recall Psalm 69:9, \"Zeal for Your house will consume me\" (2:17)."
+        "zh": "耶稣拿绳子做成鞭子，「把牛羊都赶出殿去」，原文的语法显示鞭子主要是用来赶牲畜。这是一个先知式的象征行动，像旧约先知用行动宣告神的信息，针对的是把神的殿当作买卖的地方，阻碍人敬拜神。约翰把这事放在耶稣事奉的开始，与其他三卷福音书放在最后一周不同，学者对是一次还是两次事件有不同看法。这段经文显出耶稣对神的殿的热心，但不能用来支持以暴力对待人。",
+        "en": "Jesus made a whip of cords and 'drove all from the temple, both sheep and cattle'; the Greek suggests the whip was mainly for the animals. It was a prophetic sign-act, like Old Testament prophets enacting God's message, aimed at turning God's house into a marketplace that hindered worship. John places it at the start of Jesus' ministry, unlike the other Gospels which place it in the final week; scholars differ on whether there were one or two such events. The passage shows Jesus' zeal for God's house but cannot be used to justify violence against people."
       },
       "relatedVerses": [
-        13,
         14,
         15,
         16,
         17
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「拆毁这殿，我三日内要再建立起来」到底是什么意思？",
-        "en": "What does \"destroy this temple and in three days I will raise it up\" mean?"
+        "zh": "「你们拆毁这殿，我三日内要再建立起来」是什么意思？",
+        "en": "What does 'destroy this temple and I will raise it in three days' mean?"
       },
       "answer": {
-        "zh": "犹太人听到的是耶稣要拆毁和重建耶路撒冷的圣殿，他们回答：这殿是四十六年才造成的（2:20）。希律大王大约在主前 20 至 19 年开始扩建圣殿，所以四十六年大约是主后 27 至 28 年，与耶稣这时的年代吻合。约翰随后说明，耶稣「是以他的身体为殿」（2:21）。圣殿是神与人相遇的地方，耶稣在这里宣告，他自己才是神与人相遇的所在。这话在审判耶稣时被人用来控告他（马太福音 26:61），约翰则说，直到复活之后，门徒才明白这话的意思（2:22）。",
-        "en": "His hearers took him to mean tearing down and rebuilding the Jerusalem temple, and answered that it had taken forty-six years to build (2:20). Herod the Great began enlarging it around 20-19 BC, so forty-six years brings us to about AD 27-28, which fits the time. John then explains that Jesus \"was speaking about the temple of His body\" (2:21). The temple was where God and people met, and Jesus declares that he himself is the meeting place. The saying was later used against him at his trial (Matthew 26:61), and John says the disciples understood it only after the resurrection (2:22)."
+        "zh": "犹太人要耶稣显神迹证明他有权柄洁净圣殿，耶稣的回答被他们理解为指希律所建的圣殿，所以说「这殿是四十六年才造成的」。约翰解释说「耶稣这话是以他的身体为殿」，指他将被杀并在第三日复活。门徒当时也不明白，直到耶稣复活以后才想起这话。这里显出约翰福音的一个主题：耶稣自己就是神与人相会的地方，取代了圣殿。后来在审判耶稣时，有人歪曲这句话作为控告（可 14:58）。",
+        "en": "Asked for a sign proving his authority to cleanse the temple, Jesus answers in words they take to mean Herod's temple: 'it took forty-six years to build'. John explains, 'he was speaking about the temple of his body', meaning his death and rising on the third day. The disciples did not understand until after the resurrection, when they remembered. Here a major theme of John appears: Jesus himself is where God meets people, replacing the temple. At his trial the saying was twisted into an accusation (Mark 14:58)."
       },
       "relatedVerses": [
         18,
@@ -103,8 +100,28 @@
         22
       ],
       "tag": {
-        "zh": "原文词义",
-        "en": "Original Language"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "约翰福音里的「犹太人」是指所有犹太人吗？",
+        "en": "Does 'the Jews' in John mean all Jewish people?"
+      },
+      "answer": {
+        "zh": "约翰福音约七十次用「犹太人」（Ioudaioi）一词，意思随上下文而变：有时指一般的犹太百姓，有时指犹太地区的人，常常特别指反对耶稣的宗教领袖，例如 2:18 质问耶稣的就是圣殿的权威人士。耶稣、门徒和最早的信徒都是犹太人，约翰福音也说「救恩是从犹太人出来的」（4:22）。历史上把约翰福音中的「犹太人」笼统地理解为整个民族，曾助长反犹太主义；阅读时应注意具体所指，避免以偏概全。",
+        "en": "John uses 'the Jews' (Ioudaioi) about seventy times, its sense shifting with context: sometimes Jewish people generally, sometimes Judeans, and often specifically the religious leaders opposing Jesus; in 2:18 those challenging him are the temple authorities. Jesus, his disciples and the earliest believers were Jews, and John says 'salvation is from the Jews' (4:22). Reading 'the Jews' in John as the whole people has fuelled antisemitism in history; readers should attend to who is meant and avoid sweeping generalisations."
+      },
+      "relatedVerses": [
+        13,
+        18,
+        20
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -116,30 +133,29 @@
       ],
       "title": {
         "zh": "他告诉你们什么，你们就做什么",
-        "en": "Do whatever He tells you"
+        "en": "Do Whatever He Tells You"
       },
       "note": {
-        "zh": "马利亚没有解释，也没有指挥，只是把人带到耶稣面前，请他们听他的话。这是对信靠与顺服最简洁的说明：先听，然后去做，即使事情看起来不太合理。",
-        "en": "Mary does not explain or direct; she brings people to Jesus and asks them to heed him. It is the simplest summary of trust and obedience: listen, then do, even when the instruction seems odd."
+        "zh": "马利亚信靠耶稣的指示。",
+        "en": "Mary trusts Jesus' direction."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h2",
       "verses": [
-        10,
         11
       ],
       "title": {
-        "zh": "好酒留到如今",
-        "en": "You saved the best till now"
+        "zh": "显出他的荣耀",
+        "en": "He Revealed His Glory"
       },
       "note": {
-        "zh": "管筵席的以为新郎做了一件反常的事，其实是耶稣把最好的留到了后来。这是约翰福音的第一个记号，预告了他将带来的新的和更丰盛的生命。",
-        "en": "The master of the banquet thinks the bridegroom has done something unusual, but it was Jesus who saved the best. As John's first sign, it hints at the new and more abundant life he brings."
+        "zh": "第一个神迹指向耶稣是谁。",
+        "en": "The first sign points to who Jesus is."
       },
       "badge": {
         "zh": "关键转折",
@@ -149,16 +165,33 @@
     {
       "id": "h3",
       "verses": [
-        19,
+        17
+      ],
+      "title": {
+        "zh": "为你的殿心里焦急",
+        "en": "Zeal for Your House"
+      },
+      "note": {
+        "zh": "耶稣对神的殿的热心。",
+        "en": "Jesus' zeal for God's house."
+      },
+      "badge": {
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
         21
       ],
       "title": {
-        "zh": "他的身体就是殿",
-        "en": "The temple of his body"
+        "zh": "以他的身体为殿",
+        "en": "The Temple of His Body"
       },
       "note": {
-        "zh": "圣殿被一座身体取代，这是约翰福音一个重要的主题：现在人亲近神，不再需要通过某个地点，而是通过耶稣。",
-        "en": "The temple is replaced by a body, a major theme in John: drawing near to God no longer depends on a place but on Jesus."
+        "zh": "耶稣是神与人相会之处。",
+        "en": "Jesus is where God meets people."
       },
       "badge": {
         "zh": "核心教导",
@@ -171,45 +204,45 @@
       "verse": 1,
       "word": "迦拿",
       "note": {
-        "zh": "加利利的一个村庄，约翰福音另外还提到它在 4:46 和 21:2，确切位置学者有不同的看法。",
-        "en": "A village in Galilee, mentioned again in John 4:46 and 21:2. Scholars differ on its exact location."
+        "zh": "加利利的村庄，在拿撒勒附近。",
+        "en": "A Galilean village near Nazareth."
       }
     },
     {
       "verse": 6,
       "word": "石缸",
       "note": {
-        "zh": "石头做的容器不会像陶器那样沾染不洁，所以犹太人常用它盛洁净礼用的水。六口加起来有几百升。",
-        "en": "Stone vessels were thought not to contract impurity as clay ones could, so they held water for purification rites. Six together held several hundred liters."
+        "zh": "石器不沾染不洁，用于洁净礼。",
+        "en": "Stone did not contract impurity, so it was used for purification."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "管筵席的",
+      "note": {
+        "zh": "负责安排筵席的人。",
+        "en": "The person in charge of the banquet."
       }
     },
     {
       "verse": 14,
-      "word": "兑换银钱",
+      "word": "兑换银钱的",
       "note": {
-        "zh": "犹太人每年要向圣殿交半舍客勒的殿税，必须用特定的银币。外地来的人要把钱兑换，兑换的人由此收取手续费。",
-        "en": "Jews paid an annual half-shekel temple tax in a particular coin, so visitors had to exchange money, and the changers charged a fee."
-      }
-    },
-    {
-      "verse": 17,
-      "word": "心里焦急，如同火烧",
-      "note": {
-        "zh": "引自诗篇 69:9，大卫为神的殿所发的热心。约翰说，门徒是在耶稣复活后想起这句话的。",
-        "en": "Quoted from Psalm 69:9, David's zeal for God's house. John says the disciples remembered it after the resurrection."
+        "zh": "把各地货币换成缴纳殿税用的推罗银币。",
+        "en": "Exchanging coins into Tyrian shekels for the temple tax."
       }
     },
     {
       "verse": 20,
       "word": "四十六年",
       "note": {
-        "zh": "希律大王大约在主前 20 至 19 年开始扩建圣殿，工程延续了很长时间，所以听的人说「四十六年才造成」。",
-        "en": "Herod the Great began enlarging the temple around 20-19 BC, and the work went on for decades, hence \"forty-six years.\""
+        "zh": "希律约在主前 20 年开始扩建圣殿。",
+        "en": "Herod began rebuilding the temple around 20 BC."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "生活中常有「酒用尽了」的时刻：关系、精力或盼望都不够了。马利亚的做法很朴素：把这件事告诉耶稣，然后照他说的去做。也许你可以在这个星期，把一件你觉得「不够」的事，在祷告里具体地告诉他，然后留意他给你的下一步。",
-    "en": "Life has moments when \"the wine runs out\": relationships, energy or hope fall short. Mary's way is simple: tell Jesus, then do what he says. This week, name one thing you feel is \"not enough\" in prayer, and watch for the next step he gives."
+    "zh": "耶稣在婚宴上把洁净礼用的水变成上好的酒，也在圣殿里表明他自己就是神与人相会的地方。今天可以像马利亚一样，把缺乏带到耶稣面前，并且「他告诉你们什么，你们就做什么」；也可以省察：我敬拜神，是否夹杂了太多别的算计？",
+    "en": "At the wedding Jesus turned purification water into the finest wine, and in the temple showed that he himself is where God meets people. Today, like Mary, bring your lack to Jesus and 'do whatever he tells you'; and ask whether your worship has become mixed with too many other calculations."
   }
 }
