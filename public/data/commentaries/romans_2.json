@@ -2,38 +2,39 @@
   "bookId": "romans",
   "chapter": 2,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-07",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "罗马书 第 2 章：神不偏待人",
-    "en": "Romans 2: God Shows No Partiality"
+    "zh": "罗马书 第 2 章：神公义的审判",
+    "en": "Romans 2: God's Righteous Judgment"
   },
   "subtitle": {
-    "zh": "神不偏待人。",
-    "en": "For God shows no partiality."
+    "zh": "不晓得他的恩慈是领你悔改呢",
+    "en": "not realizing that God's kindness leads you to repentance"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "保罗从第 1 章的人类堕落转向一个对话对象：「你这论断人的」。无论你是谁，你论断别人的事，自己也在做，所以也无可推诿（1–3）。神的恩慈、宽容、忍耐是要领人悔改，若人刚硬不悔改，就是为自己积蓄忿怒（4–5）。神必照各人的行为报应各人（6–11），犹太人和希腊人都一样，因为神不偏待人。接着谈律法：有律法的和没有律法的都要按各自所知受审判（12–16）；自称犹太人、倚靠律法的人，若教导别人却不教导自己，就使神的名在外邦人中受亵渎（17–24）；真割礼是心里的，在乎灵，不在乎仪文（25–29）。",
-    "en": "Paul turns from chapter 1's human failure to an interlocutor: \"you who judge.\" Whoever you are, you do the same things and are without excuse (1–3). God's kindness, forbearance and patience lead to repentance; a hard heart stores up wrath (4–5). He will repay each according to works (6–11), Jew and Greek alike, for God shows no partiality. Then the law: those with and without the law will be judged by what they know (12–16); the one who calls himself a Jew and relies on the law yet doesn't teach himself causes God's name to be blasphemed among Gentiles (17–24); true circumcision is of the heart, by the Spirit, not the letter (25–29)."
+    "zh": "保罗转向论断别人的人：你在什么事上论断人，就在什么事上定自己的罪，神的审判是照着真理的（1–3）。不要藐视神丰富的恩慈和忍耐，他的恩慈是领人悔改（4–5）。神必照各人的行为报应各人，不论犹太人或希腊人，因为神不偏待人；没有律法的外邦人，律法的功用也刻在心里（6–16）。接着他对自称为犹太人、倚靠律法的人说：你教导别人，却不教导自己吗（17–24）？真割礼是心里的，在乎灵，不在乎仪文，这人的称赞是从神来的（25–29）。",
+    "en": "Paul turns to those who judge others: in judging others you condemn yourself, and God's judgment accords with truth (1–3). Do not despise God's rich kindness and patience; his kindness leads to repentance (4–5). God will repay each according to their deeds, Jew or Greek, for God shows no favouritism; Gentiles without the law have its work written on their hearts (6–16). Then he addresses those who call themselves Jews and rely on the law: you teach others, but do you not teach yourself? (17–24). True circumcision is of the heart, by the Spirit, not the letter, and its praise comes from God (25–29)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "第 1 节「你这论断人的」是在对谁说？",
-        "en": "To whom is verse 1 addressed?"
+        "zh": "「你这论断人的」是在对谁说话？",
+        "en": "Who is 'you who judge' addressed to?"
       },
       "answer": {
-        "zh": "保罗没有点名。解经家有几种看法：一，对犹太人（因为 17 节才明确提到「你称为犹太人」）；二，对任何道德上自义的人，包括外邦的道德家；三，是一个修辞上的对话者，用来拆穿「我比他们好」的态度。无论如何，第 2 章的要点是：任何人都不能因为指出别人的罪，而自己免于审判。耶稣也说过类似的话（马太福音 7:1–5）。",
-        "en": "Paul doesn't name them. Views: one, Jews (since 17 explicitly says \"you call yourself a Jew\"); two, any morally self-righteous person, including Gentile moralists; three, a rhetorical interlocutor exposing the \"I'm better than them\" attitude. Either way the point: no one escapes judgment by pointing out others' sins. Jesus said something similar (Matthew 7:1–5)."
+        "zh": "1 章结尾列出人类的种种罪恶，读者很容易点头赞同，觉得那是在说别人。保罗在 2:1 突然转向读者：「你这论断人的，无论你是谁，也无可推诿」。这里的「你」可能先是指那些自认为道德优越的人，包括有道德的外邦人，从 17 节起更明确地针对倚靠律法的犹太人。保罗用的是当时修辞学常见的「对话体」（diatribe），假设一位对话者来辩论。重点是：论断别人并不能使自己免于审判，每个人都站在神面前。",
+        "en": "Chapter 1 ends with a catalogue of human sins, and readers readily nod along, thinking it describes others. In 2:1 Paul suddenly turns on the reader: 'You, therefore, have no excuse, you who pass judgment on another.' This 'you' may first mean anyone who feels morally superior, including moral Gentiles, and from verse 17 more clearly a Jew who relies on the law. Paul uses the diatribe, a common rhetorical style in which an imagined dialogue partner argues back. The point: judging others does not exempt anyone from judgment; everyone stands before God."
       },
       "relatedVerses": [
         1,
         2,
-        3
+        3,
+        17
       ],
       "tag": {
         "zh": "经文理解",
@@ -43,61 +44,39 @@
     {
       "id": "q2",
       "question": {
-        "zh": "第 6–10 节说「照行为报应」，与因信称义矛盾吗？",
-        "en": "Does judging \"according to works\" contradict justification by faith?"
+        "zh": "「他必照各人的行为报应各人」，这和因信称义矛盾吗？",
+        "en": "Does 'he will repay each according to his deeds' contradict justification by faith?"
       },
       "answer": {
-        "zh": "这是罗马书最有争议的问题之一。主要解释有：一，保罗在描述神审判的标准，是一个假设性的论证，目的是证明没有人能靠行为得救（见 3:20）；二，是说基督徒里面有圣灵，所以行为是信的证据（8:4）；三，是指最后审判时，神以行为作为信的外在显明。许多读者同时看雅各书 2:14–26。不同传统的看法不同，建议读到第 3–4 章再回头看。",
-        "en": "One of Romans' most debated questions. Main explanations: one, Paul describes God's standard of judgment in a hypothetical argument to show no one is saved by works (see 3:20); two, those who have the Spirit show their faith by works (8:4); three, at the final judgment works serve as evidence of faith. Many also read James 2:14–26. Traditions differ; return to this after chapters 3–4."
+        "zh": "6 节和 13 节「行律法的称义」，看起来和 3:28「人称义是因着信，不在乎遵行律法」有张力。学者有几种解释：有人认为保罗在这里先说明审判的原则，若有人能完全行律法，就能称义，但 3 章会说明没有人做到；有人认为这指真正的信心必然结出行为，在最后审判时显明出来；也有人认为 14–15 节和 29 节指的是有圣灵在心里的外邦基督徒。这几种看法都承认，保罗并没有把行为看作不重要。",
+        "en": "Verse 6 and verse 13, 'doers of the law will be justified', seem in tension with 3:28, 'a person is justified by faith apart from works of the law'. Scholars offer several readings: Paul is first stating the principle of judgment, that anyone who fully kept the law would be justified, though chapter 3 will show no one does; or genuine faith inevitably bears fruit in deeds, shown at the final judgment; or verses 14–15 and 29 refer to Gentile Christians with the Spirit in their hearts. All these views agree Paul does not treat deeds as unimportant."
       },
       "relatedVerses": [
         6,
         7,
-        8,
-        9,
-        10
+        10,
+        13,
+        14,
+        15
       ],
       "tag": {
-        "zh": "争议问题",
-        "en": "Contested Issues"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "第 14–15 节「没有律法的外邦人」是指谁？",
-        "en": "Who are the \"Gentiles who do not have the law\" in verses 14–15?"
+        "zh": "神的恩慈为什么是「领你悔改」？",
+        "en": "Why does God's kindness 'lead you to repentance'?"
       },
       "answer": {
-        "zh": "有两种主要读法：一，指一般的外邦人，他们的良心见证神的道德标准刻在心里；二，指外邦基督徒，他们在圣灵里成就了律法的要求（可对照耶利米书 31:33；罗马书 8:4）。保罗在这里的主要目的是说明：没有摩西律法的人，也不是没有道德责任的。",
-        "en": "Two main readings: one, Gentiles in general whose conscience testifies to moral standards written on their hearts; two, Gentile Christians who by the Spirit fulfill the law's requirement (compare Jeremiah 31:33; Romans 8:4). Paul's main aim is to show those without the Mosaic law still have moral accountability."
+        "zh": "有人以为神没有立刻惩罚，就表示他不在意，或自己做的没有问题。保罗说这是藐视神丰富的恩慈、宽容和忍耐。神的耐心不是放任，而是给人回转的时间和机会，正如彼得后书 3:9 说主「宽容你们，不愿有一人沉沦，乃愿人人都悔改」。悔改的动力来自看见神的良善，而不只是害怕惩罚。所以人不应把神的忍耐当作可以继续犯罪的理由，而是把它看作邀请。",
+        "en": "Some take God's not punishing at once to mean he does not care, or that what they do is fine. Paul calls this despising the riches of God's kindness, forbearance and patience. God's patience is not permissiveness but time and opportunity to turn back, as 2 Peter 3:9 says the Lord is patient, 'not wanting anyone to perish, but everyone to come to repentance'. The motive for repentance comes from seeing God's goodness, not merely fear of punishment. So God's patience is not a licence to keep sinning but an invitation."
       },
       "relatedVerses": [
-        14,
-        15,
-        16
-      ],
-      "tag": {
-        "zh": "争议问题",
-        "en": "Contested Issues"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "「割礼是心里的」是什么意思？",
-        "en": "What is \"circumcision of the heart\"?"
-      },
-      "answer": {
-        "zh": "这个说法在旧约已经出现（申命记 10:16；30:6；耶利米书 4:4）：外在的记号需要内在的顺服。保罗说：真犹太人是里面作的，称赞来自神而非人（28–29）。这不是否定犹太人的身份，而是说外在记号不能替代内心的实际。他在第 3 章会继续问：犹太人有什么长处？",
-        "en": "The idea is already in the Old Testament (Deuteronomy 10:16; 30:6; Jeremiah 4:4): the outward sign needs inner obedience. Paul says the true Jew is one inwardly, praised by God not people (28–29). It does not deny Jewish identity but says the outward sign cannot replace inner reality. Chapter 3 asks: what advantage has the Jew?"
-      },
-      "relatedVerses": [
-        25,
-        26,
-        27,
-        28,
-        29
+        4,
+        5
       ],
       "tag": {
         "zh": "经文理解",
@@ -105,18 +84,40 @@
       }
     },
     {
-      "id": "q5",
+      "id": "q4",
       "question": {
-        "zh": "第 4 节「恩慈领你悔改」说明什么？",
-        "en": "What does \"kindness leads you to repentance\" show?"
+        "zh": "保罗批评犹太人，是说神已经弃绝了以色列吗？",
+        "en": "Is Paul's critique of Jews saying God rejected Israel?"
       },
       "answer": {
-        "zh": "神的忍耐不是纵容，而是给人悔改的机会（也见彼得后书 3:9）。保罗警告：把神的宽容当作可以不改变的理由，是藐视他的恩慈，并为自己积蓄忿怒。",
-        "en": "God's patience is not permissiveness but an opportunity to repent (also 2 Peter 3:9). Paul warns that treating God's forbearance as license despises His kindness and stores up wrath."
+        "zh": "17–24 节保罗批评那些倚靠律法、教导别人，自己却不遵行的人。保罗自己是犹太人，这是一个犹太人对自己同胞的内部批评，类似旧约先知的责备，他引用的「神的名在外邦人中因你们受了亵渎」就出自以赛亚书 52:5。保罗在 3:1–2 立刻说犹太人「凡事大有好处」，神的圣言交托给他们；9–11 章更说「神的恩赐和选召是没有后悔的」。历史上，这类经文常被用来贬低犹太人，这是严重的误读。保罗的论点是：无论犹太人或外邦人，都同样需要神的恩典。",
+        "en": "In verses 17–24 Paul criticises those who rely on the law and teach others but do not keep it themselves. Paul himself was a Jew, and this is an internal critique of his own people, like the Old Testament prophets; his quotation 'God's name is blasphemed among the Gentiles because of you' comes from Isaiah 52:5. In 3:1–2 he immediately says the Jews have 'much advantage in every way', entrusted with God's words, and chapters 9–11 say 'God's gifts and his call are irrevocable'. In history such passages were often used to disparage Jews, a grave misreading. Paul's point is that Jew and Gentile alike need God's grace."
       },
       "relatedVerses": [
-        4,
-        5
+        17,
+        21,
+        23,
+        24
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「真割礼也是心里的」是什么意思？",
+        "en": "What does 'circumcision is of the heart' mean?"
+      },
+      "answer": {
+        "zh": "割礼是神与亚伯拉罕立约的记号（创 17 章），是犹太身份的重要标志。保罗说外面肉身的割礼不是真割礼，真割礼是心里的，在乎灵，不在乎仪文。这个观念不是保罗发明的，旧约早已说要「将心里的污秽除掉」（申 10:16，30:6；耶 4:4）。重点是：宗教的外在记号本身不能使人在神面前蒙悦纳，神看的是内心。这对今天也是提醒：受洗、上教会、守宗教礼仪，若没有内心的更新，同样不能代替真实的信仰。",
+        "en": "Circumcision was the sign of God's covenant with Abraham (Gen 17), a key mark of Jewish identity. Paul says outward physical circumcision is not true circumcision; true circumcision is of the heart, by the Spirit, not the written code. The idea is not Paul's invention; the Old Testament already speaks of circumcising the heart (Deut 10:16; 30:6; Jer 4:4). The point: outward religious marks cannot by themselves make anyone acceptable to God, who looks at the heart. This is a reminder today too: baptism, church attendance and religious practice without inner renewal cannot substitute for real faith."
+      },
+      "relatedVerses": [
+        25,
+        28,
+        29
       ],
       "tag": {
         "zh": "经文理解",
@@ -128,40 +129,37 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3
+        1
       ],
       "title": {
-        "zh": "论断的陷阱",
-        "en": "The trap of judging"
+        "zh": "你这论断人的",
+        "en": "You Who Judge"
       },
       "note": {
-        "zh": "指出别人的罪，自己却同样。",
-        "en": "Pointing out others' sin while doing the same."
+        "zh": "论断别人不能使自己免于审判。",
+        "en": "Judging others does not exempt us."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h2",
       "verses": [
-        4,
-        5
+        4
       ],
       "title": {
-        "zh": "恩慈领人悔改",
-        "en": "Kindness leads to repentance"
+        "zh": "恩慈是领你悔改",
+        "en": "Kindness Leads to Repentance"
       },
       "note": {
-        "zh": "神的宽容是悔改的机会。",
-        "en": "God's patience is an opportunity to repent."
+        "zh": "神的忍耐是邀请。",
+        "en": "God's patience is an invitation."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
@@ -170,82 +168,81 @@
         11
       ],
       "title": {
-        "zh": "不偏待人",
-        "en": "No partiality"
+        "zh": "神不偏待人",
+        "en": "God Shows No Favouritism"
       },
       "note": {
-        "zh": "犹太人与外邦人都在同一标准之下。",
-        "en": "Jew and Gentile under one standard."
+        "zh": "所有人都站在同一位审判者面前。",
+        "en": "All stand before the same Judge."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h4",
       "verses": [
-        28,
         29
       ],
       "title": {
-        "zh": "里面作的",
-        "en": "Inward reality"
+        "zh": "割礼也是心里的",
+        "en": "Circumcision of the Heart"
       },
       "note": {
-        "zh": "真割礼在乎灵，称赞来自神。",
-        "en": "True circumcision is by the Spirit; praise is from God."
+        "zh": "神看的是内心。",
+        "en": "God looks at the heart."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 1,
-      "word": "论断",
+      "verse": 5,
+      "word": "忿怒的日子",
       "note": {
-        "zh": "「论断」是以定罪的态度评价他人。",
-        "en": "\"Judge\" is condemning evaluation of others."
+        "zh": "旧约先知所说神审判的日子。",
+        "en": "The day of God's judgment spoken of by the prophets."
       }
     },
     {
-      "verse": 4,
-      "word": "恩慈",
+      "verse": 9,
+      "word": "先是犹太人，后是希腊人",
       "note": {
-        "zh": "「恩慈」（chrestotes）是神的良善。",
-        "en": "\"Kindness\" (chrestotes) is God's goodness."
-      }
-    },
-    {
-      "verse": 11,
-      "word": "偏待人",
-      "note": {
-        "zh": "「偏待人」原意是「看脸」。",
-        "en": "\"Partiality\" literally means \"receiving faces.\""
+        "zh": "呼应 1:16，审判与救恩同样的次序。",
+        "en": "Echoing 1:16: the same order for judgment and salvation."
       }
     },
     {
       "verse": 15,
-      "word": "良心",
+      "word": "是非之心",
       "note": {
-        "zh": "「良心」是内在的道德感。",
-        "en": "\"Conscience\" is an inner moral sense."
+        "zh": "原文 syneidēsis，良心。",
+        "en": "Greek syneidēsis, conscience."
       }
     },
     {
-      "verse": 29,
-      "word": "里面作的",
+      "verse": 22,
+      "word": "偷窃庙中之物",
       "note": {
-        "zh": "「里面作的」指心里的实际。",
-        "en": "\"Inwardly\" is the heart's reality."
+        "zh": "可能指从异教神庙取利，参徒 19:37。",
+        "en": "Perhaps profiting from pagan temples; see Acts 19:37."
+      }
+    },
+    {
+      "verse": 24,
+      "word": "受了亵渎",
+      "note": {
+        "zh": "引自以赛亚书 52:5。",
+        "en": "From Isaiah 52:5."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "今天当你想批评别人的某个缺点时，先问自己：我是否也有类似的？然后把这份批评改成一句为他祷告。",
-    "en": "When you want to criticize someone's fault today ask whether you share something similar, then turn the criticism into a prayer for them."
+    "zh": "保罗在罪恶清单之后转向「你这论断人的」，提醒我们不要只看见别人的问题。今天可以想一想，你最容易在哪方面论断别人，而自己其实也有相似的问题；也可以把神的忍耐看作邀请，在他的恩慈中回转。",
+    "en": "After the catalogue of sins Paul turns to 'you who judge', reminding us not to see only others' faults. Today consider where you most readily judge others while sharing a similar problem; and take God's patience as an invitation to turn back in his kindness."
   }
 }

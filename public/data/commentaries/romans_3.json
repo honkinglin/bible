@@ -2,36 +2,58 @@
   "bookId": "romans",
   "chapter": 3,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-07",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "罗马书 第 3 章：因信称义",
-    "en": "Romans 3: Justified by Faith"
+    "zh": "罗马书 第 3 章：世人都犯了罪，因信称义",
+    "en": "Romans 3: All Have Sinned, Justified by Faith"
   },
   "subtitle": {
-    "zh": "如今却蒙神的恩典，因基督耶稣的救赎，就白白地称义。",
-    "en": "They are justified by His grace as a gift, through the redemption that is in Christ Jesus."
+    "zh": "因为世人都犯了罪，亏缺了神的荣耀",
+    "en": "for all have sinned and fall short of the glory of God"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "这一章是罗马书的中心。保罗先回答第 2 章引出的问题：犹太人有什么长处？大有好处，首先是神的圣言交托他们；即使有人不信，也不废掉神的信实（1–8）。接着他引用诗篇与以赛亚书，说明犹太人和外邦人「都在罪恶之下」，「没有义人，连一个也没有」（9–18）；律法使人知罪，而不是使人称义（19–20）。第 21–26 节是核心：神的义在律法以外已显明，借耶稣基督的信加给一切相信的人，因为世人都犯了罪，亏缺了神的荣耀，如今却蒙恩典，因基督耶稣的救赎白白地称义；神设立耶稣作「挽回祭」。结论：人称义是因信，不在乎遵行律法，这样并没有废了律法，更是坚固律法（27–31）。",
-    "en": "The center of Romans. Paul first answers chapter 2's implied question: what advantage has the Jew? Much in every way, first that they were entrusted with God's oracles; unbelief does not nullify God's faithfulness (1–8). He then cites the Psalms and Isaiah to show Jews and Gentiles alike are \"under sin,\" \"None is righteous, no, not one\" (9–18); the law brings knowledge of sin, not justification (19–20). Verses 21–26 are the core: the righteousness of God has been manifested apart from the law, through faith in Jesus Christ for all who believe; all have sinned and fall short of God's glory, and are justified as a gift by His grace through the redemption in Christ, whom God put forward as a propitiation. The conclusion: a person is justified by faith apart from works of the law, and this upholds the law (27–31)."
+    "zh": "保罗回应可能的质疑：犹太人有什么长处？大有好处，神的圣言交托给他们；人的不信也不能废掉神的信实（1–8）。他引用一连串旧约经文，说明犹太人和希腊人都在罪恶之下，没有义人，连一个也没有；凡有血气的，没有一个因行律法能在神面前称义（9–20）。但如今神的义在律法以外显明出来，因信耶稣基督加给一切相信的人；世人都犯了罪，如今却蒙神的恩典，因基督耶稣的救赎就白白地称义，神设立耶稣作挽回祭（21–26）。所以人称义是因着信，神是犹太人的神，也是外邦人的神，因信并不废掉律法（27–31）。",
+    "en": "Paul answers objections: what advantage has the Jew? Much: they were entrusted with God's words, and human unfaithfulness cannot nullify God's faithfulness (1–8). He quotes a chain of Old Testament texts to show Jews and Greeks alike are under sin: there is no one righteous, not even one; no one will be justified before God by works of the law (9–20). But now God's righteousness has been revealed apart from the law, through faith in Jesus Christ to all who believe; all have sinned, yet are justified freely by his grace through the redemption in Christ Jesus, whom God presented as an atoning sacrifice (21–26). So a person is justified by faith; God is God of Jews and Gentiles alike, and faith does not nullify the law (27–31)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "第 22 节「因信耶稣基督」有两种读法吗？",
-        "en": "Are there two readings of \"faith in Jesus Christ\" in verse 22?"
+        "zh": "「世人都犯了罪」是说每个人都一样坏吗？",
+        "en": "Does 'all have sinned' mean everyone is equally bad?"
       },
       "answer": {
-        "zh": "是的。希腊文 pistis Christou 可译为「对基督的信」（宾格属格，传统读法，和合本采用），也可译为「基督的信实」（主格属格，强调基督自己的信实顺服）。两种读法在学界都有支持者。两种读法都承认信的重要，差别在于强调的重心：人的信，或基督的信实，或两者并有。",
-        "en": "Yes. The Greek pistis Christou can be \"faith in Christ\" (objective genitive, the traditional reading, used in the CUV) or \"the faithfulness of Christ\" (subjective genitive, emphasizing Christ's own faithful obedience). Scholars support both. Both affirm faith's importance; the difference is emphasis: human faith, Christ's faithfulness or both."
+        "zh": "23 节说世人都犯了罪，亏缺了神的荣耀。这不是说每个人在道德上一样败坏，或人做不出任何好事，而是说没有人能达到神的标准，每个人都需要神的恩典。「亏缺」原文是现在时，表示持续地达不到。「神的荣耀」可能指人原本按神的形像受造时所反映的荣耀。保罗把犹太人和外邦人放在同一个位置上：在罪的问题上「并没有分别」（22 节），在得救的方法上也没有分别，都是借着信。",
+        "en": "Verse 23 says all have sinned and fall short of God's glory. It does not mean everyone is equally corrupt morally or incapable of any good, but that no one meets God's standard and everyone needs his grace. 'Fall short' is present tense, a continuing failure to reach. 'The glory of God' may mean the glory humans reflected when created in his image. Paul puts Jews and Gentiles on the same footing: 'there is no distinction' (v. 22) in the problem of sin, nor in the way of salvation, which is through faith."
       },
       "relatedVerses": [
-        22
+        9,
+        10,
+        22,
+        23
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「因信耶稣基督」原文可以有不同的理解吗？",
+        "en": "Can 'faith in Jesus Christ' be read differently in Greek?"
+      },
+      "answer": {
+        "zh": "22 节「因信耶稣基督」原文是 pistis Iēsou Christou，字面是「耶稣基督的信」。传统理解为「对耶稣基督的信心」，即人信靠耶稣；近几十年有不少学者主张译为「耶稣基督的信实」，指耶稣顺服至死的忠信，人因他的信实而称义。主张后者的人认为这样更强调救恩的根据在基督；主张前者的人指出同一节紧接着说「加给一切相信的人」，重点在人的信。两种读法都有严肃的学者支持，并且都认为救恩完全出于神的恩典。",
+        "en": "'Faith in Jesus Christ' in verse 22 is pistis Iēsou Christou, literally 'the faith of Jesus Christ'. Traditionally read as 'faith in Jesus Christ', people trusting him; in recent decades many scholars argue for 'the faithfulness of Jesus Christ', his obedient faithfulness unto death, by which people are justified. Those favouring the latter say it stresses that salvation rests on Christ; those favouring the former note that the verse goes on 'to all who believe', stressing human faith. Both readings have serious scholarly support, and both hold that salvation is entirely by God's grace."
+      },
+      "relatedVerses": [
+        22,
+        26
       ],
       "tag": {
         "zh": "原文词义",
@@ -39,17 +61,41 @@
       }
     },
     {
-      "id": "q2",
+      "id": "q3",
       "question": {
         "zh": "「挽回祭」是什么意思？",
-        "en": "What is the \"propitiation\"?"
+        "en": "What does 'atoning sacrifice' (hilastērion) mean?"
       },
       "answer": {
-        "zh": "第 25 节的希腊文 hilasterion 有几种译法：「挽回祭」（和合本）、「平息神怒」（propitiation）、「除罪」（expiation）、「施恩座」（旧约约柜的盖，利未记 16 章的背景）。不同传统对它的重点有不同强调：是平息神的忿怒，或是除去罪的污秽，或是神与人相遇之处。读者可以对照利未记 16 章（赎罪日）来理解。",
-        "en": "The Greek hilasterion has several renderings: \"propitiation\" (turning away wrath), \"expiation\" (removing sin), or \"mercy seat\" (the ark's cover, with Leviticus 16's Day of Atonement background). Traditions emphasize differently: appeasing wrath, cleansing sin, or the place where God meets people. Reading Leviticus 16 helps."
+        "zh": "25 节「挽回祭」原文 hilastērion，在希腊文旧约中用来指约柜上的「施恩座」，大祭司每年赎罪日在那里洒血（利 16 章），希伯来书 9:5 也这样用。学者对它的含义有讨论：有人译为「平息忿怒的祭」（propitiation），强调神对罪的忿怒因基督得以平息；有人译为「除罪的祭」（expiation），强调罪被除去。许多学者认为两者都包含在内。保罗说这显明神的义：神没有忽视罪，他在基督里亲自处理了罪，同时称信的人为义。",
+        "en": "'Atoning sacrifice' in verse 25 is hilastērion, used in the Greek Old Testament for the 'mercy seat' on the ark, where the high priest sprinkled blood on the Day of Atonement (Lev 16), as also in Hebrews 9:5. Scholars debate its meaning: some render 'propitiation', stressing that God's wrath against sin is turned away through Christ; others 'expiation', stressing that sin is removed. Many think both are included. Paul says this shows God's righteousness: God did not ignore sin but dealt with it himself in Christ, while justifying those who believe."
       },
       "relatedVerses": [
-        25
+        24,
+        25,
+        26
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "「遵行律法」指什么？保罗是在反对守律法吗？",
+        "en": "What are 'works of the law'? Is Paul opposed to keeping the law?"
+      },
+      "answer": {
+        "zh": "20 节和 28 节的「遵行律法」原文是「律法的行为」。传统新教理解为人靠自己的善行赚取救恩。二十世纪后期兴起的「保罗新观」（如桑德斯、邓雅各、赖特）认为，当时的犹太教并不教导靠行为赚取救恩，「律法的行为」特别指割礼、饮食、安息日等区分犹太人与外邦人的标记，保罗反对的是要外邦人先成为犹太人才能进入神的子民。这两种看法至今仍有讨论，也有学者结合两者。保罗在 31 节明说「因信废了律法吗？断乎不是！更是坚固律法」。",
+        "en": "'Works of the law' in verses 20 and 28 has traditionally been read in Protestantism as human good deeds by which people try to earn salvation. The 'New Perspective on Paul' of the late twentieth century (E. P. Sanders, James Dunn, N. T. Wright) argues that Judaism then did not teach earning salvation by works, and that 'works of the law' especially means circumcision, food laws and Sabbath, marks distinguishing Jews from Gentiles; Paul opposes requiring Gentiles to become Jews to join God's people. Both views are still debated, and some combine them. Paul says plainly in verse 31, 'Do we nullify the law by this faith? Certainly not! Instead, we uphold the law.'"
+      },
+      "relatedVerses": [
+        20,
+        27,
+        28,
+        29,
+        31
       ],
       "tag": {
         "zh": "争议问题",
@@ -57,53 +103,14 @@
       }
     },
     {
-      "id": "q3",
-      "question": {
-        "zh": "「没有义人，连一个也没有」是对所有人的判断吗？",
-        "en": "Is \"no one is righteous\" a judgment on everyone?"
-      },
-      "answer": {
-        "zh": "保罗引用的是旧约经文（主要是诗篇 14、53 篇，以及诗篇 5、10、36、140 篇和以赛亚书 59 章）。他的目的是证明：犹太人和外邦人都在罪的权势下（9），所以没有人能靠自己在神面前自夸。这并不否认旧约中也有称为「义人」的人，而是说在神面前，没有人的义是足够的。",
-        "en": "Paul draws on Old Testament texts (mainly Psalms 14, 53, plus Psalms 5, 10, 36, 140 and Isaiah 59). His aim is to show Jew and Gentile alike are under sin's power (9), so none can boast before God. It does not deny the Old Testament calls some \"righteous\" but says no one's righteousness suffices before God."
-      },
-      "relatedVerses": [
-        9,
-        10,
-        11,
-        12
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "第 31 节「更是坚固律法」是什么意思？",
-        "en": "What does \"we uphold the law\" mean?"
-      },
-      "answer": {
-        "zh": "保罗说因信称义并没有废掉律法。常见的理解有：一，律法的见证（创世记 15 章亚伯拉罕因信，见第 4 章）与信相合；二，律法的要求在基督里得到成全（8:4）；三，律法本来的目的（使人知罪）得以完成。这是下一章的预备。",
-        "en": "Paul says justification by faith does not abolish the law. Common understandings: one, the law's own witness (Abraham's faith in Genesis 15, chapter 4) agrees; two, the law's requirement is fulfilled in Christ (8:4); three, the law's purpose (showing sin) is accomplished. It prepares the next chapter."
-      },
-      "relatedVerses": [
-        31
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
       "id": "q5",
       "question": {
-        "zh": "第 1–8 节的几个反问是什么？",
-        "en": "What are the objections in verses 1–8?"
+        "zh": "人的不信能废掉神的信实吗？",
+        "en": "Can human unfaithfulness nullify God's faithfulness?"
       },
       "answer": {
-        "zh": "保罗设想批评者的几个问题：犹太人有什么长处？他们的不信会废掉神的信实吗？我们的不义若显出神的义，神发怒岂不是不公？既然如此，为什么不「作恶以成善」？他每次都以「断乎不能」回应。这种问答体式（diatribe）是当时哲学的辩论风格。保罗用它预防对「因信称义」的误解。",
-        "en": "Paul imagines objections: what advantage has the Jew? Will unbelief nullify God's faithfulness? If our unrighteousness shows God's righteousness, is God unjust to be angry? Why not \"do evil that good may come\"? Each is answered \"By no means!\" This question-and-answer form (diatribe) was a style of philosophical debate. Paul uses it to prevent misunderstanding of justification by faith."
+        "zh": "3 节保罗问：即便有不信的，难道他们的不信就废掉神的信实吗？他回答「断乎不能」，神总是真实的，人都是虚谎的。保罗面对的质疑是：如果以色列不信，神对以色列的应许是不是落空了？如果人的不义反而显出神的义，神降怒是不是不公平？甚至有人毁谤保罗说「我们可以作恶以成善」（8 节）。保罗没有在这里完全展开回答，9–11 章会再处理，但他确立了一个基础：神的信实不取决于人的表现。",
+        "en": "In verse 3 Paul asks: if some were unfaithful, does their unfaithfulness nullify God's faithfulness? 'Certainly not! Let God be true and every man a liar.' He faces objections: if Israel did not believe, have God's promises to Israel failed? If human unrighteousness highlights God's righteousness, is God unjust to inflict wrath? Some even slandered Paul as saying 'let us do evil that good may result' (v. 8). Paul does not fully answer here, returning to it in chapters 9–11, but he lays a foundation: God's faithfulness does not depend on human performance."
       },
       "relatedVerses": [
         1,
@@ -111,13 +118,11 @@
         3,
         4,
         5,
-        6,
-        7,
         8
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -125,60 +130,33 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2
+        10
       ],
       "title": {
-        "zh": "犹太人的长处",
-        "en": "The Jew's advantage"
+        "zh": "没有义人，连一个也没有",
+        "en": "No One Is Righteous"
       },
       "note": {
-        "zh": "神的圣言交托他们。",
-        "en": "The oracles of God entrusted to them."
+        "zh": "每个人都需要恩典。",
+        "en": "Everyone needs grace."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h2",
       "verses": [
-        9,
-        10,
-        11,
-        12
+        21
       ],
       "title": {
-        "zh": "同在罪下",
-        "en": "All under sin"
+        "zh": "但如今",
+        "en": "But Now"
       },
       "note": {
-        "zh": "犹太人与外邦人，没有人能自夸。",
-        "en": "Jew and Gentile alike; no room for boasting."
-      },
-      "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
-      }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        21,
-        22,
-        23,
-        24,
-        25,
-        26
-      ],
-      "title": {
-        "zh": "神的义显明",
-        "en": "God's righteousness shown"
-      },
-      "note": {
-        "zh": "全书的核心经文，因信称义。",
-        "en": "The core text: justification by faith."
+        "zh": "全书的关键转折。",
+        "en": "The letter's key turning point."
       },
       "badge": {
         "zh": "关键转折",
@@ -186,70 +164,86 @@
       }
     },
     {
-      "id": "h4",
+      "id": "h3",
       "verses": [
-        27,
-        28,
-        31
+        23
       ],
       "title": {
-        "zh": "没有可夸的",
-        "en": "No boasting"
+        "zh": "世人都犯了罪",
+        "en": "All Have Sinned"
       },
       "note": {
-        "zh": "信不废律法，是坚固律法。",
-        "en": "Faith upholds the law."
+        "zh": "在罪的问题上没有分别。",
+        "en": "No distinction in the problem of sin."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        24
+      ],
+      "title": {
+        "zh": "白白地称义",
+        "en": "Justified Freely"
+      },
+      "note": {
+        "zh": "称义是神白白的恩典。",
+        "en": "Justification is God's free grace."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 2,
-      "word": "圣言",
+      "word": "神的圣言",
       "note": {
-        "zh": "「圣言」（logia）指神的启示。",
-        "en": "\"Oracles\" (logia) means God's revelation."
+        "zh": "指旧约圣经和神的应许。",
+        "en": "The Old Testament Scriptures and God's promises."
       }
     },
     {
-      "verse": 22,
-      "word": "因信",
+      "verse": 10,
+      "word": "没有义人",
       "note": {
-        "zh": "pistis Christou 有两种读法。",
-        "en": "pistis Christou has two readings."
-      }
-    },
-    {
-      "verse": 24,
-      "word": "称义",
-      "note": {
-        "zh": "「称义」是法庭上宣告无罪。",
-        "en": "\"Justified\" is a courtroom declaration of righteousness."
+        "zh": "引自诗篇 14:1–3、53:1–3。",
+        "en": "From Psalms 14:1–3 and 53:1–3."
       }
     },
     {
       "verse": 24,
       "word": "救赎",
       "note": {
-        "zh": "「救赎」原意是以代价赎出（如赎奴隶）。",
-        "en": "\"Redemption\" means purchasing release, as of a slave."
+        "zh": "原文 apolytrōsis，付赎价使人得释放。",
+        "en": "Greek apolytrōsis, release by paying a ransom."
       }
     },
     {
       "verse": 25,
       "word": "挽回祭",
       "note": {
-        "zh": "hilasterion，有「平息」「除罪」「施恩座」几种译法。",
-        "en": "hilasterion: propitiation, expiation or mercy seat."
+        "zh": "原文 hilastērion，旧约指施恩座。",
+        "en": "Greek hilastērion, the mercy seat in the Old Testament."
+      }
+    },
+    {
+      "verse": 28,
+      "word": "称义",
+      "note": {
+        "zh": "法庭用语，宣告为义。",
+        "en": "A legal term: declared righteous."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "读第 23–24 节，把它们抄下来。今天对神说一句简单的「谢谢」，感谢这份「白白的」恩典。",
-    "en": "Copy out verses 23–24. Say a simple \"thank you\" to God today for the free gift."
+    "zh": "保罗说世人都犯了罪，没有分别；接着又说「但如今」，人可以因信蒙神白白的恩典称义。今天可以诚实地承认自己也亏缺了神的荣耀，不必假装；同时领受这份不靠表现、白白赐下的恩典，并用同样的恩典看待别人。",
+    "en": "Paul says all have sinned without distinction; then 'but now', people can be justified freely by God's grace through faith. Today admit honestly that you too fall short of God's glory, without pretending; and receive this grace given freely, not by performance, extending the same grace to others."
   }
 }
