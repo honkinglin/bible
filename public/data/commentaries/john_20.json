@@ -2,65 +2,60 @@
   "bookId": "john",
   "chapter": 20,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "约翰福音 第 20 章：空坟墓、马利亚与多马",
-    "en": "John 20: The Empty Tomb, Mary and Thomas"
+    "zh": "约翰福音 第 20 章：空坟墓与复活的显现",
+    "en": "John 20: The Empty Tomb and the Risen Lord"
   },
   "subtitle": {
-    "zh": "我的主！我的神！",
-    "en": "My Lord and my God!"
+    "zh": "那没有看见就信的有福了",
+    "en": "blessed are those who have not seen and yet have believed"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "七日的第一日清早，天还黑，抹大拉的马利亚来到坟墓，看见石头挪开了，就跑去告诉彼得和耶稣所爱的门徒。两人跑到坟墓，看见细麻布还在，裹头巾另在一处卷着，那门徒进去就信了。马利亚站在坟墓外哭，两个天使问她为什么哭，她转身看见一个人，以为是看园的，耶稣叫了一声「马利亚」，她认出了他。当天晚上，耶稣站在关着门的门徒中间，说「愿你们平安」，又差遣他们，吹气说「你们受圣灵」。多马不在场，说非看见钉痕不信。过了八日，耶稣又来，邀请多马探他的手和肋旁，多马说：「我的主！我的神！」约翰在章末写下了这本书的目的：叫人信耶稣是基督，是神的儿子，因信得生命。",
-    "en": "Early on the first day of the week, while it is still dark, Mary Magdalene comes to the tomb, finds the stone removed, and runs to tell Peter and the disciple whom Jesus loved. The two run to the tomb, see the linen wrappings lying there and the head cloth folded separately, and the other disciple goes in, sees and believes. Mary stands weeping outside; two angels ask why, and she turns and sees a man she takes for the gardener until Jesus says, \"Mary,\" and she knows him. That evening Jesus stands among the disciples behind locked doors, says \"Peace be with you,\" sends them as the Father sent him, and breathes on them: \"Receive the Holy Spirit.\" Thomas, absent, declares he will not believe without seeing the nail marks. A week later Jesus comes again and invites Thomas to touch his hands and side, and Thomas says, \"My Lord and my God!\" At the end John states the purpose of the book: that you may believe that Jesus is the Christ, the Son of God, and by believing have life in his name."
+    "zh": "七日的第一日清早，抹大拉的马利亚看见坟墓的石头挪开了，就去告诉彼得和耶稣所爱的门徒；两人跑到坟墓，看见细麻布和裹头巾，那门徒看见就信了（1–10）。马利亚在坟墓外哭，耶稣叫她的名字，她认出他来，耶稣差她去告诉弟兄们（11–18）。当晚门徒因怕犹太领袖把门关了，耶稣站在当中说「愿你们平安」，向他们吹气说「你们受圣灵」（19–23）。多马不在场，说非看见钉痕总不信；八天后耶稣向他显现，多马说「我的主，我的神」，耶稣说没有看见就信的有福了（24–29）。约翰说明写这书是要叫人信耶稣是基督，并因他的名得生命（30–31）。",
+    "en": "Early on the first day of the week Mary Magdalene sees the stone removed and tells Peter and the beloved disciple; the two run to the tomb and see the linen cloths and face cloth, and the beloved disciple sees and believes (1–10). Mary weeps outside the tomb; Jesus calls her name, she recognises him, and he sends her to tell his brothers (11–18). That evening, doors locked for fear of the leaders, Jesus stands among the disciples saying 'Peace be with you', breathes on them and says 'Receive the Holy Spirit' (19–23). Thomas, absent, will not believe without seeing the nail marks; eight days later Jesus appears to him, Thomas says 'My Lord and my God!', and Jesus blesses those who have not seen yet believe (24–29). John explains the book was written that readers may believe Jesus is the Christ and have life in his name (30–31)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「细麻布」和「裹头巾」这些细节有什么意义？",
-        "en": "What is the significance of the linen wrappings and the head cloth?"
+        "zh": "为什么耶稣复活后第一个向抹大拉的马利亚显现？",
+        "en": "Why did the risen Jesus appear first to Mary Magdalene?"
       },
       "answer": {
-        "zh": "约翰写得很细：彼得看见细麻布还放在那里，又看见耶稣的裹头巾「没有和细麻布放在一处，是另在一处卷着」（20:6-7）。拉撒路出坟墓时，是「手脚裹着布，脸上包着手巾」（11:44）；而耶稣的裹尸布留在了坟墓里。这些细节至少说明：这不是盗墓者匆忙之间所做的事，尸体也不是被人搬走，而是一件有序、从容的事。有些解经家认为这些细节也暗示，耶稣的复活不同于拉撒路的复活，他不再需要被裹缠。约翰接着说：那门徒进去，「看见就信了」（20:8），但他们「还不明白圣经」。",
-        "en": "John writes precisely: Peter sees the strips of linen lying there and the cloth that had been around Jesus' head, \"folded up by itself, separate from the linen\" (20:6-7). Lazarus came out with \"his hands and feet wrapped with strips of linen, and a cloth around his face\" (11:44); Jesus' grave clothes are left in the tomb. The details at least show this was not the hurried work of grave robbers, and the body was not carried off but something orderly and unhurried. Some interpreters think they also hint that Jesus' resurrection differs from Lazarus', since he no longer needs to be bound. John adds that the other disciple went in, \"saw and believed\" (20:8), though they did not yet understand the Scripture."
+        "zh": "在当时的犹太社会，女性的证词在法律上常不被看重，如果复活的记载是后来编造的，作者很可能不会让一位女性成为第一个见证人。四福音都记载妇女最先到坟墓，约翰福音更特写耶稣向马利亚显现，叫她的名字，并差她去告诉门徒，因此教会传统称她为「使徒中的使徒」。这也显出耶稣看重那些被社会轻看的人。注意：经文没有说马利亚曾是妓女，那是后来西方传统把她与路加福音 7 章的女人混为一谈的误解。",
+        "en": "In Jewish society then, women's testimony often carried little legal weight; had the resurrection accounts been invented, an author would hardly make a woman the first witness. All four Gospels have women first at the tomb, and John features Jesus appearing to Mary, calling her by name and sending her to the disciples, so church tradition calls her 'the apostle to the apostles'. It also shows Jesus valuing people society overlooked. Note that Scripture never says Mary was a prostitute; that came from later Western tradition confusing her with the woman of Luke 7."
       },
       "relatedVerses": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
+        1,
+        11,
+        16,
+        17,
+        18
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "耶稣为什么对马利亚说「不要摸我」？",
-        "en": "Why does Jesus tell Mary \"Do not hold on to me\"?"
+        "zh": "耶稣对马利亚说「不要摸我」，是什么意思？",
+        "en": "What does Jesus mean by 'Do not touch me'?"
       },
       "answer": {
-        "zh": "和合本译作「不要摸我」，原文的动词更接近「不要抓住我、不要紧紧抓着不放」。马利亚认出耶稣之后，可能是扑上去抱住了他的脚（参马太福音 28:9）。耶稣的意思不是不许碰，而是：不要再用从前那样的方式和我相处，因为「我还没有升上去见我的父」（20:17），一个新的阶段正要开始。他随即给了她一个使命：「你往我弟兄那里去，告诉他们说，我要升上去见我的父，也是你们的父，见我的神，也是你们的神。」这句话很动人：他称门徒为「弟兄」，门徒的父与神，也是他的父与神。",
-        "en": "The Chinese Union Version says \"don't touch me,\" but the Greek verb is closer to \"stop clinging to Me.\" After recognizing Jesus, Mary may have flung herself to hold his feet (compare Matthew 28:9). Jesus is not forbidding contact but saying, do not relate to me as before, \"for I have not yet ascended to the Father\" (20:17); a new stage is beginning. Then he gives her a mission: \"Go to My brothers and tell them, 'I am ascending to My Father and your Father, to My God and your God.'\" It is moving: he calls the disciples \"brothers,\" and their Father and God are his Father and God."
+        "zh": "17 节旧译「不要摸我」，原文是现在时的命令语气，更接近「不要一直拉住我」「别抓着我不放」，许多新译本如此翻译。马利亚可能抱住了耶稣，不愿再失去他。耶稣的意思是：他还没有升到父那里，现在不是留住他的时候，她有一个任务要去完成：告诉弟兄们，「我要升上去见我的父，也是你们的父，见我的神，也是你们的神」。这是耶稣第一次称门徒为「弟兄」，显出复活带来的新关系。八天后他反而邀请多马来摸他。",
+        "en": "Verse 17, often 'Do not touch me', uses a present imperative closer to 'stop clinging to me' or 'do not hold on to me', as many newer translations render it. Mary had perhaps embraced Jesus, unwilling to lose him again. Jesus means he has not yet ascended to the Father, and this is not the time to hold him; she has a task: tell his brothers, 'I am ascending to my Father and your Father, to my God and your God.' It is the first time Jesus calls the disciples 'brothers', showing the new relationship the resurrection brings. Eight days later he invites Thomas to touch him."
       },
       "relatedVerses": [
-        11,
-        14,
-        15,
         16,
         17,
-        18
+        27
       ],
       "tag": {
         "zh": "原文词义",
@@ -70,12 +65,12 @@
     {
       "id": "q3",
       "question": {
-        "zh": "「你们赦免谁的罪，谁的罪就赦免了」是给门徒赦罪的权柄吗？",
-        "en": "\"If you forgive anyone his sins, they are forgiven\": does this give the disciples authority to forgive sins?"
+        "zh": "「你们赦免谁的罪，谁的罪就赦免了」是给了门徒赦罪的权柄吗？",
+        "en": "Does 'if you forgive anyone's sins, they are forgiven' give disciples power to forgive sins?"
       },
       "answer": {
-        "zh": "耶稣向门徒吹了一口气，说「你们受圣灵」，接着说了这句话（20:22-23）。吹气让人想起创世记 2:7，神把生命的气吹进人的鼻孔，也可以理解为新创造的开始。对「赦罪」的含义，教会有不同的理解：天主教传统视其为司铎在告解圣事中赦罪的依据；许多新教教会则认为，这是门徒借着宣讲福音，向人宣告罪得赦免的权柄，因为真正赦罪的是神。无论怎样理解，经文的前提都是：先有圣灵，先有被差遣，门徒是代表基督，而不是自己拥有赦罪的权柄。",
-        "en": "Jesus breathes on the disciples, says \"Receive the Holy Spirit,\" and then speaks these words (20:22-23). The breath recalls Genesis 2:7, God breathing life into the first man, and can be read as the start of a new creation. Churches understand \"forgiving sins\" differently: the Catholic tradition sees here a basis for a priest's absolution in confession; many Protestant churches read it as authority to proclaim forgiveness through preaching the gospel, since it is God who forgives. In any case the premise is the Spirit and the sending: the disciples act as Christ's representatives, not with some power of their own."
+        "zh": "23 节在教会传统中有不同的理解。天主教和东正教把它视为告解圣事的根据，认为神借着按立的神职人员施行赦罪；新教多认为这是交给整个教会的使命：借着传扬福音，宣告信耶稣的人罪得赦免，不信的人罪仍存留。上下文中，耶稣先差遣门徒，又赐下圣灵，然后说这话，所以重点是这个权柄出于圣灵，与差遣传福音的使命连在一起，而不是个人随意的权力。",
+        "en": "Verse 23 is understood differently across traditions. Catholic and Orthodox churches see it as the basis of the sacrament of confession, God forgiving sins through ordained ministers; Protestants more often see it as a mission given to the whole church: by proclaiming the gospel, declaring forgiveness to those who believe in Jesus and that sins remain for those who do not. In context Jesus first sends the disciples, then gives the Spirit, then says this, so the authority comes from the Spirit and is tied to the mission of proclaiming the gospel, not a personal, arbitrary power."
       },
       "relatedVerses": [
         21,
@@ -83,50 +78,50 @@
         23
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "多马为什么被称为「多疑的多马」？这样公平吗？",
-        "en": "Why is Thomas called \"Doubting Thomas,\" and is that fair?"
+        "zh": "多马的怀疑说明了什么？",
+        "en": "What does Thomas's doubt show?"
       },
       "answer": {
-        "zh": "多马当时不在场，别的门徒告诉他「我们已经看见主了」，他说：「我非看见他手上的钉痕……我总不信」（20:25）。他要的，其实正是其他门徒已经得到的：亲眼看见复活的主。耶稣没有责备他，一周后又来了，对他说：「伸过你的指头来，摸我的手……不要疑惑，总要信！」（20:27）。多马的回应是整卷约翰福音最高的告白：「我的主！我的神！」（20:28），他并没有记载自己真的去摸。耶稣接着说：「你因看见了我才信；那没有看见就信的有福了」（20:29），这是对我们这些没有亲眼见过的人的祝福。",
-        "en": "Thomas was absent, and when the others told him, \"We have seen the Lord,\" he said, \"Unless I see the nail marks in His hands... I will not believe\" (20:25). What he asks is what the others had already been given: to see the risen Lord. Jesus does not rebuke him; he comes a week later and says, \"Put your finger here... Stop doubting and believe\" (20:27). Thomas' reply is the highest confession in John's Gospel: \"My Lord and my God!\" (20:28); the text does not record that he actually touched. Jesus then says, \"Because you have seen Me, you have believed; blessed are those who have not seen and yet have believed\" (20:29), a blessing on those of us who have not seen."
+        "zh": "多马常被称为「多疑的多马」，但他只是要求看见其他门徒已经看见的。他也曾说「我们也去和他同死吧」（11:16），并诚实地问「我们不知道你往哪里去」（14:5）。耶稣没有责备他，而是满足他的要求：「伸过你的指头来，摸我的手」。多马随即说出约翰福音中最完整的宣认：「我的主！我的神！」这与 1:1「道就是神」首尾呼应。怀疑不一定是信心的敌人，诚实的疑问可以带人更深地认识耶稣。",
+        "en": "Thomas is often called 'Doubting Thomas', yet he only asked to see what the others had seen. He also said 'let us go, that we may die with him' (11:16) and honestly asked 'we don't know where you are going' (14:5). Jesus did not rebuke him but met his request: 'Put your finger here; see my hands.' Thomas then made John's fullest confession: 'My Lord and my God!', framing the Gospel with 1:1, 'the Word was God'. Doubt is not necessarily faith's enemy; honest questions can lead to deeper knowledge of Jesus."
       },
       "relatedVerses": [
         24,
         25,
         26,
         27,
-        28,
-        29
+        28
       ],
       "tag": {
-        "zh": "常见误解",
-        "en": "Common Misreadings"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "约翰为什么说他「没有记在这书上」？这卷书是为什么写的？",
-        "en": "Why does John say many signs were \"not recorded in this book,\" and what is the book for?"
+        "zh": "「那没有看见就信的有福了」是要人盲目相信吗？",
+        "en": "Does 'blessed are those who have not seen' call for blind faith?"
       },
       "answer": {
-        "zh": "第 30-31 节是整卷书的目的声明：耶稣行了许多神迹，没有都记下来，但「记这些事要叫你们信耶稣是基督，是神的儿子，并且叫你们信了他，就可以因他的名得生命」。约翰是有选择地写的，每一个神迹和每一段话，都是为了让读者看见耶稣是谁。「基督」意为受膏者、弥赛亚，「神的儿子」则指向他与父神的独特关系。目的不仅是提供信息，而是要读者信，并因信得生命。所以读约翰福音，不应该只是读历史，而是回应一个邀请。",
-        "en": "Verses 30-31 are the book's purpose statement: Jesus did many other signs not written down, but \"these are written that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name.\" John writes selectively, and each sign and discourse is chosen so the reader sees who Jesus is. \"Christ\" means anointed one, Messiah, and \"Son of God\" points to his unique relation to the Father. The aim is not only information but that readers believe and receive life. So reading John should be not only reading history but answering an invitation."
+        "zh": "耶稣这句话是对所有后来的信徒说的，他们不能像多马一样亲眼看见复活的耶稣。但这不是要人不加思考地相信，紧接着约翰说「记这些事要叫你们信」（31 节）：后来的人是借着亲眼见证者的记录而信。约翰福音一直强调见证，施洗约翰、神迹、圣经、门徒都在作见证。所以信心不是盲目的，而是建立在可信的见证之上，同时也承认，我们无法像当时的门徒那样亲眼看见。",
+        "en": "Jesus speaks to all later believers who cannot, like Thomas, see the risen Jesus. But it is not a call to believe without thinking; John immediately says 'these are written so that you may believe' (v. 31): later generations believe through the eyewitnesses' record. John's Gospel constantly stresses testimony: John the Baptist, the signs, Scripture and the disciples all testify. So faith is not blind but rests on trustworthy testimony, while acknowledging we cannot see as the first disciples did."
       },
       "relatedVerses": [
+        29,
         30,
         31
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -141,8 +136,44 @@
         "en": "Mary"
       },
       "note": {
-        "zh": "耶稣没有长篇解释，只叫了她的名字。她就转过来，说：「拉波尼！」好牧人按着名叫自己的羊（10:3），这一幕是它的实现。",
-        "en": "Jesus does not explain at length; he says her name. She turns and says, \"Rabboni!\" The good shepherd calls his sheep by name (10:3), and this scene is its fulfillment."
+        "zh": "复活的主叫她的名字。",
+        "en": "The risen Lord calls her by name."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "愿你们平安",
+        "en": "Peace Be with You"
+      },
+      "note": {
+        "zh": "复活的主进入害怕的门徒中间。",
+        "en": "The risen Lord enters among fearful disciples."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        28
+      ],
+      "title": {
+        "zh": "我的主！我的神！",
+        "en": "My Lord and My God"
+      },
+      "note": {
+        "zh": "约翰福音最完整的宣认。",
+        "en": "John's fullest confession."
       },
       "badge": {
         "zh": "关键转折",
@@ -150,35 +181,17 @@
       }
     },
     {
-      "id": "h2",
+      "id": "h4",
       "verses": [
-        28
+        31
       ],
       "title": {
-        "zh": "我的主！我的神！",
-        "en": "My Lord and my God!"
+        "zh": "因他的名得生命",
+        "en": "Life in His Name"
       },
       "note": {
-        "zh": "整卷约翰福音以「太初有道，道与神同在，道就是神」开始，到这里，一位门徒终于直接称耶稣为「我的神」。这是全书的高潮。",
-        "en": "John's Gospel opens with \"the Word was God,\" and here at last a disciple calls Jesus \"my God\" directly. It is the climax of the book."
-      },
-      "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
-      }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        29
-      ],
-      "title": {
-        "zh": "没有看见就信的有福了",
-        "en": "Blessed are those who have not seen"
-      },
-      "note": {
-        "zh": "这是耶稣给后来所有读者的祝福。我们没有亲眼见过空坟墓，却可以因见证者的话相信，并同样得到应许。",
-        "en": "Jesus' blessing on every later reader. We have not seen the empty tomb with our own eyes, yet we can believe through the witnesses' words and receive the same promise."
+        "zh": "本书写作的目的。",
+        "en": "The purpose of this book."
       },
       "badge": {
         "zh": "核心教导",
@@ -191,45 +204,45 @@
       "verse": 1,
       "word": "七日的第一日",
       "note": {
-        "zh": "即星期日。约翰福音三次提到这一天（20:1、19）。基督徒从此把星期日作为主日。",
-        "en": "Sunday. John mentions this day more than once (20:1, 19). Christians came to keep Sunday as the Lord's Day."
+        "zh": "即星期日，后来成为基督徒聚会的日子。",
+        "en": "Sunday, later the day Christians gathered."
+      }
+    },
+    {
+      "verse": 7,
+      "word": "另在一处卷着",
+      "note": {
+        "zh": "说明不像是盗墓。",
+        "en": "Suggesting it was no grave robbery."
       }
     },
     {
       "verse": 16,
       "word": "拉波尼",
       "note": {
-        "zh": "亚兰语，意思是「我的夫子」，比「拉比」更亲切。马利亚用母语称呼他，是一个充满情感的回应。",
-        "en": "Aramaic for \"my teacher,\" warmer than \"rabbi.\" Mary answers in her mother tongue, a deeply emotional response."
-      }
-    },
-    {
-      "verse": 19,
-      "word": "门都关了",
-      "note": {
-        "zh": "门徒因怕犹太人把门关上。复活的耶稣仍然来到他们中间，说「愿你们平安」。",
-        "en": "The disciples had shut the doors for fear of the Jews. The risen Jesus still comes among them and says, \"Peace be with you.\""
+        "zh": "亚兰文「我的夫子」，比「拉比」更亲切。",
+        "en": "Aramaic 'my teacher', warmer than 'Rabbi'."
       }
     },
     {
       "verse": 22,
       "word": "吹一口气",
       "note": {
-        "zh": "原文与创世记 2:7（神把生气吹进亚当的鼻孔）所用的字词相近，表示新的生命与新的创造。",
-        "en": "The Greek is close to the wording of Genesis 2:7, God breathing life into Adam: new life and new creation."
+        "zh": "呼应创 2:7 神将生气吹进人的鼻孔。",
+        "en": "Echoing Genesis 2:7, God breathing life into man."
       }
     },
     {
       "verse": 24,
       "word": "低土马",
       "note": {
-        "zh": "「多马」的希腊语称呼，意思是「双生子」。他在 11:16 和 14:5 都有发言，他这一章的告白是他最重要的话。",
-        "en": "The Greek name for Thomas, meaning \"twin.\" He spoke in 11:16 and 14:5; his confession here is his most important word."
+        "zh": "希腊文「双生子」。",
+        "en": "Greek for 'twin'."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "如果你的信心里有疑问，多马的故事是个安慰：耶稣没有嫌弃他的疑问，而是又来了，回应了他的需要。也许这个星期，你可以把一个你一直不敢承认的疑问，带到耶稣面前，用多马那样诚实的话说出来。",
-    "en": "If your faith carries questions, Thomas' story is a comfort: Jesus does not despise his doubt but comes again and meets his need. This week you might bring a question you have never dared admit to Jesus, and say it as honestly as Thomas did."
+    "zh": "耶稣叫着马利亚的名字，进入关着门的房间，也满足多马诚实的疑问。今天如果你心里有害怕或疑问，可以诚实地带到他面前；也可以读约翰为我们写下的见证，听复活的主对你说「愿你平安」。",
+    "en": "Jesus called Mary by name, entered a locked room and met Thomas's honest doubts. If you have fears or questions today, bring them honestly to him; and read the testimony John wrote for us, hearing the risen Lord say to you, 'Peace be with you.'"
   }
 }

@@ -2,40 +2,38 @@
   "bookId": "john",
   "chapter": 18,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "约翰福音 第 18 章：被捕、审问与「我的国不属这世界」",
-    "en": "John 18: Arrest, Interrogation and \"My Kingdom Is Not of This World\""
+    "zh": "约翰福音 第 18 章：被捕、受审与彼得不认主",
+    "en": "John 18: Arrest, Trial and Peter's Denial"
   },
   "subtitle": {
-    "zh": "我的国不属这世界",
-    "en": "My kingdom is not of this world"
+    "zh": "我为此而生，也为此来到世间，特为给真理作见证",
+    "en": "For this reason I was born and have come into the world, to testify to the truth"
   },
-  "readingTime": "10 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "祷告完了，耶稣带门徒过了汲沦溪，进了一个园子。犹大领着一队兵和差役来，耶稣出来问他们找谁，说「我就是」，他们就退后倒在地上。他请求让门徒走，彼得拔刀砍了大祭司仆人马勒古的耳朵，耶稣制止他：「我父所给我的那杯，我岂可不喝呢？」耶稣先被带到亚那面前，彼得在院子里三次否认认识他，鸡就叫了。天亮后，耶稣被解到罗马总督彼拉多的衙门，犹太人不进去，以免染污秽。彼拉多问他：「你是犹太人的王吗？」耶稣回答：「我的国不属这世界」，并说他来是为真理作见证。彼拉多说：「真理是什么呢？」他查不出耶稣有什么罪，但群众喊着要释放巴拉巴。",
-    "en": "After praying, Jesus crosses the Kidron Valley with his disciples to a garden. Judas arrives with a detachment of soldiers and officials; Jesus steps forward, asks whom they seek, and says \"I am he,\" and they draw back and fall to the ground. He asks that his disciples be allowed to go. Peter draws a sword and cuts off the ear of the high priest's servant Malchus, and Jesus restrains him: \"Shall I not drink the cup the Father has given Me?\" Jesus is taken first to Annas, and in the courtyard Peter denies him three times, and the rooster crows. At dawn he is taken to the Roman governor Pilate's headquarters, which the Jews will not enter lest they be defiled. Pilate asks, \"Are You the king of the Jews?\" Jesus answers, \"My kingdom is not of this world,\" and says he came to testify to the truth. Pilate asks, \"What is truth?\" and finds no basis for a charge, but the crowd demands Barabbas."
+    "zh": "耶稣和门徒过了汲沦溪进入园子，犹大领着兵丁和差役来拿他；耶稣说「我就是」，他们就退后倒在地上；彼得拔刀削掉大祭司仆人的耳朵，耶稣叫他收刀入鞘（1–11）。耶稣被带到亚那面前，彼得在院子里第一次不认主（12–18）。亚那盘问耶稣，彼得又两次不认，鸡就叫了（19–27）。众人把耶稣解到彼拉多的衙门，彼拉多问他是不是犹太人的王，耶稣说他的国不属这世界，他来是为真理作见证；彼拉多说「真理是什么呢」，又说查不出他有什么罪，众人却要释放强盗巴拉巴（28–40）。",
+    "en": "Jesus and his disciples cross the Kidron to a garden; Judas comes with soldiers and officers to arrest him; Jesus says 'I am he' and they draw back and fall to the ground; Peter cuts off the high priest's servant's ear, and Jesus tells him to put away his sword (1–11). Jesus is taken to Annas, and in the courtyard Peter denies him the first time (12–18). Annas questions Jesus; Peter denies him twice more, and the rooster crows (19–27). Jesus is led to Pilate's headquarters; Pilate asks whether he is king of the Jews; Jesus says his kingdom is not of this world and he came to testify to the truth; Pilate asks 'What is truth?', finds no charge against him, but the crowd demands the robber Barabbas instead (28–40)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣说「我就是」，为什么他们会退后倒在地上？",
-        "en": "Why did the soldiers draw back and fall to the ground when Jesus said \"I am\"?"
+        "zh": "耶稣说「我就是」，为什么那些人都退后倒在地上？",
+        "en": "Why did the arresting party fall back when Jesus said 'I am he'?"
       },
       "answer": {
-        "zh": "这一章里的耶稣是主动的。他「知道将要临到自己的一切事」（18:4），所以没有躲藏，而是向前走，问他们找谁。当他们回答「拿撒勒人耶稣」，他说：「我就是！」原文是 egō eimi，与前面约翰福音中那些「我是」的宣告用词一样（8:58）。他们退后倒在地上，这是约翰福音独有的细节，似乎暗示他的话带着一种特别的分量。接着他再问一次，并提出一个要求：「你们若找我，就让这些人去吧」（18:8），保护了门徒，也应验他在祷告中所说的话：「你所赐给我的人，我没有失落一个」（18:9）。",
-        "en": "Jesus is the active one in this chapter. He \"knew all that was going to happen to Him\" (18:4), so he does not hide but steps forward and asks whom they seek. When they say \"Jesus of Nazareth,\" he says, \"I am He!\" The Greek is egō eimi, the same phrase as in John's earlier \"I am\" declarations (8:58). They draw back and fall to the ground, a detail unique to John, suggesting his words carried special weight. He asks again and makes a request: \"If you are looking for Me, let these men go\" (18:8), protecting the disciples and fulfilling what he said in prayer: \"I have not lost one of those You gave Me\" (18:9)."
+        "zh": "「我就是」原文 egō eimi，字面是「我是」，在约翰福音中多次出现，呼应神在出埃及记 3:14 向摩西启示的名「我是自有永有的」。来捉拿耶稣的人听见这话就退后倒地，约翰借此显明：耶稣不是被迫就擒，而是主动交出自己。他随即说「你们若找我，就让这些人去吧」，保护了门徒。整个被捕的场面中，掌握主动的是耶稣，而不是带着灯笼、火把、兵器来的人。",
+        "en": "'I am he', Greek egō eimi, literally 'I am', recurs throughout John and echoes the name God revealed to Moses in Exodus 3:14, 'I AM WHO I AM'. Hearing it, the arresting party drew back and fell, and John shows that Jesus was not captured against his will but handed himself over. He then said 'if you are looking for me, let these men go', protecting his disciples. Throughout the arrest the one in control is Jesus, not the men with lanterns, torches and weapons."
       },
       "relatedVerses": [
-        3,
         4,
         5,
         6,
-        7,
         8,
         9
       ],
@@ -47,16 +45,17 @@
     {
       "id": "q2",
       "question": {
-        "zh": "彼得为什么拔刀？耶稣说的「那杯」是什么？",
-        "en": "Why did Peter draw his sword, and what is \"the cup\" Jesus mentions?"
+        "zh": "彼得拔刀护主，耶稣为什么叫他收刀？",
+        "en": "Why did Jesus tell Peter to put away his sword?"
       },
       "answer": {
-        "zh": "彼得的反应是一个忠诚又冲动的人会有的反应：他拔出刀，砍了大祭司的仆人马勒古的右耳（18:10）。约翰是福音书中唯一说出仆人名字、也说出是彼得所为的人。耶稣的回答是：「收刀入鞘吧，我父所给我的那杯，我岂可不喝呢？」（18:11）「杯」在旧约里常常是神忿怒与审判的象征（以赛亚书 51:17），在客西马尼，这个杯是耶稣祷告的主题（路加福音 22:42）。他的话说明，被捕不是一场意外，而是他自己愿意承受的使命。路加福音 22:51 记载他还医治了那人的耳朵。",
-        "en": "Peter reacts as a loyal and impulsive man would: he draws his sword and strikes off the right ear of the high priest's servant Malchus (18:10). John alone names both the servant and the one who struck. Jesus replies, \"Put your sword away! Shall I not drink the cup the Father has given Me?\" (18:11). In the Old Testament the cup often symbolizes God's wrath and judgment (Isaiah 51:17), and in Gethsemane it was the subject of Jesus' prayer (Luke 22:42). His words show his arrest is no accident but a mission he willingly undertakes. Luke 22:51 records that he also healed the man's ear."
+        "zh": "彼得出于忠心和勇气拔刀，削掉了大祭司仆人马勒古的右耳。耶稣却说「收刀入鞘吧，我父所给我的那杯，我岂可不喝呢」。「那杯」在旧约中常象征神的审判，耶稣要甘心承受即将来临的苦难，而不是靠武力逃避。他在彼拉多面前也说「我的国若属这世界，我的臣仆必要争战」（36 节）。这段经文常被用来说明，耶稣的国不是靠刀剑建立的，信徒不应以暴力推进信仰。",
+        "en": "Out of loyalty and courage Peter drew his sword and cut off the right ear of Malchus, the high priest's servant. But Jesus said 'Put your sword away! Shall I not drink the cup the Father has given me?' In the Old Testament 'the cup' often symbolises God's judgment; Jesus would willingly bear the coming suffering, not escape it by force. Before Pilate he also says 'if my kingdom were of this world, my servants would fight' (v. 36). The passage is often cited to show that Jesus' kingdom is not built by the sword, and believers should not advance faith by violence."
       },
       "relatedVerses": [
         10,
-        11
+        11,
+        36
       ],
       "tag": {
         "zh": "经文理解",
@@ -66,21 +65,39 @@
     {
       "id": "q3",
       "question": {
-        "zh": "约翰为什么把彼得的否认和耶稣受审交替着写？",
-        "en": "Why does John alternate Peter's denials with Jesus' interrogation?"
+        "zh": "约翰福音说「犹太人」要杀耶稣，是说犹太民族要为耶稣的死负责吗？",
+        "en": "When John says 'the Jews' sought Jesus' death, is the Jewish people responsible?"
       },
       "answer": {
-        "zh": "约翰的写法像是一幅对照的图：先写彼得在院子里被问「你不也是这人的门徒吗？」，他说「我不是」（18:17）；然后镜头转到屋里，耶稣回答大祭司的盘问，勇敢地说：「我从来是明明地对世人说话」（18:20）；接着彼得又在火旁两次否认（18:25-27）。两个人被问到同一类问题，一个为了自保而否认，一个为了真理而承担后果。「我是」的主题也在这里延续：耶稣在园子里说「我就是」，彼得却三次说「我不是」。这个对比让彼得的失败更加刺眼，也使他后来的恢复（21 章）更加动人。",
-        "en": "John writes it like a diptych. First Peter in the courtyard is asked, \"You are not also one of this man's disciples, are you?\" and says, \"I am not\" (18:17). Then the camera moves inside, where Jesus answers the high priest's questions boldly: \"I have spoken openly to the world\" (18:20). Then Peter denies him twice more at the fire (18:25-27). Two men are asked the same kind of question; one denies to save himself, the other bears the cost for truth. The \"I am\" theme continues: Jesus says \"I am He\" in the garden while Peter says \"I am not\" three times. The contrast makes Peter's failure starker and his later restoration (chapter 21) more moving."
+        "zh": "约翰福音中的「犹太人」常常特指耶路撒冷的宗教领袖和他们的差役，而不是整个民族；耶稣自己、他的门徒和早期信徒都是犹太人。18 章中把耶稣交给彼拉多的，是大祭司和公会的领袖，最后下令钉十字架的是罗马巡抚。历史上，这些经文曾被错误地用来指控犹太人是「杀害基督的民族」，导致长期的歧视和迫害，这是对经文严重的误用。基督教神学也认为，耶稣是为全人类的罪而死，每个人都在十字架面前有份。",
+        "en": "'The Jews' in John often means the religious leaders of Jerusalem and their officers, not the whole people; Jesus himself, his disciples and the first believers were Jews. In chapter 18 it is the high priest and council leaders who hand Jesus to Pilate, and a Roman governor who orders the crucifixion. In history these texts were wrongly used to brand Jews a 'Christ-killing people', fuelling long discrimination and persecution, a grave misuse of Scripture. Christian theology also holds that Jesus died for the sins of all humanity; everyone has a part at the cross."
       },
       "relatedVerses": [
-        15,
-        16,
+        3,
+        12,
+        28,
+        31,
+        35
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "为什么约翰把彼得不认主和耶稣受审交错着写？",
+        "en": "Why does John interweave Peter's denials with Jesus' trial?"
+      },
+      "answer": {
+        "zh": "约翰的叙事在院子和屋内之间来回切换：外面彼得三次说「我不是」，里面耶稣在大祭司面前坦然说「我从来是明明地对世人说话」。耶稣面对权势毫不退缩，彼得面对一个使女的问题就否认了。耶稣刚在园中说了两次「我就是」，彼得却说了三次「我不是」，这对比非常鲜明。但约翰福音没有在这里结束彼得的故事，21 章耶稣三次问他「你爱我吗」，让他重新得着呼召。失败不是最后的话。",
+        "en": "John cuts back and forth between courtyard and room: outside Peter says three times 'I am not'; inside Jesus tells the high priest openly, 'I have spoken openly to the world'. Jesus does not flinch before power; Peter denies him when questioned by a servant girl. Jesus has just said 'I am' twice in the garden, while Peter says 'I am not' three times, a sharp contrast. But John does not end Peter's story here; in chapter 21 Jesus asks him three times 'do you love me?', restoring his calling. Failure is not the last word."
+      },
+      "relatedVerses": [
         17,
-        19,
         20,
         25,
-        26,
         27
       ],
       "tag": {
@@ -89,49 +106,24 @@
       }
     },
     {
-      "id": "q4",
+      "id": "q5",
       "question": {
-        "zh": "「我的国不属这世界」，是不是说信仰与政治无关？",
-        "en": "\"My kingdom is not of this world\": does that mean faith has nothing to do with politics?"
+        "zh": "「我的国不属这世界」是说信仰与社会无关吗？",
+        "en": "Does 'my kingdom is not of this world' mean faith has nothing to do with society?"
       },
       "answer": {
-        "zh": "彼拉多关心的是，耶稣是否是一个威胁罗马的叛乱者。耶稣的回答是：「我的国不属这世界；我的国若属这世界，我的臣仆必要争战」（18:36）。这里的「不属」，说的是国度的来源与方式：他的国不是靠武力、权谋建立的，也不是这个世界的权力体系所赋予的。这并不意味着他的国与现实世界无关，或信徒不应该关心公义与社会。相反，耶稣的国要在这个世界中显现，借着真理、牺牲与爱的方式。基督徒对教会与国家的关系有许多不同的主张，但这节经文明确否定了用暴力去推进神的国。",
-        "en": "Pilate wants to know whether Jesus is a rebel threatening Rome. Jesus answers, \"My kingdom is not of this world. If it were, My servants would fight\" (18:36). \"Not of\" speaks about the kingdom's source and means: it is not founded by force or intrigue and is not conferred by this world's power structures. It does not mean his kingdom has nothing to do with the real world or that believers should not care about justice and society. Rather, it comes into this world through truth, sacrifice and love. Christians hold a range of views on church and state, but this verse clearly rejects advancing God's kingdom by violence."
+        "zh": "耶稣说他的国「不属这世界」，原文是「不是从这世界来的」，指的是他王权的来源和性质，而不是说他的国与这个世界毫无关系。他的国不靠武力建立，不像罗马帝国那样以刀剑统治，而是「给真理作见证」。所以这节经文不支持信徒对社会的不公义漠不关心，而是说明基督徒参与世界的方式，不是夺取权力或使用暴力，而是以真理和爱作见证。彼拉多问「真理是什么呢」，真理就站在他面前。",
+        "en": "Jesus says his kingdom is 'not of this world', literally 'not from this world', describing the source and nature of his kingship, not that his kingdom has nothing to do with the world. It is not established by force or ruled by the sword like Rome, but comes 'to testify to the truth'. So the verse does not license indifference to injustice; it shows how Christians engage the world: not by seizing power or using violence, but by bearing witness in truth and love. Pilate asks 'What is truth?' while the Truth stands before him."
       },
       "relatedVerses": [
         33,
-        34,
-        35,
         36,
-        37
-      ],
-      "tag": {
-        "zh": "常见误解",
-        "en": "Common Misreadings"
-      }
-    },
-    {
-      "id": "q5",
-      "question": {
-        "zh": "犹太人说「我们没有杀人的权柄」，这是真的吗？彼拉多问的「真理是什么呢」是什么意思？",
-        "en": "The Jews say \"we have no right to execute anyone.\" Is that true, and what does Pilate mean by \"What is truth?\""
-      },
-      "answer": {
-        "zh": "在罗马统治下，死刑一般由罗马总督掌握，犹太公会虽有一定的司法权，但处死的权力常受限制（18:31）。学者对这个限制到底有多严格有不同的讨论，但约翰的重点很清楚：这要应验耶稣所说自己将怎样死的话（18:32），也就是被「举起来」（12:32-33），钉十字架是罗马的刑罚。至于「真理是什么呢」，耶稣刚说他来为真理作见证，凡属真理的人就听他的话（18:37）。彼拉多的反问，可能是怀疑，可能是不耐烦，也可能是一个职业官员的无奈。约翰没有记录耶稣的回答，因为答案就站在他面前（14:6）。",
-        "en": "Under Roman rule capital punishment was generally in the governor's hands, and although the Sanhedrin had some judicial powers its right to execute was often restricted (18:31). Scholars discuss how strict the restriction was, but John's point is clear: it fulfills what Jesus said about how he would die (18:32), being \"lifted up\" (12:32-33), and crucifixion was a Roman penalty. As for \"What is truth?\", Jesus has just said he came to testify to the truth and everyone on the side of truth listens to him (18:37). Pilate's question may be skepticism, impatience or a weary official's resignation. John records no answer, because the answer is standing before him (14:6)."
-      },
-      "relatedVerses": [
-        28,
-        29,
-        30,
-        31,
-        32,
         37,
         38
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -139,16 +131,33 @@
     {
       "id": "h1",
       "verses": [
-        4,
-        5
+        6
       ],
       "title": {
-        "zh": "耶稣出来问：你们找谁？",
-        "en": "Jesus came forward: Who is it you want?"
+        "zh": "他们就退后倒在地上",
+        "en": "They Drew Back and Fell"
       },
       "note": {
-        "zh": "在约翰笔下，耶稣不是被动被捕的，而是自己走向十字架。他的受难，是他自己的选择。",
-        "en": "In John, Jesus is not passively seized but walks toward the cross himself. His suffering is his own choice."
+        "zh": "耶稣主动交出自己。",
+        "en": "Jesus hands himself over."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "收刀入鞘吧",
+        "en": "Put Your Sword Away"
+      },
+      "note": {
+        "zh": "耶稣的国不靠刀剑建立。",
+        "en": "Jesus' kingdom is not built by the sword."
       },
       "badge": {
         "zh": "核心教导",
@@ -156,39 +165,39 @@
       }
     },
     {
-      "id": "h2",
+      "id": "h3",
       "verses": [
-        36
+        27
       ],
       "title": {
-        "zh": "我的国不属这世界",
-        "en": "My kingdom is not of this world"
+        "zh": "立时鸡就叫了",
+        "en": "Immediately a Rooster Crowed"
       },
       "note": {
-        "zh": "这是耶稣在审判者面前对自己王权的说明。他是王，但他的国度不靠刀剑，也不靠世界的力量。",
-        "en": "Jesus' account of his kingship before his judge. He is a king, but his kingdom is not by the sword or the power of the world."
+        "zh": "彼得三次不认主。",
+        "en": "Peter denies him three times."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
         37
       ],
       "title": {
-        "zh": "为真理作见证",
-        "en": "To testify to the truth"
+        "zh": "特为给真理作见证",
+        "en": "To Testify to the Truth"
       },
       "note": {
-        "zh": "耶稣说他来到世间的目的之一，是为真理作见证。面对一个会判他死刑的人，他仍然只关心真理。",
-        "en": "Jesus says one purpose of his coming into the world is to testify to the truth. Facing a man who could sentence him to death, he still concerns himself only with the truth."
+        "zh": "耶稣是为真理而来的王。",
+        "en": "Jesus is a king who came for the truth."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     }
   ],
@@ -197,45 +206,45 @@
       "verse": 1,
       "word": "汲沦溪",
       "note": {
-        "zh": "耶路撒冷东面的山谷，隔开圣殿山和橄榄山。大卫逃避押沙龙时也曾过此溪（撒母耳记下 15:23）。",
-        "en": "The valley east of Jerusalem between the temple mount and the Mount of Olives. David also crossed it when fleeing Absalom (2 Samuel 15:23)."
+        "zh": "耶路撒冷与橄榄山之间的溪谷，冬天才有水。",
+        "en": "The valley between Jerusalem and the Mount of Olives, flowing only in winter."
       }
     },
     {
-      "verse": 12,
-      "word": "千夫长",
+      "verse": 10,
+      "word": "马勒古",
       "note": {
-        "zh": "指罗马军队里的军官，管辖大约一千人。他的出现说明这次逮捕有罗马兵团的参与。",
-        "en": "A Roman military tribune commanding about a thousand men. His presence shows Roman troops were involved in the arrest."
+        "zh": "只有约翰记下这仆人的名字。",
+        "en": "Only John records the servant's name."
       }
     },
     {
       "verse": 13,
       "word": "亚那",
       "note": {
-        "zh": "曾任大祭司，仍有很大影响力，是现任大祭司该亚法的岳父。耶稣先被带到他面前。",
-        "en": "A former high priest who still held great influence, father-in-law of the current high priest Caiaphas. Jesus is brought to him first."
+        "zh": "主后 6–15 年任大祭司，卸任后仍有影响力。",
+        "en": "High priest AD 6–15, still influential afterward."
       }
     },
     {
       "verse": 28,
       "word": "衙门",
       "note": {
-        "zh": "指罗马总督的官邸。犹太人不进外邦人的住处，怕染了礼仪上的污秽，不能吃逾越节的筵席。",
-        "en": "The Roman governor's residence. Jews would not enter a Gentile's dwelling for fear of ritual defilement that would bar them from the Passover meal."
+        "zh": "原文 praitōrion，罗马巡抚的官邸。",
+        "en": "Greek praitōrion, the Roman governor's residence."
       }
     },
     {
-      "verse": 40,
-      "word": "巴拉巴",
+      "verse": 31,
+      "word": "没有杀人的权柄",
       "note": {
-        "zh": "原文称他为「强盗」，路加福音 23:19 说他因作乱杀人入狱。他的名字有「父亲的儿子」的意思。",
-        "en": "John calls him a \"robber\"; Luke 23:19 says he was jailed for insurrection and murder. His name means \"son of the father.\""
+        "zh": "罗马统治下，死刑须由巡抚判决。",
+        "en": "Under Rome, capital sentences required the governor."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "彼得与耶稣，在同一个晚上被问了类似的问题。我们也常常被问：你是他的门徒吗？也许今天我们不会面对生死，但会有一个小小的时刻：同事议论信仰、朋友开玩笑，我们是说「我是」，还是沉默。愿我们在那一刻，想起耶稣曾经说过的「我就是」。",
-    "en": "Peter and Jesus were asked similar questions on the same night. We too are asked, are you his disciple? We may not face life and death, but there are small moments: colleagues discussing faith, friends joking, and we either say \"I am\" or stay silent. May we remember, in that moment, the \"I am He\" Jesus spoke."
+    "zh": "彼得在火堆旁三次说「我不是」，耶稣却在权势面前坦然为真理作见证。今天可以诚实地想一想，在什么场合你也曾不敢承认自己跟从耶稣；同时记得彼得的故事没有在这里结束，耶稣仍然愿意恢复跌倒的人。",
+    "en": "By the fire Peter said three times 'I am not', while Jesus testified openly to the truth before power. Today reflect honestly on when you too have been afraid to admit you follow Jesus; and remember that Peter's story did not end here: Jesus still restores those who fall."
   }
 }

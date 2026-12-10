@@ -2,37 +2,36 @@
   "bookId": "john",
   "chapter": 19,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "约翰福音 第 19 章：十字架与「成了」",
-    "en": "John 19: The Cross and \"It Is Finished\""
+    "zh": "约翰福音 第 19 章：钉十字架与安葬",
+    "en": "John 19: The Crucifixion and Burial"
   },
   "subtitle": {
-    "zh": "成了！便低下头，将灵魂交付神了",
-    "en": "It is finished. And bowing His head, He yielded up His spirit"
+    "zh": "耶稣尝了那醋，就说：成了！便低下头，将灵魂交付神了",
+    "en": "When Jesus had received the sour wine, He said, It is finished. And bowing His head, He yielded up His spirit"
   },
-  "readingTime": "10 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "彼拉多鞭打了耶稣，兵丁给他戴上荆棘冠冕、穿上紫袍，嘲弄他是「犹太人的王」。彼拉多带他出来说：「你们看这个人！」祭司长和差役喊着要钉他十字架。当犹太人说「你若释放这个人，就不是凯撒的忠臣」，彼拉多终于屈服。耶稣背着自己的十字架到了各各他，被钉在两个人中间，头上有用三种文字写的牌子「犹太人的王」。兵丁分他的衣服，他把母亲托付给所爱的门徒。耶稣说「我渴了」，尝了醋，喊出「成了！」就低头断气。兵丁没有打断他的腿，却用枪扎他的肋旁，有血和水流出来。亚利马太人约瑟与尼哥德慕一同把他安葬在一座新坟墓里。",
-    "en": "Pilate has Jesus flogged, and the soldiers twist a crown of thorns, put a purple robe on him and mock him as \"king of the Jews.\" Pilate brings him out and says, \"Here is the man!\" The chief priests and officials cry, \"Crucify him!\" When the Jews say, \"If you let this man go, you are no friend of Caesar,\" Pilate gives way. Jesus carries his own cross to Golgotha and is crucified between two others, with a sign in three languages: \"The King of the Jews.\" The soldiers divide his clothes, and he entrusts his mother to the disciple he loved. Jesus says, \"I am thirsty,\" receives wine vinegar, and cries, \"It is finished!\" and bows his head and dies. The soldiers do not break his legs, but one pierces his side and blood and water flow out. Joseph of Arimathea and Nicodemus bury him in a new tomb."
+    "zh": "彼拉多将耶稣鞭打，兵丁给他戴上荆棘冠冕、穿上紫袍戏弄他；彼拉多领他出来说「你们看这个人」，祭司长和差役却喊着要钉他十字架（1–7）。彼拉多再审问耶稣，耶稣说若不是从上头赐的，他就毫无权柄；彼拉多想释放耶稣，众人以凯撒相逼，他就把耶稣交给他们（8–16）。耶稣背着十字架到了各各他，被钉在两人中间，牌子上写着「犹太人的王」；兵丁拈阄分他的里衣；耶稣把母亲托付给所爱的门徒，说「成了」，就将灵魂交付神（17–30）。兵丁没有打断他的腿，却用枪扎他的肋旁（31–37）。约瑟和尼哥德慕把他安葬在园子里的新坟墓（38–42）。",
+    "en": "Pilate has Jesus flogged; soldiers mock him with a crown of thorns and a purple robe; Pilate brings him out saying 'Here is the man!', but the chief priests and officers shout for crucifixion (1–7). Pilate questions him again; Jesus says Pilate would have no authority unless given from above; Pilate seeks to release him, but pressed with Caesar's name he hands him over (8–16). Carrying his cross to Golgotha, Jesus is crucified between two others under the sign 'King of the Jews'; soldiers cast lots for his tunic; Jesus entrusts his mother to the beloved disciple, says 'It is finished' and gives up his spirit (17–30). The soldiers do not break his legs but pierce his side (31–37). Joseph and Nicodemus bury him in a new tomb in a garden (38–42)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「成了」是什么意思？什么「成了」？",
-        "en": "What does \"It is finished\" mean? What was finished?"
+        "zh": "「成了」是什么意思？",
+        "en": "What does 'It is finished' mean?"
       },
       "answer": {
-        "zh": "「成了」在原文只是一个词：tetelestai。它在当时的日常生活中有多种用法，例如债务还清、工作完成。耶稣说出这个词的前一刻，约翰写道，他「知道各样的事已经成了」（19:28）。所以这不是一声无奈的叹息，而是一个宣告：父交托的使命完成了（17:4），圣经中的预言应验了，罪的代价付清了。随后他「低下头，将灵魂交付神了」（19:30），这个顺序也有意义：不是被夺去了生命，而是他自己交出。基督徒因此相信，十字架上的赎罪工作，已经由耶稣完成，我们得救不是靠加上自己的努力，而是接受已经成了的事。",
-        "en": "\"It is finished\" is one word in Greek: tetelestai. It had everyday uses such as a debt paid or a task completed. Just before, John writes that Jesus \"knew that everything was now finished\" (19:28). So it is not a sigh of defeat but a declaration: the mission the Father gave is complete (17:4), Scripture's prophecies are fulfilled, the price of sin is paid. Then he \"bowed His head and gave up His spirit\" (19:30); the order matters, since his life is not taken but handed over by him. Christians therefore believe the atoning work was completed by Jesus on the cross, and we are saved not by adding our efforts but by receiving what has been finished."
+        "zh": "「成了」原文是一个字 tetelestai，意思是「已经完成了」，是完成式，表示一件事完成并且效果持续。这个字在当时的文献中也用于付清债务、完成任务。耶稣在十字架上说这话，不是绝望的叹息，而是宣告父交给他的工作已经完成：他「爱世间属自己的人，就爱他们到底」（13:1），借着他的死成就了救恩。约翰接着说他「低下头，将灵魂交付神」，显出他是主动舍命，正如他说过「没有人夺我的命去，是我自己舍的」（10:18）。",
+        "en": "'It is finished' is one Greek word, tetelestai, 'it has been completed', in the perfect tense: an action finished with lasting effect. The word was also used of paying off debts and completing tasks. On the cross it is not a cry of despair but a declaration that the work the Father gave him is complete: he 'loved his own to the end' (13:1) and through his death accomplished salvation. John adds that he 'bowed his head and gave up his spirit', showing he laid down his life actively, as he had said, 'No one takes it from me; I lay it down of my own accord' (10:18)."
       },
       "relatedVerses": [
         28,
-        29,
         30
       ],
       "tag": {
@@ -43,21 +42,20 @@
     {
       "id": "q2",
       "question": {
-        "zh": "「有血和水流出来」有什么意义？",
-        "en": "What is the significance of the blood and water that flowed out?"
+        "zh": "彼拉多想释放耶稣，为什么最后还是判他钉十字架？",
+        "en": "Pilate wanted to release Jesus: why did he crucify him?"
       },
       "answer": {
-        "zh": "兵丁为了确认犯人已死，通常打断腿，使他们不能撑起身体呼吸，但看见耶稣已经死了，就没有打断他的腿，只用枪扎他的肋旁（19:33-34）。约翰特别强调这是亲眼所见的见证（19:35）。「血和水」，首先是说明耶稣真的死了，他是真实的人，有真实的身体。许多解经家和教会传统也看到更深的意义：血指赎罪，水指洁净和生命，也有人联想到洗礼与圣餐。约翰接着说，这些事应验了经上的话：「他的骨头一根也不可折断」（出埃及记 12:46，逾越节羊羔）、「他们要仰望自己所扎的人」（19:37，引撒迦利亚书 12:10）。",
-        "en": "Soldiers normally broke the legs of the crucified to hasten death, since the victim could no longer push up to breathe; seeing Jesus already dead, they do not, but pierce his side with a spear (19:33-34). John stresses this is eyewitness testimony (19:35). The blood and water first show that Jesus truly died; he was a real man with a real body. Many interpreters and church traditions see deeper meaning: blood for atonement, water for cleansing and life, and some link it to baptism and the Lord's Supper. John adds that these things fulfilled Scripture: \"Not one of His bones will be broken\" (Exodus 12:46, the Passover lamb) and \"They will look on the one they have pierced\" (19:37, quoting Zechariah 12:10)."
+        "zh": "约翰福音描写彼拉多三次说查不出耶稣有什么罪（18:38，19:4，19:6），也几次想释放他。但众人喊着「你若释放这个人，就不是凯撒的忠臣」，这对一个罗马巡抚是很大的政治威胁，他担心被告到皇帝那里。最终彼拉多选择保住自己的地位，而不是坚持公义。耶稣对他说「若不是从上头赐给你的，你就毫无权柄办我」，表明连彼拉多的权柄也在神的掌管之下，但这并不免除他和交出耶稣的人应负的责任。",
+        "en": "John shows Pilate three times finding no basis for a charge (18:38; 19:4; 19:6), and several times trying to release Jesus. But the cry 'If you release this man, you are no friend of Caesar' was a serious political threat to a Roman governor, who feared being reported to the emperor. In the end Pilate chose to protect his position rather than uphold justice. Jesus told him 'you would have no power over me unless it were given you from above', showing even Pilate's authority was under God's rule, yet that did not excuse his responsibility or that of those who handed Jesus over."
       },
       "relatedVerses": [
-        31,
-        32,
-        33,
-        34,
-        35,
-        36,
-        37
+        4,
+        6,
+        10,
+        11,
+        12,
+        16
       ],
       "tag": {
         "zh": "经文理解",
@@ -67,40 +65,32 @@
     {
       "id": "q3",
       "question": {
-        "zh": "彼拉多明明想释放耶稣，为什么最终还是交出去了？",
-        "en": "Pilate wanted to release Jesus. Why did he finally hand him over?"
+        "zh": "约翰说耶稣在「预备逾越节的日子」被钉，和其他福音书的时间不一样吗？",
+        "en": "Does John's dating of the crucifixion to the 'Day of Preparation' conflict with the other Gospels?"
       },
       "answer": {
-        "zh": "转折在第 12 节：犹太人喊着：「你若释放这个人，就不是凯撒的忠臣。」「凯撒的忠臣（朋友）」在罗马政治中是一个有政治意义的称号，被指控不忠，对一个总督来说是严重的威胁。彼拉多于是坐堂，在「铺华石处」，说：「看哪，这是你们的王！」祭司长回答：「除了凯撒，我们没有王」（19:15）。这是一个沉重的讽刺：他们为了除掉耶稣，说出了放弃神作王的话。彼拉多最终为了自保，交出了他自己多次说无罪的人。耶稣对他说的话也值得留意：「若不是从上头赐给你的，你就毫无权柄办我」（19:11），在一切权力之上，还有一位掌权者。",
-        "en": "The turning point is verse 12: \"If you let this man go, you are no friend of Caesar.\" \"Friend of Caesar\" was a politically significant title in Roman politics, and an accusation of disloyalty was a serious threat to a governor. Pilate takes his seat at \"the Stone Pavement\" and says, \"Here is your king!\" The chief priests answer, \"We have no king but Caesar\" (19:15), a heavy irony: to be rid of Jesus they voice a renunciation of God as king. For self-preservation Pilate hands over a man he has repeatedly called innocent. Jesus' word to him is worth noting: \"You would have no power over Me if it were not given to you from above\" (19:11); above all human power stands another."
+        "zh": "14 节说那日是「预备逾越节的日子」，约有午正，意思似乎是逾越节羔羊在圣殿被宰杀的那天，耶稣正是在这时被钉十字架。而马太、马可、路加记载最后的晚餐就是逾越节的晚餐，这样看来日期相差一天。学者提出几种解释：有人认为当时不同群体使用不同的历法；有人认为「预备逾越节的日子」可以指逾越节期间安息日的预备日；也有人认为约翰为了突出耶稣是逾越节的羔羊而特别安排。这个问题至今没有一致的结论。",
+        "en": "Verse 14 says it was 'the day of Preparation of the Passover', about noon, apparently the day the Passover lambs were slaughtered in the temple, when Jesus was crucified. Matthew, Mark and Luke present the Last Supper as the Passover meal, which seems a day's difference. Scholars offer several explanations: different groups may have used different calendars; 'Preparation of the Passover' may mean the preparation day for the Sabbath in Passover week; or John may have arranged it to highlight Jesus as the Passover lamb. There is still no consensus."
       },
       "relatedVerses": [
-        4,
-        6,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
         14,
-        15,
-        16
+        31,
+        36
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "耶稣在十字架上把母亲托付给门徒，意味着什么？",
-        "en": "What does it mean that Jesus entrusts his mother to the disciple from the cross?"
+        "zh": "耶稣在十字架上把母亲托付给门徒，有什么意义？",
+        "en": "What does Jesus entrusting his mother to the disciple mean?"
       },
       "answer": {
-        "zh": "站在十字架旁的，有他母亲马利亚和几位妇女，还有他所爱的那门徒（19:25-26）。在剧烈的痛苦中，耶稣想到的是母亲的将来：他说「母亲，看，你的儿子」，又对门徒说「看，你的母亲」，那门徒就接她到自己家里去了（19:26-27）。在当时，一个寡妇没有儿子照顾，是极艰难的处境。这是一个非常具体的孝道行动。基督徒传统也从这里看到更多：新的家庭，是因着耶稣所建立的关系，不一定出于血缘。不同教会对这段经文有不同的发挥，如天主教有马利亚作为教会之母的理解，新教则多强调耶稣的孝心与新的信仰家庭。",
-        "en": "At the foot of the cross stand his mother Mary, several women and the disciple he loved (19:25-26). In his agony Jesus thinks of his mother's future: \"Woman, here is your son,\" and to the disciple, \"Here is your mother,\" and from that hour the disciple takes her into his home (19:26-27). For a widow with no son to care for her, circumstances were hard; it is a concrete act of filial care. Christian tradition also sees more: a new family formed by relationship to Jesus, not necessarily by blood. Churches draw this out differently: Catholics speak of Mary as mother of the church, while Protestants more often stress Jesus' filial love and the new family of faith."
+        "zh": "在极度痛苦中，耶稣仍然关心他的母亲，对她说「母亲，看，你的儿子」，又对所爱的门徒说「看，你的母亲」，那门徒从此就接她到自己家里。在当时，寡妇的生活需要依靠儿子，耶稣在离世前为母亲安排了照顾。有人认为这也象征一个新的家庭：在耶稣里，信徒彼此成为家人。天主教传统特别重视这段，视马利亚为所有信徒属灵的母亲；新教多强调其中的孝道和新群体的意义。",
+        "en": "In extreme agony Jesus still cared for his mother, saying to her 'Woman, here is your son' and to the beloved disciple 'Here is your mother', and from that hour the disciple took her into his home. A widow then depended on her son, and Jesus provided for his mother before he died. Some also see a new family symbolised here: in Jesus believers become family to one another. Catholic tradition gives the passage special weight, seeing Mary as the spiritual mother of all believers; Protestants more often stress filial care and the meaning of the new community."
       },
       "relatedVerses": [
         25,
@@ -115,23 +105,22 @@
     {
       "id": "q5",
       "question": {
-        "zh": "亚利马太人约瑟和尼哥德慕为什么在这时候站出来？",
-        "en": "Why do Joseph of Arimathea and Nicodemus step forward at this moment?"
+        "zh": "为什么约翰特别记下「有血和水流出来」？",
+        "en": "Why does John specially record that 'blood and water' flowed out?"
       },
       "answer": {
-        "zh": "约翰说，约瑟是耶稣的门徒，「只因怕犹太人，就暗暗地作门徒」（19:38），尼哥德慕则是先前夜里来见耶稣的那位（3:2）。在耶稣的门徒们都逃散的时候，这两位有地位的人却公开站出来，向彼拉多要耶稣的身体，并带着约一百斤的没药和沉香（约三十多公斤，量很大）按犹太人的规矩安葬。这也许是一份迟来的勇气。他们把耶稣葬在一座「从来没有葬过人」的新坟墓里（19:41），这些细节，都为复活的故事做了铺垫：他的死是真实的，他的坟墓是确定的。",
-        "en": "John says Joseph was a disciple of Jesus \"but secretly because he feared the Jews\" (19:38), and Nicodemus is the man who earlier came to Jesus by night (3:2). When the disciples have scattered, these two men of standing step forward openly, ask Pilate for Jesus' body, and bring about seventy-five pounds of myrrh and aloes (a very large quantity) to bury him in Jewish fashion. Perhaps it is courage come late. They lay him in a new tomb \"in which no one had yet been laid\" (19:41); these details prepare for the resurrection: his death is real and his tomb is known."
+        "zh": "兵丁用枪扎耶稣的肋旁，随即有血和水流出来。有人从医学角度解释，认为这显示耶稣确实已经死了，可能与心包积液有关。约翰紧接着说「看见这事的那人就作见证，他的见证也是真的」，强调这是亲眼所见的事实，可能也是在回应当时有人否认耶稣真有肉身、真的死了的说法。教会历史上，许多人把血和水联想到圣餐和洗礼，或联想到 7:38 活水的应许，但这些是后来的象征解读。",
+        "en": "A soldier pierced Jesus' side, and at once blood and water flowed out. Some explain it medically as showing Jesus was truly dead, perhaps related to fluid around the heart. John immediately adds 'the man who saw it has testified, and his testimony is true', stressing an eyewitness fact, perhaps also answering those who then denied Jesus had a real body or truly died. In church history many linked the blood and water with the Lord's Supper and baptism, or with the promise of living water in 7:38, but those are later symbolic readings."
       },
       "relatedVerses": [
-        38,
-        39,
-        40,
-        41,
-        42
+        33,
+        34,
+        35,
+        37
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -139,15 +128,52 @@
     {
       "id": "h1",
       "verses": [
+        5
+      ],
+      "title": {
+        "zh": "你们看这个人",
+        "en": "Here Is the Man"
+      },
+      "note": {
+        "zh": "受辱的耶稣站在众人面前。",
+        "en": "The humiliated Jesus stands before them."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        26,
+        27
+      ],
+      "title": {
+        "zh": "看，你的母亲",
+        "en": "Here Is Your Mother"
+      },
+      "note": {
+        "zh": "十字架上仍关心母亲。",
+        "en": "Caring for his mother from the cross."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
         30
       ],
       "title": {
-        "zh": "成了！",
-        "en": "It is finished!"
+        "zh": "成了",
+        "en": "It Is Finished"
       },
       "note": {
-        "zh": "这一个词，是耶稣在十字架上的最后宣告：使命已经完成，债务已经偿清。基督徒的信仰，从这里开始，不是「我要做什么」，而是「他已经成就了什么」。",
-        "en": "One word, Jesus' last declaration on the cross: the mission is complete, the debt paid. Christian faith starts here, not with what I must do but with what he has accomplished."
+        "zh": "救恩的工作已经完成。",
+        "en": "The work of salvation is complete."
       },
       "badge": {
         "zh": "金句",
@@ -155,89 +181,68 @@
       }
     },
     {
-      "id": "h2",
+      "id": "h4",
       "verses": [
-        19,
-        20,
-        22
+        39
       ],
       "title": {
-        "zh": "我所写的，我已经写上了",
-        "en": "What I have written, I have written"
+        "zh": "尼哥德慕",
+        "en": "Nicodemus"
       },
       "note": {
-        "zh": "彼拉多出于嘲弄，写了「犹太人的王，拿撒勒人耶稣」，用三种文字，向全世界宣告。他也不肯修改。这个牌子，无意中成了福音最早的公告。",
-        "en": "Pilate, mockingly, writes \"Jesus of Nazareth, the King of the Jews,\" in three languages for all the world, and refuses to change it. The sign unwittingly becomes the earliest proclamation of the gospel."
+        "zh": "夜里来的人公开站出来。",
+        "en": "The one who came by night steps forward."
       },
       "badge": {
         "zh": "关键转折",
         "en": "Turning Point"
       }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        26,
-        27
-      ],
-      "title": {
-        "zh": "看，你的母亲",
-        "en": "Here is your mother"
-      },
-      "note": {
-        "zh": "在最痛苦的时刻，他仍在照顾身边的人。十字架上的耶稣，不是只成就大事，也关心一个母亲的将来。",
-        "en": "In his greatest agony he still cares for the people beside him. The Jesus on the cross accomplishes great things and also cares for one mother's future."
-      },
-      "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
-      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 2,
-      "word": "紫袍",
+      "verse": 1,
+      "word": "鞭打",
       "note": {
-        "zh": "紫色是君王的颜色。兵丁给他穿上紫袍、戴上荆棘冠冕，是在嘲弄他自称的王权，却在无意中描绘了一位真正的王。",
-        "en": "Purple was the color of royalty. Soldiers put a purple robe and thorn crown on him to mock his claimed kingship, unwittingly portraying a true king."
+        "zh": "罗马的鞭刑常令人重伤甚至死亡。",
+        "en": "Roman flogging often caused severe injury or death."
       }
     },
     {
       "verse": 13,
       "word": "铺华石处",
       "note": {
-        "zh": "原文 Lithostrotos，意思是「石铺的地面」，希伯来话叫厄巴大。这是彼拉多坐堂审判的地方。",
-        "en": "The Greek Lithostrotos, \"stone pavement,\" called Gabbatha in Hebrew. It is where Pilate sat in judgment."
+        "zh": "希伯来话叫厄巴大，巡抚审判之处。",
+        "en": "Called Gabbatha, where the governor judged."
       }
     },
     {
-      "verse": 14,
-      "word": "午正",
+      "verse": 17,
+      "word": "各各他",
       "note": {
-        "zh": "约翰所记的时间（约第六时）与马可福音 15:25（第三时）不同。学者对两者的计时方式有不同的解释。",
-        "en": "John's time (about the sixth hour) differs from Mark 15:25 (the third hour). Scholars explain the difference by different ways of reckoning time."
+        "zh": "亚兰文「髑髅」，在城外。",
+        "en": "Aramaic for 'skull', outside the city."
       }
     },
     {
-      "verse": 29,
-      "word": "牛膝草",
+      "verse": 20,
+      "word": "三样文字",
       "note": {
-        "zh": "一种枝条柔软的植物，在出埃及记 12:22 中用来把羊羔的血涂在门楣上，与逾越节有关。",
-        "en": "A plant with flexible stems, used in Exodus 12:22 to apply the lamb's blood to the doorframes, linked with Passover."
+        "zh": "希伯来、拉丁、希腊文，让众人都能读。",
+        "en": "Hebrew, Latin and Greek, readable by all."
       }
     },
     {
       "verse": 39,
-      "word": "没药和沉香",
+      "word": "一百斤",
       "note": {
-        "zh": "都是有香味的防腐香料，用来涂抹或包裹尸体。一百斤的数量极大，是对君王才有的葬礼规格。",
-        "en": "Fragrant preserving spices for anointing or wrapping a body. A hundred pounds was a very large amount, a burial worthy of a king."
+        "zh": "约三十多公斤，是君王般的厚葬。",
+        "en": "About 34 kilograms, a burial fit for a king."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "「成了」这个词值得在安静时多读几遍。我们常常以为还需要加上自己的什么：更多的好行为、更好的表现。在这个星期，试着在觉得自己不够好的时候，对自己说一句：这一件，他已经成了。",
-    "en": "The word \"finished\" is worth repeating in quiet. We often think we still have to add something of our own: more good deeds, better performance. This week, when you feel you are not good enough, say to yourself: this one, he has already finished."
+    "zh": "耶稣在十字架上说「成了」，他为我们所做的已经完成，不需要我们再加上什么。今天可以安静地站在十字架前，为这份完成的爱感恩；也可以学习尼哥德慕和约瑟，在最艰难的时候公开表明自己属于耶稣。",
+    "en": "On the cross Jesus said 'It is finished'; what he did for us is complete and needs nothing added. Today stand quietly before the cross and give thanks for this finished love; and learn from Nicodemus and Joseph to show openly, in the hardest moment, that you belong to Jesus."
   }
 }
