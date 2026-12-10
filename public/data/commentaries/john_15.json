@@ -2,64 +2,59 @@
   "bookId": "john",
   "chapter": 15,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "约翰福音 第 15 章：葡萄树、爱与世界的恨",
-    "en": "John 15: The Vine, Love and the World's Hatred"
+    "zh": "约翰福音 第 15 章：葡萄树与枝子",
+    "en": "John 15: The Vine and the Branches"
   },
   "subtitle": {
-    "zh": "我是葡萄树，你们是枝子。常在我里面的，我也常在他里面，这人就多结果子",
-    "en": "I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit"
+    "zh": "我是葡萄树，你们是枝子",
+    "en": "I am the vine and you are the branches"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣在告别的晚上用葡萄树和枝子作比喻：他是真葡萄树，父是栽培的人，门徒是枝子。枝子要常在树上才能结果子，离了他就什么也不能做。父会修剪那些结果子的枝子，使它们结得更多。常在他里面，就是常在他的爱里，遵守他的命令。他又说：「人为朋友舍命，人的爱心没有比这个大的」，称门徒为朋友，因为他把从父那里听见的都告诉了他们，也是他拣选了他们，叫他们去结果子。后半章，耶稣预先告诉门徒，世界会恨他们，就像先恨了他；他应许从父差来圣灵，为他作见证，门徒也要作见证。",
-    "en": "On the night of farewell Jesus uses the vine and branches: he is the true vine, the Father the gardener, and the disciples the branches. Branches must remain in the vine to bear fruit; apart from him they can do nothing. The Father prunes fruitful branches so they bear even more. To remain in him is to remain in his love by keeping his commands. He says, \"Greater love has no one than this: to lay down one's life for one's friends,\" and calls the disciples friends, because he has told them everything he heard from the Father; and he says it was he who chose them to go and bear fruit. In the second half he warns that the world will hate them as it hated him first, and promises the Spirit from the Father to testify about him, and the disciples will testify too."
+    "zh": "耶稣说「我是真葡萄树，我父是栽培的人」，不结果子的枝子他剪去，结果子的他修理干净，使它结果子更多（1–2）。他说「我是葡萄树，你们是枝子」，常在他里面的就多结果子，离了他就不能做什么（3–8）。他说要常在他的爱里，彼此相爱像他爱他们一样，人为朋友舍命，爱心没有比这个大的；他不再称他们为仆人，乃称他们为朋友，是他拣选了他们（9–17）。他说世人若恨他们，是因为先恨了他，他们不属世界（18–25）。保惠师要为他作见证，门徒也要作见证（26–27）。",
+    "en": "Jesus says 'I am the true vine, and my Father is the gardener'; he cuts off branches that bear no fruit and prunes fruitful ones to bear more (1–2). 'I am the vine; you are the branches': whoever remains in him bears much fruit; apart from him they can do nothing (3–8). They are to remain in his love and love one another as he loved them; greater love has no one than to lay down one's life for friends; he no longer calls them servants but friends, and he chose them (9–17). If the world hates them, it hated him first, for they do not belong to the world (18–25). The Helper will testify about him, and the disciples will testify too (26–27)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「不结果子的枝子，他就剪去」，是说信徒可能失去救恩吗？",
-        "en": "\"Every branch that bears no fruit He cuts off\": can a believer lose salvation?"
+        "zh": "「真葡萄树」有什么旧约背景？",
+        "en": "What is the Old Testament background to the 'true vine'?"
       },
       "answer": {
-        "zh": "这是一个有争议的问题，基督徒有不同的理解。改革宗传统倾向认为，那些「不结果子的枝子」是只在外表上与基督联合、并没有真正生命的人，如犹大。阿民念传统则认为，真正的信徒也可能因不再常在基督里而被剪去，经文中第 6 节「人若不常在我里面，就像枝子丢在外面枯干」是严肃的警告。另外，有学者指出，第 2 节的动词也可以译作「举起」，即农夫把倒在地上的枝子举起、使它重新得阳光。无论哪一种理解，耶稣的重点都是一个积极的呼召：「你们要常在我里面」（15:4），而不是为了吓唬人。",
-        "en": "This is a disputed question, and Christians read it differently. The Reformed tradition tends to see \"branches that bear no fruit\" as those only outwardly attached to Christ without real life, such as Judas. The Arminian tradition holds that even true believers might be cut off by ceasing to remain in Christ, taking verse 6, \"If anyone does not remain in Me, he is like a branch that is thrown away and withers,\" as a serious warning. Some scholars also note that the verb in verse 2 can mean \"lift up,\" the gardener lifting fallen branches to the light. Whatever view, Jesus' emphasis is a positive call, \"Remain in Me\" (15:4), not an attempt to frighten."
+        "zh": "在旧约中，以色列常被比喻为神栽种的葡萄树或葡萄园，例如诗篇 80:8–16、以赛亚书 5:1–7、耶利米书 2:21，但这些经文常常哀叹葡萄树没有结出好果子。当时圣殿门上据说也有金葡萄树的装饰，象征以色列。耶稣说「我是真葡萄树」，宣告他就是以色列的使命在他身上真正实现的那一位，门徒要借着与他联合而结果子。这是约翰福音中最后一个「我是」宣告。",
+        "en": "In the Old Testament Israel is often pictured as a vine or vineyard God planted, as in Psalm 80:8–16, Isaiah 5:1–7 and Jeremiah 2:21, yet these passages often lament that it bore no good fruit. A golden vine is said to have adorned the temple gate, symbolising Israel. When Jesus says 'I am the true vine', he declares himself the one in whom Israel's calling is truly fulfilled, and disciples bear fruit by being united with him. It is the last of the 'I am' sayings in John."
       },
       "relatedVerses": [
         1,
-        2,
-        4,
-        5,
-        6
+        5
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「常在」是什么意思？结的「果子」又是什么？",
-        "en": "What does \"remain\" mean, and what is the \"fruit\"?"
+        "zh": "「常在我里面」是什么意思？",
+        "en": "What does 'remain in me' mean?"
       },
       "answer": {
-        "zh": "「常在」的原文是 menō，意思是「住下来、停留」。耶稣的解释很具体：他的话常在我们里面（15:7），遵守他的命令，就常在他的爱里（15:10）。常在，不是一种神秘的感觉，而是一种持续的关系：读他的话、顺服、祷告、与他保持亲近。至于果子，经文没有给出清单，但可以从上下文看到：爱（15:12）、喜乐（15:11）、见证（15:27）和长存的成果（15:16）。保罗后来在加拉太书 5:22-23 列出圣灵的果子：仁爱、喜乐、和平、忍耐，这与这里的画面相通。重点不在我们多努力，而在我们有多连于树。",
-        "en": "\"Remain\" is menō, \"to stay, to dwell.\" Jesus' explanation is concrete: his words remain in us (15:7), and keeping his commands we remain in his love (15:10). Remaining is not a mystical feeling but a continuing relationship: reading his word, obeying, praying, staying close. The fruit is not given as a list, but the context shows love (15:12), joy (15:11), witness (15:27) and lasting results (15:16). Paul later lists the fruit of the Spirit in Galatians 5:22-23: love, joy, peace, patience, which fits this picture. The emphasis is not how hard we try but how closely we are joined to the vine."
+        "zh": "「常在」原文 menō，意思是住下、停留、持续，在这一章里出现了十多次。枝子结果子不是靠自己用力，而是因为一直连在葡萄树上，生命和养分从树流到枝子。所以「常在」不是一种技巧，而是关系：持续地信靠耶稣，让他的话常在心里（7 节），并且常在他的爱里，遵守他彼此相爱的命令（9–10 节）。「离了我，你们就不能做什么」，不是说人什么都做不成，而是说属灵的果子只能从这关系中长出来。",
+        "en": "'Remain', Greek menō, means to stay, dwell, continue, and appears more than ten times in this chapter. Branches bear fruit not by straining but by staying attached to the vine, as life and sap flow from vine to branch. So 'remaining' is not a technique but a relationship: continuing to trust Jesus, letting his words remain in us (v. 7), and remaining in his love by keeping his command to love one another (vv. 9–10). 'Apart from me you can do nothing' does not mean people achieve nothing at all, but that spiritual fruit grows only from this relationship."
       },
       "relatedVerses": [
         4,
         5,
         7,
         9,
-        10,
-        11,
-        12
+        10
       ],
       "tag": {
         "zh": "原文词义",
@@ -69,40 +64,39 @@
     {
       "id": "q3",
       "question": {
-        "zh": "「你们无论求什么，就给你们成就」是不是想要什么就能得到什么？",
-        "en": "\"Ask whatever you wish, and it will be done for you\": can we get anything we want?"
+        "zh": "「枝子丢在外面枯干……扔在火里烧了」是说信徒会失去救恩吗？",
+        "en": "Do 'branches thrown into the fire' mean believers can lose salvation?"
       },
       "answer": {
-        "zh": "这句话有一个前提：「你们若常在我里面，我的话也常在你们里面」（15:7）。一个真正常在基督里、让他的话塑造自己的人，他所渴望的，会越来越接近神所渴望的。所以这不是一个让人按自己的愿望支配神的方式，而是一个关于祷告如何被改变的描述。另外，第 16 节说「使你们奉我的名，无论向父求什么，他就赐给你们」，「奉我的名」，意思是按照耶稣的品格与旨意去求。约翰一书 5:14 说得很清楚：我们若照他的旨意求什么，他就听我们。",
-        "en": "The line has a condition: \"If you remain in Me and My words remain in you\" (15:7). Someone who truly remains in Christ and is shaped by his words will want what God wants more and more. So this is not a way to make God serve our wishes but a description of how prayer is transformed. Verse 16 adds, \"so that whatever you ask in My name the Father will give you\"; \"in My name\" means according to Jesus' character and purposes. 1 John 5:14 says it plainly: if we ask anything according to his will, he hears us."
+        "zh": "2 节和 6 节是神学上讨论救恩能否失去的经文之一。有的传统认为这指真正的信徒若不持守，可能离开基督；有的传统认为这指外表上与基督有关系、却从未真正与他联合的人，例如犹大。两种看法都有认真的支持者。经文的语气是劝勉和警告，目的是叫门徒常在耶稣里面，而不是叫人活在怀疑和恐惧之中。耶稣同时说「你们因我讲给你们的道，已经干净了」（3 节），并说他拣选了他们（16 节）。如果你为此长期焦虑，可以和牧者谈谈。",
+        "en": "Verses 2 and 6 feature in debates over whether salvation can be lost. Some traditions take them to mean true believers who do not persevere can fall away; others say they describe people outwardly connected to Christ but never truly united with him, such as Judas. Both views have serious advocates. The tone is exhortation and warning, meant to keep disciples remaining in Jesus, not to make people live in doubt and fear. Jesus also says 'you are already clean because of the word I have spoken' (v. 3) and that he chose them (v. 16). If this causes you lasting anxiety, talk with a pastor."
       },
       "relatedVerses": [
-        7,
-        8,
+        2,
+        3,
+        6,
         16
       ],
       "tag": {
-        "zh": "常见误解",
-        "en": "Common Misreadings"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "为什么耶稣称门徒为「朋友」，而不再称为「仆人」？",
-        "en": "Why does Jesus call the disciples \"friends\" rather than \"servants\"?"
+        "zh": "耶稣称门徒为「朋友」有什么特别？",
+        "en": "What is special about Jesus calling his disciples 'friends'?"
       },
       "answer": {
-        "zh": "耶稣刚在 13 章里洗了门徒的脚，在这里却说：「以后我不再称你们为仆人，因仆人不知道主人所做的事。我乃称你们为朋友」（15:15）。区别在于知情：仆人只被告知要做什么，朋友却被告知为什么，因为耶稣把从父那里所听见的，都告诉了他们。友谊的基础是他先舍命（15:13）。然而，这并不表示可以随便：「你们若遵行我所吩咐的，就是我的朋友了」（15:14）。同时，朋友关系的主动权在他：「不是你们拣选了我，是我拣选了你们」（15:16）。",
-        "en": "Jesus has just washed the disciples' feet in chapter 13, yet here says, \"I no longer call you servants, because a servant does not know his master's business. Instead, I have called you friends\" (15:15). The difference is being in the know: servants are told what to do, friends are told why, because Jesus has made known everything he heard from the Father. The basis of the friendship is his laying down his life first (15:13). It is not casual: \"You are My friends if you do what I command\" (15:14). And the initiative is his: \"You did not choose Me, but I chose you\" (15:16)."
+        "zh": "在古代，「朋友」可以指彼此信任、分享心事的亲密关系，旧约中亚伯拉罕和摩西被称为神的朋友（赛 41:8，出 33:11）。耶稣说仆人不知道主人所做的事，而他已经把从父那里听见的都告诉他们，所以称他们为朋友。这友谊不是平起平坐，「你们若遵行我所吩咐的，就是我的朋友了」，而是建立在他先爱、先拣选的基础上：「不是你们拣选了我，是我拣选了你们」。而他为朋友舍命，是这份友谊最深的表达。",
+        "en": "In antiquity 'friend' could mean a close relationship of trust and shared confidences; Abraham and Moses are called God's friends (Isa 41:8; Ex 33:11). Jesus says servants do not know their master's business, but he has told them everything he heard from the Father, so he calls them friends. This friendship is not between equals, 'you are my friends if you do what I command', but rests on his loving and choosing first: 'you did not choose me, but I chose you'. His laying down his life for his friends is its deepest expression."
       },
       "relatedVerses": [
-        12,
         13,
         14,
         15,
-        16,
-        17
+        16
       ],
       "tag": {
         "zh": "经文理解",
@@ -112,25 +106,20 @@
     {
       "id": "q5",
       "question": {
-        "zh": "耶稣为什么预先告诉门徒世界会恨他们？",
-        "en": "Why does Jesus warn the disciples in advance that the world will hate them?"
+        "zh": "「修理干净」是说神会故意让人受苦吗？",
+        "en": "Does 'pruning' mean God deliberately makes us suffer?"
       },
       "answer": {
-        "zh": "这些话的目的不是吓唬，而是准备：「仆人不能大于主人。他们若逼迫了我，也要逼迫你们」（15:20）。这里的「世界」指的是那些拒绝神、与他对立的人类秩序，不是泛指所有人。门徒被恨，是因为他们不属世界、属于基督（15:19）。耶稣引用「他们无故地恨我」（15:25），这句话与诗篇 69:4、35:19 相应，说明这是一个一再出现的模式：神的使者被义人的敌意所对待。接着耶稣就应许保惠师要来作见证，门徒也要作见证（15:26-27）。预先的告知，是爱的一部分。",
-        "en": "These words are meant not to frighten but to prepare: \"A servant is not greater than his master. If they persecuted Me, they will persecute you also\" (15:20). \"The world\" means human order that rejects God and stands against him, not all people. The disciples are hated because they do not belong to the world but to Christ (15:19). Jesus cites \"They hated Me without reason\" (15:25), echoing Psalm 69:4 and 35:19, showing a recurring pattern in which God's messengers meet hostility. He then promises the Helper will testify and that they will testify too (15:26-27). Telling them beforehand is part of his love."
+        "zh": "葡萄园的人会剪去多余的枝叶，让养分集中，使枝子结出更多果子，这是 2 节的图像。有些人把一切苦难都解释为神的修剪，但经文说的是神对结果子之枝子的培育，没有说每一件痛苦的事都是神刻意安排的。3 节也说门徒因耶稣的道「已经干净了」，「干净」和「修理」在原文是同一个字根，暗示神的话本身就在修剪人。在苦难中，人可以经历成长，但不应用这节经文来轻看别人的痛苦，或对受苦的人说「这是神在修剪你」。",
+        "en": "Vinedressers cut away excess growth so the sap concentrates and the branch bears more fruit; that is the picture in verse 2. Some interpret all suffering as God's pruning, but the text speaks of God tending fruitful branches, not that every painful event is deliberately arranged by him. Verse 3 says the disciples are 'already clean' through Jesus' word, and 'clean' and 'prune' share a root in Greek, suggesting God's word itself does the pruning. People can grow through suffering, but this verse should not be used to minimise others' pain or tell sufferers 'God is pruning you'."
       },
       "relatedVerses": [
-        18,
-        19,
-        20,
-        21,
-        25,
-        26,
-        27
+        2,
+        3
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     }
   ],
@@ -142,29 +131,11 @@
       ],
       "title": {
         "zh": "离了我，你们就不能做什么",
-        "en": "Apart from me you can do nothing"
+        "en": "Apart from Me You Can Do Nothing"
       },
       "note": {
-        "zh": "这是七个「我是」中的最后一个，也是最谦卑的提醒：结果子不是靠枝子努力，而是靠连于树。生命的来源在他。",
-        "en": "The last of the seven \"I am\" sayings and the humblest reminder: fruit comes not by the branch's effort but by being joined to the vine. The source of life is in him."
-      },
-      "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        13
-      ],
-      "title": {
-        "zh": "人为朋友舍命",
-        "en": "Lay down one's life for friends"
-      },
-      "note": {
-        "zh": "这是耶稣即将做的事，他在说话时，也是在解释自己。十字架不是意外，而是爱的极致。",
-        "en": "It is what Jesus is about to do, and as he speaks he explains himself. The cross is not an accident but love at its fullest."
+        "zh": "果子从与耶稣的联合中长出。",
+        "en": "Fruit grows from union with Jesus."
       },
       "badge": {
         "zh": "金句",
@@ -172,68 +143,104 @@
       }
     },
     {
+      "id": "h2",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "叫你们的喜乐可以满足",
+        "en": "That Your Joy May Be Complete"
+      },
+      "note": {
+        "zh": "耶稣要门徒有完全的喜乐。",
+        "en": "Jesus wants his disciples' joy full."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
       "id": "h3",
+      "verses": [
+        13
+      ],
+      "title": {
+        "zh": "为朋友舍命",
+        "en": "Lay Down His Life for His Friends"
+      },
+      "note": {
+        "zh": "最大的爱是舍己。",
+        "en": "The greatest love is self-giving."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h4",
       "verses": [
         16
       ],
       "title": {
         "zh": "是我拣选了你们",
-        "en": "I chose you"
+        "en": "I Chose You"
       },
       "note": {
-        "zh": "我们常以为是我们找到了耶稣，但他说，是他先拣选了我们，并分派我们去结果子，叫果子长存。这既是荣耀，也是安慰：我们的位置建立在他的选择上。",
-        "en": "We often think we found Jesus, but he says he chose us first and appointed us to bear fruit that lasts. It is an honor and a comfort: our place rests on his choice."
+        "zh": "门徒的身份源于耶稣的拣选。",
+        "en": "Disciples' identity rests on Jesus' choosing."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 1,
-      "word": "真葡萄树",
+      "word": "栽培的人",
       "note": {
-        "zh": "旧约常以葡萄树比喻以色列（以赛亚书 5:1-7、诗篇 80:8-16），但常常是不结好果子的。耶稣说自己才是「真葡萄树」。",
-        "en": "The Old Testament often pictures Israel as a vine (Isaiah 5:1-7; Psalm 80:8-16), usually one that fails to bear good fruit. Jesus declares himself the \"true vine.\""
+        "zh": "原文 geōrgos，农夫、葡萄园主。",
+        "en": "Greek geōrgos, farmer or vinedresser."
       }
     },
     {
       "verse": 2,
       "word": "修理干净",
       "note": {
-        "zh": "原文 kathairō 与第 3 节「干净」（katharos）同一词根，是一个文字游戏：父的修剪，使门徒更洁净。",
-        "en": "The Greek kathairō shares a root with \"clean\" (katharos) in verse 3, a wordplay: the Father's pruning makes the disciples cleaner."
+        "zh": "原文与 3 节「干净」同一字根。",
+        "en": "Shares a root with 'clean' in verse 3."
       }
     },
     {
-      "verse": 11,
-      "word": "喜乐",
+      "verse": 6,
+      "word": "扔在火里",
       "note": {
-        "zh": "约翰福音 15-17 章反复提到「喜乐」。耶稣在被出卖的前夜，说要使他们的喜乐可以满足。",
-        "en": "\"Joy\" recurs through John 15-17. On the night before his betrayal Jesus wants their joy to be full."
+        "zh": "葡萄枝木质软，除了当柴烧没有别的用处。",
+        "en": "Vine wood is soft, useful for nothing but fuel."
       }
     },
     {
       "verse": 15,
       "word": "朋友",
       "note": {
-        "zh": "在古代，「王的朋友」是一个有地位的称呼。耶稣这里赋予门徒的，是这样一个亲近的身份。",
-        "en": "\"Friend of the king\" was a title of standing in the ancient world. Jesus gives his disciples a place that close."
+        "zh": "旧约称亚伯拉罕和摩西为神的朋友。",
+        "en": "Abraham and Moses are called God's friends."
       }
     },
     {
-      "verse": 26,
-      "word": "真理的圣灵",
+      "verse": 25,
+      "word": "无故地恨我",
       "note": {
-        "zh": "在约翰福音里，圣灵的工作是为耶稣作见证，指教门徒，并让他们想起耶稣的话（14:26）。",
-        "en": "In John the Spirit's work is to testify about Jesus, teach the disciples and remind them of Jesus' words (14:26)."
+        "zh": "引自诗篇 35:19 或 69:4。",
+        "en": "From Psalm 35:19 or 69:4."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "如果你觉得最近「结不出果子」，也许问题不在于不够努力，而在于太久没有停下来「常在」。这个星期，每天留十分钟，什么都不求，只是读一小段福音书，让自己重新接回树上。",
-    "en": "If lately you feel you are \"not bearing fruit,\" the problem may not be too little effort but too long without stopping to \"remain.\" This week, set aside ten minutes a day, asking for nothing, just reading a short passage of a Gospel, and let yourself be reconnected to the vine."
+    "zh": "枝子不需要用力挣扎才能结果子，只需要连在葡萄树上。今天可以花一点时间安静地「常在」耶稣里面，读他的话，留在他的爱里；也可以想一想，耶稣称你为朋友，你可以怎样以舍己的爱去爱身边的人。",
+    "en": "Branches need not strain to bear fruit; they need only stay joined to the vine. Today take some quiet time to 'remain' in Jesus, reading his words and staying in his love; and consider how, as one Jesus calls friend, you can love those around you with self-giving love."
   }
 }

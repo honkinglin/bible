@@ -2,55 +2,53 @@
   "bookId": "john",
   "chapter": 14,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "约翰福音 第 14 章：道路、真理、生命与保惠师",
-    "en": "John 14: The Way, the Truth, the Life and the Helper"
+    "zh": "约翰福音 第 14 章：道路、真理、生命与保惠师的应许",
+    "en": "John 14: The Way, the Truth, the Life and the Promised Helper"
   },
   "subtitle": {
-    "zh": "我就是道路、真理、生命；若不借着我，没有人能到父那里去",
-    "en": "I am the way and the truth and the life. No one comes to the Father except through Me"
+    "zh": "我就是道路、真理、生命",
+    "en": "I am the way and the truth and the life"
   },
-  "readingTime": "10 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "约翰福音 13 章里，耶稣说了他要离开、犹大要出卖、彼得要不认主，门徒心里非常不安。这一章是耶稣对他们的安慰。他说：「你们心里不要忧愁；你们信神，也当信我。」他应许在父的家里有许多住处，他要去预备地方，再来接他们。多马问他们怎么知道那条路，耶稣说：「我就是道路、真理、生命；若不借着我，没有人能到父那里去。」腓力求他把父显给他们看，耶稣说：「人看见了我，就是看见了父。」随后他应许要求父赐下另一位保惠师，就是真理的圣灵，永远与他们同在，并留下他自己的平安。他说：「我留下平安给你们……你们心里不要忧愁，也不要胆怯。」",
-    "en": "In John 13 Jesus has said he is leaving, Judas will betray him and Peter will deny him, and the disciples are deeply unsettled. This chapter is Jesus' comfort. He says, \"Do not let your hearts be troubled. You believe in God; believe also in Me.\" He promises that in his Father's house are many rooms, that he is going to prepare a place and will come back for them. When Thomas asks how they can know the way, Jesus says, \"I am the way and the truth and the life. No one comes to the Father except through Me.\" Philip asks him to show them the Father, and Jesus says, \"Anyone who has seen Me has seen the Father.\" He then promises to ask the Father for another Helper, the Spirit of truth, who will be with them forever, and leaves them his own peace: \"Peace I leave with you; My peace I give you... Do not let your hearts be troubled and do not be afraid.\""
+    "zh": "在最后的晚餐上，耶稣对忧愁的门徒说：你们心里不要忧愁，在我父的家里有许多住处，我去为你们预备地方，还要再来接你们（1–4）。多马问那条路，耶稣说「我就是道路、真理、生命」；腓力求他将父显出来，耶稣说人看见了他就是看见了父（5–11）。他说信他的人要做更大的事，奉他的名求什么，他必成就（12–14）。他应许父要另外赐下一位保惠师，就是真理的圣灵，永远与他们同在，他不撇下他们为孤儿（15–24）。保惠师要叫他们想起他的话；他留下平安给他们，不像世人所赐的（25–31）。",
+    "en": "At the Last Supper Jesus tells his troubled disciples: do not let your hearts be troubled; in my Father's house are many rooms, I go to prepare a place for you and will come back for you (1–4). When Thomas asks the way, Jesus says 'I am the way and the truth and the life'; when Philip asks to see the Father, Jesus says whoever has seen him has seen the Father (5–11). Believers will do greater works, and whatever they ask in his name he will do (12–14). He promises the Father will give another Helper, the Spirit of truth, to be with them forever; he will not leave them as orphans (15–24). The Helper will remind them of his words; he leaves them peace, not as the world gives (25–31)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「我父的家里有许多住处」是什么意思？耶稣说「再来接你们」是指什么时候？",
-        "en": "What are the \"many rooms\" in the Father's house, and when does Jesus come back to take them?"
+        "zh": "「在我父的家里有许多住处」是在描述天堂的样子吗？",
+        "en": "Is 'in my Father's house are many rooms' a description of heaven?"
       },
       "answer": {
-        "zh": "「住处」的原文表示「居住的地方」，早期英文译本译作「mansions（大宅）」，但原意并非豪宅，而是在父家中，每个人都有地方。重点不是房间的数目，而是关系：他们将与耶稣同在（14:3）。「再来接你们」，解经家有不同的理解：有人认为指耶稣再来的时候（帖撒罗尼迦前书 4:16-17）；有人认为指信徒死去时，耶稣接他们去；也有人认为包含圣灵降临之后，耶稣借着圣灵到他们中间（14:18、23）。这些理解不一定互相排斥。核心的安慰是，门徒的未来不是漂泊，而是一个有父、有耶稣的家。",
-        "en": "The Greek for \"rooms\" means \"dwelling places,\" which older English versions rendered \"mansions,\" though the sense is not luxury but that in the Father's house there is a place for each person. The point is not the number of rooms but the relationship: they will be with Jesus (14:3). \"I will come back and take you to be with Me\" is understood differently: some see it as Jesus' second coming (1 Thessalonians 4:16-17); some as Jesus receiving believers at death; others as including his coming to them through the Spirit after Pentecost (14:18, 23). These need not exclude one another. The core comfort is that the disciples' future is not wandering but a home with the Father and Jesus."
+        "zh": "「住处」原文 monai，与 15 章「常在」（menō）同一个字根，意思是可以长久居住的地方，旧译「许多房子」有时让人想到豪宅。耶稣的重点不是描绘天堂的建筑，而是关系：「我在哪里，叫你们也在那里」。当时的婚俗中，新郎会在父家里为新娘预备住处，预备好了再来迎娶，有学者认为这里有这样的背景。对即将面对离别的门徒来说，这是安慰：耶稣离开不是抛弃他们，而是为了将来永远同在。",
+        "en": "'Rooms', Greek monai, shares a root with 'remain' (menō) in chapter 15, meaning a place to dwell permanently; older renderings like 'mansions' suggest grand houses. Jesus' point is not heavenly architecture but relationship: 'that you also may be where I am'. In wedding customs then, a groom prepared a place in his father's house and returned for his bride once it was ready, and some scholars see that background here. For disciples facing separation it was comfort: Jesus' leaving was not abandonment but for the sake of being together forever."
       },
       "relatedVerses": [
         1,
         2,
-        3,
-        18,
-        23
+        3
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "「若不借着我，没有人能到父那里去」是不是太排他了？",
-        "en": "\"No one comes to the Father except through Me\": isn't that too exclusive?"
+        "zh": "「若不借着我，没有人能到父那里去」是不是很排他？",
+        "en": "Isn't 'no one comes to the Father except through me' exclusive?"
       },
       "answer": {
-        "zh": "这句话常被单独引用，所以很容易被看成是在排斥别人。其实它是在回答多马的问题：「我们不知道你往哪里去，怎么知道那条路呢？」（14:5）耶稣的回答，不是一套路线图，而是一个人：「我就是道路、真理、生命」（14:6）。对门徒来说，这是一个极大的安慰：你不必自己摸索，路就是他。同时，它也是一个明确的宣告：到神那里去，是借着耶稣，这与使徒行传 4:12 的话一致。对于从来没有听过福音的人如何，基督徒内部有不同的看法，有人强调必须明确认识基督，有人则相信神的恩典可以超出人的想象，把这些交托给神的公义与怜悯。",
-        "en": "The line is often quoted alone and so easily heard as shutting people out. In fact it answers Thomas: \"Lord, we don't know where You are going, so how can we know the way?\" (14:5). Jesus gives not a route map but a person: \"I am the way and the truth and the life\" (14:6). To the disciples it is great comfort: you need not find your own way; the way is him. It is also a clear declaration that access to God is through Jesus, consistent with Acts 4:12. On what this means for those who never heard the gospel, Christians differ: some stress the need for explicit knowledge of Christ, others trust that God's grace may exceed our imagination, committing it to his justice and mercy."
+        "zh": "这是耶稣在约翰福音中最直接的宣告之一，基督教信仰历来以此表明耶稣是认识父神的唯一道路。上下文中，耶稣是在回答多马「怎么知道那条路」，安慰即将失去他的门徒：他自己就是道路，他们已经认识这条路。这句话说的是神借着耶稣向人敞开道路，而不是给基督徒轻视别人的理由。教会对于未曾听过福音的人如何蒙神审判有不同看法；在与其他信仰的人相处时，信徒可以坚持自己的信念，同时以尊重和爱相待。",
+        "en": "This is among Jesus' most direct claims in John, and Christian faith has always taken it to mean Jesus is the only way to know the Father. In context Jesus is answering Thomas, 'how can we know the way?', comforting disciples about to lose him: he himself is the way, and they already know it. The saying describes God opening a way to people through Jesus, not giving Christians grounds to despise others. Churches hold differing views on how God judges those who never heard the gospel; with people of other faiths, believers can hold their convictions while treating them with respect and love."
       },
       "relatedVerses": [
         4,
@@ -59,22 +57,21 @@
         7
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q3",
       "question": {
-        "zh": "「信我的人也要做比这更大的事」是什么意思？",
-        "en": "What does \"whoever believes in Me will do even greater things\" mean?"
+        "zh": "「奉我的名无论求什么，我必成就」是说只要说「奉耶稣的名」就一定得着吗？",
+        "en": "Does 'whatever you ask in my name' guarantee anything said 'in Jesus' name'?"
       },
       "answer": {
-        "zh": "耶稣说：「我所做的事，信我的人也要做，并且要做比这更大的事，因为我往父那里去」（14:12）。「更大」不太可能指神迹更惊人，因为后面没有哪位门徒比耶稣行更大的神迹。许多解经家认为，「更大」是在范围与规模上：耶稣的事工局限在巴勒斯坦，而门徒借着圣灵，将福音传向万邦。「因为我往父那里去」，说明这件事是在他得荣耀、圣灵降下之后才可能。使徒行传可以看作这一应许的开展：五旬节那天，一次讲道就有三千人归主（使徒行传 2:41）。",
-        "en": "Jesus says, \"Whoever believes in Me will do the works I have been doing, and they will do even greater things than these, because I am going to the Father\" (14:12). \"Greater\" is unlikely to mean more spectacular miracles, as no disciple outdoes Jesus' signs. Many interpreters take it as greater in scope: Jesus' ministry was confined to Palestine, while the disciples, through the Spirit, carry the gospel to all nations. \"Because I am going to the Father\" shows this became possible only after he is glorified and the Spirit is given. Acts unfolds the promise: at Pentecost one sermon brings in three thousand (Acts 2:41)."
+        "zh": "「奉我的名」不是一句结尾的咒语，而是按照耶稣的身份和心意来求，像代表他一样。13 节说明目的是「叫父因儿子得荣耀」，15 章也把应允祷告和「常在我里面，我的话也常在你们里面」连在一起（15:7）。这样的祷告会越来越与神的旨意一致。所以这不是保证我们想要的都会得到；许多真诚的祷告没有照我们所求的蒙应允，这不一定是信心不够，神有他的智慧和时间。",
+        "en": "'In my name' is not a closing formula but asking in keeping with who Jesus is and what he wills, as his representatives. Verse 13 gives the purpose, 'that the Father may be glorified in the Son', and chapter 15 ties answered prayer to 'if you remain in me and my words remain in you' (15:7). Such prayer grows ever more aligned with God's will. So it does not guarantee we get what we want; many sincere prayers are not answered as asked, and that is not necessarily lack of faith; God has his own wisdom and timing."
       },
       "relatedVerses": [
-        11,
         12,
         13,
         14
@@ -87,15 +84,14 @@
     {
       "id": "q4",
       "question": {
-        "zh": "「保惠师」是谁？为什么说是「另外一位」？",
-        "en": "Who is the \"Helper\" (Paraclete), and why \"another\"?"
+        "zh": "「保惠师」是什么意思？",
+        "en": "What does 'Paraclete' (Helper) mean?"
       },
       "answer": {
-        "zh": "「保惠师」的原文是 paraklētos，字面意思是「被召来站在旁边的人」，可以译作帮助者、安慰者、辩护者、代求者。耶稣说，父要「另外」赐给你们一位（14:16），「另外」暗示，耶稣自己也是一位保惠师，圣灵会接续他的工作。这位保惠师就是「真理的圣灵」，要永远与他们同在，并要在他们里面（14:17）。他将指教他们一切的事，并让他们想起耶稣所说的一切话（14:26）。这里同时出现了父、子、圣灵三位，是新约三位一体启示的重要经文之一。耶稣说「我不撇下你们为孤儿」（14:18），因为圣灵的来临，他们不会孤单。",
-        "en": "\"Helper\" is paraklētos, literally \"one called alongside,\" which can be rendered helper, comforter, advocate or counselor. Jesus says the Father will give \"another\" (14:16), implying Jesus himself is a Paraclete and the Spirit will carry on his work. This Helper is \"the Spirit of truth,\" who will be with them forever and be in them (14:17). He will teach them all things and bring to mind everything Jesus said (14:26). Father, Son and Spirit all appear here, one of the key New Testament passages for the doctrine of the Trinity. \"I will not leave you as orphans\" (14:18): because the Spirit comes, they will not be alone."
+        "zh": "「保惠师」原文 paraklētos，字面意思是「被呼召到身旁的人」，在法庭上可指辩护人，也可译为「训慰师」「帮助者」「安慰者」。耶稣说父要「另外」赐一位保惠师，意思是一位和耶稣一样的，耶稣自己是第一位（参约一 2:1）。圣灵要永远与门徒同在，也要住在他们里面，教导他们，叫他们想起耶稣的话。所以耶稣说「我不撇下你们为孤儿」：他离开以后，门徒并不孤单。",
+        "en": "'Helper', Greek paraklētos, literally means 'one called alongside'; in court it could mean an advocate, and it is also rendered 'Counsellor', 'Comforter'. Jesus says the Father will give 'another' Paraclete, one like Jesus, who himself is the first (see 1 John 2:1). The Spirit will be with the disciples forever, dwell in them, teach them and remind them of Jesus' words. So Jesus says 'I will not leave you as orphans': after he goes, the disciples will not be alone."
       },
       "relatedVerses": [
-        15,
         16,
         17,
         18,
@@ -109,22 +105,21 @@
     {
       "id": "q5",
       "question": {
-        "zh": "耶稣说「父是比我大的」，是不是说他不是神？",
-        "en": "Jesus says \"the Father is greater than I.\" Does that mean he is not God?"
+        "zh": "「父是比我大的」是说耶稣不是神吗？",
+        "en": "Does 'the Father is greater than I' mean Jesus is not God?"
       },
       "answer": {
-        "zh": "这句话在教会历史上被某些人用来否认耶稣的神性，但整个约翰福音都在说明相反的事：「我与父原为一」（10:30），「人看见了我，就是看见了父」（14:9）。教会历来的理解是，这句话说的是耶稣在降世为人、走向十字架这个阶段的处境：他谦卑自己，顺服父的差遣（腓立比书 2:6-8）。「因我到父那里去，就必喜乐」，门徒应当为他回到荣耀里欢喜，不应当忧愁。所以这句话不是在谈本质上的高低，而是在谈道成肉身时他所处的位置，这与他的神性并不矛盾。",
-        "en": "Some in church history used this line to deny Jesus' deity, but John's Gospel as a whole says the opposite: \"I and the Father are one\" (10:30), \"Anyone who has seen Me has seen the Father\" (14:9). The church has long understood it as describing Jesus' position in the stage of becoming human and heading to the cross: he humbled himself and obeyed the Father's sending (Philippians 2:6-8). \"If you loved Me, you would be glad that I am going to the Father\": the disciples should rejoice that he returns to glory rather than grieve. So the line is not about a difference of essence but about the position he took in the incarnation, which does not contradict his deity."
+        "zh": "28 节在教会历史上曾被用来否认耶稣的神性，例如四世纪的亚流派。但约翰福音同时说「道就是神」（1:1）、「我与父原为一」（10:30）。多数教父的理解是：耶稣说这话时取了人的样式，在地上的使命中顺服父，是从角色和地位上说父比他大，而不是在本质上低于父。上下文中，耶稣的意思是：他回到父那里，是回到荣耀之中，门徒若爱他，就应当为此喜乐，而不是只为失去他忧愁。",
+        "en": "Verse 28 was used in church history to deny Jesus' divinity, for instance by the fourth-century Arians. But John also says 'the Word was God' (1:1) and 'I and the Father are one' (10:30). Most church fathers read it as Jesus speaking in his human state and earthly mission of obedience: the Father is greater in role and position, not superior in nature. In context Jesus means his return to the Father is a return to glory, and if the disciples loved him they would rejoice rather than only grieve their loss."
       },
       "relatedVerses": [
         9,
         10,
-        11,
         28
       ],
       "tag": {
-        "zh": "常见误解",
-        "en": "Common Misreadings"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -132,15 +127,33 @@
     {
       "id": "h1",
       "verses": [
+        1
+      ],
+      "title": {
+        "zh": "你们心里不要忧愁",
+        "en": "Do Not Let Your Hearts Be Troubled"
+      },
+      "note": {
+        "zh": "耶稣在离别前安慰门徒。",
+        "en": "Jesus comforts his disciples before parting."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
         6
       ],
       "title": {
         "zh": "我就是道路、真理、生命",
-        "en": "I am the way, the truth and the life"
+        "en": "The Way, the Truth and the Life"
       },
       "note": {
-        "zh": "这是七个「我是」中的第六个。多马问的是「路」，耶稣回答的是「我」。信仰的中心不是一套系统，而是一个人。",
-        "en": "The sixth of the seven \"I am\" sayings. Thomas asks about a road and Jesus answers with himself. The center of faith is not a system but a person."
+        "zh": "认识父的道路就是耶稣自己。",
+        "en": "Jesus himself is the way to the Father."
       },
       "badge": {
         "zh": "金句",
@@ -148,39 +161,39 @@
       }
     },
     {
-      "id": "h2",
+      "id": "h3",
       "verses": [
-        9
+        18
       ],
       "title": {
-        "zh": "看见我，就是看见父",
-        "en": "Seeing me is seeing the Father"
+        "zh": "我不撇下你们为孤儿",
+        "en": "Not Left as Orphans"
       },
       "note": {
-        "zh": "腓力说：「求主将父显给我们看。」耶稣回答的方式是：你和我同在这么久了，还不认识我吗？想知道神是什么样的，看耶稣就够了。",
-        "en": "Philip says, \"Show us the Father.\" Jesus' reply is that after so long together, they should know him. To know what God is like, look at Jesus."
+        "zh": "圣灵要永远与门徒同在。",
+        "en": "The Spirit will be with them forever."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
         27
       ],
       "title": {
-        "zh": "我留下平安给你们",
-        "en": "Peace I leave with you"
+        "zh": "我将我的平安赐给你们",
+        "en": "My Peace I Give You"
       },
       "note": {
-        "zh": "这是耶稣在离别前的遗赠，不是世人所给的平安（没有麻烦），而是一种在麻烦中仍然存在的平安。「我所赐的，不像世人所赐的。」",
-        "en": "A parting gift from Jesus: not the world's peace (absence of trouble) but a peace that remains within trouble. \"I do not give to you as the world gives.\""
+        "zh": "不像世人所赐的平安。",
+        "en": "Peace unlike the world's."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     }
   ],
@@ -189,45 +202,45 @@
       "verse": 2,
       "word": "住处",
       "note": {
-        "zh": "原文 monai，意思是「居住的地方」。拉丁译本译成 mansiones，英文早期译本因此作 mansions。",
-        "en": "The Greek monai means \"places to stay.\" The Latin mansiones led early English versions to \"mansions.\""
+        "zh": "原文 monai，可长久居住之处。",
+        "en": "Greek monai, places to dwell permanently."
       }
     },
     {
       "verse": 5,
       "word": "多马",
       "note": {
-        "zh": "他在约翰福音里以坦率的发问著称（11:16、14:5、20:24-29）。他的问题使得耶稣说出「道路、真理、生命」。",
-        "en": "Known in John for his candid questions (11:16; 14:5; 20:24-29). His question draws out \"the way, the truth and the life.\""
+        "zh": "诚实地说出自己不明白的门徒。",
+        "en": "The disciple who honestly voiced what he did not understand."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "腓力",
+      "note": {
+        "zh": "伯赛大人，最早跟从耶稣的门徒之一。",
+        "en": "From Bethsaida, among the first to follow Jesus."
       }
     },
     {
       "verse": 16,
       "word": "保惠师",
       "note": {
-        "zh": "原文 paraklētos，有帮助者、安慰者、辩护者之意。约翰福音 14-16 章共五次提到。",
-        "en": "The Greek paraklētos means helper, comforter, advocate. It occurs five times in John 14-16."
+        "zh": "原文 paraklētos，被呼召到身旁的帮助者。",
+        "en": "Greek paraklētos, one called alongside to help."
       }
     },
     {
-      "verse": 27,
-      "word": "平安",
+      "verse": 22,
+      "word": "犹大（不是加略人犹大）",
       "note": {
-        "zh": "希伯来语 shalom 的背景，指完整、安好、与神与人和谐的状态，是犹太人常用的问候语。",
-        "en": "Rooted in the Hebrew shalom: wholeness, well-being, harmony with God and others, a common Jewish greeting."
-      }
-    },
-    {
-      "verse": 30,
-      "word": "这世界的王",
-      "note": {
-        "zh": "指撒但。耶稣说他对自己毫无所有，也就是没有任何权柄可以辖制他。",
-        "en": "Refers to Satan. Jesus says he has no hold on him, no power to master him."
+        "zh": "可能就是路 6:16 雅各的儿子犹大。",
+        "en": "Probably Judas son of James (Luke 6:16)."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "在担忧的夜晚，不妨读一读耶稣这几句话：「你们心里不要忧愁；你们信神，也当信我。」不必逼自己立刻平静，只要把担心的事一件一件说给他听，然后承认，平安是他给的，不是我们挤出来的。",
-    "en": "On an anxious night, read Jesus' words: \"Do not let your hearts be troubled. You believe in God; believe also in Me.\" You need not force yourself calm; tell him your worries one by one and admit that peace is something he gives, not something we squeeze out."
+    "zh": "在离别的前夜，耶稣先安慰门徒「你们心里不要忧愁」，应许为他们预备地方、赐下保惠师和他的平安。今天如果你心里忧愁或胆怯，可以把这些话慢慢读一遍，求圣灵叫你想起耶稣的话，并领受他所赐、不像世人所赐的平安。",
+    "en": "On the eve of parting Jesus first comforted his disciples, 'Do not let your hearts be troubled', promising a place prepared, the Helper and his peace. If your heart is troubled or afraid today, read these words slowly, ask the Spirit to remind you of Jesus' words, and receive the peace he gives, unlike the world's."
   }
 }
