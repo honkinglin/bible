@@ -2,42 +2,61 @@
   "bookId": "acts",
   "chapter": 2,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 2 章：五旬节",
-    "en": "Acts 2: Pentecost"
+    "zh": "使徒行传 第 2 章：五旬节圣灵降临",
+    "en": "Acts 2: Pentecost: The Spirit Comes"
   },
   "subtitle": {
-    "zh": "你们各人要悔改，奉耶稣基督的名受洗，叫你们的罪得赦，就必领受所赐的圣灵",
-    "en": "Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit."
+    "zh": "都恒心遵守使徒的教训，彼此交接，擘饼，祈祷",
+    "en": "They devoted themselves to the apostles' teaching and to the fellowship, to the breaking of bread and to prayer"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "五旬节到了，门徒聚在一处，忽然有风声，火焰般的舌头落在各人头上，他们被圣灵充满，说起别国的话来（1–4）。从各国来的犹太人听见自己的乡谈，有的惊讶，有的讥诮说是喝醉了（5–13）。彼得站起来，引用约珥书，说这是先知的应验（14–21）；接着宣讲耶稣被钉、神叫他复活，并引用大卫的诗篇（22–36）。听众扎心问怎么办，彼得说悔改受洗，约有三千人加入（37–41）。信徒恒心遵守教训、擘饼、祈祷、凡物公用（42–47）。",
-    "en": "At Pentecost the disciples gather; a sound like wind and tongues of fire rest on each; filled with the Spirit they speak other languages (1–4). Jews from many nations hear their own tongues; some marvel, others mock that they are drunk (5–13). Peter rises and cites Joel (14–21), then preaches Jesus crucified and raised, citing David's psalms (22–36). Cut to the heart, the crowd asks what to do; Peter says repent and be baptized; about three thousand join (37–41). The believers devote themselves to teaching, fellowship, bread and prayer, sharing goods (42–47)."
+    "zh": "五旬节那天，门徒聚集在一处，忽然有响声如大风，又有舌头如火焰落在各人头上，他们被圣灵充满，说起别国的话来（1–4）。从各地来过节的犹太人听见门徒用他们的乡谈说神的大作为，有人纳闷，有人讥诮说他们是新酒灌满了（5–13）。彼得站起来说这正是约珥所说的，神要将他的灵浇灌凡有血气的；他宣讲耶稣被钉十字架，神却叫他复活，立他为主为基督（14–36）。众人扎心，彼得叫他们悔改受洗，那天约添了三千人（37–41）。信徒恒心遵守使徒的教训，彼此交接，擘饼祈祷，凡物公用，主将得救的人天天加给他们（42–47）。",
+    "en": "At Pentecost the disciples are together when a sound like a mighty wind comes and tongues as of fire rest on each; filled with the Spirit, they speak in other languages (1–4). Jews from many lands, in town for the feast, hear them speak of God's mighty works in their own languages; some are amazed, others mock that they are drunk (5–13). Peter says this is what Joel foretold, God pouring out his Spirit on all people; he proclaims that Jesus was crucified but God raised him and made him Lord and Christ (14–36). Cut to the heart, the crowd is told to repent and be baptised, and about three thousand are added (37–41). The believers devote themselves to the apostles' teaching, fellowship, breaking of bread and prayer, share their goods, and the Lord adds to their number daily (42–47)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "「说起别国的话」是什么？",
-        "en": "What is speaking 'other languages'?"
+        "zh": "为什么圣灵是在五旬节降临？",
+        "en": "Why did the Spirit come at Pentecost?"
       },
       "answer": {
-        "zh": "这里的情景是各国的人各自听见自己的乡谈，说明福音是为万国的。这与巴别塔的混乱形成对照（创世记 11 章）。基督教内部对这一事件与后来的「方言」是否同一类，有不同的理解。",
-        "en": "People from many nations each hear their own language, showing the gospel is for all nations, a counterpoint to Babel (Genesis 11). Christians differ on whether this and later 'tongues' are the same."
+        "zh": "五旬节（希腊文 Pentēkostē，「第五十」）是逾越节后第五十天的节期，希伯来文称为七七节，是庆祝麦子收割、献上初熟果子的节日（利 23:15–21）。后来的犹太传统也把这个节期与在西奈山颁布律法联系起来，但这个联系出现的时间学者有讨论。圣灵在这天降临，有收割初熟果子的象征：那天约有三千人归主。当时各地的犹太人上耶路撒冷过节，也使福音一开始就传给来自许多地方的人。",
+        "en": "Pentecost (Greek Pentēkostē, 'fiftieth') was the feast on the fiftieth day after Passover, in Hebrew the Feast of Weeks, celebrating the wheat harvest with an offering of firstfruits (Lev 23:15–21). Later Jewish tradition also linked the feast with the giving of the law at Sinai, though scholars discuss when that link arose. The Spirit's coming on this day carries the symbolism of a firstfruits harvest: about three thousand believed. Jews from many lands came to Jerusalem for the feast, so from the start the gospel reached people from many places."
+      },
+      "relatedVerses": [
+        1,
+        5,
+        9,
+        10,
+        11
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "门徒说的「别国的话」是什么？今天还有说方言的恩赐吗？",
+        "en": "What were the 'other tongues', and does the gift of tongues continue today?"
+      },
+      "answer": {
+        "zh": "6–8 节说众人各自听见门徒用自己的乡谈说话，所以使徒行传 2 章的「别国的话」通常被理解为真实的外国语言。哥林多前书 12–14 章所说的方言，需要有人翻出来才能明白，有学者认为那是另一种不同的现象。关于今天是否还有方言的恩赐，教会有不同看法：「终止论」认为这类神迹性的恩赐在使徒时代后已经停止；灵恩派和五旬节派认为圣灵仍然赐下这些恩赐；也有许多教会持开放但审慎的态度。各方都同意，恩赐的目的是造就人，而不是区分属灵等级。",
+        "en": "Verses 6–8 say each person heard the disciples in their own language, so the 'other tongues' of Acts 2 are usually understood as real foreign languages. The tongues of 1 Corinthians 12–14 required interpretation to be understood, and some scholars see that as a different phenomenon. On whether the gift of tongues continues, churches differ: 'cessationists' hold that such miraculous gifts ceased after the apostolic age; charismatic and Pentecostal churches believe the Spirit still gives them; many others take an open but cautious view. All agree gifts exist to build others up, not to rank spirituality."
       },
       "relatedVerses": [
         4,
-        5,
         6,
         7,
         8,
-        9,
-        10,
         11
       ],
       "tag": {
@@ -46,64 +65,40 @@
       }
     },
     {
-      "id": "q2",
-      "question": {
-        "zh": "为什么引用约珥书？",
-        "en": "Why cite Joel?"
-      },
-      "answer": {
-        "zh": "约珥预言神要将灵浇灌「凡有血气的」，不分男女老少。彼得借此说，这一天已经到来。读者可以注意：圣灵不只给特定的人，而是给所有人。关于天象的部分（19–20 节）不应拿来推算末日。",
-        "en": "Joel foretold God's Spirit poured on 'all flesh', regardless of sex or age; Peter says that day has come. The Spirit is not for a few. The cosmic signs (vv. 19–20) must not be used to compute the end."
-      },
-      "relatedVerses": [
-        16,
-        17,
-        18,
-        19,
-        20,
-        21
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
       "id": "q3",
       "question": {
-        "zh": "22–36 节「你们钉死他」怎么读？",
-        "en": "How should 'you crucified him' (vv. 22–36) be read?"
+        "zh": "彼得说「你们把他钉在十字架上」，是说犹太人要为耶稣的死负责吗？",
+        "en": "When Peter says 'you crucified him', is he blaming the Jewish people?"
       },
       "answer": {
-        "zh": "彼得是对当时耶路撒冷的听众说话，并强调这也是神预定的计划（23 节）。这些话不应被用来指责今天的犹太人或任何族群；基督教历史上曾有人这样滥用，是错误的。使徒们自己也是犹太人。",
-        "en": "Peter addresses the Jerusalem audience and stresses that God's plan was at work (v. 23). These words must never be used to blame Jews today or any group; some in history misused them wrongly. The apostles themselves were Jews."
+        "zh": "23 节和 36 节彼得对耶路撒冷的群众说「你们」钉死了耶稣。说话的彼得自己是犹太人，听众也是他的同胞，这是先知式的呼吁，目的是要人悔改，而不是定一个民族的罪。彼得同时说耶稣是「按着神的定旨先见被交与人」，又说是借着「无法之人的手」，指罗马人。3:17 他也说「你们做这事是出于不知，你们的官长也是如此」。历史上把这类经文当作指控犹太民族世世代代有罪的根据，是严重的误用；基督教信仰认为耶稣是为全人类的罪而死。",
+        "en": "In verses 23 and 36 Peter tells the Jerusalem crowd 'you' crucified Jesus. Peter was himself a Jew addressing his own people; this is a prophetic call to repentance, not the condemnation of a nation. Peter also says Jesus was handed over 'by God's set purpose and foreknowledge' and killed 'by the hands of lawless men', meaning the Romans. In 3:17 he adds, 'you acted in ignorance, as did your leaders.' Using such texts historically to charge the Jewish people with guilt across generations is a grave misuse; Christian faith holds that Jesus died for the sins of all humanity."
       },
       "relatedVerses": [
         22,
         23,
-        24,
-        36
+        36,
+        37
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "38 节的悔改与受洗是什么关系？",
-        "en": "How do repentance and baptism relate in v. 38?"
+        "zh": "「奉耶稣基督的名受洗，叫你们的罪得赦」是说受洗才能得救吗？",
+        "en": "Does 'be baptised for the forgiveness of sins' mean baptism is necessary for salvation?"
       },
       "answer": {
-        "zh": "悔改是转向，受洗是公开的表示，两者在这里并列。教会传统对受洗与罪得赦、圣灵之间的关系有不同的理解。读者可以并列了解。",
-        "en": "Repentance is turning; baptism the public sign. Church traditions differ on how baptism relates to forgiveness and the Spirit. Readers may hold the views side by side."
+        "zh": "38 节是关于洗礼意义讨论最多的经文之一。天主教、东正教和部分新教传统认为洗礼是神施恩的途径，与罪得赦免有实际的关联；许多新教传统认为洗礼是对已经发生的悔改和信心的公开见证，罪得赦免是借着信心，「为了」（原文 eis）可以理解为「因为」或「指向」。经文中悔改和受洗是连在一起的，在早期教会中两者通常同时发生。各传统都同意，洗礼不是一个可以离开信心而机械生效的仪式。",
+        "en": "Verse 38 is among the most discussed texts on baptism. Catholic, Orthodox and some Protestant traditions see baptism as a means of God's grace truly connected with forgiveness; many Protestant traditions see it as public testimony to repentance and faith already present, with forgiveness through faith, reading 'for' (Greek eis) as 'in view of' or 'with reference to'. In the text repentance and baptism belong together, and in the early church they usually happened together. All traditions agree baptism is not a rite that works mechanically apart from faith."
       },
       "relatedVerses": [
         37,
         38,
         39,
-        40,
         41
       ],
       "tag": {
@@ -114,20 +109,18 @@
     {
       "id": "q5",
       "question": {
-        "zh": "44–45 节「凡物公用」是现代制度的依据吗？",
-        "en": "Is 'all things in common' (vv. 44–45) a basis for a system today?"
+        "zh": "「凡物公用」是要求基督徒放弃私有财产吗？",
+        "en": "Does 'they had everything in common' require Christians to give up private property?"
       },
       "answer": {
-        "zh": "这是早期耶路撒冷信徒的自愿分享，目的是照各人所需。它是爱的表现，不是强制的制度；后来的使徒行传中也没有要求每个教会照做。读者不应用它来为任何政治或经济制度辩护。",
-        "en": "It was voluntary sharing by early Jerusalem believers according to need, an expression of love, not compulsion; Acts does not require every church to copy it. It must not defend any political or economic system."
+        "zh": "44–45 节说信的人凡物公用，卖了田产家业，照各人所需用的分给各人。这是出于圣灵感动的自愿行为，而不是强制的制度：5:4 彼得对亚拿尼亚说，田地没有卖时是你自己的，卖了价银也由你作主。2:46 也说他们「在家中擘饼」，表示仍有自己的房屋。所以这段经文不是在规定某种经济制度，而是描述一个因爱而慷慨分享、「内中也没有一个缺乏的」（4:34）群体。这对今天的教会是挑战：信徒是否愿意照顾彼此的需要？",
+        "en": "Verses 44–45 say the believers had everything in common, selling property and possessions to give to anyone in need. This was voluntary, prompted by the Spirit, not an enforced system: in 5:4 Peter tells Ananias the land was his before it was sold, and the money was at his disposal after. 2:46 says they 'broke bread in their homes', so they still had houses. The passage does not prescribe an economic system but describes a community that shared generously out of love, with 'no needy person among them' (4:34). It challenges churches today: are believers willing to meet one another's needs?"
       },
       "relatedVerses": [
         42,
-        43,
         44,
         45,
-        46,
-        47
+        46
       ],
       "tag": {
         "zh": "常见误解",
@@ -139,18 +132,15 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
         4
       ],
       "title": {
-        "zh": "圣灵降临",
-        "en": "The Spirit Comes"
+        "zh": "都被圣灵充满",
+        "en": "All Filled with the Spirit"
       },
       "note": {
-        "zh": "风声、火焰般的舌头，门徒被圣灵充满。",
-        "en": "Wind, flame-like tongues, the disciples filled with the Spirit."
+        "zh": "教会的诞生。",
+        "en": "The birth of the church."
       },
       "badge": {
         "zh": "关键转折",
@@ -160,95 +150,55 @@
     {
       "id": "h2",
       "verses": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
+        17
       ],
       "title": {
-        "zh": "各人的乡谈",
-        "en": "Each in Their Own Language"
+        "zh": "浇灌凡有血气的",
+        "en": "Poured Out on All People"
       },
       "note": {
-        "zh": "各国的人听见神的大作为。",
-        "en": "People from many nations hear God's deeds."
+        "zh": "圣灵临到男女老少。",
+        "en": "The Spirit comes on young and old, men and women."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h3",
       "verses": [
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35,
-        36
+        37
       ],
       "title": {
-        "zh": "彼得的讲道",
-        "en": "Peter's Sermon"
+        "zh": "我们当怎样行",
+        "en": "What Shall We Do?"
       },
       "note": {
-        "zh": "约珥书与诗篇的应验，耶稣是主，是基督。",
-        "en": "Joel and the Psalms fulfilled; Jesus is Lord and Christ."
+        "zh": "听道的人扎心。",
+        "en": "Hearers cut to the heart."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     },
     {
       "id": "h4",
       "verses": [
-        37,
-        38,
-        39,
-        40,
-        41,
-        42,
-        43,
-        44,
-        45,
-        46,
-        47
+        42
       ],
       "title": {
-        "zh": "悔改与共同生活",
-        "en": "Repentance and Common Life"
+        "zh": "恒心遵守使徒的教训",
+        "en": "Devoted to the Apostles' Teaching"
       },
       "note": {
-        "zh": "三千人受洗，恒心学习、擘饼、祈祷、分享。",
-        "en": "Three thousand baptized; teaching, bread, prayer, sharing."
+        "zh": "早期教会的四个特征。",
+        "en": "Four marks of the early church."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     }
   ],
@@ -257,45 +207,45 @@
       "verse": 1,
       "word": "五旬节",
       "note": {
-        "zh": "收割的节期，逾越节后五十日。",
-        "en": "A harvest feast fifty days after Passover."
+        "zh": "逾越节后第五十天，七七节。",
+        "en": "The fiftieth day after Passover, the Feast of Weeks."
       }
     },
     {
-      "verse": 4,
-      "word": "口才",
+      "verse": 9,
+      "word": "帕提亚人",
       "note": {
-        "zh": "圣灵所赐的话语。",
-        "en": "Speech given by the Spirit."
+        "zh": "来自罗马帝国以东的帕提亚帝国。",
+        "en": "From the Parthian Empire east of Rome."
       }
     },
     {
-      "verse": 21,
-      "word": "求告主名",
+      "verse": 15,
+      "word": "巳初",
       "note": {
-        "zh": "约珥书 2:32 的引用。",
-        "en": "Quoted from Joel 2:32."
+        "zh": "上午九点，喝醉的说法不合理。",
+        "en": "Nine o'clock, too early for drunkenness."
       }
     },
     {
-      "verse": 37,
-      "word": "扎心",
+      "verse": 25,
+      "word": "大卫指着他说",
       "note": {
-        "zh": "深刻的悔疚。",
-        "en": "Deep conviction."
+        "zh": "引自诗篇 16:8–11。",
+        "en": "From Psalm 16:8–11."
       }
     },
     {
       "verse": 42,
       "word": "擘饼",
       "note": {
-        "zh": "共同的餐与纪念。",
-        "en": "The shared meal and remembrance."
+        "zh": "可能包括圣餐和共同用饭。",
+        "en": "Probably the Lord's Supper and shared meals."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "圣灵不只给少数人，而是给所有人。今天你可以在生活里留意：有谁在你的身边需要听到「他自己的语言」？",
-    "en": "The Spirit is for all, not a few. Today notice: who near you needs to hear things in their own language?"
+    "zh": "五旬节那天，圣灵把来自各地、说不同语言的人聚在一起，形成一个彼此分享、恒切祷告的群体。今天可以想一想，你所在的教会或小组，在使徒的教训、彼此交接、擘饼、祈祷这四方面，哪一方面最需要加强；也可以留意身边是否有人有需要，是你可以帮补的。",
+    "en": "At Pentecost the Spirit gathered people from many places and languages into a community that shared and prayed together. Today consider which of the four, the apostles' teaching, fellowship, breaking bread and prayer, most needs strengthening in your church or group; and notice whether someone near you has a need you could help meet."
   }
 }

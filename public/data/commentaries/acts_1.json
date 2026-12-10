@@ -2,55 +2,57 @@
   "bookId": "acts",
   "chapter": 1,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 1 章：等候与见证",
-    "en": "Acts 1: Waiting and Witnessing"
+    "zh": "使徒行传 第 1 章：升天与等候圣灵",
+    "en": "Acts 1: The Ascension and Waiting for the Spirit"
   },
   "subtitle": {
-    "zh": "但圣灵降临在你们身上，你们就必得着能力，并要在耶路撒冷、犹太全地，和撒马利亚，直到地极，作我的见证",
-    "en": "But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth."
+    "zh": "圣灵降临在你们身上，你们就必得着能力",
+    "en": "you will receive power when the Holy Spirit comes upon you"
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "路加向提阿非罗交代前书之后的故事：耶稣复活后四十天向使徒显现，讲神国的事，吩咐他们等候圣灵（1–5）。门徒问是否此时复兴以色列国，耶稣说时候日期不是他们可以知道的，但圣灵降临，他们要作见证，从耶路撒冷直到地极（6–8）。耶稣被云彩接去，两位白衣人说他还要怎样去、怎样来（9–11）。门徒回到楼房同心祷告（12–14）。彼得提议补选犹大的缺，祷告后摇签，马提亚加入十一使徒（15–26）。",
-    "en": "Luke resumes after his first book: for forty days the risen Jesus appears and speaks of God's kingdom, telling the apostles to wait for the Spirit (1–5). Asked whether he will now restore Israel's kingdom, Jesus says times are not for them to know, but the Spirit will make them witnesses from Jerusalem to the ends of the earth (6–8). He is taken up in a cloud; two men in white say he will come in the same way (9–11). The disciples pray together in the upper room (12–14). Peter proposes replacing Judas; after prayer lots are cast and Matthias joins the eleven (15–26)."
+    "zh": "路加对提阿非罗说，前书记载了耶稣所行所教训的，耶稣复活后四十天向使徒显现，讲说神国的事，吩咐他们在耶路撒冷等候父所应许的圣灵（1–5）。门徒问他是否这时复兴以色列国，耶稣说时候日期不是他们可以知道的，但圣灵降临后他们要得着能力，在耶路撒冷、犹太、撒马利亚，直到地极作他的见证（6–8）。说完这话他就被取上升，两个穿白衣的人说他还要怎样来（9–11）。门徒回到耶路撒冷，同心合意恒切祷告（12–14）。彼得提到犹大的结局，众人摇签选出马提亚补上使徒的职分（15–26）。",
+    "en": "Luke tells Theophilus that his former book recorded what Jesus did and taught; after rising, Jesus appeared to the apostles for forty days speaking of God's kingdom and told them to wait in Jerusalem for the promised Spirit (1–5). Asked whether he would now restore the kingdom to Israel, Jesus says the times are not theirs to know, but when the Spirit comes they will receive power and be his witnesses in Jerusalem, Judea, Samaria and to the ends of the earth (6–8). Then he is taken up, and two men in white say he will come back the same way (9–11). The disciples return to Jerusalem and pray together constantly (12–14). Peter speaks of Judas's end, and they cast lots and choose Matthias to fill the apostolic office (15–26)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "门徒为什么问「复兴以色列国」？",
-        "en": "Why do the disciples ask about 'restoring the kingdom'?"
+        "zh": "使徒行传和路加福音是什么关系？",
+        "en": "How is Acts related to Luke's Gospel?"
       },
       "answer": {
-        "zh": "他们带着当时的期待：弥赛亚要复兴以色列。耶稣没有否定这个盼望，却把焦点转到当下的使命：作见证。他说时候日期是父的权柄所定，不是人可以知道的。读者不应借此推算末日的日期。",
-        "en": "They carry the expectation that the Messiah will restore Israel. Jesus does not deny it but turns to present mission: witness. Times are set by the Father's authority; no one should use this to calculate the end."
+        "zh": "1 节说「提阿非罗啊，我已经作了前书」，路加福音 1:3 也是写给提阿非罗的，所以学者普遍认为路加福音和使徒行传是同一位作者写的上下两卷，常合称「路加著作」。前书记载耶稣「开头」所行所教训的，暗示这卷书继续记载复活升天的耶稣借着圣灵和教会所做的事。传统认为作者是保罗的同工、医生路加（西 4:14），书中有几段用「我们」叙述（如 16:10 起），可能表示作者亲身参与了部分旅程。提阿非罗的身份不详，名字意思是「爱神的人」。",
+        "en": "Verse 1 says 'In my former book, Theophilus', and Luke 1:3 is also addressed to Theophilus, so scholars widely agree that Luke and Acts are two volumes by one author, often called 'Luke-Acts'. The former book recorded what Jesus 'began' to do and teach, implying that this book continues what the risen, ascended Jesus does through the Spirit and the church. Tradition names the author as Luke the physician, Paul's companion (Col 4:14), and several 'we' passages (from 16:10) may indicate the author took part in some journeys. Theophilus's identity is unknown; the name means 'friend of God'."
       },
       "relatedVerses": [
-        6,
-        7,
-        8
+        1,
+        2,
+        3
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "8 节的地理次序有什么意义？",
-        "en": "What is the significance of the geography in v. 8?"
+        "zh": "1:8 为什么常被看作全书的大纲？",
+        "en": "Why is 1:8 often seen as the outline of the whole book?"
       },
       "answer": {
-        "zh": "耶路撒冷、犹太、撒马利亚、地极，大致是全书的结构：福音从城市向周边、再向外邦扩展。这也说明「见证」是越过界线的任务。",
-        "en": "Jerusalem, Judea, Samaria and the ends of the earth roughly outline the book: the gospel moves outward across boundaries."
+        "zh": "耶稣说门徒要「在耶路撒冷、犹太全地，和撒马利亚，直到地极」作他的见证。使徒行传的叙事大致就是按这个顺序展开的：1–7 章福音在耶路撒冷传开，8 章因逼迫传到犹太和撒马利亚，9 章以后借着保罗等人传到外邦世界，最后 28 章保罗到了帝国的首都罗马。门徒原本问的是以色列国的复兴（6 节），耶稣没有否认神对以色列的计划，却把他们的眼光扩展到全世界，并且指出能力的来源不是政治力量，而是圣灵。",
+        "en": "Jesus says the disciples will be his witnesses 'in Jerusalem, and in all Judea and Samaria, and to the ends of the earth'. Acts unfolds roughly in this order: chapters 1–7 the gospel spreads in Jerusalem; chapter 8 persecution carries it to Judea and Samaria; from chapter 9 it reaches the Gentile world through Paul and others; and in chapter 28 Paul arrives in Rome, the imperial capital. The disciples had asked about restoring Israel's kingdom (v. 6); Jesus did not deny God's plan for Israel but widened their horizon to the whole world, and named the source of power not as political force but the Holy Spirit."
       },
       "relatedVerses": [
+        6,
+        7,
         8
       ],
       "tag": {
@@ -61,39 +63,37 @@
     {
       "id": "q3",
       "question": {
-        "zh": "升天与「还要怎样来」是什么意思？",
-        "en": "What do the ascension and 'will come in the same way' mean?"
+        "zh": "「时候、日期，不是你们可以知道的」对今天关心末世的人有什么提醒？",
+        "en": "What does 'it is not for you to know the times or dates' say to those preoccupied with the end times?"
       },
       "answer": {
-        "zh": "云彩是神同在的常见象征。两个白衣人的话提醒门徒：不要只站着望天，要去做被交托的事。关于再来的方式与时间，有不同的神学传统；经文本身强调的是盼望与使命，不是日期。",
-        "en": "Cloud is a common sign of God's presence. The men in white tell the disciples not to stand gazing but to do the task given. Traditions differ on manner and timing of the return; the text stresses hope and mission, not dates."
+        "zh": "门徒想知道神的国什么时候复兴，耶稣回答说，父凭自己的权柄所定的时候日期，不是他们可以知道的。历史上不断有人推算耶稣再来的具体日期，结果都落空了，有时还造成信徒变卖家产、灰心失望等伤害。耶稣没有满足门徒对时间表的好奇，而是把他们的注意力转向眼前的使命：领受圣灵的能力，作他的见证。11 节天使的话也有同样的意思：「你们为什么站着望天呢？」盼望主再来，应当使人更忠心地生活，而不是只顾猜测日期。",
+        "en": "The disciples wanted to know when God's kingdom would be restored; Jesus said the times and dates set by the Father's authority were not for them to know. Throughout history people have calculated the date of Jesus' return, always wrongly, sometimes causing harm as believers sold their property or lost heart. Jesus did not satisfy curiosity about a timetable but turned attention to the task at hand: receive the Spirit's power and be his witnesses. The angels' words in verse 11 make the same point: 'why do you stand here looking into the sky?' Hope of the Lord's return should make people live more faithfully, not just speculate about dates."
       },
       "relatedVerses": [
-        9,
-        10,
+        6,
+        7,
         11
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "犹大之死的两种记载怎样看？",
-        "en": "How should the two accounts of Judas's death be viewed?"
+        "zh": "犹大的死在马太福音和使徒行传中的记载为什么不同？",
+        "en": "Why do Matthew and Acts describe Judas's death differently?"
       },
       "answer": {
-        "zh": "18–19 节与马太福音 27 章的叙述细节不同（马太记他上吊）。学者有多种调和的方式。重点是犹大失去使徒的职分。读者不必对细节做过度的断定，也不应借此对任何自杀者或其家人作论断。",
-        "en": "Verses 18–19 differ in detail from Matthew 27 (Matthew has hanging). Scholars harmonize in several ways; the point is Judas lost the apostolic place. Avoid overconfidence on details and never use it to judge anyone who died by suicide or their families."
+        "zh": "马太福音 27:5 说犹大出去吊死了，祭司长用那银子买了窑户的一块田；使徒行传 1:18 说他用作恶的工价买了一块田，身子仆倒，肚腹崩裂。自古以来有几种调和的解释：有人认为犹大上吊后绳子断了或尸体坠落，因而肚腹崩裂；关于买田，祭司长用他的钱买田，也可以说是他「用工价买了」田。也有学者认为两卷书保存了不同的传统，各有侧重。两处记载都把那块田称为「血田」，并都强调犹大悲惨的结局。",
+        "en": "Matthew 27:5 says Judas went out and hanged himself, and the chief priests used the silver to buy a potter's field; Acts 1:18 says he bought a field with his reward, fell headlong and burst open. Several harmonisations go back to antiquity: perhaps after he hanged himself the rope broke or the body fell, bursting open; as for the field, since the priests bought it with his money, it could be said he 'acquired' it with his wages. Some scholars think the two books preserve different traditions with different emphases. Both call the field the 'Field of Blood' and stress Judas's tragic end."
       },
       "relatedVerses": [
         16,
-        17,
         18,
-        19,
-        20
+        19
       ],
       "tag": {
         "zh": "难读经文",
@@ -103,21 +103,23 @@
     {
       "id": "q5",
       "question": {
-        "zh": "摇签选马提亚是好榜样吗？",
-        "en": "Is casting lots for Matthias a model?"
+        "zh": "使徒用摇签来决定马提亚，今天的教会也应当这样做决定吗？",
+        "en": "The apostles chose Matthias by casting lots: should churches decide that way today?"
       },
       "answer": {
-        "zh": "摇签是旧约的做法（箴言 16:33）。之后的使徒行传不再用它，而是更多强调圣灵。读者不必把它当作今天做决定的方法，但可以看见祷告与群体共同寻求。",
-        "en": "Casting lots was an Old Testament practice (Proverbs 16:33). Acts later stresses the Spirit instead. It need not be a method today, but shows prayer and communal seeking."
+        "zh": "摇签在旧约中是常见的寻求神旨意的方式（如利 16:8、箴 16:33）。使徒们先按条件选出两位合格的人，就是从约翰施洗起一直与他们同在、见证耶稣复活的人，然后祷告，再摇签。值得注意的是，这是新约中最后一次记载用摇签做决定，在圣灵降临之后，使徒行传中的决定多是借着祷告、讨论和圣灵的引导（如 15 章）。所以多数教会认为这不是今天必须遵循的方法，但其中的原则仍然有用：先按清楚的标准筛选，再在祷告中寻求神的带领。",
+        "en": "Casting lots was a common Old Testament way of seeking God's will (e.g., Lev 16:8; Prov 16:33). The apostles first chose two qualified men, those who had been with them from John's baptism and witnessed the resurrection, then prayed and cast lots. Notably, this is the last time the New Testament records a decision made by lot; after Pentecost, decisions in Acts are mostly reached through prayer, discussion and the Spirit's guidance (e.g., ch. 15). So most churches do not see it as a required method today, but the principles remain useful: screen by clear criteria, then seek God's guidance in prayer."
       },
       "relatedVerses": [
+        21,
+        22,
         23,
         24,
         26
       ],
       "tag": {
-        "zh": "争议问题",
-        "en": "Contested Issues"
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
       }
     }
   ],
@@ -125,39 +127,33 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5
+        8
       ],
       "title": {
-        "zh": "等候圣灵的应许",
-        "en": "Wait for the Promise"
+        "zh": "作我的见证",
+        "en": "My Witnesses"
       },
       "note": {
-        "zh": "耶稣吩咐使徒不要离开耶路撒冷，等候圣灵的洗。",
-        "en": "Jesus tells them to stay in Jerusalem and wait for the Spirit."
+        "zh": "福音要传到地极。",
+        "en": "The gospel will reach the ends of the earth."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h2",
       "verses": [
-        6,
-        7,
-        8
+        9
       ],
       "title": {
-        "zh": "作见证",
-        "en": "Be My Witnesses"
+        "zh": "有一朵云彩把他接去",
+        "en": "A Cloud Took Him"
       },
       "note": {
-        "zh": "圣灵赐能力，使门徒作见证，直到地极。",
-        "en": "The Spirit gives power to witness to the ends of the earth."
+        "zh": "耶稣升天。",
+        "en": "Jesus ascends."
       },
       "badge": {
         "zh": "关键转折",
@@ -167,17 +163,15 @@
     {
       "id": "h3",
       "verses": [
-        9,
-        10,
         11
       ],
       "title": {
-        "zh": "被接升天",
-        "en": "The Ascension"
+        "zh": "他还要怎样来",
+        "en": "He Will Come Back"
       },
       "note": {
-        "zh": "云彩接去，白衣人提醒：不要只站着望天。",
-        "en": "A cloud takes him; do not stand gazing at the sky."
+        "zh": "耶稣必再来。",
+        "en": "Jesus will return."
       },
       "badge": {
         "zh": "盼望",
@@ -187,28 +181,15 @@
     {
       "id": "h4",
       "verses": [
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        26
+        14
       ],
       "title": {
-        "zh": "同心祷告与补选",
-        "en": "United in Prayer and the Choice of Matthias"
+        "zh": "同心合意地恒切祷告",
+        "en": "Constant Prayer Together"
       },
       "note": {
-        "zh": "门徒同心祷告，补选马提亚，加入十一使徒。",
-        "en": "The disciples pray together and Matthias joins the eleven."
+        "zh": "教会在祷告中等候。",
+        "en": "The church waits in prayer."
       },
       "badge": {
         "zh": "核心教导",
@@ -218,48 +199,48 @@
   ],
   "verseNotes": [
     {
+      "verse": 1,
+      "word": "提阿非罗",
+      "note": {
+        "zh": "名字意为「爱神的人」，身份不详。",
+        "en": "The name means 'friend of God'; identity unknown."
+      }
+    },
+    {
       "verse": 3,
-      "word": "凭据",
+      "word": "四十天",
       "note": {
-        "zh": "确凿的证据，指复活后的显现。",
-        "en": "Convincing proofs, the resurrection appearances."
+        "zh": "旧约中常见的预备期。",
+        "en": "A common period of preparation in the Old Testament."
       }
     },
     {
-      "verse": 8,
-      "word": "见证",
+      "verse": 12,
+      "word": "安息日可走的路程",
       "note": {
-        "zh": "亲身见证，不仅是讲论。",
-        "en": "Personal testimony, not mere talk."
-      }
-    },
-    {
-      "verse": 9,
-      "word": "云彩",
-      "note": {
-        "zh": "神同在的象征。",
-        "en": "A symbol of God's presence."
+        "zh": "约一公里。",
+        "en": "About one kilometre."
       }
     },
     {
       "verse": 14,
-      "word": "同心合意",
+      "word": "耶稣的弟兄",
       "note": {
-        "zh": "共同的心志。",
-        "en": "Shared purpose."
+        "zh": "他们在耶稣生前不信他（约 7:5），复活后成为信徒。",
+        "en": "They did not believe during his ministry (John 7:5) but did after the resurrection."
       }
     },
     {
-      "verse": 26,
-      "word": "摇签",
+      "verse": 23,
+      "word": "巴撒巴",
       "note": {
-        "zh": "旧约式的做决定的方式。",
-        "en": "An Old Testament way of deciding."
+        "zh": "后来教会传统没有更多记载。",
+        "en": "Later church tradition records little more of him."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "在你被差遣之前，先学会等候与祷告。你今天有没有一件事需要先安静地等候？",
-    "en": "Before being sent, learn to wait and pray. Is there something today you need to wait on quietly?"
+    "zh": "耶稣升天前没有回答门徒「什么时候」的问题，而是应许圣灵的能力，差他们作见证。今天可以想一想，你所在的「耶路撒冷」，也就是你的家庭、工作和社区，是你可以作见证的地方；也可以像门徒一样，在等候中和别人一同恒切祷告。",
+    "en": "Before ascending Jesus did not answer the disciples' 'when?' but promised the Spirit's power and sent them as witnesses. Today consider that your own 'Jerusalem', your home, work and community, is where you can bear witness; and like the disciples, pray steadily with others while you wait."
   }
 }

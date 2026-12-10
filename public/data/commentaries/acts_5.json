@@ -2,39 +2,40 @@
   "bookId": "acts",
   "chapter": 5,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 5 章：亚拿尼亚与迦玛列",
-    "en": "Acts 5: Ananias and Gamaliel"
+    "zh": "使徒行传 第 5 章：亚拿尼亚与撒非喇，使徒再受审",
+    "en": "Acts 5: Ananias and Sapphira; the Apostles on Trial Again"
   },
   "subtitle": {
-    "zh": "顺从 神，不顺从人，是应当的",
-    "en": "We must obey God rather than men."
+    "zh": "顺从神，不顺从人，是应当的",
+    "en": "We must obey God rather than men"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "亚拿尼亚和妻子撒非喇卖了田产，私留几分，却说是全部，彼得说他们欺哄圣灵，二人先后仆倒断气，教会和听见的人都甚惧怕（1–11）。使徒行了许多神迹，病人被抬到街上求医治（12–16）。大祭司和撒都该人忌恨，把使徒收监，主的使者夜间开监门，叫他们去殿里讲道（17–21）。公会再审，使徒说顺从神不顺从人（22–32）。公会想杀他们，法利赛人迦玛列劝他们不要管，若出于神就不能败坏；公会打了使徒后释放，他们欢喜因被算是配为这名受辱，每日不住教训人（33–42）。",
-    "en": "Ananias and Sapphira sell property, keep back part while claiming to give all; Peter says they lied to the Spirit, and both fall dead; great fear seizes the church (1–11). Many signs occur; the sick are laid in the streets (12–16). The high priest and Sadducees, jealous, jail the apostles; an angel opens the doors at night and sends them to teach in the temple (17–21). Before the council they say they must obey God rather than men (22–32). The council wants to kill them; Gamaliel advises leaving them alone; they are flogged and released, rejoicing to be dishonored for the Name, teaching daily (33–42)."
+    "zh": "亚拿尼亚和妻子撒非喇卖了田产，私自留下几分，却假装全部献上；彼得说他不是欺哄人，是欺哄神，亚拿尼亚就仆倒断了气，三小时后撒非喇也同样死了，全教会都甚惧怕（1–11）。使徒行了许多神迹，信主的人越发增添（12–16）。大祭司把使徒收在监里，主的使者夜里开了监门，叫他们去殿里讲道（17–26）。公会再审问他们，彼得说「顺从神，不顺从人，是应当的」（27–32）。迦玛列劝公会：若是出于人必要败坏，若是出于神就不能败坏，恐怕倒是攻击神了；他们打了使徒，使徒却因配为这名受辱而欢喜（33–42）。",
+    "en": "Ananias and his wife Sapphira sell land, keep back part of the money and pretend to give it all; Peter says he has lied not to men but to God, and Ananias falls dead; three hours later Sapphira dies likewise, and great fear seizes the church (1–11). The apostles do many signs, more believers are added, and people even hope Peter's shadow will fall on the sick (12–16). The high priest jails the apostles, but an angel opens the prison at night and sends them to preach in the temple (17–26). Questioned again, Peter says, 'We must obey God rather than men' (27–32). Gamaliel advises the council: if this is of human origin it will fail; if from God, you cannot stop it and may be fighting God; they flog the apostles, who rejoice at being counted worthy to suffer for the Name (33–42)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "亚拿尼亚与撒非喇的罪是什么？",
-        "en": "What was the sin of Ananias and Sapphira?"
+        "zh": "亚拿尼亚和撒非喇的罪是什么？为什么受到这么严重的惩罚？",
+        "en": "What was Ananias and Sapphira's sin, and why such severe judgment?"
       },
       "answer": {
-        "zh": "彼得说的重点不是留下一部分，而是撒谎：田产原是自己的，如何处理是自由的，他们却假装全数奉献（4 节）。这是对虚伪的严重警告。读者应注意，经文没有要求人必须把一切都卖掉。",
-        "en": "Peter's point is not keeping part but lying: the property was theirs to handle freely, yet they pretended to give all (v. 4). A grave warning on hypocrisy. The text does not require anyone to sell everything."
+        "zh": "他们的罪不是没有把全部价银献上，彼得明说：田地没有卖时是你自己的，卖了价银也由你作主（4 节）。他们的罪是欺骗：私自留下几分，却假装全部奉献，想要得到像巴拿巴那样的名声。彼得说这是「欺哄圣灵」「试探主的灵」。这件事发生在教会刚刚建立的时候，有学者把它与约书亚记 7 章亚干在以色列进入迦南之初私藏当灭之物相比，都是在群体起步时显明神的圣洁。这是一个特别的事件，使徒行传后来没有类似的记载。",
+        "en": "Their sin was not failing to give all the money; Peter says plainly the land was theirs before the sale, and the money theirs to use after (v. 4). Their sin was deceit: keeping back part while pretending to give all, seeking a reputation like Barnabas's. Peter calls it 'lying to the Holy Spirit' and 'testing the Spirit of the Lord'. It happened as the church was just beginning, and some scholars compare it with Achan hiding devoted things as Israel entered Canaan (Josh 7), both revealing God's holiness at a community's start. It was a unique event; Acts records nothing like it again."
       },
       "relatedVerses": [
         1,
         2,
         3,
-        4
+        4,
+        9
       ],
       "tag": {
         "zh": "难读经文",
@@ -44,43 +45,18 @@
     {
       "id": "q2",
       "question": {
-        "zh": "他们的死怎么理解？",
-        "en": "How is their death understood?"
+        "zh": "这段经文可以被教会领袖用来要求奉献或威吓信徒吗？",
+        "en": "Can church leaders use this passage to demand giving or intimidate members?"
       },
       "answer": {
-        "zh": "这是旧约式的神圣审判故事，与早期教会初创时对圣洁的警示相联系，类似拿答、亚比户（利未记 10 章）。这个故事不是教会惩罚成员的模式，也不应被用来指责失去亲人的人。对读者而言，要严肃面对虚伪，也要记得神的怜悯。",
-        "en": "A story of divine judgment in the Old Testament mold, like Nadab and Abihu at a founding moment (Leviticus 10), warning about holiness. It is no model for church punishment and must not blame the bereaved. Take hypocrisy seriously, remember God's mercy."
+        "zh": "有些教会或领袖曾引用亚拿尼亚和撒非喇的故事，警告信徒若不奉献、质疑领袖或离开群体，就会受到神的惩罚，这是对经文的严重误用。经文明确说奉献是自愿的（4 节），问题在于欺骗，而不是奉献多少。宣布审判的也不是彼得本人，他没有动手，也没有诅咒，审判完全出于神。如果你所在的群体用恐惧来控制你的金钱、决定或人际关系，这是属灵操控的警讯，可以向信任的人或其他教会的牧者寻求帮助。",
+        "en": "Some churches or leaders have cited Ananias and Sapphira to warn members that failing to give, questioning leaders or leaving the group will bring God's punishment, a grave misuse of the text. The passage plainly says giving was voluntary (v. 4); the issue was deceit, not the amount. Nor did Peter carry out the judgment; he did not touch or curse anyone; the judgment was God's alone. If your group uses fear to control your money, decisions or relationships, that is a warning sign of spiritual manipulation, and you can seek help from trusted people or pastors of other churches."
       },
       "relatedVerses": [
+        2,
+        4,
         5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "15 节「彼得的影儿」要读成迷信吗？",
-        "en": "Should Peter's shadow (v. 15) be read as superstition?"
-      },
-      "answer": {
-        "zh": "路加只是记述人们的期望，并没有说影儿本身有能力。重点是众人对神的能力的渴望与医治的发生。读者不必从中建立仪式。",
-        "en": "Luke records people's hope and does not say the shadow itself had power. The point is hunger for God's power and healing. No ritual need be built on it."
-      },
-      "relatedVerses": [
-        12,
-        13,
-        14,
-        15,
-        16
+        10
       ],
       "tag": {
         "zh": "常见误解",
@@ -88,38 +64,58 @@
       }
     },
     {
-      "id": "q4",
+      "id": "q3",
       "question": {
-        "zh": "迦玛列的建议是普遍原则吗？",
-        "en": "Is Gamaliel's advice a universal principle?"
+        "zh": "撒非喇是因为跟随丈夫而受罚的吗？",
+        "en": "Was Sapphira punished for going along with her husband?"
       },
       "answer": {
-        "zh": "迦玛列说：若出于人必败坏，若出于神就不能败坏。这是在特定场合的审慎建议，不是说凡存留的都出于神。读者不应把它当作判断一切运动是否出于神的公式。",
-        "en": "Gamaliel says: if of men it will fail, if of God you cannot stop it. A prudent counsel for that occasion, not a claim that whatever endures is from God. It is no formula to judge every movement."
+        "zh": "7–10 节特别记载撒非喇单独进来，彼得问她「你们卖田地的价银就是这些吗？」，给了她说实话的机会，她却回答「就是这些」。这表示她是自己作出选择的，而不只是被动地跟随丈夫。经文在 2 节也说这是「他的妻子也知道」的共同决定。这段经文不能被用来说妻子必须顺从丈夫去做不对的事；恰恰相反，它显示每个人在神面前都要为自己的选择负责，即使在婚姻中，也不应配合对方去欺骗或作恶。",
+        "en": "Verses 7–10 note that Sapphira came in separately and Peter asked her, 'Is this the price you got for the land?', giving her a chance to tell the truth, but she said 'Yes, that is the price.' She made her own choice, not merely following her husband passively. Verse 2 also says it was done 'with his wife's full knowledge', a joint decision. The passage cannot be used to say a wife must obey her husband in doing wrong; quite the opposite, it shows each person is accountable to God for their own choices, and even in marriage one should not join a spouse in deceit or wrongdoing."
       },
       "relatedVerses": [
-        33,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Life Application"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "迦玛列提到的杜达和加利利的犹大是谁？时间上有问题吗？",
+        "en": "Who were Theudas and Judas the Galilean, and is there a chronological problem?"
+      },
+      "answer": {
+        "zh": "迦玛列是当时著名的法利赛派拉比，保罗曾在他门下受教（22:3）。他举了两个例子：杜达和加利利的犹大，说明出于人的运动终必失败。加利利的犹大约在主后 6 年罗马人在犹太报名上册（人口普查）时起事反抗，这与犹太史学家约瑟夫的记载相符。困难在于杜达：约瑟夫记载的一位杜达约在主后 44–46 年起事，比迦玛列这番话（约 30 年代）还晚。学者的解释包括：这是另一位较早的杜达（当时这个名字并不罕见），或者约瑟夫或路加有一方记错了。这个问题至今没有定论。",
+        "en": "Gamaliel was a famous Pharisaic rabbi under whom Paul studied (22:3). He cites two examples, Theudas and Judas the Galilean, to show human movements fail. Judas the Galilean rose up around AD 6 at the Roman census in Judea, consistent with the Jewish historian Josephus. The difficulty is Theudas: Josephus records a Theudas who rebelled around AD 44–46, later than Gamaliel's speech (in the 30s). Scholarly explanations include an earlier Theudas (the name was not rare), or an error by Josephus or Luke. The question remains open."
+      },
+      "relatedVerses": [
         34,
-        35,
         36,
         37,
         38,
         39
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "41 节为什么欢喜？",
-        "en": "Why rejoice in v. 41?"
+        "zh": "使徒被鞭打后为什么还能「心里欢喜」？",
+        "en": "How could the apostles 'rejoice' after being flogged?"
       },
       "answer": {
-        "zh": "被打后，他们欢喜，因为被算是配为耶稣的名受辱。这不是赞美苦难，更不是鼓励受害者忍受不公。读者不应用此要求受虐者沉默；若你正受到伤害，请寻求安全与帮助。",
-        "en": "After flogging they rejoice at being counted worthy to suffer for the Name. It does not praise suffering nor ask victims to endure injustice silently. If you are being harmed, seek safety and help."
+        "zh": "41 节说使徒离开公会，心里欢喜，「因被算是配为这名受辱」。鞭打在当时通常是三十九下（参林后 11:24），是极痛苦的刑罚。他们的喜乐不是因为喜欢痛苦，而是因为想起耶稣的话：「人若因我辱骂你们、逼迫你们……你们就有福了，应当欢喜快乐」（太 5:11–12）。他们把受辱看作与耶稣认同的荣誉。这不是要人寻求苦难或忍受可以避免的伤害，而是说当人因为忠于信仰而受苦时，这苦难本身是有意义的。",
+        "en": "Verse 41 says the apostles left the council rejoicing 'that they had been counted worthy of suffering disgrace for the Name'. Flogging then was often thirty-nine lashes (cf. 2 Cor 11:24), an agonising punishment. Their joy came not from liking pain but from remembering Jesus' words: 'Blessed are you when people insult you, persecute you... because of me. Rejoice and be glad' (Matt 5:11–12). They saw disgrace as an honour, sharing Jesus' lot. This does not mean seeking suffering or enduring avoidable harm, but that suffering for faithfulness has meaning in itself."
       },
       "relatedVerses": [
         40,
@@ -127,8 +123,8 @@
         42
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     }
   ],
@@ -136,19 +132,15 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5
+        4
       ],
       "title": {
-        "zh": "欺哄圣灵",
-        "en": "Lying to the Holy Spirit"
+        "zh": "你不是欺哄人，是欺哄神了",
+        "en": "You Lied to God"
       },
       "note": {
-        "zh": "亚拿尼亚假装全数奉献，被揭露而死。",
-        "en": "Ananias pretends to give all, is exposed and dies."
+        "zh": "神看重真诚。",
+        "en": "God values honesty."
       },
       "badge": {
         "zh": "警戒",
@@ -158,53 +150,33 @@
     {
       "id": "h2",
       "verses": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
+        29
       ],
       "title": {
-        "zh": "撒非喇与全教会",
-        "en": "Sapphira and the Church"
+        "zh": "顺从神，不顺从人",
+        "en": "Obey God Rather Than Men"
       },
       "note": {
-        "zh": "妻子同样撒谎，教会甚惧怕。",
-        "en": "His wife lies likewise; the church is gripped by fear."
+        "zh": "忠于神高于一切。",
+        "en": "Loyalty to God above all."
       },
       "badge": {
-        "zh": "警戒",
-        "en": "Warning"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h3",
       "verses": [
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32
+        39
       ],
       "title": {
-        "zh": "天使开监门",
-        "en": "The Angel Opens the Prison"
+        "zh": "恐怕你们倒是攻击神了",
+        "en": "Fighting Against God"
       },
       "note": {
-        "zh": "使徒被释放，仍回殿里教训人，说顺从神。",
-        "en": "Freed, they return to the temple and say they obey God."
+        "zh": "出于神的不能败坏。",
+        "en": "What is of God cannot be stopped."
       },
       "badge": {
         "zh": "关键转折",
@@ -214,75 +186,66 @@
     {
       "id": "h4",
       "verses": [
-        33,
-        34,
-        35,
-        36,
-        37,
-        38,
-        39,
-        40,
-        41,
-        42
+        41
       ],
       "title": {
-        "zh": "迦玛列与欢喜",
-        "en": "Gamaliel and Joy"
+        "zh": "配为这名受辱",
+        "en": "Worthy to Suffer for the Name"
       },
       "note": {
-        "zh": "公会释放使徒，他们欢喜，每日不住地教训人。",
-        "en": "The council releases them; they rejoice and teach daily."
+        "zh": "因忠于耶稣而受辱是荣耀。",
+        "en": "Disgrace for Jesus is an honour."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 3,
-      "word": "欺哄",
+      "word": "欺哄圣灵",
       "note": {
-        "zh": "说谎。",
-        "en": "To deceive."
-      }
-    },
-    {
-      "verse": 4,
-      "word": "作主",
-      "note": {
-        "zh": "原本是他们自己的自由。",
-        "en": "It was within their own control."
+        "zh": "4 节说这就是欺哄神，显出圣灵是神。",
+        "en": "Verse 4 calls it lying to God, showing the Spirit is God."
       }
     },
     {
       "verse": 11,
       "word": "教会",
       "note": {
-        "zh": "路加在使徒行传首次用此词指教会。",
-        "en": "Possibly Luke's first use of the word 'church' here."
+        "zh": "原文 ekklēsia，使徒行传第一次用这个词。",
+        "en": "Greek ekklēsia, its first use in Acts."
+      }
+    },
+    {
+      "verse": 15,
+      "word": "彼得的影儿",
+      "note": {
+        "zh": "经文只记录人的期待，没有说影子有魔力。",
+        "en": "The text records people's hopes, not that the shadow was magical."
       }
     },
     {
       "verse": 34,
       "word": "迦玛列",
       "note": {
-        "zh": "受人敬重的教法师（保罗的老师）。",
-        "en": "A respected teacher of the law (Paul's teacher)."
+        "zh": "著名的法利赛派拉比，保罗的老师。",
+        "en": "A famous Pharisaic rabbi, Paul's teacher."
       }
     },
     {
-      "verse": 41,
-      "word": "受辱",
+      "verse": 40,
+      "word": "打了他们",
       "note": {
-        "zh": "为耶稣之名受辱。",
-        "en": "Dishonor for Jesus' name."
+        "zh": "鞭刑常为三十九下（参林后 11:24）。",
+        "en": "Often thirty-nine lashes (cf. 2 Cor 11:24)."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "诚实比慷慨更要紧。你有没有一个想让别人看见的「完美」，其实可以更真实一点？",
-    "en": "Honesty matters more than generosity. Is there an image of perfection you project that could be more truthful?"
+    "zh": "亚拿尼亚和撒非喇的问题不在于奉献多少，而在于假装。今天可以诚实地想一想，你是否在信仰上为了别人的眼光而表现得比实际更属灵；也可以记得使徒的勇气：在必要时顺从神，不顺从人，并且即使因此受辱，也能在主里找到喜乐。",
+    "en": "Ananias and Sapphira's problem was not how much they gave but pretending. Today reflect honestly on whether you present yourself as more spiritual than you are for others' approval; and remember the apostles' courage: obeying God rather than men when needed, and finding joy in the Lord even when it brings disgrace."
   }
 }

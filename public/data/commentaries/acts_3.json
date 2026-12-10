@@ -2,64 +2,40 @@
   "bookId": "acts",
   "chapter": 3,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 3 章：美门口的瘸子",
-    "en": "Acts 3: The Lame Man at the Beautiful Gate"
+    "zh": "使徒行传 第 3 章：美门口医治瘸腿的人",
+    "en": "Acts 3: Healing at the Beautiful Gate"
   },
   "subtitle": {
     "zh": "金银我都没有，只把我所有的给你",
     "en": "Silver or gold I do not have, but what I have I give you"
   },
-  "readingTime": "6 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "彼得、约翰申初祷告的时候上殿，在美门口遇见生来瘸腿的乞丐（1–5）。彼得说：「金银我都没有，只把我所有的给你：我奉拿撒勒人耶稣基督的名，叫你起来行走！」那人立刻站起，走着跳着赞美神（6–10）。百姓聚到所罗门廊下惊讶，彼得说这不是他们的能力，乃是耶稣的名（11–16）。他说你们是出于不知，神借先知预言了基督的受害，劝他们悔改归正，罪得涂抹（17–21）。又引摩西与亚伯拉罕之约，说神先差他的仆人到你们这里（22–26）。",
-    "en": "At the ninth hour Peter and John go up to the temple and meet a man lame from birth at the Beautiful Gate (1–5). Peter says 'Silver and gold I do not have, but what I have I give you: in the name of Jesus Christ of Nazareth, walk!' He leaps up, walking and praising God (6–10). The crowd gathers at Solomon's Colonnade; Peter says it is not their power but Jesus' name (11–16). You acted in ignorance; God foretold the Christ's suffering; repent so sins are wiped out (17–21). Citing Moses and the covenant with Abraham, God sent his servant to you first (22–26)."
+    "zh": "申初祷告的时候，彼得、约翰上圣殿去，殿门口有一个生来瘸腿的人求周济（1–3）。彼得说「金银我都没有，只把我所有的给你」，奉耶稣的名叫他起来行走，他就跳起来，走着跳着赞美神，众人都希奇（4–11）。彼得对百姓说，使这人行走的不是他们自己的能力或虔诚，而是耶稣的名；他们杀了生命的主，神却叫他复活（12–16）。他说他们和官长做这事是出于不知，叫他们悔改归正，使罪得以涂抹，耶稣就是摩西所说要兴起的那位先知，神先差他来赐福给他们（17–26）。",
+    "en": "At the hour of prayer, at three in the afternoon, Peter and John go up to the temple, where a man lame from birth begs at the gate (1–3). Peter says, 'Silver or gold I do not have, but what I have I give you', and in Jesus' name tells him to walk; he leaps up, walking, jumping and praising God, and all are amazed (4–11). Peter tells the people it was not their own power or piety but Jesus' name that made the man walk; they killed the Author of life, but God raised him (12–16). He says they and their leaders acted in ignorance, and calls them to repent so their sins may be wiped out; Jesus is the prophet Moses foretold, sent first to bless them (17–26)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "彼得为什么说「金银我都没有」？",
-        "en": "Why does Peter say 'silver and gold I do not have'?"
+        "zh": "「金银我都没有」是说教会不应关心物质需要吗？",
+        "en": "Does 'silver or gold I do not have' mean the church shouldn't care about material needs?"
       },
       "answer": {
-        "zh": "乞丐求的是钱，彼得给的是更根本的。这并不是贬低物质帮助，而是说教会所拥有的不止于金钱。读者可以思考：我们能给人的，不只是金钱。",
-        "en": "The beggar asked for money; Peter gives something more basic. It does not belittle material help but says the church has more than money. We may ask what else we can give."
+        "zh": "彼得没有钱可以给，却给了这人更根本的东西：医治和恢复。这个人被人抬来乞讨了四十多年（4:22），医治使他能够自己行走、工作，并且第一次进入圣殿敬拜神。但这段经文不是要把属灵的帮助和物质的帮助对立起来，前一章才说教会凡物公用、照各人所需分配（2:45），4:34 也说他们中间没有一个缺乏的。彼得的话提醒我们：即使我们没有很多资源，仍然可以把自己所有的、特别是耶稣，带给有需要的人。",
+        "en": "Peter had no money to give but gave something more basic: healing and restoration. The man had been carried to beg for over forty years (4:22); healing let him walk and work on his own and enter the temple to worship for the first time. But the passage does not set spiritual help against material help; the previous chapter says the church shared everything and distributed to each as any had need (2:45), and 4:34 says there was no needy person among them. Peter's words remind us that even with few resources we can bring what we have, above all Jesus, to those in need."
       },
       "relatedVerses": [
-        1,
         2,
         3,
-        4,
-        5,
-        6
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
-      "id": "q2",
-      "question": {
-        "zh": "这个医治怎样理解？",
-        "en": "How is this healing understood?"
-      },
-      "answer": {
-        "zh": "路加强调医治是奉耶稣之名，并指向赞美神和见证。这不意味着所有人都能得到身体的医治，也不意味着没得医治是因为信心不足。对长期的病痛、残障者，不应有任何责备。",
-        "en": "Luke stresses the healing is in Jesus' name and points to praise and witness. It does not mean everyone is physically healed nor that lack of healing is lack of faith. Never blame those with long illness or disability."
-      },
-      "relatedVerses": [
         6,
         7,
-        8,
-        9,
-        10,
-        16
+        8
       ],
       "tag": {
         "zh": "常见误解",
@@ -67,35 +43,75 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q2",
       "question": {
-        "zh": "13–15 节「你们弃绝了他」怎么读？",
-        "en": "How is 'you rejected him' (vv. 13–15) read?"
+        "zh": "这个瘸腿的人为什么不能进殿？",
+        "en": "Why couldn't the lame man enter the temple?"
       },
       "answer": {
-        "zh": "彼得对当时耶路撒冷的人说话，也承认他们是「出于不知」（17 节），并邀请悔改。这些话不应被用来指控今天的犹太人，或任何群体。使徒也是犹太人。",
-        "en": "Peter speaks to Jerusalem's people of that time and admits they acted 'in ignorance' (v. 17), inviting repentance. These words must never be used to accuse Jews today or any group; the apostles were Jews."
+        "zh": "他天天被人放在名叫「美门」的殿门口乞讨。美门的确切位置学者有讨论，有人认为是通往妇女院的尼迦挪门，以精美的哥林多铜制成。根据旧约和后来的传统，身体有残疾的人在某些方面受到限制，例如有残疾的祭司不可在祭坛前供职（利 21:17–23），死海古卷中的一些群体更把残疾人排除在聚会之外。这个人得医治后「同他们进了殿，走着，跳着，赞美神」，路加特别描写他第一次走进圣殿的喜乐，这也呼应以赛亚书 35:6「瘸子必跳跃像鹿」。",
+        "en": "He was laid daily at the temple gate called 'Beautiful' to beg. Scholars debate its exact location; some identify it with the Nicanor Gate into the Court of the Women, made of fine Corinthian bronze. Under Old Testament law and later tradition, people with disabilities faced certain restrictions; for instance, priests with defects could not serve at the altar (Lev 21:17–23), and some groups in the Dead Sea Scrolls excluded disabled people from their assembly. After healing he 'went with them into the temple courts, walking and leaping and praising God'; Luke stresses the joy of his first entry, echoing Isaiah 35:6, 'the lame will leap like a deer'."
       },
       "relatedVerses": [
-        13,
-        14,
-        15,
-        17
+        2,
+        8,
+        10
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "彼得为什么特别强调不是「凭自己的能力和虔诚」？",
+        "en": "Why does Peter stress it was not 'by our own power or godliness'?"
+      },
+      "answer": {
+        "zh": "众人定睛看彼得和约翰，以为是他们有特别的能力或特别虔诚。彼得立刻澄清，把荣耀归给耶稣的名，并且说「正是他所赐的信心，叫这人全然好了」（16 节）。这对今天的事奉是重要的提醒：神借着人行事，但荣耀不应归给人。在一些群体中，有恩赐的领袖被过度崇拜，信徒把医治或成功归功于某个人的属灵能力，容易导致属灵上的操控。彼得的榜样是把人的目光从自己转向耶稣。",
+        "en": "The crowd stared at Peter and John as if they had special power or piety. Peter at once corrects this, giving glory to Jesus' name and saying 'it is faith that comes through him that has completely healed him' (v. 16). This is an important reminder for ministry today: God works through people, but the glory should not go to them. In some groups gifted leaders are excessively admired and believers credit healing or success to someone's spiritual power, which can lead to spiritual manipulation. Peter's example turns eyes from himself to Jesus."
+      },
+      "relatedVerses": [
+        12,
+        13,
+        16
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "21 节「万物复兴」是什么？",
-        "en": "What is the 'restoration of all things' (v. 21)?"
+        "zh": "「你们做这事是出于不知」是什么意思？",
+        "en": "What does 'you acted in ignorance' mean?"
       },
       "answer": {
-        "zh": "指神的最后更新，天要留他到那时。这一句话在神学上有多种理解（包括普世得救的主张），读者可以并列，不必在这里作定论。",
-        "en": "God's final renewal, until which heaven holds him. The phrase has many theological readings (including universalism); readers may keep them side by side without deciding here."
+        "zh": "彼得刚说完他们「杀了那生命的主」，接着却说「我晓得你们做这事是出于不知，你们的官长也是如此」。这呼应耶稣在十字架上的祷告：「父啊，赦免他们，因为他们所做的他们不晓得」（路 23:34）。彼得没有减轻他们的责任，仍然呼吁他们悔改，但他给了他们一条回转的路：「你们当悔改归正，使你们的罪得以涂抹」。这显示福音的宣讲不是为了定罪，而是为了带人回转、得着「安舒的日子」（19 节）。",
+        "en": "Peter has just said they 'killed the Author of life', yet adds, 'I know that you acted in ignorance, as did your leaders.' This echoes Jesus' prayer on the cross: 'Father, forgive them, for they do not know what they are doing' (Luke 23:34). Peter does not lessen their responsibility and still calls them to repent, but offers a way back: 'Repent and turn back, so that your sins may be wiped away.' Gospel preaching aims not to condemn but to bring people back to 'times of refreshing' (v. 19)."
+      },
+      "relatedVerses": [
+        15,
+        17,
+        18,
+        19
+      ],
+      "tag": {
+        "zh": "经文理解",
+        "en": "Understanding the Text"
+      }
+    },
+    {
+      "id": "q5",
+      "question": {
+        "zh": "「万物复兴的时候」指的是什么？",
+        "en": "What are 'the times of restoration of all things'?"
+      },
+      "answer": {
+        "zh": "21 节说天必留耶稣，等到万物复兴的时候，就是神借着众先知所说的。这呼应 1:6 门徒问「复兴以色列国」，彼得的视野更广：不只是以色列的复兴，而是神所应许的万物的更新。这与罗马书 8 章受造之物等候得赎、启示录 21 章新天新地的盼望一致。教会历史上曾有人（如俄利根）据此主张最终万物包括魔鬼都会得救，但这种看法被后来的教会会议否定，多数解经家认为「万物复兴」指的是神按应许更新受造界，而不是所有人都自动得救。",
+        "en": "Verse 21 says heaven must receive Jesus until the time for restoring all things, as God spoke through the prophets. It echoes the disciples' question in 1:6 about restoring Israel's kingdom, but Peter's horizon is wider: not only Israel's restoration but the renewal of all things God promised. This fits creation awaiting redemption in Romans 8 and the new heaven and earth of Revelation 21. Some in church history, such as Origen, took it to mean everything, even the devil, would finally be saved, a view later rejected by church councils; most interpreters take 'restoration of all things' as God's promised renewal of creation, not automatic salvation for all."
       },
       "relatedVerses": [
         19,
@@ -103,30 +119,8 @@
         21
       ],
       "tag": {
-        "zh": "争议问题",
-        "en": "Contested Issues"
-      }
-    },
-    {
-      "id": "q5",
-      "question": {
-        "zh": "22–23 节为什么引用摩西？",
-        "en": "Why quote Moses in vv. 22–23?"
-      },
-      "answer": {
-        "zh": "申命记 18:15–19 预言要兴起一位像摩西的先知。彼得说耶稣是这位先知。「灭绝」是对不听之人的警告语，不是授权任何人对他人施暴。",
-        "en": "Deuteronomy 18:15–19 foretells a prophet like Moses; Peter says Jesus is he. 'Cut off' is a warning, not authorization for anyone to harm others."
-      },
-      "relatedVerses": [
-        22,
-        23,
-        24,
-        25,
-        26
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -134,91 +128,69 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5
+        6
       ],
       "title": {
-        "zh": "美门口",
-        "en": "The Beautiful Gate"
+        "zh": "把我所有的给你",
+        "en": "What I Have I Give You"
       },
       "note": {
-        "zh": "生来瘸腿的人天天被抬到殿门求周济。",
-        "en": "A man lame from birth is carried daily to beg."
+        "zh": "没有金银，却有耶稣的名。",
+        "en": "No silver or gold, but Jesus' name."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h2",
       "verses": [
-        6,
-        7,
-        8,
-        9,
-        10
+        8
       ],
       "title": {
-        "zh": "起来行走",
-        "en": "Walk"
+        "zh": "走着，跳着，赞美神",
+        "en": "Walking and Leaping and Praising God"
       },
       "note": {
-        "zh": "奉耶稣之名，他跳起来行走赞美神。",
-        "en": "In Jesus' name he leaps up, walking and praising God."
+        "zh": "生来瘸腿的人第一次进殿。",
+        "en": "A man lame from birth enters the temple."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     },
     {
       "id": "h3",
       "verses": [
-        11,
-        12,
-        13,
-        14,
-        15,
-        16
+        12
       ],
       "title": {
-        "zh": "不是我们的能力",
-        "en": "Not Our Power"
+        "zh": "以为我们凭自己的能力",
+        "en": "Not by Our Own Power"
       },
       "note": {
-        "zh": "彼得把荣耀归给耶稣的名。",
-        "en": "Peter gives glory to Jesus' name."
+        "zh": "荣耀归给耶稣。",
+        "en": "Glory goes to Jesus."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "警戒",
+        "en": "Warning"
       }
     },
     {
       "id": "h4",
       "verses": [
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26
+        19
       ],
       "title": {
-        "zh": "悔改归正",
-        "en": "Repent and Turn"
+        "zh": "使你们的罪得以涂抹",
+        "en": "Sins Wiped Away"
       },
       "note": {
-        "zh": "罪得涂抹，万物复兴，神先差他的仆人到你们这里。",
-        "en": "Sins wiped out; all things restored; God sent his servant first to you."
+        "zh": "悔改带来安舒的日子。",
+        "en": "Repentance brings times of refreshing."
       },
       "badge": {
         "zh": "盼望",
@@ -231,45 +203,45 @@
       "verse": 1,
       "word": "申初",
       "note": {
-        "zh": "约下午三点的祷告时间。",
-        "en": "About three p.m., prayer time."
+        "zh": "下午三点，献晚祭和祷告的时候。",
+        "en": "Three o'clock, the hour of the evening sacrifice and prayer."
       }
     },
     {
       "verse": 2,
-      "word": "周济",
+      "word": "美门",
       "note": {
-        "zh": "施舍。",
-        "en": "Charity."
+        "zh": "可能是通往妇女院的尼迦挪门。",
+        "en": "Perhaps the Nicanor Gate into the Court of the Women."
       }
     },
     {
-      "verse": 6,
-      "word": "起来行走",
+      "verse": 11,
+      "word": "所罗门的廊",
       "note": {
-        "zh": "命令式的医治。",
-        "en": "A commanding word of healing."
+        "zh": "圣殿东侧有顶的长廊。",
+        "en": "A covered colonnade on the temple's east side."
       }
     },
     {
-      "verse": 19,
-      "word": "涂抹",
+      "verse": 15,
+      "word": "生命的主",
       "note": {
-        "zh": "罪被抹去。",
-        "en": "Sins erased."
+        "zh": "原文 archēgos，开创者、领袖。",
+        "en": "Greek archēgos, originator, leader."
       }
     },
     {
-      "verse": 26,
-      "word": "回转",
+      "verse": 22,
+      "word": "一位先知像我",
       "note": {
-        "zh": "转离罪恶。",
-        "en": "Turn from wickedness."
+        "zh": "引自申命记 18:15。",
+        "en": "From Deuteronomy 18:15."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "你手里有的，也许不是金银，却是别人需要的。今天可以留心：你可以把什么「给」身边的人？",
-    "en": "What you hold may not be silver or gold but something someone needs. Today notice what you can give to those near you."
+    "zh": "彼得没有金银，却把他所有的，就是耶稣的名，给了那个在殿门口乞讨四十多年的人。今天可以想一想，你虽然资源有限，有什么是你可以给身边需要的人的，例如时间、关心或一句祷告；也可以在事奉中留意，把荣耀归给耶稣，而不是归给自己。",
+    "en": "Peter had no silver or gold, but gave what he had, Jesus' name, to a man who had begged at the temple gate for over forty years. Today consider what, despite limited resources, you can give someone in need, such as time, care or a prayer; and in serving, take care to give the glory to Jesus, not yourself."
   }
 }

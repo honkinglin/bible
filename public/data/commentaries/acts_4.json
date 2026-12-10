@@ -2,36 +2,77 @@
   "bookId": "acts",
   "chapter": 4,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 4 章：没有别的名",
-    "en": "Acts 4: No Other Name"
+    "zh": "使徒行传 第 4 章：在公会前放胆作见证",
+    "en": "Acts 4: Bold Witness Before the Council"
   },
   "subtitle": {
-    "zh": "除他以外，别无拯救；因为在天下人间，没有赐下别的名，我们可以靠着得救",
-    "en": "Salvation exists in no one else, for there is no other name under heaven given to men by which we must be saved."
+    "zh": "我们所看见所听见的，不能不说",
+    "en": "For we cannot stop speaking about what we have seen and heard"
   },
-  "readingTime": "7 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "彼得、约翰向百姓讲话时，祭司们、守殿官和撒都该人来了，把他们拘押，信的人约五千（1–4）。第二天在公会前，彼得被圣灵充满，说这人得痊愈是因耶稣基督的名，并引诗篇「匠人所弃的石头」，说除他以外别无拯救（5–12）。官长见他们胆量，无话可驳，只能禁止他们讲论，彼得说听从神不听从人，合理吗（13–22）。信徒同心祷告，求放胆讲道，聚会的地方震动（23–31）。信的人一心一意，凡物公用，巴拿巴卖地为例（32–37）。",
-    "en": "While Peter and John speak, priests, the captain and Sadducees arrest them; about five thousand believe (1–4). Before the council Peter, filled with the Spirit, says the man was healed by Jesus Christ's name, citing the stone the builders rejected: no salvation in anyone else (5–12). Amazed at their boldness and unable to refute, the leaders only forbid them; Peter asks whether it is right to obey them rather than God (13–22). The believers pray together for boldness and the place shakes (23–31). They are of one heart, sharing goods, Barnabas selling a field as an example (32–37)."
+    "zh": "祭司们、守殿官和撒都该人因使徒传讲耶稣从死里复活，就拿住他们，但信的人数约到五千（1–4）。第二天公会审问他们，彼得被圣灵充满，说这人是靠拿撒勒人耶稣的名得痊愈，除他以外别无拯救（5–12）。官长见他们原是没有学问的小民却这样放胆，就希奇，认明他们是跟过耶稣的；禁止他们奉耶稣的名讲论，彼得、约翰却说所看见所听见的不能不说（13–22）。他们回到会友那里一同祷告，求主叫他们大放胆量，聚会的地方震动，他们就被圣灵充满（23–31）。信徒一心一意，凡物公用，巴拿巴卖了田地把价银放在使徒脚前（32–37）。",
+    "en": "The priests, the temple captain and the Sadducees arrest the apostles for proclaiming resurrection in Jesus, yet believers number about five thousand (1–4). Next day the council questions them; Peter, filled with the Spirit, says the man was healed by the name of Jesus of Nazareth, and salvation is found in no one else (5–12). The rulers marvel that these unschooled, ordinary men are so bold and recognise they had been with Jesus; they forbid them to speak in Jesus' name, but Peter and John say they cannot stop speaking of what they have seen and heard (13–22). Back with their friends they pray for boldness; the place shakes and they are filled with the Spirit (23–31). The believers are of one heart, sharing everything, and Barnabas sells a field and lays the money at the apostles' feet (32–37)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "12 节「别无拯救」怎么理解？",
-        "en": "How is 'no other name' (v. 12) understood?"
+        "zh": "为什么撒都该人特别反对使徒的讲道？",
+        "en": "Why did the Sadducees especially oppose the apostles' preaching?"
       },
       "answer": {
-        "zh": "这是彼得在公会前对「这人怎么得了痊愈」的回答，宣告耶稣是拯救的唯一名。基督教内部对此的含义有不同的理解（如排他论、包容论等），可以并列了解。无论如何，经文不是用来强迫他人信仰，或轻视其他信仰者。",
-        "en": "Peter's answer before the council about how the man was healed, declaring Jesus the name of salvation. Christians understand its scope differently (exclusivism, inclusivism and others), which may be set side by side. The verse is no warrant to coerce belief or to despise people of other faiths."
+        "zh": "2 节说他们恼怒，是因为使徒「本着耶稣，传说死人复活」。撒都该人是以大祭司家族为核心的祭司贵族，掌控圣殿和公会，他们不相信死人复活（参路 20:27、徒 23:8）。使徒宣讲耶稣复活，不但在神学上挑战他们，也在政治上威胁他们的地位：几个星期前他们才把耶稣交给罗马人处死，现在这些门徒却在圣殿里公开说神叫他复活了。6 节提到的亚那和该亚法，正是审问耶稣的同一批人。",
+        "en": "Verse 2 says they were greatly disturbed because the apostles were 'proclaiming in Jesus the resurrection of the dead'. The Sadducees were priestly aristocrats centred on the high priestly families, controlling the temple and council, and they denied the resurrection (see Luke 20:27; Acts 23:8). The apostles' preaching of Jesus' resurrection challenged them theologically and threatened them politically: weeks earlier they had handed Jesus to the Romans for execution, and now his disciples were saying openly in the temple that God had raised him. Annas and Caiaphas, named in verse 6, were the same men who had tried Jesus."
       },
       "relatedVerses": [
-        9,
+        1,
+        2,
+        5,
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「没有学问的小民」是说使徒都不识字吗？",
+        "en": "Does 'unschooled, ordinary men' mean the apostles were illiterate?"
+      },
+      "answer": {
+        "zh": "13 节「没有学问」原文 agrammatoi，字面是「没有文字的」，但在这里多半指没有受过拉比的正式训练，而不一定是完全不识字；「小民」原文 idiōtai，指普通的、没有专业身份的人。公会的官长们是受过严格训练的宗教精英，他们惊讶这些加利利渔夫能如此放胆地引用圣经辩论，最后「认明他们是跟过耶稣的」。这显示门徒的能力不是来自学历或地位，而是来自与耶稣同在的经历和圣灵的充满（8 节）。",
+        "en": "'Unschooled' in verse 13 is agrammatoi, literally 'without letters', but here it likely means without formal rabbinic training rather than completely illiterate; 'ordinary' is idiōtai, laypeople without professional standing. The council's leaders were highly trained religious elites, astonished that Galilean fishermen argued so boldly from Scripture, and they 'took note that these men had been with Jesus'. The disciples' ability came not from education or status but from time spent with Jesus and the filling of the Spirit (v. 8)."
+      },
+      "relatedVerses": [
+        8,
+        13,
+        14
+      ],
+      "tag": {
+        "zh": "原文词义",
+        "en": "Original Language"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「除他以外，别无拯救」是不是太排他了？",
+        "en": "Isn't 'salvation is found in no one else' too exclusive?"
+      },
+      "answer": {
+        "zh": "12 节是基督教信仰对耶稣独特性最直接的宣告之一。上下文中，彼得是在回答「你们用什么能力、奉谁的名做这事」，他说瘸腿的人是靠耶稣的名得医治，人要得救也只能靠这个名。基督教历来以此表明耶稣是唯一的救主。教会对于没有听过福音的人最终如何，有不同的看法，但这节经文本身强调的是神借着耶稣所提供的救恩。坚持这个信念，并不等于可以轻视或攻击其他信仰的人，彼得在这里也是被审问的一方，而不是掌权的一方。",
+        "en": "Verse 12 is among Christian faith's most direct statements of Jesus' uniqueness. In context Peter is answering 'by what power or what name did you do this?'; the lame man was healed by Jesus' name, and salvation is through that name alone. Christianity has always taken this to mean Jesus is the only Saviour. Churches differ on the final destiny of those who never heard the gospel, but this verse stresses the salvation God offers through Jesus. Holding this conviction does not license contempt for or attacks on people of other faiths; here Peter is the one on trial, not the one in power."
+      },
+      "relatedVerses": [
+        7,
         10,
         11,
         12
@@ -42,82 +83,38 @@
       }
     },
     {
-      "id": "q2",
+      "id": "q4",
       "question": {
-        "zh": "「房角的头块石头」是什么？",
-        "en": "What is the 'cornerstone'?"
+        "zh": "使徒拒绝服从公会的禁令，这和顺服掌权者的教导矛盾吗？",
+        "en": "Does the apostles' refusal to obey the council contradict submitting to authorities?"
       },
       "answer": {
-        "zh": "出自诗篇 118:22。被匠人（领袖）弃绝的石头，反而成为建筑的根基，是对耶稣被弃与被高举的写照。",
-        "en": "From Psalm 118:22: the stone rejected by the builders, the leaders, becomes the foundation, a picture of Jesus' rejection and exaltation."
-      },
-      "relatedVerses": [
-        10,
-        11
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "19–20 节「听从神，不听从人」是否可作违法的依据？",
-        "en": "Does 'obey God rather than men' (vv. 19–20) justify breaking any law?"
-      },
-      "answer": {
-        "zh": "这是在被禁止讲论耶稣之名时的回答，涉及信仰自由与良心。它不是任意违背权柄的通行证；经文强调的是不能不说所见所闻的见证。读者可以在谦卑中思考良心与权柄的关系。",
-        "en": "A response when forbidden to speak of Jesus, touching religious freedom and conscience. It is no blanket permit to defy authority; the text stresses they cannot stop speaking what they saw and heard. Think humbly about conscience and authority."
+        "zh": "公会禁止使徒奉耶稣的名讲论，彼得、约翰回答：「听从你们，不听从神，这在神面前合理不合理，你们自己酌量吧！」这与罗马书 13 章顺服掌权者的教导并不矛盾，当掌权者要求人违背神的命令时，信徒应当顺从神（5:29）。值得注意的是使徒反抗的方式：他们没有使用暴力，没有煽动群众，而是公开说明立场，接受可能的后果，然后回去祷告。他们求的不是敌人被消灭，而是「大放胆量讲你的道」（29 节）。",
+        "en": "The council forbade the apostles to speak in Jesus' name, and Peter and John replied: 'Judge for yourselves whether it is right in God's sight to listen to you rather than to God.' This does not contradict Romans 13 on submitting to authorities; when authorities demand disobedience to God, believers should obey God (5:29). Note how the apostles resisted: no violence, no stirring up crowds, but stating their position openly, accepting the consequences and going back to pray. They prayed not for their enemies' destruction but for boldness to speak God's word (v. 29)."
       },
       "relatedVerses": [
         18,
         19,
         20,
-        21
+        29
       ],
       "tag": {
-        "zh": "争议问题",
-        "en": "Contested Issues"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "24–28 节的祷告有什么特点？",
-        "en": "What marks the prayer of vv. 24–28?"
-      },
-      "answer": {
-        "zh": "信徒没有求免除威胁，而是求放胆。他们引用诗篇 2 篇，认出所发生的事也在神的主权下。这种祷告把恐惧交给神，转为使命。",
-        "en": "They do not ask to escape the threats but for boldness. They cite Psalm 2, seeing events under God's sovereignty. Such prayer hands fear to God and turns it to mission."
-      },
-      "relatedVerses": [
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        31
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "32–37 节的共享怎样读？",
-        "en": "How to read the sharing of vv. 32–37?"
+        "zh": "为什么特别提到巴拿巴卖田？",
+        "en": "Why is Barnabas's sale of his field mentioned specifically?"
       },
       "answer": {
-        "zh": "这是自愿的分享，巴拿巴是例子。这与下一章亚拿尼亚的事件形成对比：重点是诚实与爱，而不是被迫的奉献。读者不应以此对任何人施压。",
-        "en": "Voluntary sharing, with Barnabas as example, contrasts with Ananias in the next chapter. The stress is honesty and love, not forced giving. It must not pressure anyone."
+        "zh": "36–37 节特别介绍巴拿巴：他是生在塞浦路斯的利未人，原名约瑟，使徒称他为「劝慰子」。他卖了田地，把价银放在使徒脚前，作为 32–35 节凡物公用的具体例子。巴拿巴在使徒行传后来的叙事中很重要：他接纳刚信主、人人都怕的扫罗（9:27），到安提阿坚固新的外邦教会（11:22–26），又与保罗一同出外宣教。路加先在这里介绍他，也为下一章亚拿尼亚和撒非喇的故事作对比：同样是卖田献钱，动机却完全不同。",
+        "en": "Verses 36–37 introduce Barnabas: a Levite from Cyprus named Joseph, whom the apostles called 'son of encouragement'. He sold a field and laid the money at the apostles' feet, a concrete example of the sharing in verses 32–35. Barnabas matters later in Acts: he welcomed the newly converted Saul whom everyone feared (9:27), strengthened the new Gentile church in Antioch (11:22–26), and went on mission with Paul. Luke introduces him here also as a contrast with Ananias and Sapphira in the next chapter: the same act of selling land and giving the money, but a completely different motive."
       },
       "relatedVerses": [
         32,
-        33,
         34,
         35,
         36,
@@ -133,148 +130,120 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4
+        12
       ],
       "title": {
-        "zh": "被拘押，信的人加多",
-        "en": "Arrested, Yet Believers Grow"
+        "zh": "除他以外，别无拯救",
+        "en": "No Other Name"
       },
       "note": {
-        "zh": "祭司与撒都该人拘押使徒，信的约五千人。",
-        "en": "Priests and Sadducees arrest the apostles; about five thousand believe."
+        "zh": "救恩只在耶稣的名里。",
+        "en": "Salvation is in Jesus' name alone."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h2",
       "verses": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
+        13
       ],
       "title": {
-        "zh": "在公会前",
-        "en": "Before the Council"
+        "zh": "认明他们是跟过耶稣的",
+        "en": "They Had Been with Jesus"
       },
       "note": {
-        "zh": "彼得被圣灵充满，说耶稣之名使人痊愈。",
-        "en": "Filled with the Spirit, Peter says Jesus' name healed the man."
+        "zh": "能力来自与耶稣同在。",
+        "en": "Power comes from being with Jesus."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     },
     {
       "id": "h3",
       "verses": [
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22
+        20
       ],
       "title": {
         "zh": "不能不说",
-        "en": "We Cannot Help Speaking"
+        "en": "We Cannot Stop Speaking"
       },
       "note": {
-        "zh": "官长禁止，使徒说所见所闻不能不说。",
-        "en": "Forbidden, they say they cannot help speaking of what they saw and heard."
+        "zh": "见证者无法沉默。",
+        "en": "Witnesses cannot keep silent."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h4",
       "verses": [
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        31,
-        32,
-        33
+        31
       ],
       "title": {
-        "zh": "祷告与放胆",
-        "en": "Prayer and Boldness"
+        "zh": "聚会的地方震动",
+        "en": "The Place Was Shaken"
       },
       "note": {
-        "zh": "聚会的地方震动，他们放胆讲论神的道。",
-        "en": "The place shakes; they speak God's word boldly."
+        "zh": "祷告后被圣灵充满。",
+        "en": "Filled with the Spirit after prayer."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     }
   ],
   "verseNotes": [
     {
+      "verse": 1,
+      "word": "守殿官",
+      "note": {
+        "zh": "负责圣殿治安的祭司长官。",
+        "en": "The priestly officer in charge of temple security."
+      }
+    },
+    {
       "verse": 4,
-      "word": "男丁",
+      "word": "五千",
       "note": {
-        "zh": "古代常按男丁计数。",
-        "en": "Ancient counts often by men."
+        "zh": "可能只计男人。",
+        "en": "Possibly counting men only."
       }
     },
     {
-      "verse": 12,
-      "word": "名",
+      "verse": 11,
+      "word": "房角的头块石头",
       "note": {
-        "zh": "在圣经中代表人与权柄。",
-        "en": "In Scripture, the person and authority."
+        "zh": "引自诗篇 118:22。",
+        "en": "From Psalm 118:22."
       }
     },
     {
-      "verse": 13,
-      "word": "胆量",
+      "verse": 25,
+      "word": "外邦为什么争闹",
       "note": {
-        "zh": "公开说话的勇气。",
-        "en": "Confidence to speak openly."
-      }
-    },
-    {
-      "verse": 31,
-      "word": "震动",
-      "note": {
-        "zh": "神同在的记号。",
-        "en": "A sign of God's presence."
+        "zh": "引自诗篇 2:1–2。",
+        "en": "From Psalm 2:1–2."
       }
     },
     {
       "verse": 36,
-      "word": "劝慰子",
+      "word": "巴拿巴",
       "note": {
-        "zh": "巴拿巴的意思。",
-        "en": "The meaning of Barnabas."
+        "zh": "意为「劝慰子」。",
+        "en": "Meaning 'son of encouragement'."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "在压力下，试着把祷告从「求免除」转为「求放胆」。今天有什么压力，可以这样祷告？",
-    "en": "Under pressure, try turning prayer from 'remove it' to 'give me boldness'. What pressure today could you pray this way about?"
+    "zh": "彼得、约翰面对威胁，没有退缩，也没有以暴力还击，而是回去和会友一同祷告，求神赐胆量。今天如果你因信仰感到压力，可以诚实地把它带到祷告中，也请别人与你一同祷告；也可以学习巴拿巴，作一个劝慰人、慷慨分享的人。",
+    "en": "Faced with threats, Peter and John neither backed down nor struck back, but went back to pray with their friends for boldness. If you feel pressure because of your faith today, bring it honestly to prayer and ask others to pray with you; and learn from Barnabas to be someone who encourages and shares generously."
   }
 }
