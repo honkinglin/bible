@@ -2,40 +2,38 @@
   "bookId": "john",
   "chapter": 5,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "约翰福音 第 5 章：毕士大池与子的权柄",
-    "en": "John 5: Bethesda and the Authority of the Son"
+    "zh": "约翰福音 第 5 章：毕士大池边的医治与子的权柄",
+    "en": "John 5: Healing at Bethesda and the Authority of the Son"
   },
   "subtitle": {
-    "zh": "我父做事直到如今，我也做事",
-    "en": "To this very day My Father is at His work, and I too am working"
+    "zh": "是已经出死入生了",
+    "en": "he has crossed over from death to life"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "耶稣在一个节期上耶路撒冷，在毕士大池边遇到一个病了三十八年的人，问他：「你要痊愈吗？」他只说了一句「起来，拿你的褥子走吧」，那人就立刻好了。因为这天是安息日，犹太人要追究他拿褥子的事，进而逼迫耶稣。耶稣回答：「我父做事直到如今，我也做事」，这使他们越发想要杀他，因为他称神为自己的父，把自己当作与神平等。随后是一大段话：子与父的紧密关系，子有赐生命和审判的权柄，听他话又信的人已经出死入生。最后，耶稣列举了为他作见证的几位：施洗约翰、他所做的事、父，以及圣经，并指出他们查考圣经，却不肯到他这里来得生命。",
-    "en": "Jesus goes up to Jerusalem for a festival and meets a man by the pool of Bethesda who has been ill for thirty-eight years. \"Do you want to get well?\" he asks, then says, \"Get up, pick up your mat and walk,\" and the man is healed at once. Because it is the Sabbath, the Jews object to his carrying the mat and then begin to persecute Jesus. He answers, \"My Father is always at His work to this very day, and I too am working,\" which makes them want to kill him all the more, since he calls God his own Father, making himself equal with God. A long discourse follows on the Son's close relationship with the Father, his authority to give life and to judge, and the promise that those who hear and believe have crossed from death to life. Finally Jesus lists his witnesses: John the Baptist, his works, the Father and the Scriptures, and says his critics search the Scriptures yet refuse to come to him for life."
+    "zh": "耶稣在耶路撒冷羊门旁的毕士大池边，看见一个病了三十八年的人，问他要痊愈吗，对他说「起来，拿你的褥子走吧」，那人立刻痊愈（1–9）。那天是安息日，犹太人责备他拿褥子，耶稣后来在殿里遇见他，那人就去告诉犹太人医治他的是耶稣（10–15）。耶稣说「我父做事直到如今，我也做事」，犹太人因他称神为父，越发想杀他（16–18）。耶稣讲论子与父的关系：子照父所做的去做，父把审判的事交给子，听他话又信差他来者的人已经出死入生（19–30）。他说约翰、他所做的事、父和圣经都为他作见证，摩西书上也有指着他写的话（31–47）。",
+    "en": "At the pool of Bethesda by the Sheep Gate, Jesus sees a man ill for thirty-eight years, asks if he wants to be well and says 'Get up, pick up your mat and walk'; at once he is healed (1–9). It is the Sabbath, and the Jewish leaders object to the mat; later Jesus finds the man in the temple, and the man tells the leaders it was Jesus (10–15). Jesus says 'My Father is always at work, and I too am working', and they seek all the more to kill him for calling God his Father (16–18). He speaks of the Son and the Father: the Son does what the Father does, judgment is given to the Son, and whoever hears and believes has crossed from death to life (19–30). John, his works, the Father and the Scriptures testify to him, and Moses wrote about him (31–47)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣为什么问一个病了三十八年的人「你要痊愈吗？」？第 4 节怎么没有？",
-        "en": "Why does Jesus ask a man ill for thirty-eight years, \"Do you want to get well?\" And where is verse 4?"
+        "zh": "毕士大池「水动」的说法是怎么回事？",
+        "en": "What about the 'stirring of the water' at Bethesda?"
       },
       "answer": {
-        "zh": "这个问题看似多余，却让这个人说出了他的处境：「没有人把我放在池子里」（5:7）。他的盼望一直寄托在一个池子和别人的帮助上，早已被时间磨得很浅。耶稣的问题像是把他的注意力从池子转到自己身上。他没有要求那人先有信心，也没有等水动，只说「起来，拿你的褥子走吧」。至于第 4 节，和合本等译本没有这一节，因为它在最古老的抄本里没有，后来的抄本才加上说，有天使不时下池搅动水，先下去的人得痊愈。这是后人对第 7 节「水动」的一个解释，并不属于约翰原文。",
-        "en": "The question seems unnecessary, yet it lets the man voice his situation: \"I have no one to put me into the pool\" (5:7). His hope has long been fixed on a pool and other people's help, worn thin by time. Jesus' question turns his attention from the pool to himself. He does not require faith first or wait for the water to stir; he says only, \"Get up, pick up your mat, and walk.\" As for verse 4, versions such as the Chinese Union Version omit it because it is missing from the earliest manuscripts; later copyists added that an angel periodically stirred the water and the first in was healed, probably to explain the \"stirring\" in verse 7. It is not part of John's original text."
+        "zh": "7 节病人说水动的时候没有人把他放进池子里。许多后期抄本在 3 节下半和 4 节加了一段解释：有天使按时下池搅动池水，水动之后先下去的病就痊愈。但最早、最可靠的抄本都没有这段，所以多数现代译本把它放在注脚，本站的和合本和 BSB 也都没有第 4 节。考古学家在耶路撒冷圣安妮教堂附近发掘出有五个廊子的双池，与约翰的描述吻合。耶稣没有把病人放进池子，而是直接用话医好了他。",
+        "en": "In verse 7 the sick man says no one puts him in the pool when the water is stirred. Many later manuscripts add an explanation at 3b–4: an angel periodically stirred the water and the first one in was healed. But the earliest and most reliable manuscripts lack it, so most modern translations put it in a footnote, and neither the Chinese Union Version nor the BSB on this site has verse 4. Archaeologists near St Anne's Church in Jerusalem have excavated twin pools with five porticoes, matching John's description. Jesus did not put the man in the pool but healed him with a word."
       },
       "relatedVerses": [
-        5,
-        6,
-        7,
-        8,
-        9
+        2,
+        3,
+        7
       ],
       "tag": {
         "zh": "历史背景",
@@ -45,19 +43,38 @@
     {
       "id": "q2",
       "question": {
-        "zh": "安息日不是不能做工吗？为什么「我父做事直到如今」能回答这个指控？",
-        "en": "Isn't work forbidden on the Sabbath? How does \"My Father is always at His work\" answer the charge?"
+        "zh": "「不要再犯罪，恐怕你遭遇的更加利害」是说他的病是犯罪造成的吗？",
+        "en": "Does 'stop sinning or something worse may happen' mean his illness came from sin?"
       },
       "answer": {
-        "zh": "犹太人指责的是两件事：医治，以及那人在安息日拿褥子（5:10）。拿褥子在当时的解释中被视为搬运重物，是违反安息日的。耶稣的回答直指根本：「我父做事直到如今，我也做事」（5:17）。当时的犹太教师也承认，神即使在安息日，也在维持万物、赐生与审判，不会停止工作。耶稣把自己的行为与父神的作为相提并论，所以犹太人明白了他的意思：他称神为自己的父，把自己当作与神平等（5:18）。这使这场争论从「安息日规矩」，升级为「他是谁」的问题。",
-        "en": "The charge was twofold: the healing, and the man's carrying his mat on the Sabbath (5:10), which was counted as bearing a burden. Jesus' reply goes to the root: \"My Father is always at His work to this very day, and I too am working\" (5:17). Jewish teachers themselves recognized that God does not cease sustaining all things, giving life and judging on the Sabbath. By setting his own work alongside the Father's, Jesus makes his meaning clear, and his hearers grasp it: he is calling God his own Father, making himself equal with God (5:18). The dispute shifts from Sabbath rules to the question of who he is."
+        "zh": "这句话很容易被理解为疾病都是罪的惩罚，但约翰福音 9:3 耶稣明确否定了这种想法：那人生来瞎眼，不是他犯了罪，也不是他父母犯了罪。在这里，耶稣对这个人的提醒是个别的，经文没有说他的病一定是犯罪造成的；「更加利害」很可能指比身体疾病更严重的属灵后果。因此不应把这节经文普遍地用在生病的人身上，暗示他们是因罪受罚，这会给受苦的人带来不必要的伤害。",
+        "en": "The saying is easily taken to mean all illness is punishment for sin, but in John 9:3 Jesus explicitly rejects that idea: the man born blind was not blind because he or his parents sinned. Here Jesus' warning is personal to this man, and the text does not say his illness was necessarily caused by sin; 'something worse' probably means spiritual consequences graver than bodily illness. So this verse should not be applied generally to the sick, implying they are being punished, which wounds people who are already suffering."
       },
       "relatedVerses": [
-        10,
-        15,
+        14
+      ],
+      "tag": {
+        "zh": "常见误解",
+        "en": "Common Misreadings"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣说「我父做事直到如今」，为什么让犹太领袖要杀他？",
+        "en": "Why did 'my Father is always at work' make the leaders want to kill him?"
+      },
+      "answer": {
+        "zh": "当时的犹太教师讨论过神是否守安息日，他们承认神在安息日仍然维持宇宙、赐生命和施行审判。耶稣说「我父做事直到如今，我也做事」，等于说他和神一样有权在安息日做工。18 节说犹太领袖明白他的意思：他「称神为他的父，将自己和神当作平等」。接下来 19–30 节，耶稣解释子与父的关系：子不是独立于父自行其是，而是照父所做的去做，父把赐生命和审判的权柄都交给了子。",
+        "en": "Jewish teachers then discussed whether God keeps the Sabbath, granting that God still sustains the universe, gives life and judges on the Sabbath. By saying 'My Father is always at work, and I too am working', Jesus claims the same right to work on the Sabbath as God. Verse 18 says the leaders understood: he was 'calling God his own Father, making himself equal with God'. In verses 19–30 Jesus explains the Son's relation to the Father: the Son does not act independently but does what the Father does, and the Father has given him authority to give life and to judge."
+      },
+      "relatedVerses": [
         16,
         17,
-        18
+        18,
+        19,
+        21,
+        22
       ],
       "tag": {
         "zh": "经文理解",
@@ -65,38 +82,14 @@
       }
     },
     {
-      "id": "q3",
-      "question": {
-        "zh": "「子凭着自己不能做什么」，是不是说子比父低？",
-        "en": "\"The Son can do nothing by himself.\" Does that make the Son lesser than the Father?"
-      },
-      "answer": {
-        "zh": "基督教会历来的理解是：这句话说的不是子的软弱，而是子与父之间完全的合一。耶稣不是在说自己无能，而是说他与父没有分开的意志与作为：「父所做的事，子也照样做」（5:19）。他有赐生命的权柄（5:21），有审判的权柄（5:22），并要求人尊敬他如同尊敬父（5:23），这些都是只有神才有的权利。「历代信经」称子与父同质、同尊。这段话让我们看到，三位一体的奥秘不是靠哲学推理，而是从耶稣自己的话和作为里被启示出来的。",
-        "en": "The church has long understood this not as the Son's weakness but as his complete unity with the Father. Jesus is not saying he is powerless, but that his will and work are never separate from the Father's: \"whatever the Father does, the Son also does\" (5:19). He has authority to give life (5:21) and to judge (5:22), and demands honor equal to the Father's (5:23), rights that belong to God alone. The historic creeds confess the Son as of one substance and equal in honor with the Father. The passage shows that the Trinity is not a philosophical invention but is revealed in Jesus' own words and works."
-      },
-      "relatedVerses": [
-        19,
-        20,
-        21,
-        22,
-        23,
-        26,
-        27
-      ],
-      "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
-      }
-    },
-    {
       "id": "q4",
       "question": {
-        "zh": "第 24 节说信的人「已经出死入生」，第 29 节又说「行善的复活得生」，到底是靠信还是靠行为？",
-        "en": "Verse 24 says believers have already passed from death to life, yet verse 29 says those who did good will rise to life. Is it faith or works?"
+        "zh": "「出死入生」是现在的事，还是将来的事？",
+        "en": "Is 'crossed from death to life' present or future?"
       },
       "answer": {
-        "zh": "这两节说的是同一件事的不同面。第 24 节是整段的核心：听耶稣的话、信差他来的父，就有永生，不被定罪，已经出死入生。得生命的根据是信，而且是现在。第 28-29 节描述最后的复活：行善的与作恶的会有不同的结局。这里的「善」与「恶」是在表明一个人究竟属于哪个阵营，而不是为了换取救恩的功劳。新约其他地方也这样看：我们得救是本乎恩，也因着信，不是出于行为（以弗所书 2:8-9），但神所预备的善事也要由我们去行（以弗所书 2:10）。",
-        "en": "The two verses describe different aspects of one reality. Verse 24 is the heart of the passage: whoever hears Jesus' word and believes the Father who sent him has eternal life, is not condemned, and has already crossed from death to life. The basis of life is faith, and it is present. Verses 28-29 describe the final resurrection, in which those who have done good and those who have done evil meet different ends; good and evil here show which side a person belongs to, not merits that earn salvation. Elsewhere the New Testament sees it the same way: we are saved by grace through faith, not by works (Ephesians 2:8-9), yet created for good works God prepared for us (Ephesians 2:10)."
+        "zh": "24 节说听耶稣的话、信差他来者的人「就有永生」，「是已经出死入生了」，用的是现在式和完成式：永生从现在开始。25 节「时候将到，现在就是了，死人要听见神儿子的声音」，指的是属灵上的死人现在就能得生命。28–29 节则说到将来，「凡在坟墓里的」都要听见他的声音出来，有复活得生的，有复活定罪的。约翰福音同时说出现在已经开始的和将来要完成的，学者称为「已然而未然」。",
+        "en": "Verse 24 says whoever hears Jesus' word and believes 'has eternal life' and 'has crossed over from death to life', present and perfect tenses: eternal life begins now. Verse 25, 'a time is coming and has now come when the dead will hear the voice of the Son of God', speaks of the spiritually dead receiving life now. Verses 28–29 look to the future, when 'all who are in their graves' will hear and come out, some to life and some to judgment. John holds together what has begun now and what will be completed, what scholars call 'already and not yet'."
       },
       "relatedVerses": [
         24,
@@ -105,24 +98,21 @@
         29
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "「你们查考圣经，却不肯到我这里来」是什么意思？",
-        "en": "What does \"you study the Scriptures, yet refuse to come to me\" mean?"
+        "zh": "「你们查考圣经……给我作见证的就是这经」是什么意思？",
+        "en": "What does 'you search the Scriptures... they testify about me' mean?"
       },
       "answer": {
-        "zh": "耶稣列举了为他作见证的几位：约翰（5:33）、他所做的事（5:36）、父（5:37），最后是圣经（5:39）。他对宗教领袖们说：你们之所以细心查考圣经，是因为以为内中有永生，而圣经正是指向我，你们却不肯到我这里来得生命。这并不是说读圣经没有用，而是说读经的目的是认识他。他还说：摩西在书上写过指着他的话（5:46），可能指申命记 18:15 里神要兴起一位像摩西的先知。读圣经如果最后停在知识上，却不去就近那位圣经所指向的人，就错过了目的。",
-        "en": "Jesus lists those who testify for him: John (5:33), his works (5:36), the Father (5:37), and finally the Scriptures (5:39). He tells the religious leaders that they study the Scriptures diligently because they think they contain eternal life, yet those very Scriptures point to him, and they refuse to come to him for life. It is not that Bible study is useless, but that its purpose is to know him. He adds that Moses wrote about him (5:46), possibly referring to the prophet like Moses in Deuteronomy 18:15. If reading Scripture ends in knowledge and never draws us to the person to whom it points, we miss its purpose."
+        "zh": "耶稣对熟悉圣经的人说：你们以为圣经里有永生，所以勤奋查考，但圣经本身是指向我的，你们却不肯到我这里来得生命。这不是贬低研读圣经，而是指出读经的目的：不是把经文本身当作终点，而是借着它认识耶稣。46 节说「摩西书上有指着我写的话」，与路加福音 24:27 耶稣从摩西和众先知讲解相呼应。这段话也提醒今天的读者，可能熟读经文，却错过了经文所指向的那一位。",
+        "en": "Jesus tells people who knew Scripture well: you search it diligently because you think eternal life is in it, yet the Scriptures point to me and you refuse to come to me for life. This does not belittle Bible study but names its purpose: not the text as an end in itself, but knowing Jesus through it. Verse 46, 'Moses wrote about me', echoes Luke 24:27, where Jesus explains from Moses and the prophets. It warns today's readers too that one can know the text well and miss the one it points to."
       },
       "relatedVerses": [
-        33,
-        36,
-        37,
         39,
         40,
         45,
@@ -139,17 +129,33 @@
     {
       "id": "h1",
       "verses": [
-        6,
-        8,
-        9
+        6
       ],
       "title": {
         "zh": "你要痊愈吗",
-        "en": "Do you want to get well?"
+        "en": "Do You Want to Be Well?"
       },
       "note": {
-        "zh": "三十八年的病、一个只能靠别人的人，耶稣只用一个问题和一句话，就让他站了起来。耶稣看到的不只是病，而是一个已经习惯了无望的人。",
-        "en": "After thirty-eight years of illness and dependence on others, a single question and a single command make him stand. Jesus sees not only the illness but a man accustomed to hopelessness."
+        "zh": "耶稣主动问一个被遗忘的人。",
+        "en": "Jesus approaches a forgotten man."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        17
+      ],
+      "title": {
+        "zh": "我父做事直到如今",
+        "en": "My Father Is Always at Work"
+      },
+      "note": {
+        "zh": "耶稣宣告他与父同工。",
+        "en": "Jesus declares he works with the Father."
       },
       "badge": {
         "zh": "关键转折",
@@ -157,17 +163,17 @@
       }
     },
     {
-      "id": "h2",
+      "id": "h3",
       "verses": [
         24
       ],
       "title": {
-        "zh": "已经出死入生",
-        "en": "Already crossed from death to life"
+        "zh": "出死入生",
+        "en": "From Death to Life"
       },
       "note": {
-        "zh": "这里的动词是完成式：不是将来才会，而是现在已经。凡听耶稣的话又信他的，生命就已经开始了。",
-        "en": "The verbs are in the perfect tense: not will someday, but already. For those who hear Jesus' word and believe, life has already begun."
+        "zh": "永生从信的时候开始。",
+        "en": "Eternal life begins with faith."
       },
       "badge": {
         "zh": "金句",
@@ -175,18 +181,17 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h4",
       "verses": [
-        39,
-        40
+        39
       ],
       "title": {
-        "zh": "圣经指向他",
-        "en": "The Scriptures point to him"
+        "zh": "给我作见证的就是这经",
+        "en": "The Scriptures Testify About Me"
       },
       "note": {
-        "zh": "读圣经不只是为了获得知识，而是为了认识那位被指向的人。耶稣所说的话，对每个认真读经的人，都是一个温和的提醒。",
-        "en": "Reading Scripture is not only for gaining knowledge but for knowing the One to whom it points. Jesus' words are a gentle reminder to anyone who reads seriously."
+        "zh": "读经的目的是认识耶稣。",
+        "en": "Bible reading aims at knowing Jesus."
       },
       "badge": {
         "zh": "核心教导",
@@ -199,45 +204,45 @@
       "verse": 2,
       "word": "毕士大",
       "note": {
-        "zh": "耶路撒冷的一个池子，靠近羊门。考古发现了带有廊柱的水池遗迹，与「五个廊子」的描述吻合。",
-        "en": "A pool near the Sheep Gate in Jerusalem. Archaeologists have found a pool complex with colonnades that matches the \"five porticoes.\""
+        "zh": "意思可能是「怜悯之家」，有五个廊子。",
+        "en": "Perhaps 'house of mercy', with five porticoes."
       }
     },
     {
       "verse": 5,
       "word": "三十八年",
       "note": {
-        "zh": "这与以色列人在旷野漂流的三十八年（申命记 2:14）数字相同，但约翰没有明确说两者有关联。",
-        "en": "The number matches Israel's thirty-eight years of wandering (Deuteronomy 2:14), though John does not state a link."
+        "zh": "比许多人的寿命还长的病痛。",
+        "en": "Illness longer than many people's lifetimes then."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "褥子",
+      "note": {
+        "zh": "穷人睡的简易垫子。",
+        "en": "A simple pallet used by the poor."
       }
     },
     {
       "verse": 10,
-      "word": "拿褥子",
+      "word": "拿褥子是不可的",
       "note": {
-        "zh": "耶利米书 17:21-22 禁止在安息日担抬重物。后来的传统把具体什么算担抬规定得很细，所以犹太人指责这个人。",
-        "en": "Jeremiah 17:21-22 forbids carrying a burden on the Sabbath, and later tradition defined what counted in great detail, which is why the Jews objected."
-      }
-    },
-    {
-      "verse": 27,
-      "word": "人子",
-      "note": {
-        "zh": "典出但以理书 7:13-14，那位像人子的，从天上来到神面前，得到审判和永远的权柄。",
-        "en": "From Daniel 7:13-14, where one like a son of man comes to God and receives authority to judge and an everlasting kingdom."
+        "zh": "拉比传统把搬东西列为安息日禁止的工作。",
+        "en": "Rabbinic tradition counted carrying as forbidden Sabbath work."
       }
     },
     {
       "verse": 35,
-      "word": "明灯",
+      "word": "点着的明灯",
       "note": {
-        "zh": "耶稣这样称呼施洗约翰：他指引人走向光，但他本身不是那光。",
-        "en": "Jesus' description of John the Baptist: he lights the way to the Light but is not the Light himself."
+        "zh": "指施洗约翰。",
+        "en": "Refers to John the Baptist."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "有时候我们像那个躺在池边的人，盼望的方式已经固定了：等一个更好的时机，等别人的帮助。耶稣的问题是：你要好起来吗？也许可以在这个星期，坦白地问自己：哪一件事，我其实已经不再相信它会改变了？然后把它带到祷告里。",
-    "en": "Sometimes we are like the man by the pool, our way of hoping already fixed: waiting for a better moment or someone's help. Jesus' question is, do you want to get well? This week ask yourself honestly: what is the one thing I have stopped believing could change? And bring it into prayer."
+    "zh": "耶稣问一个躺了三十八年的人「你要痊愈吗」，他看见被众人遗忘的人。今天可以诚实地回答耶稣这个问题，把长久的困境交给他；读经时也可以求他让你在经文中遇见他自己，而不只是增加知识。",
+    "en": "Jesus asked a man lying there thirty-eight years, 'Do you want to be well?'; he sees those everyone else forgets. Today answer that question honestly and hand a long-standing struggle to him; and when you read Scripture, ask to meet him in it, not merely to gain knowledge."
   }
 }

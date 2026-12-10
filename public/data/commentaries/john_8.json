@@ -2,61 +2,76 @@
   "bookId": "john",
   "chapter": 8,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "约翰福音 第 8 章：行淫的妇人、世界的光与「我是」",
-    "en": "John 8: The Woman Caught in Adultery, the Light of the World and \"I Am\""
+    "zh": "约翰福音 第 8 章：行淫被拿的妇人与世界的光",
+    "en": "John 8: The Woman Caught in Adultery and the Light of the World"
   },
   "subtitle": {
-    "zh": "你们必晓得真理，真理必叫你们得以自由",
-    "en": "Then you will know the truth, and the truth will set you free"
+    "zh": "我是世界的光。跟从我的，就不在黑暗里走",
+    "en": "I am the light of the world. Whoever follows Me will never walk in the darkness"
   },
-  "readingTime": "11 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "清早，耶稣在殿里教训人，文士和法利赛人带来一个行淫时被抓的妇人，问他按摩西律法该怎么办。耶稣弯腰在地上画字，然后说：「你们中间谁是没有罪的，谁就可以先拿石头打她。」人们一个个走开，耶稣对妇人说：「我也不定你的罪。去吧，从此不要再犯罪了！」随后，耶稣宣告「我是世界的光」，与法利赛人就见证的真假争论，并对信他的犹太人说：「真理必叫你们得以自由」。他们辩称自己是亚伯拉罕的后裔，耶稣则指出他们想杀他，并不像亚伯拉罕。章末，耶稣说：「还没有亚伯拉罕就有了我」，人们就拿起石头要打他，他却从殿里出去了。",
-    "en": "Early in the morning Jesus is teaching in the temple when scribes and Pharisees bring a woman caught in adultery and ask what Moses' Law says should be done. Jesus stoops and writes on the ground, then says, \"Let any one of you who is without sin be the first to throw a stone at her.\" One by one they leave, and Jesus tells her, \"Neither do I condemn you. Go and sin no more.\" He then declares, \"I am the light of the world,\" argues with the Pharisees over the validity of his testimony, and tells those who believed in him, \"the truth will set you free.\" They protest that they are Abraham's descendants, and Jesus says their wish to kill him is not what Abraham did. At the end he says, \"Before Abraham was born, I am,\" and they pick up stones to throw at him, but he slips away from the temple."
+    "zh": "文士和法利赛人带来一个行淫时被拿的妇人，问该不该用石头打死她；耶稣说「你们中间谁是没有罪的，谁就可以先拿石头打她」，他们一个一个地出去了，耶稣对妇人说「我也不定你的罪；去吧，从此不要再犯罪了」（1–11）。耶稣说「我是世界的光」，法利赛人质疑他的见证，他说父也为他作见证（12–20）。他说不信的人必死在罪中（21–30）。他对信他的犹太人说，真理必叫你们得以自由，又与他们争论谁是亚伯拉罕和神的儿女（31–47）。他们说他是鬼附着的，耶稣说「还没有亚伯拉罕，就有了我」，他们就拿石头要打他（48–59）。",
+    "en": "Early in the temple, scribes and Pharisees bring a woman caught in adultery and ask whether to stone her as the law says; Jesus says 'Let any one of you who is without sin be the first to throw a stone', and they leave one by one; he tells her, 'Neither do I condemn you; go, and sin no more' (1–11). Jesus says 'I am the light of the world', and when the Pharisees challenge his testimony he says the Father testifies for him (12–20). Unless they believe, they will die in their sins (21–30). To Jews who believed he says the truth will set you free, and argues with them over who are Abraham's and God's children (31–47). They call him demon-possessed; he says 'Before Abraham was, I am', and they pick up stones to stone him (48–59)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "行淫妇人的故事为什么常被加上括号？它是约翰福音的一部分吗？",
-        "en": "Why is the story of the woman caught in adultery often bracketed? Is it part of John's Gospel?"
+        "zh": "行淫被拿的妇人这段经文原本是约翰福音的一部分吗？",
+        "en": "Was the story of the woman caught in adultery originally part of John?"
       },
       "answer": {
-        "zh": "这是一个众所周知的抄本问题。这段故事（7:53-8:11）不见于最早、最好的几部希腊文抄本，在不同的古抄本里，它出现的位置也不同，有的放在约翰福音别处，甚至放在路加福音。所以许多现代译本会加括号或附注，和合本保留了 8:1-11，但没有收 7:53。不过，这件事本身被认为是早期教会所保存的真实传统，历代教会也一直读它。如果你想按自己的立场来对待，请注意两点：第一，这个故事的内容和耶稣的品格非常吻合；第二，即使把它放在一边，约翰福音的神学也完全不受影响。",
-        "en": "This is a well-known manuscript issue. The story (7:53-8:11) is absent from the earliest and best Greek manuscripts, and in different ancient copies it appears in different places, in John, and even in Luke. So many modern versions bracket it or add a note; the Chinese Union Version keeps 8:1-11 but not 7:53. Many nevertheless regard it as an authentic tradition preserved by the early church, and the church has read it through the ages. Two things are worth noticing: its content fits Jesus' character very well, and even if one sets it aside, John's theology is wholly unaffected."
+        "zh": "7:53–8:11 这段在最早、最可靠的希腊文抄本中都没有，有些抄本把它放在别处，例如路加福音 21 章之后，早期教父注释约翰福音时也大多没有提到它。因此多数学者认为它不是约翰福音的原文，但很可能是一个古老而真实的耶稣故事，后来被加入这里。许多译本把它保留在方括号中，教会历来也看重它的教导。本站的和合本把 7:53 和 8:1 合在一起，所以 7:53 显示为空。",
+        "en": "7:53–8:11 is absent from the earliest and most reliable Greek manuscripts; some manuscripts place it elsewhere, such as after Luke 21, and most early church fathers commenting on John do not mention it. So most scholars think it was not originally part of John, though it is probably an ancient and authentic story of Jesus later inserted here. Many translations keep it in brackets, and the church has long valued its teaching. The Chinese Union Version on this site merges 7:53 into 8:1, which is why 7:53 appears empty."
       },
       "relatedVerses": [
         1,
         2,
-        3,
-        4,
-        5
+        3
       ],
       "tag": {
-        "zh": "原文词义",
-        "en": "Original Language"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "耶稣说「我也不定你的罪」，是不是说通奸没有关系？",
-        "en": "When Jesus says \"neither do I condemn you,\" is he saying adultery doesn't matter?"
+        "zh": "文士和法利赛人为什么只带来妇人，男人在哪里？",
+        "en": "Why did they bring only the woman? Where was the man?"
       },
       "answer": {
-        "zh": "不是。耶稣的话分两步：先说「我也不定你的罪」，再说「去吧，从此不要再犯罪了」（8:11）。他没有否认这件事是罪，而是先赦免、再呼召改变。顺序很重要：恩典在前，悔改的力量由此而来。关于那个陷阱，摩西律法规定行淫的男女双方都要处死（利未记 20:10、申命记 22:22），但他们只带来了妇人；耶稣画字、又说那句话，把审判的焦点从她身上，转到每个人自己的心。他没有说「律法不对」，而是让那些要执行律法的人，先面对自己。他画了什么，经文没有说，我们也不必推测。",
-        "en": "No. Jesus' words come in two steps: first, \"Neither do I condemn you,\" then \"Go, and from now on sin no more\" (8:11). He does not deny it is sin but forgives first and then calls for change. The order matters: grace comes first, and the strength to repent flows from it. As for the trap, the Law of Moses prescribed death for both the man and woman (Leviticus 20:10; Deuteronomy 22:22), yet only the woman was brought. By writing on the ground and saying his word, Jesus shifts the focus of judgment from her to each person's own heart. He does not say \"the Law is wrong\"; he makes those who would carry it out face themselves first. What he wrote is not stated and we need not guess."
+        "zh": "她是「行淫时被拿的」，那么男人也在场，但只有妇人被带到众人面前。按照摩西律法，奸夫淫妇都要治死（利 20:10，申 22:22），所以这样的做法本身就不公平。6 节也说明他们的目的是「试探耶稣，要得着告他的把柄」：若耶稣说不要打，就是违背摩西律法；若说要打，就与他怜悯罪人的教导矛盾，也可能触犯罗马不准犹太人自行执行死刑的规定。这个妇人被当作陷害耶稣的工具，耶稣却把她当作一个人来对待。",
+        "en": "She was 'caught in the act', so a man was there too, yet only the woman was dragged before the crowd. Under the law of Moses both adulterer and adulteress were to die (Lev 20:10; Deut 22:22), so the action was already unjust. Verse 6 states their aim: 'to test him, in order to have a basis for accusing him'. If Jesus said do not stone her, he broke Moses' law; if he said stone her, he contradicted his mercy to sinners and might defy Rome's ban on Jews carrying out executions. The woman was used as a tool to trap Jesus, but he treated her as a person."
       },
       "relatedVerses": [
         3,
         4,
         5,
-        6,
+        6
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "耶稣说「我也不定你的罪」，是不是对罪不在乎？",
+        "en": "Does 'neither do I condemn you' mean Jesus doesn't care about sin?"
+      },
+      "answer": {
+        "zh": "耶稣说了两句话：「我也不定你的罪」和「去吧，从此不要再犯罪了」。他没有说她没有罪，也没有说行淫无所谓；但他拒绝成为用石头打死她的人，先给她怜悯，再呼召她过新的生活。这个次序很重要：恩典在先，改变随后。同时他也让控告她的人省察自己：「谁是没有罪的，谁就可以先拿石头打她」，他们从老到少一个一个地出去了。这段话常被用来提醒人，不要拿别人的罪来显出自己的义。",
+        "en": "Jesus says two things: 'Neither do I condemn you' and 'Go, and sin no more.' He does not say she is sinless or that adultery does not matter; but he refuses to be one who stones her, giving mercy first and then calling her to a new life. The order matters: grace first, change following. He also makes her accusers examine themselves: 'Let any one of you who is without sin throw the first stone', and they leave one by one, from the oldest. The passage is often used to warn against using others' sins to display our own righteousness."
+      },
+      "relatedVerses": [
         7,
         9,
         10,
@@ -68,48 +83,20 @@
       }
     },
     {
-      "id": "q3",
-      "question": {
-        "zh": "「你们必晓得真理，真理必叫你们得以自由」是什么意思？",
-        "en": "What does \"you will know the truth, and the truth will set you free\" mean?"
-      },
-      "answer": {
-        "zh": "这句话常被单独引用，但它的上下文是：「你们若常常遵守我的道，就真是我的门徒」（8:31）。自由是因为留在耶稣的话里，认识他。听的人立刻反驳：我们是亚伯拉罕的后裔，从来没有作过谁的奴仆（8:33）。其实他们的祖先曾在埃及为奴，当时也处于罗马的统治之下，但耶稣谈的是另一种奴役：「所有犯罪的就是罪的奴仆」（8:34）。他说，只有儿子能叫人真自由（8:36）。所以这里的自由，不是想做什么就做什么，而是从罪的辖制中被释放，这也是约翰福音 8:32「真理」的核心：耶稣自己就是真理（14:6）。",
-        "en": "The line is often quoted alone, but its context is: \"If you continue in My word, you are really My disciples\" (8:31). Freedom comes from remaining in Jesus' word and knowing him. His hearers object at once: we are Abraham's descendants and have never been enslaved to anyone (8:33). Their ancestors had been slaves in Egypt, and they were then under Roman rule, but Jesus speaks of another bondage: \"everyone who sins is a slave to sin\" (8:34). Only the Son can truly set people free (8:36). So freedom here is not doing whatever one likes but being released from sin's grip, and \"the truth\" centers on Jesus himself (14:6)."
-      },
-      "relatedVerses": [
-        31,
-        32,
-        33,
-        34,
-        35,
-        36
-      ],
-      "tag": {
-        "zh": "常见误解",
-        "en": "Common Misreadings"
-      }
-    },
-    {
       "id": "q4",
       "question": {
-        "zh": "耶稣对犹太人说「你们是出于你们的父魔鬼」，这是针对所有犹太人吗？",
-        "en": "Jesus says \"you are of your father the devil.\" Is this directed at all Jewish people?"
+        "zh": "耶稣说「你们是出于你们的父魔鬼」，这是在说犹太人吗？",
+        "en": "When Jesus says 'you belong to your father, the devil', is he speaking of Jews?"
       },
       "answer": {
-        "zh": "绝对不是。我们要看清场景：说话的对象，是前面说「信他」的一群犹太人（8:31），又转为想杀他的人（8:37）。耶稣自己是犹太人，他的门徒也是犹太人。这样严厉的话，类似旧约先知对自己同胞的责备，是同族内部的争论。他指出的是一种行为：想要杀害、说谎，而不是一个民族的身份（8:44）。后来有人断章取义，用这段话来攻击犹太人，这是对经文的严重误用，基督教的历史上也留下了痛苦的伤痕。耶稣说话的重点是：血统不能代替与神的关系，不论是谁，若听不进真理，就是顺从了另一位父。",
-        "en": "Absolutely not. Look at the scene: those addressed are Jews who had \"believed Him\" (8:31) and who now want to kill him (8:37). Jesus himself is Jewish, as are his disciples. The severe language resembles the Old Testament prophets rebuking their own people, a dispute within one family. He names behavior, wanting to kill and lying, not an ethnic identity (8:44). Taking this passage out of context to attack Jewish people is a serious misuse of Scripture, and has left painful wounds in Christian history. His point is that ancestry cannot replace relationship with God; anyone who refuses the truth is following another father."
+        "zh": "44 节是被反犹太主义利用得最严重的经文之一，几百年来被用来把犹太人整体妖魔化，造成了巨大的伤害。但在上下文中，耶稣是在一场具体的争论中，对一群起初信他、后来想要杀他的人说话（31、37、40 节），指出他们想杀他的行为不像亚伯拉罕，而像「从起初是杀人的」魔鬼。耶稣自己和门徒都是犹太人，这是同一民族内部先知式的严厉指责，就像旧约先知斥责本族一样。把这句话用在整个犹太民族或今天的犹太人身上，是对经文的严重扭曲。",
+        "en": "Verse 44 is among the texts most grievously exploited by antisemitism, used for centuries to demonise Jews as a whole, with enormous harm. In context, Jesus is speaking in a specific dispute with a group who first believed and then sought to kill him (vv. 31, 37, 40), saying their intent to kill is unlike Abraham and like the devil, 'a murderer from the beginning'. Jesus and his disciples were Jews; this is a prophet's harsh rebuke within one people, as Old Testament prophets rebuked their own nation. Applying it to the Jewish people as a whole or to Jews today grossly distorts the text."
       },
       "relatedVerses": [
         31,
         37,
-        39,
         40,
-        41,
-        42,
-        43,
-        44,
-        45
+        44
       ],
       "tag": {
         "zh": "常见误解",
@@ -119,12 +106,12 @@
     {
       "id": "q5",
       "question": {
-        "zh": "「还没有亚伯拉罕就有了我」为什么让人们拿石头要打他？",
-        "en": "Why does \"before Abraham was born, I am\" lead them to pick up stones?"
+        "zh": "「还没有亚伯拉罕，就有了我」为什么让他们要拿石头打他？",
+        "en": "Why did 'before Abraham was, I am' make them pick up stones?"
       },
       "answer": {
-        "zh": "犹太人问：你还没有五十岁，岂见过亚伯拉罕呢？（8:57）耶稣的回答，不是「我在亚伯拉罕之先已经存在」，而是用现在式：「我是」（egō eimi）。这个说法呼应出埃及记 3:14 里神的自我启示「我是自有永有的」，也使他的话不只是在说他的年龄，而是他的身份。听的人明白了：他在宣称自己与神同一，所以他们拿起石头，要把他当作亵渎者处死（利未记 24:16）。约翰福音中这样的「我是」宣告还有很多，如「我是生命的粮」「我是世界的光」，每一个都在启示他是谁。",
-        "en": "The Jews ask, \"You are not yet fifty years old, and You have seen Abraham?\" (8:57). Jesus does not say \"I existed before Abraham\" but uses the present tense: \"I am\" (egō eimi). It echoes God's self-revelation in Exodus 3:14, \"I AM WHO I AM,\" and makes his statement about identity, not age. His hearers understood: he was claiming oneness with God, so they take up stones to execute him as a blasphemer (Leviticus 24:16). John records many such \"I am\" claims, such as \"I am the bread of life\" and \"I am the light of the world,\" each revealing who he is."
+        "zh": "犹太人说耶稣还不到五十岁，怎能见过亚伯拉罕？耶稣回答「还没有亚伯拉罕，就有了我」，他没有说「我就有了」，而是用现在式的「我是」（egō eimi），这呼应出埃及记 3:14 神向摩西启示自己的名「我是自有永有的」，以及以赛亚书中神自称「我是」。听的人明白耶稣是在宣告自己的永恒存在，与神同等，所以认为他说了亵渎的话，按律法要用石头打死。这是约翰福音中耶稣最直接宣告神性的话之一。",
+        "en": "The Jewish leaders said Jesus was not yet fifty, so how could he have seen Abraham? Jesus answered, 'Before Abraham was born, I am', not 'I was' but the present 'I am' (egō eimi), echoing Exodus 3:14 where God reveals his name, 'I AM WHO I AM', and God's 'I am' in Isaiah. His hearers understood he was claiming eternal existence and equality with God, so they judged it blasphemy, punishable by stoning under the law. It is one of Jesus' most direct claims to deity in John."
       },
       "relatedVerses": [
         56,
@@ -145,30 +132,12 @@
         7
       ],
       "title": {
-        "zh": "谁是没有罪的，谁就可以先拿石头",
-        "en": "Let the one without sin cast the first stone"
+        "zh": "谁是没有罪的",
+        "en": "Let Him Who Is Without Sin"
       },
       "note": {
-        "zh": "耶稣没有为这个妇人辩护，也没有取消律法，只是请指控的人先问问自己。从老到少，一个一个地走开了，这个故事让每个读者都站在了同一个位置。",
-        "en": "Jesus neither defends the woman nor abolishes the Law; he asks the accusers to look at themselves first. From oldest to youngest they leave one by one, and the story puts every reader in the same place."
-      },
-      "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        12
-      ],
-      "title": {
-        "zh": "我是世界的光",
-        "en": "I am the light of the world"
-      },
-      "note": {
-        "zh": "节期中，圣殿里有点燃灯火的仪式，耶稣在这里宣告，真正的光就是他。跟从他的，必不在黑暗里走，必要得着生命的光。",
-        "en": "During the festival lamps were lit in the temple, and here Jesus declares that he is the true light. Whoever follows him will never walk in darkness but have the light of life."
+        "zh": "耶稣让控告者省察自己。",
+        "en": "Jesus makes the accusers examine themselves."
       },
       "badge": {
         "zh": "核心教导",
@@ -176,68 +145,104 @@
       }
     },
     {
-      "id": "h3",
+      "id": "h2",
       "verses": [
-        36
+        11
       ],
       "title": {
-        "zh": "子叫你们自由，就真自由了",
-        "en": "If the Son sets you free"
+        "zh": "我也不定你的罪",
+        "en": "Neither Do I Condemn You"
       },
       "note": {
-        "zh": "人总想靠自己得自由，耶稣却说只有儿子能释放人。这个自由不是一种感觉，而是一个关系：从奴仆变为家里的人。",
-        "en": "People try to free themselves, but Jesus says only the Son can set them free. This freedom is not a feeling but a relationship: from slave to member of the household."
+        "zh": "恩典在先，改变随后。",
+        "en": "Grace first, change following."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        12
+      ],
+      "title": {
+        "zh": "我是世界的光",
+        "en": "I Am the Light of the World"
+      },
+      "note": {
+        "zh": "跟从他的不在黑暗里走。",
+        "en": "His followers will not walk in darkness."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        32
+      ],
+      "title": {
+        "zh": "真理必叫你们得以自由",
+        "en": "The Truth Will Set You Free"
+      },
+      "note": {
+        "zh": "自由来自认识耶稣。",
+        "en": "Freedom comes from knowing Jesus."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
       }
     }
   ],
   "verseNotes": [
     {
       "verse": 6,
-      "word": "画字",
+      "word": "在地上画字",
       "note": {
-        "zh": "经文没有说耶稣写了什么。这是整本圣经里耶稣唯一被记载有「书写」的地方，所以备受关注，但我们并不确定其含义。",
-        "en": "The text does not say what Jesus wrote. It is the only place in the Gospels where he is said to write, and so draws attention, though its meaning is uncertain."
+        "zh": "经文没有说写了什么，各种猜测都无法证实。",
+        "en": "The text does not say what he wrote; guesses cannot be verified."
       }
     },
     {
-      "verse": 17,
-      "word": "两个人的见证",
+      "verse": 12,
+      "word": "世界的光",
       "note": {
-        "zh": "引自申命记 19:15，一件事要凭两三个见证人的口才能定案。耶稣说，除了他自己，还有父为他作见证。",
-        "en": "Citing Deuteronomy 19:15: a matter is established by two or three witnesses. Jesus says that besides himself, the Father also testifies for him."
+        "zh": "住棚节期间圣殿妇女院会点起巨大的灯台。",
+        "en": "Great lamps were lit in the temple's Court of Women during Tabernacles."
       }
     },
     {
       "verse": 20,
       "word": "库房",
       "note": {
-        "zh": "圣殿里放置奉献的地方，位于妇女院一带，是人来人往的公开场所，也说明耶稣是在众人面前说这些话的。",
-        "en": "The part of the temple where offerings were deposited, in the Court of the Women area, a busy public place, showing Jesus spoke openly."
+        "zh": "在妇女院，设有奉献箱。",
+        "en": "In the Court of Women, where offering boxes stood."
+      }
+    },
+    {
+      "verse": 33,
+      "word": "亚伯拉罕的后裔",
+      "note": {
+        "zh": "犹太人以此为身份和自由的根据。",
+        "en": "The basis of Jewish identity and freedom."
       }
     },
     {
       "verse": 48,
       "word": "撒马利亚人",
       "note": {
-        "zh": "犹太人对撒马利亚人带有蔑视，称耶稣为「撒马利亚人」，是一种侮辱。",
-        "en": "Jews looked down on Samaritans, so calling Jesus \"a Samaritan\" was an insult."
-      }
-    },
-    {
-      "verse": 58,
-      "word": "就有了我",
-      "note": {
-        "zh": "原文 egō eimi（我是）用现在式，呼应出埃及记 3:14 神的自我宣告，是约翰福音中耶稣身份的核心表达之一。",
-        "en": "The Greek egō eimi (\"I am\"), in the present tense, echoes God's self-declaration in Exodus 3:14, a central expression of Jesus' identity in John."
+        "zh": "当时用来侮辱人的称呼。",
+        "en": "Used then as an insult."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "下一次当我们想去指出别人的过失时，不妨先停一停，想想耶稣画在地上的那段沉默。他既没有纵容罪，也没有拿起石头，而是给人留下转身的空间。或许这个星期，我们可以对一个让我们失望的人，少一点判断，多一点愿意陪他重新开始。",
-    "en": "The next time we are ready to point out someone's failing, pause and think of that silence as Jesus wrote on the ground. He neither condoned sin nor picked up a stone, but left room to turn around. This week we might judge a little less someone who has disappointed us, and be willing to walk with them as they start again."
+    "zh": "文士和法利赛人拿着石头，等着看耶稣怎样定一个妇人的罪，他却让每个人先看看自己。今天如果你心里正拿着石头要定别人的罪，可以先把它放下；如果你正被羞愧压着，也可以听见耶稣对你说「我也不定你的罪」，并在他的光中开始新的生活。",
+    "en": "Scribes and Pharisees held stones, waiting to see Jesus condemn a woman, but he had each of them look at themselves first. If today you are holding a stone to condemn someone, put it down first; and if shame weighs on you, hear Jesus say 'neither do I condemn you', and begin a new life in his light."
   }
 }
