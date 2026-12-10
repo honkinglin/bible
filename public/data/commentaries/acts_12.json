@@ -2,66 +2,58 @@
   "bookId": "acts",
   "chapter": 12,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 12 章：彼得出监",
-    "en": "Acts 12: Peter Freed from Prison"
+    "zh": "使徒行传 第 12 章：彼得出监与希律之死",
+    "en": "Acts 12: Peter's Escape and Herod's Death"
   },
   "subtitle": {
-    "zh": "彼得被囚在监里；教会却为他切切地祷告 神",
-    "en": "Peter was kept in prison, but the church was fervently praying to God for him."
+    "zh": "教会却为他切切地祷告神",
+    "en": "but the church was fervently praying to God for him"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "希律王杀了约翰的哥哥雅各，见犹太人喜欢，又捉拿彼得，交给四班兵丁看守（1–4）。教会为他切切祷告（5）。前一夜，彼得睡在两个兵丁当中，天使使铁链脱落，带他出监，铁门自己开了（6–10）。彼得到马可的母亲马利亚家，使女罗大喜得顾不得开门，聚会的人却说她疯了（11–16）。他述说经过后离去，希律杀了看守的兵丁（17–19）。后来希律在凯撒利亚接受百姓称颂，不归荣耀给神，被主的使者击打而死；神的道日见兴旺（20–25）。",
-    "en": "Herod kills James the brother of John and, seeing Jews pleased, arrests Peter, guarded by four squads (1–4). The church prays fervently (5). The night before the trial Peter sleeps between two soldiers; an angel makes the chains fall off and leads him out; the iron gate opens by itself (6–10). At Mary's house, the servant girl Rhoda is so joyful she forgets to open the door, and the gathered say she is mad (11–16). He tells them and leaves; Herod has the guards executed (17–19). Later Herod accepts the crowd's acclaim as a god, does not give God glory and is struck down; the word of God spreads (20–25)."
+    "zh": "希律用刀杀了约翰的哥哥雅各，又捉拿彼得收在监里，教会却为他切切地祷告（1–5）。希律要提他出来的前一夜，彼得被两条铁链锁着睡在两个兵丁当中，主的使者拍醒他，铁链脱落，铁门自己开了，彼得才知道这是真的（6–11）。他到了马可的母亲马利亚家，许多人正在那里祷告，使女罗大认出他的声音，欢喜得没开门就跑进去报信，众人却说她是疯了（12–17）。希律找不着彼得，就把看守的人处死（18–19）。后来希律在凯撒利亚演讲，百姓称他为神，他不归荣耀给神，被虫所咬而死；神的道却日见兴旺（20–25）。",
+    "en": "King Herod persecutes the church, kills James the brother of John with the sword, and, seeing it pleases the Jews, arrests Peter during the Feast of Unleavened Bread; but the church prays fervently for him (1–5). The night before his trial, Peter sleeps chained between two soldiers; an angel wakes him, the chains fall off, the iron gate opens by itself, and only then does Peter realise it is real (6–11). He goes to the house of Mary, mother of Mark, where many are praying; the servant girl Rhoda recognises his voice and, in her joy, runs in to tell them without opening the gate, and they say she is out of her mind (12–17). Herod, unable to find Peter, has the guards executed (18–19). Later in Caesarea Herod, in royal robes, gives a speech; the people shout that it is the voice of a god, and because he does not give glory to God an angel strikes him, and he is eaten by worms and dies; but the word of God spreads (20–25)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "为什么雅各被杀，彼得却被救？",
-        "en": "Why is James killed but Peter rescued?"
+        "zh": "这一章的希律是谁？",
+        "en": "Which Herod is this?"
       },
       "answer": {
-        "zh": "路加没有解释。这是难以回答的问题，不应用来推论谁的信心更大或祷告更有效。读者可以承认：神的作为有时我们无法完全了解，也要对失去亲人或同伴的人保持敏感，不作任何指责。",
-        "en": "Luke does not explain. It is a hard question and must not be used to infer whose faith or prayer was greater. We may admit God's ways are sometimes beyond us and be gentle with those who lost loved ones, blaming no one."
+        "zh": "这是希律亚基帕一世（Herod Agrippa I），大希律的孙子，在主后 41–44 年统治犹太全地，是罗马皇帝革老丢的朋友。他刻意讨好犹太民众，以维持自己的地位，所以杀了雅各之后「见犹太人喜欢」，又捉拿彼得。这里「犹太人」指当时耶路撒冷的掌权者和支持他的群众，并不是指整个犹太民族，教会本身也大多是犹太人。他的儿子亚基帕二世就是 25–26 章保罗受审时的亚基帕王。",
+        "en": "This is Herod Agrippa I, grandson of Herod the Great, who ruled all Judea AD 41–44 and was a friend of Emperor Claudius. He deliberately courted popular favour to secure his position, so after killing James, 'seeing this pleased the Jews', he arrested Peter. Here 'the Jews' means the Jerusalem authorities and the crowd supporting him, not the whole Jewish people; the church itself was mostly Jewish. His son Agrippa II is the King Agrippa before whom Paul stands in chapters 25–26."
       },
       "relatedVerses": [
         1,
         2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        11
+        3
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "教会的祷告与他们的反应有什么意思？",
-        "en": "What of the church's prayer and their reaction?"
+        "zh": "为什么雅各被杀，彼得却得救了？",
+        "en": "Why was James killed while Peter was rescued?"
       },
       "answer": {
-        "zh": "他们为彼得切切祷告，却不相信他真的来到门前（15 节）。这是一个诚实而带幽默的细节：信心常常混杂着惊讶。读者不必因自己的怀疑而自责。",
-        "en": "They pray fervently yet do not believe he is at the door (v. 15), an honest and gently humorous detail: faith often mixes with surprise. We need not condemn ourselves for doubt."
+        "zh": "这是本章最令人困惑的问题。雅各是十二使徒中第一个殉道的，经文只用一句话记载，没有解释原因；彼得却被天使救出。教会一定也为雅各祷告过，经文没有说他们的祷告不够或信心不足。神有时救人脱离危险，有时让人为主受苦甚至死去，我们往往不明白其中的原因。耶稣曾对雅各说他要喝主所喝的杯（可 10:39），这里应验了。这提醒我们，信心不是保证一切平安，而是在明白与不明白之中都信靠神。",
+        "en": "This is the chapter's most perplexing question. James was the first of the Twelve to be martyred, recorded in one sentence without explanation, while Peter was rescued by an angel. The church surely prayed for James too, and the text does not say their prayers or faith were lacking. God sometimes rescues people from danger and sometimes allows them to suffer or die for him, and we often do not understand why. Jesus told James he would drink his cup (Mark 10:39), fulfilled here. Faith is not a guarantee of safety but trust in God both when we understand and when we do not."
       },
       "relatedVerses": [
+        2,
         5,
-        12,
-        13,
-        14,
-        15,
-        16
+        11
       ],
       "tag": {
         "zh": "信仰疑问",
@@ -71,37 +63,38 @@
     {
       "id": "q3",
       "question": {
-        "zh": "19 节兵丁被杀怎么看？",
-        "en": "How should the executed guards (v. 19) be viewed?"
+        "zh": "教会为彼得祷告，为什么彼得来了他们却不相信？",
+        "en": "The church prayed for Peter: why did they not believe when he came?"
       },
       "answer": {
-        "zh": "这是权力残暴的写照：看守的人因犯人逃脱而被处死。路加没有赞同，也没有评论。读者应为无辜的牺牲者保持同情，而不是只关注得救的人。",
-        "en": "A picture of brutal power: guards executed for a prisoner's escape. Luke neither approves nor comments. Readers should feel for the innocent victims, not only the one rescued."
+        "zh": "这是一个带着幽默感的场景：众人正在为彼得祷告，罗大说彼得在门外，他们却说「你是疯了」，又说「必是他的天使」。他们的祷告是真诚的、切切的，但当答案来到时，他们却难以相信。这说明神回应祷告并不取决于祷告者信心有多完美。经文也特别记下使女罗大的名字和她的欢喜，她是第一个认出并宣告彼得出监的人，众人却不信她，这与复活早晨妇女报信、门徒不信的情形相似（路 24:11）。",
+        "en": "It is a scene with a touch of humour: the believers are praying for Peter, Rhoda says he is at the gate, and they reply 'You are out of your mind', then 'It must be his angel.' Their prayer was sincere and fervent, yet when the answer came they struggled to believe it. God's answers do not depend on the perfection of the pray-ers' faith. The text also records the servant girl Rhoda's name and joy; she was first to recognise and announce Peter's release, yet was not believed, much as the disciples disbelieved the women on Easter morning (Luke 24:11)."
       },
       "relatedVerses": [
-        18,
-        19
+        5,
+        12,
+        13,
+        14,
+        15,
+        16
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "经文理解",
+        "en": "Understanding the Text"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "希律之死怎么理解？",
-        "en": "How is Herod's death understood?"
+        "zh": "「必是他的天使」是什么意思？",
+        "en": "What does 'It must be his angel' mean?"
       },
       "answer": {
-        "zh": "路加把它描述为不归荣耀给神的后果（23 节）。历史家约瑟夫斯也有类似的记载。读者不应借此幸灾乐祸，也不应以疾病与死亡来论断某人的灵性。",
-        "en": "Luke presents it as a consequence of not giving God glory (v. 23). Josephus has a similar account. It is no cause for gloating, nor a way to judge anyone's spirituality by illness or death."
+        "zh": "15 节众人说「必是他的天使」，反映当时一些犹太人的观念，认为每个人有一位守护天使，有时会以那人的样子或声音出现（参太 18:10「他们的使者在天上」）。也有人认为他们以为彼得已经死了，来的是他的灵。路加只是记录众人的说法，没有对这种观念作出肯定或否定。圣经确实说天使服役神所爱的人（来 1:14），但关于个人守护天使的细节，圣经说得很少，不宜过度推论。",
+        "en": "In verse 15 they say 'It must be his angel', reflecting a Jewish belief of the time that each person had a guardian angel who might appear in that person's likeness or voice (cf. Matt 18:10, 'their angels in heaven'). Some think they assumed Peter had died and this was his spirit. Luke simply records what they said, neither affirming nor denying the idea. Scripture does say angels serve those God loves (Heb 1:14), but says little about the details of personal guardian angels, so we should not over-infer."
       },
       "relatedVerses": [
-        20,
-        21,
-        22,
-        23
+        15
       ],
       "tag": {
         "zh": "难读经文",
@@ -111,20 +104,22 @@
     {
       "id": "q5",
       "question": {
-        "zh": "「他的天使」是什么意思？",
-        "en": "What does 'it must be his angel' mean?"
+        "zh": "希律之死与其他史料一致吗？",
+        "en": "Does Herod's death match other sources?"
       },
       "answer": {
-        "zh": "这反映当时有人相信每个人有守护天使（15 节）。路加只是记载他们的反应，不是在教导这一点。",
-        "en": "It reflects a belief of the time that each person has a guardian angel (v. 15). Luke records their reaction rather than teaching it."
+        "zh": "犹太史学家约瑟夫也记载了亚基帕一世的死：主后 44 年他在凯撒利亚出席为皇帝举行的庆典，穿着银色的袍子，阳光照耀下闪闪发光，谄媚的人称他为神，他没有拒绝，随即腹部剧痛，五天后死去。约瑟夫与路加的记载在时间、地点和主要情节上相当吻合，只是解释不同：路加说是因为他不归荣耀给神。这段经文的重点是对比：逼迫教会、自比为神的王倒下了，「神的道却日见兴旺」。",
+        "en": "The Jewish historian Josephus also records Agrippa I's death: in AD 44, at a festival in Caesarea in the emperor's honour, he wore a robe of silver that glittered in the sunlight; flatterers hailed him as a god, he did not rebuke them, and he was seized with violent abdominal pain and died five days later. Josephus and Luke agree closely on time, place and main events, though their interpretation differs; Luke says it was because he did not give glory to God. The passage's point is contrast: the king who persecuted the church and accepted divine honours fell, 'but the word of God continued to spread.'"
       },
       "relatedVerses": [
-        15,
-        16
+        21,
+        22,
+        23,
+        24
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -132,90 +127,69 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4
+        5
       ],
       "title": {
-        "zh": "希律的逼迫",
-        "en": "Herod's Persecution"
+        "zh": "教会却为他切切地祷告",
+        "en": "The Church Prayed Fervently"
       },
       "note": {
-        "zh": "雅各被杀，彼得被囚。",
-        "en": "James is killed and Peter jailed."
+        "zh": "在无能为力时祷告。",
+        "en": "Praying when powerless."
       },
       "badge": {
-        "zh": "警戒",
-        "en": "Warning"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h2",
       "verses": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
+        7
       ],
       "title": {
-        "zh": "天使领出监",
-        "en": "The Angel Leads Him Out"
+        "zh": "快快起来",
+        "en": "Get Up Quickly"
       },
       "note": {
-        "zh": "教会祷告，铁链脱落，铁门自己开了。",
-        "en": "The church prays; chains fall; the gate opens."
+        "zh": "神在最后一刻施行拯救。",
+        "en": "God rescues at the last moment."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h3",
       "verses": [
-        12,
-        13,
-        14,
-        15,
-        16,
-        17
+        14
       ],
       "title": {
-        "zh": "罗大与敲门",
-        "en": "Rhoda at the Door"
+        "zh": "欢喜得顾不得开门",
+        "en": "Too Joyful to Open the Gate"
       },
       "note": {
-        "zh": "使女欢喜，众人却说她疯了。",
-        "en": "The servant is overjoyed; the others say she is mad."
+        "zh": "罗大的喜乐。",
+        "en": "Rhoda's joy."
       },
       "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     },
     {
       "id": "h4",
       "verses": [
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25
+        23
       ],
       "title": {
-        "zh": "希律之死",
-        "en": "Herod's Death"
+        "zh": "不归荣耀给神",
+        "en": "Did Not Give Glory to God"
       },
       "note": {
-        "zh": "不归荣耀给神，神的道却日见兴旺。",
-        "en": "He gives God no glory; the word grows."
+        "zh": "骄傲的王倒下。",
+        "en": "The proud king falls."
       },
       "badge": {
         "zh": "警戒",
@@ -226,47 +200,47 @@
   "verseNotes": [
     {
       "verse": 2,
+      "word": "约翰的哥哥雅各",
+      "note": {
+        "zh": "西庇太的儿子，十二使徒中第一位殉道者。",
+        "en": "Son of Zebedee, the first of the Twelve to be martyred."
+      }
+    },
+    {
+      "verse": 4,
+      "word": "四班兵丁",
+      "note": {
+        "zh": "每班四人，轮流看守。",
+        "en": "Four soldiers each, taking turns on guard."
+      }
+    },
+    {
+      "verse": 12,
+      "word": "马可的母亲马利亚",
+      "note": {
+        "zh": "她的家可能是信徒聚会的地方。",
+        "en": "Her home was probably a meeting place for believers."
+      }
+    },
+    {
+      "verse": 17,
       "word": "雅各",
       "note": {
-        "zh": "约翰的哥哥，十二使徒之一。",
-        "en": "John's brother, one of the Twelve."
+        "zh": "主的兄弟，后来成为耶路撒冷教会的领袖。",
+        "en": "The Lord's brother, later a leader of the Jerusalem church."
       }
     },
     {
-      "verse": 5,
-      "word": "切切地",
+      "verse": 25,
+      "word": "马可",
       "note": {
-        "zh": "持续恳切。",
-        "en": "Persistently."
-      }
-    },
-    {
-      "verse": 7,
-      "word": "铁链脱落",
-      "note": {
-        "zh": "神的释放。",
-        "en": "God's deliverance."
-      }
-    },
-    {
-      "verse": 13,
-      "word": "罗大",
-      "note": {
-        "zh": "使女的名字，意为玫瑰。",
-        "en": "The servant's name, 'rose'."
-      }
-    },
-    {
-      "verse": 23,
-      "word": "不归荣耀",
-      "note": {
-        "zh": "希律接受了神的荣耀。",
-        "en": "Herod took glory belonging to God."
+        "zh": "传统认为即马可福音的作者。",
+        "en": "Traditionally the author of Mark's Gospel."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "被神拯救与被神的沉默都是真的。今天你可以为一件至今还没有答案的事，诚实地祷告。",
-    "en": "Being rescued and being met with silence are both real. Today pray honestly about something still unanswered."
+    "zh": "教会在雅各被杀、彼得被囚时无能为力，却一同切切祷告。今天如果你面对无法改变的处境，可以和信任的人一起把它带到神面前；同时也要记得，神不一定按我们期待的方式回应，像雅各的遭遇一样，信靠神包括在不明白时仍然交托。",
+    "en": "Powerless when James was killed and Peter imprisoned, the church prayed fervently together. If you face a situation you cannot change, bring it before God with people you trust; and remember that God does not always answer as we expect, as James's fate shows; trusting God includes entrusting ourselves to him when we do not understand."
   }
 }

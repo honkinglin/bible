@@ -2,42 +2,37 @@
   "bookId": "acts",
   "chapter": 15,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
     "zh": "使徒行传 第 15 章：耶路撒冷会议",
-    "en": "Acts 15: The Jerusalem Council"
+    "en": "Acts 15: The Council at Jerusalem"
   },
   "subtitle": {
     "zh": "我们得救乃是因主耶稣的恩，和他们一样",
-    "en": "we believe it is through the grace of the Lord Jesus that we are saved, just as they are."
+    "en": "it is through the grace of the Lord Jesus that we are saved, just as they are"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "有人从犹太下来教训说，不受割礼不能得救，保罗、巴拿巴与他们争论，被派往耶路撒冷（1–5）。使徒和长老聚会，彼得说神借信洁净外邦人的心，得救乃是因主耶稣的恩（6–11）。巴拿巴、保罗述说神迹，雅各引用先知书，建议不要为难外邦人，只要禁戒偶像的污秽、奸淫、勒死的牲畜和血（12–21）。会议写信给安提阿的外邦弟兄，说不将别的重担放在你们身上（22–35）。后来保罗与巴拿巴为是否带马可同去起了争论，二人分开，各自出发（36–41）。",
-    "en": "Some from Judea teach that without circumcision one cannot be saved; Paul and Barnabas dispute and are sent to Jerusalem (1–5). Apostles and elders meet; Peter says God cleansed Gentile hearts by faith and we are saved by the Lord Jesus' grace (6–11). Barnabas and Paul recount signs; James cites the prophets and proposes not troubling Gentiles but asking them to abstain from idol pollution, sexual immorality, strangled meat and blood (12–21). A letter says no further burden is laid on them (22–35). Later Paul and Barnabas dispute over taking Mark and part ways (36–41)."
+    "zh": "有人从犹太下到安提阿，说外邦人若不受割礼就不能得救，教会派保罗、巴拿巴上耶路撒冷见使徒和长老（1–5）。会中经过多番辩论，彼得说神借着赐圣灵给外邦人，不分彼此，我们得救是因主耶稣的恩，和他们一样（6–11）。巴拿巴和保罗述说神在外邦人中所行的神迹（12）。雅各引用先知书，主张不可难为归服神的外邦人，只要他们禁戒偶像的污秽、奸淫、勒死的牲畜和血（13–21）。使徒和长老写信送到安提阿，众人读了都欢喜（22–35）。后来保罗和巴拿巴为了是否带马可同去起了争论，彼此分开，巴拿巴带马可，保罗带西拉，各自出发（36–41）。",
+    "en": "Some men come from Judea to Antioch teaching that Gentiles cannot be saved unless circumcised according to the custom of Moses; Paul and Barnabas debate them sharply, and the church sends them to Jerusalem to the apostles and elders (1–5). After much debate, Peter says God made no distinction, giving the Spirit to Gentiles, and we are saved through the grace of the Lord Jesus just as they are (6–11). Barnabas and Paul tell of the signs God did among the Gentiles (12). James cites the prophets and judges that they should not trouble Gentiles turning to God, but ask them to abstain from things polluted by idols, sexual immorality, what is strangled and blood (13–21). The apostles and elders write a letter and send Judas and Silas to Antioch, where the letter brings joy (22–35). Later Paul and Barnabas disagree sharply over taking Mark and part ways; Barnabas takes Mark to Cyprus, and Paul chooses Silas and goes through Syria and Cilicia (36–41)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "会议要解决什么问题？",
-        "en": "What did the council need to settle?"
+        "zh": "耶路撒冷会议争论的核心问题是什么？",
+        "en": "What was the core issue at the Jerusalem Council?"
       },
       "answer": {
-        "zh": "外邦人信主，是否必须先受割礼、遵守摩西律法。彼得、保罗、巴拿巴和雅各一起回顾神的作为，并以先知书为依据，结论是：得救是靠主耶稣的恩，不是靠成为犹太人。",
-        "en": "Whether Gentile believers must be circumcised and keep Moses' law. Peter, Paul, Barnabas and James recount what God did and cite the prophets, concluding that salvation is by the Lord Jesus' grace, not by becoming Jewish."
+        "zh": "问题是：外邦人信了耶稣，是否必须先受割礼、遵守摩西律法，才能得救、成为神百姓的一员（1、5 节）。主张受割礼的是「法利赛教门中信主的人」，他们的立场有旧约根据：割礼是神与亚伯拉罕立约的记号（创 17）。所以这不是简单的对错之争，而是关于如何理解神的约和以色列身份的真实难题。会议的结论是外邦人不必成为犹太人才能成为基督徒，这个决定使福音能够真正成为万民的福音，也是教会历史上最重要的决议之一。",
+        "en": "The question was whether Gentiles who believed in Jesus must first be circumcised and keep the law of Moses to be saved and belong to God's people (vv. 1, 5). Those insisting on circumcision were 'believers from the party of the Pharisees', and their position had Old Testament grounding: circumcision was the sign of God's covenant with Abraham (Gen 17). So this was not a simple matter of right and wrong but a real question of how to understand God's covenant and Israel's identity. The council concluded Gentiles need not become Jews to become Christians, a decision that let the gospel truly become good news for all nations, and one of the most important in church history."
       },
       "relatedVerses": [
         1,
-        2,
         5,
-        6,
-        7,
-        8,
-        9,
         10,
         11
       ],
@@ -49,12 +44,36 @@
     {
       "id": "q2",
       "question": {
-        "zh": "20、29 节的几项禁戒是什么意思？",
-        "en": "What do the abstentions in vv. 20, 29 mean?"
+        "zh": "教会是怎样解决这个争议的？",
+        "en": "How did the church resolve the dispute?"
       },
       "answer": {
-        "zh": "禁戒偶像的污秽、奸淫、勒死的牲畜和血。学者对这是礼仪性要求（便于犹太与外邦信徒同桌）还是伦理性要求有不同的理解。读者不必把它当作今天的饮食规定；关键是要为合一而互相体谅。",
-        "en": "Abstaining from idol pollution, sexual immorality, strangled meat and blood. Scholars differ on whether these are ritual (to allow shared tables) or ethical. It need not be a dietary rule today; the key is considerate unity."
+        "zh": "会议的过程值得学习：有「大大的纷争辩论」，但问题被公开带到使徒和长老面前，而不是私下分裂；各方都能发言，「辩论已经多了」（7 节）；然后彼得讲述神在哥尼流家的作为，巴拿巴和保罗述说神在外邦人中的工作，雅各则用圣经（阿摩司书 9 章）来印证这些经历。最后的决定是「使徒和长老并全教会」一同定的（22 节），还说「圣灵和我们定意」（28 节）。经验、圣经、圣灵的带领和群体的商议一同运作，而且他们派人亲自送信，避免误会。",
+        "en": "The council's process is instructive: there was 'sharp dispute and debate', but the issue was brought openly before the apostles and elders rather than splitting the church privately; all sides spoke, 'after much discussion' (v. 7); Peter recounted God's work at Cornelius's house, Barnabas and Paul told of God's work among Gentiles, and James confirmed these experiences from Scripture (Amos 9). The decision was made by 'the apostles and elders, with the whole church' (v. 22), and 'it seemed good to the Holy Spirit and to us' (v. 28). Experience, Scripture, the Spirit's leading and community deliberation worked together, and they sent people in person with the letter to avoid misunderstanding."
+      },
+      "relatedVerses": [
+        2,
+        6,
+        7,
+        12,
+        13,
+        22,
+        28
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Life Application"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "为什么还要外邦人禁戒那四件事？这是否又加上了律法？",
+        "en": "Why ask Gentiles to abstain from four things? Is that adding law again?"
+      },
+      "answer": {
+        "zh": "四件事是：祭偶像之物、奸淫、勒死的牲畜和血。学者有几种解释：有人认为这些对应利未记 17–18 章对住在以色列中的外人的要求；有人认为它们都与当时的异教庙宇活动有关；也有人强调其目的是让外邦信徒与犹太信徒能同桌吃饭，不至于冒犯散居各城的犹太人（21 节）。这不是得救的条件，会议已经说明得救是因主耶稣的恩；而是为了群体和睦的实际安排。后来保罗在哥林多前书 8–10 章对祭偶像之物有更细致的教导，奸淫则始终是道德上的禁戒。",
+        "en": "The four are food offered to idols, sexual immorality, strangled animals and blood. Scholars explain them variously: some link them to Leviticus 17–18's requirements for foreigners living in Israel; some to pagan temple practices; others stress the aim of enabling Gentile and Jewish believers to share meals without offending Jews in every city (v. 21). These were not conditions for salvation, which the council said is by the grace of the Lord Jesus, but practical arrangements for community harmony. Paul later gives more nuanced teaching on idol food in 1 Corinthians 8–10, while sexual immorality remained a moral prohibition throughout."
       },
       "relatedVerses": [
         19,
@@ -69,41 +88,21 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q4",
       "question": {
         "zh": "雅各为什么引用阿摩司书？",
-        "en": "Why does James cite Amos?"
+        "en": "Why did James quote Amos?"
       },
       "answer": {
-        "zh": "他引用阿摩司书 9 章，说神要重建大卫的帐幕，使外邦人也来寻求主。这显示外邦人的加入是先知早就说过的，而不是新计划。",
-        "en": "He cites Amos 9: God will rebuild David's tent so Gentiles seek the Lord, showing their inclusion was foretold rather than new."
+        "zh": "雅各是主的兄弟，此时是耶路撒冷教会的主要领袖，以严守律法闻名，所以他的意见对主张割礼的人特别有分量。他引用阿摩司书 9:11–12：神要重修大卫倒塌的帐幕，使「余剩的人和凡称为我名下的外邦人」都寻求主。他的引文较接近七十士译本，希伯来文作「得以东所余剩的和所有称为我名下的国」。雅各的要点是：外邦人以外邦人的身份归向神，本来就在先知的盼望之中，所以不必要求他们先成为犹太人。",
+        "en": "James, the Lord's brother and now the leading figure of the Jerusalem church, was known for strict law-keeping, so his opinion carried special weight with the circumcision party. He quoted Amos 9:11–12: God will rebuild David's fallen tent so that 'the remnant of men and all the Gentiles who are called by my name' may seek the Lord. His quotation is closer to the Septuagint; the Hebrew has 'possess the remnant of Edom and all the nations called by my name'. James's point was that Gentiles turning to God as Gentiles was already part of the prophets' hope, so they need not first become Jews."
       },
       "relatedVerses": [
         13,
         14,
         15,
         16,
-        17,
-        18
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "10 节的「轭」是什么？",
-        "en": "What is the 'yoke' of v. 10?"
-      },
-      "answer": {
-        "zh": "这指律法的负担，连犹太人自己也难以背负。这不是贬低律法本身，而是说得救不靠遵行律法。读者不应由此贬低犹太人或犹太教。",
-        "en": "The burden of the law, hard even for Jews to bear. It does not belittle the law itself but says salvation does not rest on observance. It must not be used to disparage Jews or Judaism."
-      },
-      "relatedVerses": [
-        10,
-        11
+        17
       ],
       "tag": {
         "zh": "难读经文",
@@ -113,24 +112,22 @@
     {
       "id": "q5",
       "question": {
-        "zh": "36–41 节保罗与巴拿巴的分歧怎么看？",
-        "en": "How to see Paul and Barnabas's dispute (vv. 36–41)?"
+        "zh": "保罗和巴拿巴为什么会分开？谁对谁错？",
+        "en": "Why did Paul and Barnabas part ways, and who was right?"
       },
       "answer": {
-        "zh": "路加坦率地记载了两位事奉者的尖锐争论，结果是分成两队。后来马可与保罗和好了（歌罗西书 4:10；提摩太后书 4:11）。这说明善意的人也会有分歧，教会不必掩盖。",
-        "en": "Luke frankly records a sharp dispute ending in two teams. Mark and Paul later reconciled (Colossians 4:10; 2 Timothy 4:11). Well-meaning people can disagree; the church need not hide it."
+        "zh": "马可在第一次宣教旅程中途离开（13:13），保罗认为不该再带他，巴拿巴却坚持要带他，「于是二人起了争论，甚至彼此分开」（39 节），原文 paroxysmos 指激烈的争执。经文没有判定谁对谁错：保罗着重使命的可靠，巴拿巴着重给人第二次机会，他本来就是马可的表兄（西 4:10）。结果是两队人马各自出发，宣教反而扩大了。后来保罗也说马可「在传道的事上于我有益处」（提后 4:11）。成熟的信徒也会有分歧，分开不一定是失败，重要的是不怀恨，日后仍能和好。",
+        "en": "Mark had left midway through the first journey (13:13); Paul thought they should not take him again, but Barnabas insisted, and 'their disagreement was so sharp that they parted company' (v. 39); paroxysmos means a sharp dispute. The text does not judge who was right: Paul stressed reliability for the mission, Barnabas a second chance, and he was Mark's cousin (Col 4:10). Two teams set out, and the mission actually expanded. Later Paul called Mark 'useful to me in the ministry' (2 Tim 4:11). Mature believers may disagree; parting is not necessarily failure; what matters is not holding grudges and being reconciled later."
       },
       "relatedVerses": [
-        36,
         37,
         38,
         39,
-        40,
-        41
+        40
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     }
   ],
@@ -138,69 +135,15 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5
+        9
       ],
       "title": {
-        "zh": "割礼之争",
-        "en": "The Circumcision Dispute"
+        "zh": "借着信洁净了他们的心",
+        "en": "Cleansed Their Hearts by Faith"
       },
       "note": {
-        "zh": "有人说不受割礼不能得救，保罗、巴拿巴与他们争论。",
-        "en": "Some say uncircumcised cannot be saved; Paul and Barnabas dispute."
-      },
-      "badge": {
-        "zh": "警戒",
-        "en": "Warning"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "title": {
-        "zh": "彼得的话",
-        "en": "Peter's Word"
-      },
-      "note": {
-        "zh": "借信洁净了他们的心，得救是因主耶稣的恩。",
-        "en": "God cleansed hearts by faith; salvation is by the Lord Jesus' grace."
-      },
-      "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
-      }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21
-      ],
-      "title": {
-        "zh": "雅各的建议",
-        "en": "James's Proposal"
-      },
-      "note": {
-        "zh": "不难为外邦人，只要几件禁戒。",
-        "en": "Do not trouble Gentiles; only a few abstentions."
+        "zh": "神不分彼此。",
+        "en": "God makes no distinction."
       },
       "badge": {
         "zh": "核心教导",
@@ -208,80 +151,104 @@
       }
     },
     {
-      "id": "h4",
+      "id": "h2",
       "verses": [
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        35
+        11
       ],
       "title": {
-        "zh": "会议的信",
-        "en": "The Council's Letter"
+        "zh": "因主耶稣的恩，和他们一样",
+        "en": "Through the Grace of the Lord Jesus"
       },
       "note": {
-        "zh": "不将别的重担放在你们身上，众人欢喜。",
-        "en": "No further burden; the believers rejoice."
+        "zh": "犹太人与外邦人同样蒙恩得救。",
+        "en": "Jews and Gentiles saved by the same grace."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        19
+      ],
+      "title": {
+        "zh": "不可难为那归服神的外邦人",
+        "en": "Do Not Trouble the Gentiles"
+      },
+      "note": {
+        "zh": "福音不需要先改变文化身份。",
+        "en": "The gospel does not first require a change of cultural identity."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        39
+      ],
+      "title": {
+        "zh": "甚至彼此分开",
+        "en": "They Parted Company"
+      },
+      "note": {
+        "zh": "忠心的人也会有分歧。",
+        "en": "Faithful people can disagree."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     }
   ],
   "verseNotes": [
     {
-      "verse": 1,
-      "word": "割礼",
+      "verse": 5,
+      "word": "法利赛教门中信主的人",
       "note": {
-        "zh": "犹太人的约的记号。",
-        "en": "A sign of the Jewish covenant."
-      }
-    },
-    {
-      "verse": 9,
-      "word": "洁净",
-      "note": {
-        "zh": "借着信洁净人心。",
-        "en": "Hearts cleansed by faith."
+        "zh": "信耶稣的法利赛人，保罗本人也是法利赛人出身。",
+        "en": "Pharisees who believed in Jesus; Paul himself was a Pharisee."
       }
     },
     {
       "verse": 10,
-      "word": "轭",
+      "word": "不能负的轭",
       "note": {
-        "zh": "沉重的负担。",
-        "en": "A heavy burden."
+        "zh": "指把律法当作得救的条件。",
+        "en": "Making the law a condition of salvation."
       }
     },
     {
-      "verse": 20,
-      "word": "勒死的牲畜",
+      "verse": 14,
+      "word": "西门",
       "note": {
-        "zh": "没有放血的肉。",
-        "en": "Meat from animals not drained of blood."
+        "zh": "即彼得的希伯来名字。",
+        "en": "Peter's Hebrew name."
       }
     },
     {
-      "verse": 39,
-      "word": "争论",
+      "verse": 22,
+      "word": "西拉",
       "note": {
-        "zh": "强烈的分歧。",
-        "en": "A sharp disagreement."
+        "zh": "后来成为保罗的同工，即书信中的西拉（西拉努）。",
+        "en": "Later Paul's co-worker, Silvanus in the letters."
+      }
+    },
+    {
+      "verse": 37,
+      "word": "马可",
+      "note": {
+        "zh": "巴拿巴的表弟（西 4:10）。",
+        "en": "Barnabas's cousin (Col 4:10)."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "教会曾为得救是否需要多一样条件而争论，结论是「靠恩」。你今天有没有在无形中为人添加条件？",
-    "en": "The church once debated adding a condition to salvation and concluded 'by grace'. Are you adding conditions for anyone today?"
+    "zh": "耶路撒冷会议面对一个可能分裂教会的问题，却通过公开讨论、圣经和圣灵的带领，作出不把额外重担放在别人身上的决定。今天你的群体面对分歧时，可以学习他们的过程；也可以想一想，你是否在有意无意中，把自己的文化习惯当作别人信仰的条件。",
+    "en": "Facing an issue that could have split the church, the Jerusalem Council, through open discussion, Scripture and the Spirit's leading, decided not to put extra burdens on others. When your community faces disagreement, learn from their process; and consider whether you are, knowingly or not, making your own cultural habits a condition of others' faith."
   }
 }

@@ -2,43 +2,40 @@
   "bookId": "acts",
   "chapter": 14,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 14 章：路司得的误会",
-    "en": "Acts 14: Mistaken for Gods at Lystra"
+    "zh": "使徒行传 第 14 章：以哥念、路司得与回程",
+    "en": "Acts 14: Iconium, Lystra and the Return"
   },
   "subtitle": {
-    "zh": "我们进入 神的国，必须经历许多艰难",
+    "zh": "我们进入神的国，必须经历许多艰难",
     "en": "We must endure many hardships to enter the kingdom of God"
   },
-  "readingTime": "8 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "保罗和巴拿巴在以哥念传道，信的人很多，但有人煽动外邦人，众人分了党，要用石头打他们，二人逃走（1–7）。在路司得，保罗医好一个生来瘸腿的人，众人以为是神降临，称巴拿巴为宙斯，保罗为希耳米，祭司牵牛来献祭（8–13）。二人撕衣喊着说：我们也是人，要你们归向创造万物的永生神（14–18）。有犹太人从别处来挑唆，用石头打保罗，以为他死了（19）。他起来，次日往特庇去，回头坚固门徒，说必须经历许多艰难，选立长老，回安提阿述说神怎样为外邦人开了门（20–28）。",
-    "en": "At Iconium Paul and Barnabas preach and many believe, but opponents stir the Gentiles and a plot to stone them forms; they flee (1–7). At Lystra Paul heals a man lame from birth; the crowd calls Barnabas Zeus and Paul Hermes and the priest brings oxen to sacrifice (8–13). They tear their clothes: 'We are also men; turn to the living God who made all things' (14–18). Jews from elsewhere persuade the crowd, who stone Paul and drag him out for dead (19). He rises, goes to Derbe, then returns strengthening disciples, saying we must endure many hardships, appoints elders, and reports at Antioch how God opened the door to the Gentiles (20–28)."
+    "zh": "在以哥念许多人信了，城里却分成两派，有人要用石头打他们，二人就逃到路司得和特庇（1–7）。在路司得，保罗医好一个生来瘸腿的人，众人以为神降临，称巴拿巴为宙斯、保罗为希耳米，祭司要献祭；二人撕裂衣裳，说我们也是人，劝他们归向创造天地的永生神（8–18）。有人从安提阿和以哥念来挑唆众人，用石头打保罗，以为他死了，他却起来进了城（19–20）。他们回头经过各城，坚固门徒，说进入神的国必须经历许多艰难，又在各教会选立长老（21–23）。他们回到叙利亚的安提阿，述说神怎样为外邦人开了信道的门（24–28）。",
+    "en": "Paul and Barnabas preach in the Iconium synagogue, and many Jews and Greeks believe, but the city divides; some plan to mistreat and stone them, so they flee to Lystra and Derbe (1–7). In Lystra Paul heals a man lame from birth; the crowd thinks the gods have come down, calling Barnabas Zeus and Paul Hermes, and a priest prepares sacrifices; the two tear their clothes, saying they are only men, and urge them to turn to the living God who made heaven and earth (8–18). Jews from Antioch and Iconium win over the crowd, stone Paul and drag him out of the city thinking him dead; but as the disciples gather round he gets up and goes back in (19–20). Returning through the cities they strengthen the disciples, saying we must endure many hardships to enter God's kingdom, and appoint elders in each church (21–23). Back in Syrian Antioch they report how God opened the door of faith to the Gentiles (24–28)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "路司得的人为什么把他们当作神？",
-        "en": "Why did Lystra take them for gods?"
+        "zh": "路司得的人为什么把巴拿巴和保罗当作宙斯和希耳米？",
+        "en": "Why did the people of Lystra take Barnabas and Paul for Zeus and Hermes?"
       },
       "answer": {
-        "zh": "当地有宙斯与希耳米下凡的传说（与奥维德所述巴乌西斯和腓利门的故事相似），所以看见神迹就这样解释。使徒没有接受崇拜，而是撕衣阻止，并指向造物的神。",
-        "en": "A local tale of Zeus and Hermes visiting (like Ovid's Baucis and Philemon) shaped how they read the sign. The apostles refuse worship, tear their clothes and point to the Creator."
+        "zh": "这个地区流传着一个古老的传说（罗马诗人奥维德有记载）：宙斯和希耳米曾化装成人来到弗吕家，没有人接待他们，只有一对贫穷的老夫妇款待了他们，结果其他人都受了惩罚。路司得的人看见瘸腿的人得医治，很可能想到这个故事，不想再错过神明。他们用本地的吕高尼话喊叫，所以保罗和巴拿巴起初没有听懂，直到看见祭司牵牛来献祭才明白。保罗是主要讲话的人，所以被当作众神的使者希耳米。",
+        "en": "A legend circulated in this region (recorded by the Roman poet Ovid): Zeus and Hermes once visited Phrygia disguised as men; no one welcomed them except a poor elderly couple, and everyone else was punished. Seeing the lame man healed, the people of Lystra likely recalled this story and did not want to miss the gods again. They shouted in the local Lycaonian language, so Paul and Barnabas at first did not understand, until they saw the priest bringing oxen for sacrifice. Paul was the chief speaker, so he was taken for Hermes, messenger of the gods."
       },
       "relatedVerses": [
         8,
-        9,
         10,
         11,
         12,
-        13,
-        14,
-        15
+        13
       ],
       "tag": {
         "zh": "历史背景",
@@ -48,12 +45,12 @@
     {
       "id": "q2",
       "question": {
-        "zh": "15–17 节对外邦人讲话有什么不同？",
-        "en": "How does the speech in vv. 15–17 differ for Gentiles?"
+        "zh": "保罗怎样向没有圣经背景的外邦人传讲神？",
+        "en": "How did Paul speak about God to Gentiles with no biblical background?"
       },
       "answer": {
-        "zh": "他们没有引用旧约，而是从创造与日常的恩惠（雨、丰年、饮食）讲起。这是向没有圣经背景的人传讲的一种方式。保罗在雅典也类似（徒 17）。",
-        "en": "Without citing the Old Testament they start from creation and everyday gifts (rain, harvests, food), a way to speak to those without a biblical background; Paul does similarly at Athens (Acts 17)."
+        "zh": "在会堂里，保罗从旧约和以色列历史讲起（13 章）；在路司得，听众是拜希腊诸神的农村百姓，他就从创造和自然讲起：神创造天地海和其中万物，从前任凭万国各行其道，却从天降雨、赏赐丰年，用饮食和喜乐满足人心，未尝不为自己留下证据（15–17 节）。这与 17 章在雅典的讲论相似。保罗按听众的处境调整起点，但核心不变：离弃虚妄的偶像，归向永生的神。今天与不同背景的人谈信仰，也可以从对方能理解的地方开始。",
+        "en": "In synagogues Paul began from the Old Testament and Israel's history (ch. 13); in Lystra, with rural villagers who worshipped Greek gods, he began from creation and nature: God made heaven, earth and sea and all in them; in the past he let the nations go their own way, yet he did not leave himself without testimony, giving rain and fruitful seasons and filling hearts with food and gladness (vv. 15–17). This resembles his speech in Athens in chapter 17. Paul adapted his starting point to his audience but kept the core: turn from worthless idols to the living God. Talking about faith with people of different backgrounds today, we too can begin where they can understand."
       },
       "relatedVerses": [
         15,
@@ -68,65 +65,60 @@
     {
       "id": "q3",
       "question": {
-        "zh": "19 节保罗被打后的复原怎么看？",
-        "en": "How should Paul's recovery after the stoning (v. 19) be viewed?"
+        "zh": "「进入神的国，必须经历许多艰难」该怎样理解？",
+        "en": "How should we understand 'we must endure many hardships to enter the kingdom of God'?"
       },
       "answer": {
-        "zh": "路加只说门徒围着他，他就起来。有人认为是神迹，有人认为他只是昏迷。路加没有细说。读者不必在这里作定论，也不应把它当作苦难可以被忽视的理由。",
-        "en": "Luke says only that disciples gathered and he rose. Some call it a miracle, others he was only stunned; Luke does not detail. We need not decide and must not take it as a reason to ignore suffering."
+        "zh": "保罗刚在路司得被石头打得几乎死去，第二天就和巴拿巴往特庇去，之后又回到曾经逼迫他们的城市，坚固门徒。他说「必须经历许多艰难」，不是说受苦能赚得救恩，而是诚实地告诉新信徒：跟随耶稣在这个世界上常会遇到反对和困难，这并不表示信错了或被神离弃。保罗没有向信徒应许一帆风顺。同时，这句话也不是要人主动寻求苦难，或把受虐当作属灵；它是在苦难来临时给人盼望：艰难不是终点，神的国才是。",
+        "en": "Paul had just been stoned nearly to death in Lystra; the next day he left with Barnabas for Derbe, then returned to the very cities that had persecuted them to strengthen the disciples. Saying 'we must endure many hardships' does not mean suffering earns salvation, but honestly tells new believers that following Jesus in this world often meets opposition and difficulty, which does not mean they believed wrongly or were abandoned by God. Paul did not promise believers smooth sailing. Nor does the verse urge seeking suffering or treating abuse as spiritual; it gives hope when suffering comes: hardship is not the end; God's kingdom is."
       },
       "relatedVerses": [
         19,
-        20
+        20,
+        21,
+        22
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "生命应用",
+        "en": "Life Application"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "22 节「必须经历许多艰难」是什么意思？",
-        "en": "What does 'must endure many hardships' (v. 22) mean?"
+        "zh": "保罗和巴拿巴为什么撕裂衣裳？",
+        "en": "Why did Paul and Barnabas tear their clothes?"
       },
       "answer": {
-        "zh": "这是对刚信主的人的实际提醒：跟随基督常伴随压力与反对。这并不意味着所有的苦难都是神所愿的，也不是要求人忍受虐待。若你正受到伤害，请寻求安全与帮助。",
-        "en": "A practical reminder to new believers that following Christ often brings pressure and opposition. It does not mean all suffering is God's wish nor ask anyone to endure abuse. If you are being harmed, seek safety and help."
+        "zh": "在犹太文化中，撕裂衣裳是表示极度悲痛或抗议亵渎的动作（如大祭司在耶稣受审时撕开衣服，可 14:63）。保罗和巴拿巴看见众人要把他们当作神来献祭，深感这是对独一真神的亵渎，所以用这个强烈的动作表示拒绝。他们说「我们也是人，性情和你们一样」，与 12 章希律接受人称他为神而遭报应形成鲜明对比。真正的属灵领袖不会接受别人把自己神化，而是把荣耀归给神。",
+        "en": "In Jewish culture tearing one's clothes expressed intense grief or protest against blasphemy (as the high priest did at Jesus' trial, Mark 14:63). Seeing the crowd about to sacrifice to them as gods, Paul and Barnabas saw it as blasphemy against the one true God and rejected it with this strong gesture. They said, 'We too are only men, human like you', a sharp contrast with Herod in chapter 12, who accepted divine honours and was struck down. True spiritual leaders do not let others idolise them but give the glory to God."
       },
       "relatedVerses": [
-        21,
-        22,
-        23
+        14,
+        15,
+        18
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "23 节选立长老有什么意义？",
-        "en": "What does appointing elders (v. 23) show?"
+        "zh": "在各教会「选立长老」是怎样的做法？",
+        "en": "What did 'appointing elders' in each church involve?"
       },
       "answer": {
-        "zh": "他们没有只传福音就离开，而是回头坚固，并在各教会选立长老，祷告禁食交托主。这说明宣教包括长期的牧养与建立。",
-        "en": "They do not just preach and leave but return to strengthen and appoint elders, committing them to the Lord in prayer and fasting. Mission includes lasting care and building up."
+        "zh": "23 节说保罗和巴拿巴在各教会中选立了长老，禁食祷告后把他们交托给所信的主。「选立」原文 cheirotoneō，字面是「举手」，古希腊用于举手表决，后来也泛指委任。所以有人认为长老由会众选出，有人认为由使徒委任，不同教会的治理方式（长老制、主教制、会众制）对此各有引用。「长老」（presbyteros）的观念来自犹太会堂的长老制度。这些教会建立才几个月，就有了本地领袖，显示保罗重视当地教会的自立，而不是让信徒永远依赖宣教士。",
+        "en": "Verse 23 says Paul and Barnabas appointed elders in each church and, with prayer and fasting, committed them to the Lord. 'Appointed', cheirotoneō, literally means 'stretching out the hand', used in ancient Greece for voting by show of hands and later for appointing generally. So some think the congregation chose the elders, others that the apostles appointed them, and different church polities (presbyterian, episcopal, congregational) each cite it. The idea of 'elders' (presbyteros) came from the synagogue. These churches were only months old yet had local leaders, showing Paul valued local churches' self-reliance rather than lasting dependence on missionaries."
       },
       "relatedVerses": [
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28
+        23
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     }
   ],
@@ -134,21 +126,15 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
+        15
       ],
       "title": {
-        "zh": "以哥念的分党",
-        "en": "Division at Iconium"
+        "zh": "我们也是人，性情和你们一样",
+        "en": "We Too Are Only Men"
       },
       "note": {
-        "zh": "信的人很多，反对者也煽动，他们逃往别处。",
-        "en": "Many believe, opponents stir trouble; they flee."
+        "zh": "拒绝被神化。",
+        "en": "Refusing to be idolised."
       },
       "badge": {
         "zh": "警戒",
@@ -158,69 +144,51 @@
     {
       "id": "h2",
       "verses": [
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18
+        17
       ],
       "title": {
-        "zh": "误当作神",
-        "en": "Mistaken for Gods"
+        "zh": "未尝不为自己留下证据",
+        "en": "He Did Not Leave Himself Without Testimony"
       },
       "note": {
-        "zh": "保罗医好瘸子，众人要献祭，使徒阻止并指向创造主。",
-        "en": "After the healing the crowd wants to sacrifice; they refuse and point to the Creator."
+        "zh": "神在自然中显明自己。",
+        "en": "God reveals himself in nature."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "核心教导",
+        "en": "Core Teaching"
       }
     },
     {
       "id": "h3",
       "verses": [
-        19,
-        20
+        22
       ],
       "title": {
-        "zh": "被石头打",
-        "en": "Stoned"
+        "zh": "必须经历许多艰难",
+        "en": "We Must Endure Many Hardships"
       },
       "note": {
-        "zh": "保罗被打，起来仍往前去。",
-        "en": "Paul is stoned, rises and goes on."
+        "zh": "诚实地面对苦难。",
+        "en": "Facing hardship honestly."
       },
       "badge": {
-        "zh": "警戒",
-        "en": "Warning"
+        "zh": "金句",
+        "en": "Key Verse"
       }
     },
     {
       "id": "h4",
       "verses": [
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28
+        27
       ],
       "title": {
-        "zh": "回头坚固",
-        "en": "Strengthening the Disciples"
+        "zh": "为外邦人开了信道的门",
+        "en": "The Door of Faith to the Gentiles"
       },
       "note": {
-        "zh": "选立长老，回安提阿述说神开了信道的门。",
-        "en": "Elders appointed; report to Antioch that God opened the door."
+        "zh": "第一次宣教旅程的总结。",
+        "en": "Summary of the first journey."
       },
       "badge": {
         "zh": "盼望",
@@ -230,48 +198,48 @@
   ],
   "verseNotes": [
     {
-      "verse": 11,
-      "word": "吕高尼的话",
+      "verse": 1,
+      "word": "以哥念",
       "note": {
-        "zh": "当地的方言。",
-        "en": "The local dialect."
+        "zh": "今土耳其的科尼亚。",
+        "en": "Today's Konya in Turkey."
       }
     },
     {
-      "verse": 12,
-      "word": "宙斯",
+      "verse": 6,
+      "word": "路司得和特庇",
       "note": {
-        "zh": "希腊众神之首。",
-        "en": "Chief of the Greek gods."
+        "zh": "吕高尼地区的城市。",
+        "en": "Cities in the region of Lycaonia."
       }
     },
     {
-      "verse": 15,
-      "word": "我们也是人",
+      "verse": 9,
+      "word": "有信心",
       "note": {
-        "zh": "使徒拒绝被崇拜。",
-        "en": "The apostles refuse worship."
+        "zh": "保罗看出他有信心可得痊愈。",
+        "en": "Paul saw he had faith to be healed."
       }
     },
     {
-      "verse": 22,
-      "word": "艰难",
+      "verse": 19,
+      "word": "用石头打保罗",
       "note": {
-        "zh": "压力与反对。",
-        "en": "Pressure and opposition."
+        "zh": "保罗在林后 11:25 也提到。",
+        "en": "Paul also mentions this in 2 Cor 11:25."
       }
     },
     {
-      "verse": 23,
-      "word": "长老",
+      "verse": 26,
+      "word": "交于神的恩中",
       "note": {
-        "zh": "教会的领袖。",
-        "en": "Church leaders."
+        "zh": "他们起初就是从这里被差遣的（13:3）。",
+        "en": "Where they had first been sent from (13:3)."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "当别人把荣耀给你，试试把它转给真正配得的。你今天可以向谁指出「这不是我的功劳」？",
-    "en": "When others give you glory, pass it on to whom it belongs. To whom could you say today, 'this was not my doing'?"
+    "zh": "保罗被石头打得几乎死去，仍然回到逼迫他的城市坚固门徒，并诚实地说跟随主会有许多艰难。今天如果你在信仰中遇到困难，不必以为是神离弃了你；也可以学习保罗和巴拿巴的谦卑，把别人的称赞和荣耀归给神。",
+    "en": "Stoned nearly to death, Paul still returned to the cities that persecuted him to strengthen the disciples, honestly saying that following the Lord brings many hardships. If you face difficulty in your faith, do not assume God has abandoned you; and learn from the humility of Paul and Barnabas, giving others' praise and glory to God."
   }
 }
