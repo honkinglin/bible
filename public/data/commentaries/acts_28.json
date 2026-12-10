@@ -2,56 +2,33 @@
   "bookId": "acts",
   "chapter": 28,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-10",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 28 章：到了罗马",
-    "en": "Acts 28: Arrival in Rome"
+    "zh": "使徒行传 第 28 章：马耳他与保罗在罗马",
+    "en": "Acts 28: Malta and Paul in Rome"
   },
   "subtitle": {
-    "zh": "将主耶稣基督的事教导人，并没有人禁止",
-    "en": "taught about the Lord Jesus Christ"
+    "zh": "保罗见了他们，就感谢神，放心壮胆",
+    "en": "When Paul saw them, he was encouraged and gave thanks to God"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "船难后，众人上了马耳他岛，土人生火接待，保罗被毒蛇咬却无害，土人先说他是凶手，后说他是神（1–6）。保罗为岛长的父亲祷告，治好了他，岛上的病人也来得医治（7–10）。三个月后上了船，终于到了罗马，弟兄们出来迎接，保罗感谢神，放心壮胆（11–15）。保罗蒙准和一个兵另住，请犹太首领来，说明自己是为以色列人所指望的被捆锁，有人信有人不信（16–24）。他引以赛亚书，说神的救恩如今传给外邦人，他们也必听受（25–28）。保罗在租来的房子里住了两年，放胆传讲神国，没有人禁止（30–31）。",
-    "en": "After the shipwreck all reach Malta; islanders kindle a fire; a viper bites Paul and he is unharmed; first they call him a murderer, then a god (1–6). Paul prays for the governor Publius's father and heals him, and other sick islanders come and are healed (7–10). After three months they sail and reach Rome; believers meet them and Paul thanks God and takes courage (11–15). Paul, allowed to live with a guard, calls the Jewish leaders and explains he is bound for Israel's hope; some believe, some do not (16–24). He cites Isaiah, saying God's salvation has been sent to the Gentiles, who will listen (25–28). For two whole years Paul stays in his rented house, proclaiming the kingdom and teaching about the Lord Jesus Christ boldly and unhindered (30–31)."
+    "zh": "他们到了马耳他，土人生火接待；一条毒蛇咬住保罗的手，土人以为他是凶手，见他无害又说他是神（1–6）。保罗治好了岛长部百流的父亲，岛上其余的病人也来得医治（7–10）。三个月后他们开船到意大利，罗马的弟兄出来迎接，保罗就感谢神，放心壮胆（11–16）。保罗请犹太人的首领来，说明自己为以色列人所指望的被锁链捆绑；他从早到晚讲论耶稣，有信的，有不信的，他引以赛亚书的话，说神的救恩传给外邦人（17–28）。保罗在自己租的房子住了两年，放胆传讲神国的道，并没有人禁止（30–31）。",
+    "en": "Once safe, they learn the island is Malta; the islanders build a fire and welcome them; a viper fastens on Paul's hand, and the islanders think he is a murderer, then, seeing him unharmed, say he is a god (1–6). Publius, the chief official, receives them; Paul prays and lays hands on his father, ill with fever and dysentery, and heals him, and the rest of the sick on the island come and are healed (7–10). After three months they sail to Italy; believers from Rome come out to meet them, and Paul thanks God and takes courage (11–16). Paul calls the Jewish leaders and explains he is bound in chains for the hope of Israel; from morning to evening he speaks of Jesus; some believe, some do not; he quotes Isaiah and says God's salvation has been sent to the Gentiles (17–28). Paul stays two years in his own rented house, boldly proclaiming the kingdom of God without hindrance (30–31)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "马耳他人的反应说明什么？",
-        "en": "What do the Maltese reactions show?"
+        "zh": "马耳他人看见毒蛇咬保罗，为什么说他是凶手？",
+        "en": "Why did the Maltese think Paul was a murderer when the viper bit him?"
       },
       "answer": {
-        "zh": "他们先因毒蛇认为保罗是凶手，是「天理不容」，后又改口说他是神。这是人以外在遭遇论断人的两种极端。读者应避免这样推测他人的苦难是罪的结果，也不应把偶然事件神化。",
-        "en": "They first read the viper as justice on a murderer, then say he is a god: two extremes of judging people by circumstances. Readers should avoid reading others' suffering as punishment for sin and avoid deifying coincidences."
-      },
-      "relatedVerses": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
-      }
-    },
-    {
-      "id": "q2",
-      "question": {
-        "zh": "保罗被毒蛇咬是教人拿蛇吗？",
-        "en": "Does the viper teach handling snakes?"
-      },
-      "answer": {
-        "zh": "这是一个偶发事件，保罗是被蛇咬后甩掉，不是自己去拿蛇。路加没有说这是信徒应当模仿的做法。读者不应由此尝试危险的行为。",
-        "en": "An accident: Paul shook off a snake that bit him, not one he sought. Luke does not say believers should imitate it. Readers must not try dangerous behavior from it."
+        "zh": "4 节土人说「这人必是个凶手，虽然从海里救上来，天理还不容他活着」。「天理」原文 Dikē，是希腊人的正义女神，他们相信她会追讨罪人，即使逃过海难也逃不过惩罚。这反映了一种普遍的想法：遭遇不幸就是因为做了坏事。耶稣曾否定这种看法（路 13:1–5；约 9:2–3）。当保罗没事时，他们又走到另一个极端，说他是神。两种判断都错了。今天看见别人受苦，不应轻易认定是他的罪所招致的；对有能力的人，也不应神化他。",
+        "en": "In verse 4 the islanders say, 'Surely this man is a murderer. Although he was saved from the sea, Justice has not allowed him to live.' 'Justice', Dikē, was the Greek goddess of justice, believed to pursue wrongdoers who might escape shipwreck but not punishment. It reflects a common idea that misfortune comes from wrongdoing, which Jesus rejected (Luke 13:1–5; John 9:2–3). When Paul was unharmed, they swung to the opposite extreme and said he was a god. Both judgments were wrong. When we see others suffer, we should not readily assume their sin caused it; nor should we idolise those with power."
       },
       "relatedVerses": [
         3,
@@ -65,17 +42,58 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q2",
       "question": {
-        "zh": "25–28 节引以赛亚书该怎么读？",
-        "en": "How should the Isaiah quote in vv. 25–28 be read?"
+        "zh": "保罗在马耳他医病，这说明什么？",
+        "en": "What does Paul's healing on Malta show?"
       },
       "answer": {
-        "zh": "保罗引以赛亚书 6 章，说明有人听不明白、不接受。这是对当时那一群人的说法，随后他说救恩传给外邦人，他们也必听受。这不是说神弃绝了犹太人，也不应用来贬低犹太人；保罗自己是犹太人，他的使命总是先到会堂。",
-        "en": "Paul cites Isaiah 6 for those who would not understand or accept, then says salvation goes to Gentiles who will listen. It does not say God rejected the Jews and must not disparage them; Paul was a Jew whose mission always started at synagogues."
+        "zh": "岛长部百流的父亲患了「热病和痢疾」，有学者认为可能是「马耳他热」（布鲁氏菌病），一种由饮用受污染的山羊奶引起的疾病，直到十九世纪末才被确认。保罗「为他祷告，按手在他身上，治好了他」（8 节），先祷告，表示医治的能力来自神而非他自己。接着岛上其余的病人也来得了医治，「得医治」原文 therapeuō 也可指接受治疗，有人认为同行的医生路加（西 4:14）可能也参与照顾病人。岛民又以许多礼物报答他们，海难的囚犯成为了全岛的祝福。",
+        "en": "The father of Publius, the island's chief man, had 'fever and dysentery', which some scholars identify as 'Malta fever' (brucellosis), caused by contaminated goat's milk and identified only in the late nineteenth century. Paul 'prayed, placed his hands on him and healed him' (v. 8); praying first showed the power came from God, not himself. The rest of the island's sick came and were cured; 'cured', therapeuō, can also mean receiving treatment, and some think Luke the physician (Col 4:14) helped care for them. The islanders honoured them with many gifts; shipwrecked prisoners became a blessing to the whole island."
       },
       "relatedVerses": [
-        23,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "罗马的弟兄出来迎接保罗，对保罗有什么意义？",
+        "en": "What did the Roman believers' welcome mean to Paul?"
+      },
+      "answer": {
+        "zh": "保罗几年前曾写信给罗马教会（罗马书），表示渴望去见他们（罗 1:11–12）。如今他以囚犯的身份来到，罗马的弟兄听说了，走到约七十公里外的亚比乌市和约五十公里外的三馆迎接他（15 节）。保罗「见了他们，就感谢神，放心壮胆」。即使是坚强的使徒，经过多年监禁和海难，也需要弟兄姊妹的陪伴和鼓励。这些信徒愿意走那么远的路来迎接一个戴锁链的人，不以他为耻。这提醒我们，简单的陪伴就能给受苦的人带来很大的力量。",
+        "en": "Some years earlier Paul had written to the Roman church (Romans), longing to see them (Rom 1:11–12). Now he arrived as a prisoner, and hearing of it, the believers came to meet him at the Forum of Appius, about seventy kilometres away, and Three Taverns, about fifty (v. 15). 'When Paul saw them, he was encouraged and gave thanks to God.' Even a strong apostle, after years of imprisonment and shipwreck, needed the company and encouragement of fellow believers. They were willing to walk so far to welcome a man in chains, unashamed of him. Simple presence can give great strength to those who suffer."
+      },
+      "relatedVerses": [
+        14,
+        15
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Life Application"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "保罗引用以赛亚书说「这百姓油蒙了心」，是否表示神弃绝了犹太人？",
+        "en": "Does Paul's quotation of Isaiah, 'this people's heart has grown callous', mean God rejected the Jews?"
+      },
+      "answer": {
+        "zh": "保罗到罗马后先请犹太人的首领来，称他们为「弟兄们」，说自己是「为以色列人所指望的」被锁链捆绑（17–20 节）。他从早到晚讲论，「有信的，有不信的」（24 节）。他引用以赛亚书 6:9–10，这段经文原本是神差以赛亚向以色列说的，耶稣也曾引用（太 13:14–15），是先知传统中的严厉呼吁，而不是外人对犹太人的定罪。这里有犹太人信了，保罗也没有停止爱他的同胞（罗 9:1–3、11:1）。把这段经文当作神永远弃绝犹太民族的证据，是严重的误读，历史上也曾助长反犹主义。",
+        "en": "Arriving in Rome, Paul first called the Jewish leaders, addressing them as 'brothers' and saying he was bound in chains 'for the hope of Israel' (vv. 17–20). He spoke from morning to evening, and 'some were convinced, but others refused to believe' (v. 24). He quoted Isaiah 6:9–10, originally God's commission to Isaiah to speak to Israel and also quoted by Jesus (Matt 13:14–15), a stern call within the prophetic tradition, not an outsider's condemnation of the Jews. Some Jews here believed, and Paul never stopped loving his people (Rom 9:1–3; 11:1). Using this passage as evidence that God permanently rejected the Jewish people is a grave misreading that has historically fed antisemitism."
+      },
+      "relatedVerses": [
+        17,
+        20,
         24,
         25,
         26,
@@ -83,38 +101,19 @@
         28
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "为什么全书结束得这样突然？",
-        "en": "Why does the book end so abruptly?"
-      },
-      "answer": {
-        "zh": "路加没有记载保罗的审判结果，只说他住了两年，放胆传道，没有人禁止。学者有各种推测：路加写作时事情尚在进行，或他的目标是福音到达罗马。读者可以并列这些说法。",
-        "en": "Luke does not record the trial's outcome, only two years of bold preaching unhindered. Scholars speculate: events were still ongoing when he wrote, or his aim was the gospel reaching Rome. Readers may hold these side by side."
-      },
-      "relatedVerses": [
-        30,
-        31
-      ],
-      "tag": {
-        "zh": "争议问题",
-        "en": "Contested Issues"
+        "zh": "常见误解",
+        "en": "Common Misreadings"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "31 节「并没有人禁止」有什么意义？",
-        "en": "What does 'unhindered' (v. 31) signify?"
+        "zh": "使徒行传为什么在这里结束，没有交代保罗的结局？",
+        "en": "Why does Acts end here without telling Paul's fate?"
       },
       "answer": {
-        "zh": "最后一个字在原文是「没有阻碍地」，与第 1 章的使命相呼应：福音从耶路撒冷到了罗马，锁链却没有锁住神的道（提摩太后书 2:9）。",
-        "en": "The final word in Greek is 'unhindered', echoing chapter 1's mission: the gospel went from Jerusalem to Rome, and chains did not bind God's word (2 Timothy 2:9)."
+        "zh": "使徒行传以保罗在罗马租房居住两年，「放胆传讲神国的道……并没有人禁止」结束（30–31 节），没有记载他受审的结果或死亡。学者提出几种解释：路加写作时保罗的案子还没有结束；路加计划写第三卷；或者这是刻意的结尾，全书的主角不是保罗，而是神的道，从耶路撒冷传到帝国的中心罗马，应验了 1:8 的话。「没有人禁止」原文 akōlytōs 是全书最后一个字，意思是「无拦阻地」。教会传统认为保罗后来在尼禄迫害时殉道。故事以开放的方式结束，邀请读者继续把福音传下去。",
+        "en": "Acts ends with Paul living two years in a rented house in Rome, 'boldly and freely' proclaiming the kingdom of God (vv. 30–31), without recording his trial's outcome or his death. Scholars suggest several reasons: Paul's case had not concluded when Luke wrote; Luke planned a third volume; or it is a deliberate ending, since the book's hero is not Paul but God's word, which has spread from Jerusalem to Rome, the empire's centre, fulfilling 1:8. 'Unhindered', akōlytōs, is the book's last word. Church tradition holds Paul was later martyred under Nero. The open ending invites readers to keep carrying the gospel onward."
       },
       "relatedVerses": [
         16,
@@ -131,146 +130,120 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
+        5
       ],
       "title": {
-        "zh": "马耳他的毒蛇",
-        "en": "The Viper at Malta"
+        "zh": "保罗竟把那毒蛇甩在火里",
+        "en": "Paul Shook the Snake into the Fire"
       },
       "note": {
-        "zh": "土人先说凶手，后说神。",
-        "en": "Islanders say murderer, then god."
+        "zh": "神保守他的仆人。",
+        "en": "God protects his servant."
       },
       "badge": {
-        "zh": "警戒",
-        "en": "Warning"
+        "zh": "盼望",
+        "en": "Hope"
       }
     },
     {
       "id": "h2",
       "verses": [
-        7,
-        8,
-        9,
-        10
+        15
       ],
       "title": {
-        "zh": "岛上的医治",
-        "en": "Healing on the Island"
+        "zh": "放心壮胆",
+        "en": "He Was Encouraged"
       },
       "note": {
-        "zh": "保罗为部百流的父亲祷告，岛上病人得医治。",
-        "en": "Paul prays for Publius's father; the island's sick are healed."
+        "zh": "弟兄的陪伴带来力量。",
+        "en": "Fellow believers' presence brings strength."
       },
       "badge": {
-        "zh": "盼望",
-        "en": "Hope"
+        "zh": "情感共鸣",
+        "en": "Resonance"
       }
     },
     {
       "id": "h3",
       "verses": [
-        11,
-        12,
-        13,
-        14,
-        15,
-        16
+        20
       ],
       "title": {
-        "zh": "到了罗马",
-        "en": "Arrival at Rome"
+        "zh": "为以色列人所指望的",
+        "en": "For the Hope of Israel"
       },
       "note": {
-        "zh": "弟兄们迎接，保罗感谢神，放心壮胆。",
-        "en": "Believers meet him; Paul thanks God and takes courage."
-      },
-      "badge": {
-        "zh": "盼望",
-        "en": "Hope"
-      }
-    },
-    {
-      "id": "h4",
-      "verses": [
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        30,
-        31
-      ],
-      "title": {
-        "zh": "在罗马的两年",
-        "en": "Two Years in Rome"
-      },
-      "note": {
-        "zh": "有人信有人不信，保罗放胆传讲，没有人禁止。",
-        "en": "Some believe, some do not; Paul proclaims boldly, unhindered."
+        "zh": "保罗始终认同他的同胞。",
+        "en": "Paul always identified with his people."
       },
       "badge": {
         "zh": "核心教导",
         "en": "Core Teaching"
       }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        31
+      ],
+      "title": {
+        "zh": "放胆传讲神国的道，并没有人禁止",
+        "en": "Boldly and Without Hindrance"
+      },
+      "note": {
+        "zh": "福音传到帝国的中心。",
+        "en": "The gospel reaches the empire's centre."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 4,
-      "word": "天理",
+      "verse": 1,
+      "word": "马耳他",
       "note": {
-        "zh": "土人的看法。",
-        "en": "The islanders' view."
+        "zh": "西西里岛以南的岛屿。",
+        "en": "An island south of Sicily."
       }
     },
     {
-      "verse": 15,
-      "word": "放心壮胆",
+      "verse": 7,
+      "word": "部百流",
       "note": {
-        "zh": "见到弟兄们后。",
-        "en": "After seeing the believers."
+        "zh": "马耳他的「首长」，已有铭文证实这个称号。",
+        "en": "Malta's 'chief man', a title attested in inscriptions."
       }
     },
     {
-      "verse": 20,
-      "word": "为以色列人所指望的",
+      "verse": 11,
+      "word": "丢斯双子",
       "note": {
-        "zh": "保罗被锁的原因。",
-        "en": "The reason for his chains."
+        "zh": "航海者的保护神，船头的标记。",
+        "en": "Patron gods of sailors, the ship's figurehead."
       }
     },
     {
-      "verse": 28,
-      "word": "救恩",
+      "verse": 16,
+      "word": "一个看守他的兵",
       "note": {
-        "zh": "如今传给外邦人。",
-        "en": "Now sent to the Gentiles."
+        "zh": "保罗可能被锁链拴在兵丁身上（20 节）。",
+        "en": "Paul was probably chained to the soldier (v. 20)."
       }
     },
     {
-      "verse": 31,
-      "word": "没有人禁止",
+      "verse": 30,
+      "word": "足足两年",
       "note": {
-        "zh": "全书最后一个词。",
-        "en": "The book's last word."
+        "zh": "这期间保罗可能写了几封监狱书信。",
+        "en": "Paul may have written some prison letters then."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "锁链可以锁住人，却锁不住福音。你现在被什么限制住了？你仍然可以做哪一件有价值的小事？",
-    "en": "Chains can bind a person but not the gospel. What limits you now, and what small worthwhile thing can you still do?"
+    "zh": "使徒行传以保罗戴着锁链、却「放胆传讲神国的道，并没有人禁止」结束，福音的故事并没有完结。今天你也是这个故事的一部分；也可以想一想，身边是否有正在受苦的人，需要你像罗马的弟兄那样走一段路去陪伴，使他「放心壮胆」。",
+    "en": "Acts ends with Paul in chains yet proclaiming the kingdom of God 'boldly and without hindrance'; the gospel story is not finished. Today you too are part of this story; and consider whether someone suffering near you needs you, like the Roman believers, to go some distance to keep them company and give them courage."
   }
 }

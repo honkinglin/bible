@@ -2,141 +2,134 @@
   "bookId": "acts",
   "chapter": 27,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-08",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-10",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "使徒行传 第 27 章：海上的风暴",
-    "en": "Acts 27: The Storm at Sea"
+    "zh": "使徒行传 第 27 章：往罗马的航程与海难",
+    "en": "Acts 27: The Voyage to Rome and Shipwreck"
   },
   "subtitle": {
-    "zh": "我信 神他怎样对我说，事情也要怎样成就",
-    "en": "I believe God that it will happen just as He told me."
+    "zh": "我信神他怎样对我说，事情也要怎样成就",
+    "en": "for I believe God that it will happen just as He told me"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "保罗和别的囚犯被交给百夫长犹流，坐船往意大利（1–8）。已过禁食的节期，保罗警告行船危险，百夫长却信从掌船的和船主（9–12）。南风微起，船出发，不久狂风袭来，任风刮去，抛货物、器具，多日不见日月星辰，得救的指望都绝了（13–20）。保罗站出来说，神的使者夜间向他说你必站在凯撒面前，同船的人也赐给你，性命一个也不失丧，只失丧船（21–26）。第十四天水手要逃，保罗劝兵丁砍断小船；又劝众人吃饭（27–38）。船搁浅，兵丁要杀囚犯，百夫长要救保罗，众人都上了岸（39–44）。",
-    "en": "Paul and other prisoners are put under the centurion Julius to sail for Italy (1–8). After the Fast, Paul warns that the voyage will be dangerous, but the centurion follows the pilot and owner (9–12). A gentle south wind lures them out, then a gale drives the ship; cargo and tackle are thrown overboard, sun and stars hidden for days, and hope is lost (13–20). Paul stands and says an angel said he must stand before Caesar and God has granted all aboard; none will be lost, only the ship (21–26). On the fourteenth night sailors try to flee; Paul has soldiers cut the boat loose and urges all to eat (27–38). The ship runs aground; soldiers would kill the prisoners but the centurion, wanting to save Paul, stops them; all reach land (39–44)."
+    "zh": "保罗交给百夫长犹流，乘船往意大利去（1–8）。过了禁食的节期，行船危险，保罗劝他们不要开船，百夫长却信从船主，想到非尼基过冬（9–12）。不久遭遇友拉革罗狂风，船被风抓住，连日不见日头星辰，众人都绝望了（13–20）。保罗说神的使者告诉他，同船的人性命一个也不失丧，只要失丧这船（21–26）。水手想偷偷逃走，被保罗识破（27–32）。保罗劝众人吃饭，拿饼祝谢后擘开，众人就放心吃了；船上共二百七十六人（33–38）。船在浅滩搁浅破裂，兵丁想杀囚犯，百夫长拦阻，众人都得救上了岸（39–44）。",
+    "en": "Paul and other prisoners are handed to Julius, a centurion of the Augustan Cohort, and sail for Italy; Julius treats Paul kindly (1–8). After the Fast sailing becomes dangerous; Paul advises against setting out, but the centurion follows the pilot and owner, hoping to winter at Phoenix (9–12). Soon a storm called the Northeaster seizes the ship; for many days neither sun nor stars appear, and all hope is lost (13–20). Paul says an angel of God told him no one on board will be lost, only the ship (21–26). Sailors try to escape secretly; Paul warns the centurion, and the soldiers cut away the lifeboat (27–32). Paul urges everyone to eat, takes bread, gives thanks and breaks it, and they are encouraged; there are 276 on board (33–38). The ship runs aground and breaks up; soldiers plan to kill the prisoners, but the centurion stops them, and all reach land safely (39–44)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "保罗为什么会被不听？",
-        "en": "Why was Paul not heeded?"
+        "zh": "「禁食的节期」是什么时候？为什么行船危险？",
+        "en": "When was 'the Fast', and why was sailing dangerous?"
       },
       "answer": {
-        "zh": "保罗没有航海的职权，百夫长相信有经验的船主与掌船者（11 节）。路加没有责备任何一方，也没有说保罗的话总是被听。这是一个关于专业意见与权威的小场景。",
-        "en": "Paul had no nautical authority and the centurion trusted the pilot and owner (v. 11). Luke blames no one nor says Paul is always heeded: a small scene about expertise and authority."
+        "zh": "「禁食的节期」指赎罪日（利 16:29–31），在犹太历七月初十，大约是公历的九月底到十月初。古代地中海的航海季节大约在五月底到九月中最安全，九月中到十一月初风险增加，十一月到次年三月基本上停航，因为风暴多，天空多云，航海者无法靠日头星辰辨别方向（20 节）。保罗一行人过了赎罪日还在海上，已经进入危险期。他们乘的可能是从埃及运粮往罗马的大船，商人急于赶在冬季前完成一趟航程，所以冒险开船。",
+        "en": "'The Fast' refers to the Day of Atonement (Lev 16:29–31), on the tenth of the seventh Jewish month, around late September to early October. In the ancient Mediterranean the safest sailing season ran roughly from late May to mid-September; from mid-September to early November risk increased, and from November to March sailing largely stopped, because of storms and overcast skies that prevented navigators from steering by sun and stars (v. 20). Paul's company was still at sea after the Day of Atonement, already in the dangerous period. They were probably on a large grain ship carrying grain from Egypt to Rome, and the owners were eager to finish one more voyage before winter, so they risked sailing."
       },
       "relatedVerses": [
         9,
         10,
         11,
         12,
-        13,
-        14
+        20
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     },
     {
       "id": "q2",
       "question": {
-        "zh": "保罗在风暴中的作用是什么？",
-        "en": "What is Paul's role in the storm?"
+        "zh": "保罗作为一个囚犯，为什么能在船上发挥这么大的影响？",
+        "en": "How could Paul, a prisoner, have such influence on board?"
       },
       "answer": {
-        "zh": "他不是航海者，却在绝望中鼓励众人，既相信神对他的话，又提出实际的行动（吃饭、留水手）。信心与理性的行动并存。",
-        "en": "Not a sailor, he encourages despairing men, trusting God's word and urging practical action (eating, keeping sailors): faith alongside reasoned action."
+        "zh": "保罗起初的劝告被忽略，因为百夫长更相信船主和掌船的专业意见（11 节），这在当时是合理的。但随着暴风持续，众人都绝望了，保罗站出来，先坦白说「你们本该听我的话」，然后给他们盼望：神的使者告诉他，同船的人性命一个也不失丧（21–26 节）。后来他识破水手逃走的企图，又劝众人吃饭。保罗的权威不是来自地位，而是来自他在危机中的冷静、对神的信靠，以及对所有人（包括非信徒）真实的关心。信徒在世界中可以成为别人的祝福。",
+        "en": "Paul's first advice was ignored because the centurion trusted the professional judgment of the pilot and owner (v. 11), reasonably enough. But as the storm continued and everyone lost hope, Paul stood up, frankly said 'you should have listened to me', then gave them hope: God's angel had told him no one on board would be lost (vv. 21–26). Later he exposed the sailors' escape attempt and urged everyone to eat. Paul's authority came not from status but from his calm in crisis, his trust in God and his genuine care for everyone, unbelievers included. Believers can be a blessing to others in the world."
       },
       "relatedVerses": [
+        10,
+        11,
         21,
         22,
         23,
         24,
         25,
-        26,
+        31
+      ],
+      "tag": {
+        "zh": "生命应用",
+        "en": "Life Application"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "既然神已经应许所有人都得救，为什么保罗还要阻止水手逃走？",
+        "en": "If God had promised everyone would be saved, why did Paul stop the sailors escaping?"
+      },
+      "answer": {
+        "zh": "24 节神应许同船的人性命都不失丧，但 31 节保罗对百夫长说「这些人若不等在船上，你们必不能得救」。这显示神的应许不是叫人坐着不动，神的计划往往借着人的行动来成就：船需要水手驾驶，众人需要吃饭补充体力（34 节），也需要游水或抱着木板上岸（43–44 节）。神的主权与人的责任在这里并行不悖。信靠神并不排除尽力而为，就像保罗一面相信神的应许，一面积极地做出实际的判断和安排。",
+        "en": "In verse 24 God promised that everyone on board would survive, but in verse 31 Paul told the centurion, 'Unless these men remain with the ship, you cannot be saved.' God's promises do not mean passivity; his plans are often fulfilled through human action: the ship needed sailors, people needed to eat for strength (v. 34), and they needed to swim or cling to planks to reach land (vv. 43–44). God's sovereignty and human responsibility run together here. Trusting God does not exclude doing our best, as Paul both believed God's promise and actively made practical judgments and arrangements."
+      },
+      "relatedVerses": [
+        24,
+        30,
         31,
+        32,
+        34
+      ],
+      "tag": {
+        "zh": "信仰疑问",
+        "en": "Questions of Faith"
+      }
+    },
+    {
+      "id": "q4",
+      "question": {
+        "zh": "保罗在船上「拿饼，祝谢了神，擘开」，这是主的晚餐吗？",
+        "en": "When Paul 'took bread, gave thanks to God and broke it', was this the Lord's Supper?"
+      },
+      "answer": {
+        "zh": "35 节保罗「拿着饼，在众人面前祝谢了神，擘开吃」，用语与耶稣设立主的晚餐（路 22:19）和喂饱五千人（路 9:16）很相似，所以有人认为这里带有圣餐的意味。但船上二百七十六人大多不是信徒，保罗的目的是劝他们吃饭以保全性命（34 节「这是关乎你们救命的事」），而犹太人饭前祝谢擘饼本是平常的习惯。多数学者认为这是一顿普通的饭，但路加的用语也许暗示：神的供应和救恩在这艘船上向所有人彰显，众人因此「都放心吃了」。",
+        "en": "In verse 35 Paul 'took bread and gave thanks to God in front of them all, then broke it and began to eat', wording close to Jesus' institution of the Lord's Supper (Luke 22:19) and the feeding of the five thousand (Luke 9:16), so some see Eucharistic overtones. But most of the 276 on board were not believers, Paul's aim was to get them to eat to survive (v. 34, 'for your own preservation'), and Jews customarily gave thanks and broke bread before meals. Most scholars see an ordinary meal, though Luke's wording may hint that God's provision and salvation were shown to all on this ship, and they 'were all encouraged and ate'."
+      },
+      "relatedVerses": [
         33,
         34,
         35,
         36
       ],
       "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
-      "id": "q3",
-      "question": {
-        "zh": "「抛弃货物」说明什么？",
-        "en": "What does throwing the cargo overboard show?"
-      },
-      "answer": {
-        "zh": "他们先后抛货物、器具、麦子，说明在生死关头，人会放下平常看重的东西。路加用具体细节描绘出绝望（18–20 节）。",
-        "en": "They throw out cargo, tackle and wheat; in life and death people let go of what they usually prize. Luke's detail shows despair (vv. 18–20)."
-      },
-      "relatedVerses": [
-        17,
-        18,
-        19,
-        20,
-        38
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
-      "id": "q4",
-      "question": {
-        "zh": "42–43 节兵丁要杀囚犯怎么理解？",
-        "en": "How should the soldiers' plan to kill the prisoners (vv. 42–43) be understood?"
-      },
-      "answer": {
-        "zh": "依罗马的规矩，囚犯逃走，看守要负责，所以兵丁想先杀囚犯。百夫长因要救保罗，阻止了。这再次显示体制下的暴力，以及一个人的决定如何救了许多人。",
-        "en": "By Roman rule guards answered for escaped prisoners, so the soldiers would kill them. The centurion, wishing to save Paul, stopped them: system violence, and one person's decision saving many."
-      },
-      "relatedVerses": [
-        41,
-        42,
-        43,
-        44
-      ],
-      "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "这场风暴对遭遇灾难的人有什么意义？",
-        "en": "What does this storm mean for those in disaster?"
+        "zh": "这段航海记载在历史上可靠吗？",
+        "en": "Is this account of the voyage historically reliable?"
       },
       "answer": {
-        "zh": "路加没有说风暴是神的惩罚，也没有说有信心就不会遇难（船毁了）。它展示：在灾难中仍有人被保全，也有失去。对经历过灾难与创伤的人，这个故事不应被用来说明他们的信心不足。",
-        "en": "Luke does not call the storm punishment nor say faith spares from loss (the ship was lost). People are preserved yet some things are lost. It must not suggest survivors of disaster lacked faith."
+        "zh": "27 章是古代文献中最详细的航海记录之一，使用了许多专门的航海用语：用缆索捆绑船底、落下篷来、测量水深（二十丈、十五丈）、从船尾抛下四个锚、砍断舵绳、拉起头篷等。十九世纪苏格兰的游艇航海家詹姆斯·史密斯（James Smith）曾亲自考察路线，认为风向、漂流的速度和距离（十四天漂到马耳他）都与实际情况吻合。这段记载用「我们」叙述，显示作者亲身经历。路加对细节的准确，增加了读者对他整本书的信任。",
+        "en": "Chapter 27 is among the most detailed sea voyage accounts in ancient literature, full of nautical terms: undergirding the hull with ropes, lowering the gear, taking soundings (twenty fathoms, fifteen fathoms), dropping four anchors from the stern, loosening the rudder ropes, hoisting the foresail. The nineteenth-century Scottish yachtsman James Smith studied the route and concluded that the wind direction, rate and distance of drift (fourteen days to Malta) matched real conditions. Told in the first-person 'we', the account shows the author's personal experience. Luke's accuracy in detail increases readers' confidence in his whole work."
       },
       "relatedVerses": [
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        44
+        17,
+        27,
+        28,
+        29,
+        40
       ],
       "tag": {
-        "zh": "难读经文",
-        "en": "Difficult Passages"
+        "zh": "历史背景",
+        "en": "Historical Background"
       }
     }
   ],
@@ -144,160 +137,120 @@
     {
       "id": "h1",
       "verses": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
+        22
       ],
       "title": {
-        "zh": "不被听的警告",
-        "en": "The Unheeded Warning"
+        "zh": "性命一个也不失丧",
+        "en": "No Loss of Life"
       },
       "note": {
-        "zh": "保罗警告行船危险，百夫长却信从掌船的和船主。",
-        "en": "Paul warns of danger; the centurion follows pilot and owner."
-      },
-      "badge": {
-        "zh": "警戒",
-        "en": "Warning"
-      }
-    },
-    {
-      "id": "h2",
-      "verses": [
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20
-      ],
-      "title": {
-        "zh": "狂风",
-        "en": "The Gale"
-      },
-      "note": {
-        "zh": "风暴多日，抛弃货物，得救的指望绝了。",
-        "en": "Days of storm; cargo jettisoned; all hope is lost."
-      },
-      "badge": {
-        "zh": "警戒",
-        "en": "Warning"
-      }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        21,
-        22,
-        23,
-        24,
-        25,
-        26
-      ],
-      "title": {
-        "zh": "神的使者",
-        "en": "The Angel's Word"
-      },
-      "note": {
-        "zh": "保罗说你必站在凯撒面前，同船的人都蒙保全。",
-        "en": "Paul says he will stand before Caesar and all aboard will be spared."
-      },
-      "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
-      }
-    },
-    {
-      "id": "h4",
-      "verses": [
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35,
-        36,
-        37,
-        38,
-        39,
-        40,
-        41,
-        42,
-        43,
-        44
-      ],
-      "title": {
-        "zh": "都得了救",
-        "en": "All Saved"
-      },
-      "note": {
-        "zh": "擘饼，船搁浅，众人都上了岸。",
-        "en": "Bread is broken; the ship runs aground; all reach shore."
+        "zh": "在风暴中带来盼望。",
+        "en": "Hope in the storm."
       },
       "badge": {
         "zh": "盼望",
         "en": "Hope"
       }
+    },
+    {
+      "id": "h2",
+      "verses": [
+        23
+      ],
+      "title": {
+        "zh": "我所属所事奉的神",
+        "en": "The God to Whom I Belong and Whom I Serve"
+      },
+      "note": {
+        "zh": "保罗的身份。",
+        "en": "Paul's identity."
+      },
+      "badge": {
+        "zh": "核心教导",
+        "en": "Core Teaching"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        25
+      ],
+      "title": {
+        "zh": "我信神他怎样对我说",
+        "en": "I Believe God"
+      },
+      "note": {
+        "zh": "信靠神的应许。",
+        "en": "Trusting God's promise."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        44
+      ],
+      "title": {
+        "zh": "都得了救，上了岸",
+        "en": "All Reached Land Safely"
+      },
+      "note": {
+        "zh": "应许完全成就。",
+        "en": "The promise fully kept."
+      },
+      "badge": {
+        "zh": "关键转折",
+        "en": "Turning Point"
+      }
     }
   ],
   "verseNotes": [
     {
-      "verse": 9,
-      "word": "禁食的节期",
+      "verse": 1,
+      "word": "御营",
       "note": {
-        "zh": "指赎罪日，约在秋季。",
-        "en": "The Day of Atonement, around autumn."
+        "zh": "罗马军团中的一个营。",
+        "en": "A cohort of the Roman army."
+      }
+    },
+    {
+      "verse": 8,
+      "word": "佳澳",
+      "note": {
+        "zh": "克里特岛南岸的小港。",
+        "en": "A small harbour on Crete's south coast."
       }
     },
     {
       "verse": 14,
       "word": "友拉革罗",
       "note": {
-        "zh": "东北风的名字。",
-        "en": "Name of a northeast wind."
-      }
-    },
-    {
-      "verse": 20,
-      "word": "指望都绝了",
-      "note": {
-        "zh": "绝望的描写。",
-        "en": "Despair described."
-      }
-    },
-    {
-      "verse": 34,
-      "word": "救命",
-      "note": {
-        "zh": "关乎得救。",
-        "en": "Concerning deliverance."
+        "zh": "东北风，地中海冬季常见的强风。",
+        "en": "A north-easterly gale common in the Mediterranean winter."
       }
     },
     {
       "verse": 37,
       "word": "二百七十六个人",
       "note": {
-        "zh": "全船的人数。",
-        "en": "The total aboard."
+        "zh": "可见这是一艘大船。",
+        "en": "A sign this was a large ship."
+      }
+    },
+    {
+      "verse": 43,
+      "word": "百夫长要救保罗",
+      "note": {
+        "zh": "囚犯逃走，看守者要受罚，所以兵丁想杀囚犯。",
+        "en": "Guards were punished if prisoners escaped, so the soldiers wanted to kill them."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "风暴中，信心与做实际的事并不矛盾。你现在处在哪个风暴里？有一件实际的小事可以先做吗？",
-    "en": "In a storm, faith and practical action do not conflict. What storm are you in, and is there one small practical thing to do?"
+    "zh": "在连日不见日头星辰、众人绝望的时候，保罗说「我信神他怎样对我说，事情也要怎样成就」，同时积极地劝人吃饭、阻止水手逃走。今天如果你身处看不见出路的风暴中，可以紧紧抓住神的应许；也可以像保罗一样，在危机中关心身边的人，成为别人的盼望。",
+    "en": "When for days neither sun nor stars appeared and everyone despaired, Paul said, 'I believe God that it will happen just as he told me', while actively urging people to eat and stopping the sailors' escape. If you are in a storm with no way forward in sight, hold fast to God's promises; and like Paul, care for those around you in the crisis and be a source of hope."
   }
 }
