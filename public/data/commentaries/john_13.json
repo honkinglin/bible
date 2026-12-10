@@ -2,42 +2,40 @@
   "bookId": "john",
   "chapter": 13,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "约翰福音 第 13 章：洗脚、新命令与彼得的誓言",
-    "en": "John 13: Foot Washing, the New Commandment and Peter's Vow"
+    "zh": "约翰福音 第 13 章：洗脚与新命令",
+    "en": "John 13: Foot Washing and the New Commandment"
   },
   "subtitle": {
     "zh": "我赐给你们一条新命令，乃是叫你们彼此相爱",
     "en": "A new commandment I give you: Love one another"
   },
-  "readingTime": "10 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "逾越节前，耶稣知道自己离世归父的时候到了，他「爱他们到底」。吃晚饭的时候，他离席站起来，脱了外衣，拿手巾束腰，倒水在盆里，洗门徒的脚。彼得起初拒绝，耶稣说：「我若不洗你，你就与我无分了。」洗完之后，耶稣请他们也彼此洗脚，这是他给他们的榜样。接着他说，有一个人要卖他，他把蘸过的饼递给犹大，犹大出去了，那时候是夜间。之后，耶稣说：「我赐给你们一条新命令，乃是叫你们彼此相爱；我怎样爱你们，你们也要怎样相爱。」彼得表示愿意为他舍命，耶稣预言：「鸡叫以先，你要三次不认我。」",
-    "en": "Before the Passover, Jesus knows his hour has come to leave this world for the Father, and he loves his own \"to the end.\" During supper he rises, takes off his outer clothing, ties a towel around his waist, pours water into a basin and begins to wash his disciples' feet. Peter at first refuses, and Jesus says, \"Unless I wash you, you have no part with Me.\" Afterward he asks them to wash one another's feet, as he has set an example. He then says one of them will betray him, hands a morsel of bread to Judas, and Judas goes out, and it was night. Then Jesus says, \"A new command I give you: Love one another. As I have loved you, so you must love one another.\" Peter declares he will lay down his life for him, and Jesus foretells, \"Before the rooster crows, you will deny Me three times.\""
+    "zh": "逾越节以前，耶稣知道离世归父的时候到了，就爱门徒到底；晚饭时他离席，拿手巾束腰，洗门徒的脚，彼得起初不肯，耶稣说「我若不洗你，你就与我无分了」（1–11）。他说自己是主和夫子尚且洗他们的脚，他们也当彼此洗脚（12–20）。耶稣心里忧愁，说他们中间有一个人要卖他，他蘸一点饼递给犹大，犹大受了就出去，那时是夜间（21–30）。耶稣说现在人子得了荣耀，赐给他们一条新命令，叫他们彼此相爱，像他爱他们一样，众人因此认出他们是他的门徒（31–35）。彼得说愿意为他舍命，耶稣说鸡叫以先他要三次不认主（36–38）。",
+    "en": "Before Passover, knowing his hour had come to go to the Father, Jesus loved his disciples to the end; at supper he rose, wrapped a towel around his waist and washed their feet; Peter at first refused, and Jesus said 'Unless I wash you, you have no part with me' (1–11). As their Lord and Teacher he washed their feet, so they should wash one another's (12–20). Troubled, Jesus says one of them will betray him; he gives a morsel to Judas, who takes it and goes out, and it was night (21–30). Jesus says the Son of Man is now glorified and gives a new commandment: love one another as he has loved them, and all will know they are his disciples (31–35). Peter says he will lay down his life for him, and Jesus says before the rooster crows he will deny him three times (36–38)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "洗脚在当时意味着什么？耶稣为什么这样做？",
-        "en": "What did foot washing mean in that culture, and why did Jesus do it?"
+        "zh": "耶稣洗门徒的脚，在当时为什么不寻常？",
+        "en": "Why was Jesus washing the disciples' feet so unusual?"
       },
       "answer": {
-        "zh": "巴勒斯坦的道路尘土飞扬，人穿凉鞋，进屋前要洗脚，这通常是最卑微的仆人或外邦奴隶的工作，一般门徒是不会为老师洗脚的。耶稣「知道父已将万有交在他手里」（13:3），然后就做了这件事。约翰特别强调，正因为他知道自己是谁，他才能这样弯腰。他自己解释：「你们称呼我夫子，称呼我主，你们说的不错，我本来是。我是你们的主，你们的夫子，尚且洗你们的脚，你们也当彼此洗脚」（13:13-14）。这里的重点是服事的态度。有些教会把洗脚作为一项教会礼仪来实行，也有些教会把它理解为一种榜样，不拘形式，而是实行在生活中。",
-        "en": "Palestine's dusty roads and open sandals meant feet were washed before entering a house, usually the work of the lowliest servant or a Gentile slave; disciples did not wash a teacher's feet. Jesus, \"knowing that the Father had put all things under His power\" (13:3), does it. John stresses that because he knew who he was, he could stoop. Jesus explains, \"You call Me Teacher and Lord, and rightly so. Now that I, your Lord and Teacher, have washed your feet, you also should wash one another's feet\" (13:13-14). The point is the attitude of service. Some churches practice foot washing as a church ordinance; others take it as an example to be lived out in daily life."
+        "zh": "当时人穿凉鞋走在尘土路上，进屋时要洗脚，这通常是家中最卑微的仆人的工作，有些犹太文献认为连犹太奴仆都不应被要求做这件事。耶稣「知道父已将万有交在他手里」，正是在拥有一切权柄的时候，他脱了外衣，拿手巾束腰，做了奴仆的工作。这个动作也预示了他即将在十字架上的自我降卑。彼得的拒绝很能理解，他无法接受老师为他做这样的事。",
+        "en": "People wore sandals on dusty roads and washed their feet on entering a house, usually the job of the lowliest servant; some Jewish sources held that even a Jewish slave should not be required to do it. 'Knowing the Father had put all things under his power', at the very moment of full authority, Jesus took off his outer garment, wrapped a towel around his waist and did a slave's work. The act foreshadows his self-humbling on the cross. Peter's refusal is understandable: he could not accept his teacher doing this for him."
       },
       "relatedVerses": [
         3,
         4,
         5,
-        12,
-        13,
-        14,
-        15
+        6,
+        8
       ],
       "tag": {
         "zh": "历史背景",
@@ -47,20 +45,37 @@
     {
       "id": "q2",
       "question": {
-        "zh": "耶稣为什么说「我若不洗你，你就与我无分了」？「洗过澡的人只要洗脚」是什么意思？",
-        "en": "Why does Jesus say \"unless I wash you, you have no part with me,\" and what is \"whoever has bathed needs only to wash his feet\"?"
+        "zh": "「我若不洗你，你就与我无分了」是什么意思？",
+        "en": "What does 'unless I wash you, you have no part with me' mean?"
       },
       "answer": {
-        "zh": "彼得起初说：「你永不可洗我的脚！」他不能接受老师为自己做仆人的工作。耶稣的话说明，被他服事，是与他有分的前提：人不是靠自己的好，而是先领受他的洁净（13:8）。彼得便转而要求「连手和头也要洗」。耶稣则说：「凡洗过澡的人，只要把脚一洗，全身就干净了」（13:10）。许多解经家认为，这是在说明：已经归向他的人，整体上是洁净的，但在日常生活中仍然需要被不断地清洁、饶恕。这也与约翰一书 1:9 所说的，我们若认自己的罪，神必赦免相呼应。",
-        "en": "Peter first protests, \"You shall never wash my feet!\" He cannot accept his teacher doing a servant's work. Jesus' words show that being served by him is a precondition of having part in him: we do not earn it but first receive his cleansing (13:8). Peter then asks for \"my hands and my head as well.\" Jesus says, \"Whoever has bathed needs only to wash his feet; his whole body is clean\" (13:10). Many interpreters read this as: those who have come to him are cleansed as a whole, yet in daily life still need continual cleansing and forgiveness. It matches 1 John 1:9, that if we confess our sins God forgives us."
+        "zh": "耶稣对彼得的回答超越了洗脚这个动作本身：彼得必须接受耶稣为他做的事，才能与他有分。洗脚象征耶稣借着十字架所带来的洁净，人不能靠自己的骄傲拒绝这份恩典。彼得马上走向另一个极端，要求连手和头也洗；耶稣说洗过澡的人只要洗脚就全身干净了，可能是指已经蒙洁净的人，在日常生活中仍需要不断的赦免。「然而不都是干净的」指的是犹大。",
+        "en": "Jesus' answer goes beyond the act itself: Peter must accept what Jesus does for him to have a share with him. The washing symbolises the cleansing Jesus brings through the cross, and pride cannot refuse that grace. Peter swings to the other extreme, asking for his hands and head too; Jesus says one who has bathed needs only to wash his feet to be clean, perhaps meaning those already cleansed still need ongoing forgiveness in daily life. 'Not every one of you is clean' refers to Judas."
       },
       "relatedVerses": [
-        6,
-        7,
         8,
         9,
         10,
         11
+      ],
+      "tag": {
+        "zh": "难读经文",
+        "en": "Difficult Passages"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "zh": "「彼此相爱」为什么是「新」命令？旧约不是已经说要爱人如己吗？",
+        "en": "Why is 'love one another' a 'new' commandment, when the Old Testament already said love your neighbour?"
+      },
+      "answer": {
+        "zh": "利未记 19:18 早已吩咐「爱人如己」，新的地方在于标准和根据：「我怎样爱你们，你们也要怎样相爱」。耶稣的爱刚刚以洗脚表达出来，很快要在十字架上舍命表达到极致，这成为门徒彼此相爱的尺度。这个命令是给门徒群体的，耶稣说众人会因此认出他们是他的门徒。所以基督徒的见证不只在于教义正确，更在于群体中是否有这样舍己的爱。",
+        "en": "Leviticus 19:18 already commanded 'love your neighbour as yourself'; what is new is the standard and ground: 'as I have loved you, so you must love one another'. Jesus' love had just been shown in the foot washing and would soon reach its height on the cross; that becomes the measure of the disciples' love. The command is given to the community of disciples, and Jesus says all will recognise them as his disciples by it. So Christian witness lies not only in sound doctrine but in whether the community shows such self-giving love."
+      },
+      "relatedVerses": [
+        34,
+        35
       ],
       "tag": {
         "zh": "经文理解",
@@ -68,20 +83,19 @@
       }
     },
     {
-      "id": "q3",
+      "id": "q4",
       "question": {
-        "zh": "耶稣明知犹大要卖他，为什么还给他洗脚、递饼？",
-        "en": "Jesus knew Judas would betray him. Why did he still wash his feet and hand him the bread?"
+        "zh": "耶稣明知犹大要出卖他，为什么还给他洗脚、递饼给他？",
+        "en": "Why did Jesus wash Judas's feet and give him bread, knowing he would betray him?"
       },
       "answer": {
-        "zh": "约翰一再强调耶稣知道谁要卖他（13:11、18、21）。他没有揭发，也没有把犹大排除在外。耶稣洗了所有人的脚，包括犹大的，也把蘸过的饼递给犹大（13:26）。在当时的宴席上，主人把饼递给某人是一种亲近的表示。解经家对这个动作有不同的理解，但都承认这是对犹大的最后一次邀请。约翰写道，犹大吃了以后，「撒但就入了他的心」，他立刻出去，「那时候是夜间了」（13:27、30）。夜的意象，既是时间，也是灵魂的状态。同时，耶稣引用诗篇 41:9「同我吃饭的人用脚踢我」，说明这背叛并不使他惊讶。",
-        "en": "John stresses repeatedly that Jesus knew who would betray him (13:11, 18, 21). He neither exposes nor excludes Judas. Jesus washes everyone's feet, Judas' included, and hands Judas the dipped bread (13:26); at that kind of meal, the host giving a morsel to someone was a sign of closeness. Interpreters read the gesture differently, but all see it as a last invitation to Judas. John writes that after Judas took the bread \"Satan entered into him,\" and he went out at once, \"and it was night\" (13:27, 30). Night is both a time and a condition of soul. Jesus quotes Psalm 41:9, \"He who shares My bread has lifted up his heel against Me,\" showing the betrayal does not catch him off guard."
+        "zh": "耶稣「起先就知道」谁要卖他（6:64），却仍然洗了犹大的脚，又在席间把蘸过的饼递给他。在当时，主人亲手递饼给客人是尊敬和友爱的表示。这显出耶稣直到最后仍向犹大伸出爱，给他回转的机会。犹大受了饼，「撒但就入了他的心」，他立刻出去，约翰简短地说「那时候是夜间了」，既是时间，也是象征：他离开光，走进了黑暗。犹大的选择仍是他自己的，耶稣的爱并没有强迫他。",
+        "en": "Jesus 'knew from the beginning' who would betray him (6:64), yet washed Judas's feet and handed him the dipped morsel at the meal. A host personally offering a guest bread was a sign of honour and friendship. Jesus kept extending love to Judas to the end, giving him a chance to turn back. Judas took it, 'Satan entered into him', and he went out at once; John says briefly, 'And it was night', both the hour and a symbol: he left the light and walked into darkness. Judas's choice remained his own; Jesus' love did not force him."
       },
       "relatedVerses": [
         2,
         11,
         18,
-        21,
         26,
         27,
         30
@@ -92,38 +106,22 @@
       }
     },
     {
-      "id": "q4",
-      "question": {
-        "zh": "「彼此相爱」不是旧约早就有的吗？为什么叫「新命令」？",
-        "en": "Isn't \"love one another\" already in the Old Testament? Why call it a \"new commandment\"?"
-      },
-      "answer": {
-        "zh": "利未记 19:18 已经说「爱人如己」，所以爱不是新的。新的地方在后半句：「我怎样爱你们，你们也要怎样相爱」（13:34）。标准不再是「如己」，而是「像我爱你们」，也就是像刚刚洗脚、还要走上十字架的那种爱。其次，这条命令是对一个群体说的：门徒之间的相爱，成为他们在世人面前的标记：「你们若有彼此相爱的心，众人因此就认出你们是我的门徒了」（13:35）。教会的见证，不是靠口才或组织，而是靠人们看见彼此之间的爱。",
-        "en": "Leviticus 19:18 already says, \"love your neighbor as yourself,\" so love itself is not new. What is new is the second half: \"As I have loved you, so you must love one another\" (13:34). The standard is no longer \"as yourself\" but \"as I have loved you,\" the love that has just washed feet and will go to the cross. Also, it is addressed to a community: the disciples' love for each other becomes their mark before the world: \"By this everyone will know that you are My disciples, if you love one another\" (13:35). The church's witness depends not on eloquence or organization but on people seeing love among its members."
-      },
-      "relatedVerses": [
-        34,
-        35
-      ],
-      "tag": {
-        "zh": "原文词义",
-        "en": "Original Language"
-      }
-    },
-    {
       "id": "q5",
       "question": {
-        "zh": "彼得信誓旦旦要为耶稣舍命，为什么耶稣预言他要不认主？",
-        "en": "Peter swears he will lay down his life, so why does Jesus predict his denial?"
+        "zh": "「彼此洗脚」是要教会举行洗脚礼吗？",
+        "en": "Does 'wash one another's feet' require a foot-washing ceremony?"
       },
       "answer": {
-        "zh": "彼得问：「主往哪里去？」耶稣回答：「我所去的地方，你现在不能跟我去，后来却要跟我去」（13:36）。彼得就说：「我愿意为你舍命！」他的话是真诚的，但他对自己的软弱缺乏认识。耶稣的回答不是羞辱，也不是定罪，而是诚实的预告：「鸡叫以先，你要三次不认我」（13:38）。这条预言里已经有恩典，因为耶稣说「后来却要跟我去」，也就是说，他的失败不是结局。约翰福音 21:15-19 记载了耶稣怎样在复活后，三次问彼得「你爱我吗？」并重新给他托付。",
-        "en": "Peter asks, \"Lord, where are You going?\" Jesus answers, \"Where I am going, you cannot follow now, but you will follow later\" (13:36). Peter replies, \"I will lay down my life for You!\" He means it sincerely but lacks knowledge of his own weakness. Jesus' reply is neither shaming nor condemning but an honest forecast: \"Before the rooster crows, you will deny Me three times\" (13:38). Grace is already in it, since \"you will follow later\" means his failure is not the end. John 21:15-19 records how, after the resurrection, Jesus asks Peter three times, \"Do you love Me?\" and recommissions him."
+        "zh": "有些教会传统确实照字面举行洗脚礼，特别是在受难周的星期四，以此记念耶稣的榜样。多数教会则认为耶稣的重点是 15 节「我给你们作了榜样」：门徒要以谦卑的服事彼此相待，愿意做最卑微的事。两种实践都有其意义，重要的是不让它停留在仪式上。这个榜样也不是要人在不平等的关系中无条件地顺服或忍受伤害，而是在彼此尊重的群体中互相服事。",
+        "en": "Some church traditions do practise foot washing literally, especially on Maundy Thursday, to remember Jesus' example. Most see Jesus' point in verse 15, 'I have set you an example': disciples should treat one another with humble service, willing to do the lowliest tasks. Both practices have meaning; what matters is that it not stop at ritual. Nor does the example call for unconditional submission or enduring harm in unequal relationships; it means mutual service in a community of mutual respect."
       },
       "relatedVerses": [
-        36,
-        37,
-        38
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
       ],
       "tag": {
         "zh": "生命应用",
@@ -138,12 +136,12 @@
         1
       ],
       "title": {
-        "zh": "爱他们到底",
-        "en": "He loved them to the end"
+        "zh": "就爱他们到底",
+        "en": "He Loved Them to the End"
       },
       "note": {
-        "zh": "这一节是整个十三至十七章的开场白。「到底」既指时间上直到最后，也指程度上到极致。接下来的所有行动，都是这句话的展开。",
-        "en": "This verse opens chapters 13 to 17. \"To the end\" can mean to the last moment and to the fullest extent. Everything that follows unfolds this sentence."
+        "zh": "耶稣的爱贯彻到最后。",
+        "en": "Jesus' love carries through to the end."
       },
       "badge": {
         "zh": "核心教导",
@@ -153,39 +151,55 @@
     {
       "id": "h2",
       "verses": [
-        14,
-        15
+        5
       ],
       "title": {
-        "zh": "我给你们作了榜样",
-        "en": "I have set you an example"
+        "zh": "洗门徒的脚",
+        "en": "Washed the Disciples' Feet"
       },
       "note": {
-        "zh": "耶稣是夫子、是主，却做了仆人的事。他没有说「你们要敬重我」，而是说「你们也当彼此洗脚」。基督徒的领导力，从这个盆和手巾开始。",
-        "en": "Jesus is Teacher and Lord yet does a servant's work. He does not say \"honor me\" but \"wash one another's feet.\" Christian leadership begins with this basin and towel."
+        "zh": "主做了奴仆的工作。",
+        "en": "The Lord does a slave's work."
       },
       "badge": {
-        "zh": "金句",
-        "en": "Key Verse"
+        "zh": "关键转折",
+        "en": "Turning Point"
       }
     },
     {
       "id": "h3",
       "verses": [
-        34,
-        35
+        30
       ],
       "title": {
-        "zh": "新命令",
-        "en": "A new command"
+        "zh": "那时候是夜间了",
+        "en": "And It Was Night"
       },
       "note": {
-        "zh": "「像我爱你们那样」，这个标准高得我们无法单靠努力做到，但它指明了教会应有的样子：用彼此相爱，向世界说明耶稣是谁。",
-        "en": "\"As I have loved you\": the standard is too high for us to meet by effort alone, yet it points to what the church should look like: showing the world who Jesus is by loving one another."
+        "zh": "犹大离开光，走进黑暗。",
+        "en": "Judas leaves the light for darkness."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "警戒",
+        "en": "Warning"
+      }
+    },
+    {
+      "id": "h4",
+      "verses": [
+        34
+      ],
+      "title": {
+        "zh": "彼此相爱",
+        "en": "Love One Another"
+      },
+      "note": {
+        "zh": "以耶稣的爱为标准。",
+        "en": "With Jesus' love as the measure."
+      },
+      "badge": {
+        "zh": "金句",
+        "en": "Key Verse"
       }
     }
   ],
@@ -194,45 +208,45 @@
       "verse": 4,
       "word": "手巾束腰",
       "note": {
-        "zh": "这是奴仆的装束。耶稣脱下外衣，只穿内衣，用手巾束腰，等于自己放下了尊贵的身份。",
-        "en": "A servant's dress. Taking off his outer garment and tying a towel around his waist, Jesus sets aside the dignity of his position."
+        "zh": "仆人服事时的装束。",
+        "en": "How a servant dressed to serve."
       }
     },
     {
-      "verse": 10,
-      "word": "洗过澡的人",
+      "verse": 5,
+      "word": "盆",
       "note": {
-        "zh": "赴宴前先洗澡，到宴席时只需要洗去路上沾上的灰尘。耶稣借此说明，已经洁净的人，仍需要日常的更新。",
-        "en": "People bathed before a banquet and needed only to wash off road dust on arrival. Jesus uses it to show that the already clean still need daily renewal."
+        "zh": "洗脚用的器皿。",
+        "en": "A bowl for washing feet."
       }
     },
     {
       "verse": 23,
-      "word": "耶稣所爱的门徒",
+      "word": "耶稣所爱的",
       "note": {
-        "zh": "约翰福音里出现的一位无名门徒。教会传统认为是使徒约翰，但经文没有明说。",
-        "en": "An unnamed disciple in John's Gospel. Church tradition identifies him as the apostle John, though the text does not say so."
+        "zh": "传统认为是使徒约翰，本书作者。",
+        "en": "Traditionally the apostle John, the Gospel's author."
       }
     },
     {
       "verse": 26,
-      "word": "蘸饼",
+      "word": "蘸一点饼",
       "note": {
-        "zh": "逾越节宴席上，把无酵饼蘸在苦菜酱里递给人。主人把蘸好的饼递给客人，是一种亲近与尊重的表示。",
-        "en": "At the Passover meal unleavened bread was dipped in the bitter-herb sauce; a host offering a dipped morsel to a guest was a gesture of closeness and honor."
+        "zh": "主人递给客人，表示尊敬和友爱。",
+        "en": "Given by a host as a sign of honour and friendship."
       }
     },
     {
-      "verse": 30,
-      "word": "夜间",
+      "verse": 38,
+      "word": "鸡叫以先",
       "note": {
-        "zh": "约翰福音中的「夜」常有象征意义：尼哥德慕夜里来见耶稣（3:2），犹大这里走进黑夜。",
-        "en": "In John \"night\" often carries symbolic weight: Nicodemus came by night (3:2), and here Judas walks into it."
+        "zh": "指天亮之前。",
+        "en": "Before dawn."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "这个星期，不妨找一件「没有人会看见」的小事来做：替家人洗碗、替同事收拾桌子、给一个需要的人送一顿饭。让服事先于被看见，让爱先于被感谢。",
-    "en": "This week, find one small thing nobody will notice: wash the dishes for someone at home, tidy a colleague's desk, bring a meal to someone in need. Let serving come before being seen, and love before being thanked."
+    "zh": "耶稣在拥有一切权柄的时候，拿起手巾为门徒洗脚，连要出卖他的人也不例外。今天可以想一想，有什么卑微的服事是你可以为身边的人做的；也可以接受耶稣对你的洗净，并让他的爱成为你爱人的尺度。",
+    "en": "Holding all authority, Jesus took a towel and washed his disciples' feet, even the one who would betray him. Today consider what humble service you could do for someone near you; and receive Jesus' cleansing, letting his love be the measure of how you love."
   }
 }

@@ -2,41 +2,55 @@
   "bookId": "john",
   "chapter": 10,
   "generatedBy": {
-    "model": "Claude Sonnet 5.5",
-    "date": "2026-12-06",
-    "guidelines": "cf0b8ea125"
+    "model": "Claude Opus 5.5",
+    "date": "2026-12-09",
+    "guidelines": "543a8e65d7"
   },
   "title": {
-    "zh": "约翰福音 第 10 章：好牧人与羊的门",
-    "en": "John 10: The Good Shepherd and the Gate"
+    "zh": "约翰福音 第 10 章：好牧人",
+    "en": "John 10: The Good Shepherd"
   },
   "subtitle": {
     "zh": "我是好牧人；好牧人为羊舍命",
     "en": "I am the good shepherd. The good shepherd lays down His life for the sheep"
   },
-  "readingTime": "9 min",
+  "readingTime": "5 min",
   "funOverview": {
-    "zh": "接着上一章瞎子被赶出会堂的事，耶稣用牧羊人和羊群的比喻说话：真正的牧人从门进去，羊认得他的声音，他按着名叫自己的羊。他说自己是羊的门，凡从他进来的必然得救；他又说自己是好牧人，为羊舍命，不像雇工看见狼来就逃走。他还说他另外有羊，不是这圈里的，将来要合成一群，归一个牧人。他舍命，是他自己的选择，他有权柄舍，也有权柄取回。到了修殿节，犹太人围着他，要他明明告诉他们是不是基督。耶稣说他的羊必不灭亡，谁也不能把他们从他手里夺去，并说：「我与父原为一」，犹太人就又拿起石头要打他。",
-    "en": "Following the healed blind man's expulsion, Jesus speaks in shepherd imagery. The true shepherd enters by the gate, the sheep know his voice, and he calls his own by name. He says he is the gate for the sheep, that whoever enters by him will be saved; and he is the good shepherd who lays down his life, unlike a hired hand who runs when the wolf comes. He has other sheep not of this fold, whom he must bring so that there will be one flock and one shepherd. He lays down his life of his own accord, with authority to lay it down and take it up again. At the Feast of Dedication the Jews gather around him and demand that he say plainly whether he is the Christ. Jesus says his sheep will never perish and no one can snatch them from his hand, and adds, \"I and the Father are one,\" and again they pick up stones."
+    "zh": "耶稣用羊圈作比喻：从门进去的是牧人，羊认得他的声音，他按着名叫自己的羊（1–6）。他说「我就是羊的门」，盗贼来是要偷窃杀害，他来是要叫羊得生命，并且得的更丰盛（7–10）。他说「我是好牧人，好牧人为羊舍命」，不像雇工见狼来就逃跑；他认识他的羊，另外还有羊不是这圈里的，也要领来合成一群（11–18）。犹太人因这话起了纷争（19–21）。修殿节时，耶稣在所罗门廊下说他的羊听他的声音，谁也不能从他手里把他们夺去，「我与父原为一」，犹太人拿石头要打他（22–39）。他就往约旦河外去，在那里信他的人多了（40–42）。",
+    "en": "Jesus uses the sheepfold as a picture: the shepherd enters by the gate, the sheep know his voice, and he calls his own by name (1–6). He says 'I am the gate'; the thief comes to steal and kill, but he came that they may have life, and have it to the full (7–10). 'I am the good shepherd; the good shepherd lays down his life for the sheep', unlike the hired hand who flees the wolf; he knows his sheep, and has other sheep not of this fold to bring into one flock (11–18). The Jews are divided over this (19–21). At the Feast of Dedication in Solomon's Colonnade he says his sheep hear his voice and no one can snatch them from his hand: 'I and the Father are one', and they pick up stones (22–39). He goes beyond the Jordan, where many believe in him (40–42)."
   },
   "qaList": [
     {
       "id": "q1",
       "question": {
-        "zh": "耶稣说「在我以先来的都是贼，是强盗」，是指旧约的先知吗？",
-        "en": "Jesus says \"all who came before me were thieves and robbers.\" Does that include the Old Testament prophets?"
+        "zh": "好牧人的比喻有什么旧约背景？",
+        "en": "What Old Testament background lies behind the good shepherd?"
       },
       "answer": {
-        "zh": "不是。耶稣在这里说的是那些借着以色列民的苦难谋取私利的假领袖，而不是摩西和先知。他们是那些「不从门进去」的人（10:1），也就是自己登场、自己夺权的。旧约里神早已谴责过这样的牧人：以西结书 34 章责备以色列的牧者只顾牧养自己，不牧养羊，又应许神自己要亲自作牧人。耶稣在这里把这个应许说成了他自己：我就是门（10:7），我是好牧人（10:11）。「羊却不听他们」（10:8），表示真正属神的百姓能认出谁是真牧人。",
-        "en": "No. Jesus speaks of false leaders who exploited Israel's suffering for their own gain, not of Moses and the prophets. They are those who do not enter by the gate (10:1), that is, who appoint themselves and seize power. The Old Testament had already condemned such shepherds: Ezekiel 34 rebukes Israel's shepherds for feeding themselves rather than the sheep and promises that God himself will shepherd his flock. Jesus here takes that promise as his own: \"I am the gate\" (10:7), \"I am the good shepherd\" (10:11). \"The sheep did not listen to them\" (10:8), meaning God's true people can recognize the real shepherd."
+        "zh": "在旧约中，神常被称为以色列的牧者，诗篇 23 篇「耶和华是我的牧者」最为人熟悉。以西结书 34 章责备以色列的领袖是只顾自己、不顾羊群的坏牧人，神应许要亲自寻找他的羊，并立大卫作他们的牧人。耶稣说「我是好牧人」，是在宣告这些应许在他身上成全，同时也对照上一章那些把瞎子赶出去的宗教领袖。「好」原文 kalos，也有「美好」「真正的」意思。",
+        "en": "In the Old Testament God is often called Israel's shepherd, most familiarly in Psalm 23, 'The LORD is my shepherd'. Ezekiel 34 condemns Israel's leaders as bad shepherds who fed themselves and neglected the flock, and God promises to seek his sheep himself and set David over them as shepherd. When Jesus says 'I am the good shepherd', he declares these promises fulfilled in him, in contrast with the religious leaders of the previous chapter who threw out the blind man. 'Good', Greek kalos, also means 'noble' or 'true'."
       },
       "relatedVerses": [
-        1,
-        2,
-        3,
-        7,
-        8,
-        9,
+        11,
+        14,
+        16
+      ],
+      "tag": {
+        "zh": "历史背景",
+        "en": "Historical Background"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "zh": "「我来了，是要叫羊得生命，并且得的更丰盛」是指物质的富足吗？",
+        "en": "Does 'life to the full' mean material abundance?"
+      },
+      "answer": {
+        "zh": "10 节有时被用来支持「信耶稣就会富足成功」的说法，但上下文说的是牧人与羊的关系：盗贼来是要偷窃、杀害、毁坏，好牧人来是要羊得生命。约翰福音中的「生命」常指永生，就是认识神和他所差来的耶稣（17:3），是从现在开始、与神相交的生命。「更丰盛」指这生命的满足与充实，而不是物质上的保证；紧接着耶稣说好牧人要为羊舍命，这丰盛的生命是借着他的牺牲赐下的。",
+        "en": "Verse 10 is sometimes used to promise wealth and success to believers, but the context is the relation of shepherd and sheep: the thief comes to steal, kill and destroy; the good shepherd comes so the sheep may have life. In John 'life' usually means eternal life, knowing God and Jesus whom he sent (17:3), a life of fellowship with God beginning now. 'To the full' means the fullness and satisfaction of that life, not a material guarantee; and Jesus at once says the good shepherd lays down his life for the sheep: this abundant life is given through his sacrifice."
+      },
+      "relatedVerses": [
         10,
         11
       ],
@@ -46,91 +60,64 @@
       }
     },
     {
-      "id": "q2",
-      "question": {
-        "zh": "「好牧人」有什么特别？为什么要说「为羊舍命」？",
-        "en": "What makes the shepherd \"good,\" and why \"lays down his life for the sheep\"?"
-      },
-      "answer": {
-        "zh": "「好」在这里有「美好、真实、可靠」的意思。耶稣把好牧人与雇工作对比：雇工不是羊的主人，看见狼来就逃走（10:12-13），而牧人愿意为羊付出生命。耶稣这里说的，不是一个理想，而是他即将要做的事：「没有人夺我的命去，是我自己舍的。我有权柄舍了，也有权柄取回来」（10:18）。这句话说明，十字架不是一场失败，而是他自己的选择，是按照父的命令完成的。诗篇 23 篇说「耶和华是我的牧者」，耶稣在这里把这个称呼，用在他自己身上。",
-        "en": "\"Good\" here carries the sense of beautiful, genuine and trustworthy. Jesus contrasts the good shepherd with the hired hand, who does not own the sheep and runs when the wolf comes (10:12-13), while the shepherd gives his life for them. Jesus is not describing an ideal but what he is about to do: \"No one takes it from Me, but I lay it down of My own accord. I have authority to lay it down and authority to take it up again\" (10:18). The cross is thus not a defeat but his own choice, carried out under the Father's command. Psalm 23 says \"The LORD is my shepherd,\" and Jesus here applies that title to himself."
-      },
-      "relatedVerses": [
-        11,
-        12,
-        13,
-        14,
-        15,
-        17,
-        18
-      ],
-      "tag": {
-        "zh": "经文理解",
-        "en": "Understanding the Text"
-      }
-    },
-    {
       "id": "q3",
       "question": {
         "zh": "「我另外有羊，不是这圈里的」指的是谁？",
-        "en": "Who are the \"other sheep not of this fold\"?"
+        "en": "Who are the 'other sheep not of this fold'?"
       },
       "answer": {
-        "zh": "耶稣的听众主要是犹太人，所谓「这圈」，指的是以色列。他说他另外有羊，必须领他们来，他们也要听他的声音，并且合成一群，归一个牧人（10:16）。基督徒普遍认为，这里指的是外邦人，也就是犹太人以外的其他民族。这与旧约里神应许以色列将成为万国的福气的主题相应（创世记 12:3），也预示了使徒行传中福音传向外邦的故事。重点是：归一个牧人，合成一群。这群羊不是靠种族或阶层聚合，而是靠听同一位牧人的声音。",
-        "en": "Jesus' hearers were mainly Jews, so \"this fold\" is Israel. He says he has other sheep he must bring, who will listen to his voice, and there will be one flock, one shepherd (10:16). Christians generally take these to be the Gentiles, people beyond Israel. This matches the Old Testament promise that Abraham's family would be a blessing to all nations (Genesis 12:3) and anticipates Acts, where the gospel goes to the Gentiles. The emphasis is on one flock under one shepherd, a flock gathered not by ethnicity or class but by hearing the same shepherd's voice."
+        "zh": "多数学者认为「这圈里的」指以色列中跟随耶稣的人，「另外的羊」指将来要信耶稣的外邦人。耶稣说「我必须领他们来，他们也要听我的声音，并且要合成一群，归一个牧人」，这与 11:52 该亚法无意中说出的预言呼应：耶稣要「将神四散的子民都聚集归一」。这显出耶稣的救恩超越民族的界线。有些团体把这节经文用在自己身上，但从约翰福音的上下文看，最自然的理解是外邦信徒。",
+        "en": "Most scholars take 'this fold' as those in Israel following Jesus, and the 'other sheep' as Gentiles who would later believe. Jesus says 'I must bring them also; they will listen to my voice, and there will be one flock and one shepherd', echoing Caiaphas's unwitting prophecy in 11:52 that Jesus would 'gather into one the scattered children of God'. It shows that Jesus' salvation crosses ethnic lines. Some groups apply the verse to themselves, but in John's context the most natural reading is Gentile believers."
       },
       "relatedVerses": [
         16
       ],
       "tag": {
-        "zh": "历史背景",
-        "en": "Historical Background"
+        "zh": "争议问题",
+        "en": "Contested Issues"
       }
     },
     {
       "id": "q4",
       "question": {
-        "zh": "「谁也不能从我手里把他们夺去」，是不是说得救的人永远不会失去救恩？",
-        "en": "\"No one can snatch them out of my hand.\" Does that mean the saved can never lose salvation?"
+        "zh": "「我与父原为一」是什么意思？",
+        "en": "What does 'I and the Father are one' mean?"
       },
       "answer": {
-        "zh": "耶稣说，他赐给羊永生，他们「永不灭亡，谁也不能从我手里把他们夺去」（10:28），而且父比万有都大，谁也不能从父手里夺去他们（10:29）。这是一段非常安慰人的话，说明得救的确据不在于我们抓得多紧，而在于他握得多牢。基督徒对此有不同的看法：改革宗传统据此主张圣徒的坚忍，真正得救的人必然坚持到底；阿民念传统则承认神的保守，同时认为人仍然可能自己离开。两种看法都不否认这段经文的核心：在耶稣手里的人，是安全的，没有外在的力量可以夺去。",
-        "en": "Jesus says he gives his sheep eternal life, \"they shall never perish, and no one can snatch them out of My hand\" (10:28), and that the Father, greater than all, holds them too (10:29). It is deeply comforting: assurance rests not on how tightly we grip but on how firmly he holds. Christians hold different views: the Reformed tradition draws from this the perseverance of the saints, that the truly saved will endure to the end; the Arminian tradition affirms God's keeping while holding that a person may still choose to leave. Neither denies the heart of the passage: those in Jesus' hand are secure, and no outside power can take them."
+        "zh": "30 节的「一」原文是中性的 hen，意思不是「同一个位格」，而是「一体」：在本质、旨意和作为上合一。耶稣刚说完谁也不能从他手里把羊夺去，接着说也没有人能从父手里夺去，可见他和父在保守羊群这件事上是一样的。犹太领袖听懂了他的意思，说他「是个人，反将自己当作神」，就拿石头要打他。教会后来以这节经文作为三一论的重要根据：父与子是有区别的，却又是一。",
+        "en": "The 'one' in verse 30 is the neuter hen, meaning not 'one person' but 'one thing': united in nature, will and work. Jesus has just said no one can snatch the sheep from his hand, then that no one can snatch them from the Father's hand, so he and the Father are one in keeping the flock. The leaders understood him: 'you, a mere man, claim to be God', and took up stones. The church later saw this verse as an important basis for the Trinity: Father and Son are distinct, yet one."
       },
       "relatedVerses": [
-        27,
         28,
-        29
+        29,
+        30,
+        33
       ],
       "tag": {
-        "zh": "信仰疑问",
-        "en": "Questions of Faith"
+        "zh": "原文词义",
+        "en": "Original Language"
       }
     },
     {
       "id": "q5",
       "question": {
-        "zh": "耶稣为什么引用「你们是神」？这是在说人也能成为神吗？",
-        "en": "Why does Jesus quote \"you are gods\"? Is he saying people can become God?"
+        "zh": "耶稣引用「我曾说你们是神」是什么意思？",
+        "en": "What does Jesus mean by quoting 'I said, you are gods'?"
       },
       "answer": {
-        "zh": "犹太人拿石头要打他，因为他说「我与父原为一」（10:30），他们认为这是僭妄，「你是个人，反将自己当作神」（10:33）。耶稣回答时引用诗篇 82:6：「我曾说你们是神」，在这首诗里，神对以色列的审判者说话，称他们为「神」，因为他们是代神施行审判的人。耶稣的论证是：既然经上也称那些承受神话语的人为「神」，那么，父所分别为圣、差到世间的，说自己是神的儿子，怎么是僭妄呢？（10:34-36）这不是说人可以成神，而是用经文本身，反驳他们的指控，并回到他的作为上：「我若不行我父的事，你们就不必信我」（10:37）。",
-        "en": "The Jews take up stones because Jesus said, \"I and the Father are one\" (10:30), which they call blasphemy: \"You, a mere man, claim to be God\" (10:33). He answers by quoting Psalm 82:6, \"I said, you are gods,\" a psalm in which God speaks to Israel's judges, calling them \"gods\" as those who judged on his behalf. Jesus' argument: if Scripture calls those to whom God's word came \"gods,\" how can it be blasphemy for the one whom the Father set apart and sent into the world to say, \"I am God's Son\"? (10:34-36). This is not saying people can become God; it uses Scripture to answer the charge and returns to his works: \"If I do not do the works of My Father, do not believe Me\" (10:37)."
+        "zh": "这是引用诗篇 82:6，那篇诗中神责备不公义的审判官，称他们为「神」（elohim），因为他们承受神的话、代表神施行审判。耶稣的论证是由轻到重：既然经上可以称那些承受神道的人为「神」，而经上的话是不能废的，那么父所分别为圣、差到世上来的那一位，自称是神的儿子，怎么算是僭妄呢？这不是说人可以成为神，而是用犹太人熟悉的解经方式回应指控，并指向他所行的事作见证。",
+        "en": "This quotes Psalm 82:6, where God rebukes unjust judges and calls them 'gods' (elohim) because they received God's word and judged on his behalf. Jesus argues from lesser to greater: if Scripture, which cannot be broken, calls those who received God's word 'gods', how can the one the Father set apart and sent into the world be accused of blasphemy for saying 'I am God's Son'? This does not mean humans can become God; it answers the charge with a Jewish style of argument familiar to his hearers and points to his works as testimony."
       },
       "relatedVerses": [
-        30,
-        31,
-        32,
         33,
         34,
         35,
         36,
-        37,
         38
       ],
       "tag": {
-        "zh": "原文词义",
-        "en": "Original Language"
+        "zh": "难读经文",
+        "en": "Difficult Passages"
       }
     }
   ],
@@ -138,15 +125,51 @@
     {
       "id": "h1",
       "verses": [
+        3
+      ],
+      "title": {
+        "zh": "按着名叫自己的羊",
+        "en": "Calls His Own by Name"
+      },
+      "note": {
+        "zh": "牧人认识每一只羊。",
+        "en": "The shepherd knows each sheep."
+      },
+      "badge": {
+        "zh": "情感共鸣",
+        "en": "Resonance"
+      }
+    },
+    {
+      "id": "h2",
+      "verses": [
         10
       ],
       "title": {
-        "zh": "叫羊得生命，并且得的更丰盛",
-        "en": "Life, and life abundantly"
+        "zh": "得的更丰盛",
+        "en": "Life to the Full"
       },
       "note": {
-        "zh": "盗贼是来偷窃、杀害、毁坏，耶稣来了，是要给人生命，而且是丰盛的生命。这里的「丰盛」不是物质的富足，而是充满、溢出的生命。",
-        "en": "Thieves come to steal, kill and destroy; Jesus came to give life, and abundant life at that. \"Abundant\" here is not material wealth but a life that is full and overflowing."
+        "zh": "耶稣来是要赐生命。",
+        "en": "Jesus came to give life."
+      },
+      "badge": {
+        "zh": "盼望",
+        "en": "Hope"
+      }
+    },
+    {
+      "id": "h3",
+      "verses": [
+        11
+      ],
+      "title": {
+        "zh": "好牧人为羊舍命",
+        "en": "The Good Shepherd Lays Down His Life"
+      },
+      "note": {
+        "zh": "牧人以生命换取羊的生命。",
+        "en": "The shepherd gives his life for the sheep."
       },
       "badge": {
         "zh": "金句",
@@ -154,42 +177,21 @@
       }
     },
     {
-      "id": "h2",
+      "id": "h4",
       "verses": [
-        11,
-        14,
-        15
-      ],
-      "title": {
-        "zh": "我是好牧人",
-        "en": "I am the good shepherd"
-      },
-      "note": {
-        "zh": "好牧人认识他的羊，羊也认识他，就像父与子相认。这是约翰福音里最亲密的关系描述之一：不是一个管理员，而是一个认得你名字的牧人。",
-        "en": "The good shepherd knows his sheep and they know him, as the Father and Son know each other. It is one of John's most intimate descriptions: not an administrator but a shepherd who knows your name."
-      },
-      "badge": {
-        "zh": "核心教导",
-        "en": "Core Teaching"
-      }
-    },
-    {
-      "id": "h3",
-      "verses": [
-        27,
         28
       ],
       "title": {
-        "zh": "我的羊听我的声音",
-        "en": "My sheep hear my voice"
+        "zh": "谁也不能从我手里把他们夺去",
+        "en": "No One Can Snatch Them"
       },
       "note": {
-        "zh": "羊的特征不是聪明或有力，而是听他的声音，跟着他。耶稣给他们的应许是：永生，永不灭亡，没有人能夺去。",
-        "en": "The sheep are marked not by cleverness or strength but by hearing his voice and following. His promise to them: eternal life, never perishing, and no one can snatch them away."
+        "zh": "被耶稣握住的人是安全的。",
+        "en": "Those held by Jesus are secure."
       },
       "badge": {
-        "zh": "关键转折",
-        "en": "Turning Point"
+        "zh": "盼望",
+        "en": "Hope"
       }
     }
   ],
@@ -198,45 +200,45 @@
       "verse": 1,
       "word": "羊圈",
       "note": {
-        "zh": "巴勒斯坦的羊圈通常是石头围成的院子，夜里多个牧人的羊可以放在一起，由看门的人守着。",
-        "en": "A Palestinian sheepfold was usually a walled enclosure where several shepherds' flocks might spend the night under a doorkeeper."
+        "zh": "石墙围成的圈，夜间保护羊群。",
+        "en": "A stone-walled pen protecting sheep at night."
       }
     },
     {
-      "verse": 3,
-      "word": "按着名叫",
+      "verse": 7,
+      "word": "羊的门",
       "note": {
-        "zh": "牧人常给自己的羊起名字，羊听得出牧人的声音。耶稣用这个熟悉的画面说明他认识每一个属他的人。",
-        "en": "Shepherds often named their sheep, and the sheep recognized the shepherd's voice. Jesus uses this familiar picture to show he knows each of his own."
+        "zh": "据说牧人有时睡在圈口，自己就是门。",
+        "en": "Shepherds reportedly slept across the opening, becoming the gate."
       }
     },
     {
       "verse": 12,
       "word": "雇工",
       "note": {
-        "zh": "受雇看管羊群的人，不是羊的主人，遇到危险时可能为自保而逃。",
-        "en": "A man hired to tend the flock but not its owner, who may flee to save himself when danger comes."
+        "zh": "受雇看羊的人，羊不是他自己的。",
+        "en": "Paid to watch sheep that are not his own."
       }
     },
     {
       "verse": 22,
       "word": "修殿节",
       "note": {
-        "zh": "纪念主前 164 年马加比重新洁净、献上圣殿的节日，在十二月，也称「光明节」。",
-        "en": "The festival commemorating the rededication of the temple under the Maccabees in 164 BC, held in December, also called the Festival of Lights."
+        "zh": "记念主前 164 年圣殿重献，即光明节。",
+        "en": "Commemorating the temple's rededication in 164 BC, Hanukkah."
       }
     },
     {
       "verse": 23,
       "word": "所罗门的廊",
       "note": {
-        "zh": "圣殿东面的一排有顶的廊柱，冬天可以遮风避寒。耶稣在这里行走，被人围住。",
-        "en": "A covered colonnade on the east side of the temple, shelter from winter weather. Jesus walks here when the crowd surrounds him."
+        "zh": "圣殿东侧有顶的长廊。",
+        "en": "A covered colonnade on the temple's east side."
       }
     }
   ],
   "lifeTakeaway": {
-    "zh": "在嘈杂的声音里，我们很容易分不清谁在引导自己。羊的功课很简单：熟悉牧人的声音。每天找一个安静的时间，读一小段福音书，听听耶稣怎么说话，久了，我们会更容易辨认他的声音，也更容易辨认不是他的声音。",
-    "en": "Amid many voices, it is hard to tell who is guiding us. The sheep's lesson is simple: get to know the shepherd's voice. Set aside a quiet time each day to read a short passage of a Gospel and listen to how Jesus speaks; over time it becomes easier to recognize his voice, and what is not his."
+    "zh": "好牧人按着名叫自己的羊，也为羊舍命；谁也不能从他手里把他们夺去。今天可以安静下来，听他叫你的名字，相信你在他手中是安全的；也可以想一想，你身边有谁像一只走散的羊，需要被看见和关心。",
+    "en": "The good shepherd calls his sheep by name and lays down his life for them, and no one can snatch them from his hand. Today be still and listen for him calling your name, and trust that you are safe in his hand; and think of someone near you who is like a straying sheep and needs to be seen and cared for."
   }
 }
