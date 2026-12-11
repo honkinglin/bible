@@ -15,6 +15,8 @@
     "data": "python3 scripts/process_bible.py",
     "commentary:generate": "node scripts/generate_commentary.ts",
     "commentary:validate": "node scripts/validate_commentary.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.scripts.json",
     "commentary:prompt": "node scripts/prompt_commentary.ts",
     "commentary:import": "node scripts/import_commentary.ts",
@@ -36,11 +38,13 @@
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.20",
+    "jsdom": "^27.0.1",
     "pagefind": "^1.6.0",
     "postcss": "^8.4.49",
     "tailwindcss": "^3.4.17",
     "typescript": "~5.6.3",
     "vite": "^6.0.7",
+    "vitest": "^5.1.2",
     "zod": "^4.6.7"
   },
   "engines": {

@@ -1,4 +1,4 @@
-# 每次推送和 PR 都检查一遍：类型检查 → 译本版权检查 → 解经校验 → 生产构建。
+# 每次推送和 PR 都检查一遍：类型检查 → 单元测试 → 译本版权检查 → 解经校验 → 生产构建。
 # 任何一步失败，GitHub 上会显示红叉，方便在合并/部署前发现问题。
 name: CI
 
@@ -28,6 +28,9 @@ jobs:
 
       - name: 类型检查（网站 + 脚本）
         run: npm run typecheck
+
+      - name: 单元测试
+        run: npm test
 
       - name: 解经校验（完整输出，含提示）
         run: npm run commentary:validate

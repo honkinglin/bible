@@ -30,6 +30,7 @@ Don't edit files in `public/data/commentaries/` without validating them, and nev
 npm ci
 npm run dev          # http://localhost:5173
 npm run typecheck    # site + scripts
+npm test             # unit tests (npm run test:watch while editing)
 npm run build        # runs every check the deployment runs
 npm run search:dev   # after a build: makes search work in npm run dev
 ```

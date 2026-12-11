@@ -129,3 +129,5 @@ Each verse has one key per translation ID. Words in `[brackets]` (mostly in CUV)
 | (runs in `build`) | `check_licenses.mjs`, `prerender.ts`, Pagefind | License guard; static pages, sitemap; search index |
 
 The `.ts` scripts run directly on Node.js 24+ (native type stripping), with no build step. `npm run typecheck` checks both the site and the scripts.
+
+`npm test` runs the unit tests with [Vitest](https://vitest.dev). They sit next to the code they test (`src/lib/*.test.ts`, `scripts/lib/*.test.ts`) and cover the pure logic: routing, reading plans, saved settings, feedback links, search result mapping, share-image line breaking, and the commentary validator, including a schema check of every notes file. Tests that need `window` or `localStorage` start with `// @vitest-environment jsdom`. CI runs them after the type check.

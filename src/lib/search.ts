@@ -6,14 +6,14 @@
  * 本地开发时没有索引：先运行 npm run build && npm run search:dev。
  */
 
-interface PagefindAnchor {
+export interface PagefindAnchor {
   element: string;
   id: string;
   location: number;
   text: string;
 }
 
-interface PagefindData {
+export interface PagefindData {
   meta: { title?: string; ref?: string };
   plain_excerpt: string;
   excerpt: string;
@@ -67,14 +67,14 @@ export function loadSearch(): Promise<PagefindApi> {
 }
 
 /** 输入是一个词组（多个英文单词，或两个字以上的中文）时，同时做整句匹配，让完全吻合的章节排在前面 */
-function wantsPhrase(q: string): boolean {
+export function wantsPhrase(q: string): boolean {
   return /\S\s+\S/.test(q) || (CJK.test(q) && q.replace(/\s/g, '').length >= 2);
 }
 
 const NOTE_LABELS: Record<string, string> = { notes: '一分钟导读', takeaway: '生活应用' };
 
 /** 把匹配位置对应到它所在的节或解经段落；locations 按优先顺序排列（整句匹配在前） */
-function hitsOf(data: PagefindData, locations: number[]): SearchHit[] {
+export function hitsOf(data: PagefindData, locations: number[]): SearchHit[] {
   const anchors = [...data.anchors].sort((a, b) => a.location - b.location);
   const groups = new Map<string, { anchor: PagefindAnchor; count: number; first: number }>();
   for (const loc of locations) {
