@@ -158,3 +158,45 @@
 | 使徒行传 25 | 尼禄「统治初期（主后 54–62 年左右）还算温和」 | 删去不精确的年份范围，改为「主后 64 年罗马大火后才大肆迫害基督徒」 |
 
 校验：`npm run commentary:validate` 1189 个文件，0 错误，0 提示。
+
+## 联网核对（2026-12-15）
+
+前面几轮都只凭已有知识核对。这一轮从 review-notes.md 的 661 条「凭记忆写的事实」里，挑出约 30 条有具体数字、年代或史料来源、最可能出错的，对照网上资料或本站经文数据核实。其余条目多是「与某处经文对照」之类的交叉引用，没有联网查。
+
+**核实无误**（按当前正文）：
+- 「以色列的圣者」在以赛亚书约 25 次（ESV Global Study Bible 等；其他算法有 26、27 次）
+- 以西结书「知道我是耶和华」六十多次（按本站 BSB 经文统计：「I am the LORD」56 次，加上「I am the Lord GOD」共 61 次）
+- 「人子」在以西结书近 90 次
+- 一万他连得约合工人二十万年工钱（6,000 第纳流斯 × 10,000 ÷ 每年约 300 个工作日）；一他连得约二十年工钱
+- 以斯拉记 1 章器皿分项合计 2,499；2 章分项与总数 42,360 有出入
+- 创世记 18 章、路加福音 13 章三细亚约二十多升（一细亚约 7.3 升）
+- 路加福音 16 章一百罢特约两千多升；约翰福音 19 章一百罗马斤约三十多公斤
+- 妇女院十三个号角形奉献箱（《密西拿·舍客勒》6:5）
+- 米利都在以弗所以南约五十公里（直线约 45–50 公里）；三馆距罗马约五十公里
+- 泰尔被围约主前 585–572 年（常见作 586–573，只差一年，学者对起止年份本就有分歧）
+- 亚哈斯约主前 715 年去世（按 Thiele 年代学为 716/715；另有 726 年之说）
+- 大祭司亚拿尼亚约主后 47–59 年在任（犹太百科全书；维基百科作 47–58）
+- 巴录印文来源不明、真伪有争议（正文已如此说明）
+
+**修正 4 处**（中英文同步）：
+
+| 章 | 原说法 | 修正 |
+|---|---|---|
+| 马太福音 13 | 三斗面「约二十多公斤面粉」 | 改为「约二十多升面粉（十多公斤）」：三细亚约 22 升，面粉每升约 0.5–0.6 公斤；二十多公斤是把面粉当成水的重量来算 |
+| 使徒行传 28 | 亚比乌市在罗马「约七十公里外」 | 改为「约六十多公里」：亚比乌市距罗马 43 罗马里，约 63–64 公里 |
+| 使徒行传 28 | 马耳他热「直到十九世纪末才被确认」 | 改为病菌 1887 年才被发现（David Bruce），经山羊奶传染到 1905 年才被证实（Themistocles Zammit） |
+| 耶利米书 44 | 合弗拉「主前 570 年左右被阿马西斯推翻并杀死」 | 改为 570 年左右被推翻，约 567 年借巴比伦军队企图复位时被杀 |
+
+**参考资料**：
+- [Forum Appii（Wikipedia）](https://en.wikipedia.org/wiki/Forum_Appii)、[Three Taverns（Insight on the Scriptures）](https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Three-Taverns/)
+- [David Bruce (microbiologist)](https://en.wikipedia.org/wiki/David_Bruce_(microbiologist))、[Lessons from the History of Brucellosis（马耳他大学）](https://www.um.edu.mt/library/oar/bitstream/123456789/18113/1/5.Lessons%20from%20the%20History%20of%20Brucellosis.pdf)
+- [Apries（Livius）](https://www.livius.org/articles/person/apries)、[Amasis II（Wikipedia）](https://en.wikipedia.org/wiki/Amasis_II)
+- [Fact: The Holy One of Israel（ESV Global Study Bible）](https://esv.org/resources/esv-global-study-bible/facts-isaiah-1)
+- [Seah (unit)](https://en.wikipedia.org/wiki/Se%27ah)
+- [Mishnah Shekalim 6:5（Sefaria）](https://www.sefaria.org/Mishnah_Shekalim.6.5)
+- [Siege of Tyre (586–573 BC)](https://en.wikipedia.org/wiki/Siege_of_Tyre_(586%E2%80%93573_BC))
+- [Ahaz（Wikipedia）](https://en.wikipedia.org/wiki/Ahaz)
+- [Ananias son of Nebedeus（Jewish Encyclopedia）](https://www.jewishencyclopedia.com/articles/1469-ananias-son-of-nebedeus.html)
+- [Miletus（Insight on the Scriptures）](https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Miletus/)
+
+校验：`npm run commentary:validate` 1189 个文件，0 错误，0 提示。
