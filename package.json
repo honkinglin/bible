@@ -13,6 +13,7 @@
     "og-image": "node scripts/og/render.ts",
     "icons": "node scripts/icons/render.ts",
     "data": "python3 scripts/process_bible.py",
+    "data:daily": "node scripts/daily_verses.ts",
     "commentary:generate": "node scripts/generate_commentary.ts",
     "commentary:validate": "node scripts/validate_commentary.ts",
     "test": "vitest run",

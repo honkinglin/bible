@@ -111,8 +111,18 @@ export const Header: React.FC<HeaderProps> = (props) => {
       <div className="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
         {/* 品牌与书卷/章节选择 */}
         <div className="flex items-center gap-2 sm:gap-3 min-w-0">
-          {/* 手机上顶栏放不下，隐藏站标，把位置留给书卷名 */}
-          <div className="hidden sm:flex items-center gap-2 pr-2 sm:border-r border-stone-300/40 flex-shrink-0">
+          {/* 站标和站名都链接到首页；手机上顶栏放不下，只显示站标，把位置留给书卷名 */}
+          <a
+            href={PAGE_PATHS.home}
+            onClick={(e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+              e.preventDefault();
+              navigate(PAGE_PATHS.home);
+            }}
+            className="flex items-center gap-2 sm:pr-2 sm:border-r border-stone-300/40 flex-shrink-0 rounded-lg"
+            title={isZh ? '首页' : 'Home'}
+            aria-label={isZh ? '圣经微光首页' : 'Bible Insights home'}
+          >
             <span className="w-8 h-8 rounded-lg bg-sacred-600 flex items-center justify-center text-white shadow-sm font-serif font-bold text-base">
               Ω
             </span>
@@ -127,7 +137,7 @@ export const Header: React.FC<HeaderProps> = (props) => {
               </div>
               <div className="text-[11px] opacity-60">{isZh ? '趣味解经 · 双语伴读' : 'Bilingual & Guided Study'}</div>
             </div>
-          </div>
+          </a>
 
           <div className="flex items-center gap-1.5 min-w-0">
             <button
@@ -140,11 +150,12 @@ export const Header: React.FC<HeaderProps> = (props) => {
             >
               <BookOpen className="w-4 h-4 text-sacred-600 flex-shrink-0" />
               <span className="font-serif font-semibold truncate">
-                {currentBook ? (isZh ? currentBook.nameZh : currentBook.nameEn) : '...'}
+                {currentBook ? (isZh ? currentBook.nameZh : currentBook.nameEn) : isZh ? '选择书卷' : 'Books'}
               </span>
               <ChevronDown className="hidden sm:block w-3.5 h-3.5 opacity-50 flex-shrink-0" />
             </button>
 
+            {currentBook && (
             <button
               onClick={onOpenChapterSelector}
               className={`flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm font-medium transition-all shadow-sm border flex-shrink-0 ${
@@ -161,6 +172,7 @@ export const Header: React.FC<HeaderProps> = (props) => {
               </span>
               <List className="hidden sm:block w-3.5 h-3.5 opacity-50" />
             </button>
+            )}
           </div>
         </div>
 

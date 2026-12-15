@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Check, Copy, Download, Loader2, Minus, Plus, Share2, X } from 'lucide-react';
 import type { BookMeta, ChapterData, ThemeMode, TranslationMeta, UiLang, ViewMode } from '../types/bible';
 import { verseText } from '../types/bible';
+import { balanceQuotes } from '../lib/verseText';
 import { buildPath } from '../lib/router';
 import { CARD_RATIOS, CARD_STYLES, renderShareCard, type CardRatio, type CardStyle } from '../lib/shareImage';
 
@@ -9,6 +10,8 @@ export interface ShareDialogProps {
   book: BookMeta;
   chapterData: ChapterData;
   startVerse: number;
+  /** 一开始选到第几节（默认只有 startVerse 一节） */
+  endVerse?: number;
   translations: TranslationMeta[];
   zhVersion: string;
   enVersion: string;
@@ -28,6 +31,7 @@ const ShareDialog: React.FC<ShareDialogProps> = ({
   book,
   chapterData,
   startVerse,
+  endVerse: initialEndVerse,
   translations,
   zhVersion,
   enVersion,
@@ -40,7 +44,7 @@ const ShareDialog: React.FC<ShareDialogProps> = ({
   const isZh = uiLang === 'zh';
   const isDark = theme === 'dark';
   const lastVerse = chapterData.verses[chapterData.verses.length - 1]?.verse ?? startVerse;
-  const [endVerse, setEndVerse] = useState(startVerse);
+  const [endVerse, setEndVerse] = useState(initialEndVerse ?? startVerse);
   const [style, setStyle] = useState<CardStyle>(DEFAULT_STYLE[theme]);
   const [ratio, setRatio] = useState<CardRatio>('portrait');
   const [mode, setMode] = useState<ViewMode>(viewMode);
@@ -288,30 +292,5 @@ const ShareDialog: React.FC<ShareDialogProps> = ({
     </div>
   );
 };
-
-/**
- * 节选出来的经文常常只有半个引号（引语从前几节开始，或到后几节才结束），
- * 去掉没有配对的引号，图片上看起来更整齐。
- */
-function balanceQuotes(text: string): string {
-  const pairs: Record<string, string> = { '「': '」', '『': '』', '“': '”', '‘': '’' };
-  const closers = new Set(Object.values(pairs));
-  const drop = new Set<number>();
-  const stack: { ch: string; i: number }[] = [];
-  [...text].forEach((ch, i) => {
-    if (pairs[ch]) stack.push({ ch, i });
-    else if (closers.has(ch)) {
-      // 英文的 ’ 也用作撇号（God’s），只在前面有对应的 ‘ 时才当作引号
-      const top = stack[stack.length - 1];
-      if (top && pairs[top.ch] === ch) stack.pop();
-      else if (ch !== '’') drop.add(i);
-    }
-  });
-  stack.forEach(({ i }) => drop.add(i));
-  return [...text]
-    .filter((_, i) => !drop.has(i))
-    .join('')
-    .replace(/^[\s\u3000]+/, '');
-}
 
 export default ShareDialog;

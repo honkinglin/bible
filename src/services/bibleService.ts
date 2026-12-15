@@ -1,4 +1,4 @@
-import { BookMeta, BookDetailData, TranslationMeta } from '../types/bible';
+import { BookMeta, BookDetailData, TranslationMeta, VerseItem } from '../types/bible';
 import { ChapterCommentary } from '../types/commentary';
 
 const bookCache = new Map<string, BookDetailData>();
@@ -68,4 +68,22 @@ export async function fetchCommentary(bookId: string, chapter: number): Promise<
     commentaryCache.set(key, null);
     return null;
   }
+}
+
+export interface DailyVerse {
+  bookId: string;
+  chapter: number;
+  verses: VerseItem[];
+}
+
+let dailyVersesPromise: Promise<DailyVerse[]> | null = null;
+
+/** 首页「今日经文」的精选经文（由 npm run data:daily 生成） */
+export function fetchDailyVerses(): Promise<DailyVerse[]> {
+  dailyVersesPromise ??= fetch('/data/daily-verses.json').then((res) => {
+    if (!res.ok) throw new Error('Failed to load daily verses');
+    return res.json() as Promise<DailyVerse[]>;
+  });
+  dailyVersesPromise.catch(() => (dailyVersesPromise = null));
+  return dailyVersesPromise;
 }

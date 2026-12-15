@@ -11,7 +11,7 @@ import {
 } from './types/bible';
 import { ChapterCommentary } from './types/commentary';
 import { fetchBooksList, fetchBookData, fetchCommentary, fetchTranslations } from './services/bibleService';
-import { useRoute, navigate, buildPath } from './lib/router';
+import { useRoute, navigate, buildPath, PAGE_PATHS } from './lib/router';
 import { usePersistentState, readStored, writeStored, oneOf, isString, isBoolean } from './lib/storage';
 import { beforeSendMiddleware } from './lib/analytics';
 import { useMediaQuery } from './lib/useMediaQuery';
@@ -23,6 +23,7 @@ import { ChapterSelectorModal } from './components/ChapterSelectorModal';
 import { SearchDialog, type SearchTarget } from './components/SearchDialog';
 import { AboutPage } from './components/AboutPage';
 import { PlanPage } from './components/PlanPage';
+import { HomePage } from './components/HomePage';
 import { PlanChapterCard } from './components/PlanChapterCard';
 import { Loader2 } from 'lucide-react';
 
@@ -93,7 +94,7 @@ export default function App() {
   // 当前位置完全由 URL 决定
   const currentBook = route.page === 'reader' ? books.find((b) => b.id === route.bookId) ?? null : null;
   const currentChapter = route.chapter ?? 1;
-  // 「关于」「读经计划」这类独立页面
+  // 首页、「关于」「读经计划」这类不显示经文的页面
   const isAbout = route.page !== 'reader';
 
   // 在独立页面时，顶栏和选择器显示上次读到的位置，「返回阅读」也回到那里
@@ -126,17 +127,12 @@ export default function App() {
     ensure('en', enVersion, setEnVersion);
   }, [translations, zhVersion, enVersion, setZhVersion, setEnVersion]);
 
-  // 2. URL 无效或缺省时，跳到上次读到的位置（没有则创世记 1 章）
+  // 2. 书卷不存在时回首页；缺章或章号太大时改成有效的章
   useEffect(() => {
     if (!books.length || route.page !== 'reader') return;
     const book = books.find((b) => b.id === route.bookId);
     if (!book) {
-      const last = readStored<ReadingPosition | null>('lastPosition', null, isReadingPosition);
-      const lastBook = last && books.find((b) => b.id === last.bookId);
-      const target = lastBook
-        ? buildPath(lastBook.id, Math.min(last.chapter, lastBook.totalChapters))
-        : buildPath(books[0].id, 1);
-      navigate(target, { replace: true });
+      navigate(PAGE_PATHS.home, { replace: true });
       return;
     }
     if (!route.chapter || route.chapter > book.totalChapters) {
@@ -265,7 +261,19 @@ export default function App() {
 
       <div className="flex-1 flex flex-col lg:flex-row max-w-[1600px] w-full mx-auto relative">
         <main className="flex-1 min-w-0">
-          {route.page === 'plan' ? (
+          {route.page === 'home' ? (
+            <HomePage
+              books={books}
+              translations={translations}
+              lastPosition={lastBook && lastPosition ? { book: lastBook, chapter: displayChapter } : null}
+              viewMode={viewMode}
+              zhVersion={zhVersion}
+              enVersion={enVersion}
+              uiLang={uiLang}
+              theme={theme}
+              onOpenSearch={() => setIsSearchOpen(true)}
+            />
+          ) : route.page === 'plan' ? (
             <PlanPage
               books={books}
               uiLang={uiLang}

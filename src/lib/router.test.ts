@@ -9,8 +9,10 @@ describe('parseRoute', () => {
     expect(parseRoute('/john')).toEqual({ page: 'reader', bookId: 'john', chapter: null, verse: null });
   });
 
-  it('treats the root as the reader with nothing selected', () => {
-    expect(parseRoute('/')).toEqual({ page: 'reader', bookId: null, chapter: null, verse: null });
+  it('treats the root as the home page', () => {
+    expect(parseRoute('/')).toEqual({ page: 'home', bookId: null, chapter: null, verse: null });
+    expect(parseRoute('')).toMatchObject({ page: 'home' });
+    expect(parseRoute('//')).toMatchObject({ page: 'home' });
   });
 
   it('recognises standalone pages in any case', () => {

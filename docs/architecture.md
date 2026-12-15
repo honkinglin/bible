@@ -11,11 +11,12 @@ bible/
 │   │   ├── books.json              # the 66 books: names, categories, chapter counts
 │   │   ├── translations.json       # translations included, with license metadata
 │   │   ├── bible/<bookId>.json     # Scripture text, one file per book
+│   │   ├── daily-verses.json       # verses for the home page's verse of the day (npm run data:daily)
 │   │   └── commentaries/           # study notes, one file per chapter, plus index.json
 │   └── og.png                      # share preview image
 ├── src/
 │   ├── App.tsx                     # routing, data loading, reading preferences
-│   ├── components/                 # reader, notes panel, header, pickers, About page
+│   ├── components/                 # home page, reader, notes panel, header, pickers, About and plan pages
 │   ├── content/about.ts            # About page text (edit wording here)
 │   ├── lib/                        # router, localStorage helpers, feedback links, search, share images, analytics, PWA
 │   ├── services/bibleService.ts    # fetches and caches data files
@@ -31,11 +32,13 @@ A small router in `src/lib/router.ts` (no dependency) maps URLs to state:
 
 | URL | Page |
 | --- | --- |
+| `/` | Home page: continue reading or where to start, the reading plan, verse of the day, all 66 books |
 | `/john/3` | John chapter 3 |
 | `/john/3/16` | John 3, with verse 16 selected and scrolled into view |
 | `/about` | About page |
 | `/plan` | Reading plans |
-| anything else | redirects to the last chapter read, or Genesis 1 |
+| `/john` | redirects to `/john/1` (a chapter past the end goes to the last chapter) |
+| an unknown book | redirects to the home page |
 
 Reading preferences (view mode, translations, theme, font size, interface language, last position) are kept in `localStorage` under the `bible-insights:` prefix.
 
@@ -118,6 +121,7 @@ Each verse has one key per translation ID. Words in `[brackets]` (mostly in CUV)
 | Command | Script | Purpose |
 | --- | --- | --- |
 | `npm run data` | `process_bible.py` | Build `public/data` from `raw_data/` |
+| `npm run data:daily` | `daily_verses.ts` | Rebuild `daily-verses.json` after changing the verse list in the script or the Bible data |
 | `npm run commentary:todo` | `todo_commentary.ts` | List chapters without notes |
 | `npm run commentary:prompt` | `prompt_commentary.ts` | Print the full prompt for one chapter |
 | `npm run commentary:import` | `import_commentary.ts` | Validate and save an AI reply |

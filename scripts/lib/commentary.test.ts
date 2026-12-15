@@ -9,6 +9,8 @@ import {
   resolveTargets,
   validateCommentary,
 } from './commentary.ts';
+import { readFileSync } from 'node:fs';
+import { DAILY_VERSES, buildDailyVerses } from '../daily_verses.ts';
 
 const keys = (refs: { bookId: string; chapter: number }[]) => refs.map((r) => `${r.bookId}:${r.chapter}`);
 
@@ -154,5 +156,21 @@ describe('buildChapterPrompt', () => {
     expect(prompt).toContain('使徒行传 第 8 章（Acts 8）');
     expect(prompt).toContain('本章共 40 节（节号 1–40）');
     expect(prompt).toMatch(/37\n {2}和合本: （和合本无此节）\n {2}BSB: \(not in BSB\)/);
+  });
+});
+
+describe('daily verses', () => {
+  it('public/data/daily-verses.json is up to date (run npm run data:daily)', () => {
+    expect(JSON.parse(readFileSync('public/data/daily-verses.json', 'utf-8'))).toEqual(buildDailyVerses());
+  });
+
+  it('has no duplicates and avoids psalm titles', () => {
+    const keys = DAILY_VERSES.map(([b, c, v]) => `${b} ${c}:${v}`);
+    expect(new Set(keys).size).toBe(keys.length);
+    expect(DAILY_VERSES.filter(([b, , v]) => b === 'psalms' && v === 1)).toEqual([]);
+  });
+
+  it('keeps each entry short', () => {
+    for (const [, , from, to = from] of DAILY_VERSES) expect(to - from).toBeLessThanOrEqual(2);
   });
 });

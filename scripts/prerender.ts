@@ -13,7 +13,7 @@
  */
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { type BookMeta, type CommentaryFile, type Verse, loadBookVerses, loadBooks, readCommentary } from './lib/commentary.ts';
+import { type BookMeta, type CommentaryFile, type Verse, getBook, loadBookVerses, loadBooks, readCommentary } from './lib/commentary.ts';
 
 const DIST = 'dist';
 const SITE_NAME = '圣经微光';
@@ -129,7 +129,7 @@ function write(file: string, html: string) {
 const chapterPath = (b: BookMeta, ch: number) => `/${b.id}/${ch}`;
 const CREDITS = '经文：新标点和合本（公有领域）；Berean Standard Bible（公有领域）。';
 const navLinks = (extra = '') =>
-  `<nav data-pagefind-ignore>${extra}<a href="/">全部书卷</a><a href="/about">关于本站</a></nav>`;
+  `<nav data-pagefind-ignore>${extra}<a href="/">首页</a><a href="/about">关于本站</a></nav>`;
 
 // ---------- 章节页 ----------
 
@@ -246,6 +246,17 @@ write(
   render(
     homeMeta,
     `<h1>${SITE_NAME} · ${SITE_NAME_EN}</h1><p class="sub">${esc(homeMeta.description)}</p>` +
+      `<h2>第一次读圣经，可以从这几章开始</h2><ul>${[
+        ['john', 1, '认识耶稣最好的起点'],
+        ['mark', 1, '最短的福音书'],
+        ['psalms', 23, '耶和华是我的牧者'],
+        ['matthew', 5, '登山宝训'],
+      ]
+        .map(([id, ch, why]) => {
+          const b = getBook(id as string);
+          return `<li><a href="${chapterPath(b, ch as number)}">${esc(b.nameZh)} ${ch} 章</a>：${why}</li>`;
+        })
+        .join('')}</ul>` +
       `<h2>旧约 · Old Testament</h2>${bookList('OT')}<h2>新约 · New Testament</h2>${bookList('NT')}${navLinks()}<footer>${CREDITS}</footer>`,
   ),
 );
