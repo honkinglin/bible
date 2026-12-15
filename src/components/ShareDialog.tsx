@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Check, Copy, Download, Loader2, Minus, Plus, Share2, X } from 'lucide-react';
 import type { BookMeta, ChapterData, ThemeMode, TranslationMeta, UiLang, ViewMode } from '../types/bible';
 import { verseText } from '../types/bible';
-import { balanceQuotes } from '../lib/verseText';
+import { balanceQuotes, tidySpaces } from '../lib/verseText';
 import { buildPath } from '../lib/router';
 import { CARD_RATIOS, CARD_STYLES, renderShareCard, type CardRatio, type CardStyle } from '../lib/shareImage';
 
@@ -54,11 +54,13 @@ const ShareDialog: React.FC<ShareDialogProps> = ({
 
   const card = useMemo(() => {
     const verses = chapterData.verses.filter((v) => v.verse >= startVerse && v.verse <= endVerse);
-    const join = (id: string) =>
-      verses
-        .map((v) => verseText(v, id).replace(/[[\]]/g, '').trim())
+    const join = (id: string) => {
+      const lang = id.startsWith('zh') ? 'zh' : 'en';
+      return verses
+        .map((v) => tidySpaces(verseText(v, id).replace(/[[\]]/g, ''), lang))
         .filter(Boolean)
-        .join(id.startsWith('zh') ? '' : ' ');
+        .join(lang === 'zh' ? '' : ' ');
+    };
     const range = endVerse > startVerse ? `${startVerse}–${endVerse}` : `${startVerse}`;
     const ref = `${chapterData.chapter}:${range}`;
     const zhMeta = translations.find((t) => t.id === zhVersion);

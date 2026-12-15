@@ -38,9 +38,18 @@ export function balanceQuotes(text: string): string {
     .replace(/\s+$/, '');
 }
 
-/** 整理成可以单独展示的一段：去掉和合本表示原文没有的 [ ]、去掉落单的引号、句子没说完时以省略号结尾 */
+/**
+ * 整理空白：和合本的诗歌体用空格表示换行，「　神」前面有一个全角空格（表示尊敬），
+ * 单独展示时中文去掉所有空格，英文把连续空白合成一个空格。
+ */
+export function tidySpaces(text: string, lang: 'zh' | 'en'): string {
+  const t = text.replace(/\u3000/g, ' ');
+  return lang === 'zh' ? t.replace(/\s+/g, '') : t.replace(/\s+/g, ' ').trim();
+}
+
+/** 整理成可以单独展示的一段：去掉和合本表示原文没有的 [ ]、整理空白、去掉落单的引号、句子没说完时以省略号结尾 */
 export function standaloneVerseText(text: string, lang: 'zh' | 'en'): string {
-  const t = balanceQuotes(text.replace(/[[\]]/g, '').replace(/　/g, ' ').replace(/\s+/g, lang === 'zh' ? '' : ' '));
+  const t = balanceQuotes(tidySpaces(text.replace(/[[\]]/g, ''), lang));
   if (lang === 'zh') return t.replace(/[，；、：—]+$/, '……');
   return t.replace(/\s*[,;:—–-]+$/, '…');
 }

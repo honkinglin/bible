@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { balanceQuotes, standaloneVerseText } from './verseText';
+import { balanceQuotes, standaloneVerseText, tidySpaces } from './verseText';
 
 describe('balanceQuotes', () => {
   it('keeps matched Chinese quotes and drops stray ones', () => {
@@ -39,5 +39,16 @@ describe('standaloneVerseText', () => {
 
   it('leaves a finished sentence alone', () => {
     expect(standaloneVerseText('We love because He first loved us.', 'en')).toBe('We love because He first loved us.');
+  });
+});
+
+describe('tidySpaces', () => {
+  it('removes CUV poetry line-break spaces and the space before 神 in Chinese', () => {
+    expect(tidySpaces('我知道我的救赎主活着， 末了必站立在地上。', 'zh')).toBe('我知道我的救赎主活着，末了必站立在地上。');
+    expect(tidySpaces('起初，\u3000神创造天地。', 'zh')).toBe('起初，神创造天地。');
+  });
+
+  it('collapses runs of whitespace in English', () => {
+    expect(tidySpaces('  The LORD is my shepherd;\n I shall  not want. ', 'en')).toBe('The LORD is my shepherd; I shall not want.');
   });
 });
