@@ -18,6 +18,7 @@ describe('parseRoute', () => {
   it('recognises standalone pages in any case', () => {
     expect(parseRoute('/about').page).toBe('about');
     expect(parseRoute('/Plan/').page).toBe('plan');
+    expect(parseRoute('/bookmarks').page).toBe('bookmarks');
   });
 
   it('lower-cases the book id and ignores trailing slashes', () => {

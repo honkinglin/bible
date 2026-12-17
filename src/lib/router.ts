@@ -1,13 +1,18 @@
 import { useSyncExternalStore } from 'react';
 
 /**
- * 极简路由：URL 形如 /john/3 或 /john/3/16（第 16 节）；首页是 /，独立页面如 /about、/plan。
+ * 极简路由：URL 形如 /john/3 或 /john/3/16（第 16 节）；首页是 /，独立页面如 /about、/plan、/bookmarks。
  * 不引入 react-router，够用且零依赖。
  */
-export type Page = 'home' | 'reader' | 'about' | 'plan';
+export type Page = 'home' | 'reader' | 'about' | 'plan' | 'bookmarks';
 
 /** 独立页面的路径（不会和书卷 id 冲突） */
-export const PAGE_PATHS: Record<Exclude<Page, 'reader'>, string> = { home: '/', about: '/about', plan: '/plan' };
+export const PAGE_PATHS: Record<Exclude<Page, 'reader'>, string> = {
+  home: '/',
+  about: '/about',
+  plan: '/plan',
+  bookmarks: '/bookmarks',
+};
 
 export interface Route {
   page: Page;
@@ -28,7 +33,7 @@ export function parseRoute(pathname: string): Route {
   const [bookId, chapter, verse] = pathname.split('/').filter(Boolean).map(decodeURIComponent);
   const page = bookId?.toLowerCase();
   if (!page) return { page: 'home', bookId: null, chapter: null, verse: null };
-  if (page === 'about' || page === 'plan') return { page, bookId: null, chapter: null, verse: null };
+  if (page === 'about' || page === 'plan' || page === 'bookmarks') return { page, bookId: null, chapter: null, verse: null };
   return {
     page: 'reader',
     bookId: page,

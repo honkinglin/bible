@@ -7,12 +7,14 @@ import {
   Sparkles, 
   HelpCircle,
   Bookmark,
-  ImageIcon
+  ImageIcon,
+  MessageSquareText,
 } from 'lucide-react';
 import { BookMeta, ChapterData, ViewMode, FontSize, ThemeMode, TranslationMeta, verseText } from '../types/bible';
 import { ChapterCommentary } from '../types/commentary';
 import { TranslationCredits } from './TranslationCredits';
 import { navigate, PAGE_PATHS } from '../lib/router';
+import { isBookmarked, toggleBookmark, useBookmarks } from '../lib/bookmarks';
 
 // 分享图对话框（含二维码库）只在第一次点击时下载
 const ShareDialog = React.lazy(() => import('./ShareDialog'));
@@ -63,6 +65,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
   const [shareVerse, setShareVerse] = React.useState<number | null>(null);
   const isZh = uiLang === 'zh';
   const isDark = theme === 'dark';
+  const bookmarks = useBookmarks();
 
   // 收集哪些节有解经重点和问答
   const highlightedVersesMap = React.useMemo(() => {
@@ -156,6 +159,10 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
           const vNum = item.verse;
           const meta = highlightedVersesMap.get(vNum);
           const isSelected = selectedVerse === vNum;
+          const marked = isBookmarked(bookmarks, book.id, chapterData.chapter, vNum);
+          const bookmarkLabel = marked
+            ? isZh ? '取消书签' : 'Remove bookmark'
+            : isZh ? '加入书签' : 'Bookmark this verse';
           const zhText = verseText(item, zhVersion);
           const enText = verseText(item, enVersion);
 
@@ -188,6 +195,13 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
                   }`}>
                     {vNum}
                   </span>
+
+                  {marked && (
+                    <Bookmark
+                      className="mt-1 w-3.5 h-3.5 text-sacred-600 fill-current"
+                      aria-label={isZh ? '已加入书签' : 'Bookmarked'}
+                    />
+                  )}
 
                   {meta?.hasQA && (
                     <button
@@ -238,7 +252,14 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
                 </div>
 
                 {/* Right Actions (Copy, Insight Quick Link) */}
-                <div className={`transition-opacity flex items-center gap-1 ${isSelected ? 'opacity-100' : 'opacity-0 group-hover:opacity-100 focus-within:opacity-100'}`}>
+                {/* 手机上只在选中的那节显示，竖着排，不占经文的宽度；平板以上悬停时显示 */}
+                <div
+                  className={`transition-opacity items-center gap-1 ${
+                    isSelected
+                      ? 'flex flex-col sm:flex-row opacity-100'
+                      : 'hidden sm:flex opacity-0 group-hover:opacity-100 focus-within:opacity-100'
+                  }`}
+                >
                   <button
                     onClick={(e) => {
                       e.stopPropagation();
@@ -252,6 +273,19 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
                     ) : (
                       <Copy className="w-3.5 h-3.5" />
                     )}
+                  </button>
+
+                  <button
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      toggleBookmark(book.id, chapterData.chapter, vNum);
+                    }}
+                    className={`p-1.5 rounded-lg hover:bg-stone-200/50 ${marked ? 'text-sacred-600' : 'text-stone-400 hover:text-stone-700'}`}
+                    title={bookmarkLabel}
+                    aria-label={bookmarkLabel}
+                    aria-pressed={marked}
+                  >
+                    <Bookmark className={`w-3.5 h-3.5 ${marked ? 'fill-current' : ''}`} />
                   </button>
 
                   <button
@@ -276,7 +310,7 @@ export const BibleReader: React.FC<BibleReaderProps> = ({
                       className="p-1.5 rounded-lg text-amber-600 hover:bg-amber-100"
                       title={isZh ? '查看解经' : 'View Commentary'}
                     >
-                      <Bookmark className="w-3.5 h-3.5" />
+                      <MessageSquareText className="w-3.5 h-3.5" />
                     </button>
                   )}
                 </div>

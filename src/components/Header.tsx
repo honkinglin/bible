@@ -14,6 +14,7 @@ import {
   Info,
   Search,
   CalendarCheck,
+  Bookmark,
 } from 'lucide-react';
 import { BookMeta, ViewMode, ThemeMode, FontSize, TranslationMeta, UiLang } from '../types/bible';
 import { PAGE_PATHS, navigate } from '../lib/router';
@@ -237,6 +238,20 @@ export const Header: React.FC<HeaderProps> = (props) => {
             {planPending && <span className="w-2 h-2 rounded-full bg-sacred-600 absolute top-1 right-1" />}
           </a>
 
+          {/* 书签（手机上放在设置菜单里，页头留给书卷名） */}
+          <a
+            href={PAGE_PATHS.bookmarks}
+            onClick={(e) => {
+              e.preventDefault();
+              navigate(PAGE_PATHS.bookmarks);
+            }}
+            className={`hidden sm:flex ${iconBtn}`}
+            title={isZh ? '我的书签' : 'Bookmarks'}
+            aria-label={isZh ? '我的书签' : 'Bookmarks'}
+          >
+            <Bookmark className="w-4 h-4" />
+          </a>
+
           {/* 搜索（所有屏幕都显示） */}
           <button
             onClick={props.onOpenSearch}
@@ -438,6 +453,18 @@ const SettingsMenu: React.FC<SettingsMenuProps> = ({
           <OfflineSettings isZh={isZh} isDark={isDark} label={label} />
 
           <div className={`-mx-1 pt-2 border-t ${isDark ? 'border-neutral-700' : 'border-stone-200'}`}>
+            <a
+              href={PAGE_PATHS.bookmarks}
+              onClick={(e) => {
+                e.preventDefault();
+                setOpen(false);
+                navigate(PAGE_PATHS.bookmarks);
+              }}
+              className={`sm:hidden flex items-center gap-2 px-2 py-2 rounded-lg text-sm transition-colors ${isDark ? 'hover:bg-neutral-800' : 'hover:bg-stone-100'}`}
+            >
+              <Bookmark className="w-4 h-4 text-sacred-600" />
+              {isZh ? '我的书签' : 'Bookmarks'}
+            </a>
             <a
               href={PAGE_PATHS.about}
               onClick={(e) => {

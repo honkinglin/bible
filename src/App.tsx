@@ -23,6 +23,7 @@ import { ChapterSelectorModal } from './components/ChapterSelectorModal';
 import { SearchDialog, type SearchTarget } from './components/SearchDialog';
 import { AboutPage } from './components/AboutPage';
 import { PlanPage } from './components/PlanPage';
+import { BookmarksPage } from './components/BookmarksPage';
 import { HomePage } from './components/HomePage';
 import { PlanChapterCard } from './components/PlanChapterCard';
 import { Loader2 } from 'lucide-react';
@@ -276,6 +277,17 @@ export default function App() {
           ) : route.page === 'plan' ? (
             <PlanPage
               books={books}
+              uiLang={uiLang}
+              theme={theme}
+              backLabel={displayBook ? (isZh ? `${displayBook.nameZh} ${displayChapter}` : `${displayBook.nameEn} ${displayChapter}`) : null}
+              onBack={() => navigate(displayBook ? buildPath(displayBook.id, displayChapter) : '/')}
+            />
+          ) : route.page === 'bookmarks' ? (
+            <BookmarksPage
+              books={books}
+              viewMode={viewMode}
+              zhVersion={zhVersion}
+              enVersion={enVersion}
               uiLang={uiLang}
               theme={theme}
               backLabel={displayBook ? (isZh ? `${displayBook.nameZh} ${displayChapter}` : `${displayBook.nameEn} ${displayChapter}`) : null}

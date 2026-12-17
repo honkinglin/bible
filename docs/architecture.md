@@ -37,6 +37,7 @@ A small router in `src/lib/router.ts` (no dependency) maps URLs to state:
 | `/john/3/16` | John 3, with verse 16 selected and scrolled into view |
 | `/about` | About page |
 | `/plan` | Reading plans |
+| `/bookmarks` | The reader's bookmarked verses |
 | `/john` | redirects to `/john/1` (a chapter past the end goes to the last chapter) |
 | an unknown book | redirects to the home page |
 
@@ -45,6 +46,10 @@ Reading preferences (view mode, translations, theme, font size, interface langua
 ## Reading plans
 
 Plans are defined in `src/lib/readingPlan.ts` (name, length, which books). The chapters of the included books are spread evenly over the days, so there is no plan data to maintain. Progress (plan, start date, chapters read) is stored in `localStorage` under `readingPlan`. The plan page always continues from the first unfinished day and shows how far ahead or behind the calendar the reader is. When a chapter belongs to the active plan, a card at the end of the chapter lets the reader mark it as read and go to the next one.
+
+## Bookmarks
+
+`src/lib/bookmarks.ts` keeps the bookmarked verses (book, chapter, verse, time added) in `localStorage` under `bookmarks`, in a module-level store shared by the reader, the header and the bookmarks page, like the reading plan. Other open tabs pick up changes through the `storage` event. In the reader each verse has a bookmark button next to copy and share, and bookmarked verses show a small marker under the verse number. The bookmarks page loads the verse text of the books involved, sorts by date added or Bible order, and lets the reader remove a bookmark with a short undo.
 
 ## Search
 

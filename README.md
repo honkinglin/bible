@@ -26,6 +26,7 @@ The Scripture text comes word for word from established translations. The notes 
 
 - **The whole Bible, side by side**: 和合本 (CUV) and 当代译本 (CCB) in Chinese, Berean Standard Bible in English. Read bilingual, Chinese only or English only.
 - **A home page to start from**: pick up where you left off or see today's plan, get suggestions for where to begin, a verse of the day, and all 66 books by category.
+- **Bookmarks**: bookmark any verse and find them all on one page, newest first or in Bible order. Stored on your device, no account.
 - **Reading plans**: the Bible in a year, the New Testament in 90 days, the Gospels in 30 days, or Psalms & Proverbs in 60 days. Mark chapters as read and pick up where you left off.
 - **Search everything**: names, places, words or whole phrases, in Chinese or English, across all Scripture and notes. Press `/` or `⌘K`.
 - **Study notes for each chapter**: overview, reader Q&A, highlights, word notes and takeaways, with verse links that jump to the text.
